@@ -1,21 +1,32 @@
 name: rilis
+# Jalan saat tag v* didorong, atau manual (Actions > rilis > Run workflow) dengan isian tag, mis. v1.
 on:
   push:
     tags: ['v*']
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: "Nama tag rilis, mis. v1"
+        required: true
 permissions:
   contents: write
 jobs:
   release:
     runs-on: ubuntu-latest
+    env:
+      TAG: ${{ github.event.inputs.tag || github.ref_name }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-java@v4
         with: { distribution: temurin, java-version: 17 }
       - name: Bangun paket, manifest.json, dan checksums.txt
         run: |
-          VERSION="${GITHUB_REF_NAME#v}"
+          VERSION="${TAG#v}"
           tools/content-tool/bin/content-tool build --out dist --version "$VERSION" \
-            --base-url "https://github.com/${GITHUB_REPOSITORY}/releases/download/${GITHUB_REF_NAME}/" \
+            --base-url "https://github.com/${GITHUB_REPOSITORY}/releases/download/${TAG}/" \
             core=packs/core.json
       - uses: softprops/action-gh-release@v2
-        with: { files: dist/* }
+        with:
+          tag_name: ${{ env.TAG }}
+          target_commitish: ${{ github.sha }}
+          files: dist/*
