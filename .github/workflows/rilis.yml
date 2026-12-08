@@ -24,7 +24,7 @@ jobs:
           VERSION="${TAG#v}"
           tools/content-tool/bin/content-tool build --out dist --version "$VERSION" \
             --base-url "https://github.com/${GITHUB_REPOSITORY}/releases/download/${TAG}/" \
-            core=packs/core.json
+            core=packs/core.json kamus=packs/kamus.json
       - uses: softprops/action-gh-release@v2
         with:
           tag_name: ${{ env.TAG }}

@@ -5,9 +5,9 @@ Lisensi konten: **CC BY-SA 4.0** (lihat `LICENSE`). Sumber data pihak ketiga dan
 
 ## Struktur
 
-- `packs/` paket JSON (`core.json` adalah paket pertama).
+- `packs/` paket JSON: `core.json` (Konsep, Soal, Bacaan, set dengar) dan `kamus.json` (1211 entri Kamus dari sumber terbuka, lihat `sources/README.md`).
 - `sources/` berkas sumber besar yang diunduh sendiri (tidak di-commit).
-- `review/` keputusan tinjauan entri Kamus (`keputusan.json`), boleh ditinjau lewat pull request.
+- `review/` kandidat entri Kamus (`kandidat.json`) dan keputusan tinjauan (`keputusan.json`), boleh ditinjau lewat pull request.
 - `tools/content-tool/` validator dan pembangun paket, dibangun dari modul engine repo app (lihat `ASAL.txt`), jadi sama persis dengan di aplikasi. `tools/build-content-tool.sh` memperbaruinya.
 - `.github/workflows/` CI validasi dan rilis.
 
