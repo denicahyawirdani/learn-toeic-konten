@@ -1,19 +1,11 @@
 name: validasi
 on: [push, pull_request]
-env:
-  APP_REPO: denicahyawirdani/learn-toeic        # ganti: repo app yang memuat modul engine
-  APP_REF: main                      # ganti ke tag/commit app yang dipakai sebagai acuan validator
 jobs:
   validate:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/checkout@v4
-        with: { repository: "${{ env.APP_REPO }}", ref: "${{ env.APP_REF }}", path: app-src, token: "${{ secrets.APP_REPO_TOKEN || github.token }}" }
       - uses: actions/setup-java@v4
         with: { distribution: temurin, java-version: 17 }
-      - uses: gradle/actions/setup-gradle@v4
-        with: { gradle-version: "8.14.3" }
-      - run: tools/build-content-tool.sh app-src
       - name: Validasi semua paket
         run: tools/content-tool/bin/content-tool validate packs/*.json

@@ -8,7 +8,7 @@ Lisensi konten: **CC BY-SA 4.0** (lihat `LICENSE`). Sumber data pihak ketiga dan
 - `packs/` paket JSON (`core.json` adalah paket pertama).
 - `sources/` berkas sumber besar yang diunduh sendiri (tidak di-commit).
 - `review/` keputusan tinjauan entri Kamus (`keputusan.json`), boleh ditinjau lewat pull request.
-- `tools/build-content-tool.sh` membangun `content-tool` dari modul engine repo app, jadi validator di sini sama persis dengan di aplikasi.
+- `tools/content-tool/` validator dan pembangun paket, dibangun dari modul engine repo app (lihat `ASAL.txt`), jadi sama persis dengan di aplikasi. `tools/build-content-tool.sh` memperbaruinya.
 - `.github/workflows/` CI validasi dan rilis.
 
 ## Berkontribusi
@@ -21,7 +21,6 @@ Lisensi konten: **CC BY-SA 4.0** (lihat `LICENSE`). Sumber data pihak ketiga dan
 ## Perintah
 
 ```
-tools/build-content-tool.sh ../learn-toeic            # sekali, atau setelah repo app berubah
 tools/content-tool/bin/content-tool validate packs/*.json
 ```
 

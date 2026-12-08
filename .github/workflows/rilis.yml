@@ -4,21 +4,13 @@ on:
     tags: ['v*']
 permissions:
   contents: write
-env:
-  APP_REPO: denicahyawirdani/learn-toeic
-  APP_REF: main
 jobs:
   release:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/checkout@v4
-        with: { repository: "${{ env.APP_REPO }}", ref: "${{ env.APP_REF }}", path: app-src, token: "${{ secrets.APP_REPO_TOKEN || github.token }}" }
       - uses: actions/setup-java@v4
         with: { distribution: temurin, java-version: 17 }
-      - uses: gradle/actions/setup-gradle@v4
-        with: { gradle-version: "8.14.3" }
-      - run: tools/build-content-tool.sh app-src
       - name: Bangun paket, manifest.json, dan checksums.txt
         run: |
           VERSION="${GITHUB_REF_NAME#v}"
