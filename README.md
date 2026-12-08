@@ -1,0 +1,35 @@
+# Konten Learn TOEIC
+
+Paket Konten untuk aplikasi Learn TOEIC: Konsep, Soal, Bacaan, set dengar, Kamus, dan Entri Grammar.
+Lisensi konten: **CC BY-SA 4.0** (lihat `LICENSE`). Sumber data pihak ketiga dan lisensinya tercatat di kredit tiap paket dan tampil di layar Tentang aplikasi.
+
+## Struktur
+
+- `packs/` paket JSON (`core.json` adalah paket pertama).
+- `sources/` berkas sumber besar yang diunduh sendiri (tidak di-commit).
+- `review/` keputusan tinjauan entri Kamus (`keputusan.json`), boleh ditinjau lewat pull request.
+- `tools/build-content-tool.sh` membangun `content-tool` dari modul engine repo app, jadi validator di sini sama persis dengan di aplikasi.
+- `.github/workflows/` CI validasi dan rilis.
+
+## Berkontribusi
+
+1. Ubah atau tambah paket di `packs/`, lalu jalankan validator (lihat di bawah). Pull request yang tidak lolos validator ditolak CI.
+2. Setiap Soal pilihan ganda wajib punya alasan untuk tiap pilihan salah (`whyWrong`); setiap Soal punya satu jawaban benar dan id unik.
+3. Setiap istilah grammar dua bahasa, mis. "kata benda (noun)". Nama tingkat selalu "Level". IPA memakai karakter yang ada di font sistem.
+4. Soal yang buruk tidak dihapus: beri `"retired": true` dan jangan pakai ulang id-nya.
+
+## Perintah
+
+```
+tools/build-content-tool.sh ../learn-toeic            # sekali, atau setelah repo app berubah
+tools/content-tool/bin/content-tool validate packs/*.json
+```
+
+Pipeline Kamus dan cara meninjau entri: lihat `docs/repo-konten.md` di repo app (bagian "Pipeline Kamus dan tinjauan").
+
+## Rilis
+
+Beri tag `vN` (mis. `v1`): workflow `rilis` memvalidasi, membangun `core-N.json`, `manifest.json` (berisi SHA-256), dan `checksums.txt`,
+lalu menerbitkannya di GitHub Releases. Alamat manifest rilis terbaru yang dimasukkan ke Pengaturan aplikasi:
+`https://github.com/denicahyawirdani/learn-toeic-konten/releases/latest/download/manifest.json`
+(isi `url` di manifest sudah menunjuk ke berkas pada rilis yang sama).
