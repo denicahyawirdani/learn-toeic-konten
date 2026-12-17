@@ -1,0 +1,5975 @@
+{
+ "analyses": [
+  {
+   "ref": "contoh:wordforms:1",
+   "sentence": "worked ____",
+   "nodes": [
+    {
+     "fn": "verb",
+     "text": "worked",
+     "cls": "verb"
+    },
+    {
+     "fn": "adverbial",
+     "cls": "adv",
+     "blank": true
+    }
+   ]
+  },
+  {
+   "ref": "contoh:comparison:0",
+   "sentence": "The new printer is faster than the old one.",
+   "nodes": [
+    {
+     "fn": "subject",
+     "text": "The new printer",
+     "cls": "noun"
+    },
+    {
+     "fn": "verb",
+     "text": "is",
+     "cls": "verb"
+    },
+    {
+     "fn": "complement",
+     "text": "faster than the old one",
+     "cons": "perbandingan (comparative)"
+    }
+   ]
+  },
+  {
+   "ref": "contoh:comparison:1",
+   "sentence": "This is the most reliable software on the market.",
+   "nodes": [
+    {
+     "fn": "subject",
+     "text": "This",
+     "cls": "pron"
+    },
+    {
+     "fn": "verb",
+     "text": "is",
+     "cls": "verb"
+    },
+    {
+     "fn": "complement",
+     "text": "the most reliable software on the market",
+     "cons": "superlatif"
+    }
+   ]
+  },
+  {
+   "ref": "contoh:comparison:2",
+   "sentence": "Our prices are as low as theirs.",
+   "nodes": [
+    {
+     "fn": "subject",
+     "text": "Our prices",
+     "cls": "noun"
+    },
+    {
+     "fn": "verb",
+     "text": "are",
+     "cls": "verb"
+    },
+    {
+     "fn": "complement",
+     "text": "as low as theirs",
+     "cons": "perbandingan setara as ... as"
+    }
+   ]
+  },
+  {
+   "ref": "contoh:comparison:3",
+   "sentence": "She always arrives early and works carefully.",
+   "nodes": [
+    {
+     "fn": "subject",
+     "text": "She",
+     "cls": "pron"
+    },
+    {
+     "fn": "adverbial",
+     "text": "always",
+     "cls": "adv"
+    },
+    {
+     "fn": "verb",
+     "text": "arrives",
+     "cls": "verb"
+    },
+    {
+     "fn": "adverbial",
+     "text": "early",
+     "cls": "adv"
+    },
+    {
+     "fn": "connector",
+     "text": "and",
+     "cls": "conj"
+    },
+    {
+     "fn": "verb",
+     "text": "works",
+     "cls": "verb"
+    },
+    {
+     "fn": "adverbial",
+     "text": "carefully",
+     "cls": "adv"
+    }
+   ]
+  },
+  {
+   "ref": "contoh:conjunctions:0",
+   "sentence": "The hotel is expensive, but the location is excellent.",
+   "nodes": [
+    {
+     "fn": "clause",
+     "cons": "klausa utama",
+     "kids": [
+      {
+       "fn": "subject",
+       "text": "The hotel",
+       "cls": "noun"
+      },
+      {
+       "fn": "verb",
+       "text": "is",
+       "cls": "verb"
+      },
+      {
+       "fn": "complement",
+       "text": "expensive",
+       "cls": "adj"
+      }
+     ]
+    },
+    {
+     "fn": "connector",
+     "text": "but",
+     "cls": "conj",
+     "cons": "kata sambung koordinatif"
+    },
+    {
+     "fn": "clause",
+     "cons": "klausa utama",
+     "kids": [
+      {
+       "fn": "subject",
+       "text": "the location",
+       "cls": "noun"
+      },
+      {
+       "fn": "verb",
+       "text": "is",
+       "cls": "verb"
+      },
+      {
+       "fn": "complement",
+       "text": "excellent",
+       "cls": "adj"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ref": "contoh:conjunctions:1",
+   "sentence": "Although it rained, the event went ahead.",
+   "nodes": [
+    {
+     "fn": "clause",
+     "cons": "anak kalimat adverbial pertentangan",
+     "kids": [
+      {
+       "fn": "connector",
+       "text": "Although",
+       "cls": "conj",
+       "cons": "kata sambung subordinatif"
+      },
+      {
+       "fn": "subject",
+       "text": "it",
+       "cls": "pron"
+      },
+      {
+       "fn": "verb",
+       "text": "rained",
+       "cls": "verb"
+      }
+     ]
+    },
+    {
+     "fn": "subject",
+     "text": "the event",
+     "cls": "noun"
+    },
+    {
+     "fn": "verb",
+     "text": "went ahead",
+     "cls": "verb",
+     "cons": "phrasal verb"
+    }
+   ]
+  },
+  {
+   "ref": "contoh:conjunctions:2",
+   "sentence": "We cannot start unless the budget is approved.",
+   "nodes": [
+    {
+     "fn": "subject",
+     "text": "We",
+     "cls": "pron"
+    },
+    {
+     "fn": "verb",
+     "text": "cannot start",
+     "cls": "verb"
+    },
+    {
+     "fn": "clause",
+     "cons": "anak kalimat syarat unless",
+     "kids": [
+      {
+       "fn": "connector",
+       "text": "unless",
+       "cls": "conj"
+      },
+      {
+       "fn": "subject",
+       "text": "the budget",
+       "cls": "noun"
+      },
+      {
+       "fn": "verb",
+       "text": "is approved",
+       "cls": "verb",
+       "cons": "kalimat pasif"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ref": "contoh:conjunctions:3",
+   "sentence": "The budget was cut; therefore, we postponed the project.",
+   "nodes": [
+    {
+     "fn": "clause",
+     "cons": "klausa utama",
+     "kids": [
+      {
+       "fn": "subject",
+       "text": "The budget",
+       "cls": "noun"
+      },
+      {
+       "fn": "verb",
+       "text": "was cut",
+       "cls": "verb",
+       "cons": "kalimat pasif"
+      }
+     ]
+    },
+    {
+     "fn": "connector",
+     "text": "therefore",
+     "cls": "adv",
+     "cons": "adverbia penghubung"
+    },
+    {
+     "fn": "clause",
+     "cons": "klausa utama",
+     "kids": [
+      {
+       "fn": "subject",
+       "text": "we",
+       "cls": "pron"
+      },
+      {
+       "fn": "verb",
+       "text": "postponed",
+       "cls": "verb"
+      },
+      {
+       "fn": "object",
+       "text": "the project",
+       "cls": "noun"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ref": "contoh:pronouns:0",
+   "sentence": "She sent her report to us.",
+   "nodes": [
+    {
+     "fn": "subject",
+     "text": "She",
+     "cls": "pron"
+    },
+    {
+     "fn": "verb",
+     "text": "sent",
+     "cls": "verb"
+    },
+    {
+     "fn": "object",
+     "text": "her report",
+     "cls": "noun"
+    },
+    {
+     "fn": "adverbial",
+     "text": "to us"
+    }
+   ]
+  },
+  {
+   "ref": "contoh:pronouns:1",
+   "sentence": "The report is hers, not mine.",
+   "nodes": [
+    {
+     "fn": "subject",
+     "text": "The report",
+     "cls": "noun"
+    },
+    {
+     "fn": "verb",
+     "text": "is",
+     "cls": "verb"
+    },
+    {
+     "fn": "complement",
+     "text": "hers",
+     "cls": "pron",
+     "cons": "kata ganti kepemilikan"
+    },
+    {
+     "fn": "complement",
+     "text": "not mine",
+     "cons": "kata ganti kepemilikan"
+    }
+   ]
+  },
+  {
+   "ref": "contoh:pronouns:2",
+   "sentence": "He fixed the printer himself.",
+   "nodes": [
+    {
+     "fn": "subject",
+     "text": "He",
+     "cls": "pron"
+    },
+    {
+     "fn": "verb",
+     "text": "fixed",
+     "cls": "verb"
+    },
+    {
+     "fn": "object",
+     "text": "the printer",
+     "cls": "noun"
+    },
+    {
+     "fn": "modifier",
+     "text": "himself",
+     "cls": "pron",
+     "cons": "kata ganti refleksif"
+    }
+   ]
+  },
+  {
+   "ref": "contoh:pronouns:3",
+   "sentence": "The company changed its policy.",
+   "nodes": [
+    {
+     "fn": "subject",
+     "text": "The company",
+     "cls": "noun"
+    },
+    {
+     "fn": "verb",
+     "text": "changed",
+     "cls": "verb"
+    },
+    {
+     "fn": "object",
+     "text": "its policy",
+     "cls": "noun"
+    }
+   ]
+  },
+  {
+   "ref": "contoh:modals:0",
+   "sentence": "Employees must wear ID badges.",
+   "nodes": [
+    {
+     "fn": "subject",
+     "text": "Employees",
+     "cls": "noun"
+    },
+    {
+     "fn": "verb",
+     "text": "must wear",
+     "cls": "verb",
+     "cons": "modal must, kewajiban"
+    },
+    {
+     "fn": "object",
+     "text": "ID badges",
+     "cls": "noun"
+    }
+   ]
+  },
+  {
+   "ref": "contoh:modals:1",
+   "sentence": "You should back up your files.",
+   "nodes": [
+    {
+     "fn": "subject",
+     "text": "You",
+     "cls": "pron"
+    },
+    {
+     "fn": "verb",
+     "text": "should back up",
+     "cls": "verb",
+     "cons": "modal should, saran"
+    },
+    {
+     "fn": "object",
+     "text": "your files",
+     "cls": "noun"
+    }
+   ]
+  },
+  {
+   "ref": "contoh:modals:2",
+   "sentence": "The shipment might arrive late.",
+   "nodes": [
+    {
+     "fn": "subject",
+     "text": "The shipment",
+     "cls": "noun"
+    },
+    {
+     "fn": "verb",
+     "text": "might arrive",
+     "cls": "verb",
+     "cons": "modal might, kemungkinan"
+    },
+    {
+     "fn": "adverbial",
+     "text": "late",
+     "cls": "adv"
+    }
+   ]
+  },
+  {
+   "ref": "contoh:modals:3",
+   "sentence": "Could you send me the schedule?",
+   "nodes": [
+    {
+     "fn": "verb",
+     "text": "Could",
+     "cls": "aux",
+     "cons": "modal could, permintaan sopan"
+    },
+    {
+     "fn": "subject",
+     "text": "you",
+     "cls": "pron"
+    },
+    {
+     "fn": "verb",
+     "text": "send",
+     "cls": "verb"
+    },
+    {
+     "fn": "object",
+     "text": "me",
+     "cls": "pron",
+     "cons": "objek tak langsung"
+    },
+    {
+     "fn": "object",
+     "text": "the schedule",
+     "cls": "noun"
+    }
+   ]
+  },
+  {
+   "ref": "contoh:gerundinf:0",
+   "sentence": "She enjoys working here.",
+   "nodes": [
+    {
+     "fn": "subject",
+     "text": "She",
+     "cls": "pron"
+    },
+    {
+     "fn": "verb",
+     "text": "enjoys",
+     "cls": "verb"
+    },
+    {
+     "fn": "clause",
+     "cons": "gerund sebagai objek",
+     "kids": [
+      {
+       "fn": "verb",
+       "text": "working",
+       "cls": "verb",
+       "cons": "gerund"
+      },
+      {
+       "fn": "adverbial",
+       "text": "here",
+       "cls": "adv"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ref": "contoh:gerundinf:1",
+   "sentence": "We decided to move the meeting.",
+   "nodes": [
+    {
+     "fn": "subject",
+     "text": "We",
+     "cls": "pron"
+    },
+    {
+     "fn": "verb",
+     "text": "decided",
+     "cls": "verb"
+    },
+    {
+     "fn": "clause",
+     "cons": "to-infinitive sebagai objek",
+     "kids": [
+      {
+       "fn": "verb",
+       "text": "to move",
+       "cls": "verb",
+       "cons": "to-infinitive"
+      },
+      {
+       "fn": "object",
+       "text": "the meeting",
+       "cls": "noun"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ref": "contoh:gerundinf:2",
+   "sentence": "Please read this before signing the form.",
+   "nodes": [
+    {
+     "fn": "adverbial",
+     "text": "Please",
+     "cls": "adv"
+    },
+    {
+     "fn": "verb",
+     "text": "read",
+     "cls": "verb"
+    },
+    {
+     "fn": "object",
+     "text": "this",
+     "cls": "pron"
+    },
+    {
+     "fn": "clause",
+     "cons": "preposisi + gerund",
+     "kids": [
+      {
+       "fn": "connector",
+       "text": "before",
+       "cls": "prep"
+      },
+      {
+       "fn": "verb",
+       "text": "signing",
+       "cls": "verb",
+       "cons": "gerund"
+      },
+      {
+       "fn": "object",
+       "text": "the form",
+       "cls": "noun"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ref": "contoh:gerundinf:3",
+   "sentence": "He called the hotel to book a room.",
+   "nodes": [
+    {
+     "fn": "subject",
+     "text": "He",
+     "cls": "pron"
+    },
+    {
+     "fn": "verb",
+     "text": "called",
+     "cls": "verb"
+    },
+    {
+     "fn": "object",
+     "text": "the hotel",
+     "cls": "noun"
+    },
+    {
+     "fn": "clause",
+     "cons": "to-infinitive tujuan",
+     "kids": [
+      {
+       "fn": "verb",
+       "text": "to book",
+       "cls": "verb",
+       "cons": "to-infinitive"
+      },
+      {
+       "fn": "object",
+       "text": "a room",
+       "cls": "noun"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ref": "contoh:verbpatterns:0",
+   "sentence": "The manager asked her assistant to send the invoice.",
+   "nodes": [
+    {
+     "fn": "subject",
+     "text": "The manager",
+     "cls": "noun"
+    },
+    {
+     "fn": "verb",
+     "text": "asked",
+     "cls": "verb"
+    },
+    {
+     "fn": "object",
+     "text": "her assistant",
+     "cls": "noun"
+    },
+    {
+     "fn": "clause",
+     "cons": "to-infinitive",
+     "kids": [
+      {
+       "fn": "verb",
+       "text": "to send",
+       "cls": "verb",
+       "cons": "to-infinitive"
+      },
+      {
+       "fn": "object",
+       "text": "the invoice",
+       "cls": "noun"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ref": "contoh:verbpatterns:1",
+   "sentence": "The delay made the clients cancel their orders.",
+   "nodes": [
+    {
+     "fn": "subject",
+     "text": "The delay",
+     "cls": "noun"
+    },
+    {
+     "fn": "verb",
+     "text": "made",
+     "cls": "verb"
+    },
+    {
+     "fn": "object",
+     "text": "the clients",
+     "cls": "noun"
+    },
+    {
+     "fn": "clause",
+     "cons": "kata kerja dasar tanpa to",
+     "kids": [
+      {
+       "fn": "verb",
+       "text": "cancel",
+       "cls": "verb"
+      },
+      {
+       "fn": "object",
+       "text": "their orders",
+       "cls": "noun"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ref": "contoh:verbpatterns:2",
+   "sentence": "Our bonus depends on the quarterly sales.",
+   "nodes": [
+    {
+     "fn": "subject",
+     "text": "Our bonus",
+     "cls": "noun"
+    },
+    {
+     "fn": "verb",
+     "text": "depends on",
+     "cls": "verb",
+     "cons": "kata kerja + preposisi tetap"
+    },
+    {
+     "fn": "object",
+     "text": "the quarterly sales",
+     "cls": "noun"
+    }
+   ]
+  },
+  {
+   "ref": "contoh:verbpatterns:3",
+   "sentence": "The directors will discuss the plan on Monday.",
+   "nodes": [
+    {
+     "fn": "subject",
+     "text": "The directors",
+     "cls": "noun"
+    },
+    {
+     "fn": "verb",
+     "text": "will discuss",
+     "cls": "verb",
+     "cons": "future simple"
+    },
+    {
+     "fn": "object",
+     "text": "the plan",
+     "cls": "noun"
+    },
+    {
+     "fn": "adverbial",
+     "text": "on Monday"
+    }
+   ]
+  },
+  {
+   "ref": "contoh:conditionals:0",
+   "sentence": "If the shipment arrives today, we will send the invoice.",
+   "nodes": [
+    {
+     "fn": "clause",
+     "cons": "anak kalimat if tipe 1",
+     "kids": [
+      {
+       "fn": "connector",
+       "text": "If",
+       "cls": "conj"
+      },
+      {
+       "fn": "subject",
+       "text": "the shipment",
+       "cls": "noun"
+      },
+      {
+       "fn": "verb",
+       "text": "arrives",
+       "cls": "verb",
+       "cons": "present simple"
+      },
+      {
+       "fn": "adverbial",
+       "text": "today",
+       "cls": "adv"
+      }
+     ]
+    },
+    {
+     "fn": "subject",
+     "text": "we",
+     "cls": "pron"
+    },
+    {
+     "fn": "verb",
+     "text": "will send",
+     "cls": "verb",
+     "cons": "future simple"
+    },
+    {
+     "fn": "object",
+     "text": "the invoice",
+     "cls": "noun"
+    }
+   ]
+  },
+  {
+   "ref": "contoh:conditionals:1",
+   "sentence": "If we had more staff, we would finish earlier.",
+   "nodes": [
+    {
+     "fn": "clause",
+     "cons": "anak kalimat if tipe 2",
+     "kids": [
+      {
+       "fn": "connector",
+       "text": "If",
+       "cls": "conj"
+      },
+      {
+       "fn": "subject",
+       "text": "we",
+       "cls": "pron"
+      },
+      {
+       "fn": "verb",
+       "text": "had",
+       "cls": "verb",
+       "cons": "past simple"
+      },
+      {
+       "fn": "object",
+       "text": "more staff",
+       "cls": "noun"
+      }
+     ]
+    },
+    {
+     "fn": "subject",
+     "text": "we",
+     "cls": "pron"
+    },
+    {
+     "fn": "verb",
+     "text": "would finish",
+     "cls": "verb",
+     "cons": "would + kata kerja dasar"
+    },
+    {
+     "fn": "adverbial",
+     "text": "earlier",
+     "cls": "adv"
+    }
+   ]
+  },
+  {
+   "ref": "contoh:conditionals:2",
+   "sentence": "If she had checked the schedule, she would have caught the train.",
+   "nodes": [
+    {
+     "fn": "clause",
+     "cons": "anak kalimat if tipe 3",
+     "kids": [
+      {
+       "fn": "connector",
+       "text": "If",
+       "cls": "conj"
+      },
+      {
+       "fn": "subject",
+       "text": "she",
+       "cls": "pron"
+      },
+      {
+       "fn": "verb",
+       "text": "had checked",
+       "cls": "verb",
+       "cons": "past perfect"
+      },
+      {
+       "fn": "object",
+       "text": "the schedule",
+       "cls": "noun"
+      }
+     ]
+    },
+    {
+     "fn": "subject",
+     "text": "she",
+     "cls": "pron"
+    },
+    {
+     "fn": "verb",
+     "text": "would have caught",
+     "cls": "verb",
+     "cons": "would have + past participle"
+    },
+    {
+     "fn": "object",
+     "text": "the train",
+     "cls": "noun"
+    }
+   ]
+  },
+  {
+   "ref": "contoh:conditionals:3",
+   "sentence": "Should you need help, please call us.",
+   "nodes": [
+    {
+     "fn": "clause",
+     "cons": "inversi formal pengganti if",
+     "kids": [
+      {
+       "fn": "verb",
+       "text": "Should",
+       "cls": "aux",
+       "cons": "inversi"
+      },
+      {
+       "fn": "subject",
+       "text": "you",
+       "cls": "pron"
+      },
+      {
+       "fn": "verb",
+       "text": "need",
+       "cls": "verb"
+      },
+      {
+       "fn": "object",
+       "text": "help",
+       "cls": "noun"
+      }
+     ]
+    },
+    {
+     "fn": "adverbial",
+     "text": "please",
+     "cls": "adv"
+    },
+    {
+     "fn": "verb",
+     "text": "call",
+     "cls": "verb"
+    },
+    {
+     "fn": "object",
+     "text": "us",
+     "cls": "pron"
+    }
+   ]
+  },
+  {
+   "ref": "contoh:relclauses:0",
+   "sentence": "The employee who won the award will be promoted.",
+   "nodes": [
+    {
+     "fn": "subject",
+     "text": "The employee",
+     "cls": "noun"
+    },
+    {
+     "fn": "clause",
+     "cons": "anak kalimat relatif",
+     "kids": [
+      {
+       "fn": "subject",
+       "text": "who",
+       "cls": "pron"
+      },
+      {
+       "fn": "verb",
+       "text": "won",
+       "cls": "verb"
+      },
+      {
+       "fn": "object",
+       "text": "the award",
+       "cls": "noun"
+      }
+     ]
+    },
+    {
+     "fn": "verb",
+     "text": "will be promoted",
+     "cls": "verb",
+     "cons": "kalimat pasif"
+    }
+   ]
+  },
+  {
+   "ref": "contoh:relclauses:1",
+   "sentence": "The report you wrote was very clear.",
+   "nodes": [
+    {
+     "fn": "subject",
+     "text": "The report",
+     "cls": "noun"
+    },
+    {
+     "fn": "clause",
+     "cons": "anak kalimat relatif tanpa that",
+     "kids": [
+      {
+       "fn": "subject",
+       "text": "you",
+       "cls": "pron"
+      },
+      {
+       "fn": "verb",
+       "text": "wrote",
+       "cls": "verb"
+      }
+     ]
+    },
+    {
+     "fn": "verb",
+     "text": "was",
+     "cls": "verb"
+    },
+    {
+     "fn": "complement",
+     "text": "very clear"
+    }
+   ]
+  },
+  {
+   "ref": "contoh:relclauses:2",
+   "sentence": "Ms. Han, who leads the HR team, will retire next year.",
+   "nodes": [
+    {
+     "fn": "subject",
+     "text": "Ms. Han",
+     "cls": "noun"
+    },
+    {
+     "fn": "clause",
+     "cons": "anak kalimat relatif non-defining",
+     "kids": [
+      {
+       "fn": "subject",
+       "text": "who",
+       "cls": "pron"
+      },
+      {
+       "fn": "verb",
+       "text": "leads",
+       "cls": "verb"
+      },
+      {
+       "fn": "object",
+       "text": "the HR team",
+       "cls": "noun"
+      }
+     ]
+    },
+    {
+     "fn": "verb",
+     "text": "will retire",
+     "cls": "verb",
+     "cons": "future simple"
+    },
+    {
+     "fn": "adverbial",
+     "text": "next year"
+    }
+   ]
+  },
+  {
+   "ref": "contoh:relclauses:3",
+   "sentence": "The company whose products are sold worldwide is expanding.",
+   "nodes": [
+    {
+     "fn": "subject",
+     "text": "The company",
+     "cls": "noun"
+    },
+    {
+     "fn": "clause",
+     "cons": "anak kalimat relatif whose",
+     "kids": [
+      {
+       "fn": "subject",
+       "text": "whose products",
+       "cls": "noun"
+      },
+      {
+       "fn": "verb",
+       "text": "are sold",
+       "cls": "verb",
+       "cons": "kalimat pasif"
+      },
+      {
+       "fn": "adverbial",
+       "text": "worldwide",
+       "cls": "adv"
+      }
+     ]
+    },
+    {
+     "fn": "verb",
+     "text": "is expanding",
+     "cls": "verb",
+     "cons": "present continuous"
+    }
+   ]
+  },
+  {
+   "ref": "contoh:agreement:0",
+   "sentence": "The manager of the two branches reviews the budget.",
+   "nodes": [
+    {
+     "fn": "subject",
+     "text": "The manager of the two branches",
+     "cls": "noun"
+    },
+    {
+     "fn": "verb",
+     "text": "reviews",
+     "cls": "verb"
+    },
+    {
+     "fn": "object",
+     "text": "the budget",
+     "cls": "noun"
+    }
+   ]
+  },
+  {
+   "ref": "contoh:agreement:1",
+   "sentence": "Each of the invoices has a number.",
+   "nodes": [
+    {
+     "fn": "subject",
+     "text": "Each of the invoices"
+    },
+    {
+     "fn": "verb",
+     "text": "has",
+     "cls": "verb"
+    },
+    {
+     "fn": "object",
+     "text": "a number",
+     "cls": "noun"
+    }
+   ]
+  },
+  {
+   "ref": "contoh:agreement:2",
+   "sentence": "A number of guests have arrived.",
+   "nodes": [
+    {
+     "fn": "subject",
+     "text": "A number of guests",
+     "cls": "noun"
+    },
+    {
+     "fn": "verb",
+     "text": "have arrived",
+     "cls": "verb",
+     "cons": "present perfect"
+    }
+   ]
+  },
+  {
+   "ref": "contoh:agreement:3",
+   "sentence": "The number of guests has grown.",
+   "nodes": [
+    {
+     "fn": "subject",
+     "text": "The number of guests",
+     "cls": "noun"
+    },
+    {
+     "fn": "verb",
+     "text": "has grown",
+     "cls": "verb",
+     "cons": "present perfect"
+    }
+   ]
+  },
+  {
+   "ref": "contoh:paraphrase:0",
+   "sentence": "The strike will affect delivery times.",
+   "nodes": [
+    {
+     "fn": "subject",
+     "text": "The strike",
+     "cls": "noun"
+    },
+    {
+     "fn": "verb",
+     "text": "will affect",
+     "cls": "verb"
+    },
+    {
+     "fn": "object",
+     "text": "delivery times",
+     "cls": "noun"
+    }
+   ]
+  },
+  {
+   "ref": "contoh:paraphrase:1",
+   "sentence": "The policy had a positive effect on morale.",
+   "nodes": [
+    {
+     "fn": "subject",
+     "text": "The policy",
+     "cls": "noun"
+    },
+    {
+     "fn": "verb",
+     "text": "had",
+     "cls": "verb"
+    },
+    {
+     "fn": "object",
+     "text": "a positive effect on morale",
+     "cls": "noun"
+    }
+   ]
+  },
+  {
+   "ref": "contoh:paraphrase:2",
+   "sentence": "The board will raise salaries.",
+   "nodes": [
+    {
+     "fn": "subject",
+     "text": "The board",
+     "cls": "noun"
+    },
+    {
+     "fn": "verb",
+     "text": "will raise",
+     "cls": "verb"
+    },
+    {
+     "fn": "object",
+     "text": "salaries",
+     "cls": "noun"
+    }
+   ]
+  },
+  {
+   "ref": "contoh:paraphrase:3",
+   "sentence": "Prices continue to rise.",
+   "nodes": [
+    {
+     "fn": "subject",
+     "text": "Prices",
+     "cls": "noun"
+    },
+    {
+     "fn": "verb",
+     "text": "continue",
+     "cls": "verb"
+    },
+    {
+     "fn": "clause",
+     "cons": "to-infinitive",
+     "kids": [
+      {
+       "fn": "verb",
+       "text": "to rise",
+       "cls": "verb",
+       "cons": "to-infinitive"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ref": "contoh:perfecttense:0",
+   "sentence": "The manager has signed the contract.",
+   "nodes": [
+    {
+     "fn": "subject",
+     "text": "The manager",
+     "cls": "noun"
+    },
+    {
+     "fn": "verb",
+     "text": "has signed",
+     "cls": "verb",
+     "cons": "present perfect"
+    },
+    {
+     "fn": "object",
+     "text": "the contract",
+     "cls": "noun"
+    }
+   ]
+  },
+  {
+   "ref": "contoh:perfecttense:1",
+   "sentence": "She has worked here since 2018.",
+   "nodes": [
+    {
+     "fn": "subject",
+     "text": "She",
+     "cls": "pron"
+    },
+    {
+     "fn": "verb",
+     "text": "has worked",
+     "cls": "verb",
+     "cons": "present perfect"
+    },
+    {
+     "fn": "adverbial",
+     "text": "here",
+     "cls": "adv"
+    },
+    {
+     "fn": "adverbial",
+     "text": "since 2018"
+    }
+   ]
+  },
+  {
+   "ref": "contoh:perfecttense:2",
+   "sentence": "We signed the contract last week.",
+   "nodes": [
+    {
+     "fn": "subject",
+     "text": "We",
+     "cls": "pron"
+    },
+    {
+     "fn": "verb",
+     "text": "signed",
+     "cls": "verb",
+     "cons": "simple past"
+    },
+    {
+     "fn": "object",
+     "text": "the contract",
+     "cls": "noun"
+    },
+    {
+     "fn": "adverbial",
+     "text": "last week"
+    }
+   ]
+  },
+  {
+   "ref": "contoh:perfecttense:3",
+   "sentence": "The team is meeting the client now.",
+   "nodes": [
+    {
+     "fn": "subject",
+     "text": "The team",
+     "cls": "noun"
+    },
+    {
+     "fn": "verb",
+     "text": "is meeting",
+     "cls": "verb",
+     "cons": "present continuous"
+    },
+    {
+     "fn": "object",
+     "text": "the client",
+     "cls": "noun"
+    },
+    {
+     "fn": "adverbial",
+     "text": "now",
+     "cls": "adv"
+    }
+   ]
+  },
+  {
+   "ref": "contoh:phrasalverbs:0",
+   "sentence": "We had to put off the meeting until Monday.",
+   "nodes": [
+    {
+     "fn": "subject",
+     "text": "We",
+     "cls": "pron"
+    },
+    {
+     "fn": "verb",
+     "text": "had to",
+     "cls": "verb",
+     "cons": "kewajiban (had to)"
+    },
+    {
+     "fn": "verb",
+     "text": "put off",
+     "cls": "verb",
+     "cons": "phrasal verb"
+    },
+    {
+     "fn": "object",
+     "text": "the meeting",
+     "cls": "noun"
+    },
+    {
+     "fn": "adverbial",
+     "text": "until Monday"
+    }
+   ]
+  },
+  {
+   "ref": "contoh:phrasalverbs:1",
+   "sentence": "She turned it down.",
+   "nodes": [
+    {
+     "fn": "subject",
+     "text": "She",
+     "cls": "pron"
+    },
+    {
+     "fn": "verb",
+     "text": "turned",
+     "cls": "verb",
+     "cons": "phrasal verb turn down, dipisah"
+    },
+    {
+     "fn": "object",
+     "text": "it",
+     "cls": "pron"
+    },
+    {
+     "fn": "verb",
+     "text": "down",
+     "cls": "adv"
+    }
+   ]
+  },
+  {
+   "ref": "contoh:phrasalverbs:2",
+   "sentence": "The auditors looked into the matter.",
+   "nodes": [
+    {
+     "fn": "subject",
+     "text": "The auditors",
+     "cls": "noun"
+    },
+    {
+     "fn": "verb",
+     "text": "looked into",
+     "cls": "verb",
+     "cons": "phrasal verb tak terpisahkan"
+    },
+    {
+     "fn": "object",
+     "text": "the matter",
+     "cls": "noun"
+    }
+   ]
+  },
+  {
+   "ref": "contoh:phrasalverbs:3",
+   "sentence": "We are running out of paper.",
+   "nodes": [
+    {
+     "fn": "subject",
+     "text": "We",
+     "cls": "pron"
+    },
+    {
+     "fn": "verb",
+     "text": "are running out of",
+     "cls": "verb",
+     "cons": "present continuous, phrasal verb"
+    },
+    {
+     "fn": "object",
+     "text": "paper",
+     "cls": "noun"
+    }
+   ]
+  },
+  {
+   "ref": "contoh:vocab_travel:0",
+   "sentence": "Our itinerary includes a two-hour layover in Dubai.",
+   "nodes": [
+    {
+     "fn": "subject",
+     "text": "Our itinerary",
+     "cls": "noun"
+    },
+    {
+     "fn": "verb",
+     "text": "includes",
+     "cls": "verb"
+    },
+    {
+     "fn": "object",
+     "text": "a two-hour layover",
+     "cls": "noun"
+    },
+    {
+     "fn": "adverbial",
+     "text": "in Dubai"
+    }
+   ]
+  },
+  {
+   "ref": "contoh:vocab_travel:1",
+   "sentence": "Show your boarding pass at the gate before boarding.",
+   "nodes": [
+    {
+     "fn": "verb",
+     "text": "Show",
+     "cls": "verb",
+     "cons": "kalimat perintah"
+    },
+    {
+     "fn": "object",
+     "text": "your boarding pass",
+     "cls": "noun"
+    },
+    {
+     "fn": "adverbial",
+     "text": "at the gate"
+    },
+    {
+     "fn": "clause",
+     "cons": "preposisi + gerund",
+     "kids": [
+      {
+       "fn": "connector",
+       "text": "before",
+       "cls": "prep"
+      },
+      {
+       "fn": "verb",
+       "text": "boarding",
+       "cls": "verb",
+       "cons": "gerund"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ref": "contoh:vocab_travel:2",
+   "sentence": "The hotel offers complimentary breakfast to all guests.",
+   "nodes": [
+    {
+     "fn": "subject",
+     "text": "The hotel",
+     "cls": "noun"
+    },
+    {
+     "fn": "verb",
+     "text": "offers",
+     "cls": "verb"
+    },
+    {
+     "fn": "object",
+     "text": "complimentary breakfast",
+     "cls": "noun"
+    },
+    {
+     "fn": "adverbial",
+     "text": "to all guests"
+    }
+   ]
+  },
+  {
+   "ref": "contoh:vocab_travel:3",
+   "sentence": "The delegation will arrive in Seoul on Thursday.",
+   "nodes": [
+    {
+     "fn": "subject",
+     "text": "The delegation",
+     "cls": "noun"
+    },
+    {
+     "fn": "verb",
+     "text": "will arrive",
+     "cls": "verb",
+     "cons": "future simple"
+    },
+    {
+     "fn": "adverbial",
+     "text": "in Seoul"
+    },
+    {
+     "fn": "adverbial",
+     "text": "on Thursday"
+    }
+   ]
+  },
+  {
+   "ref": "contoh:participles:0",
+   "sentence": "The interesting report surprised the board.",
+   "nodes": [
+    {
+     "fn": "subject",
+     "text": "The interesting report",
+     "cls": "noun"
+    },
+    {
+     "fn": "verb",
+     "text": "surprised",
+     "cls": "verb"
+    },
+    {
+     "fn": "object",
+     "text": "the board",
+     "cls": "noun"
+    }
+   ]
+  },
+  {
+   "ref": "contoh:participles:1",
+   "sentence": "The interested client asked for details.",
+   "nodes": [
+    {
+     "fn": "subject",
+     "text": "The interested client",
+     "cls": "noun"
+    },
+    {
+     "fn": "verb",
+     "text": "asked for",
+     "cls": "verb"
+    },
+    {
+     "fn": "object",
+     "text": "details",
+     "cls": "noun"
+    }
+   ]
+  },
+  {
+   "ref": "contoh:participles:2",
+   "sentence": "Please open the attached file.",
+   "nodes": [
+    {
+     "fn": "adverbial",
+     "text": "Please",
+     "cls": "adv"
+    },
+    {
+     "fn": "verb",
+     "text": "open",
+     "cls": "verb",
+     "cons": "kalimat perintah"
+    },
+    {
+     "fn": "object",
+     "text": "the attached file",
+     "cls": "noun"
+    }
+   ]
+  },
+  {
+   "ref": "contoh:participles:3",
+   "sentence": "The employees working overtime will receive a bonus.",
+   "nodes": [
+    {
+     "fn": "subject",
+     "text": "The employees",
+     "cls": "noun"
+    },
+    {
+     "fn": "clause",
+     "cons": "frasa partisipel",
+     "kids": [
+      {
+       "fn": "verb",
+       "text": "working",
+       "cls": "verb",
+       "cons": "partisip -ing"
+      },
+      {
+       "fn": "adverbial",
+       "text": "overtime",
+       "cls": "adv"
+      }
+     ]
+    },
+    {
+     "fn": "verb",
+     "text": "will receive",
+     "cls": "verb",
+     "cons": "future simple"
+    },
+    {
+     "fn": "object",
+     "text": "a bonus",
+     "cls": "noun"
+    }
+   ]
+  },
+  {
+   "ref": "contoh:reported:0",
+   "sentence": "Mr. Lee said that the shipment was delayed.",
+   "nodes": [
+    {
+     "fn": "subject",
+     "text": "Mr. Lee",
+     "cls": "noun"
+    },
+    {
+     "fn": "verb",
+     "text": "said",
+     "cls": "verb"
+    },
+    {
+     "fn": "clause",
+     "cons": "anak kalimat that",
+     "kids": [
+      {
+       "fn": "connector",
+       "text": "that",
+       "cls": "conj"
+      },
+      {
+       "fn": "subject",
+       "text": "the shipment",
+       "cls": "noun"
+      },
+      {
+       "fn": "verb",
+       "text": "was delayed",
+       "cls": "verb",
+       "cons": "kalimat pasif"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ref": "contoh:reported:1",
+   "sentence": "She told me that she would send the contract the next day.",
+   "nodes": [
+    {
+     "fn": "subject",
+     "text": "She",
+     "cls": "pron"
+    },
+    {
+     "fn": "verb",
+     "text": "told",
+     "cls": "verb"
+    },
+    {
+     "fn": "object",
+     "text": "me",
+     "cls": "pron"
+    },
+    {
+     "fn": "clause",
+     "cons": "anak kalimat that",
+     "kids": [
+      {
+       "fn": "connector",
+       "text": "that",
+       "cls": "conj"
+      },
+      {
+       "fn": "subject",
+       "text": "she",
+       "cls": "pron"
+      },
+      {
+       "fn": "verb",
+       "text": "would send",
+       "cls": "verb"
+      },
+      {
+       "fn": "object",
+       "text": "the contract",
+       "cls": "noun"
+      },
+      {
+       "fn": "adverbial",
+       "text": "the next day"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ref": "contoh:reported:2",
+   "sentence": "The secretary asked where the meeting was.",
+   "nodes": [
+    {
+     "fn": "subject",
+     "text": "The secretary",
+     "cls": "noun"
+    },
+    {
+     "fn": "verb",
+     "text": "asked",
+     "cls": "verb"
+    },
+    {
+     "fn": "clause",
+     "cons": "pertanyaan tidak langsung",
+     "kids": [
+      {
+       "fn": "connector",
+       "text": "where",
+       "cls": "adv"
+      },
+      {
+       "fn": "subject",
+       "text": "the meeting",
+       "cls": "noun"
+      },
+      {
+       "fn": "verb",
+       "text": "was",
+       "cls": "verb"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ref": "contoh:reported:3",
+   "sentence": "Ms. Ray asked us to call the vendor.",
+   "nodes": [
+    {
+     "fn": "subject",
+     "text": "Ms. Ray",
+     "cls": "noun"
+    },
+    {
+     "fn": "verb",
+     "text": "asked",
+     "cls": "verb"
+    },
+    {
+     "fn": "object",
+     "text": "us",
+     "cls": "pron"
+    },
+    {
+     "fn": "clause",
+     "cons": "to-infinitive",
+     "kids": [
+      {
+       "fn": "verb",
+       "text": "to call",
+       "cls": "verb",
+       "cons": "to-infinitive"
+      },
+      {
+       "fn": "object",
+       "text": "the vendor",
+       "cls": "noun"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ref": "contoh:vocab_workplace:0",
+   "sentence": "The company has a vacancy for a senior accountant.",
+   "nodes": [
+    {
+     "fn": "subject",
+     "text": "The company",
+     "cls": "noun"
+    },
+    {
+     "fn": "verb",
+     "text": "has",
+     "cls": "verb"
+    },
+    {
+     "fn": "object",
+     "text": "a vacancy for a senior accountant",
+     "cls": "noun"
+    }
+   ]
+  },
+  {
+   "ref": "contoh:vocab_workplace:1",
+   "sentence": "Mr. Dalton will retire at the end of June.",
+   "nodes": [
+    {
+     "fn": "subject",
+     "text": "Mr. Dalton",
+     "cls": "noun"
+    },
+    {
+     "fn": "verb",
+     "text": "will retire",
+     "cls": "verb",
+     "cons": "future simple"
+    },
+    {
+     "fn": "adverbial",
+     "text": "at the end of June"
+    }
+   ]
+  },
+  {
+   "ref": "contoh:vocab_workplace:2",
+   "sentence": "The firm will reimburse your travel costs.",
+   "nodes": [
+    {
+     "fn": "subject",
+     "text": "The firm",
+     "cls": "noun"
+    },
+    {
+     "fn": "verb",
+     "text": "will reimburse",
+     "cls": "verb",
+     "cons": "future simple"
+    },
+    {
+     "fn": "object",
+     "text": "your travel costs",
+     "cls": "noun"
+    }
+   ]
+  },
+  {
+   "ref": "contoh:vocab_workplace:3",
+   "sentence": "Staff who work overtime are paid extra.",
+   "nodes": [
+    {
+     "fn": "subject",
+     "text": "Staff",
+     "cls": "noun"
+    },
+    {
+     "fn": "clause",
+     "cons": "anak kalimat relatif",
+     "kids": [
+      {
+       "fn": "subject",
+       "text": "who",
+       "cls": "pron"
+      },
+      {
+       "fn": "verb",
+       "text": "work",
+       "cls": "verb"
+      },
+      {
+       "fn": "adverbial",
+       "text": "overtime",
+       "cls": "adv"
+      }
+     ]
+    },
+    {
+     "fn": "verb",
+     "text": "are paid",
+     "cls": "verb",
+     "cons": "kalimat pasif"
+    },
+    {
+     "fn": "adverbial",
+     "text": "extra",
+     "cls": "adv"
+    }
+   ]
+  },
+  {
+   "ref": "contoh:vocab_business:0",
+   "sentence": "The invoice is due on May 1.",
+   "nodes": [
+    {
+     "fn": "subject",
+     "text": "The invoice",
+     "cls": "noun"
+    },
+    {
+     "fn": "verb",
+     "text": "is",
+     "cls": "verb"
+    },
+    {
+     "fn": "complement",
+     "text": "due",
+     "cls": "adj"
+    },
+    {
+     "fn": "adverbial",
+     "text": "on May 1"
+    }
+   ]
+  },
+  {
+   "ref": "contoh:vocab_business:1",
+   "sentence": "Please keep the receipt.",
+   "nodes": [
+    {
+     "fn": "adverbial",
+     "text": "Please",
+     "cls": "adv"
+    },
+    {
+     "fn": "verb",
+     "text": "keep",
+     "cls": "verb",
+     "cons": "kalimat perintah"
+    },
+    {
+     "fn": "object",
+     "text": "the receipt",
+     "cls": "noun"
+    }
+   ]
+  },
+  {
+   "ref": "contoh:vocab_business:2",
+   "sentence": "The company will reimburse you for the taxi fare.",
+   "nodes": [
+    {
+     "fn": "subject",
+     "text": "The company",
+     "cls": "noun"
+    },
+    {
+     "fn": "verb",
+     "text": "will reimburse",
+     "cls": "verb",
+     "cons": "future simple"
+    },
+    {
+     "fn": "object",
+     "text": "you",
+     "cls": "pron"
+    },
+    {
+     "fn": "adverbial",
+     "text": "for the taxi fare"
+    }
+   ]
+  },
+  {
+   "ref": "contoh:vocab_business:3",
+   "sentence": "Revenue rose, but profit fell.",
+   "nodes": [
+    {
+     "fn": "clause",
+     "cons": "klausa utama",
+     "kids": [
+      {
+       "fn": "subject",
+       "text": "Revenue",
+       "cls": "noun"
+      },
+      {
+       "fn": "verb",
+       "text": "rose",
+       "cls": "verb"
+      }
+     ]
+    },
+    {
+     "fn": "connector",
+     "text": "but",
+     "cls": "conj"
+    },
+    {
+     "fn": "clause",
+     "cons": "klausa utama",
+     "kids": [
+      {
+       "fn": "subject",
+       "text": "profit",
+       "cls": "noun"
+      },
+      {
+       "fn": "verb",
+       "text": "fell",
+       "cls": "verb"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ref": "plural:listen1",
+   "sentence": "The boxes are on the table.",
+   "nodes": [
+    {
+     "fn": "subject",
+     "text": "The boxes",
+     "cls": "noun"
+    },
+    {
+     "fn": "verb",
+     "text": "are",
+     "cls": "verb",
+     "cons": "present simple, to be"
+    },
+    {
+     "fn": "adverbial",
+     "text": "on the table"
+    }
+   ]
+  },
+  {
+   "ref": "plural:rewrite1",
+   "sentence": "The invoices are ready.",
+   "nodes": [
+    {
+     "fn": "subject",
+     "text": "The invoices",
+     "cls": "noun"
+    },
+    {
+     "fn": "verb",
+     "text": "are",
+     "cls": "verb",
+     "cons": "present simple, to be"
+    },
+    {
+     "fn": "complement",
+     "text": "ready",
+     "cls": "adj"
+    }
+   ]
+  },
+  {
+   "ref": "articles:m1",
+   "sentence": "She is an engineer.",
+   "nodes": [
+    {
+     "fn": "subject",
+     "text": "She",
+     "cls": "pron"
+    },
+    {
+     "fn": "verb",
+     "text": "is",
+     "cls": "verb",
+     "cons": "present simple, to be"
+    },
+    {
+     "fn": "complement",
+     "text": "an engineer",
+     "cls": "noun"
+    }
+   ]
+  },
+  {
+   "ref": "articles:m2",
+   "sentence": "Please close the door behind you.",
+   "nodes": [
+    {
+     "fn": "adverbial",
+     "text": "Please",
+     "cls": "adv"
+    },
+    {
+     "fn": "verb",
+     "text": "close",
+     "cls": "verb",
+     "cons": "kalimat perintah"
+    },
+    {
+     "fn": "object",
+     "text": "the door",
+     "cls": "noun"
+    },
+    {
+     "fn": "adverbial",
+     "text": "behind you"
+    }
+   ]
+  },
+  {
+   "ref": "tobe:why1",
+   "sentence": "The boxes are ready.",
+   "nodes": [
+    {
+     "fn": "subject",
+     "text": "The boxes",
+     "cls": "noun"
+    },
+    {
+     "fn": "verb",
+     "text": "are",
+     "cls": "verb",
+     "cons": "present simple, to be"
+    },
+    {
+     "fn": "complement",
+     "text": "ready",
+     "cls": "adj"
+    }
+   ]
+  },
+  {
+   "ref": "past:listen1",
+   "sentence": "She bought the tickets yesterday.",
+   "nodes": [
+    {
+     "fn": "subject",
+     "text": "She",
+     "cls": "pron"
+    },
+    {
+     "fn": "verb",
+     "text": "bought",
+     "cls": "verb",
+     "cons": "past simple"
+    },
+    {
+     "fn": "object",
+     "text": "the tickets",
+     "cls": "noun"
+    },
+    {
+     "fn": "adverbial",
+     "text": "yesterday",
+     "cls": "adv"
+    }
+   ]
+  },
+  {
+   "ref": "wordforms:1",
+   "sentence": "The construction of the new road took six months.",
+   "nodes": [
+    {
+     "fn": "subject",
+     "text": "The construction of the new road",
+     "cls": "noun"
+    },
+    {
+     "fn": "verb",
+     "text": "took",
+     "cls": "verb",
+     "cons": "past simple"
+    },
+    {
+     "fn": "object",
+     "text": "six months",
+     "cls": "noun"
+    }
+   ]
+  },
+  {
+   "ref": "wordforms:2",
+   "sentence": "Our manager is very optimistic about the new plan.",
+   "nodes": [
+    {
+     "fn": "subject",
+     "text": "Our manager",
+     "cls": "noun"
+    },
+    {
+     "fn": "verb",
+     "text": "is",
+     "cls": "verb",
+     "cons": "present simple, to be"
+    },
+    {
+     "fn": "complement",
+     "text": "very optimistic about the new plan"
+    }
+   ]
+  },
+  {
+   "ref": "wordforms:3",
+   "sentence": "The drivers worked efficiently to finish the project.",
+   "nodes": [
+    {
+     "fn": "subject",
+     "text": "The drivers",
+     "cls": "noun"
+    },
+    {
+     "fn": "verb",
+     "text": "worked",
+     "cls": "verb",
+     "cons": "past simple"
+    },
+    {
+     "fn": "adverbial",
+     "text": "efficiently",
+     "cls": "adv"
+    },
+    {
+     "fn": "adverbial",
+     "text": "to finish the project",
+     "cons": "to-infinitive (tujuan)"
+    }
+   ]
+  },
+  {
+   "ref": "wordforms:4",
+   "sentence": "Please complete the form before Friday.",
+   "nodes": [
+    {
+     "fn": "adverbial",
+     "text": "Please",
+     "cls": "adv"
+    },
+    {
+     "fn": "verb",
+     "text": "complete",
+     "cls": "verb",
+     "cons": "kalimat perintah"
+    },
+    {
+     "fn": "object",
+     "text": "the form",
+     "cls": "noun"
+    },
+    {
+     "fn": "adverbial",
+     "text": "before Friday"
+    }
+   ]
+  },
+  {
+   "ref": "wordforms:5",
+   "sentence": "She gave a clear presentation to the new staff.",
+   "nodes": [
+    {
+     "fn": "subject",
+     "text": "She",
+     "cls": "pron"
+    },
+    {
+     "fn": "verb",
+     "text": "gave",
+     "cls": "verb",
+     "cons": "past simple"
+    },
+    {
+     "fn": "object",
+     "text": "a clear presentation",
+     "cls": "noun"
+    },
+    {
+     "fn": "adverbial",
+     "text": "to the new staff"
+    }
+   ]
+  },
+  {
+   "ref": "wordforms:6",
+   "sentence": "We received many suggestions from customers.",
+   "nodes": [
+    {
+     "fn": "subject",
+     "text": "We",
+     "cls": "pron"
+    },
+    {
+     "fn": "verb",
+     "text": "received",
+     "cls": "verb",
+     "cons": "past simple"
+    },
+    {
+     "fn": "object",
+     "text": "many suggestions from customers",
+     "cls": "noun"
+    }
+   ]
+  },
+  {
+   "ref": "prepositions:1",
+   "sentence": "The cat is sleeping under the table.",
+   "nodes": [
+    {
+     "fn": "subject",
+     "text": "The cat",
+     "cls": "noun"
+    },
+    {
+     "fn": "verb",
+     "text": "is sleeping",
+     "cls": "verb",
+     "cons": "present continuous"
+    },
+    {
+     "fn": "adverbial",
+     "text": "under the table"
+    }
+   ]
+  },
+  {
+   "ref": "prepositions:2",
+   "sentence": "The temperature fell below zero last night.",
+   "nodes": [
+    {
+     "fn": "subject",
+     "text": "The temperature",
+     "cls": "noun"
+    },
+    {
+     "fn": "verb",
+     "text": "fell",
+     "cls": "verb",
+     "cons": "past simple"
+    },
+    {
+     "fn": "adverbial",
+     "text": "below zero"
+    },
+    {
+     "fn": "adverbial",
+     "text": "last night"
+    }
+   ]
+  },
+  {
+   "ref": "prepositions:3",
+   "sentence": "The keys are beneath the papers.",
+   "nodes": [
+    {
+     "fn": "subject",
+     "text": "The keys",
+     "cls": "noun"
+    },
+    {
+     "fn": "verb",
+     "text": "are",
+     "cls": "verb",
+     "cons": "present simple, to be"
+    },
+    {
+     "fn": "adverbial",
+     "text": "beneath the papers"
+    }
+   ]
+  },
+  {
+   "ref": "prepositions:5",
+   "sentence": "She hid the letter beneath her pillow.",
+   "nodes": [
+    {
+     "fn": "subject",
+     "text": "She",
+     "cls": "pron"
+    },
+    {
+     "fn": "verb",
+     "text": "hid",
+     "cls": "verb",
+     "cons": "past simple"
+    },
+    {
+     "fn": "object",
+     "text": "the letter",
+     "cls": "noun"
+    },
+    {
+     "fn": "adverbial",
+     "text": "beneath her pillow"
+    }
+   ]
+  },
+  {
+   "ref": "passive:1",
+   "sentence": "The report was written by the manager yesterday.",
+   "nodes": [
+    {
+     "fn": "subject",
+     "text": "The report",
+     "cls": "noun"
+    },
+    {
+     "fn": "verb",
+     "text": "was written",
+     "cls": "verb",
+     "cons": "kalimat pasif, past simple"
+    },
+    {
+     "fn": "adverbial",
+     "text": "by the manager"
+    },
+    {
+     "fn": "adverbial",
+     "text": "yesterday",
+     "cls": "adv"
+    }
+   ]
+  },
+  {
+   "ref": "passive:2",
+   "sentence": "Invoices are sent to customers every month.",
+   "nodes": [
+    {
+     "fn": "subject",
+     "text": "Invoices",
+     "cls": "noun"
+    },
+    {
+     "fn": "verb",
+     "text": "are sent",
+     "cls": "verb",
+     "cons": "kalimat pasif, present simple"
+    },
+    {
+     "fn": "adverbial",
+     "text": "to customers"
+    },
+    {
+     "fn": "adverbial",
+     "text": "every month"
+    }
+   ]
+  },
+  {
+   "ref": "passive:5",
+   "sentence": "The machines were checked by the staff.",
+   "nodes": [
+    {
+     "fn": "subject",
+     "text": "The machines",
+     "cls": "noun"
+    },
+    {
+     "fn": "verb",
+     "text": "were checked",
+     "cls": "verb",
+     "cons": "kalimat pasif, past simple"
+    },
+    {
+     "fn": "adverbial",
+     "text": "by the staff"
+    }
+   ]
+  },
+  {
+   "ref": "comparison:rw1",
+   "sentence": "Laptop A is cheaper than Laptop B.",
+   "nodes": [
+    {
+     "fn": "subject",
+     "text": "Laptop A",
+     "cls": "noun"
+    },
+    {
+     "fn": "verb",
+     "text": "is",
+     "cls": "verb",
+     "cons": "present simple, to be"
+    },
+    {
+     "fn": "complement",
+     "text": "cheaper than Laptop B",
+     "cls": "adj",
+     "cons": "perbandingan (comparative)"
+    }
+   ]
+  },
+  {
+   "ref": "comparison:rw2",
+   "sentence": "Ms. Hall is the most productive employee in the division.",
+   "nodes": [
+    {
+     "fn": "subject",
+     "text": "Ms. Hall",
+     "cls": "noun"
+    },
+    {
+     "fn": "verb",
+     "text": "is",
+     "cls": "verb",
+     "cons": "present simple, to be"
+    },
+    {
+     "fn": "complement",
+     "text": "the most productive employee in the division",
+     "cls": "noun",
+     "cons": "superlative"
+    }
+   ]
+  },
+  {
+   "ref": "comparison:rw3",
+   "sentence": "The new van is as fast as the old one.",
+   "nodes": [
+    {
+     "fn": "subject",
+     "text": "The new van",
+     "cls": "noun"
+    },
+    {
+     "fn": "verb",
+     "text": "is",
+     "cls": "verb",
+     "cons": "present simple, to be"
+    },
+    {
+     "fn": "complement",
+     "text": "as fast as the old one",
+     "cls": "adj",
+     "cons": "perbandingan setara (as ... as)"
+    }
+   ]
+  },
+  {
+   "ref": "comparison:rw4",
+   "sentence": "The trainer explained the steps well.",
+   "nodes": [
+    {
+     "fn": "subject",
+     "text": "The trainer",
+     "cls": "noun"
+    },
+    {
+     "fn": "verb",
+     "text": "explained",
+     "cls": "verb",
+     "cons": "past simple"
+    },
+    {
+     "fn": "object",
+     "text": "the steps",
+     "cls": "noun"
+    },
+    {
+     "fn": "adverbial",
+     "text": "well",
+     "cls": "adv"
+    }
+   ]
+  },
+  {
+   "ref": "gerundinf:why1",
+   "sentence": "We look forward to meeting you.",
+   "nodes": [
+    {
+     "fn": "subject",
+     "text": "We",
+     "cls": "pron"
+    },
+    {
+     "fn": "verb",
+     "text": "look forward to",
+     "cls": "verb",
+     "cons": "kata kerja + preposisi to"
+    },
+    {
+     "fn": "object",
+     "text": "meeting you",
+     "cons": "gerund"
+    }
+   ]
+  },
+  {
+   "ref": "gerundinf:why2",
+   "sentence": "He went to Paris to meet a client.",
+   "nodes": [
+    {
+     "fn": "subject",
+     "text": "He",
+     "cls": "pron"
+    },
+    {
+     "fn": "verb",
+     "text": "went",
+     "cls": "verb",
+     "cons": "past simple"
+    },
+    {
+     "fn": "adverbial",
+     "text": "to Paris"
+    },
+    {
+     "fn": "adverbial",
+     "text": "to meet a client",
+     "cons": "to-infinitive (tujuan)"
+    }
+   ]
+  },
+  {
+   "ref": "gerundinf:why7",
+   "sentence": "He is used to working at night.",
+   "nodes": [
+    {
+     "fn": "subject",
+     "text": "He",
+     "cls": "pron"
+    },
+    {
+     "fn": "verb",
+     "text": "is",
+     "cls": "verb",
+     "cons": "present simple, to be"
+    },
+    {
+     "fn": "complement",
+     "text": "used to working at night",
+     "cons": "be used to + gerund"
+    }
+   ]
+  },
+  {
+   "ref": "gerundinf:subj1",
+   "sentence": "Evaluating new vendors takes time, so start early.",
+   "nodes": [
+    {
+     "fn": "clause",
+     "cons": "klausa utama",
+     "kids": [
+      {
+       "fn": "subject",
+       "text": "Evaluating new vendors",
+       "cons": "gerund"
+      },
+      {
+       "fn": "verb",
+       "text": "takes",
+       "cls": "verb",
+       "cons": "present simple, orang ketiga"
+      },
+      {
+       "fn": "object",
+       "text": "time",
+       "cls": "noun"
+      }
+     ]
+    },
+    {
+     "fn": "connector",
+     "text": "so",
+     "cls": "conj"
+    },
+    {
+     "fn": "clause",
+     "cons": "klausa utama",
+     "kids": [
+      {
+       "fn": "verb",
+       "text": "start",
+       "cls": "verb",
+       "cons": "kalimat perintah"
+      },
+      {
+       "fn": "adverbial",
+       "text": "early",
+       "cls": "adv"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ref": "gerundinf:subj2",
+   "sentence": "Checking every invoice by hand is no longer necessary.",
+   "nodes": [
+    {
+     "fn": "subject",
+     "text": "Checking every invoice by hand",
+     "cons": "gerund"
+    },
+    {
+     "fn": "verb",
+     "text": "is",
+     "cls": "verb",
+     "cons": "present simple, to be"
+    },
+    {
+     "fn": "complement",
+     "text": "no longer necessary"
+    }
+   ]
+  },
+  {
+   "ref": "verbpatterns:why6",
+   "sentence": "The firm's growth depends on innovation.",
+   "nodes": [
+    {
+     "fn": "subject",
+     "text": "The firm's growth",
+     "cls": "noun"
+    },
+    {
+     "fn": "verb",
+     "text": "depends on",
+     "cls": "verb",
+     "cons": "kata kerja + preposisi tetap"
+    },
+    {
+     "fn": "object",
+     "text": "innovation",
+     "cls": "noun"
+    }
+   ]
+  },
+  {
+   "ref": "conditionals:why5",
+   "sentence": "If we had signed the contract last month, we would be using the new system now.",
+   "nodes": [
+    {
+     "fn": "clause",
+     "cons": "anak kalimat if (conditional tipe 3)",
+     "kids": [
+      {
+       "fn": "connector",
+       "text": "If",
+       "cls": "conj"
+      },
+      {
+       "fn": "subject",
+       "text": "we",
+       "cls": "pron"
+      },
+      {
+       "fn": "verb",
+       "text": "had signed",
+       "cls": "verb",
+       "cons": "past perfect"
+      },
+      {
+       "fn": "object",
+       "text": "the contract",
+       "cls": "noun"
+      },
+      {
+       "fn": "adverbial",
+       "text": "last month"
+      }
+     ]
+    },
+    {
+     "fn": "clause",
+     "cons": "klausa utama (conditional campuran)",
+     "kids": [
+      {
+       "fn": "subject",
+       "text": "we",
+       "cls": "pron"
+      },
+      {
+       "fn": "verb",
+       "text": "would be using",
+       "cls": "verb",
+       "cons": "would + continuous"
+      },
+      {
+       "fn": "object",
+       "text": "the new system",
+       "cls": "noun"
+      },
+      {
+       "fn": "adverbial",
+       "text": "now",
+       "cls": "adv"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ref": "conditionals:rw1",
+   "sentence": "If you do not reply by Friday, the offer expires.",
+   "nodes": [
+    {
+     "fn": "clause",
+     "cons": "anak kalimat if (kondisional tipe 1)",
+     "kids": [
+      {
+       "fn": "connector",
+       "text": "If",
+       "cls": "conj"
+      },
+      {
+       "fn": "subject",
+       "text": "you",
+       "cls": "pron"
+      },
+      {
+       "fn": "verb",
+       "text": "do not reply",
+       "cls": "verb",
+       "cons": "present simple negatif"
+      },
+      {
+       "fn": "adverbial",
+       "text": "by Friday"
+      }
+     ]
+    },
+    {
+     "fn": "subject",
+     "text": "the offer",
+     "cls": "noun"
+    },
+    {
+     "fn": "verb",
+     "text": "expires",
+     "cls": "verb",
+     "cons": "present simple"
+    }
+   ]
+  },
+  {
+   "ref": "conditionals:rw2",
+   "sentence": "Should you require a refund, contact the store manager.",
+   "nodes": [
+    {
+     "fn": "clause",
+     "cons": "kondisional formal dengan inversi should",
+     "kids": [
+      {
+       "fn": "verb",
+       "text": "Should",
+       "cls": "aux",
+       "cons": "inversi, pengganti if"
+      },
+      {
+       "fn": "subject",
+       "text": "you",
+       "cls": "pron"
+      },
+      {
+       "fn": "verb",
+       "text": "require",
+       "cls": "verb"
+      },
+      {
+       "fn": "object",
+       "text": "a refund",
+       "cls": "noun"
+      }
+     ]
+    },
+    {
+     "fn": "verb",
+     "text": "contact",
+     "cls": "verb",
+     "cons": "kalimat perintah"
+    },
+    {
+     "fn": "object",
+     "text": "the store manager",
+     "cls": "noun"
+    }
+   ]
+  },
+  {
+   "ref": "conditionals:rw3",
+   "sentence": "If the staff had trained earlier, errors would have been fewer.",
+   "nodes": [
+    {
+     "fn": "clause",
+     "cons": "anak kalimat if (kondisional tipe 3)",
+     "kids": [
+      {
+       "fn": "connector",
+       "text": "If",
+       "cls": "conj"
+      },
+      {
+       "fn": "subject",
+       "text": "the staff",
+       "cls": "noun"
+      },
+      {
+       "fn": "verb",
+       "text": "had trained",
+       "cls": "verb",
+       "cons": "past perfect"
+      },
+      {
+       "fn": "adverbial",
+       "text": "earlier",
+       "cls": "adv"
+      }
+     ]
+    },
+    {
+     "fn": "subject",
+     "text": "errors",
+     "cls": "noun"
+    },
+    {
+     "fn": "verb",
+     "text": "would have been",
+     "cls": "verb",
+     "cons": "would have + V3"
+    },
+    {
+     "fn": "complement",
+     "text": "fewer",
+     "cls": "adj"
+    }
+   ]
+  },
+  {
+   "ref": "conditionals:m1",
+   "sentence": "If the contract is signed by Monday, construction will begin on Tuesday.",
+   "nodes": [
+    {
+     "fn": "clause",
+     "cons": "anak kalimat if (kondisional tipe 1)",
+     "kids": [
+      {
+       "fn": "connector",
+       "text": "If",
+       "cls": "conj"
+      },
+      {
+       "fn": "subject",
+       "text": "the contract",
+       "cls": "noun"
+      },
+      {
+       "fn": "verb",
+       "text": "is signed",
+       "cls": "verb",
+       "cons": "kalimat pasif, present simple"
+      },
+      {
+       "fn": "adverbial",
+       "text": "by Monday"
+      }
+     ]
+    },
+    {
+     "fn": "subject",
+     "text": "construction",
+     "cls": "noun"
+    },
+    {
+     "fn": "verb",
+     "text": "will begin",
+     "cls": "verb",
+     "cons": "future dengan will"
+    },
+    {
+     "fn": "adverbial",
+     "text": "on Tuesday"
+    }
+   ]
+  },
+  {
+   "ref": "conditionals:m2",
+   "sentence": "We will attend the trade fair provided that the budget is approved.",
+   "nodes": [
+    {
+     "fn": "subject",
+     "text": "We",
+     "cls": "pron"
+    },
+    {
+     "fn": "verb",
+     "text": "will attend",
+     "cls": "verb",
+     "cons": "future dengan will"
+    },
+    {
+     "fn": "object",
+     "text": "the trade fair",
+     "cls": "noun"
+    },
+    {
+     "fn": "clause",
+     "cons": "anak kalimat syarat provided that",
+     "kids": [
+      {
+       "fn": "connector",
+       "text": "provided that",
+       "cls": "conj"
+      },
+      {
+       "fn": "subject",
+       "text": "the budget",
+       "cls": "noun"
+      },
+      {
+       "fn": "verb",
+       "text": "is approved",
+       "cls": "verb",
+       "cons": "kalimat pasif, present simple"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ref": "conditionals:m3",
+   "sentence": "She will probably accept the offer as long as the salary is reasonable.",
+   "nodes": [
+    {
+     "fn": "subject",
+     "text": "She",
+     "cls": "pron"
+    },
+    {
+     "fn": "verb",
+     "text": "will probably accept",
+     "cls": "verb",
+     "cons": "future dengan will"
+    },
+    {
+     "fn": "object",
+     "text": "the offer",
+     "cls": "noun"
+    },
+    {
+     "fn": "clause",
+     "cons": "anak kalimat syarat as long as",
+     "kids": [
+      {
+       "fn": "connector",
+       "text": "as long as",
+       "cls": "conj"
+      },
+      {
+       "fn": "subject",
+       "text": "the salary",
+       "cls": "noun"
+      },
+      {
+       "fn": "verb",
+       "text": "is",
+       "cls": "verb"
+      },
+      {
+       "fn": "complement",
+       "text": "reasonable",
+       "cls": "adj"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ref": "relclauses:rw1",
+   "sentence": "We hired a designer who has ten years of experience.",
+   "nodes": [
+    {
+     "fn": "subject",
+     "text": "We",
+     "cls": "pron"
+    },
+    {
+     "fn": "verb",
+     "text": "hired",
+     "cls": "verb",
+     "cons": "past simple"
+    },
+    {
+     "fn": "object",
+     "text": "a designer",
+     "cls": "noun"
+    },
+    {
+     "fn": "clause",
+     "cons": "anak kalimat relatif",
+     "kids": [
+      {
+       "fn": "subject",
+       "text": "who",
+       "cls": "pron"
+      },
+      {
+       "fn": "verb",
+       "text": "has",
+       "cls": "verb"
+      },
+      {
+       "fn": "object",
+       "text": "ten years of experience",
+       "cls": "noun"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ref": "relclauses:rw2",
+   "sentence": "The conference, which attracted 500 visitors, was held in Singapore.",
+   "nodes": [
+    {
+     "fn": "subject",
+     "text": "The conference",
+     "cls": "noun"
+    },
+    {
+     "fn": "clause",
+     "cons": "anak kalimat relatif tambahan",
+     "kids": [
+      {
+       "fn": "subject",
+       "text": "which",
+       "cls": "pron"
+      },
+      {
+       "fn": "verb",
+       "text": "attracted",
+       "cls": "verb",
+       "cons": "past simple"
+      },
+      {
+       "fn": "object",
+       "text": "500 visitors",
+       "cls": "noun"
+      }
+     ]
+    },
+    {
+     "fn": "verb",
+     "text": "was held",
+     "cls": "verb",
+     "cons": "kalimat pasif, past simple"
+    },
+    {
+     "fn": "adverbial",
+     "text": "in Singapore"
+    }
+   ]
+  },
+  {
+   "ref": "relclauses:rw3",
+   "sentence": "I met the director whose team designed the app.",
+   "nodes": [
+    {
+     "fn": "subject",
+     "text": "I",
+     "cls": "pron"
+    },
+    {
+     "fn": "verb",
+     "text": "met",
+     "cls": "verb",
+     "cons": "past simple"
+    },
+    {
+     "fn": "object",
+     "text": "the director",
+     "cls": "noun"
+    },
+    {
+     "fn": "clause",
+     "cons": "anak kalimat relatif (whose)",
+     "kids": [
+      {
+       "fn": "subject",
+       "text": "whose team"
+      },
+      {
+       "fn": "verb",
+       "text": "designed",
+       "cls": "verb"
+      },
+      {
+       "fn": "object",
+       "text": "the app",
+       "cls": "noun"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ref": "relclauses:m1",
+   "sentence": "The applicant whom we interviewed first is a former intern.",
+   "nodes": [
+    {
+     "fn": "subject",
+     "text": "The applicant",
+     "cls": "noun"
+    },
+    {
+     "fn": "clause",
+     "cons": "anak kalimat relatif",
+     "kids": [
+      {
+       "fn": "object",
+       "text": "whom",
+       "cls": "pron"
+      },
+      {
+       "fn": "subject",
+       "text": "we",
+       "cls": "pron"
+      },
+      {
+       "fn": "verb",
+       "text": "interviewed",
+       "cls": "verb",
+       "cons": "past simple"
+      },
+      {
+       "fn": "adverbial",
+       "text": "first",
+       "cls": "adv"
+      }
+     ]
+    },
+    {
+     "fn": "verb",
+     "text": "is",
+     "cls": "verb"
+    },
+    {
+     "fn": "complement",
+     "text": "a former intern",
+     "cls": "noun"
+    }
+   ]
+  },
+  {
+   "ref": "relclauses:m2",
+   "sentence": "Mr. Davis, whose office is on the fifth floor, will join the call.",
+   "nodes": [
+    {
+     "fn": "subject",
+     "text": "Mr. Davis",
+     "cls": "noun"
+    },
+    {
+     "fn": "clause",
+     "cons": "anak kalimat relatif tambahan",
+     "kids": [
+      {
+       "fn": "subject",
+       "text": "whose office"
+      },
+      {
+       "fn": "verb",
+       "text": "is",
+       "cls": "verb"
+      },
+      {
+       "fn": "adverbial",
+       "text": "on the fifth floor"
+      }
+     ]
+    },
+    {
+     "fn": "verb",
+     "text": "will join",
+     "cls": "verb",
+     "cons": "future dengan will"
+    },
+    {
+     "fn": "object",
+     "text": "the call",
+     "cls": "noun"
+    }
+   ]
+  },
+  {
+   "ref": "relclauses:m3",
+   "sentence": "The conference center, which holds 2,000 people, was built in 2015.",
+   "nodes": [
+    {
+     "fn": "subject",
+     "text": "The conference center",
+     "cls": "noun"
+    },
+    {
+     "fn": "clause",
+     "cons": "anak kalimat relatif tambahan",
+     "kids": [
+      {
+       "fn": "subject",
+       "text": "which",
+       "cls": "pron"
+      },
+      {
+       "fn": "verb",
+       "text": "holds",
+       "cls": "verb",
+       "cons": "present simple"
+      },
+      {
+       "fn": "object",
+       "text": "2,000 people",
+       "cls": "noun"
+      }
+     ]
+    },
+    {
+     "fn": "verb",
+     "text": "was built",
+     "cls": "verb",
+     "cons": "kalimat pasif, past simple"
+    },
+    {
+     "fn": "adverbial",
+     "text": "in 2015"
+    }
+   ]
+  },
+  {
+   "ref": "relclauses:why4",
+   "sentence": "The warehouse where we store the stock is in Incheon.",
+   "nodes": [
+    {
+     "fn": "subject",
+     "text": "The warehouse",
+     "cls": "noun"
+    },
+    {
+     "fn": "clause",
+     "cons": "anak kalimat relatif keterangan tempat",
+     "kids": [
+      {
+       "fn": "adverbial",
+       "text": "where",
+       "cls": "adv"
+      },
+      {
+       "fn": "subject",
+       "text": "we",
+       "cls": "pron"
+      },
+      {
+       "fn": "verb",
+       "text": "store",
+       "cls": "verb"
+      },
+      {
+       "fn": "object",
+       "text": "the stock",
+       "cls": "noun"
+      }
+     ]
+    },
+    {
+     "fn": "verb",
+     "text": "is",
+     "cls": "verb"
+    },
+    {
+     "fn": "adverbial",
+     "text": "in Incheon"
+    }
+   ]
+  },
+  {
+   "ref": "agreement:why:each",
+   "sentence": "Each of the employees has a badge.",
+   "nodes": [
+    {
+     "fn": "subject",
+     "text": "Each of the employees"
+    },
+    {
+     "fn": "verb",
+     "text": "has",
+     "cls": "verb",
+     "cons": "present simple, subjek tunggal"
+    },
+    {
+     "fn": "object",
+     "text": "a badge",
+     "cls": "noun"
+    }
+   ]
+  },
+  {
+   "ref": "agreement:why:news",
+   "sentence": "The news is surprising.",
+   "nodes": [
+    {
+     "fn": "subject",
+     "text": "The news",
+     "cls": "noun",
+     "cons": "kata benda tak terhitung"
+    },
+    {
+     "fn": "verb",
+     "text": "is",
+     "cls": "verb"
+    },
+    {
+     "fn": "complement",
+     "text": "surprising",
+     "cls": "adj"
+    }
+   ]
+  },
+  {
+   "ref": "agreement:why:along",
+   "sentence": "Ms. Lee, together with her assistants, is travelling.",
+   "nodes": [
+    {
+     "fn": "subject",
+     "text": "Ms. Lee",
+     "cls": "noun"
+    },
+    {
+     "fn": "adverbial",
+     "text": "together with her assistants"
+    },
+    {
+     "fn": "verb",
+     "text": "is travelling",
+     "cls": "verb",
+     "cons": "present continuous"
+    }
+   ]
+  },
+  {
+   "ref": "p2:z-01",
+   "sentence": "Who is leading the safety training on Friday?",
+   "nodes": [
+    {
+     "fn": "subject",
+     "text": "Who",
+     "cls": "pron"
+    },
+    {
+     "fn": "verb",
+     "text": "is leading",
+     "cls": "verb",
+     "cons": "present continuous"
+    },
+    {
+     "fn": "object",
+     "text": "the safety training",
+     "cls": "noun"
+    },
+    {
+     "fn": "adverbial",
+     "text": "on Friday"
+    }
+   ]
+  },
+  {
+   "ref": "p2:z-02",
+   "sentence": "What time does the client presentation begin?",
+   "nodes": [
+    {
+     "fn": "adverbial",
+     "text": "What time"
+    },
+    {
+     "fn": "verb",
+     "text": "does",
+     "cls": "aux",
+     "cons": "kata bantu pertanyaan"
+    },
+    {
+     "fn": "subject",
+     "text": "the client presentation",
+     "cls": "noun"
+    },
+    {
+     "fn": "verb",
+     "text": "begin",
+     "cls": "verb"
+    }
+   ]
+  },
+  {
+   "ref": "p2:z-03",
+   "sentence": "When will the new printers be delivered?",
+   "nodes": [
+    {
+     "fn": "adverbial",
+     "text": "When",
+     "cls": "adv"
+    },
+    {
+     "fn": "verb",
+     "text": "will",
+     "cls": "aux"
+    },
+    {
+     "fn": "subject",
+     "text": "the new printers",
+     "cls": "noun"
+    },
+    {
+     "fn": "verb",
+     "text": "be delivered",
+     "cls": "verb",
+     "cons": "kalimat pasif, future"
+    }
+   ]
+  },
+  {
+   "ref": "p2:z-04",
+   "sentence": "Where can I find the expense report forms?",
+   "nodes": [
+    {
+     "fn": "adverbial",
+     "text": "Where",
+     "cls": "adv"
+    },
+    {
+     "fn": "verb",
+     "text": "can",
+     "cls": "aux"
+    },
+    {
+     "fn": "subject",
+     "text": "I",
+     "cls": "pron"
+    },
+    {
+     "fn": "verb",
+     "text": "find",
+     "cls": "verb"
+    },
+    {
+     "fn": "object",
+     "text": "the expense report forms",
+     "cls": "noun"
+    }
+   ]
+  },
+  {
+   "ref": "p2:z-05",
+   "sentence": "Why was the budget meeting postponed?",
+   "nodes": [
+    {
+     "fn": "adverbial",
+     "text": "Why",
+     "cls": "adv"
+    },
+    {
+     "fn": "verb",
+     "text": "was",
+     "cls": "aux"
+    },
+    {
+     "fn": "subject",
+     "text": "the budget meeting",
+     "cls": "noun"
+    },
+    {
+     "fn": "verb",
+     "text": "postponed",
+     "cls": "verb",
+     "cons": "kalimat pasif, past simple"
+    }
+   ]
+  },
+  {
+   "ref": "p2:z-06",
+   "sentence": "How did the interview with the candidate go?",
+   "nodes": [
+    {
+     "fn": "adverbial",
+     "text": "How",
+     "cls": "adv"
+    },
+    {
+     "fn": "verb",
+     "text": "did",
+     "cls": "aux",
+     "cons": "kata bantu pertanyaan"
+    },
+    {
+     "fn": "subject",
+     "text": "the interview with the candidate",
+     "cls": "noun"
+    },
+    {
+     "fn": "verb",
+     "text": "go",
+     "cls": "verb"
+    }
+   ]
+  },
+  {
+   "ref": "p2:z-07",
+   "sentence": "How much does a single room cost per night?",
+   "nodes": [
+    {
+     "fn": "object",
+     "text": "How much"
+    },
+    {
+     "fn": "verb",
+     "text": "does",
+     "cls": "aux"
+    },
+    {
+     "fn": "subject",
+     "text": "a single room",
+     "cls": "noun"
+    },
+    {
+     "fn": "verb",
+     "text": "cost",
+     "cls": "verb"
+    },
+    {
+     "fn": "adverbial",
+     "text": "per night"
+    }
+   ]
+  },
+  {
+   "ref": "p2:z-08",
+   "sentence": "How long will the software update take?",
+   "nodes": [
+    {
+     "fn": "adverbial",
+     "text": "How long"
+    },
+    {
+     "fn": "verb",
+     "text": "will",
+     "cls": "aux"
+    },
+    {
+     "fn": "subject",
+     "text": "the software update",
+     "cls": "noun"
+    },
+    {
+     "fn": "verb",
+     "text": "take",
+     "cls": "verb"
+    }
+   ]
+  },
+  {
+   "ref": "p2:z-09",
+   "sentence": "Did you send the contract to the supplier?",
+   "nodes": [
+    {
+     "fn": "verb",
+     "text": "Did",
+     "cls": "aux",
+     "cons": "kata bantu pertanyaan"
+    },
+    {
+     "fn": "subject",
+     "text": "you",
+     "cls": "pron"
+    },
+    {
+     "fn": "verb",
+     "text": "send",
+     "cls": "verb"
+    },
+    {
+     "fn": "object",
+     "text": "the contract",
+     "cls": "noun"
+    },
+    {
+     "fn": "adverbial",
+     "text": "to the supplier"
+    }
+   ]
+  },
+  {
+   "ref": "p2:z-10",
+   "sentence": "Is the shipment going to arrive before the weekend?",
+   "nodes": [
+    {
+     "fn": "verb",
+     "text": "Is",
+     "cls": "aux"
+    },
+    {
+     "fn": "subject",
+     "text": "the shipment",
+     "cls": "noun"
+    },
+    {
+     "fn": "verb",
+     "text": "going to arrive",
+     "cls": "verb",
+     "cons": "be going to (future)"
+    },
+    {
+     "fn": "adverbial",
+     "text": "before the weekend"
+    }
+   ]
+  },
+  {
+   "ref": "p2:z-11",
+   "sentence": "Would you like to meet in the morning or the afternoon?",
+   "nodes": [
+    {
+     "fn": "verb",
+     "text": "Would",
+     "cls": "aux"
+    },
+    {
+     "fn": "subject",
+     "text": "you",
+     "cls": "pron"
+    },
+    {
+     "fn": "verb",
+     "text": "like",
+     "cls": "verb"
+    },
+    {
+     "fn": "clause",
+     "cons": "to-infinitive",
+     "kids": [
+      {
+       "fn": "verb",
+       "text": "to meet",
+       "cls": "verb"
+      },
+      {
+       "fn": "adverbial",
+       "text": "in the morning"
+      },
+      {
+       "fn": "connector",
+       "text": "or",
+       "cls": "conj"
+      },
+      {
+       "fn": "adverbial",
+       "text": "the afternoon"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ref": "p2:z-12",
+   "sentence": "Should we order lunch or go to the cafeteria?",
+   "nodes": [
+    {
+     "fn": "verb",
+     "text": "Should",
+     "cls": "aux"
+    },
+    {
+     "fn": "subject",
+     "text": "we",
+     "cls": "pron"
+    },
+    {
+     "fn": "verb",
+     "text": "order",
+     "cls": "verb"
+    },
+    {
+     "fn": "object",
+     "text": "lunch",
+     "cls": "noun"
+    },
+    {
+     "fn": "connector",
+     "text": "or",
+     "cls": "conj"
+    },
+    {
+     "fn": "verb",
+     "text": "go",
+     "cls": "verb"
+    },
+    {
+     "fn": "adverbial",
+     "text": "to the cafeteria"
+    }
+   ]
+  },
+  {
+   "ref": "p2:z-14",
+   "sentence": "The train schedule changed, didn't it?",
+   "nodes": [
+    {
+     "fn": "subject",
+     "text": "The train schedule",
+     "cls": "noun"
+    },
+    {
+     "fn": "verb",
+     "text": "changed",
+     "cls": "verb",
+     "cons": "past simple"
+    },
+    {
+     "fn": "clause",
+     "cons": "tag question",
+     "kids": [
+      {
+       "fn": "verb",
+       "text": "didn't",
+       "cls": "aux"
+      },
+      {
+       "fn": "subject",
+       "text": "it",
+       "cls": "pron"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ref": "p2:z-15",
+   "sentence": "Why don't we review the proposal together?",
+   "nodes": [
+    {
+     "fn": "adverbial",
+     "text": "Why",
+     "cls": "adv"
+    },
+    {
+     "fn": "verb",
+     "text": "don't",
+     "cls": "aux",
+     "cons": "ajakan"
+    },
+    {
+     "fn": "subject",
+     "text": "we",
+     "cls": "pron"
+    },
+    {
+     "fn": "verb",
+     "text": "review",
+     "cls": "verb"
+    },
+    {
+     "fn": "object",
+     "text": "the proposal",
+     "cls": "noun"
+    },
+    {
+     "fn": "adverbial",
+     "text": "together",
+     "cls": "adv"
+    }
+   ]
+  },
+  {
+   "ref": "p2:z-16",
+   "sentence": "Could you send me the updated agenda?",
+   "nodes": [
+    {
+     "fn": "verb",
+     "text": "Could",
+     "cls": "aux",
+     "cons": "permintaan sopan"
+    },
+    {
+     "fn": "subject",
+     "text": "you",
+     "cls": "pron"
+    },
+    {
+     "fn": "verb",
+     "text": "send",
+     "cls": "verb"
+    },
+    {
+     "fn": "object",
+     "text": "me",
+     "cls": "pron"
+    },
+    {
+     "fn": "object",
+     "text": "the updated agenda",
+     "cls": "noun"
+    }
+   ]
+  },
+  {
+   "ref": "p2:z-17",
+   "sentence": "Can you cover my shift on Saturday?",
+   "nodes": [
+    {
+     "fn": "verb",
+     "text": "Can",
+     "cls": "aux"
+    },
+    {
+     "fn": "subject",
+     "text": "you",
+     "cls": "pron"
+    },
+    {
+     "fn": "verb",
+     "text": "cover",
+     "cls": "verb"
+    },
+    {
+     "fn": "object",
+     "text": "my shift",
+     "cls": "noun"
+    },
+    {
+     "fn": "adverbial",
+     "text": "on Saturday"
+    }
+   ]
+  },
+  {
+   "ref": "p2:z-18",
+   "sentence": "I think the projector is broken.",
+   "nodes": [
+    {
+     "fn": "subject",
+     "text": "I",
+     "cls": "pron"
+    },
+    {
+     "fn": "verb",
+     "text": "think",
+     "cls": "verb"
+    },
+    {
+     "fn": "clause",
+     "cons": "anak kalimat that (that dihilangkan)",
+     "kids": [
+      {
+       "fn": "subject",
+       "text": "the projector",
+       "cls": "noun"
+      },
+      {
+       "fn": "verb",
+       "text": "is",
+       "cls": "verb"
+      },
+      {
+       "fn": "complement",
+       "text": "broken",
+       "cls": "adj"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ref": "p2:z-19",
+   "sentence": "The meeting room is already booked for ten o'clock.",
+   "nodes": [
+    {
+     "fn": "subject",
+     "text": "The meeting room",
+     "cls": "noun"
+    },
+    {
+     "fn": "verb",
+     "text": "is already booked",
+     "cls": "verb",
+     "cons": "kalimat pasif, present simple"
+    },
+    {
+     "fn": "adverbial",
+     "text": "for ten o'clock"
+    }
+   ]
+  },
+  {
+   "ref": "p2:z-21",
+   "sentence": "Where should I park during the conference?",
+   "nodes": [
+    {
+     "fn": "adverbial",
+     "text": "Where",
+     "cls": "adv"
+    },
+    {
+     "fn": "verb",
+     "text": "should",
+     "cls": "aux"
+    },
+    {
+     "fn": "subject",
+     "text": "I",
+     "cls": "pron"
+    },
+    {
+     "fn": "verb",
+     "text": "park",
+     "cls": "verb"
+    },
+    {
+     "fn": "adverbial",
+     "text": "during the conference"
+    }
+   ]
+  },
+  {
+   "ref": "p2:z-22",
+   "sentence": "When is the deadline for the travel requests?",
+   "nodes": [
+    {
+     "fn": "adverbial",
+     "text": "When",
+     "cls": "adv"
+    },
+    {
+     "fn": "verb",
+     "text": "is",
+     "cls": "verb"
+    },
+    {
+     "fn": "subject",
+     "text": "the deadline for the travel requests",
+     "cls": "noun"
+    }
+   ]
+  },
+  {
+   "ref": "p2:z-24",
+   "sentence": "Which hotel did you book for the sales team?",
+   "nodes": [
+    {
+     "fn": "object",
+     "text": "Which hotel",
+     "cls": "noun"
+    },
+    {
+     "fn": "verb",
+     "text": "did",
+     "cls": "aux"
+    },
+    {
+     "fn": "subject",
+     "text": "you",
+     "cls": "pron"
+    },
+    {
+     "fn": "verb",
+     "text": "book",
+     "cls": "verb"
+    },
+    {
+     "fn": "adverbial",
+     "text": "for the sales team"
+    }
+   ]
+  },
+  {
+   "ref": "p2:z-25",
+   "sentence": "How often does the shuttle bus run?",
+   "nodes": [
+    {
+     "fn": "adverbial",
+     "text": "How often"
+    },
+    {
+     "fn": "verb",
+     "text": "does",
+     "cls": "aux"
+    },
+    {
+     "fn": "subject",
+     "text": "the shuttle bus",
+     "cls": "noun"
+    },
+    {
+     "fn": "verb",
+     "text": "run",
+     "cls": "verb"
+    }
+   ]
+  },
+  {
+   "ref": "p2:z-26",
+   "sentence": "How many people are attending the workshop?",
+   "nodes": [
+    {
+     "fn": "subject",
+     "text": "How many people",
+     "cls": "noun"
+    },
+    {
+     "fn": "verb",
+     "text": "are attending",
+     "cls": "verb",
+     "cons": "present continuous"
+    },
+    {
+     "fn": "object",
+     "text": "the workshop",
+     "cls": "noun"
+    }
+   ]
+  },
+  {
+   "ref": "p2:z-27",
+   "sentence": "Do you know where the HR office is?",
+   "nodes": [
+    {
+     "fn": "verb",
+     "text": "Do",
+     "cls": "aux"
+    },
+    {
+     "fn": "subject",
+     "text": "you",
+     "cls": "pron"
+    },
+    {
+     "fn": "verb",
+     "text": "know",
+     "cls": "verb"
+    },
+    {
+     "fn": "clause",
+     "cons": "anak kalimat tanya tidak langsung",
+     "kids": [
+      {
+       "fn": "adverbial",
+       "text": "where",
+       "cls": "adv"
+      },
+      {
+       "fn": "subject",
+       "text": "the HR office",
+       "cls": "noun"
+      },
+      {
+       "fn": "verb",
+       "text": "is",
+       "cls": "verb"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ref": "p2:z-28",
+   "sentence": "Would you mind closing the window?",
+   "nodes": [
+    {
+     "fn": "verb",
+     "text": "Would",
+     "cls": "aux"
+    },
+    {
+     "fn": "subject",
+     "text": "you",
+     "cls": "pron"
+    },
+    {
+     "fn": "verb",
+     "text": "mind",
+     "cls": "verb"
+    },
+    {
+     "fn": "clause",
+     "cons": "gerund",
+     "kids": [
+      {
+       "fn": "verb",
+       "text": "closing",
+       "cls": "verb"
+      },
+      {
+       "fn": "object",
+       "text": "the window",
+       "cls": "noun"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ref": "p2:z-29",
+   "sentence": "Shall I reserve a table for the client dinner?",
+   "nodes": [
+    {
+     "fn": "verb",
+     "text": "Shall",
+     "cls": "aux",
+     "cons": "tawaran"
+    },
+    {
+     "fn": "subject",
+     "text": "I",
+     "cls": "pron"
+    },
+    {
+     "fn": "verb",
+     "text": "reserve",
+     "cls": "verb"
+    },
+    {
+     "fn": "object",
+     "text": "a table",
+     "cls": "noun"
+    },
+    {
+     "fn": "adverbial",
+     "text": "for the client dinner"
+    }
+   ]
+  },
+  {
+   "ref": "p2:z-30",
+   "sentence": "Isn't the supply order supposed to arrive today?",
+   "nodes": [
+    {
+     "fn": "verb",
+     "text": "Isn't",
+     "cls": "aux"
+    },
+    {
+     "fn": "subject",
+     "text": "the supply order",
+     "cls": "noun"
+    },
+    {
+     "fn": "complement",
+     "text": "supposed",
+     "cls": "adj",
+     "cons": "be supposed to"
+    },
+    {
+     "fn": "clause",
+     "cons": "to-infinitive",
+     "kids": [
+      {
+       "fn": "verb",
+       "text": "to arrive",
+       "cls": "verb"
+      },
+      {
+       "fn": "adverbial",
+       "text": "today",
+       "cls": "adv"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ref": "p2:z-32",
+   "sentence": "What would you recommend for a business lunch?",
+   "nodes": [
+    {
+     "fn": "object",
+     "text": "What",
+     "cls": "pron"
+    },
+    {
+     "fn": "verb",
+     "text": "would",
+     "cls": "aux"
+    },
+    {
+     "fn": "subject",
+     "text": "you",
+     "cls": "pron"
+    },
+    {
+     "fn": "verb",
+     "text": "recommend",
+     "cls": "verb"
+    },
+    {
+     "fn": "adverbial",
+     "text": "for a business lunch"
+    }
+   ]
+  },
+  {
+   "ref": "p2:z-33",
+   "sentence": "Who should I contact about the broken elevator?",
+   "nodes": [
+    {
+     "fn": "object",
+     "text": "Who",
+     "cls": "pron"
+    },
+    {
+     "fn": "verb",
+     "text": "should",
+     "cls": "aux"
+    },
+    {
+     "fn": "subject",
+     "text": "I",
+     "cls": "pron"
+    },
+    {
+     "fn": "verb",
+     "text": "contact",
+     "cls": "verb"
+    },
+    {
+     "fn": "adverbial",
+     "text": "about the broken elevator"
+    }
+   ]
+  },
+  {
+   "ref": "p2:z-34",
+   "sentence": "Where did you put the sales figures?",
+   "nodes": [
+    {
+     "fn": "adverbial",
+     "text": "Where",
+     "cls": "adv"
+    },
+    {
+     "fn": "verb",
+     "text": "did",
+     "cls": "aux"
+    },
+    {
+     "fn": "subject",
+     "text": "you",
+     "cls": "pron"
+    },
+    {
+     "fn": "verb",
+     "text": "put",
+     "cls": "verb"
+    },
+    {
+     "fn": "object",
+     "text": "the sales figures",
+     "cls": "noun"
+    }
+   ]
+  },
+  {
+   "ref": "p2:z-35",
+   "sentence": "Why is the lobby so crowded this morning?",
+   "nodes": [
+    {
+     "fn": "adverbial",
+     "text": "Why",
+     "cls": "adv"
+    },
+    {
+     "fn": "verb",
+     "text": "is",
+     "cls": "verb"
+    },
+    {
+     "fn": "subject",
+     "text": "the lobby",
+     "cls": "noun"
+    },
+    {
+     "fn": "complement",
+     "text": "so crowded"
+    },
+    {
+     "fn": "adverbial",
+     "text": "this morning"
+    }
+   ]
+  },
+  {
+   "ref": "p2:z-36",
+   "sentence": "How can I reach the airport from here?",
+   "nodes": [
+    {
+     "fn": "adverbial",
+     "text": "How",
+     "cls": "adv"
+    },
+    {
+     "fn": "verb",
+     "text": "can",
+     "cls": "aux"
+    },
+    {
+     "fn": "subject",
+     "text": "I",
+     "cls": "pron"
+    },
+    {
+     "fn": "verb",
+     "text": "reach",
+     "cls": "verb"
+    },
+    {
+     "fn": "object",
+     "text": "the airport",
+     "cls": "noun"
+    },
+    {
+     "fn": "adverbial",
+     "text": "from here"
+    }
+   ]
+  },
+  {
+   "ref": "p2:z-37",
+   "sentence": "Could I get a refund for this item?",
+   "nodes": [
+    {
+     "fn": "verb",
+     "text": "Could",
+     "cls": "aux"
+    },
+    {
+     "fn": "subject",
+     "text": "I",
+     "cls": "pron"
+    },
+    {
+     "fn": "verb",
+     "text": "get",
+     "cls": "verb"
+    },
+    {
+     "fn": "object",
+     "text": "a refund",
+     "cls": "noun"
+    },
+    {
+     "fn": "modifier",
+     "text": "for this item"
+    }
+   ]
+  },
+  {
+   "ref": "p2:z-38",
+   "sentence": "Are you attending the staff retreat next month?",
+   "nodes": [
+    {
+     "fn": "verb",
+     "text": "Are",
+     "cls": "aux"
+    },
+    {
+     "fn": "subject",
+     "text": "you",
+     "cls": "pron"
+    },
+    {
+     "fn": "verb",
+     "text": "attending",
+     "cls": "verb",
+     "cons": "present continuous"
+    },
+    {
+     "fn": "object",
+     "text": "the staff retreat",
+     "cls": "noun"
+    },
+    {
+     "fn": "adverbial",
+     "text": "next month"
+    }
+   ]
+  },
+  {
+   "ref": "p2:z-39",
+   "sentence": "Have you finished the invoice for the Berlin client?",
+   "nodes": [
+    {
+     "fn": "verb",
+     "text": "Have",
+     "cls": "aux",
+     "cons": "present perfect"
+    },
+    {
+     "fn": "subject",
+     "text": "you",
+     "cls": "pron"
+    },
+    {
+     "fn": "verb",
+     "text": "finished",
+     "cls": "verb"
+    },
+    {
+     "fn": "object",
+     "text": "the invoice",
+     "cls": "noun"
+    },
+    {
+     "fn": "modifier",
+     "text": "for the Berlin client"
+    }
+   ]
+  },
+  {
+   "ref": "p2:z-40",
+   "sentence": "Is it better to take a taxi or the subway?",
+   "nodes": [
+    {
+     "fn": "verb",
+     "text": "Is",
+     "cls": "verb"
+    },
+    {
+     "fn": "subject",
+     "text": "it",
+     "cls": "pron"
+    },
+    {
+     "fn": "complement",
+     "text": "better",
+     "cls": "adj"
+    },
+    {
+     "fn": "clause",
+     "cons": "to-infinitive",
+     "kids": [
+      {
+       "fn": "verb",
+       "text": "to take",
+       "cons": "to-infinitive"
+      },
+      {
+       "fn": "object",
+       "text": "a taxi"
+      },
+      {
+       "fn": "connector",
+       "text": "or",
+       "cls": "conj"
+      },
+      {
+       "fn": "object",
+       "text": "the subway"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ref": "p2:z-41",
+   "sentence": "This report needs to be translated by Friday.",
+   "nodes": [
+    {
+     "fn": "subject",
+     "text": "This report"
+    },
+    {
+     "fn": "verb",
+     "text": "needs",
+     "cons": "present simple, orang ketiga"
+    },
+    {
+     "fn": "clause",
+     "cons": "to-infinitive pasif",
+     "kids": [
+      {
+       "fn": "verb",
+       "text": "to be translated",
+       "cons": "kalimat pasif"
+      },
+      {
+       "fn": "adverbial",
+       "text": "by Friday"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ref": "p2:z-42",
+   "sentence": "Let's move the training to a larger room.",
+   "nodes": [
+    {
+     "fn": "verb",
+     "text": "Let's move",
+     "cons": "ajakan Let's + kata kerja dasar"
+    },
+    {
+     "fn": "object",
+     "text": "the training"
+    },
+    {
+     "fn": "adverbial",
+     "text": "to a larger room"
+    }
+   ]
+  },
+  {
+   "ref": "p2:z-43",
+   "sentence": "Where is the nearest pharmacy?",
+   "nodes": [
+    {
+     "fn": "adverbial",
+     "text": "Where",
+     "cls": "adv"
+    },
+    {
+     "fn": "verb",
+     "text": "is",
+     "cls": "verb",
+     "cons": "present simple"
+    },
+    {
+     "fn": "subject",
+     "text": "the nearest pharmacy"
+    }
+   ]
+  },
+  {
+   "ref": "p2:z-44",
+   "sentence": "Who made the reservation for the guest speaker?",
+   "nodes": [
+    {
+     "fn": "subject",
+     "text": "Who",
+     "cls": "pron"
+    },
+    {
+     "fn": "verb",
+     "text": "made",
+     "cons": "past simple"
+    },
+    {
+     "fn": "object",
+     "text": "the reservation for the guest speaker"
+    }
+   ]
+  },
+  {
+   "ref": "p2:z-45",
+   "sentence": "When did you last update the client list?",
+   "nodes": [
+    {
+     "fn": "adverbial",
+     "text": "When",
+     "cls": "adv"
+    },
+    {
+     "fn": "verb",
+     "text": "did",
+     "cls": "aux",
+     "cons": "past simple, kalimat tanya"
+    },
+    {
+     "fn": "subject",
+     "text": "you",
+     "cls": "pron"
+    },
+    {
+     "fn": "adverbial",
+     "text": "last",
+     "cls": "adv"
+    },
+    {
+     "fn": "verb",
+     "text": "update",
+     "cls": "verb"
+    },
+    {
+     "fn": "object",
+     "text": "the client list"
+    }
+   ]
+  },
+  {
+   "ref": "p2:z-47",
+   "sentence": "Do you want to take the earlier flight or the later one?",
+   "nodes": [
+    {
+     "fn": "verb",
+     "text": "Do",
+     "cls": "aux",
+     "cons": "present simple, kalimat tanya"
+    },
+    {
+     "fn": "subject",
+     "text": "you",
+     "cls": "pron"
+    },
+    {
+     "fn": "verb",
+     "text": "want",
+     "cls": "verb"
+    },
+    {
+     "fn": "clause",
+     "cons": "to-infinitive",
+     "kids": [
+      {
+       "fn": "verb",
+       "text": "to take",
+       "cons": "to-infinitive"
+      },
+      {
+       "fn": "object",
+       "text": "the earlier flight"
+      },
+      {
+       "fn": "connector",
+       "text": "or",
+       "cls": "conj"
+      },
+      {
+       "fn": "object",
+       "text": "the later one"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ref": "p2:z-48",
+   "sentence": "The projector in Room B isn't working, is it?",
+   "nodes": [
+    {
+     "fn": "subject",
+     "text": "The projector in Room B"
+    },
+    {
+     "fn": "verb",
+     "text": "isn't working",
+     "cons": "present continuous negatif"
+    },
+    {
+     "fn": "clause",
+     "cons": "tag question",
+     "kids": [
+      {
+       "fn": "verb",
+       "text": "is",
+       "cls": "verb"
+      },
+      {
+       "fn": "subject",
+       "text": "it",
+       "cls": "pron"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ref": "perfecttense:bank:why2",
+   "sentence": "I have lived here for ten years.",
+   "nodes": [
+    {
+     "fn": "subject",
+     "text": "I",
+     "cls": "pron"
+    },
+    {
+     "fn": "verb",
+     "text": "have lived",
+     "cons": "present perfect"
+    },
+    {
+     "fn": "adverbial",
+     "text": "here",
+     "cls": "adv"
+    },
+    {
+     "fn": "adverbial",
+     "text": "for ten years"
+    }
+   ]
+  },
+  {
+   "ref": "perfecttense:bank:why3",
+   "sentence": "The CFO is meeting the auditors at the moment.",
+   "nodes": [
+    {
+     "fn": "subject",
+     "text": "The CFO"
+    },
+    {
+     "fn": "verb",
+     "text": "is meeting",
+     "cons": "present continuous"
+    },
+    {
+     "fn": "object",
+     "text": "the auditors"
+    },
+    {
+     "fn": "adverbial",
+     "text": "at the moment"
+    }
+   ]
+  },
+  {
+   "ref": "perfecttense:bank:why4",
+   "sentence": "She has worked here since 2018.",
+   "nodes": [
+    {
+     "fn": "subject",
+     "text": "She",
+     "cls": "pron"
+    },
+    {
+     "fn": "verb",
+     "text": "has worked",
+     "cons": "present perfect"
+    },
+    {
+     "fn": "adverbial",
+     "text": "here",
+     "cls": "adv"
+    },
+    {
+     "fn": "adverbial",
+     "text": "since 2018"
+    }
+   ]
+  },
+  {
+   "ref": "perfecttense:bank:why5",
+   "sentence": "Has the bus arrived yet?",
+   "nodes": [
+    {
+     "fn": "verb",
+     "text": "Has",
+     "cls": "aux",
+     "cons": "present perfect, kalimat tanya"
+    },
+    {
+     "fn": "subject",
+     "text": "the bus"
+    },
+    {
+     "fn": "verb",
+     "text": "arrived",
+     "cls": "verb"
+    },
+    {
+     "fn": "adverbial",
+     "text": "yet",
+     "cls": "adv"
+    }
+   ]
+  },
+  {
+   "ref": "perfecttense:bank:why7",
+   "sentence": "Have you ever been to Singapore?",
+   "nodes": [
+    {
+     "fn": "verb",
+     "text": "Have",
+     "cls": "aux",
+     "cons": "present perfect, kalimat tanya"
+    },
+    {
+     "fn": "subject",
+     "text": "you",
+     "cls": "pron"
+    },
+    {
+     "fn": "adverbial",
+     "text": "ever",
+     "cls": "adv"
+    },
+    {
+     "fn": "verb",
+     "text": "been",
+     "cls": "verb"
+    },
+    {
+     "fn": "adverbial",
+     "text": "to Singapore"
+    }
+   ]
+  },
+  {
+   "ref": "perfecttense:bank:why8",
+   "sentence": "The price has gone up.",
+   "nodes": [
+    {
+     "fn": "subject",
+     "text": "The price"
+    },
+    {
+     "fn": "verb",
+     "text": "has gone up",
+     "cons": "present perfect, phrasal verb"
+    }
+   ]
+  },
+  {
+   "ref": "perfecttense:bank:why9",
+   "sentence": "The driver has been waiting outside for two hours.",
+   "nodes": [
+    {
+     "fn": "subject",
+     "text": "The driver"
+    },
+    {
+     "fn": "verb",
+     "text": "has been waiting",
+     "cons": "present perfect continuous"
+    },
+    {
+     "fn": "adverbial",
+     "text": "outside",
+     "cls": "adv"
+    },
+    {
+     "fn": "adverbial",
+     "text": "for two hours"
+    }
+   ]
+  },
+  {
+   "ref": "perfecttense:bank:pc1",
+   "sentence": "The engineers have been working on the network problem since 8 a.m., and they are still working.",
+   "nodes": [
+    {
+     "fn": "subject",
+     "text": "The engineers"
+    },
+    {
+     "fn": "verb",
+     "text": "have been working",
+     "cons": "present perfect continuous"
+    },
+    {
+     "fn": "adverbial",
+     "text": "on the network problem"
+    },
+    {
+     "fn": "adverbial",
+     "text": "since 8 a.m."
+    },
+    {
+     "fn": "connector",
+     "text": "and",
+     "cls": "conj"
+    },
+    {
+     "fn": "subject",
+     "text": "they",
+     "cls": "pron"
+    },
+    {
+     "fn": "verb",
+     "text": "are",
+     "cls": "aux",
+     "cons": "present continuous"
+    },
+    {
+     "fn": "adverbial",
+     "text": "still",
+     "cls": "adv"
+    },
+    {
+     "fn": "verb",
+     "text": "working",
+     "cls": "verb"
+    }
+   ]
+  },
+  {
+   "ref": "perfecttense:bank:pc2",
+   "sentence": "How long have you been waiting for the visa approval?",
+   "nodes": [
+    {
+     "fn": "adverbial",
+     "text": "How long"
+    },
+    {
+     "fn": "verb",
+     "text": "have",
+     "cls": "aux",
+     "cons": "present perfect continuous, kalimat tanya"
+    },
+    {
+     "fn": "subject",
+     "text": "you",
+     "cls": "pron"
+    },
+    {
+     "fn": "verb",
+     "text": "been waiting"
+    },
+    {
+     "fn": "adverbial",
+     "text": "for the visa approval"
+    }
+   ]
+  },
+  {
+   "ref": "phrasalverbs:bank:w1",
+   "sentence": "The committee looked into the complaint.",
+   "nodes": [
+    {
+     "fn": "subject",
+     "text": "The committee"
+    },
+    {
+     "fn": "verb",
+     "text": "looked into",
+     "cons": "past simple, phrasal verb tak terpisahkan"
+    },
+    {
+     "fn": "object",
+     "text": "the complaint"
+    }
+   ]
+  },
+  {
+   "ref": "phrasalverbs:bank:w2",
+   "sentence": "Please turn it down.",
+   "nodes": [
+    {
+     "fn": "adverbial",
+     "text": "Please",
+     "cls": "adv"
+    },
+    {
+     "fn": "verb",
+     "text": "turn",
+     "cons": "kalimat perintah, phrasal verb terpisahkan"
+    },
+    {
+     "fn": "object",
+     "text": "it",
+     "cls": "pron"
+    },
+    {
+     "fn": "verb",
+     "text": "down",
+     "cons": "partikel phrasal verb"
+    }
+   ]
+  },
+  {
+   "ref": "phrasalverbs:bank:w3",
+   "sentence": "We ran out of paper.",
+   "nodes": [
+    {
+     "fn": "subject",
+     "text": "We",
+     "cls": "pron"
+    },
+    {
+     "fn": "verb",
+     "text": "ran out of",
+     "cons": "past simple, phrasal verb tiga kata"
+    },
+    {
+     "fn": "object",
+     "text": "paper",
+     "cls": "noun"
+    }
+   ]
+  },
+  {
+   "ref": "phrasalverbs:bank:r1",
+   "sentence": "The technician is looking into the problem.",
+   "nodes": [
+    {
+     "fn": "subject",
+     "text": "The technician"
+    },
+    {
+     "fn": "verb",
+     "text": "is looking into",
+     "cons": "present continuous, phrasal verb tak terpisahkan"
+    },
+    {
+     "fn": "object",
+     "text": "the problem"
+    }
+   ]
+  },
+  {
+   "ref": "phrasalverbs:bank:r2",
+   "sentence": "The board put off the vote.",
+   "nodes": [
+    {
+     "fn": "subject",
+     "text": "The board"
+    },
+    {
+     "fn": "verb",
+     "text": "put off",
+     "cons": "past simple, phrasal verb (menunda)"
+    },
+    {
+     "fn": "object",
+     "text": "the vote"
+    }
+   ]
+  },
+  {
+   "ref": "phrasalverbs:bank:r3",
+   "sentence": "The warehouse has run out of stock.",
+   "nodes": [
+    {
+     "fn": "subject",
+     "text": "The warehouse"
+    },
+    {
+     "fn": "verb",
+     "text": "has run out of",
+     "cons": "present perfect, phrasal verb tiga kata"
+    },
+    {
+     "fn": "object",
+     "text": "stock",
+     "cls": "noun"
+    }
+   ]
+  },
+  {
+   "ref": "phrasalverbs:bank:m1",
+   "sentence": "A larger firm plans to take over the company.",
+   "nodes": [
+    {
+     "fn": "subject",
+     "text": "A larger firm"
+    },
+    {
+     "fn": "verb",
+     "text": "plans",
+     "cons": "present simple, orang ketiga"
+    },
+    {
+     "fn": "clause",
+     "cons": "to-infinitive",
+     "kids": [
+      {
+       "fn": "verb",
+       "text": "to take over",
+       "cons": "to-infinitive, phrasal verb"
+      },
+      {
+       "fn": "object",
+       "text": "the company"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ref": "participles:why:client",
+   "sentence": "The client was interested in the offer.",
+   "nodes": [
+    {
+     "fn": "subject",
+     "text": "The client"
+    },
+    {
+     "fn": "verb",
+     "text": "was",
+     "cls": "verb",
+     "cons": "past simple"
+    },
+    {
+     "fn": "complement",
+     "text": "interested in the offer",
+     "cons": "partisipel lampau (-ed) sebagai kata sifat"
+    }
+   ]
+  },
+  {
+   "ref": "participles:why:part5",
+   "sentence": "The staff were shocked by the news.",
+   "nodes": [
+    {
+     "fn": "subject",
+     "text": "The staff"
+    },
+    {
+     "fn": "verb",
+     "text": "were",
+     "cls": "verb",
+     "cons": "past simple"
+    },
+    {
+     "fn": "complement",
+     "text": "shocked",
+     "cls": "adj",
+     "cons": "partisipel lampau (-ed) sebagai kata sifat"
+    },
+    {
+     "fn": "adverbial",
+     "text": "by the news"
+    }
+   ]
+  },
+  {
+   "ref": "participles:why:find",
+   "sentence": "Please find the document attached.",
+   "nodes": [
+    {
+     "fn": "adverbial",
+     "text": "Please",
+     "cls": "adv"
+    },
+    {
+     "fn": "verb",
+     "text": "find",
+     "cons": "kalimat perintah"
+    },
+    {
+     "fn": "object",
+     "text": "the document"
+    },
+    {
+     "fn": "complement",
+     "text": "attached",
+     "cls": "adj",
+     "cons": "partisipel lampau"
+    }
+   ]
+  },
+  {
+   "ref": "participles:rewrite:attached",
+   "sentence": "The attached report shows our sales.",
+   "nodes": [
+    {
+     "fn": "subject",
+     "text": "The attached report"
+    },
+    {
+     "fn": "verb",
+     "text": "shows",
+     "cons": "present simple, orang ketiga"
+    },
+    {
+     "fn": "object",
+     "text": "our sales"
+    }
+   ]
+  },
+  {
+   "ref": "participles:rewrite:waiting",
+   "sentence": "Employees waiting in the lobby should sign in.",
+   "nodes": [
+    {
+     "fn": "subject",
+     "text": "Employees",
+     "cls": "noun"
+    },
+    {
+     "fn": "modifier",
+     "text": "waiting in the lobby",
+     "cons": "partisipel sekarang (-ing)"
+    },
+    {
+     "fn": "verb",
+     "text": "should sign in",
+     "cons": "modal should, phrasal verb"
+    }
+   ]
+  },
+  {
+   "ref": "participles:rewrite:dangling",
+   "sentence": "Walking into the room, she noticed that the lights were off.",
+   "nodes": [
+    {
+     "fn": "clause",
+     "cons": "frasa partisipel sekarang",
+     "kids": [
+      {
+       "fn": "verb",
+       "text": "Walking",
+       "cons": "partisipel sekarang"
+      },
+      {
+       "fn": "adverbial",
+       "text": "into the room"
+      }
+     ]
+    },
+    {
+     "fn": "subject",
+     "text": "she",
+     "cls": "pron"
+    },
+    {
+     "fn": "verb",
+     "text": "noticed",
+     "cons": "past simple"
+    },
+    {
+     "fn": "clause",
+     "cons": "anak kalimat that",
+     "kids": [
+      {
+       "fn": "connector",
+       "text": "that",
+       "cls": "conj"
+      },
+      {
+       "fn": "subject",
+       "text": "the lights"
+      },
+      {
+       "fn": "verb",
+       "text": "were",
+       "cls": "verb",
+       "cons": "past simple"
+      },
+      {
+       "fn": "complement",
+       "text": "off",
+       "cls": "adj"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ref": "participles:rewrite:having",
+   "sentence": "Having finished the audit, the accountant sent the report to the board.",
+   "nodes": [
+    {
+     "fn": "clause",
+     "cons": "frasa partisipel perfect",
+     "kids": [
+      {
+       "fn": "verb",
+       "text": "Having finished",
+       "cons": "partisipel perfect"
+      },
+      {
+       "fn": "object",
+       "text": "the audit"
+      }
+     ]
+    },
+    {
+     "fn": "subject",
+     "text": "the accountant"
+    },
+    {
+     "fn": "verb",
+     "text": "sent",
+     "cons": "past simple"
+    },
+    {
+     "fn": "object",
+     "text": "the report"
+    },
+    {
+     "fn": "adverbial",
+     "text": "to the board"
+    }
+   ]
+  },
+  {
+   "ref": "participles:rewrite:damaged",
+   "sentence": "The goods damaged during shipping will be replaced.",
+   "nodes": [
+    {
+     "fn": "subject",
+     "text": "The goods"
+    },
+    {
+     "fn": "modifier",
+     "text": "damaged during shipping",
+     "cons": "partisipel lampau"
+    },
+    {
+     "fn": "verb",
+     "text": "will be replaced",
+     "cons": "future pasif"
+    }
+   ]
+  },
+  {
+   "ref": "participles:rewrite:find",
+   "sentence": "Please find the invoice attached.",
+   "nodes": [
+    {
+     "fn": "adverbial",
+     "text": "Please",
+     "cls": "adv"
+    },
+    {
+     "fn": "verb",
+     "text": "find",
+     "cons": "kalimat perintah"
+    },
+    {
+     "fn": "object",
+     "text": "the invoice"
+    },
+    {
+     "fn": "complement",
+     "text": "attached",
+     "cls": "adj",
+     "cons": "partisipel lampau"
+    }
+   ]
+  },
+  {
+   "ref": "participles:rewrite:results",
+   "sentence": "The results of the test were disappointing to the team.",
+   "nodes": [
+    {
+     "fn": "subject",
+     "text": "The results of the test"
+    },
+    {
+     "fn": "verb",
+     "text": "were",
+     "cls": "verb",
+     "cons": "past simple"
+    },
+    {
+     "fn": "complement",
+     "text": "disappointing to the team",
+     "cons": "partisipel sekarang (-ing) sebagai kata sifat"
+    }
+   ]
+  },
+  {
+   "ref": "participles:type:bore",
+   "sentence": "The training session was very boring.",
+   "nodes": [
+    {
+     "fn": "subject",
+     "text": "The training session"
+    },
+    {
+     "fn": "verb",
+     "text": "was",
+     "cls": "verb",
+     "cons": "past simple"
+    },
+    {
+     "fn": "complement",
+     "text": "very boring",
+     "cons": "kata sifat -ing (penyebab)"
+    }
+   ]
+  },
+  {
+   "ref": "participles:type:tire",
+   "sentence": "The tired workers took a short break.",
+   "nodes": [
+    {
+     "fn": "subject",
+     "text": "The tired workers"
+    },
+    {
+     "fn": "verb",
+     "text": "took",
+     "cons": "past simple"
+    },
+    {
+     "fn": "object",
+     "text": "a short break"
+    }
+   ]
+  },
+  {
+   "ref": "participles:type:revise",
+   "sentence": "Please sign the revised contract.",
+   "nodes": [
+    {
+     "fn": "adverbial",
+     "text": "Please",
+     "cls": "adv"
+    },
+    {
+     "fn": "verb",
+     "text": "sign",
+     "cons": "kalimat perintah"
+    },
+    {
+     "fn": "object",
+     "text": "the revised contract"
+    }
+   ]
+  },
+  {
+   "ref": "participles:type:grow",
+   "sentence": "The growing demand for solar panels surprised the factory.",
+   "nodes": [
+    {
+     "fn": "subject",
+     "text": "The growing demand for solar panels"
+    },
+    {
+     "fn": "verb",
+     "text": "surprised",
+     "cons": "past simple"
+    },
+    {
+     "fn": "object",
+     "text": "the factory"
+    }
+   ]
+  },
+  {
+   "ref": "participles:type:work",
+   "sentence": "The staff working the night shift will leave late.",
+   "nodes": [
+    {
+     "fn": "subject",
+     "text": "The staff"
+    },
+    {
+     "fn": "modifier",
+     "text": "working the night shift",
+     "cons": "partisipel sekarang (-ing)"
+    },
+    {
+     "fn": "verb",
+     "text": "will leave",
+     "cons": "future"
+    },
+    {
+     "fn": "adverbial",
+     "text": "late",
+     "cls": "adv"
+    }
+   ]
+  },
+  {
+   "ref": "vocab_workplace:w_borrow",
+   "sentence": "Could I borrow your stapler?",
+   "nodes": [
+    {
+     "fn": "verb",
+     "text": "Could",
+     "cls": "aux",
+     "cons": "modal, permintaan sopan"
+    },
+    {
+     "fn": "subject",
+     "text": "I",
+     "cls": "pron"
+    },
+    {
+     "fn": "verb",
+     "text": "borrow",
+     "cls": "verb"
+    },
+    {
+     "fn": "object",
+     "text": "your stapler"
+    }
+   ]
+  },
+  {
+   "ref": "vocab_workplace:w_employer",
+   "sentence": "The employer pays the employee every month.",
+   "nodes": [
+    {
+     "fn": "subject",
+     "text": "The employer"
+    },
+    {
+     "fn": "verb",
+     "text": "pays",
+     "cons": "present simple, orang ketiga"
+    },
+    {
+     "fn": "object",
+     "text": "the employee"
+    },
+    {
+     "fn": "adverbial",
+     "text": "every month"
+    }
+   ]
+  },
+  {
+   "ref": "vocab_workplace:r_overtime",
+   "sentence": "Staff who work overtime are paid at a higher rate.",
+   "nodes": [
+    {
+     "fn": "subject",
+     "text": "Staff",
+     "cls": "noun"
+    },
+    {
+     "fn": "clause",
+     "cons": "anak kalimat relatif",
+     "kids": [
+      {
+       "fn": "subject",
+       "text": "who",
+       "cls": "pron"
+      },
+      {
+       "fn": "verb",
+       "text": "work",
+       "cons": "present simple"
+      },
+      {
+       "fn": "adverbial",
+       "text": "overtime",
+       "cls": "adv"
+      }
+     ]
+    },
+    {
+     "fn": "verb",
+     "text": "are paid",
+     "cons": "present simple pasif"
+    },
+    {
+     "fn": "adverbial",
+     "text": "at a higher rate"
+    }
+   ]
+  },
+  {
+   "ref": "vocab_workplace:r_appoint",
+   "sentence": "The board appointed Ms. Lee as managing director.",
+   "nodes": [
+    {
+     "fn": "subject",
+     "text": "The board"
+    },
+    {
+     "fn": "verb",
+     "text": "appointed",
+     "cons": "past simple"
+    },
+    {
+     "fn": "object",
+     "text": "Ms. Lee"
+    },
+    {
+     "fn": "complement",
+     "text": "as managing director"
+    }
+   ]
+  },
+  {
+   "ref": "vocab_workplace:r_remind",
+   "sentence": "Please remind me to submit the form.",
+   "nodes": [
+    {
+     "fn": "adverbial",
+     "text": "Please",
+     "cls": "adv"
+    },
+    {
+     "fn": "verb",
+     "text": "remind",
+     "cons": "kalimat perintah"
+    },
+    {
+     "fn": "object",
+     "text": "me",
+     "cls": "pron"
+    },
+    {
+     "fn": "clause",
+     "cons": "to-infinitive",
+     "kids": [
+      {
+       "fn": "verb",
+       "text": "to submit",
+       "cons": "to-infinitive"
+      },
+      {
+       "fn": "object",
+       "text": "the form"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ref": "vocab_workplace:r_candidates",
+   "sentence": "All candidates must submit a résumé by Friday.",
+   "nodes": [
+    {
+     "fn": "subject",
+     "text": "All candidates"
+    },
+    {
+     "fn": "verb",
+     "text": "must submit",
+     "cons": "modal must"
+    },
+    {
+     "fn": "object",
+     "text": "a résumé"
+    },
+    {
+     "fn": "adverbial",
+     "text": "by Friday"
+    }
+   ]
+  },
+  {
+   "ref": "vocab_workplace:r_reimburse",
+   "sentence": "The company will reimburse employees for travel expenses.",
+   "nodes": [
+    {
+     "fn": "subject",
+     "text": "The company"
+    },
+    {
+     "fn": "verb",
+     "text": "will reimburse",
+     "cons": "future"
+    },
+    {
+     "fn": "object",
+     "text": "employees",
+     "cls": "noun"
+    },
+    {
+     "fn": "adverbial",
+     "text": "for travel expenses"
+    }
+   ]
+  },
+  {
+   "ref": "vocab_workplace:t_appoint",
+   "sentence": "The board will appoint Ms. Lee as director next week.",
+   "nodes": [
+    {
+     "fn": "subject",
+     "text": "The board"
+    },
+    {
+     "fn": "verb",
+     "text": "will appoint",
+     "cons": "future"
+    },
+    {
+     "fn": "object",
+     "text": "Ms. Lee"
+    },
+    {
+     "fn": "complement",
+     "text": "as director"
+    },
+    {
+     "fn": "adverbial",
+     "text": "next week"
+    }
+   ]
+  },
+  {
+   "ref": "vocab_workplace:t_resignation",
+   "sentence": "Mr. Cole submitted his resignation letter on Monday.",
+   "nodes": [
+    {
+     "fn": "subject",
+     "text": "Mr. Cole"
+    },
+    {
+     "fn": "verb",
+     "text": "submitted",
+     "cons": "past simple"
+    },
+    {
+     "fn": "object",
+     "text": "his resignation letter"
+    },
+    {
+     "fn": "adverbial",
+     "text": "on Monday"
+    }
+   ]
+  },
+  {
+   "ref": "vocab_workplace:t_reimbursement",
+   "sentence": "Please fill out a reimbursement form for your travel costs.",
+   "nodes": [
+    {
+     "fn": "adverbial",
+     "text": "Please",
+     "cls": "adv"
+    },
+    {
+     "fn": "verb",
+     "text": "fill out",
+     "cons": "kalimat perintah, phrasal verb"
+    },
+    {
+     "fn": "object",
+     "text": "a reimbursement form"
+    },
+    {
+     "fn": "modifier",
+     "text": "for your travel costs"
+    }
+   ]
+  },
+  {
+   "ref": "vocab_workplace:t_minutes",
+   "sentence": "Please send me the minutes of yesterday's meeting.",
+   "nodes": [
+    {
+     "fn": "adverbial",
+     "text": "Please",
+     "cls": "adv"
+    },
+    {
+     "fn": "verb",
+     "text": "send",
+     "cons": "kalimat perintah"
+    },
+    {
+     "fn": "object",
+     "text": "me",
+     "cls": "pron"
+    },
+    {
+     "fn": "object",
+     "text": "the minutes of yesterday's meeting"
+    }
+   ]
+  },
+  {
+   "ref": "vocab_business:why:economical",
+   "sentence": "This printer is very economical because it uses little ink.",
+   "nodes": [
+    {
+     "fn": "subject",
+     "text": "This printer"
+    },
+    {
+     "fn": "verb",
+     "text": "is",
+     "cls": "verb",
+     "cons": "present simple"
+    },
+    {
+     "fn": "complement",
+     "text": "very economical"
+    },
+    {
+     "fn": "clause",
+     "cons": "anak kalimat because",
+     "kids": [
+      {
+       "fn": "connector",
+       "text": "because",
+       "cls": "conj"
+      },
+      {
+       "fn": "subject",
+       "text": "it",
+       "cls": "pron"
+      },
+      {
+       "fn": "verb",
+       "text": "uses",
+       "cons": "present simple, orang ketiga"
+      },
+      {
+       "fn": "object",
+       "text": "little ink"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ref": "vocab_business:why:fare",
+   "sentence": "The bus fare from the station is $3.",
+   "nodes": [
+    {
+     "fn": "subject",
+     "text": "The bus fare from the station"
+    },
+    {
+     "fn": "verb",
+     "text": "is",
+     "cls": "verb",
+     "cons": "present simple"
+    },
+    {
+     "fn": "complement",
+     "text": "$3"
+    }
+   ]
+  }
+ ]
+}
