@@ -25231,6 +25231,2083 @@
         "would": "\"would\" menyatakan pengandaian."
       },
       "context": "Di kantor konsultan: seorang analis menyiapkan ringkasan untuk klien."
+    },
+    {
+      "id": "agreement:u1",
+      "concept": "agreement",
+      "format": "MCQ",
+      "diff": 900,
+      "prompt": "The manager ____ every report before the meeting.",
+      "options": [
+        "read",
+        "are reading",
+        "reads",
+        "reading"
+      ],
+      "answers": [
+        "reads"
+      ],
+      "why": "Subjek tunggal manager: reads.",
+      "whyWrong": {
+        "read": "\"read\" (tanpa -s) cocok dengan subjek jamak, bukan manager.",
+        "reading": "\"reading\" tanpa kata kerja bantu tidak membentuk predikat.",
+        "are reading": "\"are reading\" tidak cocok dengan subjek tunggal."
+      },
+      "context": "Di kantor cabang: seorang asisten menulis email singkat kepada atasannya."
+    },
+    {
+      "id": "agreement:u2",
+      "concept": "agreement",
+      "format": "MCQ",
+      "diff": 900,
+      "prompt": "The employees ____ in the conference room.",
+      "options": [
+        "was",
+        "has",
+        "is",
+        "are"
+      ],
+      "answers": [
+        "are"
+      ],
+      "why": "Subjek jamak employees: are.",
+      "whyWrong": {
+        "is": "\"is\" untuk subjek tunggal.",
+        "was": "\"was\" untuk subjek tunggal masa lalu.",
+        "has": "\"has\" bukan bentuk be dan tidak cocok sebagai predikat di sini."
+      },
+      "context": "Di bagian keuangan: seorang akuntan memeriksa laporan sebelum dikirim."
+    },
+    {
+      "id": "agreement:u3",
+      "concept": "agreement",
+      "format": "MCQ",
+      "diff": 900,
+      "prompt": "Our company ____ offices in three countries.",
+      "options": [
+        "having",
+        "have",
+        "are having",
+        "has"
+      ],
+      "answers": [
+        "has"
+      ],
+      "why": "Subjek tunggal company: has.",
+      "whyWrong": {
+        "have": "\"have\" untuk subjek jamak.",
+        "having": "\"having\" tanpa kata kerja bantu tidak membentuk predikat.",
+        "are having": "\"are having\" tidak cocok dengan subjek tunggal."
+      },
+      "context": "Di ruang arsip: seorang staf mencari berkas lama untuk atasannya."
+    },
+    {
+      "id": "agreement:u4",
+      "concept": "agreement",
+      "format": "MCQ",
+      "diff": 900,
+      "prompt": "The new computers ____ faster than the old ones.",
+      "options": [
+        "be",
+        "is",
+        "are",
+        "was"
+      ],
+      "answers": [
+        "are"
+      ],
+      "why": "Subjek jamak computers: are.",
+      "whyWrong": {
+        "is": "\"is\" untuk subjek tunggal.",
+        "was": "\"was\" untuk subjek tunggal masa lalu.",
+        "be": "\"be\" tidak dipakai langsung sebagai predikat kini."
+      },
+      "context": "Di agen perjalanan: seorang staf menjelaskan paket wisata kepada calon pelanggan."
+    },
+    {
+      "id": "agreement:u5",
+      "concept": "agreement",
+      "format": "MCQ",
+      "diff": 900,
+      "prompt": "My colleague ____ to the office by train.",
+      "options": [
+        "are traveling",
+        "travel",
+        "travels",
+        "have traveled"
+      ],
+      "answers": [
+        "travels"
+      ],
+      "why": "Subjek tunggal colleague: travels.",
+      "whyWrong": {
+        "travel": "\"travel\" (tanpa -s) cocok dengan subjek jamak.",
+        "are traveling": "\"are traveling\" tidak cocok dengan subjek tunggal.",
+        "have traveled": "\"have traveled\" tidak cocok dengan subjek tunggal."
+      },
+      "context": "Di bagian personalia: seorang staf menyiapkan dokumen untuk karyawan baru."
+    },
+    {
+      "id": "agreement:u6",
+      "concept": "agreement",
+      "format": "MCQ",
+      "diff": 950,
+      "prompt": "One of the clients ____ a complaint yesterday.",
+      "options": [
+        "were making",
+        "have made",
+        "make",
+        "made"
+      ],
+      "answers": [
+        "made"
+      ],
+      "why": "Subjek one (tunggal) dan lampau: made (tidak berubah menurut subjek).",
+      "whyWrong": {
+        "make": "\"make\" adalah bentuk kini dan tidak cocok dengan yesterday.",
+        "were making": "\"were making\" tidak cocok dengan subjek one.",
+        "have made": "\"have made\" tidak cocok dengan subjek one dan dengan yesterday."
+      },
+      "context": "Di kafetaria kantor: dua rekan membahas rencana acara akhir bulan."
+    },
+    {
+      "id": "agreement:u7",
+      "concept": "agreement",
+      "format": "MCQ",
+      "diff": 950,
+      "prompt": "The list of items ____ attached to the email.",
+      "options": [
+        "is",
+        "be",
+        "were",
+        "are"
+      ],
+      "answers": [
+        "is"
+      ],
+      "why": "Subjek list (tunggal): is.",
+      "whyWrong": {
+        "are": "\"are\" mengikuti items yang dekat dengan kata kerja, padahal subjeknya list.",
+        "were": "\"were\" untuk subjek jamak masa lalu.",
+        "be": "\"be\" tidak dipakai langsung sebagai predikat kini."
+      },
+      "context": "Di restoran: pelayan menjelaskan menu hari ini kepada rombongan tamu."
+    },
+    {
+      "id": "agreement:u8",
+      "concept": "agreement",
+      "format": "MCQ",
+      "diff": 950,
+      "prompt": "The directors of the company ____ meeting next week.",
+      "options": [
+        "are",
+        "was",
+        "has",
+        "is"
+      ],
+      "answers": [
+        "are"
+      ],
+      "why": "Subjek jamak directors: are.",
+      "whyWrong": {
+        "is": "\"is\" mengikuti company yang tunggal, padahal subjeknya directors.",
+        "was": "\"was\" menunjuk masa lalu.",
+        "has": "\"has\" bukan bentuk be."
+      },
+      "context": "Di ruang tunggu: seorang tamu membaca pengumuman yang ditempel di dinding."
+    },
+    {
+      "id": "agreement:u9",
+      "concept": "agreement",
+      "format": "MCQ",
+      "diff": 950,
+      "prompt": "Each of the employees ____ a security badge.",
+      "options": [
+        "having",
+        "are having",
+        "have",
+        "has"
+      ],
+      "answers": [
+        "has"
+      ],
+      "why": "Each (of) tunggal: has.",
+      "whyWrong": {
+        "have": "\"have\" cocok dengan subjek jamak.",
+        "are having": "\"are having\" tidak cocok dengan each.",
+        "having": "\"having\" tanpa kata kerja bantu tidak membentuk predikat."
+      },
+      "context": "Di ruang rapat kantor: seorang staf membaca ulang catatan sebelum presentasi dimulai."
+    },
+    {
+      "id": "agreement:u10",
+      "concept": "agreement",
+      "format": "MCQ",
+      "diff": 950,
+      "prompt": "Neither of the proposals ____ acceptable.",
+      "options": [
+        "were",
+        "is",
+        "are",
+        "have been"
+      ],
+      "answers": [
+        "is"
+      ],
+      "why": "Neither of tunggal: is.",
+      "whyWrong": {
+        "are": "\"are\" cocok dengan subjek jamak.",
+        "were": "\"were\" cocok dengan subjek jamak masa lalu.",
+        "have been": "\"have been\" cocok dengan subjek jamak."
+      },
+      "context": "Di gudang: seorang pegawai mencatat barang yang baru datang."
+    },
+    {
+      "id": "agreement:u11",
+      "concept": "agreement",
+      "format": "MCQ",
+      "diff": 950,
+      "prompt": "The staff members ____ a meeting every Monday.",
+      "options": [
+        "has",
+        "is having",
+        "having",
+        "have"
+      ],
+      "answers": [
+        "have"
+      ],
+      "why": "Subjek jamak staff members: have.",
+      "whyWrong": {
+        "has": "\"has\" untuk subjek tunggal.",
+        "is having": "\"is having\" tidak cocok dengan subjek jamak.",
+        "having": "\"having\" tanpa kata kerja bantu tidak membentuk predikat."
+      },
+      "context": "Di stasiun: seorang petugas membacakan informasi jadwal kepada penumpang."
+    },
+    {
+      "id": "agreement:u12",
+      "concept": "agreement",
+      "format": "MCQ",
+      "diff": 1000,
+      "prompt": "The price of the tickets ____ twice this year.",
+      "options": [
+        "have increased",
+        "are increasing",
+        "has increased",
+        "increase"
+      ],
+      "answers": [
+        "has increased"
+      ],
+      "why": "Subjek price (tunggal): has increased.",
+      "whyWrong": {
+        "have increased": "\"have increased\" mengikuti tickets, padahal subjeknya price.",
+        "are increasing": "\"are increasing\" tidak cocok dengan subjek tunggal.",
+        "increase": "\"increase\" (tanpa -s) tidak cocok dengan subjek tunggal."
+      },
+      "context": "Di acara konferensi: panitia menyampaikan pengumuman kepada para peserta."
+    },
+    {
+      "id": "agreement:u13",
+      "concept": "agreement",
+      "format": "MCQ",
+      "diff": 1000,
+      "prompt": "A number of customers ____ complained about the delay.",
+      "options": [
+        "have",
+        "is",
+        "has",
+        "was"
+      ],
+      "answers": [
+        "have"
+      ],
+      "why": "A number of + jamak: have.",
+      "whyWrong": {
+        "has": "\"has\" untuk subjek tunggal.",
+        "is": "\"is\" untuk subjek tunggal dan bukan kata kerja utama di sini.",
+        "was": "\"was\" untuk subjek tunggal masa lalu."
+      },
+      "context": "Di rapat mingguan: seorang manajer meninjau agenda bersama timnya."
+    },
+    {
+      "id": "agreement:u14",
+      "concept": "agreement",
+      "format": "MCQ",
+      "diff": 1000,
+      "prompt": "The number of complaints ____ decreased this month.",
+      "options": [
+        "have",
+        "are",
+        "has",
+        "were"
+      ],
+      "answers": [
+        "has"
+      ],
+      "why": "The number of tunggal: has decreased.",
+      "whyWrong": {
+        "have": "\"have\" cocok dengan subjek jamak (a number of).",
+        "are": "\"are\" tidak cocok dengan subjek tunggal.",
+        "were": "\"were\" tidak cocok dengan subjek tunggal."
+      },
+      "context": "Di bandara: seorang penumpang membaca papan pengumuman sambil menunggu penerbangan."
+    },
+    {
+      "id": "agreement:u15",
+      "concept": "agreement",
+      "format": "MCQ",
+      "diff": 1000,
+      "prompt": "Everyone in the team ____ the new schedule.",
+      "options": [
+        "know",
+        "have known",
+        "are knowing",
+        "knows"
+      ],
+      "answers": [
+        "knows"
+      ],
+      "why": "Everyone tunggal: knows.",
+      "whyWrong": {
+        "know": "\"know\" cocok dengan subjek jamak.",
+        "are knowing": "\"are knowing\" tidak lazim dan tidak cocok.",
+        "have known": "\"have known\" cocok dengan subjek jamak."
+      },
+      "context": "Di toko: seorang pelanggan bertanya kepada pramuniaga tentang pesanannya."
+    },
+    {
+      "id": "agreement:u16",
+      "concept": "agreement",
+      "format": "MCQ",
+      "diff": 1000,
+      "prompt": "The committee ____ its decision on Friday.",
+      "options": [
+        "announce",
+        "have announced",
+        "announced",
+        "were announcing"
+      ],
+      "answers": [
+        "announced"
+      ],
+      "why": "Committee dipakai sebagai satu kesatuan dengan its; lampau: announced.",
+      "whyWrong": {
+        "announce": "\"announce\" adalah bentuk dasar kini.",
+        "were announcing": "\"were announcing\" memperlakukan committee sebagai jamak, padahal ada its.",
+        "have announced": "\"have announced\" memperlakukan committee sebagai jamak, padahal ada its."
+      },
+      "context": "Di pabrik: seorang penyelia memeriksa laporan produksi akhir shift."
+    },
+    {
+      "id": "agreement:u17",
+      "concept": "agreement",
+      "format": "MCQ",
+      "diff": 1000,
+      "prompt": "Both the manager and the assistant ____ at the conference.",
+      "options": [
+        "is",
+        "was",
+        "are",
+        "has"
+      ],
+      "answers": [
+        "are"
+      ],
+      "why": "Both ... and: subjek jamak: are.",
+      "whyWrong": {
+        "is": "\"is\" untuk subjek tunggal.",
+        "was": "\"was\" untuk subjek tunggal masa lalu.",
+        "has": "\"has\" bukan bentuk be."
+      },
+      "context": "Di ruang IT: seorang teknisi menjelaskan masalah jaringan kepada pengguna."
+    },
+    {
+      "id": "agreement:u18",
+      "concept": "agreement",
+      "format": "MCQ",
+      "diff": 1000,
+      "prompt": "The doctor or the nurses ____ available to answer questions.",
+      "options": [
+        "is",
+        "are",
+        "was",
+        "has been"
+      ],
+      "answers": [
+        "are"
+      ],
+      "why": "Either/or: be mengikuti subjek terdekat (nurses jamak): are.",
+      "whyWrong": {
+        "is": "\"is\" mengikuti subjek tunggal yang jauh.",
+        "was": "\"was\" mengikuti subjek tunggal dan menunjuk masa lalu.",
+        "has been": "\"has been\" mengikuti subjek tunggal."
+      },
+      "context": "Di ruang kerja bersama: dua rekan berdiskusi soal jadwal proyek minggu ini."
+    },
+    {
+      "id": "agreement:u19",
+      "concept": "agreement",
+      "format": "MCQ",
+      "diff": 1000,
+      "prompt": "There ____ several reasons for the delay.",
+      "options": [
+        "was",
+        "is",
+        "has",
+        "are"
+      ],
+      "answers": [
+        "are"
+      ],
+      "why": "Setelah There, be mengikuti benda sesudahnya: reasons jamak: are.",
+      "whyWrong": {
+        "is": "\"is\" untuk benda tunggal.",
+        "was": "\"was\" untuk benda tunggal masa lalu.",
+        "has": "\"has\" bukan bentuk be."
+      },
+      "context": "Di bagian pemasaran: seorang staf menyusun pengumuman produk baru."
+    },
+    {
+      "id": "agreement:u20",
+      "concept": "agreement",
+      "format": "MCQ",
+      "diff": 1050,
+      "prompt": "The news about the merger ____ surprising.",
+      "options": [
+        "is",
+        "are",
+        "have been",
+        "were"
+      ],
+      "answers": [
+        "is"
+      ],
+      "why": "News tak terhitung (tunggal): is.",
+      "whyWrong": {
+        "are": "\"are\" memperlakukan news sebagai jamak.",
+        "were": "\"were\" memperlakukan news sebagai jamak.",
+        "have been": "\"have been\" memperlakukan news sebagai jamak."
+      },
+      "context": "Di bank: seorang nasabah mengisi formulir dibantu petugas."
+    },
+    {
+      "id": "agreement:u21",
+      "concept": "agreement",
+      "format": "MCQ",
+      "diff": 1050,
+      "prompt": "Economics ____ a required course for all business students.",
+      "options": [
+        "have been",
+        "were",
+        "is",
+        "are"
+      ],
+      "answers": [
+        "is"
+      ],
+      "why": "Economics (bidang ilmu) tunggal: is.",
+      "whyWrong": {
+        "are": "\"are\" tertipu akhiran -s.",
+        "were": "\"were\" tertipu akhiran -s.",
+        "have been": "\"have been\" tertipu akhiran -s."
+      },
+      "context": "Di kantor pengiriman: seorang staf memberi tahu pelanggan status kiriman barangnya."
+    },
+    {
+      "id": "agreement:u22",
+      "concept": "agreement",
+      "format": "MCQ",
+      "diff": 1050,
+      "prompt": "Ten thousand dollars ____ a lot of money for a small business.",
+      "options": [
+        "are",
+        "have been",
+        "is",
+        "were"
+      ],
+      "answers": [
+        "is"
+      ],
+      "why": "Jumlah uang dipandang satu satuan: is.",
+      "whyWrong": {
+        "are": "\"are\" memperlakukan dollars secara terpisah.",
+        "were": "\"were\" memperlakukan dollars secara terpisah.",
+        "have been": "\"have been\" memperlakukan dollars secara terpisah."
+      },
+      "context": "Di meja resepsionis: petugas menjawab pertanyaan seorang tamu yang baru tiba."
+    },
+    {
+      "id": "agreement:u23",
+      "concept": "agreement",
+      "format": "MCQ",
+      "diff": 1050,
+      "prompt": "The manager, as well as her assistants, ____ responsible for the project.",
+      "options": [
+        "is",
+        "are",
+        "have been",
+        "were"
+      ],
+      "answers": [
+        "is"
+      ],
+      "why": "As well as tidak menambah subjek; subjeknya the manager: is.",
+      "whyWrong": {
+        "are": "\"are\" mengikuti her assistants, padahal tidak menjadi subjek.",
+        "were": "\"were\" untuk subjek jamak masa lalu.",
+        "have been": "\"have been\" untuk subjek jamak."
+      },
+      "context": "Di ruang pelatihan: seorang instruktur menuliskan contoh kalimat di papan tulis."
+    },
+    {
+      "id": "agreement:u24",
+      "concept": "agreement",
+      "format": "MCQ",
+      "diff": 1050,
+      "prompt": "The documents that I sent you yesterday ____ important.",
+      "options": [
+        "has been",
+        "are",
+        "was",
+        "is"
+      ],
+      "answers": [
+        "are"
+      ],
+      "why": "Subjeknya documents (jamak): are.",
+      "whyWrong": {
+        "is": "\"is\" mengikuti kata ganti I atau yesterday secara keliru.",
+        "was": "\"was\" untuk subjek tunggal masa lalu.",
+        "has been": "\"has been\" untuk subjek tunggal."
+      },
+      "context": "Di kantor pos: seorang petugas menjelaskan cara mengirim paket ke luar negeri."
+    },
+    {
+      "id": "agreement:u25",
+      "concept": "agreement",
+      "format": "MCQ",
+      "diff": 1100,
+      "prompt": "Either the supervisor or the interns ____ responsible for the delay.",
+      "options": [
+        "has been",
+        "is",
+        "was",
+        "are"
+      ],
+      "answers": [
+        "are"
+      ],
+      "why": "Subjek terdekat interns (jamak): are.",
+      "whyWrong": {
+        "is": "\"is\" mengikuti supervisor yang jauh.",
+        "was": "\"was\" mengikuti supervisor yang jauh dan menunjuk masa lalu.",
+        "has been": "\"has been\" mengikuti supervisor yang jauh."
+      },
+      "context": "Di klinik: resepsionis mencatat janji temu seorang pasien."
+    },
+    {
+      "id": "agreement:u26",
+      "concept": "agreement",
+      "format": "MCQ",
+      "diff": 1100,
+      "prompt": "The majority of the employees ____ in favor of the proposal.",
+      "options": [
+        "are",
+        "is",
+        "has been",
+        "was"
+      ],
+      "answers": [
+        "are"
+      ],
+      "why": "Majority of + jamak umumnya jamak: are.",
+      "whyWrong": {
+        "is": "\"is\" memperlakukan majority sebagai tunggal.",
+        "was": "\"was\" memperlakukan majority sebagai tunggal.",
+        "has been": "\"has been\" memperlakukan majority sebagai tunggal."
+      },
+      "context": "Di kantor konsultan: seorang analis menyiapkan ringkasan untuk klien."
+    },
+    {
+      "id": "agreement:u27",
+      "concept": "agreement",
+      "format": "MCQ",
+      "diff": 1100,
+      "prompt": "The quality of our products ____ improved significantly.",
+      "options": [
+        "have",
+        "are",
+        "has",
+        "were"
+      ],
+      "answers": [
+        "has"
+      ],
+      "why": "Subjek quality (tunggal): has improved.",
+      "whyWrong": {
+        "have": "\"have\" mengikuti products yang dekat dengan kata kerja.",
+        "are": "\"are\" tidak cocok dengan subjek tunggal.",
+        "were": "\"were\" tidak cocok dengan subjek tunggal."
+      },
+      "context": "Di hotel: petugas front office menjelaskan fasilitas kepada tamu yang baru check-in."
+    },
+    {
+      "id": "agreement:u28",
+      "concept": "agreement",
+      "format": "MCQ",
+      "diff": 1100,
+      "prompt": "Mr. Kim and Ms. Lee, who ____ in the sales department, will attend.",
+      "options": [
+        "is working",
+        "has worked",
+        "works",
+        "work"
+      ],
+      "answers": [
+        "work"
+      ],
+      "why": "Who menggantikan Mr. Kim and Ms. Lee (jamak): work.",
+      "whyWrong": {
+        "works": "\"works\" tidak cocok dengan antecedent jamak.",
+        "is working": "\"is working\" tidak cocok dengan antecedent jamak.",
+        "has worked": "\"has worked\" tidak cocok dengan antecedent jamak."
+      },
+      "context": "Di kelas bahasa Inggris: seorang murid membaca kalimat latihan dengan suara keras."
+    },
+    {
+      "id": "agreement:u29",
+      "concept": "agreement",
+      "format": "MCQ",
+      "diff": 1100,
+      "prompt": "A series of meetings ____ scheduled for next week.",
+      "options": [
+        "has been",
+        "were",
+        "have been",
+        "are"
+      ],
+      "answers": [
+        "has been"
+      ],
+      "why": "A series of tunggal: has been.",
+      "whyWrong": {
+        "have been": "\"have been\" mengikuti meetings yang dekat.",
+        "are": "\"are\" mengikuti meetings yang dekat.",
+        "were": "\"were\" mengikuti meetings yang dekat."
+      },
+      "context": "Di perpustakaan kantor: seorang karyawan menyalin informasi dari sebuah brosur."
+    },
+    {
+      "id": "agreement:u30",
+      "concept": "agreement",
+      "format": "MCQ",
+      "diff": 1150,
+      "prompt": "The employee, along with the managers, ____ invited to the dinner.",
+      "options": [
+        "were",
+        "are",
+        "have been",
+        "is"
+      ],
+      "answers": [
+        "is"
+      ],
+      "why": "Subjek employee tunggal: is.",
+      "whyWrong": {
+        "are": "\"are\" mengikuti the managers yang bukan subjek.",
+        "were": "\"were\" untuk subjek jamak masa lalu.",
+        "have been": "\"have been\" untuk subjek jamak."
+      },
+      "context": "Di toko buku: seorang pembeli bertanya tentang buku yang baru terbit."
+    },
+    {
+      "id": "agreement:u31",
+      "concept": "agreement",
+      "format": "MCQ",
+      "diff": 1150,
+      "prompt": "Each employee and each manager ____ required to attend the training.",
+      "options": [
+        "have been",
+        "are",
+        "is",
+        "were"
+      ],
+      "answers": [
+        "is"
+      ],
+      "why": "Each ... and each tetap tunggal: is.",
+      "whyWrong": {
+        "are": "\"are\" memperlakukan subjek sebagai jamak.",
+        "were": "\"were\" memperlakukan subjek sebagai jamak.",
+        "have been": "\"have been\" memperlakukan subjek sebagai jamak."
+      },
+      "context": "Di kantor cabang: seorang asisten menulis email singkat kepada atasannya."
+    },
+    {
+      "id": "agreement:u32",
+      "concept": "agreement",
+      "format": "ERROR",
+      "diff": 900,
+      "prompt": "Mana bagian yang salah? \"The manager are late for the meeting.\"",
+      "options": [
+        "The manager",
+        "are",
+        "late",
+        "for the meeting"
+      ],
+      "answers": [
+        "are"
+      ],
+      "why": "Manager tunggal: is.",
+      "whyWrong": {
+        "The manager": "\"The manager\" benar sebagai subjek tunggal.",
+        "late": "\"late\" benar sebagai kata sifat.",
+        "for the meeting": "\"for the meeting\" benar sebagai pelengkap."
+      },
+      "context": "Di bagian keuangan: seorang akuntan memeriksa laporan sebelum dikirim."
+    },
+    {
+      "id": "agreement:u33",
+      "concept": "agreement",
+      "format": "ERROR",
+      "diff": 950,
+      "prompt": "Mana bagian yang salah? \"The documents on the desk is mine.\"",
+      "options": [
+        "The documents",
+        "on the desk",
+        "is",
+        "mine"
+      ],
+      "answers": [
+        "is"
+      ],
+      "why": "Subjeknya documents (jamak): are.",
+      "whyWrong": {
+        "The documents": "\"The documents\" benar sebagai subjek jamak.",
+        "on the desk": "\"on the desk\" benar sebagai pelengkap.",
+        "mine": "\"mine\" benar sebagai kata ganti milik."
+      },
+      "context": "Di ruang arsip: seorang staf mencari berkas lama untuk atasannya."
+    },
+    {
+      "id": "agreement:u34",
+      "concept": "agreement",
+      "format": "ERROR",
+      "diff": 1000,
+      "prompt": "Mana bagian yang salah? \"Each of the employees have a badge.\"",
+      "options": [
+        "Each of",
+        "the employees",
+        "have",
+        "a badge"
+      ],
+      "answers": [
+        "have"
+      ],
+      "why": "Each (of) tunggal: has.",
+      "whyWrong": {
+        "Each of": "\"Each of\" benar sebagai pembuka.",
+        "the employees": "\"the employees\" benar sebagai pelengkap.",
+        "a badge": "\"a badge\" benar sebagai objek."
+      },
+      "context": "Di agen perjalanan: seorang staf menjelaskan paket wisata kepada calon pelanggan."
+    },
+    {
+      "id": "agreement:u35",
+      "concept": "agreement",
+      "format": "ERROR",
+      "diff": 1000,
+      "prompt": "Mana bagian yang salah? \"The number of applicants are growing.\"",
+      "options": [
+        "The number of",
+        "applicants",
+        "are",
+        "growing"
+      ],
+      "answers": [
+        "are"
+      ],
+      "why": "The number of tunggal: is growing.",
+      "whyWrong": {
+        "The number of": "\"The number of\" benar sebagai pembuka subjek.",
+        "applicants": "\"applicants\" benar sebagai kata benda jamak.",
+        "growing": "\"growing\" benar sebagai bentuk -ing."
+      },
+      "context": "Di bagian personalia: seorang staf menyiapkan dokumen untuk karyawan baru."
+    },
+    {
+      "id": "agreement:u36",
+      "concept": "agreement",
+      "format": "ERROR",
+      "diff": 1050,
+      "prompt": "Mana bagian yang salah? \"Neither the manager nor the assistants was present.\"",
+      "options": [
+        "Neither",
+        "the manager",
+        "the assistants",
+        "was present"
+      ],
+      "answers": [
+        "was present"
+      ],
+      "why": "Subjek terdekat assistants jamak: were present.",
+      "whyWrong": {
+        "Neither": "\"Neither\" benar sebagai pembuka.",
+        "the manager": "\"the manager\" benar sebagai subjek pertama.",
+        "the assistants": "\"the assistants\" benar sebagai subjek kedua."
+      },
+      "context": "Di kafetaria kantor: dua rekan membahas rencana acara akhir bulan."
+    },
+    {
+      "id": "agreement:u37",
+      "concept": "agreement",
+      "format": "ERROR",
+      "diff": 1100,
+      "prompt": "Mana bagian yang salah? \"A list of requirements are posted on the wall.\"",
+      "options": [
+        "A list",
+        "of requirements",
+        "are",
+        "posted on the wall"
+      ],
+      "answers": [
+        "are"
+      ],
+      "why": "Subjek list (tunggal): is posted.",
+      "whyWrong": {
+        "A list": "\"A list\" benar sebagai subjek tunggal.",
+        "of requirements": "\"of requirements\" benar sebagai pelengkap.",
+        "posted on the wall": "\"posted on the wall\" benar sebagai pelengkap."
+      },
+      "context": "Di restoran: pelayan menjelaskan menu hari ini kepada rombongan tamu."
+    },
+    {
+      "id": "agreement:u38",
+      "concept": "agreement",
+      "format": "WHY",
+      "diff": 1000,
+      "prompt": "Kenapa \"A list of items is attached\" memakai is?",
+      "options": [
+        "Karena attached kata benda",
+        "Karena subjeknya list (tunggal), bukan items",
+        "Karena items kata kerja"
+      ],
+      "answers": [
+        "Karena subjeknya list (tunggal), bukan items"
+      ],
+      "why": "Kata kerja mengikuti subjek utama.",
+      "whyWrong": {
+        "Karena items kata kerja": "Items adalah kata benda jamak, bukan kata kerja.",
+        "Karena attached kata benda": "Attached adalah participle, bukan kata benda."
+      },
+      "context": "Di ruang tunggu: seorang tamu membaca pengumuman yang ditempel di dinding."
+    },
+    {
+      "id": "agreement:u39",
+      "concept": "agreement",
+      "format": "WHY",
+      "diff": 1050,
+      "prompt": "Kenapa \"Neither of the options is suitable\" memakai is?",
+      "options": [
+        "Karena suitable kata kerja",
+        "Karena options tunggal",
+        "Karena neither (of) diperlakukan tunggal"
+      ],
+      "answers": [
+        "Karena neither (of) diperlakukan tunggal"
+      ],
+      "why": "Neither (of) tunggal.",
+      "whyWrong": {
+        "Karena options tunggal": "Options jamak, tetapi bukan subjek.",
+        "Karena suitable kata kerja": "Suitable adalah kata sifat, bukan kata kerja."
+      },
+      "context": "Di ruang rapat kantor: seorang staf membaca ulang catatan sebelum presentasi dimulai."
+    },
+    {
+      "id": "agreement:u40",
+      "concept": "agreement",
+      "format": "REWRITE",
+      "diff": 1100,
+      "prompt": "Mana kalimat yang benar? Posisi: banyak karyawan mengajukan keluhan.",
+      "options": [
+        "A number of employees have filed complaints.",
+        "A number of employees is filing complaints.",
+        "A number of employees has filed complaints."
+      ],
+      "answers": [
+        "A number of employees have filed complaints."
+      ],
+      "why": "A number of + jamak: have.",
+      "whyWrong": {
+        "A number of employees has filed complaints.": "\"has\" untuk subjek tunggal; a number of jamak.",
+        "A number of employees is filing complaints.": "\"is filing\" untuk subjek tunggal."
+      },
+      "context": "Di gudang: seorang pegawai mencatat barang yang baru datang."
+    },
+    {
+      "id": "agreement:u41",
+      "concept": "agreement",
+      "format": "MCQ",
+      "diff": 900,
+      "prompt": "The weather in these cities ____ very hot in summer.",
+      "options": [
+        "be",
+        "are",
+        "is",
+        "were being"
+      ],
+      "answers": [
+        "is"
+      ],
+      "why": "Subjeknya the weather (tunggal): is.",
+      "whyWrong": {
+        "are": "\"are\" mengikuti cities yang dekat dengan kata kerja.",
+        "be": "\"be\" tidak dipakai langsung sebagai predikat kini.",
+        "were being": "\"were being\" menunjuk masa lalu."
+      },
+      "context": "Di stasiun: seorang petugas membacakan informasi jadwal kepada penumpang."
+    },
+    {
+      "id": "agreement:u42",
+      "concept": "agreement",
+      "format": "MCQ",
+      "diff": 950,
+      "prompt": "The customers who ____ the survey will receive a gift.",
+      "options": [
+        "has completed",
+        "completes",
+        "complete",
+        "is completing"
+      ],
+      "answers": [
+        "complete"
+      ],
+      "why": "Who menggantikan customers (jamak): complete.",
+      "whyWrong": {
+        "completes": "\"completes\" tidak cocok dengan antecedent jamak.",
+        "is completing": "\"is completing\" tidak cocok dengan antecedent jamak.",
+        "has completed": "\"has completed\" tidak cocok dengan antecedent jamak."
+      },
+      "context": "Di acara konferensi: panitia menyampaikan pengumuman kepada para peserta."
+    },
+    {
+      "id": "agreement:u43",
+      "concept": "agreement",
+      "format": "MCQ",
+      "diff": 1000,
+      "prompt": "Every manager and every assistant ____ expected to attend.",
+      "options": [
+        "is",
+        "were",
+        "are",
+        "have been"
+      ],
+      "answers": [
+        "is"
+      ],
+      "why": "Every ... and every tetap tunggal: is.",
+      "whyWrong": {
+        "are": "\"are\" memperlakukan subjek sebagai jamak.",
+        "were": "\"were\" memperlakukan subjek sebagai jamak.",
+        "have been": "\"have been\" memperlakukan subjek sebagai jamak."
+      },
+      "context": "Di rapat mingguan: seorang manajer meninjau agenda bersama timnya."
+    },
+    {
+      "id": "agreement:u44",
+      "concept": "agreement",
+      "format": "MCQ",
+      "diff": 1100,
+      "prompt": "The CEO and president of the company ____ retiring next year.",
+      "options": [
+        "are",
+        "is",
+        "were",
+        "have been"
+      ],
+      "answers": [
+        "is"
+      ],
+      "why": "Satu orang dengan dua jabatan (satu artikel the): is.",
+      "whyWrong": {
+        "are": "\"are\" mengira dua orang, padahal artikel the hanya satu.",
+        "were": "\"were\" mengira dua orang dan menunjuk masa lalu.",
+        "have been": "\"have been\" mengira dua orang."
+      },
+      "context": "Di bandara: seorang penumpang membaca papan pengumuman sambil menunggu penerbangan."
+    },
+    {
+      "id": "perfecttense:u1",
+      "concept": "perfecttense",
+      "format": "MCQ",
+      "diff": 900,
+      "prompt": "I ____ in this company for five years.",
+      "options": [
+        "am working",
+        "have worked",
+        "work",
+        "worked"
+      ],
+      "answers": [
+        "have worked"
+      ],
+      "why": "For + durasi yang berlanjut sampai sekarang: have worked.",
+      "whyWrong": {
+        "worked": "Simple past menunjukkan selesai di masa lalu.",
+        "am working": "\"am working\" tidak lazim dengan for five years.",
+        "work": "Simple present tidak menyatakan durasi hingga sekarang."
+      },
+      "context": "Di kelas bahasa Inggris: seorang murid membaca kalimat latihan dengan suara keras."
+    },
+    {
+      "id": "perfecttense:u2",
+      "concept": "perfecttense",
+      "format": "MCQ",
+      "diff": 900,
+      "prompt": "She ____ here since 2020.",
+      "options": [
+        "is worked",
+        "has worked",
+        "worked",
+        "works"
+      ],
+      "answers": [
+        "has worked"
+      ],
+      "why": "Since + titik awal: has worked.",
+      "whyWrong": {
+        "worked": "Simple past tidak cocok dengan since.",
+        "works": "Simple present tidak menyatakan durasi hingga sekarang.",
+        "is worked": "\"is worked\" tidak tata bahasa."
+      },
+      "context": "Di perpustakaan kantor: seorang karyawan menyalin informasi dari sebuah brosur."
+    },
+    {
+      "id": "perfecttense:u3",
+      "concept": "perfecttense",
+      "format": "MCQ",
+      "diff": 900,
+      "prompt": "____ you ever visited Japan?",
+      "options": [
+        "Are",
+        "Did",
+        "Have",
+        "Do"
+      ],
+      "answers": [
+        "Have"
+      ],
+      "why": "Pengalaman: Have you ever visited?",
+      "whyWrong": {
+        "Did": "\"Did you ever visit\" memakai bentuk dasar visit, bukan visited.",
+        "Are": "\"Are you ever visited\" tidak tata bahasa.",
+        "Do": "\"Do you ever visited\" tidak tata bahasa."
+      },
+      "context": "Di toko buku: seorang pembeli bertanya tentang buku yang baru terbit."
+    },
+    {
+      "id": "perfecttense:u4",
+      "concept": "perfecttense",
+      "format": "MCQ",
+      "diff": 950,
+      "prompt": "They ____ the contract yet.",
+      "options": [
+        "have not signed",
+        "did not signed",
+        "do not signed",
+        "are not sign"
+      ],
+      "answers": [
+        "have not signed"
+      ],
+      "why": "Yet dalam negatif: have not signed.",
+      "whyWrong": {
+        "did not signed": "\"did not signed\" salah karena setelah did bentuk dasar.",
+        "are not sign": "\"are not sign\" tidak tata bahasa.",
+        "do not signed": "\"do not signed\" tidak tata bahasa."
+      },
+      "context": "Di kantor cabang: seorang asisten menulis email singkat kepada atasannya."
+    },
+    {
+      "id": "perfecttense:u5",
+      "concept": "perfecttense",
+      "format": "MCQ",
+      "diff": 950,
+      "prompt": "The manager ____ in Tokyo since last Monday.",
+      "options": [
+        "was",
+        "is being",
+        "be",
+        "has been"
+      ],
+      "answers": [
+        "has been"
+      ],
+      "why": "Since + titik awal: has been.",
+      "whyWrong": {
+        "was": "\"was\" tidak cocok dengan since.",
+        "is being": "\"is being\" tidak lazim di sini.",
+        "be": "\"be\" tidak dipakai langsung sebagai predikat."
+      },
+      "context": "Di bagian keuangan: seorang akuntan memeriksa laporan sebelum dikirim."
+    },
+    {
+      "id": "perfecttense:u6",
+      "concept": "perfecttense",
+      "format": "MCQ",
+      "diff": 950,
+      "prompt": "I ____ him since we met at the conference.",
+      "options": [
+        "knew",
+        "am knowing",
+        "have known",
+        "know"
+      ],
+      "answers": [
+        "have known"
+      ],
+      "why": "Since + titik awal dengan state verb: have known.",
+      "whyWrong": {
+        "know": "\"know\" tidak menyatakan durasi hingga sekarang dengan since.",
+        "knew": "\"knew\" menyiratkan sudah tidak berlaku.",
+        "am knowing": "\"am knowing\" tidak lazim karena know adalah state verb."
+      },
+      "context": "Di ruang arsip: seorang staf mencari berkas lama untuk atasannya."
+    },
+    {
+      "id": "perfecttense:u7",
+      "concept": "perfecttense",
+      "format": "MCQ",
+      "diff": 1000,
+      "prompt": "By the time we arrived, the meeting ____.",
+      "options": [
+        "had started",
+        "starts",
+        "has started",
+        "started"
+      ],
+      "answers": [
+        "had started"
+      ],
+      "why": "Kejadian sebelum waktu lampau lain: had started.",
+      "whyWrong": {
+        "started": "\"started\" tidak menunjukkan urutan lebih dulu.",
+        "has started": "\"has started\" tidak cocok dengan waktu lampau.",
+        "starts": "\"starts\" tidak cocok dengan waktu lampau."
+      },
+      "context": "Di agen perjalanan: seorang staf menjelaskan paket wisata kepada calon pelanggan."
+    },
+    {
+      "id": "perfecttense:u8",
+      "concept": "perfecttense",
+      "format": "MCQ",
+      "diff": 1000,
+      "prompt": "She ____ already ____ when I called.",
+      "options": [
+        "did / left",
+        "had / left",
+        "was / leave",
+        "has / left"
+      ],
+      "answers": [
+        "had / left"
+      ],
+      "why": "Past perfect: had left.",
+      "whyWrong": {
+        "has / left": "\"has left\" tidak cocok dengan waktu lampau.",
+        "did / left": "\"did ... left\" salah karena setelah did bentuk dasar.",
+        "was / leave": "\"was ... leave\" tidak tata bahasa."
+      },
+      "context": "Di bagian personalia: seorang staf menyiapkan dokumen untuk karyawan baru."
+    },
+    {
+      "id": "perfecttense:u9",
+      "concept": "perfecttense",
+      "format": "MCQ",
+      "diff": 1000,
+      "prompt": "We ____ the office before it started to rain.",
+      "options": [
+        "have left",
+        "leave",
+        "had left",
+        "are leaving"
+      ],
+      "answers": [
+        "had left"
+      ],
+      "why": "Kejadian lebih dulu di masa lalu: had left.",
+      "whyWrong": {
+        "have left": "\"have left\" tidak cocok dengan started (lampau).",
+        "leave": "Simple present tidak cocok dengan waktu lampau.",
+        "are leaving": "\"are leaving\" tidak cocok dengan waktu lampau."
+      },
+      "context": "Di kafetaria kantor: dua rekan membahas rencana acara akhir bulan."
+    },
+    {
+      "id": "perfecttense:u10",
+      "concept": "perfecttense",
+      "format": "MCQ",
+      "diff": 1000,
+      "prompt": "Next year, the company ____ for twenty years.",
+      "options": [
+        "has operated",
+        "operates",
+        "operated",
+        "will have operated"
+      ],
+      "answers": [
+        "will have operated"
+      ],
+      "why": "Titik masa depan: will have operated.",
+      "whyWrong": {
+        "operated": "Simple past tidak cocok dengan next year.",
+        "has operated": "\"has operated\" menunjuk sampai sekarang.",
+        "operates": "Simple present tidak menyatakan durasi hingga masa depan."
+      },
+      "context": "Di restoran: pelayan menjelaskan menu hari ini kepada rombongan tamu."
+    },
+    {
+      "id": "perfecttense:u11",
+      "concept": "perfecttense",
+      "format": "MCQ",
+      "diff": 1000,
+      "prompt": "How long ____ you ____ in this department?",
+      "options": [
+        "did / working",
+        "do / worked",
+        "have / worked",
+        "are / worked"
+      ],
+      "answers": [
+        "have / worked"
+      ],
+      "why": "Durasi hingga sekarang: How long have you worked?",
+      "whyWrong": {
+        "did / working": "\"did ... working\" salah karena setelah did bentuk dasar.",
+        "are / worked": "\"are ... worked\" tidak tata bahasa.",
+        "do / worked": "\"do ... worked\" tidak tata bahasa."
+      },
+      "context": "Di ruang tunggu: seorang tamu membaca pengumuman yang ditempel di dinding."
+    },
+    {
+      "id": "perfecttense:u12",
+      "concept": "perfecttense",
+      "format": "MCQ",
+      "diff": 1000,
+      "prompt": "The prices ____ since the new tax was introduced.",
+      "options": [
+        "have risen",
+        "rose",
+        "rise",
+        "are risen"
+      ],
+      "answers": [
+        "have risen"
+      ],
+      "why": "Since + titik awal: have risen.",
+      "whyWrong": {
+        "rose": "\"rose\" tidak cocok dengan since.",
+        "rise": "Simple present tidak menyatakan perubahan sampai sekarang.",
+        "are risen": "\"are risen\" tidak lazim."
+      },
+      "context": "Di ruang rapat kantor: seorang staf membaca ulang catatan sebelum presentasi dimulai."
+    },
+    {
+      "id": "perfecttense:u13",
+      "concept": "perfecttense",
+      "format": "MCQ",
+      "diff": 1000,
+      "prompt": "It is the first time I ____ this software.",
+      "options": [
+        "have used",
+        "am using",
+        "use",
+        "used"
+      ],
+      "answers": [
+        "have used"
+      ],
+      "why": "Pola it is the first time + present perfect: have used.",
+      "whyWrong": {
+        "used": "\"used\" tidak lazim dalam pola ini.",
+        "use": "\"use\" tidak lazim dalam pola ini.",
+        "am using": "\"am using\" tidak lazim dalam pola ini."
+      },
+      "context": "Di gudang: seorang pegawai mencatat barang yang baru datang."
+    },
+    {
+      "id": "perfecttense:u14",
+      "concept": "perfecttense",
+      "format": "MCQ",
+      "diff": 1050,
+      "prompt": "She said that she ____ the report before the meeting.",
+      "options": [
+        "has finished",
+        "had finished",
+        "will finish",
+        "finishes"
+      ],
+      "answers": [
+        "had finished"
+      ],
+      "why": "Laporan tidak langsung: had finished.",
+      "whyWrong": {
+        "has finished": "\"has finished\" tidak sejajar dengan said (lampau).",
+        "finishes": "\"finishes\" tidak sejajar dengan said (lampau).",
+        "will finish": "\"will finish\" tidak sejajar dengan said (lampau)."
+      },
+      "context": "Di stasiun: seorang petugas membacakan informasi jadwal kepada penumpang."
+    },
+    {
+      "id": "perfecttense:u15",
+      "concept": "perfecttense",
+      "format": "MCQ",
+      "diff": 1050,
+      "prompt": "By next Friday, we ____ all the interviews.",
+      "options": [
+        "completed",
+        "complete",
+        "will have completed",
+        "have completed"
+      ],
+      "answers": [
+        "will have completed"
+      ],
+      "why": "Titik masa depan: will have completed.",
+      "whyWrong": {
+        "completed": "Simple past tidak cocok dengan next Friday.",
+        "have completed": "\"have completed\" menunjuk sampai sekarang.",
+        "complete": "Simple present tidak menyatakan selesai sebelum waktu itu."
+      },
+      "context": "Di acara konferensi: panitia menyampaikan pengumuman kepada para peserta."
+    },
+    {
+      "id": "perfecttense:u16",
+      "concept": "perfecttense",
+      "format": "MCQ",
+      "diff": 1050,
+      "prompt": "They ____ for two hours when the power went out.",
+      "options": [
+        "had been working",
+        "were work",
+        "are working",
+        "have been working"
+      ],
+      "answers": [
+        "had been working"
+      ],
+      "why": "Durasi sebelum kejadian lampau: had been working.",
+      "whyWrong": {
+        "have been working": "\"have been working\" menunjuk sampai sekarang.",
+        "were work": "\"were work\" tidak tata bahasa.",
+        "are working": "\"are working\" tidak cocok dengan went out."
+      },
+      "context": "Di rapat mingguan: seorang manajer meninjau agenda bersama timnya."
+    },
+    {
+      "id": "perfecttense:u17",
+      "concept": "perfecttense",
+      "format": "MCQ",
+      "diff": 1100,
+      "prompt": "Our sales ____ steadily over the past five years.",
+      "options": [
+        "grow",
+        "have grown",
+        "grew",
+        "are grown"
+      ],
+      "answers": [
+        "have grown"
+      ],
+      "why": "Over the past five years: have grown.",
+      "whyWrong": {
+        "grew": "\"grew\" menyiratkan periode sudah selesai.",
+        "grow": "\"grow\" tidak menyatakan periode hingga sekarang.",
+        "are grown": "\"are grown\" tidak lazim."
+      },
+      "context": "Di bandara: seorang penumpang membaca papan pengumuman sambil menunggu penerbangan."
+    },
+    {
+      "id": "perfecttense:u18",
+      "concept": "perfecttense",
+      "format": "MCQ",
+      "diff": 1100,
+      "prompt": "When I arrived at the office, my colleagues ____ already ____.",
+      "options": [
+        "did / left",
+        "were / leave",
+        "have / left",
+        "had / left"
+      ],
+      "answers": [
+        "had / left"
+      ],
+      "why": "Kejadian lebih dulu: had left.",
+      "whyWrong": {
+        "have / left": "\"have left\" tidak cocok dengan arrived.",
+        "were / leave": "\"were ... leave\" tidak tata bahasa.",
+        "did / left": "\"did ... left\" salah."
+      },
+      "context": "Di toko: seorang pelanggan bertanya kepada pramuniaga tentang pesanannya."
+    },
+    {
+      "id": "perfecttense:u19",
+      "concept": "perfecttense",
+      "format": "MCQ",
+      "diff": 1100,
+      "prompt": "She has been waiting here ____ two o'clock.",
+      "options": [
+        "during",
+        "for",
+        "by",
+        "since"
+      ],
+      "answers": [
+        "since"
+      ],
+      "why": "Since + titik waktu: since two o'clock.",
+      "whyWrong": {
+        "for": "\"for\" dipakai dengan durasi.",
+        "by": "\"by\" menyatakan tenggat.",
+        "during": "\"during\" tidak dipakai dengan titik waktu."
+      },
+      "context": "Di pabrik: seorang penyelia memeriksa laporan produksi akhir shift."
+    },
+    {
+      "id": "perfecttense:u20",
+      "concept": "perfecttense",
+      "format": "MCQ",
+      "diff": 1100,
+      "prompt": "He ____ in the company for ten years before he resigned.",
+      "options": [
+        "had worked",
+        "has worked",
+        "is working",
+        "works"
+      ],
+      "answers": [
+        "had worked"
+      ],
+      "why": "Past perfect: had worked.",
+      "whyWrong": {
+        "has worked": "\"has worked\" tidak cocok dengan resigned.",
+        "works": "\"works\" tidak cocok dengan waktu lampau.",
+        "is working": "\"is working\" tidak cocok dengan waktu lampau."
+      },
+      "context": "Di ruang IT: seorang teknisi menjelaskan masalah jaringan kepada pengguna."
+    },
+    {
+      "id": "perfecttense:u21",
+      "concept": "perfecttense",
+      "format": "MCQ",
+      "diff": 1150,
+      "prompt": "If I had known about the problem, I ____ it earlier.",
+      "options": [
+        "will fix",
+        "fixed",
+        "would fix",
+        "would have fixed"
+      ],
+      "answers": [
+        "would have fixed"
+      ],
+      "why": "Conditional tipe 3: would have fixed.",
+      "whyWrong": {
+        "will fix": "\"will fix\" menunjuk masa depan.",
+        "fixed": "\"fixed\" tidak cocok dengan pola.",
+        "would fix": "\"would fix\" adalah tipe 2."
+      },
+      "context": "Di ruang kerja bersama: dua rekan berdiskusi soal jadwal proyek minggu ini."
+    },
+    {
+      "id": "perfecttense:u22",
+      "concept": "perfecttense",
+      "format": "MCQ",
+      "diff": 1150,
+      "prompt": "The project ____ by the time the client arrives.",
+      "options": [
+        "finishes",
+        "has finished",
+        "will have finished",
+        "finished"
+      ],
+      "answers": [
+        "will have finished"
+      ],
+      "why": "Titik masa depan: will have finished.",
+      "whyWrong": {
+        "finishes": "\"finishes\" tidak menyatakan selesai sebelum waktu itu.",
+        "has finished": "\"has finished\" menunjuk sampai sekarang.",
+        "finished": "\"finished\" menunjuk masa lalu."
+      },
+      "context": "Di bagian pemasaran: seorang staf menyusun pengumuman produk baru."
+    },
+    {
+      "id": "perfecttense:u23",
+      "concept": "perfecttense",
+      "format": "ERROR",
+      "diff": 900,
+      "prompt": "Mana bagian yang salah? \"I have worked here since five years.\"",
+      "options": [
+        "I have worked",
+        "here",
+        "since",
+        "five years"
+      ],
+      "answers": [
+        "since"
+      ],
+      "why": "Durasi memakai for.",
+      "whyWrong": {
+        "I have worked": "\"I have worked\" benar.",
+        "here": "\"here\" benar sebagai keterangan tempat.",
+        "five years": "\"five years\" benar sebagai durasi."
+      },
+      "context": "Di bank: seorang nasabah mengisi formulir dibantu petugas."
+    },
+    {
+      "id": "perfecttense:u24",
+      "concept": "perfecttense",
+      "format": "ERROR",
+      "diff": 950,
+      "prompt": "Mana bagian yang salah? \"She has visited Japan last year.\"",
+      "options": [
+        "She",
+        "has visited",
+        "Japan",
+        "last year"
+      ],
+      "answers": [
+        "has visited"
+      ],
+      "why": "Last year butuh simple past: visited.",
+      "whyWrong": {
+        "She": "\"She\" benar sebagai subjek.",
+        "Japan": "\"Japan\" benar sebagai objek.",
+        "last year": "\"last year\" benar sebagai keterangan waktu."
+      },
+      "context": "Di kantor pengiriman: seorang staf memberi tahu pelanggan status kiriman barangnya."
+    },
+    {
+      "id": "perfecttense:u25",
+      "concept": "perfecttense",
+      "format": "ERROR",
+      "diff": 1000,
+      "prompt": "Mana bagian yang salah? \"We have finished the report yesterday.\"",
+      "options": [
+        "We",
+        "have finished",
+        "the report",
+        "yesterday"
+      ],
+      "answers": [
+        "have finished"
+      ],
+      "why": "Yesterday butuh simple past: finished.",
+      "whyWrong": {
+        "We": "\"We\" benar sebagai subjek.",
+        "the report": "\"the report\" benar sebagai objek.",
+        "yesterday": "\"yesterday\" benar sebagai keterangan waktu."
+      },
+      "context": "Di meja resepsionis: petugas menjawab pertanyaan seorang tamu yang baru tiba."
+    },
+    {
+      "id": "perfecttense:u26",
+      "concept": "perfecttense",
+      "format": "ERROR",
+      "diff": 1000,
+      "prompt": "Mana bagian yang salah? \"He has went to the bank already.\"",
+      "options": [
+        "He",
+        "has went",
+        "to the bank",
+        "already"
+      ],
+      "answers": [
+        "has went"
+      ],
+      "why": "Present perfect butuh participle: has gone.",
+      "whyWrong": {
+        "He": "\"He\" benar sebagai subjek.",
+        "to the bank": "\"to the bank\" benar sebagai tujuan.",
+        "already": "\"already\" benar sebagai keterangan."
+      },
+      "context": "Di ruang pelatihan: seorang instruktur menuliskan contoh kalimat di papan tulis."
+    },
+    {
+      "id": "perfecttense:u27",
+      "concept": "perfecttense",
+      "format": "ERROR",
+      "diff": 1050,
+      "prompt": "Mana bagian yang salah? \"Have you ever eat Indonesian food?\"",
+      "options": [
+        "Have",
+        "you",
+        "ever",
+        "eat Indonesian food"
+      ],
+      "answers": [
+        "eat Indonesian food"
+      ],
+      "why": "Present perfect butuh participle: eaten.",
+      "whyWrong": {
+        "Have": "\"Have\" benar sebagai pembuka pertanyaan.",
+        "you": "\"you\" benar sebagai subjek.",
+        "ever": "\"ever\" benar sebagai keterangan pengalaman."
+      },
+      "context": "Di kantor pos: seorang petugas menjelaskan cara mengirim paket ke luar negeri."
+    },
+    {
+      "id": "perfecttense:u28",
+      "concept": "perfecttense",
+      "format": "ERROR",
+      "diff": 1100,
+      "prompt": "Mana bagian yang salah? \"By the time we arrived, the meeting already started.\"",
+      "options": [
+        "By the time",
+        "we arrived",
+        "the meeting",
+        "already started"
+      ],
+      "answers": [
+        "already started"
+      ],
+      "why": "Past perfect: had already started.",
+      "whyWrong": {
+        "By the time": "\"By the time\" benar sebagai pembuka klausa waktu.",
+        "we arrived": "\"we arrived\" benar sebagai klausa waktu.",
+        "the meeting": "\"the meeting\" benar sebagai subjek."
+      },
+      "context": "Di klinik: resepsionis mencatat janji temu seorang pasien."
+    },
+    {
+      "id": "perfecttense:u29",
+      "concept": "perfecttense",
+      "format": "WHY",
+      "diff": 950,
+      "prompt": "Kenapa \"I have lived here for ten years\" memakai have lived?",
+      "options": [
+        "Karena kejadian dimulai di masa lalu dan masih berlangsung sampai sekarang",
+        "Karena lived kata benda",
+        "Karena ten years kata kerja"
+      ],
+      "answers": [
+        "Karena kejadian dimulai di masa lalu dan masih berlangsung sampai sekarang"
+      ],
+      "why": "Present perfect: dari masa lalu sampai sekarang.",
+      "whyWrong": {
+        "Karena ten years kata kerja": "Ten years adalah frasa durasi, bukan kata kerja.",
+        "Karena lived kata benda": "Lived adalah participle (kata kerja)."
+      },
+      "context": "Di kantor konsultan: seorang analis menyiapkan ringkasan untuk klien."
+    },
+    {
+      "id": "perfecttense:u30",
+      "concept": "perfecttense",
+      "format": "WHY",
+      "diff": 1050,
+      "prompt": "Kenapa \"I saw him yesterday\" tidak memakai have seen?",
+      "options": [
+        "Karena yesterday menunjuk waktu lampau yang sudah selesai",
+        "Karena saw kata benda",
+        "Karena him jamak"
+      ],
+      "answers": [
+        "Karena yesterday menunjuk waktu lampau yang sudah selesai"
+      ],
+      "why": "Waktu lampau spesifik memakai simple past.",
+      "whyWrong": {
+        "Karena saw kata benda": "Saw adalah kata kerja (verb) bentuk lampau.",
+        "Karena him jamak": "Him adalah kata ganti tunggal."
+      },
+      "context": "Di hotel: petugas front office menjelaskan fasilitas kepada tamu yang baru check-in."
+    },
+    {
+      "id": "perfecttense:u31",
+      "concept": "perfecttense",
+      "format": "WHY",
+      "diff": 1100,
+      "prompt": "Kenapa \"By the time we arrived, the meeting had started\" memakai had started?",
+      "options": [
+        "Karena rapat dimulai sebelum kedatangan kita di masa lalu",
+        "Karena meeting jamak",
+        "Karena arrived kata sifat"
+      ],
+      "answers": [
+        "Karena rapat dimulai sebelum kedatangan kita di masa lalu"
+      ],
+      "why": "Past perfect menunjukkan kejadian yang lebih dulu.",
+      "whyWrong": {
+        "Karena meeting jamak": "Meeting tunggal; yang menentukan adalah urutan waktu.",
+        "Karena arrived kata sifat": "Arrived adalah kata kerja lampau."
+      },
+      "context": "Di kelas bahasa Inggris: seorang murid membaca kalimat latihan dengan suara keras."
+    },
+    {
+      "id": "perfecttense:u32",
+      "concept": "perfecttense",
+      "format": "REWRITE",
+      "diff": 1050,
+      "prompt": "Mana kalimat yang benar? Posisi: kami sudah menunggu selama dua jam.",
+      "options": [
+        "We are waited for two hours.",
+        "We have been wait for two hours.",
+        "We have been waiting for two hours."
+      ],
+      "answers": [
+        "We have been waiting for two hours."
+      ],
+      "why": "Present perfect continuous: have been waiting.",
+      "whyWrong": {
+        "We have been wait for two hours.": "Setelah been dibutuhkan bentuk -ing: waiting.",
+        "We are waited for two hours.": "\"are waited\" tidak tata bahasa."
+      },
+      "context": "Di perpustakaan kantor: seorang karyawan menyalin informasi dari sebuah brosur."
+    },
+    {
+      "id": "perfecttense:u33",
+      "concept": "perfecttense",
+      "format": "REWRITE",
+      "diff": 1100,
+      "prompt": "Mana kalimat yang benar? Posisi: dia sudah pergi sebelum saya sampai.",
+      "options": [
+        "She had left before I arrived.",
+        "She left before I had arrived.",
+        "She has left before I arrived."
+      ],
+      "answers": [
+        "She had left before I arrived."
+      ],
+      "why": "Kejadian yang lebih dulu: past perfect had left.",
+      "whyWrong": {
+        "She has left before I arrived.": "\"has left\" tidak cocok dengan arrived.",
+        "She left before I had arrived.": "\"had arrived\" menempatkan past perfect pada kejadian yang kemudian."
+      },
+      "context": "Di toko buku: seorang pembeli bertanya tentang buku yang baru terbit."
+    },
+    {
+      "id": "perfecttense:u34",
+      "concept": "perfecttense",
+      "format": "MCQ",
+      "diff": 900,
+      "prompt": "How long ____ she ____ here?",
+      "options": [
+        "is / worked",
+        "has / worked",
+        "did / worked",
+        "does / worked"
+      ],
+      "answers": [
+        "has / worked"
+      ],
+      "why": "Durasi hingga sekarang: has worked.",
+      "whyWrong": {
+        "did / worked": "\"did ... worked\" salah karena setelah did bentuk dasar.",
+        "is / worked": "\"is ... worked\" tidak tata bahasa.",
+        "does / worked": "\"does ... worked\" salah karena setelah does bentuk dasar."
+      },
+      "context": "Di kantor cabang: seorang asisten menulis email singkat kepada atasannya."
+    },
+    {
+      "id": "perfecttense:u35",
+      "concept": "perfecttense",
+      "format": "MCQ",
+      "diff": 950,
+      "prompt": "We ____ each other since we were students.",
+      "options": [
+        "have known",
+        "know",
+        "knew",
+        "are knowing"
+      ],
+      "answers": [
+        "have known"
+      ],
+      "why": "Since + titik awal: have known.",
+      "whyWrong": {
+        "know": "\"know\" tidak menyatakan durasi hingga sekarang.",
+        "knew": "\"knew\" menyiratkan sudah tidak berlaku.",
+        "are knowing": "\"are knowing\" tidak lazim karena know adalah state verb."
+      },
+      "context": "Di bagian keuangan: seorang akuntan memeriksa laporan sebelum dikirim."
+    },
+    {
+      "id": "perfecttense:u36",
+      "concept": "perfecttense",
+      "format": "MCQ",
+      "diff": 950,
+      "prompt": "He ____ never ____ to Europe.",
+      "options": [
+        "has / been",
+        "have / been",
+        "did / be",
+        "is / been"
+      ],
+      "answers": [
+        "has / been"
+      ],
+      "why": "Pengalaman: has never been.",
+      "whyWrong": {
+        "did / be": "\"did never be\" tidak tata bahasa.",
+        "is / been": "\"is never been\" tidak tata bahasa.",
+        "have / been": "\"have\" tidak cocok dengan subjek he."
+      },
+      "context": "Di ruang arsip: seorang staf mencari berkas lama untuk atasannya."
+    },
+    {
+      "id": "perfecttense:u37",
+      "concept": "perfecttense",
+      "format": "MCQ",
+      "diff": 1000,
+      "prompt": "She ____ on the report for three hours when I called her.",
+      "options": [
+        "was work",
+        "has been working",
+        "is working",
+        "had been working"
+      ],
+      "answers": [
+        "had been working"
+      ],
+      "why": "Durasi sebelum kejadian lampau: had been working.",
+      "whyWrong": {
+        "has been working": "\"has been working\" menunjuk sampai sekarang.",
+        "was work": "\"was work\" tidak tata bahasa.",
+        "is working": "\"is working\" tidak cocok dengan called."
+      },
+      "context": "Di agen perjalanan: seorang staf menjelaskan paket wisata kepada calon pelanggan."
+    },
+    {
+      "id": "perfecttense:u38",
+      "concept": "perfecttense",
+      "format": "MCQ",
+      "diff": 1000,
+      "prompt": "Before the audit began, the accountants ____ all the records.",
+      "options": [
+        "had checked",
+        "check",
+        "have checked",
+        "are checking"
+      ],
+      "answers": [
+        "had checked"
+      ],
+      "why": "Kejadian lebih dulu: had checked.",
+      "whyWrong": {
+        "have checked": "\"have checked\" tidak cocok dengan began (lampau).",
+        "check": "Simple present tidak cocok dengan waktu lampau.",
+        "are checking": "\"are checking\" tidak cocok dengan waktu lampau."
+      },
+      "context": "Di bagian personalia: seorang staf menyiapkan dokumen untuk karyawan baru."
+    },
+    {
+      "id": "perfecttense:u39",
+      "concept": "perfecttense",
+      "format": "MCQ",
+      "diff": 1000,
+      "prompt": "They ____ their lunch by the time the manager arrived.",
+      "options": [
+        "finish",
+        "had finished",
+        "have finished",
+        "are finishing"
+      ],
+      "answers": [
+        "had finished"
+      ],
+      "why": "By the time + lampau: had finished.",
+      "whyWrong": {
+        "have finished": "\"have finished\" tidak cocok dengan arrived.",
+        "finish": "Simple present tidak cocok dengan waktu lampau.",
+        "are finishing": "\"are finishing\" tidak cocok dengan waktu lampau."
+      },
+      "context": "Di kafetaria kantor: dua rekan membahas rencana acara akhir bulan."
+    },
+    {
+      "id": "perfecttense:u40",
+      "concept": "perfecttense",
+      "format": "MCQ",
+      "diff": 1050,
+      "prompt": "The company ____ profits for three consecutive years now.",
+      "options": [
+        "has reported",
+        "is reported",
+        "reports",
+        "reported"
+      ],
+      "answers": [
+        "has reported"
+      ],
+      "why": "For ... now: durasi hingga sekarang: has reported.",
+      "whyWrong": {
+        "reported": "\"reported\" menyiratkan periode sudah selesai.",
+        "reports": "\"reports\" tidak menyatakan durasi hingga sekarang.",
+        "is reported": "\"is reported\" adalah pasif dan tidak cocok."
+      },
+      "context": "Di restoran: pelayan menjelaskan menu hari ini kepada rombongan tamu."
+    },
+    {
+      "id": "perfecttense:u41",
+      "concept": "perfecttense",
+      "format": "MCQ",
+      "diff": 1050,
+      "prompt": "I ____ here since nine o'clock, and my colleague still has not arrived.",
+      "options": [
+        "waited",
+        "have been waiting",
+        "was waiting",
+        "am waiting"
+      ],
+      "answers": [
+        "have been waiting"
+      ],
+      "why": "Since + titik awal dengan hasil sekarang: have been waiting.",
+      "whyWrong": {
+        "am waiting": "\"am waiting\" tidak menyatakan durasi sejak nine o'clock.",
+        "waited": "\"waited\" menyiratkan sudah selesai.",
+        "was waiting": "\"was waiting\" menunjuk masa lalu."
+      },
+      "context": "Di ruang tunggu: seorang tamu membaca pengumuman yang ditempel di dinding."
+    },
+    {
+      "id": "perfecttense:u42",
+      "concept": "perfecttense",
+      "format": "MCQ",
+      "diff": 1100,
+      "prompt": "We ____ the order by next Wednesday.",
+      "options": [
+        "shipped",
+        "have shipped",
+        "will have shipped",
+        "ship"
+      ],
+      "answers": [
+        "will have shipped"
+      ],
+      "why": "Titik masa depan: will have shipped.",
+      "whyWrong": {
+        "shipped": "Simple past tidak cocok dengan next Wednesday.",
+        "have shipped": "\"have shipped\" menunjuk sampai sekarang.",
+        "ship": "Simple present tidak menyatakan selesai sebelum waktu itu."
+      },
+      "context": "Di ruang rapat kantor: seorang staf membaca ulang catatan sebelum presentasi dimulai."
+    },
+    {
+      "id": "perfecttense:u43",
+      "concept": "perfecttense",
+      "format": "MCQ",
+      "diff": 1100,
+      "prompt": "She ____ the same company since she graduated.",
+      "options": [
+        "works for",
+        "is working for",
+        "worked for",
+        "has worked for"
+      ],
+      "answers": [
+        "has worked for"
+      ],
+      "why": "Since + lampau: has worked for.",
+      "whyWrong": {
+        "worked for": "\"worked for\" tidak cocok dengan since.",
+        "works for": "\"works for\" tidak menyatakan durasi hingga sekarang.",
+        "is working for": "\"is working for\" tidak menyatakan durasi hingga sekarang."
+      },
+      "context": "Di gudang: seorang pegawai mencatat barang yang baru datang."
+    },
+    {
+      "id": "perfecttense:u44",
+      "concept": "perfecttense",
+      "format": "MCQ",
+      "diff": 1100,
+      "prompt": "By 2030, the city ____ its population.",
+      "options": [
+        "doubled",
+        "has doubled",
+        "doubles",
+        "will have doubled"
+      ],
+      "answers": [
+        "will have doubled"
+      ],
+      "why": "Titik masa depan: will have doubled.",
+      "whyWrong": {
+        "doubled": "Simple past tidak cocok dengan 2030.",
+        "has doubled": "\"has doubled\" menunjuk sampai sekarang.",
+        "doubles": "Simple present tidak menyatakan selesai sebelum waktu itu."
+      },
+      "context": "Di stasiun: seorang petugas membacakan informasi jadwal kepada penumpang."
+    },
+    {
+      "id": "perfecttense:u45",
+      "concept": "perfecttense",
+      "format": "MCQ",
+      "diff": 1150,
+      "prompt": "We ____ the issue for weeks before we found the cause.",
+      "options": [
+        "had been investigating",
+        "have been investigating",
+        "are investigating",
+        "were investigate"
+      ],
+      "answers": [
+        "had been investigating"
+      ],
+      "why": "Durasi sebelum kejadian lampau: had been investigating.",
+      "whyWrong": {
+        "have been investigating": "\"have been investigating\" menunjuk sampai sekarang.",
+        "were investigate": "\"were investigate\" tidak tata bahasa.",
+        "are investigating": "\"are investigating\" tidak cocok dengan found."
+      },
+      "context": "Di acara konferensi: panitia menyampaikan pengumuman kepada para peserta."
+    },
+    {
+      "id": "perfecttense:u46",
+      "concept": "perfecttense",
+      "format": "MCQ",
+      "diff": 1150,
+      "prompt": "The train ____ by the time we reached the station.",
+      "options": [
+        "has left",
+        "had left",
+        "will leave",
+        "leaves"
+      ],
+      "answers": [
+        "had left"
+      ],
+      "why": "By the time + lampau: had left.",
+      "whyWrong": {
+        "has left": "\"has left\" tidak cocok dengan reached.",
+        "leaves": "\"leaves\" tidak cocok dengan waktu lampau.",
+        "will leave": "\"will leave\" menunjuk masa depan."
+      },
+      "context": "Di rapat mingguan: seorang manajer meninjau agenda bersama timnya."
+    },
+    {
+      "id": "perfecttense:u47",
+      "concept": "perfecttense",
+      "format": "MCQ",
+      "diff": 1200,
+      "prompt": "No sooner ____ the contract than the client changed his mind.",
+      "options": [
+        "had we signed",
+        "did we signed",
+        "have we signed",
+        "we signed"
+      ],
+      "answers": [
+        "had we signed"
+      ],
+      "why": "No sooner + had + subjek + V3.",
+      "whyWrong": {
+        "we signed": "\"we signed\" tidak membalik urutan setelah no sooner.",
+        "have we signed": "\"have we signed\" tidak cocok dengan than the client changed (lampau).",
+        "did we signed": "\"did we signed\" salah karena setelah did bentuk dasar."
+      },
+      "context": "Di bandara: seorang penumpang membaca papan pengumuman sambil menunggu penerbangan."
     }
   ],
   "istilah": {
