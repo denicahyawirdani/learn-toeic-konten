@@ -15051,6 +15051,5166 @@
         "Karena quarterly selalu berarti setiap hari": "Setiap hari adalah daily; quarterly berarti tiga bulanan."
       },
       "context": "Rapat direksi: seorang anggota baru bertanya arti istilah dalam jadwal pelaporan keuangan perusahaan."
+    },
+    {
+      "id": "tobe:u1",
+      "concept": "tobe",
+      "format": "MCQ",
+      "diff": 850,
+      "prompt": "I ____ a new employee at this company.",
+      "options": [
+        "am",
+        "is",
+        "are",
+        "be"
+      ],
+      "answers": [
+        "am"
+      ],
+      "why": "Subjek I berpasangan dengan am.",
+      "whyWrong": {
+        "is": "\"is\" untuk subjek tunggal he/she/it; subjek I memakai am.",
+        "are": "\"are\" untuk you/we/they dan subjek jamak, bukan untuk I.",
+        "be": "\"be\" adalah bentuk dasar dan tidak dipakai langsung setelah subjek I dalam kalimat kini."
+      },
+      "context": "Hari pertama bekerja: seorang staf baru memperkenalkan diri kepada rekan satu tim."
+    },
+    {
+      "id": "tobe:u2",
+      "concept": "tobe",
+      "format": "MCQ",
+      "diff": 850,
+      "prompt": "She ____ the sales manager.",
+      "options": [
+        "am",
+        "be",
+        "are",
+        "is"
+      ],
+      "answers": [
+        "is"
+      ],
+      "why": "Subjek she tunggal orang ketiga, jadi is.",
+      "whyWrong": {
+        "am": "\"am\" hanya untuk subjek I.",
+        "are": "\"are\" untuk subjek jamak atau you; she tunggal.",
+        "be": "\"be\" tidak dipakai langsung setelah she dalam kalimat kini."
+      },
+      "context": "Di ruang IT: seorang teknisi menjelaskan masalah jaringan kepada pengguna."
+    },
+    {
+      "id": "tobe:u3",
+      "concept": "tobe",
+      "format": "MCQ",
+      "diff": 850,
+      "prompt": "They ____ in the meeting room now.",
+      "options": [
+        "are",
+        "is",
+        "am",
+        "be"
+      ],
+      "answers": [
+        "are"
+      ],
+      "why": "Subjek they jamak, jadi are.",
+      "whyWrong": {
+        "is": "\"is\" hanya untuk subjek tunggal; they jamak.",
+        "am": "\"am\" hanya untuk I.",
+        "be": "\"be\" tidak dipakai langsung setelah they dalam kalimat kini."
+      },
+      "context": "Di ruang kerja bersama: dua rekan berdiskusi soal jadwal proyek minggu ini."
+    },
+    {
+      "id": "tobe:u4",
+      "concept": "tobe",
+      "format": "MCQ",
+      "diff": 850,
+      "prompt": "The printer ____ on the second floor.",
+      "options": [
+        "is",
+        "am",
+        "are",
+        "be"
+      ],
+      "answers": [
+        "is"
+      ],
+      "why": "Printer tunggal, jadi is.",
+      "whyWrong": {
+        "are": "\"are\" untuk subjek jamak; printer hanya satu.",
+        "am": "\"am\" hanya untuk I.",
+        "be": "\"be\" tidak dipakai langsung setelah subjek tunggal dalam kalimat kini."
+      },
+      "context": "Di kantor: seorang staf menjelaskan letak mesin cetak kepada rekan baru."
+    },
+    {
+      "id": "tobe:u5",
+      "concept": "tobe",
+      "format": "MCQ",
+      "diff": 850,
+      "prompt": "We ____ ready to start the presentation.",
+      "options": [
+        "am",
+        "is",
+        "are",
+        "be"
+      ],
+      "answers": [
+        "are"
+      ],
+      "why": "Subjek we memakai are.",
+      "whyWrong": {
+        "is": "\"is\" untuk subjek tunggal he/she/it.",
+        "am": "\"am\" hanya untuk I.",
+        "be": "\"be\" tidak dipakai langsung setelah we dalam kalimat kini."
+      },
+      "context": "Di bank: seorang nasabah mengisi formulir dibantu petugas."
+    },
+    {
+      "id": "tobe:u6",
+      "concept": "tobe",
+      "format": "MCQ",
+      "diff": 850,
+      "prompt": "Mr. Tanaka ____ in Osaka this week.",
+      "options": [
+        "is",
+        "are",
+        "am",
+        "be"
+      ],
+      "answers": [
+        "is"
+      ],
+      "why": "Mr. Tanaka satu orang (tunggal), jadi is.",
+      "whyWrong": {
+        "are": "\"are\" untuk subjek jamak; Mr. Tanaka hanya satu orang.",
+        "am": "\"am\" hanya untuk I.",
+        "be": "\"be\" tidak dipakai langsung setelah subjek tunggal dalam kalimat kini."
+      },
+      "context": "Di kantor pengiriman: seorang staf memberi tahu pelanggan status kiriman barangnya."
+    },
+    {
+      "id": "tobe:u7",
+      "concept": "tobe",
+      "format": "MCQ",
+      "diff": 850,
+      "prompt": "You ____ welcome to join the tour.",
+      "options": [
+        "am",
+        "is",
+        "be",
+        "are"
+      ],
+      "answers": [
+        "are"
+      ],
+      "why": "You selalu memakai are, baik tunggal maupun jamak.",
+      "whyWrong": {
+        "is": "\"is\" tidak dipakai dengan you.",
+        "am": "\"am\" hanya untuk I.",
+        "be": "\"be\" tidak dipakai langsung setelah you dalam kalimat kini."
+      },
+      "context": "Di meja resepsionis: petugas menjawab pertanyaan seorang tamu yang baru tiba."
+    },
+    {
+      "id": "tobe:u8",
+      "concept": "tobe",
+      "format": "MCQ",
+      "diff": 900,
+      "prompt": "The invoices ____ on your desk.",
+      "options": [
+        "be",
+        "are",
+        "is",
+        "am"
+      ],
+      "answers": [
+        "are"
+      ],
+      "why": "Invoices jamak, jadi are.",
+      "whyWrong": {
+        "is": "\"is\" untuk subjek tunggal; invoices jamak.",
+        "am": "\"am\" hanya untuk I.",
+        "be": "\"be\" tidak dipakai langsung setelah subjek jamak dalam kalimat kini."
+      },
+      "context": "Di bagian keuangan: asisten memberi tahu atasannya letak dokumen yang harus ditandatangani."
+    },
+    {
+      "id": "tobe:u9",
+      "concept": "tobe",
+      "format": "MCQ",
+      "diff": 900,
+      "prompt": "My colleague and I ____ late for the meeting.",
+      "options": [
+        "am",
+        "are",
+        "is",
+        "be"
+      ],
+      "answers": [
+        "are"
+      ],
+      "why": "Dua orang (my colleague and I) adalah subjek jamak, jadi are.",
+      "whyWrong": {
+        "is": "\"is\" untuk subjek tunggal; subjek ini terdiri dari dua orang.",
+        "am": "\"am\" hanya cocok bila subjeknya I saja, bukan gabungan dua orang.",
+        "be": "\"be\" tidak dipakai langsung setelah subjek jamak dalam kalimat kini."
+      },
+      "context": "Di kantor pos: seorang petugas menjelaskan cara mengirim paket ke luar negeri."
+    },
+    {
+      "id": "tobe:u10",
+      "concept": "tobe",
+      "format": "MCQ",
+      "diff": 900,
+      "prompt": "Ms. Park and Mr. Lee ____ our new clients.",
+      "options": [
+        "am",
+        "are",
+        "be",
+        "is"
+      ],
+      "answers": [
+        "are"
+      ],
+      "why": "Dua nama yang dihubungkan \"and\" membentuk subjek jamak: are.",
+      "whyWrong": {
+        "is": "\"is\" untuk satu orang atau benda; di sini ada dua orang.",
+        "am": "\"am\" hanya untuk I.",
+        "be": "\"be\" tidak dipakai langsung setelah subjek jamak dalam kalimat kini."
+      },
+      "context": "Di klinik: resepsionis mencatat janji temu seorang pasien."
+    },
+    {
+      "id": "tobe:u11",
+      "concept": "tobe",
+      "format": "MCQ",
+      "diff": 900,
+      "prompt": "The new software ____ very easy to use.",
+      "options": [
+        "be",
+        "am",
+        "are",
+        "is"
+      ],
+      "answers": [
+        "is"
+      ],
+      "why": "Software di sini tunggal (tak terhitung), jadi is.",
+      "whyWrong": {
+        "are": "\"are\" untuk subjek jamak; software tidak diberi bentuk jamak di sini.",
+        "am": "\"am\" hanya untuk I.",
+        "be": "\"be\" tidak dipakai langsung setelah subjek tunggal dalam kalimat kini."
+      },
+      "context": "Di kantor konsultan: seorang analis menyiapkan ringkasan untuk klien."
+    },
+    {
+      "id": "tobe:u12",
+      "concept": "tobe",
+      "format": "MCQ",
+      "diff": 900,
+      "prompt": "There ____ a meeting at ten o'clock.",
+      "options": [
+        "be",
+        "is",
+        "are",
+        "am"
+      ],
+      "answers": [
+        "is"
+      ],
+      "why": "Setelah There, is/are mengikuti benda yang disebut sesudahnya; a meeting tunggal, jadi is.",
+      "whyWrong": {
+        "are": "\"are\" dipakai bila benda sesudahnya jamak; a meeting hanya satu.",
+        "am": "\"am\" hanya untuk I.",
+        "be": "\"be\" tidak dipakai langsung dalam kalimat kini seperti ini."
+      },
+      "context": "Di hotel: petugas front office menjelaskan fasilitas kepada tamu yang baru check-in."
+    },
+    {
+      "id": "tobe:u13",
+      "concept": "tobe",
+      "format": "MCQ",
+      "diff": 900,
+      "prompt": "There ____ three chairs in the office.",
+      "options": [
+        "am",
+        "is",
+        "be",
+        "are"
+      ],
+      "answers": [
+        "are"
+      ],
+      "why": "Three chairs jamak, jadi There are.",
+      "whyWrong": {
+        "is": "\"is\" untuk benda tunggal; three chairs jamak.",
+        "am": "\"am\" hanya untuk I.",
+        "be": "\"be\" tidak dipakai langsung dalam kalimat kini seperti ini."
+      },
+      "context": "Di kelas bahasa Inggris: seorang murid membaca kalimat latihan dengan suara keras."
+    },
+    {
+      "id": "tobe:u14",
+      "concept": "tobe",
+      "format": "MCQ",
+      "diff": 900,
+      "prompt": "____ the manager in the office today?",
+      "options": [
+        "Is",
+        "Be",
+        "Are",
+        "Am"
+      ],
+      "answers": [
+        "Is"
+      ],
+      "why": "Manager tunggal; untuk pertanyaan, be diletakkan di depan subjek: Is.",
+      "whyWrong": {
+        "Are": "\"Are\" untuk subjek jamak atau you; manager tunggal.",
+        "Am": "\"Am\" hanya untuk I.",
+        "Be": "\"Be\" tidak dipakai di awal pertanyaan kini seperti ini."
+      },
+      "context": "Di perpustakaan kantor: seorang karyawan menyalin informasi dari sebuah brosur."
+    },
+    {
+      "id": "tobe:u15",
+      "concept": "tobe",
+      "format": "MCQ",
+      "diff": 900,
+      "prompt": "____ you ready for the interview?",
+      "options": [
+        "Am",
+        "Are",
+        "Is",
+        "Be"
+      ],
+      "answers": [
+        "Are"
+      ],
+      "why": "Subjek you memakai are, dan di pertanyaan be dipindah ke depan.",
+      "whyWrong": {
+        "Is": "\"Is\" tidak dipakai dengan you.",
+        "Am": "\"Am\" hanya untuk I.",
+        "Be": "\"Be\" tidak dipakai di awal pertanyaan kini seperti ini."
+      },
+      "context": "Di toko buku: seorang pembeli bertanya tentang buku yang baru terbit."
+    },
+    {
+      "id": "tobe:u16",
+      "concept": "tobe",
+      "format": "MCQ",
+      "diff": 900,
+      "prompt": "____ the documents ready for the client?",
+      "options": [
+        "Am",
+        "Is",
+        "Are",
+        "Be"
+      ],
+      "answers": [
+        "Are"
+      ],
+      "why": "Documents jamak, jadi Are.",
+      "whyWrong": {
+        "Is": "\"Is\" untuk subjek tunggal; documents jamak.",
+        "Am": "\"Am\" hanya untuk I.",
+        "Be": "\"Be\" tidak dipakai di awal pertanyaan kini seperti ini."
+      },
+      "context": "Di kantor cabang: seorang asisten menulis email singkat kepada atasannya."
+    },
+    {
+      "id": "tobe:u17",
+      "concept": "tobe",
+      "format": "MCQ",
+      "diff": 950,
+      "prompt": "The reports ____ not ready yet.",
+      "options": [
+        "be",
+        "are",
+        "am",
+        "is"
+      ],
+      "answers": [
+        "are"
+      ],
+      "why": "Reports jamak, jadi are (are not).",
+      "whyWrong": {
+        "is": "\"is\" untuk subjek tunggal; reports jamak.",
+        "am": "\"am\" hanya untuk I.",
+        "be": "\"be\" tidak dipakai langsung setelah subjek jamak dalam kalimat kini."
+      },
+      "context": "Di bagian keuangan: seorang akuntan memeriksa laporan sebelum dikirim."
+    },
+    {
+      "id": "tobe:u18",
+      "concept": "tobe",
+      "format": "MCQ",
+      "diff": 950,
+      "prompt": "I ____ not available on Friday.",
+      "options": [
+        "be",
+        "are",
+        "is",
+        "am"
+      ],
+      "answers": [
+        "am"
+      ],
+      "why": "Subjek I memakai am, juga dalam bentuk negatif (am not).",
+      "whyWrong": {
+        "is": "\"is\" untuk subjek tunggal orang ketiga, bukan I.",
+        "are": "\"are\" untuk you/we/they dan subjek jamak.",
+        "be": "\"be\" tidak dipakai langsung setelah I dalam kalimat kini."
+      },
+      "context": "Di ruang arsip: seorang staf mencari berkas lama untuk atasannya."
+    },
+    {
+      "id": "tobe:u19",
+      "concept": "tobe",
+      "format": "MCQ",
+      "diff": 950,
+      "prompt": "The manager ____ not in the office today.",
+      "options": [
+        "be",
+        "am",
+        "is",
+        "are"
+      ],
+      "answers": [
+        "is"
+      ],
+      "why": "Manager tunggal, jadi is (is not).",
+      "whyWrong": {
+        "are": "\"are\" untuk subjek jamak.",
+        "am": "\"am\" hanya untuk I.",
+        "be": "\"be\" tidak dipakai langsung setelah subjek tunggal dalam kalimat kini."
+      },
+      "context": "Di agen perjalanan: seorang staf menjelaskan paket wisata kepada calon pelanggan."
+    },
+    {
+      "id": "tobe:u20",
+      "concept": "tobe",
+      "format": "MCQ",
+      "diff": 950,
+      "prompt": "Our flight ____ delayed because of the storm.",
+      "options": [
+        "be",
+        "is",
+        "are",
+        "am"
+      ],
+      "answers": [
+        "is"
+      ],
+      "why": "Flight tunggal; delayed di sini kata sifat setelah be, jadi is.",
+      "whyWrong": {
+        "are": "\"are\" untuk subjek jamak; flight satu.",
+        "am": "\"am\" hanya untuk I.",
+        "be": "\"be\" tidak dipakai langsung setelah subjek tunggal dalam kalimat kini."
+      },
+      "context": "Di bandara: pengumuman menjelaskan keterlambatan penerbangan kepada penumpang."
+    },
+    {
+      "id": "tobe:u21",
+      "concept": "tobe",
+      "format": "MCQ",
+      "diff": 950,
+      "prompt": "Neither of the managers ____ available today.",
+      "options": [
+        "are",
+        "am",
+        "is",
+        "be"
+      ],
+      "answers": [
+        "is"
+      ],
+      "why": "Neither of ... memakai kata kerja tunggal dalam bahasa Inggris baku, jadi is.",
+      "whyWrong": {
+        "are": "\"are\" dipakai bila subjek benar-benar jamak; neither (of) diperlakukan tunggal.",
+        "am": "\"am\" hanya untuk I.",
+        "be": "\"be\" tidak dipakai langsung dalam kalimat kini seperti ini."
+      },
+      "context": "Di kafetaria kantor: dua rekan membahas rencana acara akhir bulan."
+    },
+    {
+      "id": "tobe:u22",
+      "concept": "tobe",
+      "format": "MCQ",
+      "diff": 950,
+      "prompt": "Each of the employees ____ responsible for a different task.",
+      "options": [
+        "are",
+        "am",
+        "is",
+        "be"
+      ],
+      "answers": [
+        "is"
+      ],
+      "why": "Each (of) diperlakukan tunggal, jadi is.",
+      "whyWrong": {
+        "are": "\"are\" mengikuti kata jamak employees, padahal subjek sebenarnya each yang tunggal.",
+        "am": "\"am\" hanya untuk I.",
+        "be": "\"be\" tidak dipakai langsung dalam kalimat kini seperti ini."
+      },
+      "context": "Di restoran: pelayan menjelaskan menu hari ini kepada rombongan tamu."
+    },
+    {
+      "id": "tobe:u23",
+      "concept": "tobe",
+      "format": "MCQ",
+      "diff": 950,
+      "prompt": "The money ____ in the safe.",
+      "options": [
+        "are",
+        "am",
+        "is",
+        "be"
+      ],
+      "answers": [
+        "is"
+      ],
+      "why": "Money tak terhitung, jadi is.",
+      "whyWrong": {
+        "are": "\"are\" untuk subjek jamak; money tak terhitung dan tidak dijamakkan.",
+        "am": "\"am\" hanya untuk I.",
+        "be": "\"be\" tidak dipakai langsung dalam kalimat kini seperti ini."
+      },
+      "context": "Di ruang tunggu: seorang tamu membaca pengumuman yang ditempel di dinding."
+    },
+    {
+      "id": "tobe:u24",
+      "concept": "tobe",
+      "format": "MCQ",
+      "diff": 950,
+      "prompt": "The information in the brochure ____ correct.",
+      "options": [
+        "be",
+        "is",
+        "am",
+        "are"
+      ],
+      "answers": [
+        "is"
+      ],
+      "why": "Information tak terhitung, jadi is.",
+      "whyWrong": {
+        "are": "\"are\" untuk subjek jamak; information tidak punya bentuk jamak.",
+        "am": "\"am\" hanya untuk I.",
+        "be": "\"be\" tidak dipakai langsung dalam kalimat kini seperti ini."
+      },
+      "context": "Di ruang rapat kantor: seorang staf membaca ulang catatan sebelum presentasi dimulai."
+    },
+    {
+      "id": "tobe:u25",
+      "concept": "tobe",
+      "format": "MCQ",
+      "diff": 1000,
+      "prompt": "Either the director or the assistants ____ going to sign the form.",
+      "options": [
+        "be",
+        "am",
+        "are",
+        "is"
+      ],
+      "answers": [
+        "are"
+      ],
+      "why": "Pada either ... or, be mengikuti subjek yang lebih dekat: assistants jamak, jadi are.",
+      "whyWrong": {
+        "is": "\"is\" cocok hanya bila subjek terdekat tunggal; yang terdekat adalah assistants.",
+        "am": "\"am\" hanya untuk I.",
+        "be": "\"be\" tidak dipakai langsung dalam kalimat kini seperti ini."
+      },
+      "context": "Di gudang: seorang pegawai mencatat barang yang baru datang."
+    },
+    {
+      "id": "tobe:u26",
+      "concept": "tobe",
+      "format": "MCQ",
+      "diff": 1000,
+      "prompt": "Neither the manager nor the employees ____ aware of the change.",
+      "options": [
+        "am",
+        "be",
+        "are",
+        "is"
+      ],
+      "answers": [
+        "are"
+      ],
+      "why": "Pada neither ... nor, be mengikuti subjek terdekat: employees jamak, jadi are.",
+      "whyWrong": {
+        "is": "\"is\" cocok bila subjek terdekat tunggal; di sini yang terdekat employees.",
+        "am": "\"am\" hanya untuk I.",
+        "be": "\"be\" tidak dipakai langsung dalam kalimat kini seperti ini."
+      },
+      "context": "Di stasiun: seorang petugas membacakan informasi jadwal kepada penumpang."
+    },
+    {
+      "id": "tobe:u27",
+      "concept": "tobe",
+      "format": "MCQ",
+      "diff": 1000,
+      "prompt": "The results of the survey ____ surprising.",
+      "options": [
+        "are",
+        "am",
+        "is",
+        "be"
+      ],
+      "answers": [
+        "are"
+      ],
+      "why": "Subjeknya results (jamak); of the survey hanya pelengkap, jadi are.",
+      "whyWrong": {
+        "is": "\"is\" mengikuti kata survey yang berada di dekat be, padahal subjeknya results.",
+        "am": "\"am\" hanya untuk I.",
+        "be": "\"be\" tidak dipakai langsung dalam kalimat kini seperti ini."
+      },
+      "context": "Di acara konferensi: panitia menyampaikan pengumuman kepada para peserta."
+    },
+    {
+      "id": "tobe:u28",
+      "concept": "tobe",
+      "format": "MCQ",
+      "diff": 1000,
+      "prompt": "The price of the tickets ____ higher this year.",
+      "options": [
+        "am",
+        "is",
+        "are",
+        "be"
+      ],
+      "answers": [
+        "is"
+      ],
+      "why": "Subjeknya price (tunggal), bukan tickets.",
+      "whyWrong": {
+        "are": "\"are\" mengikuti kata tickets yang dekat, padahal subjeknya price.",
+        "am": "\"am\" hanya untuk I.",
+        "be": "\"be\" tidak dipakai langsung dalam kalimat kini seperti ini."
+      },
+      "context": "Di rapat mingguan: seorang manajer meninjau agenda bersama timnya."
+    },
+    {
+      "id": "tobe:u29",
+      "concept": "tobe",
+      "format": "MCQ",
+      "diff": 1000,
+      "prompt": "A number of applicants ____ waiting outside.",
+      "options": [
+        "am",
+        "is",
+        "are",
+        "be"
+      ],
+      "answers": [
+        "are"
+      ],
+      "why": "A number of + kata benda jamak berarti beberapa, jadi are.",
+      "whyWrong": {
+        "is": "\"is\" dipakai untuk the number of (jumlahnya); a number of berarti beberapa dan jamak.",
+        "am": "\"am\" hanya untuk I.",
+        "be": "\"be\" tidak dipakai langsung dalam kalimat kini seperti ini."
+      },
+      "context": "Di bandara: seorang penumpang membaca papan pengumuman sambil menunggu penerbangan."
+    },
+    {
+      "id": "tobe:u30",
+      "concept": "tobe",
+      "format": "MCQ",
+      "diff": 1000,
+      "prompt": "The number of applicants ____ increasing every year.",
+      "options": [
+        "is",
+        "are",
+        "be",
+        "am"
+      ],
+      "answers": [
+        "is"
+      ],
+      "why": "The number of mengacu pada jumlahnya (tunggal), jadi is.",
+      "whyWrong": {
+        "are": "\"are\" dipakai untuk a number of (beberapa); the number of tunggal.",
+        "am": "\"am\" hanya untuk I.",
+        "be": "\"be\" tidak dipakai langsung dalam kalimat kini seperti ini."
+      },
+      "context": "Di toko: seorang pelanggan bertanya kepada pramuniaga tentang pesanannya."
+    },
+    {
+      "id": "tobe:u31",
+      "concept": "tobe",
+      "format": "MCQ",
+      "diff": 1000,
+      "prompt": "Everyone in the department ____ invited to the party.",
+      "options": [
+        "be",
+        "are",
+        "is",
+        "am"
+      ],
+      "answers": [
+        "is"
+      ],
+      "why": "Everyone diperlakukan tunggal, jadi is.",
+      "whyWrong": {
+        "are": "\"are\" mengikuti pengertian \"banyak orang\", tetapi everyone secara tata bahasa tunggal.",
+        "am": "\"am\" hanya untuk I.",
+        "be": "\"be\" tidak dipakai langsung dalam kalimat kini seperti ini."
+      },
+      "context": "Di pabrik: seorang penyelia memeriksa laporan produksi akhir shift."
+    },
+    {
+      "id": "tobe:u32",
+      "concept": "tobe",
+      "format": "MCQ",
+      "diff": 1000,
+      "prompt": "The team ____ proud of its record this quarter.",
+      "options": [
+        "is",
+        "am",
+        "be",
+        "are"
+      ],
+      "answers": [
+        "is"
+      ],
+      "why": "Team di sini satu kesatuan dan dirujuk dengan its, jadi is.",
+      "whyWrong": {
+        "are": "\"are\" memperlakukan team sebagai anggota-anggota terpisah, tetapi its menunjukkan satu kesatuan.",
+        "am": "\"am\" hanya untuk I.",
+        "be": "\"be\" tidak dipakai langsung dalam kalimat kini seperti ini."
+      },
+      "context": "Di ruang IT: seorang teknisi menjelaskan masalah jaringan kepada pengguna."
+    },
+    {
+      "id": "tobe:u33",
+      "concept": "tobe",
+      "format": "MCQ",
+      "diff": 1000,
+      "prompt": "Here ____ the documents you requested.",
+      "options": [
+        "am",
+        "is",
+        "are",
+        "be"
+      ],
+      "answers": [
+        "are"
+      ],
+      "why": "Pada kalimat dengan Here di awal, be mengikuti benda sesudahnya: documents jamak, jadi are.",
+      "whyWrong": {
+        "is": "\"is\" untuk benda tunggal; documents jamak.",
+        "am": "\"am\" hanya untuk I.",
+        "be": "\"be\" tidak dipakai langsung dalam kalimat kini seperti ini."
+      },
+      "context": "Di ruang kerja bersama: dua rekan berdiskusi soal jadwal proyek minggu ini."
+    },
+    {
+      "id": "tobe:u34",
+      "concept": "tobe",
+      "format": "MCQ",
+      "diff": 1000,
+      "prompt": "Where ____ the conference rooms?",
+      "options": [
+        "is",
+        "are",
+        "am",
+        "be"
+      ],
+      "answers": [
+        "are"
+      ],
+      "why": "Conference rooms jamak, jadi are.",
+      "whyWrong": {
+        "is": "\"is\" untuk subjek tunggal; conference rooms jamak.",
+        "am": "\"am\" hanya untuk I.",
+        "be": "\"be\" tidak dipakai di awal pertanyaan kini seperti ini."
+      },
+      "context": "Di bagian pemasaran: seorang staf menyusun pengumuman produk baru."
+    },
+    {
+      "id": "tobe:u35",
+      "concept": "tobe",
+      "format": "MCQ",
+      "diff": 1000,
+      "prompt": "What ____ the deadline for this project?",
+      "options": [
+        "be",
+        "are",
+        "am",
+        "is"
+      ],
+      "answers": [
+        "is"
+      ],
+      "why": "The deadline tunggal, jadi is.",
+      "whyWrong": {
+        "are": "\"are\" untuk subjek jamak; deadline satu.",
+        "am": "\"am\" hanya untuk I.",
+        "be": "\"be\" tidak dipakai di awal pertanyaan kini seperti ini."
+      },
+      "context": "Di bank: seorang nasabah mengisi formulir dibantu petugas."
+    },
+    {
+      "id": "tobe:u36",
+      "concept": "tobe",
+      "format": "MCQ",
+      "diff": 1000,
+      "prompt": "How ____ the new employees doing?",
+      "options": [
+        "is",
+        "am",
+        "are",
+        "be"
+      ],
+      "answers": [
+        "are"
+      ],
+      "why": "Employees jamak, jadi are (are doing).",
+      "whyWrong": {
+        "is": "\"is\" untuk subjek tunggal; employees jamak.",
+        "am": "\"am\" hanya untuk I.",
+        "be": "\"be\" tidak dipakai langsung dalam kalimat kini seperti ini."
+      },
+      "context": "Di kantor pengiriman: seorang staf memberi tahu pelanggan status kiriman barangnya."
+    },
+    {
+      "id": "tobe:u37",
+      "concept": "tobe",
+      "format": "MCQ",
+      "diff": 1000,
+      "prompt": "Mathematics ____ my favorite subject.",
+      "options": [
+        "is",
+        "be",
+        "am",
+        "are"
+      ],
+      "answers": [
+        "is"
+      ],
+      "why": "Mathematics berakhiran -s tetapi satu bidang ilmu, jadi tunggal: is.",
+      "whyWrong": {
+        "are": "\"are\" tertipu akhiran -s; mathematics tunggal.",
+        "am": "\"am\" hanya untuk I.",
+        "be": "\"be\" tidak dipakai langsung dalam kalimat kini seperti ini."
+      },
+      "context": "Di meja resepsionis: petugas menjawab pertanyaan seorang tamu yang baru tiba."
+    },
+    {
+      "id": "tobe:u38",
+      "concept": "tobe",
+      "format": "MCQ",
+      "diff": 1050,
+      "prompt": "Ten minutes ____ enough time for the briefing.",
+      "options": [
+        "are",
+        "be",
+        "am",
+        "is"
+      ],
+      "answers": [
+        "is"
+      ],
+      "why": "Jumlah waktu dipandang satu satuan, jadi is.",
+      "whyWrong": {
+        "are": "\"are\" memperlakukan minutes terpisah-pisah; di sini ten minutes dipandang satu satuan waktu.",
+        "am": "\"am\" hanya untuk I.",
+        "be": "\"be\" tidak dipakai langsung dalam kalimat kini seperti ini."
+      },
+      "context": "Di ruang pelatihan: seorang instruktur menuliskan contoh kalimat di papan tulis."
+    },
+    {
+      "id": "tobe:u39",
+      "concept": "tobe",
+      "format": "MCQ",
+      "diff": 1050,
+      "prompt": "The manager, along with her assistants, ____ attending the seminar.",
+      "options": [
+        "am",
+        "be",
+        "are",
+        "is"
+      ],
+      "answers": [
+        "is"
+      ],
+      "why": "Along with tidak menambah subjek; subjek utamanya the manager (tunggal), jadi is.",
+      "whyWrong": {
+        "are": "\"are\" mengikuti her assistants, padahal frasa along with hanya tambahan.",
+        "am": "\"am\" hanya untuk I.",
+        "be": "\"be\" tidak dipakai langsung dalam kalimat kini seperti ini."
+      },
+      "context": "Di kantor pos: seorang petugas menjelaskan cara mengirim paket ke luar negeri."
+    },
+    {
+      "id": "tobe:u40",
+      "concept": "tobe",
+      "format": "MCQ",
+      "diff": 1050,
+      "prompt": "The list of requirements ____ on the website.",
+      "options": [
+        "am",
+        "is",
+        "be",
+        "are"
+      ],
+      "answers": [
+        "is"
+      ],
+      "why": "Subjeknya list (tunggal), bukan requirements.",
+      "whyWrong": {
+        "are": "\"are\" mengikuti requirements yang dekat dengan be, padahal subjeknya list.",
+        "am": "\"am\" hanya untuk I.",
+        "be": "\"be\" tidak dipakai langsung dalam kalimat kini seperti ini."
+      },
+      "context": "Di klinik: resepsionis mencatat janji temu seorang pasien."
+    },
+    {
+      "id": "tobe:u41",
+      "concept": "tobe",
+      "format": "MCQ",
+      "diff": 1050,
+      "prompt": "One of the candidates ____ a former employee.",
+      "options": [
+        "is",
+        "am",
+        "are",
+        "be"
+      ],
+      "answers": [
+        "is"
+      ],
+      "why": "Subjeknya One (tunggal), bukan the candidates.",
+      "whyWrong": {
+        "are": "\"are\" mengikuti candidates, padahal subjeknya one.",
+        "am": "\"am\" hanya untuk I.",
+        "be": "\"be\" tidak dipakai langsung dalam kalimat kini seperti ini."
+      },
+      "context": "Di kantor konsultan: seorang analis menyiapkan ringkasan untuk klien."
+    },
+    {
+      "id": "tobe:u42",
+      "concept": "tobe",
+      "format": "MCQ",
+      "diff": 1050,
+      "prompt": "Both of the proposals ____ under review.",
+      "options": [
+        "is",
+        "are",
+        "am",
+        "be"
+      ],
+      "answers": [
+        "are"
+      ],
+      "why": "Both selalu jamak, jadi are.",
+      "whyWrong": {
+        "is": "\"is\" untuk subjek tunggal; both bermakna dua dan jamak.",
+        "am": "\"am\" hanya untuk I.",
+        "be": "\"be\" tidak dipakai langsung dalam kalimat kini seperti ini."
+      },
+      "context": "Di hotel: petugas front office menjelaskan fasilitas kepada tamu yang baru check-in."
+    },
+    {
+      "id": "tobe:u43",
+      "concept": "tobe",
+      "format": "MCQ",
+      "diff": 1050,
+      "prompt": "It ____ important to submit the form on time.",
+      "options": [
+        "is",
+        "be",
+        "are",
+        "am"
+      ],
+      "answers": [
+        "is"
+      ],
+      "why": "It adalah subjek tunggal, jadi is.",
+      "whyWrong": {
+        "are": "\"are\" untuk subjek jamak; it tunggal.",
+        "am": "\"am\" hanya untuk I.",
+        "be": "\"be\" tidak dipakai langsung dalam kalimat kini seperti ini."
+      },
+      "context": "Di kelas bahasa Inggris: seorang murid membaca kalimat latihan dengan suara keras."
+    },
+    {
+      "id": "tobe:u44",
+      "concept": "tobe",
+      "format": "MCQ",
+      "diff": 1050,
+      "prompt": "Our prices ____ lower than those of our competitors.",
+      "options": [
+        "be",
+        "am",
+        "are",
+        "is"
+      ],
+      "answers": [
+        "are"
+      ],
+      "why": "Prices jamak, jadi are.",
+      "whyWrong": {
+        "is": "\"is\" untuk subjek tunggal; prices jamak.",
+        "am": "\"am\" hanya untuk I.",
+        "be": "\"be\" tidak dipakai langsung dalam kalimat kini seperti ini."
+      },
+      "context": "Di perpustakaan kantor: seorang karyawan menyalin informasi dari sebuah brosur."
+    },
+    {
+      "id": "tobe:u45",
+      "concept": "tobe",
+      "format": "MCQ",
+      "diff": 1050,
+      "prompt": "Who ____ responsible for the budget report?",
+      "options": [
+        "be",
+        "are",
+        "is",
+        "am"
+      ],
+      "answers": [
+        "is"
+      ],
+      "why": "Who sebagai subjek pertanyaan diperlakukan tunggal, jadi is.",
+      "whyWrong": {
+        "are": "\"are\" hanya cocok bila jawabannya jelas jamak; Who umumnya diikuti is.",
+        "am": "\"am\" hanya untuk I.",
+        "be": "\"be\" tidak dipakai langsung dalam kalimat kini seperti ini."
+      },
+      "context": "Di toko buku: seorang pembeli bertanya tentang buku yang baru terbit."
+    },
+    {
+      "id": "tobe:u46",
+      "concept": "tobe",
+      "format": "MCQ",
+      "diff": 1100,
+      "prompt": "Not only the supervisor but also the interns ____ invited to the dinner.",
+      "options": [
+        "be",
+        "am",
+        "is",
+        "are"
+      ],
+      "answers": [
+        "are"
+      ],
+      "why": "Pada not only ... but also, be mengikuti subjek terdekat: interns jamak, jadi are.",
+      "whyWrong": {
+        "is": "\"is\" cocok bila subjek terdekat tunggal; yang terdekat adalah interns.",
+        "am": "\"am\" hanya untuk I.",
+        "be": "\"be\" tidak dipakai langsung dalam kalimat kini seperti ini."
+      },
+      "context": "Di kantor cabang: seorang asisten menulis email singkat kepada atasannya."
+    },
+    {
+      "id": "tobe:u47",
+      "concept": "tobe",
+      "format": "MCQ",
+      "diff": 1100,
+      "prompt": "Neither Tom nor I ____ attending the conference.",
+      "options": [
+        "am",
+        "are",
+        "be",
+        "is"
+      ],
+      "answers": [
+        "am"
+      ],
+      "why": "Pada neither ... nor, be mengikuti subjek terdekat: I, jadi am.",
+      "whyWrong": {
+        "is": "\"is\" cocok untuk subjek terdekat tunggal orang ketiga, bukan I.",
+        "are": "\"are\" cocok untuk subjek terdekat you/we/they, bukan I.",
+        "be": "\"be\" tidak dipakai langsung dalam kalimat kini seperti ini."
+      },
+      "context": "Di bagian keuangan: seorang akuntan memeriksa laporan sebelum dikirim."
+    },
+    {
+      "id": "tobe:u48",
+      "concept": "tobe",
+      "format": "MCQ",
+      "diff": 1100,
+      "prompt": "Either you or she ____ responsible for sending the invoice.",
+      "options": [
+        "is",
+        "are",
+        "am",
+        "be"
+      ],
+      "answers": [
+        "is"
+      ],
+      "why": "Pada either ... or, be mengikuti subjek terdekat: she, jadi is.",
+      "whyWrong": {
+        "are": "\"are\" cocok bila subjek terdekat you; yang terdekat adalah she.",
+        "am": "\"am\" hanya untuk I.",
+        "be": "\"be\" tidak dipakai langsung dalam kalimat kini seperti ini."
+      },
+      "context": "Di ruang arsip: seorang staf mencari berkas lama untuk atasannya."
+    },
+    {
+      "id": "tobe:u49",
+      "concept": "tobe",
+      "format": "ERROR",
+      "diff": 900,
+      "prompt": "Mana bagian yang salah? \"The files is on the shared drive.\"",
+      "options": [
+        "The files",
+        "is",
+        "on",
+        "the shared drive"
+      ],
+      "answers": [
+        "is"
+      ],
+      "why": "Files jamak, jadi are.",
+      "whyWrong": {
+        "The files": "\"The files\" sudah benar (jamak); yang tidak cocok adalah kata kerja \"is\".",
+        "on": "\"on\" benar untuk letak di drive bersama; kesalahan ada di \"is\".",
+        "the shared drive": "\"the shared drive\" benar; kesalahannya di kata kerja \"is\"."
+      },
+      "context": "Di agen perjalanan: seorang staf menjelaskan paket wisata kepada calon pelanggan."
+    },
+    {
+      "id": "tobe:u50",
+      "concept": "tobe",
+      "format": "ERROR",
+      "diff": 900,
+      "prompt": "Mana bagian yang salah? \"I are a member of the sales team.\"",
+      "options": [
+        "I",
+        "are",
+        "a member",
+        "of the sales team"
+      ],
+      "answers": [
+        "are"
+      ],
+      "why": "Subjek I memakai am.",
+      "whyWrong": {
+        "I": "\"I\" benar sebagai subjek; kesalahannya di bentuk be \"are\".",
+        "a member": "\"a member\" benar sebagai pelengkap tunggal; yang salah adalah \"are\".",
+        "of the sales team": "\"of the sales team\" benar; kesalahan ada di \"are\" yang seharusnya \"am\"."
+      },
+      "context": "Di bagian personalia: seorang staf menyiapkan dokumen untuk karyawan baru."
+    },
+    {
+      "id": "tobe:u51",
+      "concept": "tobe",
+      "format": "ERROR",
+      "diff": 950,
+      "prompt": "Mana bagian yang salah? \"The manager are waiting in the lobby.\"",
+      "options": [
+        "The manager",
+        "are",
+        "waiting",
+        "in the lobby"
+      ],
+      "answers": [
+        "are"
+      ],
+      "why": "Manager tunggal, jadi is.",
+      "whyWrong": {
+        "The manager": "\"The manager\" sudah benar sebagai subjek tunggal; yang salah adalah \"are\".",
+        "waiting": "\"waiting\" benar sebagai bentuk -ing setelah be; kesalahannya di \"are\".",
+        "in the lobby": "\"in the lobby\" benar; kesalahan ada di \"are\"."
+      },
+      "context": "Di kafetaria kantor: dua rekan membahas rencana acara akhir bulan."
+    },
+    {
+      "id": "tobe:u52",
+      "concept": "tobe",
+      "format": "ERROR",
+      "diff": 950,
+      "prompt": "Mana bagian yang salah? \"There is two seats available on the flight.\"",
+      "options": [
+        "There",
+        "is",
+        "two seats",
+        "available on the flight"
+      ],
+      "answers": [
+        "is"
+      ],
+      "why": "Two seats jamak, jadi There are.",
+      "whyWrong": {
+        "There": "\"There\" benar sebagai pembuka; yang salah adalah \"is\".",
+        "two seats": "\"two seats\" sudah benar (jamak); justru ia yang menuntut \"are\".",
+        "available on the flight": "\"available on the flight\" benar; kesalahan ada di \"is\"."
+      },
+      "context": "Di restoran: pelayan menjelaskan menu hari ini kepada rombongan tamu."
+    },
+    {
+      "id": "tobe:u53",
+      "concept": "tobe",
+      "format": "ERROR",
+      "diff": 1000,
+      "prompt": "Mana bagian yang salah? \"The results of the test is available online.\"",
+      "options": [
+        "The results",
+        "of the test",
+        "is",
+        "available online"
+      ],
+      "answers": [
+        "is"
+      ],
+      "why": "Subjeknya results (jamak), jadi are.",
+      "whyWrong": {
+        "The results": "\"The results\" sudah benar; justru ia subjek jamak yang menuntut \"are\".",
+        "of the test": "\"of the test\" hanya pelengkap dan benar; kesalahan ada di \"is\".",
+        "available online": "\"available online\" benar; kesalahan ada di \"is\"."
+      },
+      "context": "Di ruang tunggu: seorang tamu membaca pengumuman yang ditempel di dinding."
+    },
+    {
+      "id": "tobe:u54",
+      "concept": "tobe",
+      "format": "ERROR",
+      "diff": 1000,
+      "prompt": "Mana bagian yang salah? \"Everyone are required to wear a badge.\"",
+      "options": [
+        "Everyone",
+        "are",
+        "required",
+        "to wear a badge"
+      ],
+      "answers": [
+        "are"
+      ],
+      "why": "Everyone diperlakukan tunggal, jadi is.",
+      "whyWrong": {
+        "Everyone": "\"Everyone\" benar sebagai subjek tunggal; yang salah adalah \"are\".",
+        "required": "\"required\" benar sebagai partisipel setelah be; kesalahannya di \"are\".",
+        "to wear a badge": "\"to wear a badge\" benar; kesalahan ada di \"are\"."
+      },
+      "context": "Di ruang rapat kantor: seorang staf membaca ulang catatan sebelum presentasi dimulai."
+    },
+    {
+      "id": "tobe:u55",
+      "concept": "tobe",
+      "format": "ERROR",
+      "diff": 1050,
+      "prompt": "Mana bagian yang salah? \"Ten dollars are not enough to cover the fee.\"",
+      "options": [
+        "Ten dollars",
+        "are",
+        "not enough",
+        "to cover the fee"
+      ],
+      "answers": [
+        "are"
+      ],
+      "why": "Jumlah uang dipandang satu satuan: Ten dollars is not enough.",
+      "whyWrong": {
+        "Ten dollars": "\"Ten dollars\" benar sebagai subjek jumlah; yang perlu diubah adalah kata kerjanya.",
+        "not enough": "\"not enough\" benar sebagai pelengkap; kesalahan ada di \"are\".",
+        "to cover the fee": "\"to cover the fee\" benar; kesalahan ada di \"are\"."
+      },
+      "context": "Di gudang: seorang pegawai mencatat barang yang baru datang."
+    },
+    {
+      "id": "tobe:u56",
+      "concept": "tobe",
+      "format": "ERROR",
+      "diff": 1050,
+      "prompt": "Mana bagian yang salah? \"The quality of our products are excellent.\"",
+      "options": [
+        "The quality",
+        "of our products",
+        "are",
+        "excellent"
+      ],
+      "answers": [
+        "are"
+      ],
+      "why": "Subjeknya quality (tunggal), jadi is.",
+      "whyWrong": {
+        "The quality": "\"The quality\" sudah benar sebagai subjek tunggal; yang tidak cocok adalah \"are\".",
+        "of our products": "\"of our products\" hanya pelengkap dan benar; kesalahan ada di \"are\".",
+        "excellent": "\"excellent\" benar sebagai kata sifat; kesalahan ada di \"are\"."
+      },
+      "context": "Di stasiun: seorang petugas membacakan informasi jadwal kepada penumpang."
+    },
+    {
+      "id": "tobe:u57",
+      "concept": "tobe",
+      "format": "WHY",
+      "diff": 950,
+      "prompt": "Kenapa \"The reports are ready\" memakai are dan bukan is?",
+      "options": [
+        "Karena reports jamak, jadi are",
+        "Karena kalimatnya pendek",
+        "Karena ready adalah kata sifat"
+      ],
+      "answers": [
+        "Karena reports jamak, jadi are"
+      ],
+      "why": "Subjek jamak memakai are.",
+      "whyWrong": {
+        "Karena ready adalah kata sifat": "Kata sifat (adjective) setelah be tidak menentukan is/are; yang menentukan adalah subjeknya.",
+        "Karena kalimatnya pendek": "Panjang kalimat tidak memengaruhi bentuk be; subjek jamak (reports) yang membuatnya are."
+      },
+      "context": "Di acara konferensi: panitia menyampaikan pengumuman kepada para peserta."
+    },
+    {
+      "id": "tobe:u58",
+      "concept": "tobe",
+      "format": "WHY",
+      "diff": 1000,
+      "prompt": "Kenapa \"Neither of the managers is available\" memakai is?",
+      "options": [
+        "Karena available adalah kata sifat",
+        "Karena managers jamak",
+        "Karena neither (of) diperlakukan tunggal"
+      ],
+      "answers": [
+        "Karena neither (of) diperlakukan tunggal"
+      ],
+      "why": "Neither (of) diperlakukan tunggal.",
+      "whyWrong": {
+        "Karena managers jamak": "Managers memang jamak, tetapi subjeknya neither yang tunggal; jadi kata kerjanya tidak mengikuti managers.",
+        "Karena available adalah kata sifat": "Kata sifat tidak menentukan bentuk be; yang menentukan adalah subjek neither."
+      },
+      "context": "Di rapat mingguan: seorang manajer meninjau agenda bersama timnya."
+    },
+    {
+      "id": "tobe:u59",
+      "concept": "tobe",
+      "format": "WHY",
+      "diff": 1050,
+      "prompt": "Kenapa \"There are three options\" memakai are, bukan is?",
+      "options": [
+        "Karena benda sesudah There (three options) jamak",
+        "Karena There selalu jamak",
+        "Karena options adalah kata kerja"
+      ],
+      "answers": [
+        "Karena benda sesudah There (three options) jamak"
+      ],
+      "why": "Pada There is/are, bentuk be mengikuti benda yang disebut sesudahnya.",
+      "whyWrong": {
+        "Karena There selalu jamak": "There sendiri tidak menentukan jamak atau tunggal; ini ditentukan oleh benda sesudahnya.",
+        "Karena options adalah kata kerja": "Options di sini kata benda (noun) jamak, bukan kata kerja."
+      },
+      "context": "Di bandara: seorang penumpang membaca papan pengumuman sambil menunggu penerbangan."
+    },
+    {
+      "id": "tobe:u60",
+      "concept": "tobe",
+      "format": "REWRITE",
+      "diff": 1000,
+      "prompt": "Mana kalimat yang benar? Posisi: ada dua orang manajer di lantai atas.",
+      "options": [
+        "There are two managers upstairs.",
+        "There is two managers upstairs.",
+        "There am two managers upstairs."
+      ],
+      "answers": [
+        "There are two managers upstairs."
+      ],
+      "why": "Two managers jamak, jadi There are.",
+      "whyWrong": {
+        "There is two managers upstairs.": "\"There is\" tidak cocok dengan two managers yang jamak.",
+        "There am two managers upstairs.": "\"am\" hanya dipakai dengan I, bukan dengan There."
+      },
+      "context": "Di toko: seorang pelanggan bertanya kepada pramuniaga tentang pesanannya."
+    },
+    {
+      "id": "tobe:u61",
+      "concept": "tobe",
+      "format": "REWRITE",
+      "diff": 1050,
+      "prompt": "Mana kalimat yang benar? Posisi: setiap karyawan bertanggung jawab atas tugasnya.",
+      "options": [
+        "Each employee is responsible for his or her task.",
+        "Each employee are responsible for his or her task.",
+        "Each employee am responsible for his or her task."
+      ],
+      "answers": [
+        "Each employee is responsible for his or her task."
+      ],
+      "why": "Each + kata benda tunggal memakai is.",
+      "whyWrong": {
+        "Each employee are responsible for his or her task.": "\"are\" untuk subjek jamak; each employee tunggal.",
+        "Each employee am responsible for his or her task.": "\"am\" hanya untuk I."
+      },
+      "context": "Di pabrik: seorang penyelia memeriksa laporan produksi akhir shift."
+    },
+    {
+      "id": "articles:u1",
+      "concept": "articles",
+      "format": "MCQ",
+      "diff": 850,
+      "prompt": "He works as ____ accountant at a large firm.",
+      "options": [
+        "the",
+        "some",
+        "an",
+        "a"
+      ],
+      "answers": [
+        "an"
+      ],
+      "why": "Accountant diawali bunyi vokal /ə/, jadi an.",
+      "whyWrong": {
+        "a": "\"a\" dipakai sebelum bunyi konsonan; accountant diawali bunyi vokal.",
+        "the": "\"the\" untuk benda spesifik yang sudah diketahui; di sini pekerjaan disebut pertama kali.",
+        "some": "\"some\" tidak dipakai di depan kata benda tunggal yang dapat dihitung."
+      },
+      "context": "Di meja resepsionis: petugas menjawab pertanyaan seorang tamu yang baru tiba."
+    },
+    {
+      "id": "articles:u2",
+      "concept": "articles",
+      "format": "MCQ",
+      "diff": 850,
+      "prompt": "I need ____ pen to sign this form.",
+      "options": [
+        "a",
+        "the",
+        "some",
+        "an"
+      ],
+      "answers": [
+        "a"
+      ],
+      "why": "Pen diawali bunyi konsonan dan disebut pertama kali, jadi a.",
+      "whyWrong": {
+        "an": "\"an\" dipakai sebelum bunyi vokal; pen diawali konsonan.",
+        "the": "\"the\" untuk benda spesifik yang sudah diketahui; di sini pena apa saja.",
+        "some": "\"some\" tidak dipakai di depan kata benda tunggal yang dapat dihitung."
+      },
+      "context": "Di ruang pelatihan: seorang instruktur menuliskan contoh kalimat di papan tulis."
+    },
+    {
+      "id": "articles:u3",
+      "concept": "articles",
+      "format": "MCQ",
+      "diff": 850,
+      "prompt": "Would you like ____ cup of coffee?",
+      "options": [
+        "a",
+        "the",
+        "an",
+        "some"
+      ],
+      "answers": [
+        "a"
+      ],
+      "why": "Cup diawali bunyi konsonan, jadi a.",
+      "whyWrong": {
+        "an": "\"an\" dipakai sebelum bunyi vokal; cup diawali konsonan.",
+        "the": "\"the\" menunjuk cangkir yang spesifik; di sini penawaran umum.",
+        "some": "\"some\" tidak dipakai di depan kata benda tunggal yang dapat dihitung."
+      },
+      "context": "Di kantor pos: seorang petugas menjelaskan cara mengirim paket ke luar negeri."
+    },
+    {
+      "id": "articles:u4",
+      "concept": "articles",
+      "format": "MCQ",
+      "diff": 850,
+      "prompt": "She bought ____ umbrella because it was raining.",
+      "options": [
+        "a",
+        "the",
+        "some",
+        "an"
+      ],
+      "answers": [
+        "an"
+      ],
+      "why": "Umbrella diawali bunyi vokal /ʌ/, jadi an.",
+      "whyWrong": {
+        "a": "\"a\" dipakai sebelum bunyi konsonan; umbrella diawali vokal.",
+        "the": "\"the\" untuk benda yang sudah diketahui; payung ini baru disebut.",
+        "some": "\"some\" tidak dipakai di depan kata benda tunggal yang dapat dihitung."
+      },
+      "context": "Di klinik: resepsionis mencatat janji temu seorang pasien."
+    },
+    {
+      "id": "articles:u5",
+      "concept": "articles",
+      "format": "MCQ",
+      "diff": 850,
+      "prompt": "There is ____ email from the client on your desk.",
+      "options": [
+        "a",
+        "some",
+        "an",
+        "the"
+      ],
+      "answers": [
+        "an"
+      ],
+      "why": "Email diawali bunyi vokal /i/, jadi an.",
+      "whyWrong": {
+        "a": "\"a\" dipakai sebelum bunyi konsonan; email diawali vokal.",
+        "the": "\"the\" untuk benda spesifik yang sudah diketahui; email ini baru disebut.",
+        "some": "\"some\" tidak dipakai di depan kata benda tunggal yang dapat dihitung."
+      },
+      "context": "Di kantor konsultan: seorang analis menyiapkan ringkasan untuk klien."
+    },
+    {
+      "id": "articles:u6",
+      "concept": "articles",
+      "format": "MCQ",
+      "diff": 900,
+      "prompt": "He is ____ honest man.",
+      "options": [
+        "a",
+        "the",
+        "an",
+        "some"
+      ],
+      "answers": [
+        "an"
+      ],
+      "why": "Honest diawali h yang tidak dibunyikan, jadi bunyinya vokal: an.",
+      "whyWrong": {
+        "a": "\"a\" dipakai sebelum bunyi konsonan; h pada honest tidak berbunyi.",
+        "the": "\"the\" menunjuk orang yang spesifik; kalimat ini menggambarkan sifat seseorang.",
+        "some": "\"some\" tidak dipakai di depan kata benda tunggal yang dapat dihitung."
+      },
+      "context": "Di hotel: petugas front office menjelaskan fasilitas kepada tamu yang baru check-in."
+    },
+    {
+      "id": "articles:u7",
+      "concept": "articles",
+      "format": "MCQ",
+      "diff": 900,
+      "prompt": "She attends ____ university in Jakarta.",
+      "options": [
+        "some",
+        "a",
+        "an",
+        "the"
+      ],
+      "answers": [
+        "a"
+      ],
+      "why": "University diawali bunyi /j/ (konsonan), jadi a.",
+      "whyWrong": {
+        "an": "\"an\" dipakai sebelum bunyi vokal; university dibaca /ju:/ yang berbunyi konsonan.",
+        "the": "\"the\" menunjuk universitas yang spesifik; di sini universitas disebut pertama kali.",
+        "some": "\"some\" tidak dipakai di depan kata benda tunggal yang dapat dihitung."
+      },
+      "context": "Di kelas bahasa Inggris: seorang murid membaca kalimat latihan dengan suara keras."
+    },
+    {
+      "id": "articles:u8",
+      "concept": "articles",
+      "format": "MCQ",
+      "diff": 900,
+      "prompt": "We stayed at ____ hotel near the airport. ____ hotel was very clean.",
+      "options": [
+        "a / The",
+        "the / A",
+        "an / The",
+        "a / A"
+      ],
+      "answers": [
+        "a / The"
+      ],
+      "why": "Pertama disebut: a hotel; sudah disebut sebelumnya: the hotel.",
+      "whyWrong": {
+        "the / A": "Urutannya terbalik: kata benda yang baru disebut memakai a, bukan the.",
+        "an / The": "\"an\" dipakai sebelum bunyi vokal; hotel diawali konsonan.",
+        "a / A": "Hotel yang sudah disebut menjadi spesifik, sehingga kedua kalinya memakai the, bukan a."
+      },
+      "context": "Di perpustakaan kantor: seorang karyawan menyalin informasi dari sebuah brosur."
+    },
+    {
+      "id": "articles:u9",
+      "concept": "articles",
+      "format": "MCQ",
+      "diff": 900,
+      "prompt": "The sun rises in ____ east.",
+      "options": [
+        "a",
+        "an",
+        "the",
+        "some"
+      ],
+      "answers": [
+        "the"
+      ],
+      "why": "East adalah arah yang unik, jadi memakai the.",
+      "whyWrong": {
+        "a": "\"a\" untuk salah satu dari banyak; arah timur hanya satu.",
+        "an": "\"an\" untuk salah satu dari banyak dan sebelum vokal; arah timur hanya satu.",
+        "some": "\"some\" tidak cocok dengan benda yang unik."
+      },
+      "context": "Di toko buku: seorang pembeli bertanya tentang buku yang baru terbit."
+    },
+    {
+      "id": "articles:u10",
+      "concept": "articles",
+      "format": "MCQ",
+      "diff": 900,
+      "prompt": "Please pass me ____ salt.",
+      "options": [
+        "a",
+        "an",
+        "one",
+        "the"
+      ],
+      "answers": [
+        "the"
+      ],
+      "why": "Garam yang dimaksud jelas diketahui oleh kedua pembicara, jadi the.",
+      "whyWrong": {
+        "an": "\"an\" untuk benda tunggal yang dapat dihitung; salt tak terhitung.",
+        "a": "\"a\" untuk benda tunggal yang dapat dihitung; salt tak terhitung.",
+        "one": "\"one\" berarti tepat satu dan tidak cocok untuk benda tak terhitung."
+      },
+      "context": "Di kantor cabang: seorang asisten menulis email singkat kepada atasannya."
+    },
+    {
+      "id": "articles:u11",
+      "concept": "articles",
+      "format": "MCQ",
+      "diff": 900,
+      "prompt": "I usually have ____ breakfast at seven.",
+      "options": [
+        "the",
+        "a",
+        "an",
+        "(tidak ada artikel)"
+      ],
+      "answers": [
+        "(tidak ada artikel)"
+      ],
+      "why": "Nama waktu makan umumnya tanpa artikel: have breakfast.",
+      "whyWrong": {
+        "a": "Breakfast di sini nama waktu makan, bukan satu benda tertentu; tidak pakai a.",
+        "an": "\"an\" juga tidak dipakai di depan nama waktu makan, dan breakfast diawali konsonan.",
+        "the": "\"the\" hanya dipakai bila sarapan tertentu yang sudah jelas, bukan untuk kebiasaan."
+      },
+      "context": "Di bagian keuangan: seorang akuntan memeriksa laporan sebelum dikirim."
+    },
+    {
+      "id": "articles:u12",
+      "concept": "articles",
+      "format": "MCQ",
+      "diff": 900,
+      "prompt": "She goes to ____ work by train every day.",
+      "options": [
+        "the",
+        "(tidak ada artikel)",
+        "a",
+        "an"
+      ],
+      "answers": [
+        "(tidak ada artikel)"
+      ],
+      "why": "Ungkapan go to work tanpa artikel.",
+      "whyWrong": {
+        "the": "\"go to the work\" tidak lazim; ungkapan tetapnya go to work.",
+        "a": "\"a\" tidak dipakai dalam ungkapan tetap go to work.",
+        "an": "\"an\" tidak dipakai dalam ungkapan tetap go to work."
+      },
+      "context": "Di ruang arsip: seorang staf mencari berkas lama untuk atasannya."
+    },
+    {
+      "id": "articles:u13",
+      "concept": "articles",
+      "format": "MCQ",
+      "diff": 950,
+      "prompt": "My brother is ____ engineer, and my sister is ____ teacher.",
+      "options": [
+        "a / an",
+        "the / the",
+        "an / a",
+        "an / an"
+      ],
+      "answers": [
+        "an / a"
+      ],
+      "why": "Engineer diawali vokal: an; teacher diawali konsonan: a.",
+      "whyWrong": {
+        "a / an": "Urutannya terbalik; engineer butuh an, teacher butuh a.",
+        "the / the": "Dengan the, pekerjaan menjadi spesifik, padahal kalimat hanya menyebut profesi.",
+        "an / an": "Teacher diawali konsonan, jadi memakai a, bukan an."
+      },
+      "context": "Di agen perjalanan: seorang staf menjelaskan paket wisata kepada calon pelanggan."
+    },
+    {
+      "id": "articles:u14",
+      "concept": "articles",
+      "format": "MCQ",
+      "diff": 950,
+      "prompt": "Could you close ____ window, please?",
+      "options": [
+        "the",
+        "an",
+        "a",
+        "some"
+      ],
+      "answers": [
+        "the"
+      ],
+      "why": "Jendela yang dimaksud jelas bagi kedua pembicara, jadi the.",
+      "whyWrong": {
+        "a": "\"a\" untuk salah satu dari banyak jendela yang belum ditentukan.",
+        "an": "\"an\" dipakai sebelum bunyi vokal; window diawali konsonan.",
+        "some": "\"some\" tidak dipakai di depan kata benda tunggal."
+      },
+      "context": "Di bagian personalia: seorang staf menyiapkan dokumen untuk karyawan baru."
+    },
+    {
+      "id": "articles:u15",
+      "concept": "articles",
+      "format": "MCQ",
+      "diff": 950,
+      "prompt": "I saw ____ accident on my way to work. ____ accident was serious.",
+      "options": [
+        "a / The",
+        "an / An",
+        "the / An",
+        "an / The"
+      ],
+      "answers": [
+        "an / The"
+      ],
+      "why": "Pertama disebut: an accident; kedua kalinya spesifik: the accident.",
+      "whyWrong": {
+        "the / An": "Urutannya terbalik; kejadian baru disebut memakai an.",
+        "a / The": "\"a\" dipakai sebelum bunyi konsonan; accident diawali vokal.",
+        "an / An": "Setelah disebut, kejadian itu spesifik sehingga memakai the, bukan an lagi."
+      },
+      "context": "Di kafetaria kantor: dua rekan membahas rencana acara akhir bulan."
+    },
+    {
+      "id": "articles:u16",
+      "concept": "articles",
+      "format": "MCQ",
+      "diff": 950,
+      "prompt": "____ moon goes around the earth.",
+      "options": [
+        "Some",
+        "The",
+        "A",
+        "An"
+      ],
+      "answers": [
+        "The"
+      ],
+      "why": "Moon adalah benda yang unik, jadi The.",
+      "whyWrong": {
+        "A": "\"A\" untuk salah satu dari banyak; bulan hanya satu.",
+        "An": "\"An\" dipakai sebelum bunyi vokal; moon diawali konsonan.",
+        "Some": "\"Some\" tidak cocok dengan benda yang unik."
+      },
+      "context": "Di restoran: pelayan menjelaskan menu hari ini kepada rombongan tamu."
+    },
+    {
+      "id": "articles:u17",
+      "concept": "articles",
+      "format": "MCQ",
+      "diff": 950,
+      "prompt": "She is ____ best employee in our department.",
+      "options": [
+        "some",
+        "a",
+        "the",
+        "an"
+      ],
+      "answers": [
+        "the"
+      ],
+      "why": "Superlatif best selalu memakai the.",
+      "whyWrong": {
+        "a": "\"a\" tidak dipakai dengan bentuk superlatif best.",
+        "an": "\"an\" tidak dipakai dengan superlatif, dan best diawali konsonan.",
+        "some": "\"some\" tidak dipakai dengan superlatif."
+      },
+      "context": "Di ruang tunggu: seorang tamu membaca pengumuman yang ditempel di dinding."
+    },
+    {
+      "id": "articles:u18",
+      "concept": "articles",
+      "format": "MCQ",
+      "diff": 950,
+      "prompt": "This is ____ first time I have visited Bali.",
+      "options": [
+        "the",
+        "an",
+        "a",
+        "some"
+      ],
+      "answers": [
+        "the"
+      ],
+      "why": "Kata urutan first memakai the.",
+      "whyWrong": {
+        "a": "\"a\" tidak dipakai dengan kata urutan first.",
+        "an": "\"an\" tidak dipakai dengan kata urutan, dan first diawali konsonan.",
+        "some": "\"some\" tidak dipakai dengan kata urutan."
+      },
+      "context": "Di ruang rapat kantor: seorang staf membaca ulang catatan sebelum presentasi dimulai."
+    },
+    {
+      "id": "articles:u19",
+      "concept": "articles",
+      "format": "MCQ",
+      "diff": 950,
+      "prompt": "We need ____ information about the new policy.",
+      "options": [
+        "some",
+        "an",
+        "many",
+        "a"
+      ],
+      "answers": [
+        "some"
+      ],
+      "why": "Information tak terhitung, jadi pakai some, bukan a/an.",
+      "whyWrong": {
+        "a": "\"a\" hanya untuk benda yang dapat dihitung; information tak terhitung.",
+        "an": "\"an\" hanya untuk benda yang dapat dihitung; information tak terhitung.",
+        "many": "\"many\" dipakai untuk benda jamak yang dapat dihitung."
+      },
+      "context": "Di gudang: seorang pegawai mencatat barang yang baru datang."
+    },
+    {
+      "id": "articles:u20",
+      "concept": "articles",
+      "format": "MCQ",
+      "diff": 950,
+      "prompt": "Can I give you ____ advice about your résumé?",
+      "options": [
+        "a",
+        "many",
+        "some",
+        "an"
+      ],
+      "answers": [
+        "some"
+      ],
+      "why": "Advice tak terhitung, jadi some.",
+      "whyWrong": {
+        "an": "\"an\" hanya untuk benda yang dapat dihitung; advice tak terhitung.",
+        "a": "\"a\" hanya untuk benda yang dapat dihitung; advice tak terhitung.",
+        "many": "\"many\" dipakai untuk benda jamak yang dapat dihitung."
+      },
+      "context": "Di stasiun: seorang petugas membacakan informasi jadwal kepada penumpang."
+    },
+    {
+      "id": "articles:u21",
+      "concept": "articles",
+      "format": "MCQ",
+      "diff": 1000,
+      "prompt": "He wants to buy ____ new car next year.",
+      "options": [
+        "a",
+        "an",
+        "the",
+        "some"
+      ],
+      "answers": [
+        "a"
+      ],
+      "why": "New diawali bunyi konsonan dan mobilnya belum spesifik, jadi a.",
+      "whyWrong": {
+        "an": "\"an\" mengikuti bunyi kata sesudah artikel, yaitu new yang diawali konsonan.",
+        "the": "\"the\" menunjuk mobil yang spesifik; di sini rencana mobil mana saja.",
+        "some": "\"some\" tidak dipakai di depan kata benda tunggal."
+      },
+      "context": "Di acara konferensi: panitia menyampaikan pengumuman kepada para peserta."
+    },
+    {
+      "id": "articles:u22",
+      "concept": "articles",
+      "format": "MCQ",
+      "diff": 1000,
+      "prompt": "She made ____ unusual request.",
+      "options": [
+        "some",
+        "a",
+        "an",
+        "the"
+      ],
+      "answers": [
+        "an"
+      ],
+      "why": "Unusual diawali bunyi vokal /ʌ/, jadi an.",
+      "whyWrong": {
+        "a": "\"a\" dipakai sebelum bunyi konsonan; unusual diawali vokal.",
+        "the": "\"the\" menunjuk permintaan yang sudah diketahui; di sini baru disebut.",
+        "some": "\"some\" tidak dipakai di depan kata benda tunggal."
+      },
+      "context": "Di rapat mingguan: seorang manajer meninjau agenda bersama timnya."
+    },
+    {
+      "id": "articles:u23",
+      "concept": "articles",
+      "format": "MCQ",
+      "diff": 1000,
+      "prompt": "It is ____ one-hour flight from Jakarta to Surabaya.",
+      "options": [
+        "some",
+        "a",
+        "an",
+        "the"
+      ],
+      "answers": [
+        "a"
+      ],
+      "why": "One dibaca /w/ (konsonan), jadi a one-hour flight.",
+      "whyWrong": {
+        "an": "\"an\" mengikuti huruf o, padahal yang menentukan adalah bunyinya: one dibaca /wʌn/.",
+        "the": "\"the\" menunjuk penerbangan yang spesifik; kalimat ini menggambarkan jenis.",
+        "some": "\"some\" tidak dipakai di depan kata benda tunggal."
+      },
+      "context": "Di bandara: seorang penumpang membaca papan pengumuman sambil menunggu penerbangan."
+    },
+    {
+      "id": "articles:u24",
+      "concept": "articles",
+      "format": "MCQ",
+      "diff": 1000,
+      "prompt": "He was ____ only person who knew the password.",
+      "options": [
+        "a",
+        "some",
+        "an",
+        "the"
+      ],
+      "answers": [
+        "the"
+      ],
+      "why": "Kata only berarti satu-satunya, jadi memakai the.",
+      "whyWrong": {
+        "an": "\"an\" tidak dipakai dengan only yang bermakna satu-satunya, dan konteksnya spesifik.",
+        "a": "\"a\" tidak dipakai dengan only yang bermakna satu-satunya.",
+        "some": "\"some\" tidak cocok dengan makna satu-satunya."
+      },
+      "context": "Di toko: seorang pelanggan bertanya kepada pramuniaga tentang pesanannya."
+    },
+    {
+      "id": "articles:u25",
+      "concept": "articles",
+      "format": "MCQ",
+      "diff": 1000,
+      "prompt": "She works in ____ Netherlands.",
+      "options": [
+        "an",
+        "a",
+        "the",
+        "(tidak ada artikel)"
+      ],
+      "answers": [
+        "the"
+      ],
+      "why": "Netherlands memakai the, seperti beberapa nama negara jamak.",
+      "whyWrong": {
+        "a": "\"a\" tidak dipakai di depan nama negara.",
+        "an": "\"an\" tidak dipakai di depan nama negara.",
+        "(tidak ada artikel)": "Pada nama negara biasa tidak ada artikel, tetapi Netherlands berpengecualian dan memakai the."
+      },
+      "context": "Di pabrik: seorang penyelia memeriksa laporan produksi akhir shift."
+    },
+    {
+      "id": "articles:u26",
+      "concept": "articles",
+      "format": "MCQ",
+      "diff": 1000,
+      "prompt": "We are going to ____ United States next month.",
+      "options": [
+        "(tidak ada artikel)",
+        "a",
+        "the",
+        "an"
+      ],
+      "answers": [
+        "the"
+      ],
+      "why": "United States memakai the.",
+      "whyWrong": {
+        "a": "\"a\" tidak dipakai di depan nama negara.",
+        "an": "\"an\" tidak dipakai di depan nama negara.",
+        "(tidak ada artikel)": "Banyak nama negara tanpa artikel, tetapi United States memakai the."
+      },
+      "context": "Di ruang IT: seorang teknisi menjelaskan masalah jaringan kepada pengguna."
+    },
+    {
+      "id": "articles:u27",
+      "concept": "articles",
+      "format": "MCQ",
+      "diff": 1000,
+      "prompt": "He is a doctor, and he works at ____ hospital near my house.",
+      "options": [
+        "an",
+        "some",
+        "a",
+        "the"
+      ],
+      "answers": [
+        "a"
+      ],
+      "why": "Rumah sakit belum spesifik dan hospital diawali konsonan, jadi a.",
+      "whyWrong": {
+        "an": "\"an\" dipakai sebelum bunyi vokal; hospital diawali h yang berbunyi.",
+        "the": "\"the\" menunjuk rumah sakit yang sudah diketahui pendengar.",
+        "some": "\"some\" tidak dipakai di depan kata benda tunggal."
+      },
+      "context": "Di ruang kerja bersama: dua rekan berdiskusi soal jadwal proyek minggu ini."
+    },
+    {
+      "id": "articles:u28",
+      "concept": "articles",
+      "format": "MCQ",
+      "diff": 1050,
+      "prompt": "Our company is ____ European firm with offices in five countries.",
+      "options": [
+        "some",
+        "the",
+        "a",
+        "an"
+      ],
+      "answers": [
+        "a"
+      ],
+      "why": "European dibaca /j/ (konsonan), jadi a.",
+      "whyWrong": {
+        "an": "\"an\" mengikuti huruf e, padahal bunyi awalnya /j/ (konsonan).",
+        "the": "\"the\" menunjuk satu perusahaan yang spesifik; di sini deskripsi jenis.",
+        "some": "\"some\" tidak dipakai di depan kata benda tunggal."
+      },
+      "context": "Di bagian pemasaran: seorang staf menyusun pengumuman produk baru."
+    },
+    {
+      "id": "articles:u29",
+      "concept": "articles",
+      "format": "MCQ",
+      "diff": 1050,
+      "prompt": "She is ____ M.B.A. graduate from a well-known school.",
+      "options": [
+        "an",
+        "the",
+        "a",
+        "some"
+      ],
+      "answers": [
+        "an"
+      ],
+      "why": "M dibaca \"em\" (vokal), jadi an M.B.A.",
+      "whyWrong": {
+        "a": "\"a\" mengikuti huruf M yang konsonan, padahal yang menentukan adalah bunyinya: \"em\".",
+        "the": "\"the\" menunjuk lulusan tertentu; di sini deskripsi umum.",
+        "some": "\"some\" tidak dipakai di depan kata benda tunggal."
+      },
+      "context": "Di bank: seorang nasabah mengisi formulir dibantu petugas."
+    },
+    {
+      "id": "articles:u30",
+      "concept": "articles",
+      "format": "MCQ",
+      "diff": 1050,
+      "prompt": "He is ____ MP3 player enthusiast.",
+      "options": [
+        "an",
+        "the",
+        "a",
+        "some"
+      ],
+      "answers": [
+        "an"
+      ],
+      "why": "M dibaca \"em\" (vokal), jadi an MP3.",
+      "whyWrong": {
+        "a": "\"a\" mengikuti huruf M yang konsonan, padahal yang menentukan adalah bunyinya: \"em\".",
+        "the": "\"the\" menunjuk penggemar tertentu; di sini deskripsi umum.",
+        "some": "\"some\" tidak dipakai di depan kata benda tunggal."
+      },
+      "context": "Di kantor pengiriman: seorang staf memberi tahu pelanggan status kiriman barangnya."
+    },
+    {
+      "id": "articles:u31",
+      "concept": "articles",
+      "format": "MCQ",
+      "diff": 1050,
+      "prompt": "The company hired ____ unemployed engineer last month.",
+      "options": [
+        "a",
+        "the",
+        "some",
+        "an"
+      ],
+      "answers": [
+        "an"
+      ],
+      "why": "Unemployed diawali bunyi vokal /ʌ/, jadi an.",
+      "whyWrong": {
+        "a": "\"a\" dipakai sebelum bunyi konsonan; unemployed diawali vokal.",
+        "the": "\"the\" menunjuk insinyur yang spesifik; di sini baru disebut.",
+        "some": "\"some\" tidak dipakai di depan kata benda tunggal."
+      },
+      "context": "Di meja resepsionis: petugas menjawab pertanyaan seorang tamu yang baru tiba."
+    },
+    {
+      "id": "articles:u32",
+      "concept": "articles",
+      "format": "MCQ",
+      "diff": 1050,
+      "prompt": "Could you tell me ____ way to the nearest station?",
+      "options": [
+        "an",
+        "some",
+        "the",
+        "a"
+      ],
+      "answers": [
+        "the"
+      ],
+      "why": "Rute yang dimaksud spesifik, jadi the way.",
+      "whyWrong": {
+        "a": "\"a\" untuk salah satu cara yang belum ditentukan.",
+        "an": "\"an\" tidak dipakai sebelum konsonan.",
+        "some": "\"some\" tidak dipakai di depan kata benda tunggal."
+      },
+      "context": "Di ruang pelatihan: seorang instruktur menuliskan contoh kalimat di papan tulis."
+    },
+    {
+      "id": "articles:u33",
+      "concept": "articles",
+      "format": "MCQ",
+      "diff": 1050,
+      "prompt": "Prices have risen by ____ third since last year.",
+      "options": [
+        "some",
+        "a",
+        "an",
+        "the"
+      ],
+      "answers": [
+        "a"
+      ],
+      "why": "Pecahan memakai a: a third (sepertiga).",
+      "whyWrong": {
+        "the": "\"the\" membuat pecahan spesifik; ungkapan lazim adalah a third.",
+        "an": "\"an\" dipakai sebelum vokal; third diawali konsonan.",
+        "some": "\"some\" tidak dipakai untuk pecahan tunggal."
+      },
+      "context": "Di kantor pos: seorang petugas menjelaskan cara mengirim paket ke luar negeri."
+    },
+    {
+      "id": "articles:u34",
+      "concept": "articles",
+      "format": "MCQ",
+      "diff": 1050,
+      "prompt": "She earns forty dollars ____ hour.",
+      "options": [
+        "a",
+        "an",
+        "the",
+        "some"
+      ],
+      "answers": [
+        "an"
+      ],
+      "why": "Hour diawali h yang tidak berbunyi, jadi an hour (per jam).",
+      "whyWrong": {
+        "a": "\"a\" dipakai sebelum konsonan; hour diawali bunyi vokal.",
+        "the": "\"the\" tidak lazim dalam ungkapan tarif per jam.",
+        "some": "\"some\" tidak dipakai di depan kata benda tunggal."
+      },
+      "context": "Di klinik: resepsionis mencatat janji temu seorang pasien."
+    },
+    {
+      "id": "articles:u35",
+      "concept": "articles",
+      "format": "MCQ",
+      "diff": 1100,
+      "prompt": "____ rich are not always happy.",
+      "options": [
+        "Some",
+        "A",
+        "An",
+        "The"
+      ],
+      "answers": [
+        "The"
+      ],
+      "why": "The + kata sifat dipakai untuk menyebut kelompok orang: the rich.",
+      "whyWrong": {
+        "A": "\"A\" tidak dipakai di depan kata sifat yang menunjuk kelompok.",
+        "An": "\"An\" tidak dipakai di depan kata sifat yang menunjuk kelompok.",
+        "Some": "\"Some\" tidak dipakai membentuk kelompok dari kata sifat."
+      },
+      "context": "Di kantor konsultan: seorang analis menyiapkan ringkasan untuk klien."
+    },
+    {
+      "id": "articles:u36",
+      "concept": "articles",
+      "format": "MCQ",
+      "diff": 1100,
+      "prompt": "We all admire ____ Eiffel Tower.",
+      "options": [
+        "an",
+        "(tidak ada artikel)",
+        "a",
+        "the"
+      ],
+      "answers": [
+        "the"
+      ],
+      "why": "Nama bangunan tertentu seperti Eiffel Tower memakai the.",
+      "whyWrong": {
+        "a": "\"a\" tidak dipakai di depan nama bangunan terkenal.",
+        "an": "\"an\" tidak dipakai di depan nama bangunan terkenal.",
+        "(tidak ada artikel)": "Nama gedung terkenal ini memakai the; tanpa artikel salah."
+      },
+      "context": "Di hotel: petugas front office menjelaskan fasilitas kepada tamu yang baru check-in."
+    },
+    {
+      "id": "articles:u37",
+      "concept": "articles",
+      "format": "MCQ",
+      "diff": 1100,
+      "prompt": "The meeting is scheduled for ____ Monday morning.",
+      "options": [
+        "a",
+        "an",
+        "(tidak ada artikel)",
+        "the"
+      ],
+      "answers": [
+        "(tidak ada artikel)"
+      ],
+      "why": "Nama hari dan jam umum tanpa artikel, jadi tanpa artikel.",
+      "whyWrong": {
+        "a": "\"a\" tidak dipakai di depan nama hari.",
+        "an": "\"an\" tidak dipakai di depan nama hari.",
+        "the": "\"the\" dipakai bila hari spesifik disebut, tetapi di sini tidak diperlukan."
+      },
+      "context": "Di kelas bahasa Inggris: seorang murid membaca kalimat latihan dengan suara keras."
+    },
+    {
+      "id": "articles:u38",
+      "concept": "articles",
+      "format": "ERROR",
+      "diff": 900,
+      "prompt": "Mana bagian yang salah? \"She is a engineer at the factory.\"",
+      "options": [
+        "She is",
+        "a",
+        "engineer",
+        "at the factory"
+      ],
+      "answers": [
+        "a"
+      ],
+      "why": "Engineer diawali bunyi vokal, jadi an.",
+      "whyWrong": {
+        "She is": "\"She is\" benar; kesalahan ada di artikel sebelum engineer.",
+        "engineer": "\"engineer\" ditulis benar; yang salah adalah artikel \"a\" di depannya.",
+        "at the factory": "\"at the factory\" benar; kesalahan ada pada \"a\" yang seharusnya \"an\"."
+      },
+      "context": "Di perpustakaan kantor: seorang karyawan menyalin informasi dari sebuah brosur."
+    },
+    {
+      "id": "articles:u39",
+      "concept": "articles",
+      "format": "ERROR",
+      "diff": 900,
+      "prompt": "Mana bagian yang salah? \"I bought an new laptop yesterday.\"",
+      "options": [
+        "I bought",
+        "an",
+        "new laptop",
+        "yesterday"
+      ],
+      "answers": [
+        "an"
+      ],
+      "why": "New diawali konsonan, jadi a.",
+      "whyWrong": {
+        "I bought": "\"I bought\" benar; kesalahan ada di artikel.",
+        "new laptop": "\"new laptop\" benar; yang salah artikel \"an\" di depannya.",
+        "yesterday": "\"yesterday\" benar sebagai keterangan waktu; kesalahan ada di \"an\"."
+      },
+      "context": "Di toko buku: seorang pembeli bertanya tentang buku yang baru terbit."
+    },
+    {
+      "id": "articles:u40",
+      "concept": "articles",
+      "format": "ERROR",
+      "diff": 1000,
+      "prompt": "Mana bagian yang salah? \"Our office is located in an United Kingdom.\"",
+      "options": [
+        "Our office",
+        "is located",
+        "in",
+        "an United Kingdom"
+      ],
+      "answers": [
+        "an United Kingdom"
+      ],
+      "why": "Pada nama negara United Kingdom dipakai the, bukan an.",
+      "whyWrong": {
+        "Our office": "\"Our office\" benar sebagai subjek.",
+        "is located": "\"is located\" benar sebagai bentuk pasif.",
+        "in": "\"in\" benar sebagai kata depan; kesalahan ada di artikel."
+      },
+      "context": "Di kantor cabang: seorang asisten menulis email singkat kepada atasannya."
+    },
+    {
+      "id": "articles:u41",
+      "concept": "articles",
+      "format": "WHY",
+      "diff": 1000,
+      "prompt": "Kenapa \"the best employee\" memakai the?",
+      "options": [
+        "Karena best diawali huruf b",
+        "Karena employee kata benda tunggal",
+        "Karena superlatif menunjuk satu yang paling unggul"
+      ],
+      "answers": [
+        "Karena superlatif menunjuk satu yang paling unggul"
+      ],
+      "why": "Superlatif berarti hanya satu yang paling unggul, jadi spesifik: the.",
+      "whyWrong": {
+        "Karena employee kata benda tunggal": "Kata benda tunggal bisa memakai a/an; yang membuat the adalah superlatif.",
+        "Karena best diawali huruf b": "Huruf awal tidak menentukan the; a/an baru bergantung pada bunyi."
+      },
+      "context": "Di bagian keuangan: seorang akuntan memeriksa laporan sebelum dikirim."
+    },
+    {
+      "id": "articles:u42",
+      "concept": "articles",
+      "format": "WHY",
+      "diff": 1000,
+      "prompt": "Kenapa \"I need some information\" dan bukan \"an information\"?",
+      "options": [
+        "Karena information jamak",
+        "Karena information adalah kata kerja",
+        "Karena information tak terhitung"
+      ],
+      "answers": [
+        "Karena information tak terhitung"
+      ],
+      "why": "Benda tak terhitung tidak memakai a/an.",
+      "whyWrong": {
+        "Karena information jamak": "Information tidak berbentuk jamak; ia tak terhitung.",
+        "Karena information adalah kata kerja": "Information adalah kata benda (noun) dan tidak memakai a/an."
+      },
+      "context": "Di ruang arsip: seorang staf mencari berkas lama untuk atasannya."
+    },
+    {
+      "id": "articles:u43",
+      "concept": "articles",
+      "format": "REWRITE",
+      "diff": 1000,
+      "prompt": "Mana kalimat yang benar? Posisi: dia seorang ahli di bidang pajak.",
+      "options": [
+        "She is a tax expert.",
+        "She is the tax expert.",
+        "She is an tax expert."
+      ],
+      "answers": [
+        "She is a tax expert."
+      ],
+      "why": "Tax diawali konsonan, jadi a.",
+      "whyWrong": {
+        "She is an tax expert.": "\"an\" dipakai sebelum bunyi vokal; tax diawali konsonan.",
+        "She is the tax expert.": "\"the\" menunjuk satu ahli tertentu, bukan sekadar menyebut profesi."
+      },
+      "context": "Di agen perjalanan: seorang staf menjelaskan paket wisata kepada calon pelanggan."
+    },
+    {
+      "id": "articles:u44",
+      "concept": "articles",
+      "format": "REWRITE",
+      "diff": 1050,
+      "prompt": "Mana kalimat yang benar? Posisi: kami butuh nasihat dari seorang pengacara.",
+      "options": [
+        "We need advice from a lawyer.",
+        "We need an advice from a lawyer.",
+        "We need advices from a lawyer."
+      ],
+      "answers": [
+        "We need advice from a lawyer."
+      ],
+      "why": "Advice tak terhitung: tidak pakai an dan tidak dijamakkan.",
+      "whyWrong": {
+        "We need an advice from a lawyer.": "\"an advice\" salah karena advice tak terhitung.",
+        "We need advices from a lawyer.": "\"advices\" salah karena advice tak punya bentuk jamak."
+      },
+      "context": "Di bagian personalia: seorang staf menyiapkan dokumen untuk karyawan baru."
+    },
+    {
+      "id": "articles:u45",
+      "concept": "articles",
+      "format": "MCQ",
+      "diff": 900,
+      "prompt": "My sister works for ____ airline that serves Asia.",
+      "options": [
+        "some",
+        "an",
+        "a",
+        "the"
+      ],
+      "answers": [
+        "an"
+      ],
+      "why": "Airline diawali bunyi vokal /eə/, jadi an.",
+      "whyWrong": {
+        "a": "\"a\" dipakai sebelum bunyi konsonan; airline diawali vokal.",
+        "the": "\"the\" menunjuk maskapai yang sudah jelas; di sini maskapai baru disebut.",
+        "some": "\"some\" tidak dipakai di depan kata benda tunggal."
+      },
+      "context": "Di kafetaria kantor: dua rekan membahas rencana acara akhir bulan."
+    },
+    {
+      "id": "articles:u46",
+      "concept": "articles",
+      "format": "MCQ",
+      "diff": 900,
+      "prompt": "He took ____ taxi to the airport.",
+      "options": [
+        "the",
+        "an",
+        "a",
+        "some"
+      ],
+      "answers": [
+        "a"
+      ],
+      "why": "Taxi diawali konsonan dan belum spesifik, jadi a.",
+      "whyWrong": {
+        "an": "\"an\" dipakai sebelum bunyi vokal; taxi diawali konsonan.",
+        "the": "\"the\" menunjuk taksi tertentu yang sudah diketahui; di sini taksi mana saja.",
+        "some": "\"some\" tidak dipakai di depan kata benda tunggal."
+      },
+      "context": "Di restoran: pelayan menjelaskan menu hari ini kepada rombongan tamu."
+    },
+    {
+      "id": "articles:u47",
+      "concept": "articles",
+      "format": "MCQ",
+      "diff": 950,
+      "prompt": "Do you have ____ idea where the manual is?",
+      "options": [
+        "an",
+        "the",
+        "some",
+        "a"
+      ],
+      "answers": [
+        "an"
+      ],
+      "why": "Idea diawali bunyi vokal, jadi an.",
+      "whyWrong": {
+        "a": "\"a\" dipakai sebelum bunyi konsonan; idea diawali vokal.",
+        "the": "\"the\" menunjuk ide yang spesifik; di sini pertanyaan umum.",
+        "some": "\"some\" tidak dipakai di depan kata benda tunggal."
+      },
+      "context": "Di ruang tunggu: seorang tamu membaca pengumuman yang ditempel di dinding."
+    },
+    {
+      "id": "articles:u48",
+      "concept": "articles",
+      "format": "MCQ",
+      "diff": 950,
+      "prompt": "The hotel offers ____ free shuttle service to the airport.",
+      "options": [
+        "some",
+        "an",
+        "the",
+        "a"
+      ],
+      "answers": [
+        "a"
+      ],
+      "why": "Free diawali konsonan dan shuttle service belum spesifik, jadi a.",
+      "whyWrong": {
+        "an": "\"an\" dipakai sebelum bunyi vokal; free diawali konsonan.",
+        "the": "\"the\" menunjuk layanan yang sudah diketahui; di sini layanan baru disebut.",
+        "some": "\"some\" tidak dipakai di depan kata benda tunggal."
+      },
+      "context": "Di ruang rapat kantor: seorang staf membaca ulang catatan sebelum presentasi dimulai."
+    },
+    {
+      "id": "articles:u49",
+      "concept": "articles",
+      "format": "MCQ",
+      "diff": 1000,
+      "prompt": "Please bring ____ ID card to the registration desk.",
+      "options": [
+        "the",
+        "an",
+        "a",
+        "some"
+      ],
+      "answers": [
+        "an"
+      ],
+      "why": "ID dibaca \"ai-di\" (vokal), jadi an ID card.",
+      "whyWrong": {
+        "a": "\"a\" mengikuti huruf I yang vokal dan bunyinya vokal; seharusnya an.",
+        "the": "\"the\" menunjuk kartu tertentu; di sini kartu identitas apa saja.",
+        "some": "\"some\" tidak dipakai di depan kata benda tunggal."
+      },
+      "context": "Di gudang: seorang pegawai mencatat barang yang baru datang."
+    },
+    {
+      "id": "articles:u50",
+      "concept": "articles",
+      "format": "MCQ",
+      "diff": 1000,
+      "prompt": "We had ____ hour to finish the report.",
+      "options": [
+        "some",
+        "a",
+        "an",
+        "the"
+      ],
+      "answers": [
+        "an"
+      ],
+      "why": "Hour diawali bunyi vokal, jadi an.",
+      "whyWrong": {
+        "a": "\"a\" dipakai sebelum bunyi konsonan; hour diawali bunyi vokal.",
+        "the": "\"the\" menunjuk satu jam yang sudah ditentukan; di sini jumlah waktu.",
+        "some": "\"some\" tidak dipakai di depan kata benda tunggal."
+      },
+      "context": "Di stasiun: seorang petugas membacakan informasi jadwal kepada penumpang."
+    },
+    {
+      "id": "articles:u51",
+      "concept": "articles",
+      "format": "MCQ",
+      "diff": 1000,
+      "prompt": "She is looking for ____ apartment close to the office.",
+      "options": [
+        "a",
+        "an",
+        "some",
+        "the"
+      ],
+      "answers": [
+        "an"
+      ],
+      "why": "Apartment diawali bunyi vokal, jadi an.",
+      "whyWrong": {
+        "a": "\"a\" dipakai sebelum bunyi konsonan; apartment diawali vokal.",
+        "the": "\"the\" menunjuk apartemen tertentu; di sini apartemen mana saja.",
+        "some": "\"some\" tidak dipakai di depan kata benda tunggal."
+      },
+      "context": "Di acara konferensi: panitia menyampaikan pengumuman kepada para peserta."
+    },
+    {
+      "id": "articles:u52",
+      "concept": "articles",
+      "format": "MCQ",
+      "diff": 1050,
+      "prompt": "Could you give me ____ lift to the station?",
+      "options": [
+        "some",
+        "an",
+        "the",
+        "a"
+      ],
+      "answers": [
+        "a"
+      ],
+      "why": "Give someone a lift adalah ungkapan tetap yang memakai a.",
+      "whyWrong": {
+        "an": "\"an\" dipakai sebelum bunyi vokal; lift diawali konsonan.",
+        "the": "\"the\" menunjuk tumpangan tertentu; ungkapan tetapnya a lift.",
+        "some": "\"some\" tidak dipakai di depan kata benda tunggal."
+      },
+      "context": "Di rapat mingguan: seorang manajer meninjau agenda bersama timnya."
+    },
+    {
+      "id": "articles:u53",
+      "concept": "articles",
+      "format": "MCQ",
+      "diff": 1050,
+      "prompt": "It was ____ useful meeting, and we made good progress.",
+      "options": [
+        "a",
+        "the",
+        "an",
+        "some"
+      ],
+      "answers": [
+        "a"
+      ],
+      "why": "Useful dibaca /ju:/ (konsonan), jadi a.",
+      "whyWrong": {
+        "an": "\"an\" mengikuti huruf u, padahal bunyinya /j/ (konsonan).",
+        "the": "\"the\" menunjuk pertemuan yang spesifik; kalimat ini menilai pertemuan.",
+        "some": "\"some\" tidak dipakai di depan kata benda tunggal."
+      },
+      "context": "Di bandara: seorang penumpang membaca papan pengumuman sambil menunggu penerbangan."
+    },
+    {
+      "id": "articles:u54",
+      "concept": "articles",
+      "format": "MCQ",
+      "diff": 1050,
+      "prompt": "Customers often ask for ____ discount at the end of the season.",
+      "options": [
+        "some",
+        "an",
+        "the",
+        "a"
+      ],
+      "answers": [
+        "a"
+      ],
+      "why": "Discount diawali konsonan dan belum spesifik, jadi a.",
+      "whyWrong": {
+        "an": "\"an\" dipakai sebelum bunyi vokal; discount diawali konsonan.",
+        "the": "\"the\" menunjuk diskon tertentu; di sini diskon apa saja.",
+        "some": "\"some\" tidak dipakai di depan kata benda tunggal."
+      },
+      "context": "Di toko: seorang pelanggan bertanya kepada pramuniaga tentang pesanannya."
+    },
+    {
+      "id": "articles:u55",
+      "concept": "articles",
+      "format": "MCQ",
+      "diff": 1100,
+      "prompt": "I have ____ appointment with Dr. Kim at three o'clock.",
+      "options": [
+        "a",
+        "the",
+        "an",
+        "some"
+      ],
+      "answers": [
+        "an"
+      ],
+      "why": "Appointment diawali bunyi vokal, jadi an.",
+      "whyWrong": {
+        "a": "\"a\" dipakai sebelum bunyi konsonan; appointment diawali vokal.",
+        "the": "\"the\" menunjuk janji temu yang sudah diketahui; di sini baru disebut.",
+        "some": "\"some\" tidak dipakai di depan kata benda tunggal."
+      },
+      "context": "Di pabrik: seorang penyelia memeriksa laporan produksi akhir shift."
+    },
+    {
+      "id": "simplepresent:u1",
+      "concept": "simplepresent",
+      "format": "MCQ",
+      "diff": 850,
+      "prompt": "Our manager ____ the report every Monday.",
+      "options": [
+        "reviewed",
+        "reviews",
+        "review",
+        "reviewing"
+      ],
+      "answers": [
+        "reviews"
+      ],
+      "why": "Kebiasaan rutin dengan subjek tunggal memakai simple present + -s.",
+      "whyWrong": {
+        "review": "Bentuk dasar tanpa -s tidak cocok dengan subjek tunggal manager.",
+        "reviewing": "Bentuk -ing tanpa kata kerja bantu tidak membentuk kalimat kini yang lengkap.",
+        "reviewed": "Bentuk lampau tidak cocok dengan kebiasaan rutin \"every Monday\"."
+      },
+      "context": "Di restoran: pelayan menjelaskan menu hari ini kepada rombongan tamu."
+    },
+    {
+      "id": "simplepresent:u2",
+      "concept": "simplepresent",
+      "format": "MCQ",
+      "diff": 850,
+      "prompt": "They ____ at nine o'clock every morning.",
+      "options": [
+        "starting",
+        "start",
+        "started",
+        "starts"
+      ],
+      "answers": [
+        "start"
+      ],
+      "why": "Subjek they jamak, jadi kata kerja bentuk dasar tanpa -s.",
+      "whyWrong": {
+        "starts": "\"starts\" memakai -s, padahal they jamak.",
+        "starting": "Bentuk -ing tanpa kata kerja bantu tidak membentuk kalimat kini yang lengkap.",
+        "started": "Bentuk lampau tidak cocok dengan \"every morning\" yang menandai kebiasaan."
+      },
+      "context": "Di ruang tunggu: seorang tamu membaca pengumuman yang ditempel di dinding."
+    },
+    {
+      "id": "simplepresent:u3",
+      "concept": "simplepresent",
+      "format": "MCQ",
+      "diff": 850,
+      "prompt": "I ____ coffee in the morning.",
+      "options": [
+        "drinks",
+        "drank",
+        "drinking",
+        "drink"
+      ],
+      "answers": [
+        "drink"
+      ],
+      "why": "Subjek I memakai bentuk dasar.",
+      "whyWrong": {
+        "drinks": "\"drinks\" memakai -s, padahal subjeknya I.",
+        "drinking": "Bentuk -ing tanpa kata kerja bantu tidak membentuk kalimat yang lengkap.",
+        "drank": "Bentuk lampau tidak cocok dengan kebiasaan pagi hari yang dinyatakan kini."
+      },
+      "context": "Di ruang rapat kantor: seorang staf membaca ulang catatan sebelum presentasi dimulai."
+    },
+    {
+      "id": "simplepresent:u4",
+      "concept": "simplepresent",
+      "format": "MCQ",
+      "diff": 850,
+      "prompt": "She ____ to work by bus.",
+      "options": [
+        "going",
+        "goes",
+        "go",
+        "went"
+      ],
+      "answers": [
+        "goes"
+      ],
+      "why": "Subjek she tunggal; go berubah menjadi goes.",
+      "whyWrong": {
+        "go": "\"go\" tanpa -es tidak cocok dengan subjek she.",
+        "going": "Bentuk -ing tanpa kata kerja bantu tidak lengkap.",
+        "went": "\"went\" adalah bentuk lampau, bukan kebiasaan kini."
+      },
+      "context": "Di gudang: seorang pegawai mencatat barang yang baru datang."
+    },
+    {
+      "id": "simplepresent:u5",
+      "concept": "simplepresent",
+      "format": "MCQ",
+      "diff": 850,
+      "prompt": "The store ____ at ten and closes at eight.",
+      "options": [
+        "opened",
+        "open",
+        "opening",
+        "opens"
+      ],
+      "answers": [
+        "opens"
+      ],
+      "why": "Jadwal tetap, subjek tunggal: opens (sejajar dengan closes).",
+      "whyWrong": {
+        "open": "\"open\" tanpa -s tidak sejajar dengan closes dan tidak cocok dengan subjek tunggal.",
+        "opening": "Bentuk -ing tanpa kata kerja bantu tidak lengkap.",
+        "opened": "Bentuk lampau tidak sejajar dengan closes yang kini."
+      },
+      "context": "Di stasiun: seorang petugas membacakan informasi jadwal kepada penumpang."
+    },
+    {
+      "id": "simplepresent:u6",
+      "concept": "simplepresent",
+      "format": "MCQ",
+      "diff": 850,
+      "prompt": "We ____ lunch in the cafeteria on weekdays.",
+      "options": [
+        "have",
+        "had",
+        "having",
+        "has"
+      ],
+      "answers": [
+        "have"
+      ],
+      "why": "Subjek we memakai bentuk dasar have.",
+      "whyWrong": {
+        "has": "\"has\" hanya untuk subjek tunggal orang ketiga.",
+        "having": "Bentuk -ing tanpa kata kerja bantu tidak lengkap.",
+        "had": "\"had\" adalah bentuk lampau; \"on weekdays\" menandai kebiasaan."
+      },
+      "context": "Di acara konferensi: panitia menyampaikan pengumuman kepada para peserta."
+    },
+    {
+      "id": "simplepresent:u7",
+      "concept": "simplepresent",
+      "format": "MCQ",
+      "diff": 850,
+      "prompt": "My sister ____ English at a language school.",
+      "options": [
+        "taught",
+        "teach",
+        "teaching",
+        "teaches"
+      ],
+      "answers": [
+        "teaches"
+      ],
+      "why": "Subjek tunggal; teach berakhiran -ch menjadi teaches.",
+      "whyWrong": {
+        "teach": "\"teach\" tanpa -es tidak cocok dengan subjek tunggal.",
+        "teaching": "Bentuk -ing tanpa kata kerja bantu tidak lengkap.",
+        "taught": "\"taught\" adalah bentuk lampau; kalimat menyatakan pekerjaan kini."
+      },
+      "context": "Di rapat mingguan: seorang manajer meninjau agenda bersama timnya."
+    },
+    {
+      "id": "simplepresent:u8",
+      "concept": "simplepresent",
+      "format": "MCQ",
+      "diff": 900,
+      "prompt": "He ____ his email before he starts work.",
+      "options": [
+        "checking",
+        "checks",
+        "checked",
+        "check"
+      ],
+      "answers": [
+        "checks"
+      ],
+      "why": "Subjek he tunggal dan kebiasaan: checks.",
+      "whyWrong": {
+        "check": "\"check\" tanpa -s tidak cocok dengan subjek he.",
+        "checking": "Bentuk -ing tanpa kata kerja bantu tidak lengkap.",
+        "checked": "\"checked\" bentuk lampau; kalimat kebiasaan kini (starts)."
+      },
+      "context": "Di bandara: seorang penumpang membaca papan pengumuman sambil menunggu penerbangan."
+    },
+    {
+      "id": "simplepresent:u9",
+      "concept": "simplepresent",
+      "format": "MCQ",
+      "diff": 900,
+      "prompt": "The train to Bandung ____ at 6:15.",
+      "options": [
+        "leaving",
+        "left",
+        "leaves",
+        "leave"
+      ],
+      "answers": [
+        "leaves"
+      ],
+      "why": "Jadwal transportasi memakai simple present; subjek tunggal: leaves.",
+      "whyWrong": {
+        "leave": "\"leave\" tanpa -s tidak cocok dengan subjek tunggal the train.",
+        "leaving": "Bentuk -ing tanpa kata kerja bantu tidak lengkap.",
+        "left": "\"left\" bentuk lampau; ini jadwal rutin kini."
+      },
+      "context": "Di toko: seorang pelanggan bertanya kepada pramuniaga tentang pesanannya."
+    },
+    {
+      "id": "simplepresent:u10",
+      "concept": "simplepresent",
+      "format": "MCQ",
+      "diff": 900,
+      "prompt": "Water ____ at 100 degrees Celsius.",
+      "options": [
+        "boil",
+        "boils",
+        "boiled",
+        "boiling"
+      ],
+      "answers": [
+        "boils"
+      ],
+      "why": "Fakta ilmiah memakai simple present; water tunggal: boils.",
+      "whyWrong": {
+        "boil": "\"boil\" tanpa -s tidak cocok dengan subjek water.",
+        "boiling": "Bentuk -ing tanpa kata kerja bantu tidak lengkap.",
+        "boiled": "\"boiled\" bentuk lampau; fakta umum memakai simple present."
+      },
+      "context": "Di pabrik: seorang penyelia memeriksa laporan produksi akhir shift."
+    },
+    {
+      "id": "simplepresent:u11",
+      "concept": "simplepresent",
+      "format": "MCQ",
+      "diff": 900,
+      "prompt": "Our office ____ a meeting every Friday.",
+      "options": [
+        "hold",
+        "held",
+        "holding",
+        "holds"
+      ],
+      "answers": [
+        "holds"
+      ],
+      "why": "Subjek tunggal dan kebiasaan: holds.",
+      "whyWrong": {
+        "hold": "\"hold\" tanpa -s tidak cocok dengan subjek office.",
+        "holding": "Bentuk -ing tanpa kata kerja bantu tidak lengkap.",
+        "held": "\"held\" bentuk lampau; kalimat kebiasaan kini."
+      },
+      "context": "Di ruang IT: seorang teknisi menjelaskan masalah jaringan kepada pengguna."
+    },
+    {
+      "id": "simplepresent:u12",
+      "concept": "simplepresent",
+      "format": "MCQ",
+      "diff": 900,
+      "prompt": "The company ____ over 500 people.",
+      "options": [
+        "employing",
+        "employ",
+        "employed",
+        "employs"
+      ],
+      "answers": [
+        "employs"
+      ],
+      "why": "Fakta kini, subjek tunggal: employs.",
+      "whyWrong": {
+        "employ": "\"employ\" tanpa -s tidak cocok dengan subjek company.",
+        "employing": "Bentuk -ing tanpa kata kerja bantu tidak lengkap.",
+        "employed": "\"employed\" bentuk lampau; kalimat menyatakan fakta kini."
+      },
+      "context": "Di ruang kerja bersama: dua rekan berdiskusi soal jadwal proyek minggu ini."
+    },
+    {
+      "id": "simplepresent:u13",
+      "concept": "simplepresent",
+      "format": "MCQ",
+      "diff": 900,
+      "prompt": "Mr. Kim ____ not work on weekends.",
+      "options": [
+        "has",
+        "do",
+        "is",
+        "does"
+      ],
+      "answers": [
+        "does"
+      ],
+      "why": "Bentuk negatif simple present subjek tunggal memakai does not + kata kerja dasar.",
+      "whyWrong": {
+        "do": "\"do\" tidak cocok dengan subjek tunggal Mr. Kim.",
+        "is": "\"is not work\" tidak tata bahasa; is tidak dipakai bersama kata kerja dasar.",
+        "has": "\"has not work\" tidak tata bahasa; has tidak dipakai di sini."
+      },
+      "context": "Di bagian pemasaran: seorang staf menyusun pengumuman produk baru."
+    },
+    {
+      "id": "simplepresent:u14",
+      "concept": "simplepresent",
+      "format": "MCQ",
+      "diff": 900,
+      "prompt": "They do not ____ on Sundays.",
+      "options": [
+        "working",
+        "works",
+        "work",
+        "worked"
+      ],
+      "answers": [
+        "work"
+      ],
+      "why": "Setelah do not, kata kerja bentuk dasar.",
+      "whyWrong": {
+        "works": "\"works\" memakai -s, padahal setelah do not selalu bentuk dasar.",
+        "working": "Bentuk -ing tidak dipakai setelah do not.",
+        "worked": "Bentuk lampau tidak dipakai setelah do not."
+      },
+      "context": "Di bank: seorang nasabah mengisi formulir dibantu petugas."
+    },
+    {
+      "id": "simplepresent:u15",
+      "concept": "simplepresent",
+      "format": "MCQ",
+      "diff": 900,
+      "prompt": "____ she work in the marketing department?",
+      "options": [
+        "Has",
+        "Do",
+        "Is",
+        "Does"
+      ],
+      "answers": [
+        "Does"
+      ],
+      "why": "Pertanyaan simple present subjek tunggal memakai Does.",
+      "whyWrong": {
+        "Do": "\"Do\" dipakai untuk I/you/we/they, bukan subjek tunggal she.",
+        "Is": "\"Is\" tidak dipakai di depan kata kerja dasar work.",
+        "Has": "\"Has\" tidak dipakai membentuk pertanyaan simple present."
+      },
+      "context": "Di kantor pengiriman: seorang staf memberi tahu pelanggan status kiriman barangnya."
+    },
+    {
+      "id": "simplepresent:u16",
+      "concept": "simplepresent",
+      "format": "MCQ",
+      "diff": 900,
+      "prompt": "____ you need any help with the form?",
+      "options": [
+        "Are",
+        "Do",
+        "Does",
+        "Have"
+      ],
+      "answers": [
+        "Do"
+      ],
+      "why": "You memakai Do pada pertanyaan simple present.",
+      "whyWrong": {
+        "Does": "\"Does\" hanya untuk subjek tunggal orang ketiga.",
+        "Are": "\"Are\" tidak dipakai di depan kata kerja dasar need.",
+        "Have": "\"Have\" tidak dipakai membentuk pertanyaan simple present."
+      },
+      "context": "Di meja resepsionis: petugas menjawab pertanyaan seorang tamu yang baru tiba."
+    },
+    {
+      "id": "simplepresent:u17",
+      "concept": "simplepresent",
+      "format": "MCQ",
+      "diff": 950,
+      "prompt": "Our manager does not ____ many meetings.",
+      "options": [
+        "attends",
+        "attending",
+        "attend",
+        "attended"
+      ],
+      "answers": [
+        "attend"
+      ],
+      "why": "Setelah does not, kata kerja bentuk dasar tanpa -s.",
+      "whyWrong": {
+        "attends": "\"attends\" salah karena does sudah membawa penanda tunggal.",
+        "attending": "Bentuk -ing tidak dipakai setelah does not.",
+        "attended": "Bentuk lampau tidak dipakai setelah does not."
+      },
+      "context": "Di ruang pelatihan: seorang instruktur menuliskan contoh kalimat di papan tulis."
+    },
+    {
+      "id": "simplepresent:u18",
+      "concept": "simplepresent",
+      "format": "MCQ",
+      "diff": 950,
+      "prompt": "How often ____ the bus run to the airport?",
+      "options": [
+        "does",
+        "is",
+        "are",
+        "do"
+      ],
+      "answers": [
+        "does"
+      ],
+      "why": "Bus tunggal, pertanyaan simple present: does + kata kerja dasar run.",
+      "whyWrong": {
+        "do": "\"do\" tidak cocok dengan subjek tunggal the bus.",
+        "is": "\"is\" tidak dipakai di depan kata kerja dasar run.",
+        "are": "\"are\" tidak dipakai di depan kata kerja dasar run."
+      },
+      "context": "Di kantor pos: seorang petugas menjelaskan cara mengirim paket ke luar negeri."
+    },
+    {
+      "id": "simplepresent:u19",
+      "concept": "simplepresent",
+      "format": "MCQ",
+      "diff": 950,
+      "prompt": "What time ____ the bank close on Saturdays?",
+      "options": [
+        "does",
+        "has",
+        "is",
+        "do"
+      ],
+      "answers": [
+        "does"
+      ],
+      "why": "Subjek the bank tunggal, simple present: does.",
+      "whyWrong": {
+        "do": "\"do\" tidak cocok dengan subjek tunggal the bank.",
+        "is": "\"is\" tidak dipakai di depan kata kerja dasar close.",
+        "has": "\"has\" tidak dipakai membentuk pertanyaan simple present."
+      },
+      "context": "Di klinik: resepsionis mencatat janji temu seorang pasien."
+    },
+    {
+      "id": "simplepresent:u20",
+      "concept": "simplepresent",
+      "format": "MCQ",
+      "diff": 950,
+      "prompt": "She always ____ her desk before leaving the office.",
+      "options": [
+        "cleaned",
+        "cleaning",
+        "clean",
+        "cleans"
+      ],
+      "answers": [
+        "cleans"
+      ],
+      "why": "Always menandai kebiasaan; subjek she tunggal: cleans.",
+      "whyWrong": {
+        "clean": "\"clean\" tanpa -s tidak cocok dengan subjek she.",
+        "cleaning": "Bentuk -ing tanpa kata kerja bantu tidak lengkap.",
+        "cleaned": "\"cleaned\" bentuk lampau; always di sini menandai kebiasaan kini."
+      },
+      "context": "Di kantor konsultan: seorang analis menyiapkan ringkasan untuk klien."
+    },
+    {
+      "id": "simplepresent:u21",
+      "concept": "simplepresent",
+      "format": "MCQ",
+      "diff": 950,
+      "prompt": "He ____ studies late at night.",
+      "options": [
+        "usually",
+        "usually is",
+        "usual",
+        "usualness"
+      ],
+      "answers": [
+        "usually"
+      ],
+      "why": "Usually adalah kata keterangan (adverb) frekuensi yang diletakkan sebelum kata kerja utama.",
+      "whyWrong": {
+        "usual": "\"usual\" adalah kata sifat (adjective), bukan keterangan frekuensi.",
+        "usually is": "\"usually is studies\" tidak tata bahasa karena dua kata kerja berturut-turut.",
+        "usualness": "\"usualness\" bukan kata yang lazim dipakai di sini."
+      },
+      "context": "Di hotel: petugas front office menjelaskan fasilitas kepada tamu yang baru check-in."
+    },
+    {
+      "id": "simplepresent:u22",
+      "concept": "simplepresent",
+      "format": "MCQ",
+      "diff": 950,
+      "prompt": "My coworkers ____ stay late on Thursdays.",
+      "options": [
+        "rare",
+        "rarity",
+        "rareness",
+        "rarely"
+      ],
+      "answers": [
+        "rarely"
+      ],
+      "why": "Rarely adalah kata keterangan frekuensi sebelum kata kerja stay.",
+      "whyWrong": {
+        "rare": "\"rare\" adalah kata sifat (adjective), bukan keterangan frekuensi.",
+        "rarity": "\"rarity\" adalah kata benda (noun).",
+        "rareness": "\"rareness\" adalah kata benda (noun)."
+      },
+      "context": "Di kelas bahasa Inggris: seorang murid membaca kalimat latihan dengan suara keras."
+    },
+    {
+      "id": "simplepresent:u23",
+      "concept": "simplepresent",
+      "format": "MCQ",
+      "diff": 950,
+      "prompt": "Our supplier ____ the shipment on the 5th of each month.",
+      "options": [
+        "sending",
+        "sent",
+        "sends",
+        "send"
+      ],
+      "answers": [
+        "sends"
+      ],
+      "why": "Kebiasaan bulanan dengan subjek tunggal: sends.",
+      "whyWrong": {
+        "send": "\"send\" tanpa -s tidak cocok dengan subjek tunggal supplier.",
+        "sending": "Bentuk -ing tanpa kata kerja bantu tidak lengkap.",
+        "sent": "\"sent\" bentuk lampau; \"of each month\" menandai kebiasaan."
+      },
+      "context": "Di perpustakaan kantor: seorang karyawan menyalin informasi dari sebuah brosur."
+    },
+    {
+      "id": "simplepresent:u24",
+      "concept": "simplepresent",
+      "format": "MCQ",
+      "diff": 1000,
+      "prompt": "The study shows that most employees ____ their jobs.",
+      "options": [
+        "enjoyed",
+        "enjoy",
+        "enjoys",
+        "enjoying"
+      ],
+      "answers": [
+        "enjoy"
+      ],
+      "why": "Most employees jamak; simple present kata kerja dasar.",
+      "whyWrong": {
+        "enjoys": "\"enjoys\" memakai -s, padahal subjek most employees jamak.",
+        "enjoying": "Bentuk -ing tanpa kata kerja bantu tidak lengkap.",
+        "enjoyed": "\"enjoyed\" bentuk lampau; study menyatakan fakta kini."
+      },
+      "context": "Di toko buku: seorang pembeli bertanya tentang buku yang baru terbit."
+    },
+    {
+      "id": "simplepresent:u25",
+      "concept": "simplepresent",
+      "format": "MCQ",
+      "diff": 1000,
+      "prompt": "Each of the clerks ____ a different task.",
+      "options": [
+        "had",
+        "have",
+        "having",
+        "has"
+      ],
+      "answers": [
+        "has"
+      ],
+      "why": "Each (of) tunggal; simple present: has.",
+      "whyWrong": {
+        "have": "\"have\" cocok dengan subjek jamak; each tunggal.",
+        "having": "Bentuk -ing tanpa kata kerja bantu tidak lengkap.",
+        "had": "\"had\" bentuk lampau; kalimat menyatakan keadaan kini."
+      },
+      "context": "Di kantor cabang: seorang asisten menulis email singkat kepada atasannya."
+    },
+    {
+      "id": "simplepresent:u26",
+      "concept": "simplepresent",
+      "format": "MCQ",
+      "diff": 1000,
+      "prompt": "The shop ____ fresh bread every morning.",
+      "options": [
+        "sell",
+        "sells",
+        "sold",
+        "selling"
+      ],
+      "answers": [
+        "sells"
+      ],
+      "why": "Kebiasaan kini, subjek tunggal: sells.",
+      "whyWrong": {
+        "sell": "\"sell\" tanpa -s tidak cocok dengan subjek tunggal the shop.",
+        "selling": "Bentuk -ing tanpa kata kerja bantu tidak lengkap.",
+        "sold": "\"sold\" bentuk lampau; every morning menandai kebiasaan kini."
+      },
+      "context": "Di bagian keuangan: seorang akuntan memeriksa laporan sebelum dikirim."
+    },
+    {
+      "id": "simplepresent:u27",
+      "concept": "simplepresent",
+      "format": "MCQ",
+      "diff": 1000,
+      "prompt": "The company ____ its employees with a bonus each year.",
+      "options": [
+        "rewarded",
+        "reward",
+        "rewards",
+        "rewarding"
+      ],
+      "answers": [
+        "rewards"
+      ],
+      "why": "Kebiasaan tahunan, subjek tunggal: rewards.",
+      "whyWrong": {
+        "reward": "\"reward\" tanpa -s tidak cocok dengan subjek tunggal company.",
+        "rewarding": "Bentuk -ing tanpa kata kerja bantu tidak lengkap.",
+        "rewarded": "\"rewarded\" bentuk lampau; each year menandai kebiasaan kini."
+      },
+      "context": "Di ruang arsip: seorang staf mencari berkas lama untuk atasannya."
+    },
+    {
+      "id": "simplepresent:u28",
+      "concept": "simplepresent",
+      "format": "MCQ",
+      "diff": 1000,
+      "prompt": "It ____ a lot in this city during the winter.",
+      "options": [
+        "rain",
+        "rains",
+        "rained",
+        "raining"
+      ],
+      "answers": [
+        "rains"
+      ],
+      "why": "Fakta musiman memakai simple present; it tunggal: rains.",
+      "whyWrong": {
+        "rain": "\"rain\" tanpa -s tidak cocok dengan subjek it.",
+        "raining": "Bentuk -ing tanpa kata kerja bantu tidak lengkap.",
+        "rained": "\"rained\" bentuk lampau; during the winter menandai kebiasaan umum."
+      },
+      "context": "Di agen perjalanan: seorang staf menjelaskan paket wisata kepada calon pelanggan."
+    },
+    {
+      "id": "simplepresent:u29",
+      "concept": "simplepresent",
+      "format": "MCQ",
+      "diff": 1000,
+      "prompt": "My boss never ____ late for a meeting.",
+      "options": [
+        "arriving",
+        "arrive",
+        "arrives",
+        "arrived"
+      ],
+      "answers": [
+        "arrives"
+      ],
+      "why": "Never + kata kerja, subjek tunggal: arrives.",
+      "whyWrong": {
+        "arrive": "\"arrive\" tanpa -s tidak cocok dengan subjek my boss.",
+        "arriving": "Bentuk -ing tanpa kata kerja bantu tidak lengkap.",
+        "arrived": "\"arrived\" bentuk lampau; never di sini menandai kebiasaan kini."
+      },
+      "context": "Di bagian personalia: seorang staf menyiapkan dokumen untuk karyawan baru."
+    },
+    {
+      "id": "simplepresent:u30",
+      "concept": "simplepresent",
+      "format": "MCQ",
+      "diff": 1000,
+      "prompt": "Does your supervisor ____ English?",
+      "options": [
+        "spoke",
+        "speak",
+        "speaks",
+        "speaking"
+      ],
+      "answers": [
+        "speak"
+      ],
+      "why": "Setelah Does, kata kerja bentuk dasar.",
+      "whyWrong": {
+        "speaks": "\"speaks\" memakai -s, padahal setelah Does selalu bentuk dasar.",
+        "speaking": "Bentuk -ing tidak dipakai setelah Does.",
+        "spoke": "Bentuk lampau tidak dipakai setelah Does."
+      },
+      "context": "Di kafetaria kantor: dua rekan membahas rencana acara akhir bulan."
+    },
+    {
+      "id": "simplepresent:u31",
+      "concept": "simplepresent",
+      "format": "MCQ",
+      "diff": 1050,
+      "prompt": "The meeting ____ at 2:00 p.m. tomorrow, so please be on time.",
+      "options": [
+        "will starts",
+        "is start",
+        "starts",
+        "start"
+      ],
+      "answers": [
+        "starts"
+      ],
+      "why": "Jadwal tetap di masa depan boleh memakai simple present: starts.",
+      "whyWrong": {
+        "start": "\"start\" tanpa -s tidak cocok dengan subjek tunggal.",
+        "is start": "\"is start\" tidak tata bahasa karena dua kata kerja berturut-turut.",
+        "will starts": "\"will starts\" salah karena setelah will harus bentuk dasar."
+      },
+      "context": "Di restoran: pelayan menjelaskan menu hari ini kepada rombongan tamu."
+    },
+    {
+      "id": "simplepresent:u32",
+      "concept": "simplepresent",
+      "format": "MCQ",
+      "diff": 1050,
+      "prompt": "The flight to Singapore ____ at 8:30 tomorrow morning.",
+      "options": [
+        "is depart",
+        "departs",
+        "will departs",
+        "depart"
+      ],
+      "answers": [
+        "departs"
+      ],
+      "why": "Jadwal tetap memakai simple present: departs.",
+      "whyWrong": {
+        "depart": "\"depart\" tanpa -s tidak cocok dengan subjek tunggal the flight.",
+        "is depart": "\"is depart\" tidak tata bahasa.",
+        "will departs": "\"will departs\" salah karena setelah will harus bentuk dasar."
+      },
+      "context": "Di ruang tunggu: seorang tamu membaca pengumuman yang ditempel di dinding."
+    },
+    {
+      "id": "simplepresent:u33",
+      "concept": "simplepresent",
+      "format": "MCQ",
+      "diff": 1050,
+      "prompt": "Our team ____ every week to review the schedule.",
+      "options": [
+        "met",
+        "meets",
+        "meet",
+        "meeting"
+      ],
+      "answers": [
+        "meets"
+      ],
+      "why": "Kebiasaan mingguan, subjek tunggal: meets.",
+      "whyWrong": {
+        "meet": "\"meet\" tanpa -s tidak cocok dengan subjek tunggal our team.",
+        "meeting": "Bentuk -ing tanpa kata kerja bantu tidak lengkap.",
+        "met": "\"met\" bentuk lampau; every week menandai kebiasaan kini."
+      },
+      "context": "Di ruang rapat kantor: seorang staf membaca ulang catatan sebelum presentasi dimulai."
+    },
+    {
+      "id": "simplepresent:u34",
+      "concept": "simplepresent",
+      "format": "MCQ",
+      "diff": 1050,
+      "prompt": "If you ____ the form today, we process it tomorrow.",
+      "options": [
+        "submitted",
+        "will submit",
+        "submit",
+        "submits"
+      ],
+      "answers": [
+        "submit"
+      ],
+      "why": "Klausa if untuk kebiasaan/aturan memakai simple present; you memakai bentuk dasar.",
+      "whyWrong": {
+        "submits": "\"submits\" memakai -s, padahal subjeknya you.",
+        "submitted": "\"submitted\" bentuk lampau; ini aturan umum kini.",
+        "will submit": "\"will submit\" tidak dipakai langsung setelah if pada klausa kondisi."
+      },
+      "context": "Di gudang: seorang pegawai mencatat barang yang baru datang."
+    },
+    {
+      "id": "simplepresent:u35",
+      "concept": "simplepresent",
+      "format": "MCQ",
+      "diff": 1050,
+      "prompt": "The printer ____ when the paper tray is empty.",
+      "options": [
+        "stop",
+        "stopped",
+        "stops",
+        "stopping"
+      ],
+      "answers": [
+        "stops"
+      ],
+      "why": "Fakta umum, subjek tunggal: stops.",
+      "whyWrong": {
+        "stop": "\"stop\" tanpa -s tidak cocok dengan subjek tunggal the printer.",
+        "stopping": "Bentuk -ing tanpa kata kerja bantu tidak lengkap.",
+        "stopped": "\"stopped\" bentuk lampau; kalimat menyatakan fakta kini."
+      },
+      "context": "Di stasiun: seorang petugas membacakan informasi jadwal kepada penumpang."
+    },
+    {
+      "id": "simplepresent:u36",
+      "concept": "simplepresent",
+      "format": "MCQ",
+      "diff": 1050,
+      "prompt": "Neither of my colleagues ____ French.",
+      "options": [
+        "speaks",
+        "speaking",
+        "speak",
+        "spoke"
+      ],
+      "answers": [
+        "speaks"
+      ],
+      "why": "Neither of tunggal; simple present: speaks.",
+      "whyWrong": {
+        "speak": "\"speak\" cocok dengan subjek jamak; neither diperlakukan tunggal.",
+        "speaking": "Bentuk -ing tanpa kata kerja bantu tidak lengkap.",
+        "spoke": "\"spoke\" bentuk lampau; kalimat menyatakan kemampuan kini."
+      },
+      "context": "Di acara konferensi: panitia menyampaikan pengumuman kepada para peserta."
+    },
+    {
+      "id": "simplepresent:u37",
+      "concept": "simplepresent",
+      "format": "MCQ",
+      "diff": 1050,
+      "prompt": "The manager, together with his assistants, ____ the schedule every week.",
+      "options": [
+        "updated",
+        "updates",
+        "update",
+        "updating"
+      ],
+      "answers": [
+        "updates"
+      ],
+      "why": "Subjek utama the manager tunggal: updates.",
+      "whyWrong": {
+        "update": "\"update\" cocok dengan subjek jamak; together with tidak mengubah subjek menjadi jamak.",
+        "updating": "Bentuk -ing tanpa kata kerja bantu tidak lengkap.",
+        "updated": "\"updated\" bentuk lampau; every week menandai kebiasaan kini."
+      },
+      "context": "Di rapat mingguan: seorang manajer meninjau agenda bersama timnya."
+    },
+    {
+      "id": "simplepresent:u38",
+      "concept": "simplepresent",
+      "format": "MCQ",
+      "diff": 1100,
+      "prompt": "Everyone in the department ____ the same break time.",
+      "options": [
+        "have",
+        "has",
+        "having",
+        "had"
+      ],
+      "answers": [
+        "has"
+      ],
+      "why": "Everyone tunggal; simple present: has.",
+      "whyWrong": {
+        "have": "\"have\" cocok dengan subjek jamak; everyone tunggal.",
+        "having": "Bentuk -ing tanpa kata kerja bantu tidak lengkap.",
+        "had": "\"had\" bentuk lampau; kalimat menyatakan keadaan kini."
+      },
+      "context": "Di bandara: seorang penumpang membaca papan pengumuman sambil menunggu penerbangan."
+    },
+    {
+      "id": "simplepresent:u39",
+      "concept": "simplepresent",
+      "format": "MCQ",
+      "diff": 1100,
+      "prompt": "The number of visitors ____ each summer.",
+      "options": [
+        "increase",
+        "increased",
+        "increasing",
+        "increases"
+      ],
+      "answers": [
+        "increases"
+      ],
+      "why": "The number tunggal; simple present: increases.",
+      "whyWrong": {
+        "increase": "\"increase\" cocok dengan subjek jamak; the number of tunggal.",
+        "increasing": "Bentuk -ing tanpa kata kerja bantu tidak lengkap.",
+        "increased": "\"increased\" bentuk lampau; each summer menandai kebiasaan kini."
+      },
+      "context": "Di toko: seorang pelanggan bertanya kepada pramuniaga tentang pesanannya."
+    },
+    {
+      "id": "simplepresent:u40",
+      "concept": "simplepresent",
+      "format": "MCQ",
+      "diff": 1100,
+      "prompt": "A good manager ____ to the needs of the team.",
+      "options": [
+        "listening",
+        "listens",
+        "listened",
+        "listen"
+      ],
+      "answers": [
+        "listens"
+      ],
+      "why": "A good manager tunggal; simple present: listens.",
+      "whyWrong": {
+        "listen": "\"listen\" tanpa -s tidak cocok dengan subjek tunggal.",
+        "listening": "Bentuk -ing tanpa kata kerja bantu tidak lengkap.",
+        "listened": "\"listened\" bentuk lampau; kalimat menyatakan sifat umum."
+      },
+      "context": "Di pabrik: seorang penyelia memeriksa laporan produksi akhir shift."
+    },
+    {
+      "id": "simplepresent:u41",
+      "concept": "simplepresent",
+      "format": "ERROR",
+      "diff": 900,
+      "prompt": "Mana bagian yang salah? \"She go to the gym after work.\"",
+      "options": [
+        "She",
+        "go",
+        "to the gym",
+        "after work"
+      ],
+      "answers": [
+        "go"
+      ],
+      "why": "Subjek she tunggal, jadi goes.",
+      "whyWrong": {
+        "She": "\"She\" benar sebagai subjek; kesalahan ada di kata kerja.",
+        "to the gym": "\"to the gym\" benar sebagai keterangan tempat; kesalahan ada di \"go\".",
+        "after work": "\"after work\" benar sebagai keterangan waktu; kesalahan ada di \"go\"."
+      },
+      "context": "Di ruang IT: seorang teknisi menjelaskan masalah jaringan kepada pengguna."
+    },
+    {
+      "id": "simplepresent:u42",
+      "concept": "simplepresent",
+      "format": "ERROR",
+      "diff": 900,
+      "prompt": "Mana bagian yang salah? \"They works at the same company.\"",
+      "options": [
+        "They",
+        "works",
+        "at",
+        "the same company"
+      ],
+      "answers": [
+        "works"
+      ],
+      "why": "Subjek they jamak, jadi work tanpa -s.",
+      "whyWrong": {
+        "They": "\"They\" benar sebagai subjek; kesalahan ada di kata kerja.",
+        "at": "\"at\" benar sebagai kata depan; kesalahan ada di \"works\".",
+        "the same company": "\"the same company\" benar; kesalahan ada di \"works\"."
+      },
+      "context": "Di ruang kerja bersama: dua rekan berdiskusi soal jadwal proyek minggu ini."
+    },
+    {
+      "id": "simplepresent:u43",
+      "concept": "simplepresent",
+      "format": "ERROR",
+      "diff": 950,
+      "prompt": "Mana bagian yang salah? \"Does he works in the finance department?\"",
+      "options": [
+        "Does",
+        "he",
+        "works",
+        "in the finance department"
+      ],
+      "answers": [
+        "works"
+      ],
+      "why": "Setelah Does, kata kerja bentuk dasar: work.",
+      "whyWrong": {
+        "Does": "\"Does\" benar untuk pertanyaan subjek he.",
+        "he": "\"he\" benar sebagai subjek; kesalahan ada di kata kerja.",
+        "in the finance department": "\"in the finance department\" benar; kesalahan ada di \"works\"."
+      },
+      "context": "Di bagian pemasaran: seorang staf menyusun pengumuman produk baru."
+    },
+    {
+      "id": "simplepresent:u44",
+      "concept": "simplepresent",
+      "format": "ERROR",
+      "diff": 950,
+      "prompt": "Mana bagian yang salah? \"My manager do not like long meetings.\"",
+      "options": [
+        "My manager",
+        "do not",
+        "like",
+        "long meetings"
+      ],
+      "answers": [
+        "do not"
+      ],
+      "why": "Manager tunggal, jadi does not.",
+      "whyWrong": {
+        "My manager": "\"My manager\" benar sebagai subjek tunggal; kesalahan ada di \"do not\".",
+        "like": "\"like\" benar karena bentuk dasar setelah does not; masalahnya di \"do not\".",
+        "long meetings": "\"long meetings\" benar; kesalahan ada di \"do not\"."
+      },
+      "context": "Di bank: seorang nasabah mengisi formulir dibantu petugas."
+    },
+    {
+      "id": "simplepresent:u45",
+      "concept": "simplepresent",
+      "format": "ERROR",
+      "diff": 1000,
+      "prompt": "Mana bagian yang salah? \"The store don't open on Sundays.\"",
+      "options": [
+        "The store",
+        "don't",
+        "open",
+        "on Sundays"
+      ],
+      "answers": [
+        "don't"
+      ],
+      "why": "Subjek tunggal, jadi doesn't.",
+      "whyWrong": {
+        "The store": "\"The store\" benar sebagai subjek tunggal; kesalahan ada di \"don't\".",
+        "open": "\"open\" benar sebagai bentuk dasar; kesalahan ada di \"don't\".",
+        "on Sundays": "\"on Sundays\" benar; kesalahan ada di \"don't\"."
+      },
+      "context": "Di kantor pengiriman: seorang staf memberi tahu pelanggan status kiriman barangnya."
+    },
+    {
+      "id": "simplepresent:u46",
+      "concept": "simplepresent",
+      "format": "ERROR",
+      "diff": 1050,
+      "prompt": "Mana bagian yang salah? \"She studys English every evening.\"",
+      "options": [
+        "She",
+        "studys",
+        "English",
+        "every evening"
+      ],
+      "answers": [
+        "studys"
+      ],
+      "why": "Kata kerja berakhiran konsonan + y: y menjadi ies (studies).",
+      "whyWrong": {
+        "She": "\"She\" benar sebagai subjek.",
+        "English": "\"English\" benar sebagai objek.",
+        "every evening": "\"every evening\" benar sebagai keterangan waktu."
+      },
+      "context": "Di meja resepsionis: petugas menjawab pertanyaan seorang tamu yang baru tiba."
+    },
+    {
+      "id": "simplepresent:u47",
+      "concept": "simplepresent",
+      "format": "ERROR",
+      "diff": 1050,
+      "prompt": "Mana bagian yang salah? \"The company produce office furniture.\"",
+      "options": [
+        "The company",
+        "produce",
+        "office",
+        "furniture"
+      ],
+      "answers": [
+        "produce"
+      ],
+      "why": "Subjek tunggal the company, jadi produces.",
+      "whyWrong": {
+        "The company": "\"The company\" benar sebagai subjek tunggal.",
+        "office": "\"office\" benar sebagai kata benda pengubah (noun modifier).",
+        "furniture": "\"furniture\" benar sebagai kata benda tak terhitung."
+      },
+      "context": "Di ruang pelatihan: seorang instruktur menuliskan contoh kalimat di papan tulis."
+    },
+    {
+      "id": "simplepresent:u48",
+      "concept": "simplepresent",
+      "format": "WHY",
+      "diff": 900,
+      "prompt": "Kenapa \"She works\" memakai -s, tetapi \"They work\" tidak?",
+      "options": [
+        "Karena works lebih panjang",
+        "Karena they lebih sopan",
+        "Karena subjek tunggal orang ketiga (she/he/it) menambah -s"
+      ],
+      "answers": [
+        "Karena subjek tunggal orang ketiga (she/he/it) menambah -s"
+      ],
+      "why": "Aturan -s berlaku untuk subjek tunggal orang ketiga di simple present.",
+      "whyWrong": {
+        "Karena they lebih sopan": "Kesopanan tidak memengaruhi bentuk kata kerja; yang menentukan adalah subjek tunggal atau jamak.",
+        "Karena works lebih panjang": "Panjang kata tidak relevan; -s muncul karena subjeknya tunggal orang ketiga."
+      },
+      "context": "Di kantor pos: seorang petugas menjelaskan cara mengirim paket ke luar negeri."
+    },
+    {
+      "id": "simplepresent:u49",
+      "concept": "simplepresent",
+      "format": "WHY",
+      "diff": 950,
+      "prompt": "Kenapa \"Does she work here?\" memakai work, bukan works?",
+      "options": [
+        "Karena she jamak",
+        "Karena work lebih sopan daripada works",
+        "Karena Does sudah membawa penanda tunggal, jadi kata kerja kembali ke bentuk dasar"
+      ],
+      "answers": [
+        "Karena Does sudah membawa penanda tunggal, jadi kata kerja kembali ke bentuk dasar"
+      ],
+      "why": "Setelah Do/Does, kata kerja selalu bentuk dasar.",
+      "whyWrong": {
+        "Karena she jamak": "She tunggal, bukan jamak; yang menentukan adalah penggunaan Does.",
+        "Karena work lebih sopan daripada works": "Kesopanan tidak memengaruhi bentuk kata kerja."
+      },
+      "context": "Di klinik: resepsionis mencatat janji temu seorang pasien."
+    },
+    {
+      "id": "simplepresent:u50",
+      "concept": "simplepresent",
+      "format": "WHY",
+      "diff": 1000,
+      "prompt": "Kenapa \"The train leaves at six tomorrow\" memakai leaves, bukan will leave?",
+      "options": [
+        "Karena jadwal tetap boleh memakai simple present meski waktunya masa depan",
+        "Karena tomorrow menunjuk masa lalu",
+        "Karena train jamak"
+      ],
+      "answers": [
+        "Karena jadwal tetap boleh memakai simple present meski waktunya masa depan"
+      ],
+      "why": "Jadwal tetap dinyatakan dengan simple present.",
+      "whyWrong": {
+        "Karena tomorrow menunjuk masa lalu": "Tomorrow menunjuk masa depan, bukan masa lalu.",
+        "Karena train jamak": "Train di sini tunggal, sehingga leaves."
+      },
+      "context": "Di kantor konsultan: seorang analis menyiapkan ringkasan untuk klien."
+    },
+    {
+      "id": "simplepresent:u51",
+      "concept": "simplepresent",
+      "format": "WHY",
+      "diff": 1050,
+      "prompt": "Kenapa \"If it rains, we cancel the picnic\" memakai rains, bukan will rain?",
+      "options": [
+        "Karena rain jamak",
+        "Karena we selalu memakai bentuk dasar",
+        "Karena klausa if untuk kebiasaan atau kondisi memakai simple present"
+      ],
+      "answers": [
+        "Karena klausa if untuk kebiasaan atau kondisi memakai simple present"
+      ],
+      "why": "Klausa if (kondisi) memakai simple present, bukan will.",
+      "whyWrong": {
+        "Karena rain jamak": "Rain di sini kata kerja dengan subjek tunggal it; -s muncul karena it tunggal.",
+        "Karena we selalu memakai bentuk dasar": "We memang memakai bentuk dasar, tetapi pertanyaannya tentang klausa if dengan subjek it."
+      },
+      "context": "Di hotel: petugas front office menjelaskan fasilitas kepada tamu yang baru check-in."
+    },
+    {
+      "id": "simplepresent:u52",
+      "concept": "simplepresent",
+      "format": "REWRITE",
+      "diff": 1000,
+      "prompt": "Mana kalimat yang benar? Posisi: dia tidak pernah terlambat.",
+      "options": [
+        "She never come late.",
+        "She comes never late.",
+        "She never comes late."
+      ],
+      "answers": [
+        "She never comes late."
+      ],
+      "why": "Never ditaruh sebelum kata kerja utama, dan comes memakai -s untuk she.",
+      "whyWrong": {
+        "She comes never late.": "Posisi never tidak lazim setelah kata kerja utama.",
+        "She never come late.": "Subjek she tunggal, jadi kata kerja memakai -s."
+      },
+      "context": "Di kelas bahasa Inggris: seorang murid membaca kalimat latihan dengan suara keras."
+    },
+    {
+      "id": "simplepresent:u53",
+      "concept": "simplepresent",
+      "format": "REWRITE",
+      "diff": 1050,
+      "prompt": "Mana kalimat yang benar? Posisi: kantor ini buka setiap hari Senin sampai Jumat.",
+      "options": [
+        "The office is open from Monday to Friday every.",
+        "The office open from Monday to Friday.",
+        "The office opens from Monday to Friday."
+      ],
+      "answers": [
+        "The office opens from Monday to Friday."
+      ],
+      "why": "Subjek tunggal; simple present opens.",
+      "whyWrong": {
+        "The office open from Monday to Friday.": "\"open\" tanpa -s tidak cocok dengan subjek tunggal.",
+        "The office is open from Monday to Friday every.": "\"every\" di akhir kalimat tidak melengkapi apa pun dan membuat kalimat janggal."
+      },
+      "context": "Di perpustakaan kantor: seorang karyawan menyalin informasi dari sebuah brosur."
+    },
+    {
+      "id": "future:u1",
+      "concept": "future",
+      "format": "MCQ",
+      "diff": 850,
+      "prompt": "The manager ____ the report tomorrow.",
+      "options": [
+        "is review",
+        "will review",
+        "reviewed",
+        "reviewing"
+      ],
+      "answers": [
+        "will review"
+      ],
+      "why": "Tomorrow menunjuk masa depan: will + kata kerja dasar.",
+      "whyWrong": {
+        "is review": "\"is review\" tidak tata bahasa karena dua kata kerja berturut-turut.",
+        "reviewed": "Bentuk lampau menyatakan kejadian yang sudah selesai.",
+        "reviewing": "Bentuk -ing tanpa kata kerja bantu tidak lengkap."
+      },
+      "context": "Di agen perjalanan: seorang staf menjelaskan paket wisata kepada calon pelanggan."
+    },
+    {
+      "id": "future:u2",
+      "concept": "future",
+      "format": "MCQ",
+      "diff": 850,
+      "prompt": "We ____ the new software next week.",
+      "options": [
+        "will install",
+        "has installed",
+        "installing",
+        "installed"
+      ],
+      "answers": [
+        "will install"
+      ],
+      "why": "Next week menunjuk masa depan: will install.",
+      "whyWrong": {
+        "installed": "Bentuk lampau tidak cocok dengan next week.",
+        "installing": "Bentuk -ing tanpa kata kerja bantu tidak lengkap.",
+        "has installed": "\"has\" tidak cocok dengan subjek we dan menunjuk hal yang sudah terjadi."
+      },
+      "context": "Di bagian personalia: seorang staf menyiapkan dokumen untuk karyawan baru."
+    },
+    {
+      "id": "future:u3",
+      "concept": "future",
+      "format": "MCQ",
+      "diff": 850,
+      "prompt": "I ____ you the invoice this afternoon.",
+      "options": [
+        "will send",
+        "sending",
+        "sends",
+        "sent"
+      ],
+      "answers": [
+        "will send"
+      ],
+      "why": "This afternoon di sini kejadian yang akan datang: will send.",
+      "whyWrong": {
+        "sent": "Bentuk lampau menyatakan kejadian yang sudah selesai.",
+        "sending": "Bentuk -ing tanpa kata kerja bantu tidak lengkap.",
+        "sends": "\"sends\" memakai -s, padahal subjeknya I."
+      },
+      "context": "Di kafetaria kantor: dua rekan membahas rencana acara akhir bulan."
+    },
+    {
+      "id": "future:u4",
+      "concept": "future",
+      "format": "MCQ",
+      "diff": 850,
+      "prompt": "They ____ the contract tomorrow morning.",
+      "options": [
+        "will sign",
+        "signs",
+        "signed",
+        "signing"
+      ],
+      "answers": [
+        "will sign"
+      ],
+      "why": "Tomorrow morning: will sign.",
+      "whyWrong": {
+        "signed": "Bentuk lampau menyatakan kejadian yang sudah selesai.",
+        "signing": "Bentuk -ing tanpa kata kerja bantu tidak lengkap.",
+        "signs": "\"signs\" memakai -s, padahal subjek they jamak."
+      },
+      "context": "Di restoran: pelayan menjelaskan menu hari ini kepada rombongan tamu."
+    },
+    {
+      "id": "future:u5",
+      "concept": "future",
+      "format": "MCQ",
+      "diff": 900,
+      "prompt": "The shipment ____ on Monday.",
+      "options": [
+        "has arrive",
+        "arriving",
+        "will arrive",
+        "arrived"
+      ],
+      "answers": [
+        "will arrive"
+      ],
+      "why": "Rencana masa depan: will arrive.",
+      "whyWrong": {
+        "arrived": "Bentuk lampau menyatakan kejadian yang sudah selesai.",
+        "arriving": "Bentuk -ing tanpa kata kerja bantu tidak lengkap.",
+        "has arrive": "\"has arrive\" tidak tata bahasa."
+      },
+      "context": "Di ruang tunggu: seorang tamu membaca pengumuman yang ditempel di dinding."
+    },
+    {
+      "id": "future:u6",
+      "concept": "future",
+      "format": "MCQ",
+      "diff": 900,
+      "prompt": "We ____ able to deliver the order by Friday.",
+      "options": [
+        "were",
+        "will be",
+        "are being",
+        "is"
+      ],
+      "answers": [
+        "will be"
+      ],
+      "why": "Masa depan dengan be: will be able to.",
+      "whyWrong": {
+        "are being": "\"are being\" bermakna sedang menjadi, tidak cocok dengan \"able to\".",
+        "were": "\"were\" adalah bentuk lampau.",
+        "is": "\"is\" tidak cocok dengan subjek we."
+      },
+      "context": "Di ruang rapat kantor: seorang staf membaca ulang catatan sebelum presentasi dimulai."
+    },
+    {
+      "id": "future:u7",
+      "concept": "future",
+      "format": "MCQ",
+      "diff": 900,
+      "prompt": "____ you join us for lunch tomorrow?",
+      "options": [
+        "Will",
+        "Are",
+        "Have",
+        "Do"
+      ],
+      "answers": [
+        "Will"
+      ],
+      "why": "Pertanyaan masa depan memakai Will + subjek + kata kerja dasar.",
+      "whyWrong": {
+        "Do": "\"Do you join\" lazim untuk kebiasaan, bukan ajakan tomorrow.",
+        "Are": "\"Are you join\" tidak tata bahasa.",
+        "Have": "\"Have you join\" tidak tata bahasa."
+      },
+      "context": "Di gudang: seorang pegawai mencatat barang yang baru datang."
+    },
+    {
+      "id": "future:u8",
+      "concept": "future",
+      "format": "MCQ",
+      "diff": 900,
+      "prompt": "The conference ____ in Seoul next year.",
+      "options": [
+        "took place",
+        "taking place",
+        "will take place",
+        "takes places"
+      ],
+      "answers": [
+        "will take place"
+      ],
+      "why": "Rencana tahun depan: will take place.",
+      "whyWrong": {
+        "took place": "Bentuk lampau tidak cocok dengan next year.",
+        "taking place": "Bentuk -ing tanpa kata kerja bantu tidak lengkap.",
+        "takes places": "\"takes places\" tidak tata bahasa."
+      },
+      "context": "Di stasiun: seorang petugas membacakan informasi jadwal kepada penumpang."
+    },
+    {
+      "id": "future:u9",
+      "concept": "future",
+      "format": "MCQ",
+      "diff": 900,
+      "prompt": "It ____ rain tomorrow, so bring an umbrella.",
+      "options": [
+        "has",
+        "is",
+        "will",
+        "was"
+      ],
+      "answers": [
+        "will"
+      ],
+      "why": "Ramalan masa depan: will rain.",
+      "whyWrong": {
+        "is": "\"is rain\" tidak tata bahasa.",
+        "was": "\"was rain\" tidak tata bahasa dan menunjuk masa lalu.",
+        "has": "\"has rain\" tidak tata bahasa."
+      },
+      "context": "Di acara konferensi: panitia menyampaikan pengumuman kepada para peserta."
+    },
+    {
+      "id": "future:u10",
+      "concept": "future",
+      "format": "MCQ",
+      "diff": 950,
+      "prompt": "The new office ____ next month.",
+      "options": [
+        "has opened",
+        "is open",
+        "opened",
+        "will open"
+      ],
+      "answers": [
+        "will open"
+      ],
+      "why": "Rencana bulan depan: will open.",
+      "whyWrong": {
+        "opened": "Bentuk lampau tidak cocok dengan next month.",
+        "is open": "\"is open\" menyatakan keadaan buka sekarang.",
+        "has opened": "\"has opened\" menunjuk hal yang sudah terjadi."
+      },
+      "context": "Di rapat mingguan: seorang manajer meninjau agenda bersama timnya."
+    },
+    {
+      "id": "future:u11",
+      "concept": "future",
+      "format": "MCQ",
+      "diff": 950,
+      "prompt": "We ____ you as soon as the results are ready.",
+      "options": [
+        "called",
+        "will call",
+        "calls",
+        "calling"
+      ],
+      "answers": [
+        "will call"
+      ],
+      "why": "Janji masa depan: will call.",
+      "whyWrong": {
+        "called": "Bentuk lampau menyatakan kejadian yang sudah selesai.",
+        "calling": "Bentuk -ing tanpa kata kerja bantu tidak lengkap.",
+        "calls": "\"calls\" memakai -s, padahal subjeknya we."
+      },
+      "context": "Di bandara: seorang penumpang membaca papan pengumuman sambil menunggu penerbangan."
+    },
+    {
+      "id": "future:u12",
+      "concept": "future",
+      "format": "MCQ",
+      "diff": 950,
+      "prompt": "The meeting ____ at three o'clock tomorrow afternoon, so don't be late.",
+      "options": [
+        "started",
+        "starting",
+        "start",
+        "starts"
+      ],
+      "answers": [
+        "starts"
+      ],
+      "why": "Jadwal tetap boleh memakai simple present: starts.",
+      "whyWrong": {
+        "start": "\"start\" tanpa -s tidak cocok dengan subjek tunggal.",
+        "starting": "Bentuk -ing tanpa kata kerja bantu tidak lengkap.",
+        "started": "\"started\" menunjuk masa lalu."
+      },
+      "context": "Di toko: seorang pelanggan bertanya kepada pramuniaga tentang pesanannya."
+    },
+    {
+      "id": "future:u13",
+      "concept": "future",
+      "format": "MCQ",
+      "diff": 950,
+      "prompt": "We ____ the office on Friday for the holiday.",
+      "options": [
+        "will close",
+        "has closed",
+        "closing",
+        "closed"
+      ],
+      "answers": [
+        "will close"
+      ],
+      "why": "Rencana masa depan: will close.",
+      "whyWrong": {
+        "closed": "Bentuk lampau menyatakan kejadian yang sudah selesai.",
+        "closing": "Bentuk -ing tanpa kata kerja bantu tidak lengkap.",
+        "has closed": "\"has\" tidak cocok dengan subjek we."
+      },
+      "context": "Di pabrik: seorang penyelia memeriksa laporan produksi akhir shift."
+    },
+    {
+      "id": "future:u14",
+      "concept": "future",
+      "format": "MCQ",
+      "diff": 950,
+      "prompt": "Don't worry. I ____ the documents for you.",
+      "options": [
+        "carries",
+        "carried",
+        "carrying",
+        "will carry"
+      ],
+      "answers": [
+        "will carry"
+      ],
+      "why": "Keputusan spontan saat berbicara: will carry.",
+      "whyWrong": {
+        "carried": "Bentuk lampau menyatakan kejadian yang sudah selesai.",
+        "carries": "\"carries\" memakai -s, padahal subjeknya I.",
+        "carrying": "Bentuk -ing tanpa kata kerja bantu tidak lengkap."
+      },
+      "context": "Di ruang IT: seorang teknisi menjelaskan masalah jaringan kepada pengguna."
+    },
+    {
+      "id": "future:u15",
+      "concept": "future",
+      "format": "MCQ",
+      "diff": 950,
+      "prompt": "That bag looks heavy. I ____ you with it.",
+      "options": [
+        "am helping",
+        "help",
+        "helped",
+        "will help"
+      ],
+      "answers": [
+        "will help"
+      ],
+      "why": "Tawaran spontan: will help.",
+      "whyWrong": {
+        "helped": "Bentuk lampau menyatakan kejadian yang sudah selesai.",
+        "am helping": "am helping lazimnya dipakai untuk pengaturan yang sudah dibuat, bukan tawaran spontan.",
+        "help": "Simple present tidak menyatakan tawaran spontan."
+      },
+      "context": "Di ruang kerja bersama: dua rekan berdiskusi soal jadwal proyek minggu ini."
+    },
+    {
+      "id": "future:u16",
+      "concept": "future",
+      "format": "MCQ",
+      "diff": 1000,
+      "prompt": "By the time you arrive, the meeting ____ already.",
+      "options": [
+        "started",
+        "starts",
+        "is starting",
+        "will have started"
+      ],
+      "answers": [
+        "will have started"
+      ],
+      "why": "Pada by the time + simple present, kejadian yang sudah selesai pada waktu itu memakai will have + V3.",
+      "whyWrong": {
+        "starts": "Simple present tidak menyatakan selesai sebelum waktu masa depan.",
+        "started": "Bentuk lampau sederhana tidak lazim dengan by the time masa depan.",
+        "is starting": "\"is starting\" menunjuk sedang berlangsung, bukan sudah selesai."
+      },
+      "context": "Di bagian pemasaran: seorang staf menyusun pengumuman produk baru."
+    },
+    {
+      "id": "future:u17",
+      "concept": "future",
+      "format": "MCQ",
+      "diff": 1000,
+      "prompt": "Next month, I ____ here for five years.",
+      "options": [
+        "will have worked",
+        "am working",
+        "work",
+        "worked"
+      ],
+      "answers": [
+        "will have worked"
+      ],
+      "why": "Pada next month, durasi hingga titik masa depan memakai will have + V3.",
+      "whyWrong": {
+        "worked": "Bentuk lampau tidak cocok dengan titik waktu masa depan.",
+        "work": "Simple present tidak menyatakan durasi hingga masa depan.",
+        "am working": "\"am working\" tidak menyatakan durasi hingga titik masa depan."
+      },
+      "context": "Di bank: seorang nasabah mengisi formulir dibantu petugas."
+    },
+    {
+      "id": "future:u18",
+      "concept": "future",
+      "format": "MCQ",
+      "diff": 1000,
+      "prompt": "When the manager ____, we will begin the meeting.",
+      "options": [
+        "arrived",
+        "will arrive",
+        "arrives",
+        "arriving"
+      ],
+      "answers": [
+        "arrives"
+      ],
+      "why": "Setelah when di klausa waktu masa depan, dipakai simple present: arrives.",
+      "whyWrong": {
+        "will arrive": "Setelah when, will tidak dipakai pada klausa waktu.",
+        "arrived": "Bentuk lampau menunjuk masa lalu.",
+        "arriving": "Bentuk -ing tanpa kata kerja bantu tidak lengkap."
+      },
+      "context": "Di kantor pengiriman: seorang staf memberi tahu pelanggan status kiriman barangnya."
+    },
+    {
+      "id": "future:u19",
+      "concept": "future",
+      "format": "MCQ",
+      "diff": 1000,
+      "prompt": "We will start the meeting as soon as everyone ____.",
+      "options": [
+        "arriving",
+        "will arrive",
+        "arrives",
+        "arrived"
+      ],
+      "answers": [
+        "arrives"
+      ],
+      "why": "Setelah as soon as di klausa waktu masa depan, dipakai simple present: arrives.",
+      "whyWrong": {
+        "will arrive": "Setelah as soon as, will tidak dipakai pada klausa waktu.",
+        "arrived": "Bentuk lampau menunjuk masa lalu.",
+        "arriving": "Bentuk -ing tanpa kata kerja bantu tidak lengkap."
+      },
+      "context": "Di meja resepsionis: petugas menjawab pertanyaan seorang tamu yang baru tiba."
+    },
+    {
+      "id": "future:u20",
+      "concept": "future",
+      "format": "MCQ",
+      "diff": 1000,
+      "prompt": "I will call you before I ____ the office.",
+      "options": [
+        "leaving",
+        "will leave",
+        "leave",
+        "left"
+      ],
+      "answers": [
+        "leave"
+      ],
+      "why": "Setelah before di klausa waktu masa depan, dipakai simple present: leave.",
+      "whyWrong": {
+        "will leave": "Setelah before, will tidak dipakai pada klausa waktu.",
+        "left": "Bentuk lampau menunjuk masa lalu.",
+        "leaving": "Bentuk -ing tanpa kata kerja bantu tidak lengkap."
+      },
+      "context": "Di ruang pelatihan: seorang instruktur menuliskan contoh kalimat di papan tulis."
+    },
+    {
+      "id": "future:u21",
+      "concept": "future",
+      "format": "MCQ",
+      "diff": 1000,
+      "prompt": "If it ____ tomorrow, we will cancel the outdoor event.",
+      "options": [
+        "raining",
+        "will rain",
+        "rained",
+        "rains"
+      ],
+      "answers": [
+        "rains"
+      ],
+      "why": "Setelah if (kondisi nyata), simple present: rains.",
+      "whyWrong": {
+        "will rain": "Setelah if, will tidak dipakai pada klausa kondisi.",
+        "rained": "Bentuk lampau mengubah makna kondisi menjadi tidak nyata.",
+        "raining": "Bentuk -ing tanpa kata kerja bantu tidak lengkap."
+      },
+      "context": "Di kantor pos: seorang petugas menjelaskan cara mengirim paket ke luar negeri."
+    },
+    {
+      "id": "future:u22",
+      "concept": "future",
+      "format": "MCQ",
+      "diff": 1000,
+      "prompt": "Look at those dark clouds. It ____ rain.",
+      "options": [
+        "will to",
+        "has",
+        "is going to",
+        "is"
+      ],
+      "answers": [
+        "is going to"
+      ],
+      "why": "Prediksi dari bukti yang terlihat: be going to.",
+      "whyWrong": {
+        "will to": "\"will to\" tidak tata bahasa.",
+        "is": "\"is rain\" tidak tata bahasa.",
+        "has": "\"has rain\" tidak tata bahasa."
+      },
+      "context": "Di klinik: resepsionis mencatat janji temu seorang pasien."
+    },
+    {
+      "id": "future:u23",
+      "concept": "future",
+      "format": "MCQ",
+      "diff": 1000,
+      "prompt": "We ____ to hire two new assistants next quarter.",
+      "options": [
+        "will",
+        "is",
+        "were going",
+        "are going"
+      ],
+      "answers": [
+        "are going"
+      ],
+      "why": "Rencana: be going to + kata kerja dasar.",
+      "whyWrong": {
+        "will": "\"will to hire\" tidak tata bahasa.",
+        "is": "\"is to hire\" tidak cocok dengan subjek we.",
+        "were going": "\"were going\" menunjuk masa lalu."
+      },
+      "context": "Di kantor konsultan: seorang analis menyiapkan ringkasan untuk klien."
+    },
+    {
+      "id": "future:u24",
+      "concept": "future",
+      "format": "MCQ",
+      "diff": 1000,
+      "prompt": "The company ____ a new branch in Surabaya next year.",
+      "options": [
+        "are going to open",
+        "going to open",
+        "is going to open",
+        "is going to opens"
+      ],
+      "answers": [
+        "is going to open"
+      ],
+      "why": "Subjek tunggal: is going to + kata kerja dasar.",
+      "whyWrong": {
+        "is going to opens": "Setelah to, kata kerja bentuk dasar tanpa -s.",
+        "are going to open": "\"are\" tidak cocok dengan subjek tunggal the company.",
+        "going to open": "Bentuk be tidak boleh hilang: going to open saja tidak lengkap."
+      },
+      "context": "Di hotel: petugas front office menjelaskan fasilitas kepada tamu yang baru check-in."
+    },
+    {
+      "id": "future:u25",
+      "concept": "future",
+      "format": "MCQ",
+      "diff": 1000,
+      "prompt": "Next year, the company ____ 200 new employees.",
+      "options": [
+        "hired",
+        "has hired",
+        "hiring",
+        "will hire"
+      ],
+      "answers": [
+        "will hire"
+      ],
+      "why": "Next year: will hire.",
+      "whyWrong": {
+        "hired": "Bentuk lampau tidak cocok dengan next year.",
+        "hiring": "Bentuk -ing tanpa kata kerja bantu tidak lengkap.",
+        "has hired": "\"has hired\" menunjuk hal yang sudah terjadi."
+      },
+      "context": "Di kelas bahasa Inggris: seorang murid membaca kalimat latihan dengan suara keras."
+    },
+    {
+      "id": "future:u26",
+      "concept": "future",
+      "format": "MCQ",
+      "diff": 1050,
+      "prompt": "I promise I ____ late again.",
+      "options": [
+        "don't be",
+        "am not",
+        "didn't be",
+        "won't be"
+      ],
+      "answers": [
+        "won't be"
+      ],
+      "why": "Janji memakai will not (won't) + be.",
+      "whyWrong": {
+        "am not": "\"am not\" tidak menyatakan janji masa depan.",
+        "didn't be": "\"didn't be\" tidak tata bahasa.",
+        "don't be": "\"don't be\" tidak tata bahasa untuk kalimat pernyataan."
+      },
+      "context": "Di perpustakaan kantor: seorang karyawan menyalin informasi dari sebuah brosur."
+    },
+    {
+      "id": "future:u27",
+      "concept": "future",
+      "format": "MCQ",
+      "diff": 1050,
+      "prompt": "The CEO ____ a speech at tomorrow's ceremony.",
+      "options": [
+        "giving",
+        "will give",
+        "gave",
+        "has given"
+      ],
+      "answers": [
+        "will give"
+      ],
+      "why": "Tomorrow's menunjuk masa depan: will give.",
+      "whyWrong": {
+        "gave": "Bentuk lampau menunjuk masa lalu.",
+        "giving": "Bentuk -ing tanpa kata kerja bantu tidak lengkap.",
+        "has given": "\"has given\" menunjuk hal yang sudah terjadi."
+      },
+      "context": "Di toko buku: seorang pembeli bertanya tentang buku yang baru terbit."
+    },
+    {
+      "id": "future:u28",
+      "concept": "future",
+      "format": "MCQ",
+      "diff": 1050,
+      "prompt": "In ten years, many offices ____ more flexible hours.",
+      "options": [
+        "offers",
+        "offering",
+        "will offer",
+        "offered"
+      ],
+      "answers": [
+        "will offer"
+      ],
+      "why": "In ten years menunjuk masa depan; many offices jamak: will offer.",
+      "whyWrong": {
+        "offered": "Bentuk lampau menunjuk masa lalu.",
+        "offering": "Bentuk -ing tanpa kata kerja bantu tidak lengkap.",
+        "offers": "\"offers\" memakai -s dan tidak menyatakan masa depan."
+      },
+      "context": "Di kantor cabang: seorang asisten menulis email singkat kepada atasannya."
+    },
+    {
+      "id": "future:u29",
+      "concept": "future",
+      "format": "MCQ",
+      "diff": 1050,
+      "prompt": "Please remind me; otherwise I ____ the appointment.",
+      "options": [
+        "forgets",
+        "forgetting",
+        "will forget",
+        "forgot"
+      ],
+      "answers": [
+        "will forget"
+      ],
+      "why": "Prediksi akibat: will forget.",
+      "whyWrong": {
+        "forgot": "Bentuk lampau menunjuk masa lalu.",
+        "forgetting": "Bentuk -ing tanpa kata kerja bantu tidak lengkap.",
+        "forgets": "\"forgets\" memakai -s, padahal subjeknya I."
+      },
+      "context": "Di bagian keuangan: seorang akuntan memeriksa laporan sebelum dikirim."
+    },
+    {
+      "id": "future:u30",
+      "concept": "future",
+      "format": "MCQ",
+      "diff": 1050,
+      "prompt": "You ____ the results by email within two days.",
+      "options": [
+        "has received",
+        "receiving",
+        "received",
+        "will receive"
+      ],
+      "answers": [
+        "will receive"
+      ],
+      "why": "Within two days menunjuk masa depan: will receive.",
+      "whyWrong": {
+        "received": "Bentuk lampau menunjuk masa lalu.",
+        "receiving": "Bentuk -ing tanpa kata kerja bantu tidak lengkap.",
+        "has received": "\"has received\" tidak cocok dengan subjek you."
+      },
+      "context": "Di ruang arsip: seorang staf mencari berkas lama untuk atasannya."
+    },
+    {
+      "id": "future:u31",
+      "concept": "future",
+      "format": "MCQ",
+      "diff": 1100,
+      "prompt": "If the supplier ____ the order on time, we will meet our deadline.",
+      "options": [
+        "delivered",
+        "will deliver",
+        "delivers",
+        "delivering"
+      ],
+      "answers": [
+        "delivers"
+      ],
+      "why": "Setelah if (kondisi nyata), simple present: delivers.",
+      "whyWrong": {
+        "will deliver": "Setelah if, will tidak dipakai pada klausa kondisi.",
+        "delivered": "Bentuk lampau mengubah makna kondisi menjadi tidak nyata.",
+        "delivering": "Bentuk -ing tanpa kata kerja bantu tidak lengkap."
+      },
+      "context": "Di agen perjalanan: seorang staf menjelaskan paket wisata kepada calon pelanggan."
+    },
+    {
+      "id": "future:u32",
+      "concept": "future",
+      "format": "MCQ",
+      "diff": 1100,
+      "prompt": "By next Friday, we ____ the whole project.",
+      "options": [
+        "will have completed",
+        "are completing",
+        "completed",
+        "complete"
+      ],
+      "answers": [
+        "will have completed"
+      ],
+      "why": "By next Friday menunjuk selesai sebelum titik masa depan: will have + V3.",
+      "whyWrong": {
+        "completed": "Bentuk lampau menunjuk masa lalu.",
+        "are completing": "\"are completing\" menyatakan sedang berlangsung, bukan selesai pada waktu itu.",
+        "complete": "Simple present tidak menyatakan selesai sebelum waktu masa depan."
+      },
+      "context": "Di bagian personalia: seorang staf menyiapkan dokumen untuk karyawan baru."
+    },
+    {
+      "id": "future:u33",
+      "concept": "future",
+      "format": "MCQ",
+      "diff": 1100,
+      "prompt": "Once the manager ____ the plan, we will begin the work.",
+      "options": [
+        "approves",
+        "will approve",
+        "approved",
+        "approving"
+      ],
+      "answers": [
+        "approves"
+      ],
+      "why": "Setelah once di klausa waktu masa depan, simple present: approves.",
+      "whyWrong": {
+        "will approve": "Setelah once, will tidak dipakai pada klausa waktu.",
+        "approved": "Bentuk lampau menunjuk masa lalu.",
+        "approving": "Bentuk -ing tanpa kata kerja bantu tidak lengkap."
+      },
+      "context": "Di kafetaria kantor: dua rekan membahas rencana acara akhir bulan."
+    },
+    {
+      "id": "future:u34",
+      "concept": "future",
+      "format": "MCQ",
+      "diff": 1100,
+      "prompt": "Unless we ____ the budget, the project will be delayed.",
+      "options": [
+        "increase",
+        "increasing",
+        "increased",
+        "will increase"
+      ],
+      "answers": [
+        "increase"
+      ],
+      "why": "Setelah unless (kondisi nyata), simple present: increase.",
+      "whyWrong": {
+        "will increase": "Setelah unless, will tidak dipakai pada klausa kondisi.",
+        "increased": "Bentuk lampau mengubah makna kondisi menjadi tidak nyata.",
+        "increasing": "Bentuk -ing tanpa kata kerja bantu tidak lengkap."
+      },
+      "context": "Di restoran: pelayan menjelaskan menu hari ini kepada rombongan tamu."
+    },
+    {
+      "id": "future:u35",
+      "concept": "future",
+      "format": "ERROR",
+      "diff": 900,
+      "prompt": "Mana bagian yang salah? \"We will to send the invoice tomorrow.\"",
+      "options": [
+        "We",
+        "will to",
+        "send",
+        "the invoice tomorrow"
+      ],
+      "answers": [
+        "will to"
+      ],
+      "why": "Setelah will tidak dipakai to: will send.",
+      "whyWrong": {
+        "We": "\"We\" benar sebagai subjek.",
+        "send": "\"send\" benar sebagai bentuk dasar; masalahnya adalah \"to\" setelah will.",
+        "the invoice tomorrow": "\"the invoice tomorrow\" benar; kesalahan ada di \"will to\"."
+      },
+      "context": "Di ruang tunggu: seorang tamu membaca pengumuman yang ditempel di dinding."
+    },
+    {
+      "id": "future:u36",
+      "concept": "future",
+      "format": "ERROR",
+      "diff": 900,
+      "prompt": "Mana bagian yang salah? \"She will goes to the meeting tomorrow.\"",
+      "options": [
+        "She",
+        "will goes",
+        "to the meeting",
+        "tomorrow"
+      ],
+      "answers": [
+        "will goes"
+      ],
+      "why": "Setelah will, kata kerja bentuk dasar: will go.",
+      "whyWrong": {
+        "She": "\"She\" benar sebagai subjek.",
+        "to the meeting": "\"to the meeting\" benar sebagai tujuan.",
+        "tomorrow": "\"tomorrow\" benar sebagai keterangan waktu."
+      },
+      "context": "Di ruang rapat kantor: seorang staf membaca ulang catatan sebelum presentasi dimulai."
+    },
+    {
+      "id": "future:u37",
+      "concept": "future",
+      "format": "ERROR",
+      "diff": 950,
+      "prompt": "Mana bagian yang salah? \"They will arrived at the hotel on Monday.\"",
+      "options": [
+        "They",
+        "will arrived",
+        "at the hotel",
+        "on Monday"
+      ],
+      "answers": [
+        "will arrived"
+      ],
+      "why": "Setelah will, bentuk dasar: will arrive.",
+      "whyWrong": {
+        "They": "\"They\" benar sebagai subjek.",
+        "at the hotel": "\"at the hotel\" benar sebagai keterangan tempat.",
+        "on Monday": "\"on Monday\" benar sebagai keterangan waktu."
+      },
+      "context": "Di gudang: seorang pegawai mencatat barang yang baru datang."
+    },
+    {
+      "id": "future:u38",
+      "concept": "future",
+      "format": "ERROR",
+      "diff": 950,
+      "prompt": "Mana bagian yang salah? \"I will to call you after the meeting.\"",
+      "options": [
+        "I",
+        "will to call",
+        "you",
+        "after the meeting"
+      ],
+      "answers": [
+        "will to call"
+      ],
+      "why": "Setelah will tidak ada to: will call.",
+      "whyWrong": {
+        "I": "\"I\" benar sebagai subjek.",
+        "you": "\"you\" benar sebagai objek.",
+        "after the meeting": "\"after the meeting\" benar sebagai keterangan waktu."
+      },
+      "context": "Di stasiun: seorang petugas membacakan informasi jadwal kepada penumpang."
+    },
+    {
+      "id": "future:u39",
+      "concept": "future",
+      "format": "ERROR",
+      "diff": 1000,
+      "prompt": "Mana bagian yang salah? \"Will you to attend the seminar next week?\"",
+      "options": [
+        "Will",
+        "you",
+        "to attend",
+        "the seminar next week"
+      ],
+      "answers": [
+        "to attend"
+      ],
+      "why": "Setelah Will + subjek, kata kerja bentuk dasar tanpa to: attend.",
+      "whyWrong": {
+        "Will": "\"Will\" benar membuka pertanyaan masa depan.",
+        "you": "\"you\" benar sebagai subjek.",
+        "the seminar next week": "\"the seminar next week\" benar sebagai objek dan keterangan waktu."
+      },
+      "context": "Di acara konferensi: panitia menyampaikan pengumuman kepada para peserta."
+    },
+    {
+      "id": "future:u40",
+      "concept": "future",
+      "format": "ERROR",
+      "diff": 1000,
+      "prompt": "Mana bagian yang salah? \"If he will come, we will start the meeting.\"",
+      "options": [
+        "If",
+        "he will come",
+        "we will start",
+        "the meeting"
+      ],
+      "answers": [
+        "he will come"
+      ],
+      "why": "Setelah if, simple present: If he comes.",
+      "whyWrong": {
+        "If": "\"If\" benar sebagai kata penghubung kondisi.",
+        "we will start": "\"we will start\" benar untuk klausa utama masa depan.",
+        "the meeting": "\"the meeting\" benar sebagai objek."
+      },
+      "context": "Di rapat mingguan: seorang manajer meninjau agenda bersama timnya."
+    },
+    {
+      "id": "future:u41",
+      "concept": "future",
+      "format": "ERROR",
+      "diff": 1050,
+      "prompt": "Mana bagian yang salah? \"When the report will be ready, we will send it.\"",
+      "options": [
+        "When",
+        "the report will be ready",
+        "we will send",
+        "it"
+      ],
+      "answers": [
+        "the report will be ready"
+      ],
+      "why": "Setelah when pada klausa waktu masa depan, simple present: is ready.",
+      "whyWrong": {
+        "When": "\"When\" benar sebagai kata penghubung waktu.",
+        "we will send": "\"we will send\" benar untuk klausa utama masa depan.",
+        "it": "\"it\" benar sebagai objek."
+      },
+      "context": "Di bandara: seorang penumpang membaca papan pengumuman sambil menunggu penerbangan."
+    },
+    {
+      "id": "future:u42",
+      "concept": "future",
+      "format": "ERROR",
+      "diff": 1100,
+      "prompt": "Mana bagian yang salah? \"As soon as the manager will arrive, the meeting will begin.\"",
+      "options": [
+        "As soon as",
+        "the manager will arrive",
+        "the meeting",
+        "will begin"
+      ],
+      "answers": [
+        "the manager will arrive"
+      ],
+      "why": "Setelah as soon as, simple present: arrives.",
+      "whyWrong": {
+        "As soon as": "\"As soon as\" benar sebagai kata penghubung waktu.",
+        "the meeting": "\"the meeting\" benar sebagai subjek klausa utama.",
+        "will begin": "\"will begin\" benar untuk klausa utama masa depan."
+      },
+      "context": "Di toko: seorang pelanggan bertanya kepada pramuniaga tentang pesanannya."
+    },
+    {
+      "id": "future:u43",
+      "concept": "future",
+      "format": "WHY",
+      "diff": 1000,
+      "prompt": "Kenapa \"When she arrives, we will start\" memakai arrives, bukan will arrive?",
+      "options": [
+        "Karena she jamak",
+        "Karena klausa waktu masa depan memakai simple present",
+        "Karena start kata benda"
+      ],
+      "answers": [
+        "Karena klausa waktu masa depan memakai simple present"
+      ],
+      "why": "Setelah when, before, as soon as, dan sejenisnya, kata kerja memakai simple present meski artinya masa depan.",
+      "whyWrong": {
+        "Karena she jamak": "She tunggal, bukan jamak; yang menentukan adalah klausa waktu.",
+        "Karena start kata benda": "Start di sini kata kerja, bukan kata benda."
+      },
+      "context": "Di pabrik: seorang penyelia memeriksa laporan produksi akhir shift."
+    },
+    {
+      "id": "future:u44",
+      "concept": "future",
+      "format": "WHY",
+      "diff": 1050,
+      "prompt": "Kenapa \"Look at the sky. It is going to rain\" memakai be going to, bukan will?",
+      "options": [
+        "Karena it jamak",
+        "Karena rain kata benda",
+        "Karena prediksi ini berdasarkan bukti yang terlihat"
+      ],
+      "answers": [
+        "Karena prediksi ini berdasarkan bukti yang terlihat"
+      ],
+      "why": "Be going to dipakai untuk prediksi yang didasarkan pada bukti sekarang.",
+      "whyWrong": {
+        "Karena it jamak": "It tunggal, bukan jamak; yang menentukan adalah adanya bukti.",
+        "Karena rain kata benda": "Rain di sini kata kerja setelah going to."
+      },
+      "context": "Di ruang IT: seorang teknisi menjelaskan masalah jaringan kepada pengguna."
+    },
+    {
+      "id": "future:u45",
+      "concept": "future",
+      "format": "REWRITE",
+      "diff": 1000,
+      "prompt": "Mana kalimat yang benar? Posisi: besok kami akan menyiapkan laporannya.",
+      "options": [
+        "We will to prepare the report tomorrow.",
+        "We will prepares the report tomorrow.",
+        "We will prepare the report tomorrow."
+      ],
+      "answers": [
+        "We will prepare the report tomorrow."
+      ],
+      "why": "Will + kata kerja bentuk dasar.",
+      "whyWrong": {
+        "We will prepares the report tomorrow.": "Setelah will, kata kerja tanpa -s.",
+        "We will to prepare the report tomorrow.": "Setelah will tidak ada to."
+      },
+      "context": "Di ruang kerja bersama: dua rekan berdiskusi soal jadwal proyek minggu ini."
+    },
+    {
+      "id": "future:u46",
+      "concept": "future",
+      "format": "REWRITE",
+      "diff": 1050,
+      "prompt": "Mana kalimat yang benar? Posisi: jika hujan besok, acara akan dibatalkan.",
+      "options": [
+        "If it rained tomorrow, the event will be canceled.",
+        "If it will rain tomorrow, the event will be canceled.",
+        "If it rains tomorrow, the event will be canceled."
+      ],
+      "answers": [
+        "If it rains tomorrow, the event will be canceled."
+      ],
+      "why": "Klausa if memakai simple present, klausa utama memakai will.",
+      "whyWrong": {
+        "If it will rain tomorrow, the event will be canceled.": "Setelah if tidak dipakai will pada klausa kondisi.",
+        "If it rained tomorrow, the event will be canceled.": "Bentuk lampau tidak cocok dengan tomorrow dan mengubah makna kondisi."
+      },
+      "context": "Di bagian pemasaran: seorang staf menyusun pengumuman produk baru."
+    },
+    {
+      "id": "future:u47",
+      "concept": "future",
+      "format": "MCQ",
+      "diff": 850,
+      "prompt": "We ____ the results to you next Monday.",
+      "options": [
+        "will email",
+        "emails",
+        "emailed",
+        "emailing"
+      ],
+      "answers": [
+        "will email"
+      ],
+      "why": "Next Monday menunjuk masa depan: will email.",
+      "whyWrong": {
+        "emailed": "Bentuk lampau menyatakan kejadian yang sudah selesai.",
+        "emailing": "Bentuk -ing tanpa kata kerja bantu tidak lengkap.",
+        "emails": "\"emails\" memakai -s, padahal subjek we jamak."
+      },
+      "context": "Di bank: seorang nasabah mengisi formulir dibantu petugas."
+    },
+    {
+      "id": "future:u48",
+      "concept": "future",
+      "format": "MCQ",
+      "diff": 850,
+      "prompt": "The bank ____ a new service next year.",
+      "options": [
+        "has launch",
+        "launched",
+        "will launch",
+        "launching"
+      ],
+      "answers": [
+        "will launch"
+      ],
+      "why": "Next year menunjuk masa depan: will launch.",
+      "whyWrong": {
+        "launched": "Bentuk lampau menyatakan kejadian yang sudah selesai.",
+        "launching": "Bentuk -ing tanpa kata kerja bantu tidak lengkap.",
+        "has launch": "\"has launch\" tidak tata bahasa."
+      },
+      "context": "Di kantor pengiriman: seorang staf memberi tahu pelanggan status kiriman barangnya."
+    },
+    {
+      "id": "future:u49",
+      "concept": "future",
+      "format": "MCQ",
+      "diff": 900,
+      "prompt": "Our team ____ the presentation on Thursday.",
+      "options": [
+        "gives",
+        "gave",
+        "will give",
+        "giving"
+      ],
+      "answers": [
+        "will give"
+      ],
+      "why": "Rencana hari Kamis: will give.",
+      "whyWrong": {
+        "gave": "Bentuk lampau menyatakan kejadian yang sudah selesai.",
+        "giving": "Bentuk -ing tanpa kata kerja bantu tidak lengkap.",
+        "gives": "\"gives\" tidak menyatakan rencana khusus untuk Kamis ini."
+      },
+      "context": "Di meja resepsionis: petugas menjawab pertanyaan seorang tamu yang baru tiba."
+    },
+    {
+      "id": "future:u50",
+      "concept": "future",
+      "format": "MCQ",
+      "diff": 900,
+      "prompt": "The new employees ____ their badges on the first day.",
+      "options": [
+        "receives",
+        "received",
+        "will receive",
+        "receiving"
+      ],
+      "answers": [
+        "will receive"
+      ],
+      "why": "On the first day menunjuk rencana: will receive.",
+      "whyWrong": {
+        "received": "Bentuk lampau menyatakan kejadian yang sudah selesai.",
+        "receiving": "Bentuk -ing tanpa kata kerja bantu tidak lengkap.",
+        "receives": "\"receives\" memakai -s, padahal subjek jamak."
+      },
+      "context": "Di ruang pelatihan: seorang instruktur menuliskan contoh kalimat di papan tulis."
+    },
+    {
+      "id": "future:u51",
+      "concept": "future",
+      "format": "MCQ",
+      "diff": 950,
+      "prompt": "I ____ the client as soon as I finish this report.",
+      "options": [
+        "will call",
+        "calls",
+        "am call",
+        "called"
+      ],
+      "answers": [
+        "will call"
+      ],
+      "why": "Janji masa depan: will call.",
+      "whyWrong": {
+        "called": "Bentuk lampau menyatakan kejadian yang sudah selesai.",
+        "am call": "\"am call\" tidak tata bahasa.",
+        "calls": "\"calls\" memakai -s, padahal subjeknya I."
+      },
+      "context": "Di kantor pos: seorang petugas menjelaskan cara mengirim paket ke luar negeri."
+    },
+    {
+      "id": "future:u52",
+      "concept": "future",
+      "format": "MCQ",
+      "diff": 950,
+      "prompt": "You ____ a confirmation email within an hour.",
+      "options": [
+        "got",
+        "getting",
+        "will get",
+        "gets"
+      ],
+      "answers": [
+        "will get"
+      ],
+      "why": "Within an hour menunjuk masa depan: will get.",
+      "whyWrong": {
+        "got": "Bentuk lampau menyatakan kejadian yang sudah selesai.",
+        "getting": "Bentuk -ing tanpa kata kerja bantu tidak lengkap.",
+        "gets": "\"gets\" memakai -s, padahal subjeknya you."
+      },
+      "context": "Di klinik: resepsionis mencatat janji temu seorang pasien."
+    },
+    {
+      "id": "future:u53",
+      "concept": "future",
+      "format": "MCQ",
+      "diff": 1000,
+      "prompt": "The company ____ its profits next year, according to the forecast.",
+      "options": [
+        "doubling",
+        "doubled",
+        "will double",
+        "doubles"
+      ],
+      "answers": [
+        "will double"
+      ],
+      "why": "Prakiraan masa depan: will double.",
+      "whyWrong": {
+        "doubled": "Bentuk lampau menunjuk masa lalu.",
+        "doubling": "Bentuk -ing tanpa kata kerja bantu tidak lengkap.",
+        "doubles": "\"doubles\" tidak menyatakan prediksi masa depan dalam kalimat ini."
+      },
+      "context": "Di kantor konsultan: seorang analis menyiapkan ringkasan untuk klien."
+    },
+    {
+      "id": "future:u54",
+      "concept": "future",
+      "format": "MCQ",
+      "diff": 1000,
+      "prompt": "Before the trainer ____, please prepare the room.",
+      "options": [
+        "arriving",
+        "will arrive",
+        "arrived",
+        "arrives"
+      ],
+      "answers": [
+        "arrives"
+      ],
+      "why": "Setelah before di klausa waktu masa depan, simple present: arrives.",
+      "whyWrong": {
+        "will arrive": "Setelah before, will tidak dipakai pada klausa waktu.",
+        "arrived": "Bentuk lampau menunjuk masa lalu.",
+        "arriving": "Bentuk -ing tanpa kata kerja bantu tidak lengkap."
+      },
+      "context": "Di hotel: petugas front office menjelaskan fasilitas kepada tamu yang baru check-in."
+    },
+    {
+      "id": "future:u55",
+      "concept": "future",
+      "format": "MCQ",
+      "diff": 1050,
+      "prompt": "After we ____ the contract, we will start the project.",
+      "options": [
+        "signed",
+        "sign",
+        "signing",
+        "will sign"
+      ],
+      "answers": [
+        "sign"
+      ],
+      "why": "Setelah after di klausa waktu masa depan, simple present: sign.",
+      "whyWrong": {
+        "will sign": "Setelah after, will tidak dipakai pada klausa waktu.",
+        "signed": "Bentuk lampau menunjuk masa lalu.",
+        "signing": "Bentuk -ing tanpa kata kerja bantu tidak lengkap."
+      },
+      "context": "Di kelas bahasa Inggris: seorang murid membaca kalimat latihan dengan suara keras."
+    },
+    {
+      "id": "future:u56",
+      "concept": "future",
+      "format": "MCQ",
+      "diff": 1050,
+      "prompt": "Please ask the receptionist if you ____ any help tomorrow.",
+      "options": [
+        "needing",
+        "need",
+        "needed",
+        "will need"
+      ],
+      "answers": [
+        "need"
+      ],
+      "why": "Klausa if kondisi nyata: simple present need.",
+      "whyWrong": {
+        "will need": "Setelah if, will tidak dipakai pada klausa kondisi.",
+        "needed": "Bentuk lampau mengubah makna kondisi menjadi tidak nyata.",
+        "needing": "Bentuk -ing tanpa kata kerja bantu tidak lengkap."
+      },
+      "context": "Di perpustakaan kantor: seorang karyawan menyalin informasi dari sebuah brosur."
+    },
+    {
+      "id": "future:u57",
+      "concept": "future",
+      "format": "MCQ",
+      "diff": 1100,
+      "prompt": "We will send you the schedule when the plan ____ final.",
+      "options": [
+        "will become",
+        "becoming",
+        "becomes",
+        "became"
+      ],
+      "answers": [
+        "becomes"
+      ],
+      "why": "Setelah when di klausa waktu masa depan, simple present: becomes.",
+      "whyWrong": {
+        "will become": "Setelah when, will tidak dipakai pada klausa waktu.",
+        "became": "Bentuk lampau menunjuk masa lalu.",
+        "becoming": "Bentuk -ing tanpa kata kerja bantu tidak lengkap."
+      },
+      "context": "Di toko buku: seorang pembeli bertanya tentang buku yang baru terbit."
     }
   ],
   "istilah": {
