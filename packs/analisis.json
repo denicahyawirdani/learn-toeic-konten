@@ -6002,7 +6002,28 @@
      "text": "outside",
      "cls": "adv"
     }
-   ]
+   ],
+   "salah": {
+    "sentence": "Two child are playing outside.",
+    "nodes": [
+     {
+      "fn": "subject",
+      "text": "Two child",
+      "cls": "noun",
+      "bad": "Child adalah benda tunggal, padahal Two menuntut bentuk jamak tak beraturan children."
+     },
+     {
+      "fn": "verb",
+      "text": "are playing",
+      "cons": "present continuous"
+     },
+     {
+      "fn": "adverbial",
+      "text": "outside",
+      "cls": "adv"
+     }
+    ]
+   }
   },
   {
    "ref": "articles:m3",
@@ -6072,7 +6093,32 @@
      "fn": "adverbial",
      "text": "for the project"
     }
-   ]
+   ],
+   "salah": {
+    "sentence": "She has a idea for the project.",
+    "nodes": [
+     {
+      "fn": "subject",
+      "text": "She",
+      "cls": "pron"
+     },
+     {
+      "fn": "verb",
+      "text": "has",
+      "cls": "verb"
+     },
+     {
+      "fn": "object",
+      "text": "a idea",
+      "cls": "noun",
+      "bad": "Idea diawali bunyi vokal, jadi artikelnya harus an, bukan a."
+     },
+     {
+      "fn": "adverbial",
+      "text": "for the project"
+     }
+    ]
+   }
   },
   {
    "ref": "tobe:error1",
@@ -6093,7 +6139,27 @@
      "fn": "adverbial",
      "text": "on the desk"
     }
-   ]
+   ],
+   "salah": {
+    "sentence": "The documents is on the desk.",
+    "nodes": [
+     {
+      "fn": "subject",
+      "text": "The documents",
+      "cls": "noun"
+     },
+     {
+      "fn": "verb",
+      "text": "is",
+      "cls": "verb",
+      "bad": "Documents jamak, jadi to be-nya harus are; is dipakai untuk subjek tunggal."
+     },
+     {
+      "fn": "adverbial",
+      "text": "on the desk"
+     }
+    ]
+   }
   },
   {
    "ref": "simplepresent:why1",
@@ -6136,7 +6202,32 @@
      "fn": "adverbial",
      "text": "to the office"
     }
-   ]
+   ],
+   "salah": {
+    "sentence": "Yesterday he go to the office.",
+    "nodes": [
+     {
+      "fn": "adverbial",
+      "text": "Yesterday",
+      "cls": "adv"
+     },
+     {
+      "fn": "subject",
+      "text": "he",
+      "cls": "pron"
+     },
+     {
+      "fn": "verb",
+      "text": "go",
+      "cls": "verb",
+      "bad": "Yesterday menandakan masa lampau, jadi kata kerja harus bentuk lampau went, bukan go."
+     },
+     {
+      "fn": "adverbial",
+      "text": "to the office"
+     }
+    ]
+   }
   },
   {
    "ref": "future:why1",
@@ -6189,7 +6280,28 @@
      "text": "yesterday",
      "cls": "adv"
     }
-   ]
+   ],
+   "salah": {
+    "sentence": "The goods was delivered yesterday.",
+    "nodes": [
+     {
+      "fn": "subject",
+      "text": "The goods",
+      "cls": "noun"
+     },
+     {
+      "fn": "verb",
+      "text": "was delivered",
+      "cons": "kalimat pasif",
+      "bad": "Goods jamak, jadi kata bantu pasif harus were (were delivered), bukan was."
+     },
+     {
+      "fn": "adverbial",
+      "text": "yesterday",
+      "cls": "adv"
+     }
+    ]
+   }
   },
   {
    "ref": "comparison:why1",
@@ -7116,7 +7228,54 @@
      "text": "the offer",
      "cls": "noun"
     }
-   ]
+   ],
+   "salah": {
+    "sentence": "If I were you, I will accept the offer.",
+    "nodes": [
+     {
+      "fn": "clause",
+      "cons": "anak kalimat if (kondisional tipe 2)",
+      "kids": [
+       {
+        "fn": "connector",
+        "text": "If",
+        "cls": "conj"
+       },
+       {
+        "fn": "subject",
+        "text": "I",
+        "cls": "pron"
+       },
+       {
+        "fn": "verb",
+        "text": "were",
+        "cls": "verb"
+       },
+       {
+        "fn": "complement",
+        "text": "you",
+        "cls": "pron"
+       }
+      ]
+     },
+     {
+      "fn": "subject",
+      "text": "I",
+      "cls": "pron"
+     },
+     {
+      "fn": "verb",
+      "text": "will accept",
+      "cls": "verb",
+      "bad": "Kondisional tipe 2 (If I were you) berpasangan dengan would + kata kerja dasar, bukan will."
+     },
+     {
+      "fn": "object",
+      "text": "the offer",
+      "cls": "noun"
+     }
+    ]
+   }
   },
   {
    "ref": "conditionals:e2",
@@ -7166,7 +7325,54 @@
      "text": "the delivery",
      "cls": "noun"
     }
-   ]
+   ],
+   "salah": {
+    "sentence": "Had the courier call us, we would not have missed the delivery.",
+    "nodes": [
+     {
+      "fn": "clause",
+      "cons": "kondisional tipe 3 dengan inversi had",
+      "kids": [
+       {
+        "fn": "verb",
+        "text": "Had",
+        "cls": "aux"
+       },
+       {
+        "fn": "subject",
+        "text": "the courier",
+        "cls": "noun"
+       },
+       {
+        "fn": "verb",
+        "text": "call",
+        "cls": "verb",
+        "bad": "Setelah Had (inversi tipe 3) harus past participle called, bukan bentuk dasar call."
+       },
+       {
+        "fn": "object",
+        "text": "us",
+        "cls": "pron"
+       }
+      ]
+     },
+     {
+      "fn": "subject",
+      "text": "we",
+      "cls": "pron"
+     },
+     {
+      "fn": "verb",
+      "text": "would not have missed",
+      "cls": "verb"
+     },
+     {
+      "fn": "object",
+      "text": "the delivery",
+      "cls": "noun"
+     }
+    ]
+   }
   },
   {
    "ref": "relclauses:why1",
@@ -7838,7 +8044,49 @@
       }
      ]
     }
-   ]
+   ],
+   "salah": {
+    "sentence": "Always back down your files before updating the system.",
+    "nodes": [
+     {
+      "fn": "adverbial",
+      "text": "Always",
+      "cls": "adv"
+     },
+     {
+      "fn": "verb",
+      "text": "back down",
+      "cons": "phrasal verb",
+      "bad": "Back down berarti mengalah; untuk membuat salinan cadangan frasa kerjanya back up."
+     },
+     {
+      "fn": "object",
+      "text": "your files",
+      "cls": "noun"
+     },
+     {
+      "fn": "clause",
+      "cons": "before + gerund",
+      "kids": [
+       {
+        "fn": "connector",
+        "text": "before",
+        "cls": "conj"
+       },
+       {
+        "fn": "verb",
+        "text": "updating",
+        "cls": "verb"
+       },
+       {
+        "fn": "object",
+        "text": "the system",
+        "cls": "noun"
+       }
+      ]
+     }
+    ]
+   }
   },
   {
    "ref": "participles:why:broken",
@@ -12771,7 +13019,31 @@
      "fn": "adverbial",
      "text": "since the beginning of the year"
     }
-   ]
+   ],
+   "salah": {
+    "sentence": "Prices have raised steadily since the beginning of the year.",
+    "nodes": [
+     {
+      "fn": "subject",
+      "text": "Prices",
+      "cls": "noun"
+     },
+     {
+      "fn": "verb",
+      "text": "have raised",
+      "bad": "\"raise\" adalah kata kerja transitif yang butuh objek, sedangkan kalimat ini tanpa objek; harus intransitif \"have risen\"."
+     },
+     {
+      "fn": "adverbial",
+      "text": "steadily",
+      "cls": "adv"
+     },
+     {
+      "fn": "adverbial",
+      "text": "since the beginning of the year."
+     }
+    ]
+   }
   },
   {
    "ref": "vocab_workplace:error:attended",
@@ -12796,7 +13068,32 @@
      "text": "yesterday",
      "cls": "adv"
     }
-   ]
+   ],
+   "salah": {
+    "sentence": "Over fifty guests attended to the product launch yesterday.",
+    "nodes": [
+     {
+      "fn": "subject",
+      "text": "Over fifty guests",
+      "cls": "noun"
+     },
+     {
+      "fn": "verb",
+      "text": "attended to",
+      "bad": "\"attend\" (menghadiri) langsung diikuti objek tanpa \"to\"; \"attend to\" berarti mengurus sehingga maknanya berubah."
+     },
+     {
+      "fn": "object",
+      "text": "the product launch",
+      "cls": "noun"
+     },
+     {
+      "fn": "adverbial",
+      "text": "yesterday.",
+      "cls": "adv"
+     }
+    ]
+   }
   },
   {
    "ref": "vocab_workplace:error:personal",
@@ -12821,7 +13118,32 @@
      "fn": "adverbial",
      "text": "at all times"
     }
-   ]
+   ],
+   "salah": {
+    "sentence": "All personal must carry an identification badge at all times.",
+    "nodes": [
+     {
+      "fn": "subject",
+      "text": "All personal",
+      "cls": "noun",
+      "bad": "\"personal\" adalah kata sifat (pribadi); subjek harus kata benda, yaitu \"personnel\" (karyawan)."
+     },
+     {
+      "fn": "verb",
+      "text": "must carry",
+      "cons": "modal must"
+     },
+     {
+      "fn": "object",
+      "text": "an identification badge",
+      "cls": "noun"
+     },
+     {
+      "fn": "adverbial",
+      "text": "at all times."
+     }
+    ]
+   }
   },
   {
    "ref": "vocab_workplace:error:appointto",
@@ -12850,7 +13172,41 @@
      "fn": "adverbial",
      "text": "next week"
     }
-   ]
+   ],
+   "salah": {
+    "sentence": "The board will appoint to Mr. Reyes as chief financial officer next week.",
+    "nodes": [
+     {
+      "fn": "subject",
+      "text": "The board",
+      "cls": "noun"
+     },
+     {
+      "fn": "verb",
+      "text": "will appoint",
+      "cons": "modal will"
+     },
+     {
+      "fn": "modifier",
+      "text": "to",
+      "cls": "prep",
+      "bad": "\"appoint\" kata kerja transitif yang langsung diikuti objek tanpa \"to\"."
+     },
+     {
+      "fn": "object",
+      "text": "Mr. Reyes",
+      "cls": "noun"
+     },
+     {
+      "fn": "complement",
+      "text": "as chief financial officer"
+     },
+     {
+      "fn": "adverbial",
+      "text": "next week."
+     }
+    ]
+   }
   },
   {
    "ref": "vocab_workplace:error:overtimes",
@@ -12891,7 +13247,48 @@
      "text": "extra pay",
      "cls": "noun"
     }
-   ]
+   ],
+   "salah": {
+    "sentence": "Employees who work overtimes will receive extra pay.",
+    "nodes": [
+     {
+      "fn": "subject",
+      "text": "Employees",
+      "cls": "noun"
+     },
+     {
+      "fn": "clause",
+      "cons": "anak kalimat relatif",
+      "kids": [
+       {
+        "fn": "subject",
+        "text": "who",
+        "cls": "pron"
+       },
+       {
+        "fn": "verb",
+        "text": "work"
+       },
+       {
+        "fn": "object",
+        "text": "overtimes",
+        "cls": "noun",
+        "bad": "\"overtime\" adalah kata benda tak terhitung (uncountable) sehingga tidak memakai -s."
+       }
+      ]
+     },
+     {
+      "fn": "verb",
+      "text": "will receive",
+      "cons": "modal will"
+     },
+     {
+      "fn": "object",
+      "text": "extra pay.",
+      "cls": "noun"
+     }
+    ]
+   }
   },
   {
    "ref": "vocab_workplace:error:qualify",
@@ -12927,7 +13324,43 @@
       }
      ]
     }
-   ]
+   ],
+   "salah": {
+    "sentence": "The company is looking for qualify candidates to fill the vacancy.",
+    "nodes": [
+     {
+      "fn": "subject",
+      "text": "The company",
+      "cls": "noun"
+     },
+     {
+      "fn": "verb",
+      "text": "is looking for",
+      "cons": "present continuous"
+     },
+     {
+      "fn": "object",
+      "text": "qualify candidates",
+      "cls": "noun",
+      "bad": "Sebelum kata benda \"candidates\" dibutuhkan kata sifat, bukan kata kerja \"qualify\"; seharusnya \"qualified\"."
+     },
+     {
+      "fn": "clause",
+      "cons": "to-infinitive",
+      "kids": [
+       {
+        "fn": "verb",
+        "text": "to fill"
+       },
+       {
+        "fn": "object",
+        "text": "the vacancy.",
+        "cls": "noun"
+       }
+      ]
+     }
+    ]
+   }
   },
   {
    "ref": "vocab_business:fill:receipt",
@@ -14590,7 +15023,37 @@
      "fn": "adverbial",
      "text": "for all travel costs"
     }
-   ]
+   ],
+   "salah": {
+    "sentence": "The company will reimburse to employees for all travel costs.",
+    "nodes": [
+     {
+      "fn": "subject",
+      "text": "The company",
+      "cls": "noun"
+     },
+     {
+      "fn": "verb",
+      "text": "will reimburse",
+      "cons": "modal will"
+     },
+     {
+      "fn": "modifier",
+      "text": "to",
+      "cls": "prep",
+      "bad": "\"reimburse\" langsung diikuti orang yang diganti uangnya tanpa \"to\" (reimburse employees)."
+     },
+     {
+      "fn": "object",
+      "text": "employees",
+      "cls": "noun"
+     },
+     {
+      "fn": "adverbial",
+      "text": "for all travel costs."
+     }
+    ]
+   }
   },
   {
    "ref": "vocab_business:error:discount",
@@ -14610,7 +15073,27 @@
      "text": "a ten percent discount on orders above 1000 dollars",
      "cls": "noun"
     }
-   ]
+   ],
+   "salah": {
+    "sentence": "Our supplier offers a ten percent discount of orders above $1,000.",
+    "nodes": [
+     {
+      "fn": "subject",
+      "text": "Our supplier",
+      "cls": "noun"
+     },
+     {
+      "fn": "verb",
+      "text": "offers"
+     },
+     {
+      "fn": "object",
+      "text": "a ten percent discount of orders above $1,000.",
+      "cls": "noun",
+      "bad": "Potongan atas sesuatu memakai \"discount on\" (discount on orders), bukan \"of\"."
+     }
+    ]
+   }
   },
   {
    "ref": "vocab_business:error:economic",
@@ -14630,7 +15113,27 @@
      "text": "a strong economic impact on the region",
      "cls": "noun"
     }
-   ]
+   ],
+   "salah": {
+    "sentence": "Falling oil prices had a strong economical impact on the region.",
+    "nodes": [
+     {
+      "fn": "subject",
+      "text": "Falling oil prices",
+      "cls": "noun"
+     },
+     {
+      "fn": "verb",
+      "text": "had"
+     },
+     {
+      "fn": "object",
+      "text": "a strong economical impact on the region.",
+      "cls": "noun",
+      "bad": "\"economical\" berarti hemat; dampak pada kawasan adalah dampak ekonomi, jadi harus \"economic impact\"."
+     }
+    ]
+   }
   },
   {
    "ref": "vocab_business:error:outstanding",
@@ -14654,7 +15157,31 @@
      "fn": "adverbial",
      "text": "by June 30"
     }
-   ]
+   ],
+   "salah": {
+    "sentence": "Please pay the outstanding balance until June 30.",
+    "nodes": [
+     {
+      "fn": "adverbial",
+      "text": "Please",
+      "cls": "adv"
+     },
+     {
+      "fn": "verb",
+      "text": "pay"
+     },
+     {
+      "fn": "object",
+      "text": "the outstanding balance",
+      "cls": "noun"
+     },
+     {
+      "fn": "adverbial",
+      "text": "until June 30.",
+      "bad": "Batas akhir pembayaran memakai \"by\"; \"until\" berarti terus berlangsung sampai tanggal itu."
+     }
+    ]
+   }
   },
   {
    "ref": "vocab_business:error:profit",
@@ -14703,7 +15230,56 @@
      "fn": "adverbial",
      "text": "last quarter"
     }
-   ]
+   ],
+   "salah": {
+    "sentence": "Because costs exceeded revenue, the firm reported a profit last quarter.",
+    "nodes": [
+     {
+      "fn": "clause",
+      "cons": "anak kalimat sebab",
+      "kids": [
+       {
+        "fn": "connector",
+        "text": "Because",
+        "cls": "conj"
+       },
+       {
+        "fn": "subject",
+        "text": "costs",
+        "cls": "noun"
+       },
+       {
+        "fn": "verb",
+        "text": "exceeded"
+       },
+       {
+        "fn": "object",
+        "text": "revenue,",
+        "cls": "noun"
+       }
+      ]
+     },
+     {
+      "fn": "subject",
+      "text": "the firm",
+      "cls": "noun"
+     },
+     {
+      "fn": "verb",
+      "text": "reported"
+     },
+     {
+      "fn": "object",
+      "text": "a profit",
+      "cls": "noun",
+      "bad": "Biaya melebihi pendapatan berarti rugi, bukan laba; seharusnya \"a loss\" atau \"a deficit\"."
+     },
+     {
+      "fn": "adverbial",
+      "text": "last quarter."
+     }
+    ]
+   }
   },
   {
    "ref": "vocab_business:error:fare",
@@ -14722,7 +15298,26 @@
      "fn": "complement",
      "text": "25 dollars"
     }
-   ]
+   ],
+   "salah": {
+    "sentence": "The taxi fee from the airport to the hotel was $25.",
+    "nodes": [
+     {
+      "fn": "subject",
+      "text": "The taxi fee from the airport to the hotel",
+      "cls": "noun",
+      "bad": "Ongkos naik taksi disebut \"fare\"; \"fee\" adalah bayaran jasa profesional atau lembaga."
+     },
+     {
+      "fn": "verb",
+      "text": "was"
+     },
+     {
+      "fn": "complement",
+      "text": "$25."
+     }
+    ]
+   }
   },
   {
    "ref": "vocab_business:error:years",
@@ -14746,7 +15341,31 @@
      "fn": "adverbial",
      "text": "during the first two years"
     }
-   ]
+   ],
+   "salah": {
+    "sentence": "The warranty covers all repairs during the first two year.",
+    "nodes": [
+     {
+      "fn": "subject",
+      "text": "The warranty",
+      "cls": "noun"
+     },
+     {
+      "fn": "verb",
+      "text": "covers"
+     },
+     {
+      "fn": "object",
+      "text": "all repairs",
+      "cls": "noun"
+     },
+     {
+      "fn": "adverbial",
+      "text": "during the first two year.",
+      "bad": "Setelah angka \"two\" dibutuhkan kata benda jamak (plural noun): \"two years\"."
+     }
+    ]
+   }
   },
   {
    "ref": "vocab_business:rewrite:invoice",
@@ -27095,7 +27714,28 @@
      "text": "ready",
      "cls": "adj"
     }
-   ]
+   ],
+   "salah": {
+    "sentence": "Three dish are ready.",
+    "nodes": [
+     {
+      "fn": "subject",
+      "text": "Three dish",
+      "cls": "noun",
+      "bad": "Three menuntut bentuk jamak, jadi dish harus dishes."
+     },
+     {
+      "fn": "verb",
+      "text": "are",
+      "cls": "verb"
+     },
+     {
+      "fn": "complement",
+      "text": "ready",
+      "cls": "adj"
+     }
+    ]
+   }
   },
   {
    "ref": "plural:error:class",
@@ -27116,7 +27756,28 @@
      "text": "ready",
      "cls": "adj"
     }
-   ]
+   ],
+   "salah": {
+    "sentence": "Three class are ready.",
+    "nodes": [
+     {
+      "fn": "subject",
+      "text": "Three class",
+      "cls": "noun",
+      "bad": "Three menuntut bentuk jamak, jadi class harus classes."
+     },
+     {
+      "fn": "verb",
+      "text": "are",
+      "cls": "verb"
+     },
+     {
+      "fn": "complement",
+      "text": "ready",
+      "cls": "adj"
+     }
+    ]
+   }
   },
   {
    "ref": "plural:error:tax",
@@ -27137,7 +27798,28 @@
      "text": "ready",
      "cls": "adj"
     }
-   ]
+   ],
+   "salah": {
+    "sentence": "Three tax are ready.",
+    "nodes": [
+     {
+      "fn": "subject",
+      "text": "Three tax",
+      "cls": "noun",
+      "bad": "Three menuntut bentuk jamak, jadi tax harus taxes."
+     },
+     {
+      "fn": "verb",
+      "text": "are",
+      "cls": "verb"
+     },
+     {
+      "fn": "complement",
+      "text": "ready",
+      "cls": "adj"
+     }
+    ]
+   }
   },
   {
    "ref": "plural:error:church",
@@ -27158,7 +27840,28 @@
      "text": "ready",
      "cls": "adj"
     }
-   ]
+   ],
+   "salah": {
+    "sentence": "Three church are ready.",
+    "nodes": [
+     {
+      "fn": "subject",
+      "text": "Three church",
+      "cls": "noun",
+      "bad": "Three menuntut bentuk jamak, jadi church harus churches."
+     },
+     {
+      "fn": "verb",
+      "text": "are",
+      "cls": "verb"
+     },
+     {
+      "fn": "complement",
+      "text": "ready",
+      "cls": "adj"
+     }
+    ]
+   }
   },
   {
    "ref": "plural:error:boss",
@@ -27179,7 +27882,28 @@
      "text": "ready",
      "cls": "adj"
     }
-   ]
+   ],
+   "salah": {
+    "sentence": "Three boss are ready.",
+    "nodes": [
+     {
+      "fn": "subject",
+      "text": "Three boss",
+      "cls": "noun",
+      "bad": "Three menuntut bentuk jamak, jadi boss harus bosses."
+     },
+     {
+      "fn": "verb",
+      "text": "are",
+      "cls": "verb"
+     },
+     {
+      "fn": "complement",
+      "text": "ready",
+      "cls": "adj"
+     }
+    ]
+   }
   },
   {
    "ref": "plural:error:party",
@@ -27200,7 +27924,28 @@
      "text": "ready",
      "cls": "adj"
     }
-   ]
+   ],
+   "salah": {
+    "sentence": "Three party are ready.",
+    "nodes": [
+     {
+      "fn": "subject",
+      "text": "Three party",
+      "cls": "noun",
+      "bad": "Three menuntut bentuk jamak, jadi party harus parties."
+     },
+     {
+      "fn": "verb",
+      "text": "are",
+      "cls": "verb"
+     },
+     {
+      "fn": "complement",
+      "text": "ready",
+      "cls": "adj"
+     }
+    ]
+   }
   },
   {
    "ref": "plural:error:country",
@@ -27221,7 +27966,28 @@
      "text": "ready",
      "cls": "adj"
     }
-   ]
+   ],
+   "salah": {
+    "sentence": "Three country are ready.",
+    "nodes": [
+     {
+      "fn": "subject",
+      "text": "Three country",
+      "cls": "noun",
+      "bad": "Three menuntut bentuk jamak, jadi country harus countries."
+     },
+     {
+      "fn": "verb",
+      "text": "are",
+      "cls": "verb"
+     },
+     {
+      "fn": "complement",
+      "text": "ready",
+      "cls": "adj"
+     }
+    ]
+   }
   },
   {
    "ref": "plural:error:story",
@@ -27242,7 +28008,28 @@
      "text": "ready",
      "cls": "adj"
     }
-   ]
+   ],
+   "salah": {
+    "sentence": "Three story are ready.",
+    "nodes": [
+     {
+      "fn": "subject",
+      "text": "Three story",
+      "cls": "noun",
+      "bad": "Three menuntut bentuk jamak, jadi story harus stories."
+     },
+     {
+      "fn": "verb",
+      "text": "are",
+      "cls": "verb"
+     },
+     {
+      "fn": "complement",
+      "text": "ready",
+      "cls": "adj"
+     }
+    ]
+   }
   },
   {
    "ref": "plural:error:key",
@@ -27263,7 +28050,28 @@
      "text": "ready",
      "cls": "adj"
     }
-   ]
+   ],
+   "salah": {
+    "sentence": "Three key are ready.",
+    "nodes": [
+     {
+      "fn": "subject",
+      "text": "Three key",
+      "cls": "noun",
+      "bad": "Three menuntut bentuk jamak, jadi key harus keys."
+     },
+     {
+      "fn": "verb",
+      "text": "are",
+      "cls": "verb"
+     },
+     {
+      "fn": "complement",
+      "text": "ready",
+      "cls": "adj"
+     }
+    ]
+   }
   },
   {
    "ref": "plural:error:toy",
@@ -27284,7 +28092,28 @@
      "text": "ready",
      "cls": "adj"
     }
-   ]
+   ],
+   "salah": {
+    "sentence": "Three toy are ready.",
+    "nodes": [
+     {
+      "fn": "subject",
+      "text": "Three toy",
+      "cls": "noun",
+      "bad": "Three menuntut bentuk jamak, jadi toy harus toys."
+     },
+     {
+      "fn": "verb",
+      "text": "are",
+      "cls": "verb"
+     },
+     {
+      "fn": "complement",
+      "text": "ready",
+      "cls": "adj"
+     }
+    ]
+   }
   },
   {
    "ref": "plural:error:woman",
@@ -27305,7 +28134,28 @@
      "text": "ready",
      "cls": "adj"
     }
-   ]
+   ],
+   "salah": {
+    "sentence": "Three woman are ready.",
+    "nodes": [
+     {
+      "fn": "subject",
+      "text": "Three woman",
+      "cls": "noun",
+      "bad": "Three menuntut bentuk jamak, jadi woman harus women."
+     },
+     {
+      "fn": "verb",
+      "text": "are",
+      "cls": "verb"
+     },
+     {
+      "fn": "complement",
+      "text": "ready",
+      "cls": "adj"
+     }
+    ]
+   }
   },
   {
    "ref": "plural:error:person",
@@ -27326,7 +28176,28 @@
      "text": "ready",
      "cls": "adj"
     }
-   ]
+   ],
+   "salah": {
+    "sentence": "Three person are ready.",
+    "nodes": [
+     {
+      "fn": "subject",
+      "text": "Three person",
+      "cls": "noun",
+      "bad": "Three menuntut bentuk jamak, jadi person harus people."
+     },
+     {
+      "fn": "verb",
+      "text": "are",
+      "cls": "verb"
+     },
+     {
+      "fn": "complement",
+      "text": "ready",
+      "cls": "adj"
+     }
+    ]
+   }
   },
   {
    "ref": "articles:mcq:order",
@@ -27373,7 +28244,33 @@
      "text": "yesterday",
      "cls": "adv"
     }
-   ]
+   ],
+   "salah": {
+    "sentence": "I saw a order yesterday.",
+    "nodes": [
+     {
+      "fn": "subject",
+      "text": "I",
+      "cls": "pron"
+     },
+     {
+      "fn": "verb",
+      "text": "saw",
+      "cls": "verb"
+     },
+     {
+      "fn": "object",
+      "text": "a order",
+      "cls": "noun",
+      "bad": "order diawali bunyi vokal, jadi artikelnya harus an, bukan a."
+     },
+     {
+      "fn": "adverbial",
+      "text": "yesterday",
+      "cls": "adv"
+     }
+    ]
+   }
   },
   {
    "ref": "articles:mcq:umbrella",
@@ -27420,7 +28317,33 @@
      "text": "yesterday",
      "cls": "adv"
     }
-   ]
+   ],
+   "salah": {
+    "sentence": "I saw a umbrella yesterday.",
+    "nodes": [
+     {
+      "fn": "subject",
+      "text": "I",
+      "cls": "pron"
+     },
+     {
+      "fn": "verb",
+      "text": "saw",
+      "cls": "verb"
+     },
+     {
+      "fn": "object",
+      "text": "a umbrella",
+      "cls": "noun",
+      "bad": "umbrella diawali bunyi vokal, jadi artikelnya harus an, bukan a."
+     },
+     {
+      "fn": "adverbial",
+      "text": "yesterday",
+      "cls": "adv"
+     }
+    ]
+   }
   },
   {
    "ref": "articles:mcq:assistant",
@@ -27467,7 +28390,33 @@
      "text": "yesterday",
      "cls": "adv"
     }
-   ]
+   ],
+   "salah": {
+    "sentence": "I saw a assistant yesterday.",
+    "nodes": [
+     {
+      "fn": "subject",
+      "text": "I",
+      "cls": "pron"
+     },
+     {
+      "fn": "verb",
+      "text": "saw",
+      "cls": "verb"
+     },
+     {
+      "fn": "object",
+      "text": "a assistant",
+      "cls": "noun",
+      "bad": "assistant diawali bunyi vokal, jadi artikelnya harus an, bukan a."
+     },
+     {
+      "fn": "adverbial",
+      "text": "yesterday",
+      "cls": "adv"
+     }
+    ]
+   }
   },
   {
    "ref": "articles:mcq:manager",
@@ -27514,7 +28463,33 @@
      "text": "yesterday",
      "cls": "adv"
     }
-   ]
+   ],
+   "salah": {
+    "sentence": "I saw an manager yesterday.",
+    "nodes": [
+     {
+      "fn": "subject",
+      "text": "I",
+      "cls": "pron"
+     },
+     {
+      "fn": "verb",
+      "text": "saw",
+      "cls": "verb"
+     },
+     {
+      "fn": "object",
+      "text": "an manager",
+      "cls": "noun",
+      "bad": "manager diawali bunyi konsonan (bunyi y/w), jadi artikelnya harus a, bukan an."
+     },
+     {
+      "fn": "adverbial",
+      "text": "yesterday",
+      "cls": "adv"
+     }
+    ]
+   }
   },
   {
    "ref": "articles:mcq:agreement",
@@ -27561,7 +28536,33 @@
      "text": "yesterday",
      "cls": "adv"
     }
-   ]
+   ],
+   "salah": {
+    "sentence": "I saw a agreement yesterday.",
+    "nodes": [
+     {
+      "fn": "subject",
+      "text": "I",
+      "cls": "pron"
+     },
+     {
+      "fn": "verb",
+      "text": "saw",
+      "cls": "verb"
+     },
+     {
+      "fn": "object",
+      "text": "a agreement",
+      "cls": "noun",
+      "bad": "agreement diawali bunyi vokal, jadi artikelnya harus an, bukan a."
+     },
+     {
+      "fn": "adverbial",
+      "text": "yesterday",
+      "cls": "adv"
+     }
+    ]
+   }
   },
   {
    "ref": "articles:mcq:offer",
@@ -27608,7 +28609,33 @@
      "text": "yesterday",
      "cls": "adv"
     }
-   ]
+   ],
+   "salah": {
+    "sentence": "I saw a offer yesterday.",
+    "nodes": [
+     {
+      "fn": "subject",
+      "text": "I",
+      "cls": "pron"
+     },
+     {
+      "fn": "verb",
+      "text": "saw",
+      "cls": "verb"
+     },
+     {
+      "fn": "object",
+      "text": "a offer",
+      "cls": "noun",
+      "bad": "offer diawali bunyi vokal, jadi artikelnya harus an, bukan a."
+     },
+     {
+      "fn": "adverbial",
+      "text": "yesterday",
+      "cls": "adv"
+     }
+    ]
+   }
   },
   {
    "ref": "articles:mcq:European_company",
@@ -27655,7 +28682,33 @@
      "text": "yesterday",
      "cls": "adv"
     }
-   ]
+   ],
+   "salah": {
+    "sentence": "I saw an European company yesterday.",
+    "nodes": [
+     {
+      "fn": "subject",
+      "text": "I",
+      "cls": "pron"
+     },
+     {
+      "fn": "verb",
+      "text": "saw",
+      "cls": "verb"
+     },
+     {
+      "fn": "object",
+      "text": "an European company",
+      "cls": "noun",
+      "bad": "European company diawali bunyi konsonan (bunyi y/w), jadi artikelnya harus a, bukan an."
+     },
+     {
+      "fn": "adverbial",
+      "text": "yesterday",
+      "cls": "adv"
+     }
+    ]
+   }
   },
   {
    "ref": "articles:mcq:hour",
@@ -27702,7 +28755,33 @@
      "text": "yesterday",
      "cls": "adv"
     }
-   ]
+   ],
+   "salah": {
+    "sentence": "I saw a hour yesterday.",
+    "nodes": [
+     {
+      "fn": "subject",
+      "text": "I",
+      "cls": "pron"
+     },
+     {
+      "fn": "verb",
+      "text": "saw",
+      "cls": "verb"
+     },
+     {
+      "fn": "object",
+      "text": "a hour",
+      "cls": "noun",
+      "bad": "hour diawali bunyi vokal, jadi artikelnya harus an, bukan a."
+     },
+     {
+      "fn": "adverbial",
+      "text": "yesterday",
+      "cls": "adv"
+     }
+    ]
+   }
   },
   {
    "ref": "articles:mcq:university",
@@ -27749,7 +28828,33 @@
      "text": "yesterday",
      "cls": "adv"
     }
-   ]
+   ],
+   "salah": {
+    "sentence": "I saw an university yesterday.",
+    "nodes": [
+     {
+      "fn": "subject",
+      "text": "I",
+      "cls": "pron"
+     },
+     {
+      "fn": "verb",
+      "text": "saw",
+      "cls": "verb"
+     },
+     {
+      "fn": "object",
+      "text": "an university",
+      "cls": "noun",
+      "bad": "university diawali bunyi konsonan (bunyi y/w), jadi artikelnya harus a, bukan an."
+     },
+     {
+      "fn": "adverbial",
+      "text": "yesterday",
+      "cls": "adv"
+     }
+    ]
+   }
   },
   {
    "ref": "articles:mcq:idea",
@@ -27796,7 +28901,33 @@
      "text": "yesterday",
      "cls": "adv"
     }
-   ]
+   ],
+   "salah": {
+    "sentence": "I saw a idea yesterday.",
+    "nodes": [
+     {
+      "fn": "subject",
+      "text": "I",
+      "cls": "pron"
+     },
+     {
+      "fn": "verb",
+      "text": "saw",
+      "cls": "verb"
+     },
+     {
+      "fn": "object",
+      "text": "a idea",
+      "cls": "noun",
+      "bad": "idea diawali bunyi vokal, jadi artikelnya harus an, bukan a."
+     },
+     {
+      "fn": "adverbial",
+      "text": "yesterday",
+      "cls": "adv"
+     }
+    ]
+   }
   },
   {
    "ref": "articles:mcq:uniform",
@@ -27843,7 +28974,33 @@
      "text": "yesterday",
      "cls": "adv"
     }
-   ]
+   ],
+   "salah": {
+    "sentence": "I saw an uniform yesterday.",
+    "nodes": [
+     {
+      "fn": "subject",
+      "text": "I",
+      "cls": "pron"
+     },
+     {
+      "fn": "verb",
+      "text": "saw",
+      "cls": "verb"
+     },
+     {
+      "fn": "object",
+      "text": "an uniform",
+      "cls": "noun",
+      "bad": "uniform diawali bunyi konsonan (bunyi y/w), jadi artikelnya harus a, bukan an."
+     },
+     {
+      "fn": "adverbial",
+      "text": "yesterday",
+      "cls": "adv"
+     }
+    ]
+   }
   },
   {
    "ref": "articles:mcq:invoice",
@@ -27890,7 +29047,33 @@
      "text": "yesterday",
      "cls": "adv"
     }
-   ]
+   ],
+   "salah": {
+    "sentence": "I saw a invoice yesterday.",
+    "nodes": [
+     {
+      "fn": "subject",
+      "text": "I",
+      "cls": "pron"
+     },
+     {
+      "fn": "verb",
+      "text": "saw",
+      "cls": "verb"
+     },
+     {
+      "fn": "object",
+      "text": "a invoice",
+      "cls": "noun",
+      "bad": "invoice diawali bunyi vokal, jadi artikelnya harus an, bukan a."
+     },
+     {
+      "fn": "adverbial",
+      "text": "yesterday",
+      "cls": "adv"
+     }
+    ]
+   }
   },
   {
    "ref": "articles:mcq:apple",
@@ -27937,7 +29120,33 @@
      "text": "yesterday",
      "cls": "adv"
     }
-   ]
+   ],
+   "salah": {
+    "sentence": "I saw a apple yesterday.",
+    "nodes": [
+     {
+      "fn": "subject",
+      "text": "I",
+      "cls": "pron"
+     },
+     {
+      "fn": "verb",
+      "text": "saw",
+      "cls": "verb"
+     },
+     {
+      "fn": "object",
+      "text": "a apple",
+      "cls": "noun",
+      "bad": "apple diawali bunyi vokal, jadi artikelnya harus an, bukan a."
+     },
+     {
+      "fn": "adverbial",
+      "text": "yesterday",
+      "cls": "adv"
+     }
+    ]
+   }
   },
   {
    "ref": "articles:mcq:interview",
@@ -27984,7 +29193,33 @@
      "text": "yesterday",
      "cls": "adv"
     }
-   ]
+   ],
+   "salah": {
+    "sentence": "I saw a interview yesterday.",
+    "nodes": [
+     {
+      "fn": "subject",
+      "text": "I",
+      "cls": "pron"
+     },
+     {
+      "fn": "verb",
+      "text": "saw",
+      "cls": "verb"
+     },
+     {
+      "fn": "object",
+      "text": "a interview",
+      "cls": "noun",
+      "bad": "interview diawali bunyi vokal, jadi artikelnya harus an, bukan a."
+     },
+     {
+      "fn": "adverbial",
+      "text": "yesterday",
+      "cls": "adv"
+     }
+    ]
+   }
   },
   {
    "ref": "articles:mcq:unit",
@@ -28031,7 +29266,33 @@
      "text": "yesterday",
      "cls": "adv"
     }
-   ]
+   ],
+   "salah": {
+    "sentence": "I saw an unit yesterday.",
+    "nodes": [
+     {
+      "fn": "subject",
+      "text": "I",
+      "cls": "pron"
+     },
+     {
+      "fn": "verb",
+      "text": "saw",
+      "cls": "verb"
+     },
+     {
+      "fn": "object",
+      "text": "an unit",
+      "cls": "noun",
+      "bad": "unit diawali bunyi konsonan (bunyi y/w), jadi artikelnya harus a, bukan an."
+     },
+     {
+      "fn": "adverbial",
+      "text": "yesterday",
+      "cls": "adv"
+     }
+    ]
+   }
   },
   {
    "ref": "articles:mcq:email",
@@ -28078,7 +29339,33 @@
      "text": "yesterday",
      "cls": "adv"
     }
-   ]
+   ],
+   "salah": {
+    "sentence": "I saw a email yesterday.",
+    "nodes": [
+     {
+      "fn": "subject",
+      "text": "I",
+      "cls": "pron"
+     },
+     {
+      "fn": "verb",
+      "text": "saw",
+      "cls": "verb"
+     },
+     {
+      "fn": "object",
+      "text": "a email",
+      "cls": "noun",
+      "bad": "email diawali bunyi vokal, jadi artikelnya harus an, bukan a."
+     },
+     {
+      "fn": "adverbial",
+      "text": "yesterday",
+      "cls": "adv"
+     }
+    ]
+   }
   },
   {
    "ref": "articles:mcq:engineer",
@@ -28125,7 +29412,33 @@
      "text": "yesterday",
      "cls": "adv"
     }
-   ]
+   ],
+   "salah": {
+    "sentence": "I saw a engineer yesterday.",
+    "nodes": [
+     {
+      "fn": "subject",
+      "text": "I",
+      "cls": "pron"
+     },
+     {
+      "fn": "verb",
+      "text": "saw",
+      "cls": "verb"
+     },
+     {
+      "fn": "object",
+      "text": "a engineer",
+      "cls": "noun",
+      "bad": "engineer diawali bunyi vokal, jadi artikelnya harus an, bukan a."
+     },
+     {
+      "fn": "adverbial",
+      "text": "yesterday",
+      "cls": "adv"
+     }
+    ]
+   }
   },
   {
    "ref": "articles:mcq:employee",
@@ -28172,7 +29485,33 @@
      "text": "yesterday",
      "cls": "adv"
     }
-   ]
+   ],
+   "salah": {
+    "sentence": "I saw a employee yesterday.",
+    "nodes": [
+     {
+      "fn": "subject",
+      "text": "I",
+      "cls": "pron"
+     },
+     {
+      "fn": "verb",
+      "text": "saw",
+      "cls": "verb"
+     },
+     {
+      "fn": "object",
+      "text": "a employee",
+      "cls": "noun",
+      "bad": "employee diawali bunyi vokal, jadi artikelnya harus an, bukan a."
+     },
+     {
+      "fn": "adverbial",
+      "text": "yesterday",
+      "cls": "adv"
+     }
+    ]
+   }
   },
   {
    "ref": "articles:mcq:honest_manager",
@@ -28219,7 +29558,33 @@
      "text": "yesterday",
      "cls": "adv"
     }
-   ]
+   ],
+   "salah": {
+    "sentence": "I saw a honest manager yesterday.",
+    "nodes": [
+     {
+      "fn": "subject",
+      "text": "I",
+      "cls": "pron"
+     },
+     {
+      "fn": "verb",
+      "text": "saw",
+      "cls": "verb"
+     },
+     {
+      "fn": "object",
+      "text": "a honest manager",
+      "cls": "noun",
+      "bad": "honest manager diawali bunyi vokal, jadi artikelnya harus an, bukan a."
+     },
+     {
+      "fn": "adverbial",
+      "text": "yesterday",
+      "cls": "adv"
+     }
+    ]
+   }
   },
   {
    "ref": "articles:mcq:item",
@@ -28266,7 +29631,33 @@
      "text": "yesterday",
      "cls": "adv"
     }
-   ]
+   ],
+   "salah": {
+    "sentence": "I saw a item yesterday.",
+    "nodes": [
+     {
+      "fn": "subject",
+      "text": "I",
+      "cls": "pron"
+     },
+     {
+      "fn": "verb",
+      "text": "saw",
+      "cls": "verb"
+     },
+     {
+      "fn": "object",
+      "text": "a item",
+      "cls": "noun",
+      "bad": "item diawali bunyi vokal, jadi artikelnya harus an, bukan a."
+     },
+     {
+      "fn": "adverbial",
+      "text": "yesterday",
+      "cls": "adv"
+     }
+    ]
+   }
   },
   {
    "ref": "tobe:I|late",
@@ -33495,7 +34886,32 @@
      "fn": "modifier",
      "text": "than yesterday's"
     }
-   ]
+   ],
+   "salah": {
+    "sentence": "Today's meeting was more long than yesterday's.",
+    "nodes": [
+     {
+      "fn": "subject",
+      "text": "Today's meeting",
+      "cls": "noun"
+     },
+     {
+      "fn": "verb",
+      "text": "was",
+      "cls": "verb"
+     },
+     {
+      "fn": "complement",
+      "text": "more long",
+      "cls": "adj",
+      "bad": "Long satu suku kata, jadi komparatifnya longer, bukan more long."
+     },
+     {
+      "fn": "modifier",
+      "text": "than yesterday's"
+     }
+    ]
+   }
   },
   {
    "ref": "comparison:error:2",
@@ -33520,7 +34936,31 @@
      "fn": "modifier",
      "text": "to Seoul"
     }
-   ]
+   ],
+   "salah": {
+    "sentence": "This is the most cheap flight to Seoul.",
+    "nodes": [
+     {
+      "fn": "subject",
+      "text": "This",
+      "cls": "pron"
+     },
+     {
+      "fn": "verb",
+      "text": "is",
+      "cls": "verb"
+     },
+     {
+      "fn": "complement",
+      "text": "the most cheap flight",
+      "bad": "Cheap satu suku kata, jadi superlatifnya the cheapest, bukan the most cheap."
+     },
+     {
+      "fn": "modifier",
+      "text": "to Seoul"
+     }
+    ]
+   }
   },
   {
    "ref": "comparison:error:3",
@@ -33546,7 +34986,33 @@
      "fn": "modifier",
      "text": "than last year's"
     }
-   ]
+   ],
+   "salah": {
+    "sentence": "Our sales are higher then last year's.",
+    "nodes": [
+     {
+      "fn": "subject",
+      "text": "Our sales",
+      "cls": "noun"
+     },
+     {
+      "fn": "verb",
+      "text": "are",
+      "cls": "verb"
+     },
+     {
+      "fn": "complement",
+      "text": "higher",
+      "cls": "adj",
+      "cons": "komparatif"
+     },
+     {
+      "fn": "modifier",
+      "text": "then last year's",
+      "bad": "Then berarti kemudian; pembanding setelah komparatif higher memakai than."
+     }
+    ]
+   }
   },
   {
    "ref": "comparison:error:5",
@@ -33571,7 +35037,31 @@
      "fn": "modifier",
      "text": "in our department"
     }
-   ]
+   ],
+   "salah": {
+    "sentence": "Ms. Cho is the better negotiator in our department.",
+    "nodes": [
+     {
+      "fn": "subject",
+      "text": "Ms. Cho",
+      "cls": "noun"
+     },
+     {
+      "fn": "verb",
+      "text": "is",
+      "cls": "verb"
+     },
+     {
+      "fn": "complement",
+      "text": "the better negotiator",
+      "bad": "In our department menunjuk seluruh kelompok, jadi perlu superlatif the best, bukan komparatif better."
+     },
+     {
+      "fn": "modifier",
+      "text": "in our department"
+     }
+    ]
+   }
   },
   {
    "ref": "comparison:error:6",
@@ -33597,7 +35087,32 @@
      "fn": "modifier",
      "text": "than the old one"
     }
-   ]
+   ],
+   "salah": {
+    "sentence": "The new hotel is more cheaper than the old one.",
+    "nodes": [
+     {
+      "fn": "subject",
+      "text": "The new hotel",
+      "cls": "noun"
+     },
+     {
+      "fn": "verb",
+      "text": "is",
+      "cls": "verb"
+     },
+     {
+      "fn": "complement",
+      "text": "more cheaper",
+      "cls": "adj",
+      "bad": "Cheaper sudah komparatif; menambah more membuat komparatif ganda."
+     },
+     {
+      "fn": "modifier",
+      "text": "than the old one"
+     }
+    ]
+   }
   },
   {
    "ref": "comparison:error:7",
@@ -33622,7 +35137,31 @@
      "fn": "modifier",
      "text": "of all the editors"
     }
-   ]
+   ],
+   "salah": {
+    "sentence": "She edits more carefully of all the editors.",
+    "nodes": [
+     {
+      "fn": "subject",
+      "text": "She",
+      "cls": "pron"
+     },
+     {
+      "fn": "verb",
+      "text": "edits",
+      "cls": "verb"
+     },
+     {
+      "fn": "adverbial",
+      "text": "more carefully",
+      "bad": "Of all the editors menunjuk seluruh kelompok, jadi perlu superlatif the most carefully, bukan more carefully."
+     },
+     {
+      "fn": "modifier",
+      "text": "of all the editors"
+     }
+    ]
+   }
   },
   {
    "ref": "comparison:error:8",
@@ -33665,7 +35204,49 @@
       }
      ]
     }
-   ]
+   ],
+   "salah": {
+    "sentence": "The service was good than we had hoped.",
+    "nodes": [
+     {
+      "fn": "subject",
+      "text": "The service",
+      "cls": "noun"
+     },
+     {
+      "fn": "verb",
+      "text": "was",
+      "cls": "verb"
+     },
+     {
+      "fn": "complement",
+      "text": "good",
+      "cls": "adj",
+      "bad": "Karena ada than, perlu komparatif better, bukan bentuk dasar good."
+     },
+     {
+      "fn": "clause",
+      "cons": "anak kalimat pembanding",
+      "kids": [
+       {
+        "fn": "connector",
+        "text": "than",
+        "cls": "conj"
+       },
+       {
+        "fn": "subject",
+        "text": "we",
+        "cls": "pron"
+       },
+       {
+        "fn": "verb",
+        "text": "had hoped",
+        "cons": "past perfect"
+       }
+      ]
+     }
+    ]
+   }
   },
   {
    "ref": "comparison:error:9",
@@ -33692,7 +35273,33 @@
      "text": "to finish on time",
      "cons": "to-infinitive (tujuan)"
     }
-   ]
+   ],
+   "salah": {
+    "sentence": "The team worked hardly to finish on time.",
+    "nodes": [
+     {
+      "fn": "subject",
+      "text": "The team",
+      "cls": "noun"
+     },
+     {
+      "fn": "verb",
+      "text": "worked",
+      "cls": "verb"
+     },
+     {
+      "fn": "adverbial",
+      "text": "hardly",
+      "cls": "adv",
+      "bad": "Hardly berarti hampir tidak; untuk bekerja keras dipakai adverbia hard."
+     },
+     {
+      "fn": "adverbial",
+      "text": "to finish on time",
+      "cons": "to-infinitive (tujuan)"
+     }
+    ]
+   }
   },
   {
    "ref": "comparison:error:11",
@@ -33718,7 +35325,33 @@
      "text": "by the intern",
      "cons": "pelaku (by-agent)"
     }
-   ]
+   ],
+   "salah": {
+    "sentence": "The report was prepared careful by the intern.",
+    "nodes": [
+     {
+      "fn": "subject",
+      "text": "The report",
+      "cls": "noun"
+     },
+     {
+      "fn": "verb",
+      "text": "was prepared",
+      "cons": "kalimat pasif"
+     },
+     {
+      "fn": "adverbial",
+      "text": "careful",
+      "cls": "adj",
+      "bad": "Kata yang menerangkan kata kerja prepared harus adverbia carefully, bukan adjektiva careful."
+     },
+     {
+      "fn": "adverbial",
+      "text": "by the intern",
+      "cons": "pelaku (by-agent)"
+     }
+    ]
+   }
   },
   {
    "ref": "comparison:error:12",
@@ -33750,7 +35383,38 @@
      "text": "to fit in the drawer",
      "cons": "to-infinitive"
     }
-   ]
+   ],
+   "salah": {
+    "sentence": "The box is enough small to fit in the drawer.",
+    "nodes": [
+     {
+      "fn": "subject",
+      "text": "The box",
+      "cls": "noun"
+     },
+     {
+      "fn": "verb",
+      "text": "is",
+      "cls": "verb"
+     },
+     {
+      "fn": "modifier",
+      "text": "enough",
+      "cls": "adv",
+      "bad": "Enough harus diletakkan sesudah adjektiva (small enough), bukan sebelumnya."
+     },
+     {
+      "fn": "complement",
+      "text": "small",
+      "cls": "adj"
+     },
+     {
+      "fn": "modifier",
+      "text": "to fit in the drawer",
+      "cons": "to-infinitive"
+     }
+    ]
+   }
   },
   {
    "ref": "comparison:error3:4",
@@ -33775,7 +35439,31 @@
      "fn": "modifier",
      "text": "as the old one"
     }
-   ]
+   ],
+   "salah": {
+    "sentence": "The new printer is as faster as the old one.",
+    "nodes": [
+     {
+      "fn": "subject",
+      "text": "The new printer",
+      "cls": "noun"
+     },
+     {
+      "fn": "verb",
+      "text": "is",
+      "cls": "verb"
+     },
+     {
+      "fn": "complement",
+      "text": "as faster",
+      "bad": "Pola as ... as memakai bentuk dasar adjektiva (as fast as), bukan komparatif faster."
+     },
+     {
+      "fn": "modifier",
+      "text": "as the old one"
+     }
+    ]
+   }
   },
   {
    "ref": "comparison:error3:10",
@@ -33806,7 +35494,38 @@
      "text": "well",
      "cls": "adv"
     }
-   ]
+   ],
+   "salah": {
+    "sentence": "He speaks English very good.",
+    "nodes": [
+     {
+      "fn": "subject",
+      "text": "He",
+      "cls": "pron"
+     },
+     {
+      "fn": "verb",
+      "text": "speaks",
+      "cls": "verb"
+     },
+     {
+      "fn": "object",
+      "text": "English",
+      "cls": "noun"
+     },
+     {
+      "fn": "modifier",
+      "text": "very",
+      "cls": "adv"
+     },
+     {
+      "fn": "adverbial",
+      "text": "good",
+      "cls": "adj",
+      "bad": "Kata yang menerangkan kata kerja speaks harus adverbia well, bukan adjektiva good."
+     }
+    ]
+   }
   },
   {
    "ref": "conjunctions:coord:1",
@@ -35368,7 +37087,53 @@
      "text": "it",
      "cls": "pron"
     }
-   ]
+   ],
+   "salah": {
+    "sentence": "The shipment was late, however we still received it.",
+    "nodes": [
+     {
+      "fn": "subject",
+      "text": "The shipment",
+      "cls": "noun"
+     },
+     {
+      "fn": "verb",
+      "text": "was",
+      "cls": "verb"
+     },
+     {
+      "fn": "complement",
+      "text": "late",
+      "cls": "adj"
+     },
+     {
+      "fn": "connector",
+      "text": "however",
+      "cls": "adv",
+      "bad": "However adalah adverbia penghubung, jadi tidak boleh menyambung dua klausa hanya dengan koma; pakai but atau titik koma."
+     },
+     {
+      "fn": "subject",
+      "text": "we",
+      "cls": "pron"
+     },
+     {
+      "fn": "adverbial",
+      "text": "still",
+      "cls": "adv"
+     },
+     {
+      "fn": "verb",
+      "text": "received",
+      "cls": "verb"
+     },
+     {
+      "fn": "object",
+      "text": "it",
+      "cls": "pron"
+     }
+    ]
+   }
   },
   {
    "ref": "conjunctions:error:2",
@@ -35415,7 +37180,59 @@
      "text": "it",
      "cls": "pron"
     }
-   ]
+   ],
+   "salah": {
+    "sentence": "Although it was expensive, but the customers bought it.",
+    "nodes": [
+     {
+      "fn": "clause",
+      "cons": "anak kalimat konsesi",
+      "kids": [
+       {
+        "fn": "connector",
+        "text": "Although",
+        "cls": "conj"
+       },
+       {
+        "fn": "subject",
+        "text": "it",
+        "cls": "pron"
+       },
+       {
+        "fn": "verb",
+        "text": "was",
+        "cls": "verb"
+       },
+       {
+        "fn": "complement",
+        "text": "expensive",
+        "cls": "adj"
+       }
+      ]
+     },
+     {
+      "fn": "connector",
+      "text": "but",
+      "cls": "conj",
+      "bad": "Although sudah menyatakan pertentangan; menambah but membuat dua kata sambung untuk satu hubungan."
+     },
+     {
+      "fn": "subject",
+      "text": "the customers",
+      "cls": "noun"
+     },
+     {
+      "fn": "verb",
+      "text": "bought",
+      "cls": "verb"
+     },
+     {
+      "fn": "object",
+      "text": "it",
+      "cls": "pron"
+     }
+    ]
+   }
   },
   {
    "ref": "conjunctions:error:3",
@@ -35467,7 +37284,59 @@
       }
      ]
     }
-   ]
+   ],
+   "salah": {
+    "sentence": "We will cancel the order unless you will confirm today.",
+    "nodes": [
+     {
+      "fn": "subject",
+      "text": "We",
+      "cls": "pron"
+     },
+     {
+      "fn": "verb",
+      "text": "will",
+      "cls": "aux"
+     },
+     {
+      "fn": "verb",
+      "text": "cancel",
+      "cls": "verb"
+     },
+     {
+      "fn": "object",
+      "text": "the order",
+      "cls": "noun"
+     },
+     {
+      "fn": "clause",
+      "cons": "anak kalimat syarat",
+      "kids": [
+       {
+        "fn": "connector",
+        "text": "unless",
+        "cls": "conj"
+       },
+       {
+        "fn": "subject",
+        "text": "you",
+        "cls": "pron"
+       },
+       {
+        "fn": "verb",
+        "text": "will confirm",
+        "cls": "verb",
+        "bad": "Klausa syarat sesudah unless memakai simple present (you confirm), bukan will."
+       },
+       {
+        "fn": "adverbial",
+        "text": "today",
+        "cls": "adv"
+       }
+      ]
+     }
+    ]
+   }
   },
   {
    "ref": "conjunctions:error:4",
@@ -35509,7 +37378,49 @@
      "text": "stopped",
      "cls": "verb"
     }
-   ]
+   ],
+   "salah": {
+    "sentence": "Because of the machine was broken, production stopped.",
+    "nodes": [
+     {
+      "fn": "clause",
+      "cons": "anak kalimat sebab",
+      "kids": [
+       {
+        "fn": "connector",
+        "text": "Because of",
+        "cls": "conj",
+        "bad": "Because of adalah preposisi yang butuh kata benda; sebelum klausa lengkap (subjek + kata kerja) dipakai konjungsi because."
+       },
+       {
+        "fn": "subject",
+        "text": "the machine",
+        "cls": "noun"
+       },
+       {
+        "fn": "verb",
+        "text": "was",
+        "cls": "verb"
+       },
+       {
+        "fn": "complement",
+        "text": "broken",
+        "cls": "adj"
+       }
+      ]
+     },
+     {
+      "fn": "subject",
+      "text": "production",
+      "cls": "noun"
+     },
+     {
+      "fn": "verb",
+      "text": "stopped",
+      "cls": "verb"
+     }
+    ]
+   }
   },
   {
    "ref": "conjunctions:error:5",
@@ -35531,7 +37442,28 @@
      "text": "the plan",
      "cls": "noun"
     }
-   ]
+   ],
+   "salah": {
+    "sentence": "Both the manager or the director approved the plan.",
+    "nodes": [
+     {
+      "fn": "subject",
+      "text": "Both the manager or the director",
+      "cls": "noun",
+      "bad": "Both berpasangan dengan and (both ... and), bukan or."
+     },
+     {
+      "fn": "verb",
+      "text": "approved",
+      "cls": "verb"
+     },
+     {
+      "fn": "object",
+      "text": "the plan",
+      "cls": "noun"
+     }
+    ]
+   }
   },
   {
    "ref": "conjunctions:error:6",
@@ -35553,7 +37485,28 @@
      "text": "the meeting",
      "cls": "noun"
     }
-   ]
+   ],
+   "salah": {
+    "sentence": "Neither the CEO or the CFO attended the meeting.",
+    "nodes": [
+     {
+      "fn": "subject",
+      "text": "Neither the CEO or the CFO",
+      "cls": "noun",
+      "bad": "Neither berpasangan dengan nor (neither ... nor), bukan or."
+     },
+     {
+      "fn": "verb",
+      "text": "attended",
+      "cls": "verb"
+     },
+     {
+      "fn": "object",
+      "text": "the meeting",
+      "cls": "noun"
+     }
+    ]
+   }
   },
   {
    "ref": "conjunctions:error:7",
@@ -35574,7 +37527,27 @@
      "fn": "adverbial",
      "text": "because of the storm"
     }
-   ]
+   ],
+   "salah": {
+    "sentence": "The seminar was cancelled because the storm.",
+    "nodes": [
+     {
+      "fn": "subject",
+      "text": "The seminar",
+      "cls": "noun"
+     },
+     {
+      "fn": "verb",
+      "text": "was cancelled",
+      "cons": "kalimat pasif"
+     },
+     {
+      "fn": "adverbial",
+      "text": "because the storm",
+      "bad": "Because adalah konjungsi yang butuh klausa lengkap; sebelum kata benda the storm dipakai because of."
+     }
+    ]
+   }
   },
   {
    "ref": "conjunctions:error:8",
@@ -35615,7 +37588,48 @@
      "text": "some concerns",
      "cls": "noun"
     }
-   ]
+   ],
+   "salah": {
+    "sentence": "I like the plan, so I have some concerns.",
+    "nodes": [
+     {
+      "fn": "subject",
+      "text": "I",
+      "cls": "pron"
+     },
+     {
+      "fn": "verb",
+      "text": "like",
+      "cls": "verb"
+     },
+     {
+      "fn": "object",
+      "text": "the plan",
+      "cls": "noun"
+     },
+     {
+      "fn": "connector",
+      "text": "so",
+      "cls": "conj",
+      "bad": "So menyatakan akibat, padahal hubungan di sini pertentangan, jadi harus but."
+     },
+     {
+      "fn": "subject",
+      "text": "I",
+      "cls": "pron"
+     },
+     {
+      "fn": "verb",
+      "text": "have",
+      "cls": "verb"
+     },
+     {
+      "fn": "object",
+      "text": "some concerns",
+      "cls": "noun"
+     }
+    ]
+   }
   },
   {
    "ref": "conjunctions:type:1",
@@ -37123,7 +39137,33 @@
      "text": "yesterday",
      "cls": "adv"
     }
-   ]
+   ],
+   "salah": {
+    "sentence": "Mr. Lee and me attended the meeting yesterday.",
+    "nodes": [
+     {
+      "fn": "subject",
+      "text": "Mr. Lee and me",
+      "cls": "noun",
+      "bad": "Sebagai subjek kalimat harus memakai kata ganti subjek \"I\" (Mr. Lee and I), bukan bentuk objek \"me\"."
+     },
+     {
+      "fn": "verb",
+      "text": "attended",
+      "cls": "verb"
+     },
+     {
+      "fn": "object",
+      "text": "the meeting",
+      "cls": "noun"
+     },
+     {
+      "fn": "adverbial",
+      "text": "yesterday",
+      "cls": "adv"
+     }
+    ]
+   }
   },
   {
    "ref": "pronouns:error:its",
@@ -37148,7 +39188,32 @@
      "fn": "adverbial",
      "text": "before the deadline"
     }
-   ]
+   ],
+   "salah": {
+    "sentence": "The team finished it's report before the deadline.",
+    "nodes": [
+     {
+      "fn": "subject",
+      "text": "The team",
+      "cls": "noun"
+     },
+     {
+      "fn": "verb",
+      "text": "finished",
+      "cls": "verb"
+     },
+     {
+      "fn": "object",
+      "text": "it's report",
+      "cls": "noun",
+      "bad": "\"it's\" adalah singkatan \"it is\"; kata ganti milik sebelum kata benda adalah \"its\" tanpa apostrof."
+     },
+     {
+      "fn": "adverbial",
+      "text": "before the deadline"
+     }
+    ]
+   }
   },
   {
    "ref": "pronouns:error:park",
@@ -37177,7 +39242,36 @@
      "fn": "adverbial",
      "text": "by Friday"
     }
-   ]
+   ],
+   "salah": {
+    "sentence": "Please send the invoice to Ms. Park and I by Friday.",
+    "nodes": [
+     {
+      "fn": "adverbial",
+      "text": "Please",
+      "cls": "adv"
+     },
+     {
+      "fn": "verb",
+      "text": "send",
+      "cls": "verb"
+     },
+     {
+      "fn": "object",
+      "text": "the invoice",
+      "cls": "noun"
+     },
+     {
+      "fn": "adverbial",
+      "text": "to Ms. Park and I",
+      "bad": "Setelah preposisi \"to\" harus bentuk objek \"me\" (to Ms. Park and me), bukan kata ganti subjek \"I\"."
+     },
+     {
+      "fn": "adverbial",
+      "text": "by Friday"
+     }
+    ]
+   }
   },
   {
    "ref": "pronouns:error:ford",
@@ -37202,7 +39296,32 @@
      "fn": "adverbial",
      "text": "by himself"
     }
-   ]
+   ],
+   "salah": {
+    "sentence": "Mr. Ford repaired the printer by him.",
+    "nodes": [
+     {
+      "fn": "subject",
+      "text": "Mr. Ford",
+      "cls": "noun"
+     },
+     {
+      "fn": "verb",
+      "text": "repaired",
+      "cls": "verb"
+     },
+     {
+      "fn": "object",
+      "text": "the printer",
+      "cls": "noun"
+     },
+     {
+      "fn": "adverbial",
+      "text": "by him",
+      "bad": "Makna \"sendiri, tanpa bantuan\" membutuhkan kata ganti refleksif \"by himself\", bukan \"by him\" yang berarti oleh orang lain."
+     }
+    ]
+   }
   },
   {
    "ref": "pronouns:error:theirs",
@@ -37245,7 +39364,49 @@
       }
      ]
     }
-   ]
+   ],
+   "salah": {
+    "sentence": "The clients said that the contract was their's.",
+    "nodes": [
+     {
+      "fn": "subject",
+      "text": "The clients",
+      "cls": "noun"
+     },
+     {
+      "fn": "verb",
+      "text": "said",
+      "cls": "verb"
+     },
+     {
+      "fn": "clause",
+      "kids": [
+       {
+        "fn": "connector",
+        "text": "that",
+        "cls": "conj"
+       },
+       {
+        "fn": "subject",
+        "text": "the contract",
+        "cls": "noun"
+       },
+       {
+        "fn": "verb",
+        "text": "was",
+        "cls": "verb"
+       },
+       {
+        "fn": "complement",
+        "text": "their's",
+        "cls": "pron",
+        "bad": "Possessive pronoun \"theirs\" tidak memakai apostrof; \"their's\" bukan bentuk yang benar."
+       }
+      ],
+      "cons": "anak kalimat that"
+     }
+    ]
+   }
   },
   {
    "ref": "pronouns:error:us",
@@ -37276,7 +39437,38 @@
      "fn": "adverbial",
      "text": "by Friday"
     }
-   ]
+   ],
+   "salah": {
+    "sentence": "Us accountants must submit the tax forms by Friday.",
+    "nodes": [
+     {
+      "fn": "subject",
+      "text": "Us accountants",
+      "cls": "noun",
+      "bad": "\"Us accountants\" adalah subjek, jadi harus memakai bentuk subjek \"We accountants\", bukan bentuk objek \"us\"."
+     },
+     {
+      "fn": "verb",
+      "text": "must",
+      "cls": "aux",
+      "cons": "modal"
+     },
+     {
+      "fn": "verb",
+      "text": "submit",
+      "cls": "verb"
+     },
+     {
+      "fn": "object",
+      "text": "the tax forms",
+      "cls": "noun"
+     },
+     {
+      "fn": "adverbial",
+      "text": "by Friday"
+     }
+    ]
+   }
   },
   {
    "ref": "pronouns:why:her",
@@ -38487,7 +40679,38 @@
      "fn": "adverbial",
      "text": "by noon"
     }
-   ]
+   ],
+   "salah": {
+    "sentence": "Our team can finishes the report by noon.",
+    "nodes": [
+     {
+      "fn": "subject",
+      "text": "Our team",
+      "cls": "noun"
+     },
+     {
+      "fn": "verb",
+      "text": "can",
+      "cls": "aux",
+      "cons": "modal"
+     },
+     {
+      "fn": "verb",
+      "text": "finishes",
+      "cls": "verb",
+      "bad": "Setelah modal \"can\" kata kerja harus bentuk dasar \"finish\", bukan \"finishes\" dengan akhiran -s."
+     },
+     {
+      "fn": "object",
+      "text": "the report",
+      "cls": "noun"
+     },
+     {
+      "fn": "adverbial",
+      "text": "by noon"
+     }
+    ]
+   }
   },
   {
    "ref": "modals:error:should",
@@ -38519,7 +40742,39 @@
      "text": "monthly",
      "cls": "adv"
     }
-   ]
+   ],
+   "salah": {
+    "sentence": "Employees should to submit expense claims monthly.",
+    "nodes": [
+     {
+      "fn": "subject",
+      "text": "Employees",
+      "cls": "noun"
+     },
+     {
+      "fn": "verb",
+      "text": "should",
+      "cls": "aux",
+      "cons": "modal"
+     },
+     {
+      "fn": "verb",
+      "text": "to submit",
+      "cls": "verb",
+      "bad": "Modal \"should\" tidak diikuti \"to\"; yang benar \"should submit\"."
+     },
+     {
+      "fn": "object",
+      "text": "expense claims",
+      "cls": "noun"
+     },
+     {
+      "fn": "adverbial",
+      "text": "monthly",
+      "cls": "adv"
+     }
+    ]
+   }
   },
   {
    "ref": "modals:error:might",
@@ -38550,7 +40805,38 @@
      "fn": "adverbial",
      "text": "next week"
     }
-   ]
+   ],
+   "salah": {
+    "sentence": "The shipment might arrived late next week.",
+    "nodes": [
+     {
+      "fn": "subject",
+      "text": "The shipment",
+      "cls": "noun"
+     },
+     {
+      "fn": "verb",
+      "text": "might",
+      "cls": "aux",
+      "cons": "modal"
+     },
+     {
+      "fn": "verb",
+      "text": "arrived",
+      "cls": "verb",
+      "bad": "Setelah modal \"might\" harus bentuk dasar \"arrive\", bukan bentuk lampau \"arrived\"."
+     },
+     {
+      "fn": "adverbial",
+      "text": "late",
+      "cls": "adv"
+     },
+     {
+      "fn": "adverbial",
+      "text": "next week"
+     }
+    ]
+   }
   },
   {
    "ref": "modals:error:must",
@@ -38582,7 +40868,38 @@
      "text": "before leaving",
      "cons": "gerund"
     }
-   ]
+   ],
+   "salah": {
+    "sentence": "Mr. Chen musts sign the contract before leaving.",
+    "nodes": [
+     {
+      "fn": "subject",
+      "text": "Mr. Chen",
+      "cls": "noun"
+     },
+     {
+      "fn": "verb",
+      "text": "musts",
+      "cls": "aux",
+      "bad": "Modal tidak menerima akhiran -s walau subjeknya orang ketiga tunggal; yang benar \"must\"."
+     },
+     {
+      "fn": "verb",
+      "text": "sign",
+      "cls": "verb"
+     },
+     {
+      "fn": "object",
+      "text": "the contract",
+      "cls": "noun"
+     },
+     {
+      "fn": "adverbial",
+      "text": "before leaving",
+      "cons": "gerund"
+     }
+    ]
+   }
   },
   {
    "ref": "modals:error:double",
@@ -38608,7 +40925,32 @@
      "fn": "adverbial",
      "text": "after 3 p.m."
     }
-   ]
+   ],
+   "salah": {
+    "sentence": "You will can use the conference room after 3 p.m.",
+    "nodes": [
+     {
+      "fn": "subject",
+      "text": "You",
+      "cls": "pron"
+     },
+     {
+      "fn": "verb",
+      "text": "will can use",
+      "cls": "verb",
+      "bad": "Dua modal (\"will\" dan \"can\") tidak boleh berurutan; pakai satu modal saja (\"can use\") atau \"will be able to use\"."
+     },
+     {
+      "fn": "object",
+      "text": "the conference room",
+      "cls": "noun"
+     },
+     {
+      "fn": "adverbial",
+      "text": "after 3 p.m."
+     }
+    ]
+   }
   },
   {
    "ref": "modals:error:would",
@@ -38656,7 +40998,55 @@
       }
      ]
     }
-   ]
+   ],
+   "salah": {
+    "sentence": "Would you telling me where the nearest ATM is?",
+    "nodes": [
+     {
+      "fn": "verb",
+      "text": "Would",
+      "cls": "aux",
+      "cons": "modal"
+     },
+     {
+      "fn": "subject",
+      "text": "you",
+      "cls": "pron"
+     },
+     {
+      "fn": "verb",
+      "text": "telling",
+      "cls": "verb",
+      "bad": "Setelah \"Would you\" kata kerja harus bentuk dasar \"tell\", bukan bentuk -ing \"telling\"."
+     },
+     {
+      "fn": "object",
+      "text": "me",
+      "cls": "pron"
+     },
+     {
+      "fn": "clause",
+      "kids": [
+       {
+        "fn": "connector",
+        "text": "where",
+        "cls": "adv"
+       },
+       {
+        "fn": "subject",
+        "text": "the nearest ATM",
+        "cls": "noun"
+       },
+       {
+        "fn": "verb",
+        "text": "is",
+        "cls": "verb"
+       }
+      ],
+      "cons": "pertanyaan tidak langsung"
+     }
+    ]
+   }
   },
   {
    "ref": "modals:why:speaks",
@@ -40322,7 +42712,31 @@
      "fn": "adverbial",
      "text": "before noon"
     }
-   ]
+   ],
+   "salah": {
+    "sentence": "The clerk finished to print the invoices before noon.",
+    "nodes": [
+     {
+      "fn": "subject",
+      "text": "The clerk",
+      "cls": "noun"
+     },
+     {
+      "fn": "verb",
+      "text": "finished",
+      "cls": "verb"
+     },
+     {
+      "fn": "object",
+      "text": "to print the invoices",
+      "bad": "\"finish\" diikuti gerund, jadi harus \"finished printing\", bukan to-infinitive \"to print\"."
+     },
+     {
+      "fn": "adverbial",
+      "text": "before noon"
+     }
+    ]
+   }
   },
   {
    "ref": "gerundinf:error:decide",
@@ -40347,7 +42761,31 @@
      "fn": "adverbial",
      "text": "for the summer"
     }
-   ]
+   ],
+   "salah": {
+    "sentence": "Our manager decided hiring two assistants for the summer.",
+    "nodes": [
+     {
+      "fn": "subject",
+      "text": "Our manager",
+      "cls": "noun"
+     },
+     {
+      "fn": "verb",
+      "text": "decided",
+      "cls": "verb"
+     },
+     {
+      "fn": "object",
+      "text": "hiring two assistants",
+      "bad": "\"decide\" diikuti to-infinitive, jadi harus \"decided to hire\", bukan gerund \"hiring\"."
+     },
+     {
+      "fn": "adverbial",
+      "text": "for the summer"
+     }
+    ]
+   }
   },
   {
    "ref": "gerundinf:error:lookfwd",
@@ -40376,7 +42814,35 @@
      "fn": "adverbial",
      "text": "next week"
     }
-   ]
+   ],
+   "salah": {
+    "sentence": "We are looking forward to meet you in Chicago next week.",
+    "nodes": [
+     {
+      "fn": "subject",
+      "text": "We",
+      "cls": "pron"
+     },
+     {
+      "fn": "verb",
+      "text": "are looking forward to",
+      "cons": "kata kerja frasal dengan to preposisi"
+     },
+     {
+      "fn": "object",
+      "text": "meet you",
+      "bad": "Dalam \"look forward to\", \"to\" adalah preposisi sehingga diikuti gerund: \"meeting\", bukan bentuk dasar \"meet\"."
+     },
+     {
+      "fn": "adverbial",
+      "text": "in Chicago"
+     },
+     {
+      "fn": "adverbial",
+      "text": "next week"
+     }
+    ]
+   }
   },
   {
    "ref": "gerundinf:error:before",
@@ -40403,7 +42869,33 @@
      "text": "the door",
      "cls": "noun"
     }
-   ]
+   ],
+   "salah": {
+    "sentence": "Before to leave the office, please lock the door.",
+    "nodes": [
+     {
+      "fn": "adverbial",
+      "text": "Before to leave the office",
+      "bad": "Setelah preposisi \"before\" dipakai gerund (\"Before leaving\"), bukan to-infinitive \"to leave\"."
+     },
+     {
+      "fn": "adverbial",
+      "text": "please",
+      "cls": "adv"
+     },
+     {
+      "fn": "verb",
+      "text": "lock",
+      "cls": "verb",
+      "cons": "imperatif"
+     },
+     {
+      "fn": "object",
+      "text": "the door",
+      "cls": "noun"
+     }
+    ]
+   }
   },
   {
    "ref": "gerundinf:error:afford",
@@ -40427,7 +42919,30 @@
      "fn": "adverbial",
      "text": "this year"
     }
-   ]
+   ],
+   "salah": {
+    "sentence": "The company can't afford buying new trucks this year.",
+    "nodes": [
+     {
+      "fn": "subject",
+      "text": "The company",
+      "cls": "noun"
+     },
+     {
+      "fn": "verb",
+      "text": "can't afford"
+     },
+     {
+      "fn": "object",
+      "text": "buying new trucks",
+      "bad": "\"afford\" diikuti to-infinitive, jadi \"can't afford to buy\", bukan gerund \"buying\"."
+     },
+     {
+      "fn": "adverbial",
+      "text": "this year"
+     }
+    ]
+   }
   },
   {
    "ref": "gerundinf:error:forpurp",
@@ -40457,7 +42972,36 @@
      "text": "yesterday",
      "cls": "adv"
     }
-   ]
+   ],
+   "salah": {
+    "sentence": "She went to the bank for open a business account yesterday.",
+    "nodes": [
+     {
+      "fn": "subject",
+      "text": "She",
+      "cls": "pron"
+     },
+     {
+      "fn": "verb",
+      "text": "went",
+      "cls": "verb"
+     },
+     {
+      "fn": "adverbial",
+      "text": "to the bank"
+     },
+     {
+      "fn": "adverbial",
+      "text": "for open a business account",
+      "bad": "Untuk menyatakan tujuan dengan kata kerja dipakai \"to\" + kata kerja dasar (\"to open\"); \"for\" tidak boleh langsung diikuti kata kerja dasar."
+     },
+     {
+      "fn": "adverbial",
+      "text": "yesterday",
+      "cls": "adv"
+     }
+    ]
+   }
   },
   {
    "ref": "gerundinf:error:suggest",
@@ -40478,7 +43022,27 @@
      "text": "taking the early train to the airport",
      "cons": "gerund"
     }
-   ]
+   ],
+   "salah": {
+    "sentence": "Ms. Cole suggested to take the early train to the airport.",
+    "nodes": [
+     {
+      "fn": "subject",
+      "text": "Ms. Cole",
+      "cls": "noun"
+     },
+     {
+      "fn": "verb",
+      "text": "suggested",
+      "cls": "verb"
+     },
+     {
+      "fn": "object",
+      "text": "to take the early train to the airport",
+      "bad": "\"suggest\" diikuti gerund, jadi \"suggested taking\", bukan to-infinitive \"to take\"."
+     }
+    ]
+   }
   },
   {
    "ref": "gerundinf:rewrite:plan",
@@ -42321,7 +44885,36 @@
      "fn": "adverbial",
      "text": "because of the storm"
     }
-   ]
+   ],
+   "salah": {
+    "sentence": "The manager allowed us leave early because of the storm.",
+    "nodes": [
+     {
+      "fn": "subject",
+      "text": "The manager",
+      "cls": "noun"
+     },
+     {
+      "fn": "verb",
+      "text": "allowed",
+      "cls": "verb"
+     },
+     {
+      "fn": "object",
+      "text": "us",
+      "cls": "pron"
+     },
+     {
+      "fn": "complement",
+      "text": "leave early",
+      "bad": "Pola \"allow + objek + to-infinitive\": harus \"allowed us to leave\"; kata \"to\" hilang sebelum \"leave\"."
+     },
+     {
+      "fn": "adverbial",
+      "text": "because of the storm"
+     }
+    ]
+   }
   },
   {
    "ref": "verbpatterns:error:discuss",
@@ -42347,7 +44940,32 @@
      "fn": "adverbial",
      "text": "with the project team"
     }
-   ]
+   ],
+   "salah": {
+    "sentence": "Please discuss about the schedule with the project team.",
+    "nodes": [
+     {
+      "fn": "adverbial",
+      "text": "Please",
+      "cls": "adv"
+     },
+     {
+      "fn": "verb",
+      "text": "discuss",
+      "cls": "verb",
+      "cons": "imperatif, kata kerja transitif"
+     },
+     {
+      "fn": "object",
+      "text": "about the schedule",
+      "bad": "\"discuss\" adalah kata kerja transitif yang langsung diikuti objek; \"about\" berlebihan (discuss the schedule)."
+     },
+     {
+      "fn": "adverbial",
+      "text": "with the project team"
+     }
+    ]
+   }
   },
   {
    "ref": "verbpatterns:error:depend",
@@ -42372,7 +44990,31 @@
      "fn": "adverbial",
      "text": "during busy periods"
     }
-   ]
+   ],
+   "salah": {
+    "sentence": "Ms. Nakamura depends of her team during busy periods.",
+    "nodes": [
+     {
+      "fn": "subject",
+      "text": "Ms. Nakamura",
+      "cls": "noun"
+     },
+     {
+      "fn": "verb",
+      "text": "depends of",
+      "bad": "\"depend\" berpasangan dengan preposisi \"on\", bukan \"of\" (depends on)."
+     },
+     {
+      "fn": "object",
+      "text": "her team",
+      "cls": "noun"
+     },
+     {
+      "fn": "adverbial",
+      "text": "during busy periods"
+     }
+    ]
+   }
   },
   {
    "ref": "verbpatterns:error:apply",
@@ -42397,7 +45039,31 @@
      "fn": "adverbial",
      "text": "in February"
     }
-   ]
+   ],
+   "salah": {
+    "sentence": "Ms. Lee applied at the sales position in February.",
+    "nodes": [
+     {
+      "fn": "subject",
+      "text": "Ms. Lee",
+      "cls": "noun"
+     },
+     {
+      "fn": "verb",
+      "text": "applied at",
+      "bad": "Untuk melamar posisi, \"apply\" berpasangan dengan \"for\" (applied for), bukan \"at\"."
+     },
+     {
+      "fn": "object",
+      "text": "the sales position",
+      "cls": "noun"
+     },
+     {
+      "fn": "adverbial",
+      "text": "in February"
+     }
+    ]
+   }
   },
   {
    "ref": "verbpatterns:error:enable",
@@ -42427,7 +45093,36 @@
      "fn": "adverbial",
      "text": "on busy days"
     }
-   ]
+   ],
+   "salah": {
+    "sentence": "The new system enables employees working from home on busy days.",
+    "nodes": [
+     {
+      "fn": "subject",
+      "text": "The new system",
+      "cls": "noun"
+     },
+     {
+      "fn": "verb",
+      "text": "enables",
+      "cls": "verb"
+     },
+     {
+      "fn": "object",
+      "text": "employees",
+      "cls": "noun"
+     },
+     {
+      "fn": "complement",
+      "text": "working from home",
+      "bad": "Pola \"enable + objek + to-infinitive\": harus \"enables employees to work\", bukan gerund \"working\"."
+     },
+     {
+      "fn": "adverbial",
+      "text": "on busy days"
+     }
+    ]
+   }
   },
   {
    "ref": "verbpatterns:error:make",
@@ -42457,7 +45152,36 @@
      "fn": "adverbial",
      "text": "on Friday"
     }
-   ]
+   ],
+   "salah": {
+    "sentence": "The supervisor made the staff to work late on Friday.",
+    "nodes": [
+     {
+      "fn": "subject",
+      "text": "The supervisor",
+      "cls": "noun"
+     },
+     {
+      "fn": "verb",
+      "text": "made",
+      "cls": "verb"
+     },
+     {
+      "fn": "object",
+      "text": "the staff",
+      "cls": "noun"
+     },
+     {
+      "fn": "complement",
+      "text": "to work late",
+      "bad": "Setelah \"make + objek\" dipakai kata kerja dasar tanpa \"to\": \"made the staff work\"."
+     },
+     {
+      "fn": "adverbial",
+      "text": "on Friday"
+     }
+    ]
+   }
   },
   {
    "ref": "verbpatterns:error:remind",
@@ -42489,7 +45213,38 @@
      "text": "today",
      "cls": "adv"
     }
-   ]
+   ],
+   "salah": {
+    "sentence": "Please remind him sending the contract today.",
+    "nodes": [
+     {
+      "fn": "adverbial",
+      "text": "Please",
+      "cls": "adv"
+     },
+     {
+      "fn": "verb",
+      "text": "remind",
+      "cls": "verb",
+      "cons": "imperatif"
+     },
+     {
+      "fn": "object",
+      "text": "him",
+      "cls": "pron"
+     },
+     {
+      "fn": "complement",
+      "text": "sending the contract",
+      "bad": "Pola \"remind + objek + to-infinitive\": harus \"remind him to send\", bukan gerund \"sending\"."
+     },
+     {
+      "fn": "adverbial",
+      "text": "today",
+      "cls": "adv"
+     }
+    ]
+   }
   },
   {
    "ref": "verbpatterns:error:reach",
@@ -42515,7 +45270,32 @@
      "fn": "adverbial",
      "text": "at six o'clock"
     }
-   ]
+   ],
+   "salah": {
+    "sentence": "Our staff reached to the airport at six o'clock.",
+    "nodes": [
+     {
+      "fn": "subject",
+      "text": "Our staff",
+      "cls": "noun"
+     },
+     {
+      "fn": "verb",
+      "text": "reached",
+      "cls": "verb",
+      "cons": "kata kerja transitif"
+     },
+     {
+      "fn": "object",
+      "text": "to the airport",
+      "bad": "\"reach\" adalah kata kerja transitif yang langsung diikuti objek; preposisi \"to\" berlebihan (reached the airport)."
+     },
+     {
+      "fn": "adverbial",
+      "text": "at six o'clock"
+     }
+    ]
+   }
   },
   {
    "ref": "verbpatterns:rewrite:ask",
@@ -46219,7 +48999,57 @@
      "text": "you",
      "cls": "pron"
     }
-   ]
+   ],
+   "salah": {
+    "sentence": "If the shipment will arrive early, we will inform you.",
+    "nodes": [
+     {
+      "fn": "clause",
+      "kids": [
+       {
+        "fn": "connector",
+        "text": "If",
+        "cls": "conj"
+       },
+       {
+        "fn": "subject",
+        "text": "the shipment"
+       },
+       {
+        "fn": "verb",
+        "text": "will arrive",
+        "bad": "Klausa if pada conditional tipe 1 memakai simple present (\"arrives\"), bukan \"will arrive\"."
+       },
+       {
+        "fn": "adverbial",
+        "text": "early",
+        "cls": "adv"
+       }
+      ],
+      "cons": "anak kalimat if (kondisional tipe 1)"
+     },
+     {
+      "fn": "subject",
+      "text": "we",
+      "cls": "pron"
+     },
+     {
+      "fn": "verb",
+      "text": "will",
+      "cls": "aux"
+     },
+     {
+      "fn": "verb",
+      "text": "inform",
+      "cls": "verb"
+     },
+     {
+      "fn": "object",
+      "text": "you",
+      "cls": "pron"
+     }
+    ]
+   }
   },
   {
    "ref": "conditionals:error:would",
@@ -46268,7 +49098,55 @@
      "fn": "object",
      "text": "the report"
     }
-   ]
+   ],
+   "salah": {
+    "sentence": "If our team had more time, we will improve the report.",
+    "nodes": [
+     {
+      "fn": "clause",
+      "kids": [
+       {
+        "fn": "connector",
+        "text": "If",
+        "cls": "conj"
+       },
+       {
+        "fn": "subject",
+        "text": "our team"
+       },
+       {
+        "fn": "verb",
+        "text": "had"
+       },
+       {
+        "fn": "object",
+        "text": "more time"
+       }
+      ],
+      "cons": "anak kalimat if (kondisional tipe 2)"
+     },
+     {
+      "fn": "subject",
+      "text": "we",
+      "cls": "pron"
+     },
+     {
+      "fn": "verb",
+      "text": "will",
+      "cls": "aux",
+      "bad": "Klausa if memakai simple past (had), sehingga kalimat utama harus \"would\" + bentuk dasar, bukan \"will\"."
+     },
+     {
+      "fn": "verb",
+      "text": "improve",
+      "cls": "verb"
+     },
+     {
+      "fn": "object",
+      "text": "the report"
+     }
+    ]
+   }
   },
   {
    "ref": "conditionals:error:wouldhired",
@@ -46312,7 +49190,49 @@
      "fn": "object",
      "text": "more staff"
     }
-   ]
+   ],
+   "salah": {
+    "sentence": "If the manager had approved the budget, we would hired more staff.",
+    "nodes": [
+     {
+      "fn": "clause",
+      "kids": [
+       {
+        "fn": "connector",
+        "text": "If",
+        "cls": "conj"
+       },
+       {
+        "fn": "subject",
+        "text": "the manager"
+       },
+       {
+        "fn": "verb",
+        "text": "had approved"
+       },
+       {
+        "fn": "object",
+        "text": "the budget"
+       }
+      ],
+      "cons": "anak kalimat if (kondisional tipe 3)"
+     },
+     {
+      "fn": "subject",
+      "text": "we",
+      "cls": "pron"
+     },
+     {
+      "fn": "verb",
+      "text": "would hired",
+      "bad": "Tipe 3 memakai \"would have\" + past participle di kalimat utama: \"would have hired\"; kata \"have\" hilang dan \"hired\" tidak berdiri sendiri."
+     },
+     {
+      "fn": "object",
+      "text": "more staff"
+     }
+    ]
+   }
   },
   {
    "ref": "conditionals:error:unlessneg",
@@ -46361,7 +49281,56 @@
      "fn": "object",
      "text": "your room"
     }
-   ]
+   ],
+   "salah": {
+    "sentence": "Unless you don't confirm by noon, we will release your room.",
+    "nodes": [
+     {
+      "fn": "clause",
+      "kids": [
+       {
+        "fn": "connector",
+        "text": "Unless",
+        "cls": "conj"
+       },
+       {
+        "fn": "subject",
+        "text": "you",
+        "cls": "pron"
+       },
+       {
+        "fn": "verb",
+        "text": "don't confirm",
+        "bad": "\"Unless\" sudah bermakna \"if ... not\", jadi kata kerjanya harus positif (\"confirm\"); \"don't\" membuat negasi ganda."
+       },
+       {
+        "fn": "adverbial",
+        "text": "by noon"
+       }
+      ],
+      "cons": "anak kalimat unless"
+     },
+     {
+      "fn": "subject",
+      "text": "we",
+      "cls": "pron"
+     },
+     {
+      "fn": "verb",
+      "text": "will",
+      "cls": "aux"
+     },
+     {
+      "fn": "verb",
+      "text": "release",
+      "cls": "verb"
+     },
+     {
+      "fn": "object",
+      "text": "your room"
+     }
+    ]
+   }
   },
   {
    "ref": "conditionals:error:shouldneeds",
@@ -46407,7 +49376,51 @@
      "text": "us",
      "cls": "pron"
     }
-   ]
+   ],
+   "salah": {
+    "sentence": "Should you needs a copy of the contract, please call us.",
+    "nodes": [
+     {
+      "fn": "clause",
+      "kids": [
+       {
+        "fn": "verb",
+        "text": "Should",
+        "cls": "aux"
+       },
+       {
+        "fn": "subject",
+        "text": "you",
+        "cls": "pron"
+       },
+       {
+        "fn": "verb",
+        "text": "needs",
+        "bad": "Setelah \"Should\" + subjek, kata kerja memakai bentuk dasar tanpa -s: \"need\"."
+       },
+       {
+        "fn": "object",
+        "text": "a copy of the contract"
+       }
+      ],
+      "cons": "inversi kondisional (pengganti if)"
+     },
+     {
+      "fn": "modifier",
+      "text": "please",
+      "cls": "adv"
+     },
+     {
+      "fn": "verb",
+      "text": "call"
+     },
+     {
+      "fn": "object",
+      "text": "us",
+      "cls": "pron"
+     }
+    ]
+   }
   },
   {
    "ref": "conditionals:error:hadknow",
@@ -46453,7 +49466,51 @@
      "text": "you",
      "cls": "pron"
     }
-   ]
+   ],
+   "salah": {
+    "sentence": "Had we know about the delay, we would have called you.",
+    "nodes": [
+     {
+      "fn": "clause",
+      "kids": [
+       {
+        "fn": "verb",
+        "text": "Had",
+        "cls": "aux"
+       },
+       {
+        "fn": "subject",
+        "text": "we",
+        "cls": "pron"
+       },
+       {
+        "fn": "verb",
+        "text": "know",
+        "bad": "Setelah \"Had\" + subjek harus past participle \"known\", bukan bentuk dasar \"know\"."
+       },
+       {
+        "fn": "adverbial",
+        "text": "about the delay"
+       }
+      ],
+      "cons": "inversi kondisional (pengganti if)"
+     },
+     {
+      "fn": "subject",
+      "text": "we",
+      "cls": "pron"
+     },
+     {
+      "fn": "verb",
+      "text": "would have called"
+     },
+     {
+      "fn": "object",
+      "text": "you",
+      "cls": "pron"
+     }
+    ]
+   }
   },
   {
    "ref": "conditionals:error:werewill",
@@ -46501,7 +49558,55 @@
      "fn": "adverbial",
      "text": "more often"
     }
-   ]
+   ],
+   "salah": {
+    "sentence": "Were the hotel closer to the airport, guests will book it more often.",
+    "nodes": [
+     {
+      "fn": "clause",
+      "kids": [
+       {
+        "fn": "verb",
+        "text": "Were",
+        "cls": "aux"
+       },
+       {
+        "fn": "subject",
+        "text": "the hotel"
+       },
+       {
+        "fn": "complement",
+        "text": "closer to the airport"
+       }
+      ],
+      "cons": "inversi kondisional (pengganti if)"
+     },
+     {
+      "fn": "subject",
+      "text": "guests"
+     },
+     {
+      "fn": "verb",
+      "text": "will",
+      "cls": "aux",
+      "bad": "Inversi dengan \"Were\" adalah kondisional tipe 2, jadi kalimat utama memakai \"would\", bukan \"will\"."
+     },
+     {
+      "fn": "verb",
+      "text": "book",
+      "cls": "verb"
+     },
+     {
+      "fn": "object",
+      "text": "it",
+      "cls": "pron"
+     },
+     {
+      "fn": "adverbial",
+      "text": "more often"
+     }
+    ]
+   }
   },
   {
    "ref": "conditionals:error:wouldlost",
@@ -46555,7 +49660,60 @@
      "fn": "object",
      "text": "customers"
     }
-   ]
+   ],
+   "salah": {
+    "sentence": "If the store had enough stock, it would not lost customers.",
+    "nodes": [
+     {
+      "fn": "clause",
+      "kids": [
+       {
+        "fn": "connector",
+        "text": "If",
+        "cls": "conj"
+       },
+       {
+        "fn": "subject",
+        "text": "the store"
+       },
+       {
+        "fn": "verb",
+        "text": "had"
+       },
+       {
+        "fn": "object",
+        "text": "enough stock"
+       }
+      ],
+      "cons": "anak kalimat if (kondisional tipe 2)"
+     },
+     {
+      "fn": "subject",
+      "text": "it",
+      "cls": "pron"
+     },
+     {
+      "fn": "verb",
+      "text": "would",
+      "cls": "aux"
+     },
+     {
+      "fn": "modifier",
+      "text": "not",
+      "cls": "adv"
+     },
+     {
+      "fn": "verb",
+      "text": "lost",
+      "cls": "verb",
+      "bad": "Setelah \"would not\" dipakai bentuk dasar \"lose\", bukan bentuk lampau \"lost\"."
+     },
+     {
+      "fn": "object",
+      "text": "customers"
+     }
+    ]
+   }
   },
   {
    "ref": "conditionals:type:a1",
@@ -49333,7 +52491,49 @@
      "text": "the company.",
      "cls": "noun"
     }
-   ]
+   ],
+   "salah": {
+    "sentence": "The manager which approved the budget has left the company.",
+    "nodes": [
+     {
+      "fn": "subject",
+      "text": "The manager",
+      "cls": "noun"
+     },
+     {
+      "fn": "clause",
+      "kids": [
+       {
+        "fn": "subject",
+        "text": "which",
+        "cls": "pron",
+        "bad": "\"The manager\" adalah orang, jadi kata ganti relatifnya \"who\" (atau that), bukan \"which\" yang untuk benda."
+       },
+       {
+        "fn": "verb",
+        "text": "approved",
+        "cls": "verb"
+       },
+       {
+        "fn": "object",
+        "text": "the budget",
+        "cls": "noun"
+       }
+      ],
+      "cons": "anak kalimat relatif"
+     },
+     {
+      "fn": "verb",
+      "text": "has left",
+      "cls": "verb"
+     },
+     {
+      "fn": "object",
+      "text": "the company.",
+      "cls": "noun"
+     }
+    ]
+   }
   },
   {
    "ref": "relclauses:error:whoreport",
@@ -49376,7 +52576,49 @@
      "text": "yesterday.",
      "cls": "adv"
     }
-   ]
+   ],
+   "salah": {
+    "sentence": "The report who the analyst wrote was submitted yesterday.",
+    "nodes": [
+     {
+      "fn": "subject",
+      "text": "The report",
+      "cls": "noun"
+     },
+     {
+      "fn": "clause",
+      "kids": [
+       {
+        "fn": "object",
+        "text": "who",
+        "cls": "pron",
+        "bad": "\"The report\" adalah benda, jadi dipakai \"which\" atau that (atau dibuang), bukan \"who\" yang untuk orang."
+       },
+       {
+        "fn": "subject",
+        "text": "the analyst",
+        "cls": "noun"
+       },
+       {
+        "fn": "verb",
+        "text": "wrote",
+        "cls": "verb"
+       }
+      ],
+      "cons": "anak kalimat relatif"
+     },
+     {
+      "fn": "verb",
+      "text": "was submitted",
+      "cls": "verb"
+     },
+     {
+      "fn": "adverbial",
+      "text": "yesterday.",
+      "cls": "adv"
+     }
+    ]
+   }
   },
   {
    "ref": "relclauses:error:whoseits",
@@ -49415,7 +52657,44 @@
      "cls": "verb",
      "cons": "present continuous"
     }
-   ]
+   ],
+   "salah": {
+    "sentence": "The company whose its products are sold worldwide is expanding.",
+    "nodes": [
+     {
+      "fn": "subject",
+      "text": "The company",
+      "cls": "noun"
+     },
+     {
+      "fn": "clause",
+      "kids": [
+       {
+        "fn": "subject",
+        "text": "whose its products",
+        "cls": "noun",
+        "bad": "\"whose\" sudah mengandung makna milik, jadi \"its\" berlebihan; yang benar \"whose products\"."
+       },
+       {
+        "fn": "verb",
+        "text": "are sold",
+        "cls": "verb"
+       },
+       {
+        "fn": "adverbial",
+        "text": "worldwide",
+        "cls": "adv"
+       }
+      ],
+      "cons": "anak kalimat relatif dengan whose"
+     },
+     {
+      "fn": "verb",
+      "text": "is expanding",
+      "cls": "verb"
+     }
+    ]
+   }
   },
   {
    "ref": "relclauses:error:wherein",
@@ -49457,7 +52736,54 @@
      "text": "close to the station.",
      "cls": "adj"
     }
-   ]
+   ],
+   "salah": {
+    "sentence": "The hotel where we stayed in was close to the station.",
+    "nodes": [
+     {
+      "fn": "subject",
+      "text": "The hotel",
+      "cls": "noun"
+     },
+     {
+      "fn": "clause",
+      "kids": [
+       {
+        "fn": "adverbial",
+        "text": "where",
+        "cls": "adv"
+       },
+       {
+        "fn": "subject",
+        "text": "we",
+        "cls": "pron"
+       },
+       {
+        "fn": "verb",
+        "text": "stayed",
+        "cls": "verb"
+       },
+       {
+        "fn": "adverbial",
+        "text": "in",
+        "cls": "prep",
+        "bad": "\"where\" sudah memuat makna \"in which\", jadi preposisi \"in\" di akhir klausa berlebihan."
+       }
+      ],
+      "cons": "anak kalimat relatif dengan where"
+     },
+     {
+      "fn": "verb",
+      "text": "was",
+      "cls": "verb"
+     },
+     {
+      "fn": "complement",
+      "text": "close to the station.",
+      "cls": "adj"
+     }
+    ]
+   }
   },
   {
    "ref": "relclauses:error:thatnd",
@@ -49501,7 +52827,49 @@
      "text": "Seoul.",
      "cls": "noun"
     }
-   ]
+   ],
+   "salah": {
+    "sentence": "Ms. Chen, that manages our Paris office, is visiting Seoul.",
+    "nodes": [
+     {
+      "fn": "subject",
+      "text": "Ms. Chen,",
+      "cls": "noun"
+     },
+     {
+      "fn": "clause",
+      "kids": [
+       {
+        "fn": "subject",
+        "text": "that",
+        "cls": "pron",
+        "bad": "Klausa yang diapit koma adalah klausa relatif tambahan (non-defining) dan tidak boleh memakai \"that\"; pakai \"who\"."
+       },
+       {
+        "fn": "verb",
+        "text": "manages",
+        "cls": "verb"
+       },
+       {
+        "fn": "object",
+        "text": "our Paris office,",
+        "cls": "noun"
+       }
+      ],
+      "cons": "anak kalimat relatif tambahan"
+     },
+     {
+      "fn": "verb",
+      "text": "is visiting",
+      "cls": "verb"
+     },
+     {
+      "fn": "object",
+      "text": "Seoul.",
+      "cls": "noun"
+     }
+    ]
+   }
   },
   {
    "ref": "relclauses:error:towho",
@@ -49546,7 +52914,52 @@
      "fn": "complement",
      "text": "on leave."
     }
-   ]
+   ],
+   "salah": {
+    "sentence": "The colleague to who I sent the file is on leave.",
+    "nodes": [
+     {
+      "fn": "subject",
+      "text": "The colleague",
+      "cls": "noun"
+     },
+     {
+      "fn": "clause",
+      "kids": [
+       {
+        "fn": "adverbial",
+        "text": "to who",
+        "bad": "Setelah preposisi \"to\", kata ganti relatif untuk orang harus bentuk objek \"whom\" (to whom), bukan \"who\"."
+       },
+       {
+        "fn": "subject",
+        "text": "I",
+        "cls": "pron"
+       },
+       {
+        "fn": "verb",
+        "text": "sent",
+        "cls": "verb"
+       },
+       {
+        "fn": "object",
+        "text": "the file",
+        "cls": "noun"
+       }
+      ],
+      "cons": "anak kalimat relatif"
+     },
+     {
+      "fn": "verb",
+      "text": "is",
+      "cls": "verb"
+     },
+     {
+      "fn": "complement",
+      "text": "on leave."
+     }
+    ]
+   }
   },
   {
    "ref": "relclauses:error:whichpeople",
@@ -49593,7 +53006,54 @@
      "text": "impressive.",
      "cls": "adj"
     }
-   ]
+   ],
+   "salah": {
+    "sentence": "The candidates which we interviewed yesterday were impressive.",
+    "nodes": [
+     {
+      "fn": "subject",
+      "text": "The candidates",
+      "cls": "noun"
+     },
+     {
+      "fn": "clause",
+      "kids": [
+       {
+        "fn": "object",
+        "text": "which",
+        "cls": "pron",
+        "bad": "\"The candidates\" adalah orang, jadi dipakai \"whom\" atau that (atau dibuang), bukan \"which\" yang untuk benda."
+       },
+       {
+        "fn": "subject",
+        "text": "we",
+        "cls": "pron"
+       },
+       {
+        "fn": "verb",
+        "text": "interviewed",
+        "cls": "verb"
+       },
+       {
+        "fn": "adverbial",
+        "text": "yesterday",
+        "cls": "adv"
+       }
+      ],
+      "cons": "anak kalimat relatif"
+     },
+     {
+      "fn": "verb",
+      "text": "were",
+      "cls": "verb"
+     },
+     {
+      "fn": "complement",
+      "text": "impressive.",
+      "cls": "adj"
+     }
+    ]
+   }
   },
   {
    "ref": "relclauses:error:whowhose",
@@ -49627,7 +53087,39 @@
      "cls": "verb",
      "cons": "present perfect"
     }
-   ]
+   ],
+   "salah": {
+    "sentence": "The clients, who orders were delayed, have complained.",
+    "nodes": [
+     {
+      "fn": "subject",
+      "text": "The clients,",
+      "cls": "noun"
+     },
+     {
+      "fn": "clause",
+      "kids": [
+       {
+        "fn": "subject",
+        "text": "who orders",
+        "cls": "noun",
+        "bad": "Kata benda \"orders\" dimiliki oleh clients, jadi dibutuhkan \"whose\" (whose orders), bukan \"who\"."
+       },
+       {
+        "fn": "verb",
+        "text": "were delayed,",
+        "cls": "verb"
+       }
+      ],
+      "cons": "anak kalimat relatif tambahan dengan whose"
+     },
+     {
+      "fn": "verb",
+      "text": "have complained.",
+      "cls": "verb"
+     }
+    ]
+   }
   },
   {
    "ref": "relclauses:type:t1",
@@ -50786,7 +54278,31 @@
      "fn": "adverbial",
      "text": "near the reception."
     }
-   ]
+   ],
+   "salah": {
+    "sentence": "The list of new clients are posted on the wall near the reception.",
+    "nodes": [
+     {
+      "fn": "subject",
+      "text": "The list of new clients",
+      "cls": "noun"
+     },
+     {
+      "fn": "verb",
+      "text": "are posted",
+      "cls": "verb",
+      "bad": "Inti subjek \"list\" tunggal, jadi kata kerjanya \"is posted\"; \"clients\" hanya bagian keterangan."
+     },
+     {
+      "fn": "adverbial",
+      "text": "on the wall"
+     },
+     {
+      "fn": "adverbial",
+      "text": "near the reception."
+     }
+    ]
+   }
   },
   {
    "ref": "agreement:error:every",
@@ -50814,7 +54330,33 @@
      "text": "the safety briefing.",
      "cls": "noun"
     }
-   ]
+   ],
+   "salah": {
+    "sentence": "Every employee in the Tokyo office are required to attend the safety briefing.",
+    "nodes": [
+     {
+      "fn": "subject",
+      "text": "Every employee in the Tokyo office",
+      "cls": "noun"
+     },
+     {
+      "fn": "verb",
+      "text": "are required",
+      "cls": "verb",
+      "bad": "\"Every employee\" tunggal, jadi kata kerja bantu harus \"is required\", bukan \"are\"."
+     },
+     {
+      "fn": "verb",
+      "text": "to attend",
+      "cls": "verb"
+     },
+     {
+      "fn": "object",
+      "text": "the safety briefing.",
+      "cls": "noun"
+     }
+    ]
+   }
   },
   {
    "ref": "agreement:error:anumber",
@@ -50839,7 +54381,31 @@
      "fn": "adverbial",
      "text": "this morning."
     }
-   ]
+   ],
+   "salah": {
+    "sentence": "A number of delegates has arrived at the hotel this morning.",
+    "nodes": [
+     {
+      "fn": "subject",
+      "text": "A number of delegates",
+      "cls": "noun"
+     },
+     {
+      "fn": "verb",
+      "text": "has arrived",
+      "cls": "verb",
+      "bad": "\"A number of delegates\" bermakna jamak, jadi harus \"have arrived\", bukan \"has\"."
+     },
+     {
+      "fn": "adverbial",
+      "text": "at the hotel"
+     },
+     {
+      "fn": "adverbial",
+      "text": "this morning."
+     }
+    ]
+   }
   },
   {
    "ref": "agreement:error:thenumber",
@@ -50865,7 +54431,32 @@
      "fn": "adverbial",
      "text": "this year."
     }
-   ]
+   ],
+   "salah": {
+    "sentence": "The number of job applicants have risen sharply this year.",
+    "nodes": [
+     {
+      "fn": "subject",
+      "text": "The number of job applicants",
+      "cls": "noun"
+     },
+     {
+      "fn": "verb",
+      "text": "have risen",
+      "cls": "verb",
+      "bad": "Subjek \"the number\" tunggal, jadi harus \"has risen\", bukan \"have\"."
+     },
+     {
+      "fn": "adverbial",
+      "text": "sharply",
+      "cls": "adv"
+     },
+     {
+      "fn": "adverbial",
+      "text": "this year."
+     }
+    ]
+   }
   },
   {
    "ref": "agreement:error:there",
@@ -50897,7 +54488,39 @@
      "text": "available for booking.",
      "cls": "adj"
     }
-   ]
+   ],
+   "salah": {
+    "sentence": "There is three conference rooms on the second floor available for booking.",
+    "nodes": [
+     {
+      "fn": "subject",
+      "text": "There",
+      "cls": "pron",
+      "cons": "subjek semu there eksistensial"
+     },
+     {
+      "fn": "verb",
+      "text": "is",
+      "cls": "verb",
+      "bad": "Subjek sebenarnya \"three conference rooms\" jamak, jadi setelah \"There\" harus \"are\", bukan \"is\"."
+     },
+     {
+      "fn": "complement",
+      "text": "three conference rooms",
+      "cls": "noun",
+      "cons": "subjek sebenarnya notional subject"
+     },
+     {
+      "fn": "adverbial",
+      "text": "on the second floor"
+     },
+     {
+      "fn": "modifier",
+      "text": "available for booking.",
+      "cls": "adj"
+     }
+    ]
+   }
   },
   {
    "ref": "agreement:error:and",
@@ -50919,7 +54542,28 @@
      "text": "the presentation for tomorrow's meeting.",
      "cls": "noun"
     }
-   ]
+   ],
+   "salah": {
+    "sentence": "Mr. Kim and his assistant is preparing the presentation for tomorrow's meeting.",
+    "nodes": [
+     {
+      "fn": "subject",
+      "text": "Mr. Kim and his assistant",
+      "cls": "noun"
+     },
+     {
+      "fn": "verb",
+      "text": "is preparing",
+      "cls": "verb",
+      "bad": "Subjek gabungan \"Mr. Kim and his assistant\" jamak, jadi harus \"are preparing\", bukan \"is\"."
+     },
+     {
+      "fn": "object",
+      "text": "the presentation for tomorrow's meeting.",
+      "cls": "noun"
+     }
+    ]
+   }
   },
   {
    "ref": "agreement:rewrite:cost",
@@ -53348,7 +56992,36 @@
      "fn": "adverbial",
      "text": "in 2018."
     }
-   ]
+   ],
+   "salah": {
+    "sentence": "Our company has opened a branch in Dubai in 2018.",
+    "nodes": [
+     {
+      "fn": "subject",
+      "text": "Our company",
+      "cls": "noun"
+     },
+     {
+      "fn": "verb",
+      "text": "has opened",
+      "cls": "verb",
+      "bad": "Present perfect tidak boleh bersama waktu pasti \"in 2018\"; harus simple past \"opened\"."
+     },
+     {
+      "fn": "object",
+      "text": "a branch",
+      "cls": "noun"
+     },
+     {
+      "fn": "adverbial",
+      "text": "in Dubai"
+     },
+     {
+      "fn": "adverbial",
+      "text": "in 2018."
+     }
+    ]
+   }
   },
   {
    "ref": "perfecttense:error:evans",
@@ -53389,7 +57062,46 @@
      "text": "it.",
      "cls": "pron"
     }
-   ]
+   ],
+   "salah": {
+    "sentence": "Mr. Evans have worked at the bank since 2012 and enjoys it.",
+    "nodes": [
+     {
+      "fn": "subject",
+      "text": "Mr. Evans",
+      "cls": "noun"
+     },
+     {
+      "fn": "verb",
+      "text": "have worked",
+      "cls": "verb",
+      "bad": "Subjek \"Mr. Evans\" tunggal orang ketiga, jadi harus \"has worked\", bukan \"have\"."
+     },
+     {
+      "fn": "adverbial",
+      "text": "at the bank"
+     },
+     {
+      "fn": "adverbial",
+      "text": "since 2012"
+     },
+     {
+      "fn": "connector",
+      "text": "and",
+      "cls": "conj"
+     },
+     {
+      "fn": "verb",
+      "text": "enjoys",
+      "cls": "verb"
+     },
+     {
+      "fn": "object",
+      "text": "it.",
+      "cls": "pron"
+     }
+    ]
+   }
   },
   {
    "ref": "perfecttense:error:reading",
@@ -53415,7 +57127,32 @@
      "fn": "adverbial",
      "text": "since nine o'clock this morning."
     }
-   ]
+   ],
+   "salah": {
+    "sentence": "The manager is reading the contract since nine o'clock this morning.",
+    "nodes": [
+     {
+      "fn": "subject",
+      "text": "The manager",
+      "cls": "noun"
+     },
+     {
+      "fn": "verb",
+      "text": "is reading",
+      "cls": "verb",
+      "bad": "\"Since nine o'clock\" menuntut present perfect (continuous): \"has been reading\", bukan present continuous \"is reading\"."
+     },
+     {
+      "fn": "object",
+      "text": "the contract",
+      "cls": "noun"
+     },
+     {
+      "fn": "adverbial",
+      "text": "since nine o'clock this morning."
+     }
+    ]
+   }
   },
   {
    "ref": "perfecttense:error:receive",
@@ -53473,7 +57210,64 @@
       }
      ]
     }
-   ]
+   ],
+   "salah": {
+    "sentence": "We haven't receive the invoice yet, so please send it again.",
+    "nodes": [
+     {
+      "fn": "subject",
+      "text": "We",
+      "cls": "pron"
+     },
+     {
+      "fn": "verb",
+      "text": "haven't receive",
+      "cls": "verb",
+      "bad": "Setelah \"haven't\" harus past participle \"received\", bukan bentuk dasar \"receive\"."
+     },
+     {
+      "fn": "object",
+      "text": "the invoice",
+      "cls": "noun"
+     },
+     {
+      "fn": "adverbial",
+      "text": "yet,",
+      "cls": "adv"
+     },
+     {
+      "fn": "connector",
+      "text": "so",
+      "cls": "conj"
+     },
+     {
+      "fn": "clause",
+      "kids": [
+       {
+        "fn": "adverbial",
+        "text": "please",
+        "cls": "adv"
+       },
+       {
+        "fn": "verb",
+        "text": "send",
+        "cls": "verb"
+       },
+       {
+        "fn": "object",
+        "text": "it",
+        "cls": "pron"
+       },
+       {
+        "fn": "adverbial",
+        "text": "again.",
+        "cls": "adv"
+       }
+      ],
+      "cons": "klausa setara akibat"
+     }
+    ]
+   }
   },
   {
    "ref": "perfecttense:error:everwork",
@@ -53504,7 +57298,37 @@
      "fn": "adverbial",
      "text": "with an overseas supplier?"
     }
-   ]
+   ],
+   "salah": {
+    "sentence": "Have you ever work with an overseas supplier?",
+    "nodes": [
+     {
+      "fn": "verb",
+      "text": "Have",
+      "cls": "aux"
+     },
+     {
+      "fn": "subject",
+      "text": "you",
+      "cls": "pron"
+     },
+     {
+      "fn": "adverbial",
+      "text": "ever",
+      "cls": "adv"
+     },
+     {
+      "fn": "verb",
+      "text": "work",
+      "cls": "verb",
+      "bad": "Setelah \"Have you ever\" harus past participle \"worked\", bukan bentuk dasar \"work\"."
+     },
+     {
+      "fn": "adverbial",
+      "text": "with an overseas supplier?"
+     }
+    ]
+   }
   },
   {
    "ref": "perfecttense:error:warehouse",
@@ -53530,7 +57354,32 @@
      "fn": "adverbial",
      "text": "yesterday afternoon."
     }
-   ]
+   ],
+   "salah": {
+    "sentence": "The warehouse is receiving the shipment yesterday afternoon.",
+    "nodes": [
+     {
+      "fn": "subject",
+      "text": "The warehouse",
+      "cls": "noun"
+     },
+     {
+      "fn": "verb",
+      "text": "is receiving",
+      "cls": "verb",
+      "bad": "\"Yesterday afternoon\" adalah waktu lampau yang sudah selesai; harus simple past \"received\", bukan present continuous."
+     },
+     {
+      "fn": "object",
+      "text": "the shipment",
+      "cls": "noun"
+     },
+     {
+      "fn": "adverbial",
+      "text": "yesterday afternoon."
+     }
+    ]
+   }
   },
   {
    "ref": "perfecttense:error:frankfurt",
@@ -53559,7 +57408,35 @@
      "fn": "adverbial",
      "text": "for a trade fair."
     }
-   ]
+   ],
+   "salah": {
+    "sentence": "She has been to Frankfurt last month for a trade fair.",
+    "nodes": [
+     {
+      "fn": "subject",
+      "text": "She",
+      "cls": "pron"
+     },
+     {
+      "fn": "verb",
+      "text": "has been",
+      "cls": "verb",
+      "bad": "\"Last month\" adalah waktu lampau yang sudah selesai; harus simple past \"went\" (atau \"was\"), bukan present perfect."
+     },
+     {
+      "fn": "adverbial",
+      "text": "to Frankfurt"
+     },
+     {
+      "fn": "adverbial",
+      "text": "last month"
+     },
+     {
+      "fn": "adverbial",
+      "text": "for a trade fair."
+     }
+    ]
+   }
   },
   {
    "ref": "perfecttense:error:prices",
@@ -53603,7 +57480,49 @@
       }
      ]
     }
-   ]
+   ],
+   "salah": {
+    "sentence": "Prices has increased steadily since the new tax was introduced.",
+    "nodes": [
+     {
+      "fn": "subject",
+      "text": "Prices",
+      "cls": "noun"
+     },
+     {
+      "fn": "verb",
+      "text": "has increased",
+      "cls": "verb",
+      "bad": "Subjek \"Prices\" jamak, jadi harus \"have increased\", bukan \"has\"."
+     },
+     {
+      "fn": "adverbial",
+      "text": "steadily",
+      "cls": "adv"
+     },
+     {
+      "fn": "clause",
+      "kids": [
+       {
+        "fn": "connector",
+        "text": "since",
+        "cls": "conj"
+       },
+       {
+        "fn": "subject",
+        "text": "the new tax",
+        "cls": "noun"
+       },
+       {
+        "fn": "verb",
+        "text": "was introduced",
+        "cls": "verb"
+       }
+      ],
+      "cons": "anak kalimat since"
+     }
+    ]
+   }
   },
   {
    "ref": "perfecttense:rewrite:since",
@@ -54914,7 +58833,44 @@
      "fn": "adverbial",
      "text": "last week."
     }
-   ]
+   ],
+   "salah": {
+    "sentence": "The auditors looked the matter into carefully last week.",
+    "nodes": [
+     {
+      "fn": "subject",
+      "text": "The auditors",
+      "cls": "noun"
+     },
+     {
+      "fn": "verb",
+      "text": "looked",
+      "cls": "verb",
+      "bad": "\"look into\" adalah phrasal verb yang tidak bisa dipisah; objek harus sesudah partikel (looked into the matter)."
+     },
+     {
+      "fn": "object",
+      "text": "the matter",
+      "cls": "noun",
+      "bad": "Objek diletakkan di tengah \"look into\"; pada phrasal verb inseparable objek harus setelah \"into\"."
+     },
+     {
+      "fn": "verb",
+      "text": "into",
+      "cls": "prep",
+      "bad": "Partikel \"into\" tidak boleh dipisahkan dari \"looked\" oleh objek; urutan yang benar \"looked into the matter\"."
+     },
+     {
+      "fn": "adverbial",
+      "text": "carefully",
+      "cls": "adv"
+     },
+     {
+      "fn": "adverbial",
+      "text": "last week."
+     }
+    ]
+   }
   },
   {
    "ref": "phrasalverbs:error:turndownit",
@@ -54967,7 +58923,59 @@
       }
      ]
     }
-   ]
+   ],
+   "salah": {
+    "sentence": "Mr. Cho turned down it because the price was too high.",
+    "nodes": [
+     {
+      "fn": "subject",
+      "text": "Mr. Cho",
+      "cls": "noun"
+     },
+     {
+      "fn": "verb",
+      "text": "turned",
+      "cls": "verb"
+     },
+     {
+      "fn": "modifier",
+      "text": "down",
+      "cls": "adv",
+      "bad": "\"turn down\" bisa dipisah dan objek berupa kata ganti wajib di tengah: \"turned it down\", bukan \"turned down it\"."
+     },
+     {
+      "fn": "object",
+      "text": "it",
+      "cls": "pron",
+      "bad": "Kata ganti objek \"it\" harus berada di antara \"turned\" dan \"down\", bukan sesudah \"down\"."
+     },
+     {
+      "fn": "clause",
+      "kids": [
+       {
+        "fn": "connector",
+        "text": "because",
+        "cls": "conj"
+       },
+       {
+        "fn": "subject",
+        "text": "the price",
+        "cls": "noun"
+       },
+       {
+        "fn": "verb",
+        "text": "was",
+        "cls": "verb"
+       },
+       {
+        "fn": "complement",
+        "text": "too high."
+       }
+      ],
+      "cons": "anak kalimat because"
+     }
+    ]
+   }
   },
   {
    "ref": "phrasalverbs:error:ranoutthe",
@@ -55009,7 +59017,48 @@
      "text": "more.",
      "cls": "pron"
     }
-   ]
+   ],
+   "salah": {
+    "sentence": "We ran out the paper, so we ordered more.",
+    "nodes": [
+     {
+      "fn": "subject",
+      "text": "We",
+      "cls": "pron"
+     },
+     {
+      "fn": "verb",
+      "text": "ran out",
+      "cls": "verb",
+      "bad": "\"run out\" (kehabisan) harus diikuti \"of\" sebelum kata benda: \"ran out of paper\"; kata \"of\" hilang."
+     },
+     {
+      "fn": "object",
+      "text": "the paper,",
+      "cls": "noun"
+     },
+     {
+      "fn": "connector",
+      "text": "so",
+      "cls": "conj"
+     },
+     {
+      "fn": "subject",
+      "text": "we",
+      "cls": "pron"
+     },
+     {
+      "fn": "verb",
+      "text": "ordered",
+      "cls": "verb"
+     },
+     {
+      "fn": "object",
+      "text": "more.",
+      "cls": "pron"
+     }
+    ]
+   }
   },
   {
    "ref": "phrasalverbs:error:handinit",
@@ -55056,7 +59105,54 @@
      "fn": "adverbial",
      "text": "by Friday."
     }
-   ]
+   ],
+   "salah": {
+    "sentence": "Please fill out the form and hand in it by Friday.",
+    "nodes": [
+     {
+      "fn": "modifier",
+      "text": "Please",
+      "cls": "adv"
+     },
+     {
+      "fn": "verb",
+      "text": "fill out",
+      "cons": "phrasal verb"
+     },
+     {
+      "fn": "object",
+      "text": "the form",
+      "cls": "noun"
+     },
+     {
+      "fn": "connector",
+      "text": "and",
+      "cls": "conj"
+     },
+     {
+      "fn": "verb",
+      "text": "hand",
+      "cls": "verb",
+      "cons": "phrasal verb terpisah"
+     },
+     {
+      "fn": "modifier",
+      "text": "in",
+      "cls": "adv",
+      "bad": "Partikel \"in\" diletakkan sebelum kata ganti; phrasal verb yang bisa dipisah menuntut partikel setelah pronoun: \"hand it in\"."
+     },
+     {
+      "fn": "object",
+      "text": "it",
+      "cls": "pron",
+      "bad": "Kata ganti (pronoun) objek \"it\" wajib berada di antara \"hand\" dan \"in\", bukan sesudah partikel."
+     },
+     {
+      "fn": "adverbial",
+      "text": "by Friday."
+     }
+    ]
+   }
   },
   {
    "ref": "phrasalverbs:error:calledon",
@@ -55076,7 +59172,27 @@
      "fn": "adverbial",
      "text": "because of fog."
     }
-   ]
+   ],
+   "salah": {
+    "sentence": "The flight was called on because of fog.",
+    "nodes": [
+     {
+      "fn": "subject",
+      "text": "The flight",
+      "cls": "noun"
+     },
+     {
+      "fn": "verb",
+      "text": "was called on",
+      "cons": "kalimat pasif; phrasal verb",
+      "bad": "\"call on\" berarti mengunjungi atau meminta berbicara; untuk penerbangan yang dibatalkan harus \"called off\"."
+     },
+     {
+      "fn": "adverbial",
+      "text": "because of fog."
+     }
+    ]
+   }
   },
   {
    "ref": "phrasalverbs:error:pickedup",
@@ -55113,7 +59229,44 @@
      "text": "yesterday.",
      "cls": "adv"
     }
-   ]
+   ],
+   "salah": {
+    "sentence": "She picked up him at the airport yesterday.",
+    "nodes": [
+     {
+      "fn": "subject",
+      "text": "She",
+      "cls": "pron"
+     },
+     {
+      "fn": "verb",
+      "text": "picked",
+      "cls": "verb",
+      "cons": "past simple; phrasal verb terpisah"
+     },
+     {
+      "fn": "modifier",
+      "text": "up",
+      "cls": "adv",
+      "bad": "Partikel \"up\" diletakkan sebelum kata ganti \"him\"; pronoun objek wajib di tengah: \"picked him up\"."
+     },
+     {
+      "fn": "object",
+      "text": "him",
+      "cls": "pron",
+      "bad": "Kata ganti objek \"him\" harus berada di antara \"picked\" dan \"up\"."
+     },
+     {
+      "fn": "adverbial",
+      "text": "at the airport"
+     },
+     {
+      "fn": "adverbial",
+      "text": "yesterday.",
+      "cls": "adv"
+     }
+    ]
+   }
   },
   {
    "ref": "phrasalverbs:error:takeoverof",
@@ -55138,7 +59291,37 @@
      "fn": "adverbial",
      "text": "in May."
     }
-   ]
+   ],
+   "salah": {
+    "sentence": "Ms. Ito will take over of the Tokyo branch in May.",
+    "nodes": [
+     {
+      "fn": "subject",
+      "text": "Ms. Ito",
+      "cls": "noun"
+     },
+     {
+      "fn": "verb",
+      "text": "will take over",
+      "cons": "future dengan will; phrasal verb"
+     },
+     {
+      "fn": "modifier",
+      "text": "of",
+      "cls": "prep",
+      "bad": "\"take over\" adalah kata kerja transitif yang langsung diikuti objek; preposisi \"of\" berlebihan."
+     },
+     {
+      "fn": "object",
+      "text": "the Tokyo branch",
+      "cls": "noun"
+     },
+     {
+      "fn": "adverbial",
+      "text": "in May."
+     }
+    ]
+   }
   },
   {
    "ref": "phrasalverbs:error:figuredit",
@@ -55187,7 +59370,56 @@
      "text": "the printer.",
      "cls": "noun"
     }
-   ]
+   ],
+   "salah": {
+    "sentence": "Technicians figured out it quickly and fixed the printer.",
+    "nodes": [
+     {
+      "fn": "subject",
+      "text": "Technicians",
+      "cls": "noun"
+     },
+     {
+      "fn": "verb",
+      "text": "figured",
+      "cls": "verb",
+      "cons": "past simple; phrasal verb terpisah"
+     },
+     {
+      "fn": "modifier",
+      "text": "out",
+      "cls": "adv",
+      "bad": "Partikel \"out\" diletakkan sebelum kata ganti; pronoun \"it\" wajib di tengah: \"figured it out\"."
+     },
+     {
+      "fn": "object",
+      "text": "it",
+      "cls": "pron",
+      "bad": "Kata ganti \"it\" harus berada di antara \"figured\" dan \"out\" pada phrasal verb yang bisa dipisah."
+     },
+     {
+      "fn": "adverbial",
+      "text": "quickly",
+      "cls": "adv"
+     },
+     {
+      "fn": "connector",
+      "text": "and",
+      "cls": "conj"
+     },
+     {
+      "fn": "verb",
+      "text": "fixed",
+      "cls": "verb",
+      "cons": "past simple"
+     },
+     {
+      "fn": "object",
+      "text": "the printer.",
+      "cls": "noun"
+     }
+    ]
+   }
   },
   {
    "ref": "phrasalverbs:error:droppedin",
@@ -55212,7 +59444,32 @@
      "fn": "adverbial",
      "text": "at the front desk."
     }
-   ]
+   ],
+   "salah": {
+    "sentence": "The courier dropped in the package at the front desk.",
+    "nodes": [
+     {
+      "fn": "subject",
+      "text": "The courier",
+      "cls": "noun"
+     },
+     {
+      "fn": "verb",
+      "text": "dropped in",
+      "cons": "past simple; phrasal verb",
+      "bad": "\"drop in\" berarti mampir dan tidak menerima objek; untuk meninggalkan paket harus \"dropped off\"."
+     },
+     {
+      "fn": "object",
+      "text": "the package",
+      "cls": "noun"
+     },
+     {
+      "fn": "adverbial",
+      "text": "at the front desk."
+     }
+    ]
+   }
   },
   {
    "ref": "phrasalverbs:type:figure",
@@ -56424,7 +60681,34 @@
      "text": "quickly.",
      "cls": "adv"
     }
-   ]
+   ],
+   "salah": {
+    "sentence": "The manager did a decision about the new hiring plan quickly.",
+    "nodes": [
+     {
+      "fn": "subject",
+      "text": "The manager",
+      "cls": "noun"
+     },
+     {
+      "fn": "verb",
+      "text": "did",
+      "cls": "verb",
+      "cons": "past simple",
+      "bad": "Kolokasi yang benar adalah \"made a decision\"; \"do\" dipakai untuk tugas atau kegiatan, bukan keputusan."
+     },
+     {
+      "fn": "object",
+      "text": "a decision about the new hiring plan",
+      "cls": "noun"
+     },
+     {
+      "fn": "adverbial",
+      "text": "quickly.",
+      "cls": "adv"
+     }
+    ]
+   }
   },
   {
    "ref": "collocations:error:complaint",
@@ -56451,7 +60735,34 @@
      "text": "yesterday.",
      "cls": "adv"
     }
-   ]
+   ],
+   "salah": {
+    "sentence": "Ms. Ito gave a complaint about the late delivery yesterday.",
+    "nodes": [
+     {
+      "fn": "subject",
+      "text": "Ms. Ito",
+      "cls": "noun"
+     },
+     {
+      "fn": "verb",
+      "text": "gave",
+      "cls": "verb",
+      "cons": "past simple",
+      "bad": "\"give\" tidak berkolokasi dengan \"complaint\"; keluhan resmi memakai \"filed\" atau \"made a complaint\"."
+     },
+     {
+      "fn": "object",
+      "text": "a complaint about the late delivery",
+      "cls": "noun"
+     },
+     {
+      "fn": "adverbial",
+      "text": "yesterday.",
+      "cls": "adv"
+     }
+    ]
+   }
   },
   {
    "ref": "collocations:error:business",
@@ -56477,7 +60788,33 @@
      "fn": "adverbial",
      "text": "with several firms in Vietnam."
     }
-   ]
+   ],
+   "salah": {
+    "sentence": "Our company makes business with several firms in Vietnam.",
+    "nodes": [
+     {
+      "fn": "subject",
+      "text": "Our company",
+      "cls": "noun"
+     },
+     {
+      "fn": "verb",
+      "text": "makes",
+      "cls": "verb",
+      "cons": "present simple",
+      "bad": "Frasa tetap untuk berdagang adalah \"does business with\"; \"make\" tidak dipakai dengan \"business\" dalam arti ini."
+     },
+     {
+      "fn": "object",
+      "text": "business",
+      "cls": "noun"
+     },
+     {
+      "fn": "adverbial",
+      "text": "with several firms in Vietnam."
+     }
+    ]
+   }
   },
   {
    "ref": "collocations:error:attention",
@@ -56502,7 +60839,32 @@
      "fn": "adverbial",
      "text": "to the road signs near the site."
     }
-   ]
+   ],
+   "salah": {
+    "sentence": "Drivers should make attention to the road signs near the site.",
+    "nodes": [
+     {
+      "fn": "subject",
+      "text": "Drivers",
+      "cls": "noun"
+     },
+     {
+      "fn": "verb",
+      "text": "should make",
+      "cons": "modal should",
+      "bad": "Kolokasi yang benar adalah \"pay attention\"; \"make\" tidak berpasangan dengan \"attention\"."
+     },
+     {
+      "fn": "object",
+      "text": "attention",
+      "cls": "noun"
+     },
+     {
+      "fn": "adverbial",
+      "text": "to the road signs near the site."
+     }
+    ]
+   }
   },
   {
    "ref": "collocations:error:discount",
@@ -56531,7 +60893,36 @@
      "fn": "adverbial",
      "text": "this week."
     }
-   ]
+   ],
+   "salah": {
+    "sentence": "The store is doing a twenty percent discount for loyalty members this week.",
+    "nodes": [
+     {
+      "fn": "subject",
+      "text": "The store",
+      "cls": "noun"
+     },
+     {
+      "fn": "verb",
+      "text": "is doing",
+      "cons": "present continuous",
+      "bad": "\"do\" tidak lazim dengan \"discount\"; memberi potongan harga memakai \"offer\" atau \"give\" (is offering a discount)."
+     },
+     {
+      "fn": "object",
+      "text": "a twenty percent discount",
+      "cls": "noun"
+     },
+     {
+      "fn": "adverbial",
+      "text": "for loyalty members"
+     },
+     {
+      "fn": "adverbial",
+      "text": "this week."
+     }
+    ]
+   }
   },
   {
    "ref": "collocations:error2:deadline",
@@ -56567,7 +60958,43 @@
       }
      ]
     }
-   ]
+   ],
+   "salah": {
+    "sentence": "We worked all weekend to catch the deadline for the proposal.",
+    "nodes": [
+     {
+      "fn": "subject",
+      "text": "We",
+      "cls": "pron"
+     },
+     {
+      "fn": "verb",
+      "text": "worked",
+      "cls": "verb",
+      "cons": "past simple"
+     },
+     {
+      "fn": "adverbial",
+      "text": "all weekend"
+     },
+     {
+      "fn": "clause",
+      "cons": "to-infinitive (tujuan)",
+      "kids": [
+       {
+        "fn": "verb",
+        "text": "to catch",
+        "bad": "\"catch\" dipakai untuk menangkap benda atau mengejar kendaraan; batas waktu berkolokasi dengan \"meet\" (to meet the deadline)."
+       },
+       {
+        "fn": "object",
+        "text": "the deadline for the proposal.",
+        "cls": "noun"
+       }
+      ]
+     }
+    ]
+   }
   },
   {
    "ref": "collocations:error2:break",
@@ -56597,7 +61024,37 @@
      "fn": "adverbial",
      "text": "for ten minutes."
     }
-   ]
+   ],
+   "salah": {
+    "sentence": "After the long meeting, she made a break for ten minutes.",
+    "nodes": [
+     {
+      "fn": "adverbial",
+      "text": "After the long meeting,"
+     },
+     {
+      "fn": "subject",
+      "text": "she",
+      "cls": "pron"
+     },
+     {
+      "fn": "verb",
+      "text": "made",
+      "cls": "verb",
+      "cons": "past simple",
+      "bad": "Untuk istirahat kolokasinya \"took a break\" atau \"had a break\"; \"make\" tidak lazim dengan \"break\" dalam arti ini."
+     },
+     {
+      "fn": "object",
+      "text": "a break",
+      "cls": "noun"
+     },
+     {
+      "fn": "adverbial",
+      "text": "for ten minutes."
+     }
+    ]
+   }
   },
   {
    "ref": "collocations:error2:problem",
@@ -56624,7 +61081,34 @@
      "text": "yesterday.",
      "cls": "adv"
     }
-   ]
+   ],
+   "salah": {
+    "sentence": "We took a problem with the shipping label yesterday.",
+    "nodes": [
+     {
+      "fn": "subject",
+      "text": "We",
+      "cls": "pron"
+     },
+     {
+      "fn": "verb",
+      "text": "took",
+      "cls": "verb",
+      "cons": "past simple",
+      "bad": "Mengalami masalah berkolokasi dengan \"have\" (had a problem); \"take\" tidak lazim dengan \"problem\" dalam arti ini."
+     },
+     {
+      "fn": "object",
+      "text": "a problem with the shipping label",
+      "cls": "noun"
+     },
+     {
+      "fn": "adverbial",
+      "text": "yesterday.",
+      "cls": "adv"
+     }
+    ]
+   }
   },
   {
    "ref": "collocations:rw:agreement",
@@ -58254,7 +62738,32 @@
      "fn": "adverbial",
      "text": "on the flight"
     }
-   ]
+   ],
+   "salah": {
+    "sentence": "All passengers may bring two luggages on the flight.",
+    "nodes": [
+     {
+      "fn": "subject",
+      "text": "All passengers",
+      "cls": "noun"
+     },
+     {
+      "fn": "verb",
+      "text": "may bring",
+      "cons": "modal may"
+     },
+     {
+      "fn": "object",
+      "text": "two luggages",
+      "cls": "noun",
+      "bad": "\"luggage\" adalah kata benda tak terhitung (uncountable) sehingga tidak bisa diberi angka atau -s; yang benar \"two pieces of luggage\"."
+     },
+     {
+      "fn": "adverbial",
+      "text": "on the flight."
+     }
+    ]
+   }
   },
   {
    "ref": "vocab_travel:error:e2",
@@ -58278,7 +62787,31 @@
      "fn": "adverbial",
      "text": "on Sunday evening"
     }
-   ]
+   ],
+   "salah": {
+    "sentence": "The delegates will arrive to Bangkok on Sunday evening.",
+    "nodes": [
+     {
+      "fn": "subject",
+      "text": "The delegates",
+      "cls": "noun"
+     },
+     {
+      "fn": "verb",
+      "text": "will arrive",
+      "cons": "future dengan will"
+     },
+     {
+      "fn": "adverbial",
+      "text": "to Bangkok",
+      "bad": "\"arrive\" tidak diikuti \"to\"; untuk kota dipakai \"arrive in\" (arrive in Bangkok)."
+     },
+     {
+      "fn": "adverbial",
+      "text": "on Sunday evening."
+     }
+    ]
+   }
   },
   {
    "ref": "vocab_travel:error:e3",
@@ -58331,7 +62864,65 @@
      "text": "tonight",
      "cls": "adv"
     }
-   ]
+   ],
+   "salah": {
+    "sentence": "Because the hotel is full, there are no vacation tonight.",
+    "nodes": [
+     {
+      "fn": "clause",
+      "cons": "anak kalimat sebab (because)",
+      "kids": [
+       {
+        "fn": "connector",
+        "text": "Because",
+        "cls": "conj"
+       },
+       {
+        "fn": "subject",
+        "text": "the hotel",
+        "cls": "noun"
+       },
+       {
+        "fn": "verb",
+        "text": "is",
+        "cls": "verb"
+       },
+       {
+        "fn": "complement",
+        "text": "full",
+        "cls": "adj"
+       }
+      ]
+     },
+     {
+      "fn": "subject",
+      "text": "there",
+      "cls": "pron",
+      "cons": "there sebagai subjek semu (existential)"
+     },
+     {
+      "fn": "verb",
+      "text": "are",
+      "cls": "verb"
+     },
+     {
+      "fn": "complement",
+      "text": "no",
+      "cls": "det"
+     },
+     {
+      "fn": "complement",
+      "text": "vacation",
+      "cls": "noun",
+      "bad": "\"vacation\" berarti liburan; kamar kosong disebut \"vacancies\" (no vacancies)."
+     },
+     {
+      "fn": "adverbial",
+      "text": "tonight.",
+      "cls": "adv"
+     }
+    ]
+   }
   },
   {
    "ref": "vocab_travel:error:e4",
@@ -58360,7 +62951,36 @@
      "fn": "adverbial",
      "text": "last week"
     }
-   ]
+   ],
+   "salah": {
+    "sentence": "Ms. Chen took a long travel to Munich last week.",
+    "nodes": [
+     {
+      "fn": "subject",
+      "text": "Ms. Chen",
+      "cls": "noun"
+     },
+     {
+      "fn": "verb",
+      "text": "took",
+      "cons": "past simple"
+     },
+     {
+      "fn": "object",
+      "text": "a long travel",
+      "cls": "noun",
+      "bad": "\"travel\" tak terhitung (uncountable) sehingga tidak dipakai dengan \"a\"; untuk satu perjalanan pakai \"a long trip\"."
+     },
+     {
+      "fn": "adverbial",
+      "text": "to Munich"
+     },
+     {
+      "fn": "adverbial",
+      "text": "last week."
+     }
+    ]
+   }
   },
   {
    "ref": "vocab_travel:type:t1",
@@ -59630,7 +64250,53 @@
       }
      ]
     }
-   ]
+   ],
+   "salah": {
+    "sentence": "The long meeting was so tired that several managers fell asleep.",
+    "nodes": [
+     {
+      "fn": "subject",
+      "text": "The long meeting",
+      "cls": "noun"
+     },
+     {
+      "fn": "verb",
+      "text": "was",
+      "cls": "verb"
+     },
+     {
+      "fn": "complement",
+      "text": "so tired",
+      "bad": "Rapat adalah penyebab rasa lelah, jadi harus participle aktif \"tiring\"; \"tired\" dipakai untuk orang yang merasa lelah."
+     },
+     {
+      "fn": "clause",
+      "cons": "anak kalimat akibat (so ... that)",
+      "kids": [
+       {
+        "fn": "connector",
+        "text": "that",
+        "cls": "conj"
+       },
+       {
+        "fn": "subject",
+        "text": "several managers",
+        "cls": "noun"
+       },
+       {
+        "fn": "verb",
+        "text": "fell",
+        "cons": "past simple"
+       },
+       {
+        "fn": "complement",
+        "text": "asleep.",
+        "cls": "adj"
+       }
+      ]
+     }
+    ]
+   }
   },
   {
    "ref": "participles:error:attaching",
@@ -59666,7 +64332,43 @@
      "text": "the figures",
      "cls": "noun"
     }
-   ]
+   ],
+   "salah": {
+    "sentence": "Please open the attaching file and check the figures.",
+    "nodes": [
+     {
+      "fn": "modifier",
+      "text": "Please",
+      "cls": "adv"
+     },
+     {
+      "fn": "verb",
+      "text": "open",
+      "cons": "kalimat perintah (imperatif)"
+     },
+     {
+      "fn": "object",
+      "text": "the attaching file",
+      "cls": "noun",
+      "bad": "File adalah benda yang dilampirkan (pasif), jadi memakai past participle \"attached\", bukan \"attaching\"."
+     },
+     {
+      "fn": "connector",
+      "text": "and",
+      "cls": "conj"
+     },
+     {
+      "fn": "verb",
+      "text": "check",
+      "cons": "kalimat perintah (imperatif)"
+     },
+     {
+      "fn": "object",
+      "text": "the figures.",
+      "cls": "noun"
+     }
+    ]
+   }
   },
   {
    "ref": "participles:error:damaging",
@@ -59695,7 +64397,36 @@
      "fn": "adverbial",
      "text": "after the delivery"
     }
-   ]
+   ],
+   "salah": {
+    "sentence": "Customers received a refund for the damaging goods after the delivery.",
+    "nodes": [
+     {
+      "fn": "subject",
+      "text": "Customers",
+      "cls": "noun"
+     },
+     {
+      "fn": "verb",
+      "text": "received",
+      "cons": "past simple"
+     },
+     {
+      "fn": "object",
+      "text": "a refund",
+      "cls": "noun"
+     },
+     {
+      "fn": "adverbial",
+      "text": "for the damaging goods",
+      "bad": "Barang yang mengalami kerusakan bersifat pasif, jadi memakai \"damaged goods\"; \"damaging\" berarti menyebabkan kerusakan."
+     },
+     {
+      "fn": "adverbial",
+      "text": "after the delivery."
+     }
+    ]
+   }
   },
   {
    "ref": "participles:error:overtime",
@@ -59736,7 +64467,47 @@
      "fn": "adverbial",
      "text": "on the time sheet"
     }
-   ]
+   ],
+   "salah": {
+    "sentence": "Employees worked overtime must record their hours on the time sheet.",
+    "nodes": [
+     {
+      "fn": "subject",
+      "text": "Employees",
+      "cls": "noun"
+     },
+     {
+      "fn": "clause",
+      "cons": "participle aktif (anak kalimat relatif yang diringkas)",
+      "kids": [
+       {
+        "fn": "verb",
+        "text": "worked",
+        "bad": "\"worked\" menjadi kata kerja kedua tanpa penghubung sebelum \"must record\"; harus participle aktif \"working\" (= who work overtime)."
+       },
+       {
+        "fn": "adverbial",
+        "text": "overtime",
+        "cls": "adv"
+       }
+      ]
+     },
+     {
+      "fn": "verb",
+      "text": "must record",
+      "cons": "modal must"
+     },
+     {
+      "fn": "object",
+      "text": "their hours",
+      "cls": "noun"
+     },
+     {
+      "fn": "adverbial",
+      "text": "on the time sheet."
+     }
+    ]
+   }
   },
   {
    "ref": "participles:error:delaying",
@@ -59771,7 +64542,41 @@
      "fn": "adverbial",
      "text": "on Friday"
     }
-   ]
+   ],
+   "salah": {
+    "sentence": "The shipment delaying by the storm will arrive on Friday.",
+    "nodes": [
+     {
+      "fn": "subject",
+      "text": "The shipment",
+      "cls": "noun"
+     },
+     {
+      "fn": "clause",
+      "cons": "participle pasif (anak kalimat relatif yang diringkas)",
+      "kids": [
+       {
+        "fn": "verb",
+        "text": "delaying",
+        "bad": "Pengiriman ditunda oleh badai (pasif), jadi memakai past participle \"delayed\"; \"delaying\" bermakna aktif dan tidak cocok dengan \"by the storm\"."
+       },
+       {
+        "fn": "adverbial",
+        "text": "by the storm"
+       }
+      ]
+     },
+     {
+      "fn": "verb",
+      "text": "will arrive",
+      "cons": "future dengan will"
+     },
+     {
+      "fn": "adverbial",
+      "text": "on Friday."
+     }
+    ]
+   }
   },
   {
    "ref": "participles:error:disappointing",
@@ -59796,7 +64601,32 @@
      "fn": "adverbial",
      "text": "with the quality of the samples"
     }
-   ]
+   ],
+   "salah": {
+    "sentence": "Mr. Tan was disappointing with the quality of the samples.",
+    "nodes": [
+     {
+      "fn": "subject",
+      "text": "Mr. Tan",
+      "cls": "noun"
+     },
+     {
+      "fn": "verb",
+      "text": "was",
+      "cls": "verb"
+     },
+     {
+      "fn": "complement",
+      "text": "disappointing",
+      "cls": "adj",
+      "bad": "Mr. Tan yang merasakan kecewa, jadi harus \"disappointed\"; \"disappointing\" menggambarkan hal yang mengecewakan."
+     },
+     {
+      "fn": "adverbial",
+      "text": "with the quality of the samples."
+     }
+    ]
+   }
   },
   {
    "ref": "participles:error:growing",
@@ -59821,7 +64651,32 @@
      "fn": "adverbial",
      "text": "because of its growing sales"
     }
-   ]
+   ],
+   "salah": {
+    "sentence": "The company is hiring more workers because of its grown sales.",
+    "nodes": [
+     {
+      "fn": "subject",
+      "text": "The company",
+      "cls": "noun"
+     },
+     {
+      "fn": "verb",
+      "text": "is hiring",
+      "cons": "present continuous"
+     },
+     {
+      "fn": "object",
+      "text": "more workers",
+      "cls": "noun"
+     },
+     {
+      "fn": "adverbial",
+      "text": "because of its grown sales.",
+      "bad": "\"grown\" berarti sudah dewasa atau selesai tumbuh; penjualan yang sedang meningkat disebut \"growing sales\"."
+     }
+    ]
+   }
   },
   {
    "ref": "reported:backshift:1",
@@ -62008,7 +66863,53 @@
       }
      ]
     }
-   ]
+   ],
+   "salah": {
+    "sentence": "Ms. Lee said that she will approve the plan the next day.",
+    "nodes": [
+     {
+      "fn": "subject",
+      "text": "Ms. Lee",
+      "cls": "noun"
+     },
+     {
+      "fn": "verb",
+      "text": "said",
+      "cons": "past simple"
+     },
+     {
+      "fn": "clause",
+      "cons": "anak kalimat that (kalimat tidak langsung)",
+      "kids": [
+       {
+        "fn": "connector",
+        "text": "that",
+        "cls": "conj"
+       },
+       {
+        "fn": "subject",
+        "text": "she",
+        "cls": "pron"
+       },
+       {
+        "fn": "verb",
+        "text": "will approve",
+        "bad": "\"will\" belum digeser mundur; setelah \"said\" (lampau) harus \"would approve\"."
+       },
+       {
+        "fn": "object",
+        "text": "the plan",
+        "cls": "noun"
+       },
+       {
+        "fn": "adverbial",
+        "text": "the next day.",
+        "cons": "deiksis: tomorrow menjadi the next day"
+       }
+      ]
+     }
+    ]
+   }
   },
   {
    "ref": "reported:error:2",
@@ -62050,7 +66951,49 @@
       }
      ]
     }
-   ]
+   ],
+   "salah": {
+    "sentence": "Ms. Ito asked me where was the conference room.",
+    "nodes": [
+     {
+      "fn": "subject",
+      "text": "Ms. Ito",
+      "cls": "noun"
+     },
+     {
+      "fn": "verb",
+      "text": "asked",
+      "cons": "past simple"
+     },
+     {
+      "fn": "object",
+      "text": "me",
+      "cls": "pron"
+     },
+     {
+      "fn": "clause",
+      "cons": "pertanyaan tidak langsung (kalimat tanya dilaporkan)",
+      "kids": [
+       {
+        "fn": "adverbial",
+        "text": "where",
+        "cls": "adv"
+       },
+       {
+        "fn": "verb",
+        "text": "was",
+        "cls": "verb",
+        "bad": "Dalam pertanyaan tidak langsung subjek mendahului kata kerja (bukan urutan tanya); harus \"where the conference room was\"."
+       },
+       {
+        "fn": "subject",
+        "text": "the conference room.",
+        "cls": "noun"
+       }
+      ]
+     }
+    ]
+   }
   },
   {
    "ref": "reported:error:3",
@@ -62092,7 +67035,44 @@
       }
      ]
     }
-   ]
+   ],
+   "salah": {
+    "sentence": "Mr. Park told that the shipment had arrived.",
+    "nodes": [
+     {
+      "fn": "subject",
+      "text": "Mr. Park",
+      "cls": "noun"
+     },
+     {
+      "fn": "verb",
+      "text": "told",
+      "cons": "past simple",
+      "bad": "\"tell\" menuntut objek orang sebelum \"that\"; objek \"us\" hilang, seharusnya \"told us that\"."
+     },
+     {
+      "fn": "clause",
+      "cons": "anak kalimat that (kalimat tidak langsung)",
+      "kids": [
+       {
+        "fn": "connector",
+        "text": "that",
+        "cls": "conj"
+       },
+       {
+        "fn": "subject",
+        "text": "the shipment",
+        "cls": "noun"
+       },
+       {
+        "fn": "verb",
+        "text": "had arrived.",
+        "cons": "past perfect (mundur dari present perfect)"
+       }
+      ]
+     }
+    ]
+   }
   },
   {
    "ref": "reported:error:4",
@@ -62139,7 +67119,54 @@
       }
      ]
     }
-   ]
+   ],
+   "salah": {
+    "sentence": "The clerk said me that the room was available.",
+    "nodes": [
+     {
+      "fn": "subject",
+      "text": "The clerk",
+      "cls": "noun"
+     },
+     {
+      "fn": "verb",
+      "text": "said",
+      "cons": "past simple",
+      "bad": "\"say\" tidak langsung diikuti objek orang; harus \"told me\" atau \"said to me\"."
+     },
+     {
+      "fn": "object",
+      "text": "me",
+      "cls": "pron"
+     },
+     {
+      "fn": "clause",
+      "cons": "anak kalimat that (kalimat tidak langsung)",
+      "kids": [
+       {
+        "fn": "connector",
+        "text": "that",
+        "cls": "conj"
+       },
+       {
+        "fn": "subject",
+        "text": "the room",
+        "cls": "noun"
+       },
+       {
+        "fn": "verb",
+        "text": "was",
+        "cls": "verb"
+       },
+       {
+        "fn": "complement",
+        "text": "available.",
+        "cls": "adj"
+       }
+      ]
+     }
+    ]
+   }
   },
   {
    "ref": "reported:error:5",
@@ -62181,7 +67208,48 @@
       }
      ]
     }
-   ]
+   ],
+   "salah": {
+    "sentence": "The accountant asked whether I have checked the figures.",
+    "nodes": [
+     {
+      "fn": "subject",
+      "text": "The accountant",
+      "cls": "noun"
+     },
+     {
+      "fn": "verb",
+      "text": "asked",
+      "cons": "past simple"
+     },
+     {
+      "fn": "clause",
+      "cons": "pertanyaan tidak langsung (kalimat tanya dilaporkan)",
+      "kids": [
+       {
+        "fn": "connector",
+        "text": "whether",
+        "cls": "conj"
+       },
+       {
+        "fn": "subject",
+        "text": "I",
+        "cls": "pron"
+       },
+       {
+        "fn": "verb",
+        "text": "have checked",
+        "bad": "\"have checked\" belum digeser mundur; setelah \"asked\" (lampau) harus past perfect \"had checked\"."
+       },
+       {
+        "fn": "object",
+        "text": "the figures.",
+        "cls": "noun"
+       }
+      ]
+     }
+    ]
+   }
   },
   {
    "ref": "reported:error:6",
@@ -62222,7 +67290,47 @@
       }
      ]
     }
-   ]
+   ],
+   "salah": {
+    "sentence": "Ms. Cruz asked the staff submitting their reports by Friday.",
+    "nodes": [
+     {
+      "fn": "subject",
+      "text": "Ms. Cruz",
+      "cls": "noun"
+     },
+     {
+      "fn": "verb",
+      "text": "asked",
+      "cons": "past simple"
+     },
+     {
+      "fn": "object",
+      "text": "the staff",
+      "cls": "noun"
+     },
+     {
+      "fn": "clause",
+      "cons": "to-infinitive (perintah dilaporkan)",
+      "kids": [
+       {
+        "fn": "verb",
+        "text": "submitting",
+        "bad": "Setelah \"ask\" + orang harus to-infinitive (to submit), bukan bentuk -ing \"submitting\"."
+       },
+       {
+        "fn": "object",
+        "text": "their reports",
+        "cls": "noun"
+       },
+       {
+        "fn": "adverbial",
+        "text": "by Friday."
+       }
+      ]
+     }
+    ]
+   }
   },
   {
    "ref": "reported:error:7",
@@ -62274,7 +67382,59 @@
       }
      ]
     }
-   ]
+   ],
+   "salah": {
+    "sentence": "Mr. Lee told Ms. Wu that I would call her the next day.",
+    "nodes": [
+     {
+      "fn": "subject",
+      "text": "Mr. Lee",
+      "cls": "noun"
+     },
+     {
+      "fn": "verb",
+      "text": "told",
+      "cons": "past simple"
+     },
+     {
+      "fn": "object",
+      "text": "Ms. Wu",
+      "cls": "noun"
+     },
+     {
+      "fn": "clause",
+      "cons": "anak kalimat that (kalimat tidak langsung)",
+      "kids": [
+       {
+        "fn": "connector",
+        "text": "that",
+        "cls": "conj"
+       },
+       {
+        "fn": "subject",
+        "text": "I",
+        "cls": "pron",
+        "bad": "Pelapor menyebut Mr. Lee sebagai orang ketiga, jadi pronoun \"I\" harus disesuaikan menjadi \"he\"."
+       },
+       {
+        "fn": "verb",
+        "text": "would call",
+        "cons": "would: mundur dari will"
+       },
+       {
+        "fn": "object",
+        "text": "her",
+        "cls": "pron"
+       },
+       {
+        "fn": "adverbial",
+        "text": "the next day.",
+        "cons": "deiksis: tomorrow menjadi the next day"
+       }
+      ]
+     }
+    ]
+   }
   },
   {
    "ref": "reported:error:8",
@@ -62316,7 +67476,48 @@
       }
      ]
     }
-   ]
+   ],
+   "salah": {
+    "sentence": "Ms. Ray said that the audit had ended yesterday.",
+    "nodes": [
+     {
+      "fn": "subject",
+      "text": "Ms. Ray",
+      "cls": "noun"
+     },
+     {
+      "fn": "verb",
+      "text": "said",
+      "cons": "past simple"
+     },
+     {
+      "fn": "clause",
+      "cons": "anak kalimat that (kalimat tidak langsung)",
+      "kids": [
+       {
+        "fn": "connector",
+        "text": "that",
+        "cls": "conj"
+       },
+       {
+        "fn": "subject",
+        "text": "the audit",
+        "cls": "noun"
+       },
+       {
+        "fn": "verb",
+        "text": "had ended",
+        "cons": "past perfect (mundur dari past simple)"
+       },
+       {
+        "fn": "adverbial",
+        "text": "yesterday.",
+        "bad": "Dalam laporan di waktu lain, penunjuk waktu \"yesterday\" harus diganti menjadi \"the day before\"."
+       }
+      ]
+     }
+    ]
+   }
   },
   {
    "ref": "reported:why:1",
