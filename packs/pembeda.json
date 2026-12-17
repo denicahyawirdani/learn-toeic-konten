@@ -1,0 +1,4184 @@
+{
+ "contrasts": [
+  {
+   "id": "say-tell",
+   "title": "say, tell, speak, talk",
+   "words": [
+    {
+     "w": "say",
+     "meaning": "mengatakan (isi ucapan)",
+     "nuance": "Fokus pada kata-kata yang diucapkan; tidak butuh penerima langsung: say hello, say that ...",
+     "formality": "netral",
+     "ex": [
+      "She said that the meeting was cancelled.",
+      "Dia mengatakan bahwa rapat dibatalkan."
+     ]
+    },
+    {
+     "w": "tell",
+     "meaning": "memberi tahu (kepada seseorang)",
+     "nuance": "Selalu diikuti penerima: tell someone something. Juga dipakai pada tell the truth, tell a story.",
+     "formality": "netral",
+     "ex": [
+      "Please tell me when the shipment arrives.",
+      "Tolong beri tahu saya kapan kiriman tiba."
+     ]
+    },
+    {
+     "w": "speak",
+     "meaning": "berbicara; menguasai bahasa",
+     "nuance": "Menekankan tindakan berbicara atau kemampuan bahasa; sering dengan to/with atau about: speak to the manager.",
+     "formality": "formal",
+     "ex": [
+      "The director will speak at the conference tomorrow.",
+      "Direktur akan berbicara di konferensi besok."
+     ]
+    },
+    {
+     "w": "talk",
+     "meaning": "bercakap-cakap, mengobrol",
+     "nuance": "Lebih santai dan dua arah; sering dengan to/with atau about: talk about the budget.",
+     "formality": "santai",
+     "ex": [
+      "We need to talk about the new schedule.",
+      "Kita perlu membicarakan jadwal baru."
+     ]
+    }
+   ],
+   "swap": "sebagian",
+   "shift": "*He said me the news* salah; harus *He told me the news* atau *He said to me ...*. Speak dan talk tidak diikuti kalimat langsung/that-clause seperti say.",
+   "note": "Bila ada penerima langsung tanpa to, pilih tell. Bila hanya isi ucapan atau kalimat kutipan, pilih say.",
+   "review": "ai"
+  },
+  {
+   "id": "affect-effect",
+   "title": "affect, effect",
+   "words": [
+    {
+     "w": "affect",
+     "meaning": "memengaruhi (kata kerja)",
+     "nuance": "Umumnya kata kerja: affect something = berdampak pada sesuatu.",
+     "formality": "netral",
+     "ex": [
+      "The delay will affect our delivery schedule.",
+      "Keterlambatan itu akan memengaruhi jadwal pengiriman kami."
+     ]
+    },
+    {
+     "w": "effect",
+     "meaning": "dampak, pengaruh (kata benda)",
+     "nuance": "Umumnya kata benda, sering didahului the/an atau have an effect on.",
+     "formality": "netral",
+     "ex": [
+      "The new policy had a positive effect on sales.",
+      "Kebijakan baru itu berdampak positif pada penjualan."
+     ]
+    }
+   ],
+   "swap": "tidak",
+   "shift": "Bila tertukar, jenis kata salah: *The delay will effect us* (sebagai kata kerja biasa) atau *an affect on sales* keliru dalam kalimat umum.",
+   "note": "Cek kelas kata di slot soal: kata kerja setelah will/to biasanya affect; setelah a/the/an biasanya effect.",
+   "review": "ai"
+  },
+  {
+   "id": "beside-besides",
+   "title": "beside, besides, except",
+   "words": [
+    {
+     "w": "beside",
+     "meaning": "di samping, di sebelah",
+     "nuance": "Preposisi tempat.",
+     "formality": "netral",
+     "ex": [
+      "The printer is beside the front desk.",
+      "Printer itu ada di samping meja resepsionis."
+     ]
+    },
+    {
+     "w": "besides",
+     "meaning": "selain itu; selain (itu juga)",
+     "nuance": "Bermakna 'ditambah'; bisa preposisi atau adverbia pembuka kalimat.",
+     "formality": "netral",
+     "ex": [
+      "Besides English, she speaks Spanish and French.",
+      "Selain bahasa Inggris, dia berbicara bahasa Spanyol dan Prancis."
+     ]
+    },
+    {
+     "w": "except",
+     "meaning": "kecuali",
+     "nuance": "Mengeluarkan sesuatu dari kelompok: everyone except ...",
+     "formality": "netral",
+     "ex": [
+      "All employees except interns must attend the training.",
+      "Semua karyawan kecuali peserta magang wajib mengikuti pelatihan."
+     ]
+    }
+   ],
+   "swap": "tidak",
+   "shift": "Beside = tempat; besides = tambahan; except = pengecualian. Bila tertukar, makna berubah total atau kalimat tidak logis.",
+   "note": "Jika ada s di akhir (besides) pikirkan 'selain/ditambah'. Untuk 'semua kecuali', pakai except.",
+   "review": "ai"
+  },
+  {
+   "id": "lie-lay",
+   "title": "lie, lay",
+   "words": [
+    {
+     "w": "lie",
+     "meaning": "berbaring; terletak",
+     "nuance": "Tidak punya objek: lie on, lie in. Bentuk lampau lay.",
+     "formality": "netral",
+     "ex": [
+      "The documents lie on the table in the conference room.",
+      "Dokumen-dokumen itu terletak di meja ruang rapat."
+     ]
+    },
+    {
+     "w": "lay",
+     "meaning": "meletakkan, membaringkan",
+     "nuance": "Butuh objek: lay something somewhere. Bentuk lampaunya laid.",
+     "formality": "netral",
+     "ex": [
+      "Please lay the brochures on the front desk.",
+      "Tolong letakkan brosur itu di meja depan."
+     ]
+    }
+   ],
+   "swap": "tidak",
+   "shift": "Lie tanpa objek, lay dengan objek. *lay on the table* tanpa objek salah; *lie the papers* juga salah.",
+   "note": "Ada objek langsung setelah kata kerja: lay. Tanpa objek: lie.",
+   "review": "ai"
+  },
+  {
+   "id": "rise-raise",
+   "title": "rise, raise, arise",
+   "words": [
+    {
+     "w": "rise",
+     "meaning": "naik (dengan sendirinya)",
+     "nuance": "Tidak punya objek: Prices rise.",
+     "formality": "netral",
+     "ex": [
+      "Prices are expected to rise next quarter.",
+      "Harga diperkirakan naik pada kuartal depan."
+     ]
+    },
+    {
+     "w": "raise",
+     "meaning": "menaikkan, mengangkat",
+     "nuance": "Butuh objek: raise prices, raise funds.",
+     "formality": "netral",
+     "ex": [
+      "The company decided to raise its prices in March.",
+      "Perusahaan memutuskan menaikkan harganya pada bulan Maret."
+     ]
+    },
+    {
+     "w": "arise",
+     "meaning": "timbul, muncul (masalah)",
+     "nuance": "Dipakai untuk masalah/kesempatan yang muncul; tanpa objek.",
+     "formality": "formal",
+     "ex": [
+      "If any problems arise, please contact the manager.",
+      "Jika ada masalah yang timbul, silakan hubungi manajer."
+     ]
+    }
+   ],
+   "swap": "tidak",
+   "shift": "*Prices raise* salah (raise butuh objek); *They rise prices* salah. Arise bukan 'menaikkan'.",
+   "note": "Kata kerja + objek: raise. Tanpa objek (naik sendiri): rise. Masalah yang muncul: arise.",
+   "review": "ai"
+  },
+  {
+   "id": "much-many",
+   "title": "much, many",
+   "words": [
+    {
+     "w": "much",
+     "meaning": "banyak (tak terhitung)",
+     "nuance": "Dengan benda tak terhitung: much time, much money. Sering dalam kalimat negatif/tanya.",
+     "formality": "netral",
+     "ex": [
+      "We do not have much time before the deadline.",
+      "Kami tidak punya banyak waktu sebelum tenggat."
+     ]
+    },
+    {
+     "w": "many",
+     "meaning": "banyak (terhitung)",
+     "nuance": "Dengan benda jamak terhitung: many people, many files.",
+     "formality": "netral",
+     "ex": [
+      "Many customers have asked about the new model.",
+      "Banyak pelanggan menanyakan model baru itu."
+     ]
+    }
+   ],
+   "swap": "tidak",
+   "shift": "*much customers* salah; *many information* salah.",
+   "note": "Lihat kata bendanya: information, equipment, advice -> much. Benda jamak seperti employees -> many.",
+   "review": "ai"
+  },
+  {
+   "id": "few-little",
+   "title": "few, little",
+   "words": [
+    {
+     "w": "few",
+     "meaning": "sedikit (terhitung) / hanya sedikit",
+     "nuance": "Dengan jamak terhitung; a few = beberapa (positif), few = hampir tidak ada.",
+     "formality": "netral",
+     "ex": [
+      "Few applicants have the required experience.",
+      "Hanya sedikit pelamar yang punya pengalaman yang disyaratkan."
+     ]
+    },
+    {
+     "w": "little",
+     "meaning": "sedikit (tak terhitung)",
+     "nuance": "Dengan tak terhitung; a little = ada sedikit, little = nyaris tidak ada.",
+     "formality": "netral",
+     "ex": [
+      "There is little information about the new policy.",
+      "Hanya ada sedikit informasi tentang kebijakan baru."
+     ]
+    }
+   ],
+   "swap": "tidak",
+   "shift": "*few information* salah; *little employees* salah.",
+   "note": "Jamak -> few; tak terhitung (information, time, money) -> little. Tanpa 'a' nuansanya negatif.",
+   "review": "ai"
+  },
+  {
+   "id": "already-yet-still",
+   "title": "already, yet, still",
+   "words": [
+    {
+     "w": "already",
+     "meaning": "sudah (lebih cepat dari dugaan)",
+     "nuance": "Kalimat positif; letak di tengah atau akhir kalimat.",
+     "formality": "netral",
+     "ex": [
+      "The report has already been sent to the client.",
+      "Laporan itu sudah dikirim ke klien."
+     ]
+    },
+    {
+     "w": "yet",
+     "meaning": "belum / sudah (dalam tanya)",
+     "nuance": "Kalimat negatif dan tanya, umumnya di akhir.",
+     "formality": "netral",
+     "ex": [
+      "Have you received the invoice yet?",
+      "Apakah Anda sudah menerima faktur itu?"
+     ]
+    },
+    {
+     "w": "still",
+     "meaning": "masih",
+     "nuance": "Aktivitas masih berlangsung; di tengah kalimat.",
+     "formality": "netral",
+     "ex": [
+      "The manager is still reviewing the proposal.",
+      "Manajer masih meninjau proposal itu."
+     ]
+    }
+   ],
+   "swap": "tidak",
+   "shift": "*I have not finished still* salah; *She has yet arrived* (positif) tidak lazim.",
+   "note": "Negatif/tanya + akhir kalimat -> yet; positif sudah -> already; 'masih' -> still.",
+   "review": "ai"
+  },
+  {
+   "id": "since-for-ago",
+   "title": "since, for, ago",
+   "words": [
+    {
+     "w": "since",
+     "meaning": "sejak (titik waktu)",
+     "nuance": "Dengan titik awal; kalimat pada perfect: since 2020, since Monday.",
+     "formality": "netral",
+     "ex": [
+      "She has worked here since 2019.",
+      "Dia bekerja di sini sejak 2019."
+     ]
+    },
+    {
+     "w": "for",
+     "meaning": "selama (durasi)",
+     "nuance": "Dengan lama waktu: for three years.",
+     "formality": "netral",
+     "ex": [
+      "We have used this software for five years.",
+      "Kami sudah memakai perangkat lunak ini selama lima tahun."
+     ]
+    },
+    {
+     "w": "ago",
+     "meaning": "... yang lalu",
+     "nuance": "Dengan waktu lampau sederhana; tidak dengan perfect.",
+     "formality": "netral",
+     "ex": [
+      "The contract was signed two weeks ago.",
+      "Kontrak itu ditandatangani dua minggu yang lalu."
+     ]
+    }
+   ],
+   "swap": "tidak",
+   "shift": "*since three years* salah; *for 2019* salah; *has signed two weeks ago* salah karena ago tidak dipakai dengan present perfect.",
+   "note": "Titik waktu -> since; durasi -> for; ago + simple past.",
+   "review": "ai"
+  },
+  {
+   "id": "during-while-for",
+   "title": "during, while, for",
+   "words": [
+    {
+     "w": "during",
+     "meaning": "selama (diikuti kata benda)",
+     "nuance": "Diikuti frasa benda: during the meeting.",
+     "formality": "netral",
+     "ex": [
+      "Please keep your phones off during the presentation.",
+      "Mohon matikan ponsel Anda selama presentasi."
+     ]
+    },
+    {
+     "w": "while",
+     "meaning": "sementara (diikuti klausa)",
+     "nuance": "Diikuti klausa atau V-ing: while we wait.",
+     "formality": "netral",
+     "ex": [
+      "Please wait here while I check the schedule.",
+      "Tolong tunggu di sini sementara saya memeriksa jadwal."
+     ]
+    },
+    {
+     "w": "for",
+     "meaning": "selama (lama waktu)",
+     "nuance": "Diikuti ukuran waktu: for two hours.",
+     "formality": "netral",
+     "ex": [
+      "The system was down for two hours.",
+      "Sistem itu mati selama dua jam."
+     ]
+    }
+   ],
+   "swap": "tidak",
+   "shift": "*during we wait* salah (during perlu kata benda); *while the meeting* salah (while perlu klausa); *during two hours* salah.",
+   "note": "Kata benda peristiwa -> during; subjek + kata kerja -> while; angka + satuan waktu -> for.",
+   "review": "ai"
+  },
+  {
+   "id": "between-among",
+   "title": "between, among",
+   "words": [
+    {
+     "w": "between",
+     "meaning": "di antara (dua/beberapa hal tertentu)",
+     "nuance": "Biasanya dua pihak; juga beberapa hal yang dianggap terpisah.",
+     "formality": "netral",
+     "ex": [
+      "The meeting is between the sales and marketing teams.",
+      "Rapat itu antara tim penjualan dan tim pemasaran."
+     ]
+    },
+    {
+     "w": "among",
+     "meaning": "di antara (kelompok umum)",
+     "nuance": "Tiga atau lebih sebagai kelompok.",
+     "formality": "netral",
+     "ex": [
+      "She is among the top performers in the company.",
+      "Dia termasuk di antara karyawan berkinerja terbaik di perusahaan."
+     ]
+    }
+   ],
+   "swap": "sebagian",
+   "shift": "Bila tertukar, makna 'dua pihak' vs 'kelompok' bergeser; *among the two companies* terdengar janggal.",
+   "note": "Dua pihak jelas -> between; kelompok besar atau umum -> among. between A and B.",
+   "review": "ai"
+  },
+  {
+   "id": "by-until",
+   "title": "by, until",
+   "words": [
+    {
+     "w": "by",
+     "meaning": "paling lambat (batas waktu)",
+     "nuance": "Tindakan selesai sebelum/saat batas: by Friday.",
+     "formality": "netral",
+     "ex": [
+      "Please submit the form by Friday.",
+      "Mohon kirim formulir itu paling lambat hari Jumat."
+     ]
+    },
+    {
+     "w": "until",
+     "meaning": "sampai (berlangsung terus)",
+     "nuance": "Tindakan berlangsung terus hingga titik waktu: until Friday.",
+     "formality": "netral",
+     "ex": [
+      "The store will stay open until nine o'clock.",
+      "Toko akan buka sampai pukul sembilan."
+     ]
+    }
+   ],
+   "swap": "tidak",
+   "shift": "*submit by Friday* = paling lambat Jumat; *submit until Friday* berubah jadi kegiatan terus-menerus sampai Jumat, tidak logis untuk satu kali kirim.",
+   "note": "Tenggat satu kali -> by; kegiatan berlanjut -> until.",
+   "review": "ai"
+  },
+  {
+   "id": "as-like",
+   "title": "as, like",
+   "words": [
+    {
+     "w": "as",
+     "meaning": "sebagai; seperti (diikuti klausa)",
+     "nuance": "Menyebut peran: work as a manager; atau as + klausa.",
+     "formality": "netral",
+     "ex": [
+      "She works as a project manager at the firm.",
+      "Dia bekerja sebagai manajer proyek di perusahaan itu."
+     ]
+    },
+    {
+     "w": "like",
+     "meaning": "seperti (diikuti kata benda)",
+     "nuance": "Perbandingan: looks like, such as.",
+     "formality": "netral",
+     "ex": [
+      "The new office looks like a modern hotel.",
+      "Kantor baru itu tampak seperti hotel modern."
+     ]
+    }
+   ],
+   "swap": "tidak",
+   "shift": "*work like a manager* berarti 'bekerja seperti manajer' (bukan benar-benar manajer); *looks as a hotel* salah.",
+   "note": "Peran/jabatan sebenarnya -> as. Perumpamaan dengan kata benda -> like.",
+   "review": "ai"
+  },
+  {
+   "id": "other-another",
+   "title": "other, another",
+   "words": [
+    {
+     "w": "other",
+     "meaning": "lain (jamak/tak terhitung, atau dengan the)",
+     "nuance": "Dengan jamak: other offices; the other = sisanya.",
+     "formality": "netral",
+     "ex": [
+      "We also have other branches in Asia.",
+      "Kami juga punya cabang lain di Asia."
+     ]
+    },
+    {
+     "w": "another",
+     "meaning": "satu lagi, yang lain (tunggal)",
+     "nuance": "Hanya dengan benda tunggal terhitung: another option.",
+     "formality": "netral",
+     "ex": [
+      "Could you send me another copy of the contract?",
+      "Bisakah Anda mengirim satu salinan kontrak lagi?"
+     ]
+    }
+   ],
+   "swap": "tidak",
+   "shift": "*another offices* salah; *other option* (tunggal tanpa the) salah.",
+   "note": "Benda tunggal -> another; benda jamak -> other. Ingat: an + other = another.",
+   "review": "ai"
+  },
+  {
+   "id": "so-such",
+   "title": "so, such",
+   "words": [
+    {
+     "w": "so",
+     "meaning": "sangat (+ adjektiva/adverbia)",
+     "nuance": "so + adj/adv + that: so busy that ...",
+     "formality": "netral",
+     "ex": [
+      "The line was so long that we left early.",
+      "Antreannya begitu panjang sehingga kami pulang lebih awal."
+     ]
+    },
+    {
+     "w": "such",
+     "meaning": "begitu (+ frasa benda)",
+     "nuance": "such + (a) + adj + noun.",
+     "formality": "netral",
+     "ex": [
+      "It was such a long line that we left early.",
+      "Antreannya begitu panjang sehingga kami pulang lebih awal."
+     ]
+    }
+   ],
+   "swap": "tidak",
+   "shift": "*so a long line* dan *such long* (tanpa kata benda) salah.",
+   "note": "Setelah kata sifat saja -> so; setelah (a) + kata sifat + kata benda -> such.",
+   "review": "ai"
+  },
+  {
+   "id": "too-enough-very",
+   "title": "too, enough, very",
+   "words": [
+    {
+     "w": "too",
+     "meaning": "terlalu (berlebihan, bermakna negatif)",
+     "nuance": "too + adj (+ to V): hasil negatif.",
+     "formality": "netral",
+     "ex": [
+      "The price is too high for our budget.",
+      "Harganya terlalu tinggi untuk anggaran kami."
+     ]
+    },
+    {
+     "w": "enough",
+     "meaning": "cukup",
+     "nuance": "Setelah adjektiva, sebelum kata benda: big enough, enough time.",
+     "formality": "netral",
+     "ex": [
+      "The room is large enough for fifty people.",
+      "Ruangan itu cukup besar untuk lima puluh orang."
+     ]
+    },
+    {
+     "w": "very",
+     "meaning": "sangat (penguat netral)",
+     "nuance": "Tidak mengandung 'berlebihan'; tidak dengan kata sifat ekstrem atau bentuk perbandingan: very good.",
+     "formality": "netral",
+     "ex": [
+      "The presentation was very informative.",
+      "Presentasi itu sangat informatif."
+     ]
+    }
+   ],
+   "swap": "tidak",
+   "shift": "*too good* berarti berlebihan (negatif); *very high to afford* salah, harus too high to afford.",
+   "note": "Hasil negatif/'terlalu' -> too; cukup -> enough (setelah kata sifat); sekadar 'sangat' -> very.",
+   "review": "ai"
+  },
+  {
+   "id": "hardly-barely",
+   "title": "hardly, barely, rarely, seldom",
+   "words": [
+    {
+     "w": "hardly",
+     "meaning": "hampir tidak",
+     "nuance": "Mengandung makna negatif; jangan tambahkan not: hardly any.",
+     "formality": "netral",
+     "ex": [
+      "There is hardly any time left before the deadline.",
+      "Hampir tidak ada waktu tersisa sebelum tenggat."
+     ]
+    },
+    {
+     "w": "barely",
+     "meaning": "nyaris tidak, baru saja",
+     "nuance": "Sesuatu terjadi dengan susah payah.",
+     "formality": "netral",
+     "ex": [
+      "We barely finished the report in time.",
+      "Kami nyaris tidak sempat menyelesaikan laporan tepat waktu."
+     ]
+    },
+    {
+     "w": "rarely",
+     "meaning": "jarang",
+     "nuance": "Frekuensi: hampir tidak pernah.",
+     "formality": "netral",
+     "ex": [
+      "He rarely arrives late for meetings.",
+      "Dia jarang terlambat datang ke rapat."
+     ]
+    },
+    {
+     "w": "seldom",
+     "meaning": "jarang",
+     "nuance": "Makna sama dengan rarely, agak lebih formal.",
+     "formality": "formal",
+     "ex": [
+      "Our supervisor seldom changes the schedule.",
+      "Atasan kami jarang mengubah jadwal."
+     ]
+    }
+   ],
+   "swap": "sebagian",
+   "shift": "Hardly/barely bermakna negatif sehingga tidak dipakai dengan not; rarely dan seldom adalah adverbia frekuensi. *I don't hardly* salah.",
+   "note": "Kata-kata ini sudah negatif: jangan pasang not/never lagi. Hardly dan barely tentang tingkat; rarely dan seldom tentang frekuensi.",
+   "review": "ai"
+  },
+  {
+   "id": "either-neither-both",
+   "title": "either, neither, both",
+   "words": [
+    {
+     "w": "either",
+     "meaning": "salah satu (dari dua); either ... or",
+     "nuance": "either A or B = A atau B.",
+     "formality": "netral",
+     "ex": [
+      "You can pay either by cash or by credit card.",
+      "Anda dapat membayar dengan tunai atau kartu kredit."
+     ]
+    },
+    {
+     "w": "neither",
+     "meaning": "tidak satu pun (dari dua)",
+     "nuance": "Makna negatif; neither ... nor; kata kerja positif.",
+     "formality": "netral",
+     "ex": [
+      "Neither candidate has enough experience.",
+      "Tak satu pun kandidat punya pengalaman cukup."
+     ]
+    },
+    {
+     "w": "both",
+     "meaning": "keduanya",
+     "nuance": "both A and B, kata kerja jamak.",
+     "formality": "netral",
+     "ex": [
+      "Both managers approved the plan.",
+      "Kedua manajer menyetujui rencana itu."
+     ]
+    }
+   ],
+   "swap": "tidak",
+   "shift": "Both ... and ... (keduanya ada); either ... or (salah satu); neither ... nor (tidak keduanya). *both A or B* salah.",
+   "note": "Pasangan tetap: both-and, either-or, neither-nor. Neither sudah negatif, jangan tambah not.",
+   "review": "ai"
+  },
+  {
+   "id": "ever-never-always",
+   "title": "ever, never, always",
+   "words": [
+    {
+     "w": "ever",
+     "meaning": "pernah/sama sekali (tanya & negatif)",
+     "nuance": "Dalam tanya, if, dan setelah bentuk superlatif: the best I have ever seen.",
+     "formality": "netral",
+     "ex": [
+      "Have you ever visited our Singapore office?",
+      "Apakah Anda pernah mengunjungi kantor kami di Singapura?"
+     ]
+    },
+    {
+     "w": "never",
+     "meaning": "tidak pernah",
+     "nuance": "Sudah negatif; jangan pakai not.",
+     "formality": "netral",
+     "ex": [
+      "She has never missed a deadline.",
+      "Dia tidak pernah melewatkan tenggat."
+     ]
+    },
+    {
+     "w": "always",
+     "meaning": "selalu",
+     "nuance": "Frekuensi seratus persen; sebelum kata kerja utama.",
+     "formality": "netral",
+     "ex": [
+      "Our team always responds within one hour.",
+      "Tim kami selalu membalas dalam satu jam."
+     ]
+    }
+   ],
+   "swap": "tidak",
+   "shift": "*She has not never ...* salah (negatif ganda); *Have you never visited* mengubah nada tanya.",
+   "note": "Never sudah negatif. Ever dipakai di tanya dan negatif/superlatif, bukan di kalimat positif biasa.",
+   "review": "ai"
+  },
+  {
+   "id": "economic-economical",
+   "title": "economic, economical, historic, historical",
+   "words": [
+    {
+     "w": "economic",
+     "meaning": "bersifat ekonomi (perekonomian)",
+     "nuance": "Berkaitan dengan ekonomi: economic growth.",
+     "formality": "netral",
+     "ex": [
+      "The economic outlook is positive for next year.",
+      "Prospek ekonomi tahun depan positif."
+     ]
+    },
+    {
+     "w": "economical",
+     "meaning": "hemat, irit",
+     "nuance": "Murah atau tidak boros: an economical car.",
+     "formality": "netral",
+     "ex": [
+      "This model is economical because it uses little fuel.",
+      "Model ini irit karena memakai sedikit bahan bakar."
+     ]
+    },
+    {
+     "w": "historic",
+     "meaning": "bersejarah, penting dalam sejarah",
+     "nuance": "Peristiwa atau tempat bernilai sejarah.",
+     "formality": "netral",
+     "ex": [
+      "The historic building was turned into a hotel.",
+      "Bangunan bersejarah itu diubah menjadi hotel."
+     ]
+    },
+    {
+     "w": "historical",
+     "meaning": "berkaitan dengan sejarah",
+     "nuance": "Terkait masa lalu atau penelitian sejarah.",
+     "formality": "netral",
+     "ex": [
+      "We reviewed the historical sales data.",
+      "Kami meninjau data penjualan historis."
+     ]
+    }
+   ],
+   "swap": "tidak",
+   "shift": "Pasangan beda makna: economic (ekonomi) vs economical (hemat); historic (penting) vs historical (terkait sejarah).",
+   "note": "Jika maknanya hemat -> economical; jika tentang perekonomian -> economic.",
+   "review": "ai"
+  },
+  {
+   "id": "wait-expect-hope",
+   "title": "wait, expect, hope",
+   "words": [
+    {
+     "w": "wait",
+     "meaning": "menunggu",
+     "nuance": "wait for something/someone; wait to V.",
+     "formality": "netral",
+     "ex": [
+      "We are waiting for the supplier's reply.",
+      "Kami menunggu balasan pemasok."
+     ]
+    },
+    {
+     "w": "expect",
+     "meaning": "mengharapkan, memperkirakan",
+     "nuance": "Percaya sesuatu akan terjadi: expect someone to V.",
+     "formality": "netral",
+     "ex": [
+      "We expect the shipment to arrive on Monday.",
+      "Kami memperkirakan kiriman itu tiba hari Senin."
+     ]
+    },
+    {
+     "w": "hope",
+     "meaning": "berharap",
+     "nuance": "hope to V / hope that ...; tidak dengan objek + to V.",
+     "formality": "netral",
+     "ex": [
+      "I hope to see you at the conference.",
+      "Saya berharap bertemu Anda di konferensi."
+     ]
+    }
+   ],
+   "swap": "tidak",
+   "shift": "*wait the reply* salah (harus wait for); *hope him to come* salah, harus expect him to come.",
+   "note": "Wait for + benda. Expect someone to V. Hope to V / hope that.",
+   "review": "ai"
+  },
+  {
+   "id": "although-despite-however",
+   "title": "although, despite, however",
+   "words": [
+    {
+     "w": "although",
+     "meaning": "meskipun (diikuti klausa)",
+     "nuance": "Diikuti subjek + kata kerja.",
+     "formality": "netral",
+     "ex": [
+      "Although it rained, the event went on as planned.",
+      "Meskipun hujan, acara berjalan sesuai rencana."
+     ]
+    },
+    {
+     "w": "despite",
+     "meaning": "walaupun, terlepas dari (diikuti kata benda)",
+     "nuance": "Diikuti kata benda/V-ing; tanpa of.",
+     "formality": "netral",
+     "ex": [
+      "Despite the rain, the event went on as planned.",
+      "Terlepas dari hujan, acara berjalan sesuai rencana."
+     ]
+    },
+    {
+     "w": "however",
+     "meaning": "namun (kata penghubung antarkalimat)",
+     "nuance": "Biasanya diapit titik koma atau koma.",
+     "formality": "netral",
+     "ex": [
+      "The offer is attractive; however, the deadline is very short.",
+      "Penawarannya menarik; namun, tenggatnya sangat singkat."
+     ]
+    }
+   ],
+   "swap": "tidak",
+   "shift": "*Despite it rained* salah; *Although the rain* salah; *however* tidak menyambung klausa tanpa tanda baca.",
+   "note": "Klausa lengkap -> although; kata benda -> despite; antarkalimat -> however.",
+   "review": "ai"
+  },
+  {
+   "id": "because-due-owing",
+   "title": "because, due, owing",
+   "words": [
+    {
+     "w": "because",
+     "meaning": "karena (diikuti klausa)",
+     "nuance": "Diikuti subjek + kata kerja.",
+     "formality": "netral",
+     "ex": [
+      "The flight was delayed because the weather was bad.",
+      "Penerbangan ditunda karena cuaca buruk."
+     ]
+    },
+    {
+     "w": "due",
+     "meaning": "karena (due to + kata benda)",
+     "nuance": "Dipakai sebagai due to.",
+     "formality": "formal",
+     "ex": [
+      "The delay was due to heavy traffic.",
+      "Keterlambatan itu disebabkan oleh lalu lintas padat."
+     ]
+    },
+    {
+     "w": "owing",
+     "meaning": "karena (owing to + kata benda)",
+     "nuance": "Dipakai sebagai owing to; agak formal.",
+     "formality": "formal",
+     "ex": [
+      "Owing to a technical problem, the seminar was postponed.",
+      "Karena masalah teknis, seminar ditunda."
+     ]
+    }
+   ],
+   "swap": "tidak",
+   "shift": "*because the traffic* salah; *due to the weather was bad* salah.",
+   "note": "Klausa -> because. Kata benda -> due to / owing to.",
+   "review": "ai"
+  },
+  {
+   "id": "amount-number",
+   "title": "amount, number",
+   "words": [
+    {
+     "w": "amount",
+     "meaning": "jumlah (tak terhitung)",
+     "nuance": "Dengan benda tak terhitung: amount of money/time.",
+     "formality": "netral",
+     "ex": [
+      "A large amount of money was spent on advertising.",
+      "Sejumlah besar uang dihabiskan untuk iklan."
+     ]
+    },
+    {
+     "w": "number",
+     "meaning": "jumlah (terhitung)",
+     "nuance": "Dengan benda jamak: number of employees.",
+     "formality": "netral",
+     "ex": [
+      "A large number of employees attended the workshop.",
+      "Banyak karyawan menghadiri lokakarya itu."
+     ]
+    }
+   ],
+   "swap": "tidak",
+   "shift": "*amount of employees* dan *number of money* salah.",
+   "note": "Benda terhitung -> number; benda tak terhitung -> amount.",
+   "review": "ai"
+  },
+  {
+   "id": "lately-recently",
+   "title": "lately, recently",
+   "words": [
+    {
+     "w": "lately",
+     "meaning": "akhir-akhir ini",
+     "nuance": "Biasanya dengan present perfect atau tense berkelanjutan; tidak untuk satu kejadian tertentu.",
+     "formality": "netral",
+     "ex": [
+      "Sales have been increasing lately.",
+      "Penjualan meningkat akhir-akhir ini."
+     ]
+    },
+    {
+     "w": "recently",
+     "meaning": "baru-baru ini",
+     "nuance": "Bisa dengan simple past atau perfect.",
+     "formality": "netral",
+     "ex": [
+      "We recently moved to a larger office.",
+      "Kami baru-baru ini pindah ke kantor yang lebih besar."
+     ]
+    }
+   ],
+   "swap": "sebagian",
+   "shift": "Lately dipakai untuk periode hingga sekarang; recently juga untuk peristiwa tunggal lampau. *We lately moved* janggal.",
+   "note": "Past simple untuk satu peristiwa: recently. Lately cocok dengan present perfect.",
+   "review": "ai"
+  },
+  {
+   "id": "further-farther",
+   "title": "further, farther",
+   "words": [
+    {
+     "w": "further",
+     "meaning": "lebih lanjut; lebih jauh (kiasan)",
+     "nuance": "Tambahan atau lanjutan: further information.",
+     "formality": "netral",
+     "ex": [
+      "For further information, please visit our website.",
+      "Untuk informasi lebih lanjut, silakan kunjungi situs web kami."
+     ]
+    },
+    {
+     "w": "farther",
+     "meaning": "lebih jauh (jarak fisik)",
+     "nuance": "Jarak fisik.",
+     "formality": "netral",
+     "ex": [
+      "The hotel is farther from the station than I expected.",
+      "Hotel itu lebih jauh dari stasiun daripada yang saya duga."
+     ]
+    }
+   ],
+   "swap": "sebagian",
+   "shift": "Further juga dipakai untuk jarak, tetapi farther hanya jarak fisik: *farther information* salah.",
+   "note": "'Informasi lebih lanjut' -> further information. Jarak fisik -> farther atau further.",
+   "review": "ai"
+  },
+  {
+   "id": "rather-quite-fairly",
+   "title": "rather, quite, fairly, pretty",
+   "words": [
+    {
+     "w": "rather",
+     "meaning": "agak, lumayan (sering mengejutkan)",
+     "nuance": "Sering dengan makna tak terduga atau negatif: rather expensive.",
+     "formality": "formal",
+     "ex": [
+      "The price was rather high for a basic model.",
+      "Harganya agak tinggi untuk model dasar."
+     ]
+    },
+    {
+     "w": "quite",
+     "meaning": "cukup, lumayan (bisa sangat)",
+     "nuance": "Menurut konteks, bisa 'cukup' atau 'sangat': quite good.",
+     "formality": "netral",
+     "ex": [
+      "The new design is quite popular with younger customers.",
+      "Desain baru itu cukup populer di kalangan pelanggan muda."
+     ]
+    },
+    {
+     "w": "fairly",
+     "meaning": "cukup (positif, sedang)",
+     "nuance": "Tingkat sedang, biasanya positif: fairly good.",
+     "formality": "netral",
+     "ex": [
+      "The results were fairly good this quarter.",
+      "Hasilnya cukup baik pada kuartal ini."
+     ]
+    },
+    {
+     "w": "pretty",
+     "meaning": "lumayan (percakapan)",
+     "nuance": "Setara fairly/quite dalam bahasa santai.",
+     "formality": "santai",
+     "ex": [
+      "The new software is pretty easy to use.",
+      "Perangkat lunak baru itu lumayan mudah digunakan."
+     ]
+    }
+   ],
+   "swap": "sebagian",
+   "shift": "Tingkatnya berbeda sedikit dan register berbeda; quite a/rather a menempatkan a setelah kata penguat.",
+   "note": "Pola quite a/rather a + kata benda: *quite a good result*. Fairly cenderung positif, rather cenderung tak terduga/negatif.",
+   "review": "ai"
+  },
+  {
+   "id": "hire-employ-recruit",
+   "title": "hire, employ, recruit",
+   "words": [
+    {
+     "w": "hire",
+     "meaning": "mempekerjakan, merekrut (memberi pekerjaan)",
+     "nuance": "Paling umum dan santai; sering untuk pekerjaan tertentu atau jangka pendek.",
+     "formality": "netral",
+     "ex": [
+      "The company plans to hire ten new technicians this year.",
+      "Perusahaan berencana mempekerjakan sepuluh teknisi baru tahun ini."
+     ]
+    },
+    {
+     "w": "employ",
+     "meaning": "mempekerjakan (punya karyawan)",
+     "nuance": "Lebih formal; sering dipakai untuk jumlah karyawan: employs 500 people.",
+     "formality": "formal",
+     "ex": [
+      "The factory employs more than 500 people.",
+      "Pabrik itu mempekerjakan lebih dari 500 orang."
+     ]
+    },
+    {
+     "w": "recruit",
+     "meaning": "merekrut, mencari dan menjaring calon",
+     "nuance": "Fokus pada proses mencari dan menarik calon, belum tentu sudah diterima.",
+     "formality": "netral",
+     "ex": [
+      "We are trying to recruit experienced engineers from other firms.",
+      "Kami sedang berusaha merekrut insinyur berpengalaman dari perusahaan lain."
+     ]
+    }
+   ],
+   "swap": "sebagian",
+   "shift": "Employ lebih formal dan menekankan status memiliki karyawan; recruit menekankan proses mencari calon, bukan hasil akhir; hire menekankan keputusan memberi pekerjaan.",
+   "note": "Dalam soal, 'employs 500 people' lazim dengan employ; 'recruit' cocok bila konteksnya mencari/menjaring calon.",
+   "review": "ai"
+  },
+  {
+   "id": "salary-wage-pay-income",
+   "title": "salary, wage, pay, income",
+   "words": [
+    {
+     "w": "salary",
+     "meaning": "gaji tetap (bulanan/tahunan)",
+     "nuance": "Pembayaran tetap per bulan atau tahun, biasanya untuk pekerja kantor.",
+     "formality": "netral",
+     "ex": [
+      "Her annual salary will increase by five percent.",
+      "Gaji tahunannya akan naik lima persen."
+     ]
+    },
+    {
+     "w": "wage",
+     "meaning": "upah (per jam/hari/minggu)",
+     "nuance": "Biasanya dihitung per jam atau per hari, sering untuk pekerja lapangan/pabrik.",
+     "formality": "netral",
+     "ex": [
+      "The minimum wage in this region is reviewed every year.",
+      "Upah minimum di daerah ini ditinjau setiap tahun."
+     ]
+    },
+    {
+     "w": "pay",
+     "meaning": "bayaran, gaji (umum)",
+     "nuance": "Kata umum; bisa kata benda dan kata kerja (membayar).",
+     "formality": "netral",
+     "ex": [
+      "The job offers good pay and flexible hours.",
+      "Pekerjaan itu menawarkan bayaran yang bagus dan jam kerja fleksibel."
+     ]
+    },
+    {
+     "w": "income",
+     "meaning": "penghasilan, pendapatan (total)",
+     "nuance": "Total uang yang diterima dari semua sumber, bukan hanya dari satu pekerjaan.",
+     "formality": "netral",
+     "ex": [
+      "Rental properties give him a second source of income.",
+      "Properti sewaan memberinya sumber penghasilan kedua."
+     ]
+    }
+   ],
+   "swap": "sebagian",
+   "shift": "Salary dan wage menunjuk jenis pembayaran kerja; income lebih luas (semua pemasukan); pay adalah istilah umum. 'Income' tidak lazim untuk menyebut gaji dari satu majikan secara spesifik.",
+   "note": "Salary = tetap bulanan; wage = per jam; income = seluruh penghasilan.",
+   "review": "ai"
+  },
+  {
+   "id": "job-work-career-occupation",
+   "title": "job, work, career, occupation",
+   "words": [
+    {
+     "w": "job",
+     "meaning": "pekerjaan (satu posisi tertentu), bisa dihitung",
+     "nuance": "Dapat dihitung: a job, two jobs.",
+     "formality": "netral",
+     "ex": [
+      "She applied for a job at a shipping company.",
+      "Dia melamar pekerjaan di sebuah perusahaan pelayaran."
+     ]
+    },
+    {
+     "w": "work",
+     "meaning": "kerja, pekerjaan (umum), tidak dapat dihitung",
+     "nuance": "Tidak dapat dihitung: tidak ada 'a work' untuk arti pekerjaan; bisa juga kata kerja.",
+     "formality": "netral",
+     "ex": [
+      "I have a lot of work to finish before Friday.",
+      "Saya punya banyak pekerjaan yang harus diselesaikan sebelum Jumat."
+     ]
+    },
+    {
+     "w": "career",
+     "meaning": "karier (jalur pekerjaan jangka panjang)",
+     "nuance": "Rangkaian pekerjaan sepanjang hidup, ada kemajuan.",
+     "formality": "netral",
+     "ex": [
+      "He started his career as an accountant.",
+      "Dia memulai kariernya sebagai akuntan."
+     ]
+    },
+    {
+     "w": "occupation",
+     "meaning": "pekerjaan/profesi (istilah formulir)",
+     "nuance": "Formal, sering di formulir dan data resmi.",
+     "formality": "formal",
+     "ex": [
+      "Please write your name and occupation on the form.",
+      "Silakan tulis nama dan pekerjaan Anda pada formulir."
+     ]
+    }
+   ],
+   "swap": "sebagian",
+   "shift": "Job dapat dihitung, work tidak: *a lot of jobs* benar, *a work* salah untuk arti pekerjaan. Career menunjuk jalur jangka panjang, bukan satu posisi.",
+   "note": "Soal sering menguji dapat-tidaknya dihitung: job (a/an, jamak) vs work (tanpa a, tanpa -s).",
+   "review": "ai"
+  },
+  {
+   "id": "conference-seminar-workshop-session",
+   "title": "conference, seminar, workshop, session",
+   "words": [
+    {
+     "w": "conference",
+     "meaning": "konferensi (pertemuan besar, banyak sesi)",
+     "nuance": "Acara besar, bisa beberapa hari, dihadiri banyak peserta.",
+     "formality": "netral",
+     "ex": [
+      "Over 300 people will attend the marketing conference.",
+      "Lebih dari 300 orang akan menghadiri konferensi pemasaran itu."
+     ]
+    },
+    {
+     "w": "seminar",
+     "meaning": "seminar (presentasi/pelatihan edukatif)",
+     "nuance": "Lebih kecil dari konferensi, fokus pada satu topik dengan pembicara.",
+     "formality": "netral",
+     "ex": [
+      "The bank holds a seminar on retirement planning.",
+      "Bank itu mengadakan seminar tentang perencanaan pensiun."
+     ]
+    },
+    {
+     "w": "workshop",
+     "meaning": "lokakarya (praktik langsung)",
+     "nuance": "Peserta aktif mempraktikkan keterampilan, bukan hanya mendengar.",
+     "formality": "netral",
+     "ex": [
+      "Employees can join a workshop on customer service.",
+      "Karyawan dapat mengikuti lokakarya tentang layanan pelanggan."
+     ]
+    },
+    {
+     "w": "session",
+     "meaning": "sesi (satu bagian dari acara)",
+     "nuance": "Satu bagian waktu dalam acara atau pelatihan.",
+     "formality": "netral",
+     "ex": [
+      "The morning session starts at nine o'clock.",
+      "Sesi pagi dimulai pukul sembilan."
+     ]
+    }
+   ],
+   "swap": "sebagian",
+   "shift": "Conference adalah acara besar yang berisi banyak session; session hanya satu bagian. Workshop menekankan praktik.",
+   "note": "Bila ada kata 'hands-on' atau 'practice', pilih workshop; bila acara besar multi-sesi, conference.",
+   "review": "ai"
+  },
+  {
+   "id": "reserve-book-order",
+   "title": "reserve, book, order",
+   "words": [
+    {
+     "w": "reserve",
+     "meaning": "memesan (menyiapkan tempat/barang untuk Anda)",
+     "nuance": "Sedikit formal; sering untuk meja, kamar, kursi.",
+     "formality": "netral",
+     "ex": [
+      "I would like to reserve a table for four people.",
+      "Saya ingin memesan meja untuk empat orang."
+     ]
+    },
+    {
+     "w": "book",
+     "meaning": "memesan (tiket, kamar, penerbangan)",
+     "nuance": "Umum untuk perjalanan dan acara; juga berarti buku (benda).",
+     "formality": "netral",
+     "ex": [
+      "She will book a flight to Singapore tomorrow.",
+      "Dia akan memesan penerbangan ke Singapura besok."
+     ]
+    },
+    {
+     "w": "order",
+     "meaning": "memesan (barang/makanan untuk dibeli)",
+     "nuance": "Permintaan pembelian barang atau makanan, lalu dikirim atau disiapkan.",
+     "formality": "netral",
+     "ex": [
+      "We need to order more printer paper this week.",
+      "Kami perlu memesan lebih banyak kertas printer minggu ini."
+     ]
+    }
+   ],
+   "swap": "sebagian",
+   "shift": "Order untuk barang yang dibeli; book dan reserve untuk tempat, tiket, atau jadwal. *Order a hotel room* kurang lazim; yang wajar book/reserve a room.",
+   "note": "Hotel, tiket, meja: book/reserve. Barang dan perlengkapan kantor: order.",
+   "review": "ai"
+  },
+  {
+   "id": "customer-client-guest-consumer",
+   "title": "customer, client, guest, consumer",
+   "words": [
+    {
+     "w": "customer",
+     "meaning": "pelanggan (membeli barang/jasa di toko)",
+     "nuance": "Pembeli di toko, restoran, bank; hubungan sering sekali beli.",
+     "formality": "netral",
+     "ex": [
+      "The store gives customers a ten percent discount.",
+      "Toko itu memberi pelanggan diskon sepuluh persen."
+     ]
+    },
+    {
+     "w": "client",
+     "meaning": "klien (pengguna jasa profesional)",
+     "nuance": "Menerima jasa profesional seperti pengacara, konsultan, agen; hubungan lebih lama.",
+     "formality": "formal",
+     "ex": [
+      "The law firm met a new client this morning.",
+      "Kantor hukum itu bertemu klien baru pagi ini."
+     ]
+    },
+    {
+     "w": "guest",
+     "meaning": "tamu (hotel, acara, undangan)",
+     "nuance": "Orang yang diundang atau menginap; bukan sekadar pembeli.",
+     "formality": "netral",
+     "ex": [
+      "Hotel guests can use the pool free of charge.",
+      "Tamu hotel dapat memakai kolam renang tanpa biaya."
+     ]
+    },
+    {
+     "w": "consumer",
+     "meaning": "konsumen (pengguna akhir produk)",
+     "nuance": "Istilah umum/ekonomi untuk pengguna akhir, bukan orang tertentu di toko.",
+     "formality": "formal",
+     "ex": [
+      "Consumer spending increased during the holiday season.",
+      "Belanja konsumen meningkat selama musim liburan."
+     ]
+    }
+   ],
+   "swap": "sebagian",
+   "shift": "Client dipakai untuk jasa profesional, bukan toko ritel: *clients of a supermarket* janggal. Guest tidak berarti pembeli.",
+   "note": "Toko/restoran: customer; jasa profesional: client; hotel/undangan: guest; statistik/ekonomi: consumer.",
+   "review": "ai"
+  },
+  {
+   "id": "price-cost-fee-fare-charge",
+   "title": "price, cost, fee, fare, charge",
+   "words": [
+    {
+     "w": "price",
+     "meaning": "harga (barang yang dijual)",
+     "nuance": "Jumlah uang yang diminta penjual untuk barang atau jasa.",
+     "formality": "netral",
+     "ex": [
+      "The price of fuel went up again last month.",
+      "Harga bahan bakar naik lagi bulan lalu."
+     ]
+    },
+    {
+     "w": "cost",
+     "meaning": "biaya (yang dikeluarkan), harga pokok",
+     "nuance": "Jumlah yang harus dibayar atau dikeluarkan; juga kata kerja: costs $20.",
+     "formality": "netral",
+     "ex": [
+      "We must reduce the cost of production.",
+      "Kami harus menurunkan biaya produksi."
+     ]
+    },
+    {
+     "w": "fee",
+     "meaning": "biaya jasa, ongkos (profesional/pendaftaran)",
+     "nuance": "Pembayaran untuk jasa, keanggotaan, atau pendaftaran.",
+     "formality": "netral",
+     "ex": [
+      "The registration fee includes lunch and materials.",
+      "Biaya pendaftaran sudah termasuk makan siang dan materi."
+     ]
+    },
+    {
+     "w": "fare",
+     "meaning": "tarif (transportasi)",
+     "nuance": "Khusus ongkos naik bus, kereta, pesawat, taksi.",
+     "formality": "netral",
+     "ex": [
+      "The train fare is cheaper if you buy online.",
+      "Tarif kereta lebih murah bila Anda membeli secara daring."
+     ]
+    },
+    {
+     "w": "charge",
+     "meaning": "biaya tagihan (tambahan), tarif",
+     "nuance": "Jumlah yang ditagihkan; juga kata kerja: menagih.",
+     "formality": "netral",
+     "ex": [
+      "There is no charge for delivery on large orders.",
+      "Tidak ada biaya pengiriman untuk pesanan besar."
+     ]
+    }
+   ],
+   "swap": "sebagian",
+   "shift": "Fare hanya untuk transportasi umum; fee untuk jasa/pendaftaran; price untuk barang. *The fare of a jacket* salah; harus price.",
+   "note": "Transportasi: fare; pendaftaran/profesional: fee; barang: price; tambahan tagihan: charge.",
+   "review": "ai"
+  },
+  {
+   "id": "bill-invoice-receipt-statement",
+   "title": "bill, invoice, receipt, statement",
+   "words": [
+    {
+     "w": "bill",
+     "meaning": "tagihan (listrik, restoran, hotel)",
+     "nuance": "Tagihan untuk dibayar; di restoran dan layanan rumah tangga.",
+     "formality": "netral",
+     "ex": [
+      "Please pay the electricity bill by the end of the month.",
+      "Mohon bayar tagihan listrik paling lambat akhir bulan."
+     ]
+    },
+    {
+     "w": "invoice",
+     "meaning": "faktur (tagihan bisnis resmi)",
+     "nuance": "Dokumen bisnis dari penjual ke pembeli, meminta pembayaran.",
+     "formality": "formal",
+     "ex": [
+      "The supplier sent an invoice for the office furniture.",
+      "Pemasok mengirim faktur untuk furnitur kantor."
+     ]
+    },
+    {
+     "w": "receipt",
+     "meaning": "kwitansi, struk (bukti sudah bayar)",
+     "nuance": "Bukti pembayaran yang sudah dilakukan.",
+     "formality": "netral",
+     "ex": [
+      "Keep your receipt if you want to return the item.",
+      "Simpan struk Anda bila ingin mengembalikan barang."
+     ]
+    },
+    {
+     "w": "statement",
+     "meaning": "laporan rekening, rekapitulasi",
+     "nuance": "Ringkasan transaksi dan saldo, misalnya rekening bank atau kartu kredit.",
+     "formality": "formal",
+     "ex": [
+      "Your bank statement shows all transactions this month.",
+      "Laporan rekening bank Anda menunjukkan semua transaksi bulan ini."
+     ]
+    }
+   ],
+   "swap": "tidak",
+   "shift": "Invoice/bill meminta bayar (sebelum bayar); receipt adalah bukti setelah bayar. Menukar receipt dengan invoice membalik urutan: *send a receipt for payment due* janggal.",
+   "note": "Sebelum bayar: bill/invoice; sesudah bayar: receipt; ringkasan rekening: statement.",
+   "review": "ai"
+  },
+  {
+   "id": "borrow-lend-loan",
+   "title": "borrow, lend, loan",
+   "words": [
+    {
+     "w": "borrow",
+     "meaning": "meminjam (dari orang lain)",
+     "nuance": "Subjek menerima barang atau uang sementara dari pihak lain.",
+     "formality": "netral",
+     "ex": [
+      "May I borrow your stapler for a moment?",
+      "Bolehkah saya meminjam stapler Anda sebentar?"
+     ]
+    },
+    {
+     "w": "lend",
+     "meaning": "meminjamkan (kepada orang lain)",
+     "nuance": "Subjek memberikan barang atau uang sementara kepada orang lain.",
+     "formality": "netral",
+     "ex": [
+      "The bank will lend money to small businesses.",
+      "Bank akan meminjamkan uang kepada usaha kecil."
+     ]
+    },
+    {
+     "w": "loan",
+     "meaning": "pinjaman (uang), atau kata kerja meminjamkan",
+     "nuance": "Terutama kata benda: pinjaman bank.",
+     "formality": "netral",
+     "ex": [
+      "She applied for a loan to open a cafe.",
+      "Dia mengajukan pinjaman untuk membuka kafe."
+     ]
+    }
+   ],
+   "swap": "tidak",
+   "shift": "Arah berlawanan: *borrow me* salah; yang benar lend me. Penerima memakai borrow, pemberi memakai lend. Loan adalah kata benda.",
+   "note": "Borrow from; lend to. Dalam soal, siapa yang menerima barang menentukan pilihan.",
+   "review": "ai"
+  },
+  {
+   "id": "rent-lease-hire",
+   "title": "rent, lease, hire",
+   "words": [
+    {
+     "w": "rent",
+     "meaning": "menyewa/menyewakan (jangka pendek)",
+     "nuance": "Bayar berkala untuk memakai rumah, mobil, alat; bisa dari kedua sisi.",
+     "formality": "netral",
+     "ex": [
+      "We plan to rent a car during the trip.",
+      "Kami berencana menyewa mobil selama perjalanan."
+     ]
+    },
+    {
+     "w": "lease",
+     "meaning": "menyewa/menyewakan lewat kontrak (jangka panjang)",
+     "nuance": "Ada perjanjian tertulis, biasanya jangka panjang untuk kantor, gedung, kendaraan.",
+     "formality": "formal",
+     "ex": [
+      "The company will lease the new office for five years.",
+      "Perusahaan akan menyewa kantor baru selama lima tahun."
+     ]
+    },
+    {
+     "w": "hire",
+     "meaning": "menyewa (alat/kendaraan) sementara",
+     "nuance": "Dalam bahasa Inggris Britania berarti menyewa sebentar; dalam Amerika lebih sering berarti mempekerjakan.",
+     "formality": "netral",
+     "ex": [
+      "They hire a van whenever they move equipment.",
+      "Mereka menyewa van setiap kali memindahkan peralatan."
+     ]
+    }
+   ],
+   "swap": "sebagian",
+   "shift": "Lease menekankan kontrak jangka panjang; rent lebih umum. Hire berarti menyewa hanya dalam bahasa Inggris Britania; dalam Amerika 'hire' untuk orang.",
+   "note": "Kontrak panjang kantor/gedung: lease. Mobil pendek: rent. Hindari memilih hire untuk menyewa rumah.",
+   "review": "ai"
+  },
+  {
+   "id": "bring-take-carry-fetch",
+   "title": "bring, take, carry, fetch",
+   "words": [
+    {
+     "w": "bring",
+     "meaning": "membawa (ke arah pembicara/tujuan)",
+     "nuance": "Arah menuju tempat pembicara atau lawan bicara.",
+     "formality": "netral",
+     "ex": [
+      "Please bring your passport to the check-in desk.",
+      "Mohon bawa paspor Anda ke meja check-in."
+     ]
+    },
+    {
+     "w": "take",
+     "meaning": "membawa (menjauh dari pembicara), mengambil",
+     "nuance": "Arah menjauh dari pembicara menuju tempat lain.",
+     "formality": "netral",
+     "ex": [
+      "Take these documents to the manager's office.",
+      "Bawa dokumen ini ke kantor manajer."
+     ]
+    },
+    {
+     "w": "carry",
+     "meaning": "menenteng, mengangkut (menopang berat)",
+     "nuance": "Fokus pada tindakan memegang atau mengangkut, bukan arah.",
+     "formality": "netral",
+     "ex": [
+      "Porters will carry your luggage to the room.",
+      "Porter akan mengangkut bagasi Anda ke kamar."
+     ]
+    },
+    {
+     "w": "fetch",
+     "meaning": "pergi mengambil lalu membawa kembali",
+     "nuance": "Dua langkah: pergi, mengambil, kembali.",
+     "formality": "netral",
+     "ex": [
+      "Could you fetch the files from the archive room?",
+      "Bisakah Anda mengambil berkas dari ruang arsip?"
+     ]
+    }
+   ],
+   "swap": "tidak",
+   "shift": "Arah berubah: *Take it here* janggal bila menuju pembicara (harus bring). Carry tidak menyiratkan arah; fetch menyiratkan pergi dan kembali.",
+   "note": "Menuju sini: bring; menuju sana: take; carry = memegang/mengangkut.",
+   "review": "ai"
+  },
+  {
+   "id": "earn-gain-win",
+   "title": "earn, gain, win",
+   "words": [
+    {
+     "w": "earn",
+     "meaning": "mendapat (uang) dari kerja; memperoleh karena usaha",
+     "nuance": "Hasil dari kerja atau usaha: earn money, earn a degree.",
+     "formality": "netral",
+     "ex": [
+      "He earns a good salary as an engineer.",
+      "Dia memperoleh gaji bagus sebagai insinyur."
+     ]
+    },
+    {
+     "w": "gain",
+     "meaning": "memperoleh, bertambah (pengalaman, berat, keuntungan)",
+     "nuance": "Mendapat sesuatu yang berguna atau bertambah, tanpa menekankan bayaran.",
+     "formality": "netral",
+     "ex": [
+      "Interns gain valuable experience in the office.",
+      "Peserta magang memperoleh pengalaman berharga di kantor."
+     ]
+    },
+    {
+     "w": "win",
+     "meaning": "menang, memenangkan (kompetisi, kontrak)",
+     "nuance": "Mengalahkan pesaing atau memperoleh hadiah.",
+     "formality": "netral",
+     "ex": [
+      "Our firm hopes to win the construction contract.",
+      "Perusahaan kami berharap memenangkan kontrak konstruksi."
+     ]
+    }
+   ],
+   "swap": "tidak",
+   "shift": "Earn untuk imbalan kerja, gain untuk tambahan, win untuk kompetisi. *Win experience* salah; gain experience. *Gain a salary* janggal; earn.",
+   "note": "Uang gaji: earn; pengalaman: gain; kontrak/penghargaan: win.",
+   "review": "ai"
+  },
+  {
+   "id": "obtain-acquire-get-receive",
+   "title": "obtain, acquire, get, receive",
+   "words": [
+    {
+     "w": "obtain",
+     "meaning": "memperoleh (dengan usaha/prosedur)",
+     "nuance": "Formal; perlu usaha atau izin: obtain a permit.",
+     "formality": "formal",
+     "ex": [
+      "You must obtain a visa before traveling.",
+      "Anda harus memperoleh visa sebelum bepergian."
+     ]
+    },
+    {
+     "w": "acquire",
+     "meaning": "memperoleh, mengakuisisi (jangka panjang/besar)",
+     "nuance": "Dipakai untuk perusahaan, keterampilan, aset.",
+     "formality": "formal",
+     "ex": [
+      "The company plans to acquire a smaller competitor.",
+      "Perusahaan berencana mengakuisisi pesaing yang lebih kecil."
+     ]
+    },
+    {
+     "w": "get",
+     "meaning": "mendapat (umum)",
+     "nuance": "Sangat umum dan santai; cakupan luas.",
+     "formality": "santai",
+     "ex": [
+      "I need to get approval from my supervisor.",
+      "Saya perlu mendapat persetujuan dari atasan saya."
+     ]
+    },
+    {
+     "w": "receive",
+     "meaning": "menerima (pasif, diberi)",
+     "nuance": "Menerima apa yang dikirim atau diberikan, tanpa usaha mencari.",
+     "formality": "netral",
+     "ex": [
+      "Customers receive a confirmation email after payment.",
+      "Pelanggan menerima email konfirmasi setelah membayar."
+     ]
+    }
+   ],
+   "swap": "sebagian",
+   "shift": "Receive pasif (menerima kiriman); obtain/acquire aktif mengusahakan. *Receive a permit by applying* kurang tepat; obtain dipilih untuk hasil usaha.",
+   "note": "Izin, visa, dokumen yang diurus: obtain; perusahaan atau aset: acquire; email/surat: receive.",
+   "review": "ai"
+  },
+  {
+   "id": "offer-propose-suggest",
+   "title": "offer, propose, suggest",
+   "words": [
+    {
+     "w": "offer",
+     "meaning": "menawarkan (sesuatu yang bisa diterima)",
+     "nuance": "Menyodorkan barang, bantuan, atau pekerjaan.",
+     "formality": "netral",
+     "ex": [
+      "The hotel offers free breakfast to all guests.",
+      "Hotel itu menawarkan sarapan gratis kepada semua tamu."
+     ]
+    },
+    {
+     "w": "propose",
+     "meaning": "mengusulkan (rencana resmi)",
+     "nuance": "Lebih formal, rencana atau ide untuk dipertimbangkan.",
+     "formality": "formal",
+     "ex": [
+      "The director proposed a new marketing plan.",
+      "Direktur mengusulkan rencana pemasaran baru."
+     ]
+    },
+    {
+     "w": "suggest",
+     "meaning": "menyarankan (ide, pendapat)",
+     "nuance": "Lebih lunak dan umum; diikuti kata kerja -ing atau that-clause.",
+     "formality": "netral",
+     "ex": [
+      "I suggest moving the meeting to Thursday.",
+      "Saya menyarankan memindahkan rapat ke hari Kamis."
+     ]
+    }
+   ],
+   "swap": "sebagian",
+   "shift": "Suggest tidak diikuti to-infinitive: *suggest to move* salah; suggest moving atau suggest that he move. Offer diikuti to-infinitive: offer to help.",
+   "note": "Suggest + -ing; offer/propose + to-infinitive (propose juga boleh + -ing).",
+   "review": "ai"
+  },
+  {
+   "id": "discuss-argue-debate",
+   "title": "discuss, argue, debate",
+   "words": [
+    {
+     "w": "discuss",
+     "meaning": "membahas (langsung tanpa 'about')",
+     "nuance": "Transitif: tidak memakai about: discuss the plan.",
+     "formality": "netral",
+     "ex": [
+      "The team will discuss the budget tomorrow.",
+      "Tim akan membahas anggaran besok."
+     ]
+    },
+    {
+     "w": "argue",
+     "meaning": "berdebat/bertengkar; berargumen",
+     "nuance": "Bisa bertengkar atau mengemukakan alasan; sering with someone about something.",
+     "formality": "netral",
+     "ex": [
+      "They argued about the schedule for an hour.",
+      "Mereka berdebat tentang jadwal selama satu jam."
+     ]
+    },
+    {
+     "w": "debate",
+     "meaning": "berdebat (resmi, dua sisi)",
+     "nuance": "Perdebatan terstruktur terhadap suatu isu.",
+     "formality": "formal",
+     "ex": [
+      "Lawmakers will debate the new tax proposal.",
+      "Anggota dewan akan memperdebatkan usulan pajak baru."
+     ]
+    }
+   ],
+   "swap": "tidak",
+   "shift": "Discuss tidak memakai about: *discuss about the plan* salah. Argue bisa bernada konflik, discuss netral dan kooperatif.",
+   "note": "Discuss + objek langsung (tanpa about); argue about; debate = perdebatan resmi.",
+   "review": "ai"
+  },
+  {
+   "id": "delay-postpone-cancel-reschedule",
+   "title": "delay, postpone, cancel, reschedule",
+   "words": [
+    {
+     "w": "delay",
+     "meaning": "menunda (terlambat dari rencana), keterlambatan",
+     "nuance": "Sering tak disengaja: penerbangan atau pengiriman terlambat.",
+     "formality": "netral",
+     "ex": [
+      "Heavy rain delayed the flight by two hours.",
+      "Hujan deras menunda penerbangan selama dua jam."
+     ]
+    },
+    {
+     "w": "postpone",
+     "meaning": "menunda (sengaja, ke waktu lain)",
+     "nuance": "Sengaja dipindah ke waktu nanti, belum tentu ada tanggal baru.",
+     "formality": "netral",
+     "ex": [
+      "We have to postpone the launch until next month.",
+      "Kami harus menunda peluncuran sampai bulan depan."
+     ]
+    },
+    {
+     "w": "cancel",
+     "meaning": "membatalkan (tidak jadi)",
+     "nuance": "Tidak akan dilaksanakan sama sekali.",
+     "formality": "netral",
+     "ex": [
+      "The airline will cancel all flights to the island.",
+      "Maskapai akan membatalkan semua penerbangan ke pulau itu."
+     ]
+    },
+    {
+     "w": "reschedule",
+     "meaning": "menjadwal ulang (tanggal/jam baru)",
+     "nuance": "Memindah ke waktu baru yang ditentukan.",
+     "formality": "netral",
+     "ex": [
+      "Can we reschedule the interview for Friday morning?",
+      "Bisakah kita menjadwal ulang wawancara ke Jumat pagi?"
+     ]
+    }
+   ],
+   "swap": "tidak",
+   "shift": "Cancel meniadakan acara; postpone dan reschedule memindahkannya; delay biasanya tidak disengaja. Setelah postpone dan delay boleh memakai -ing: postpone/delay signing.",
+   "note": "Ada tanggal baru: reschedule; tidak jadi: cancel; terlambat tak sengaja: delay.",
+   "review": "ai"
+  },
+  {
+   "id": "attend-join-participate",
+   "title": "attend, join, participate",
+   "words": [
+    {
+     "w": "attend",
+     "meaning": "menghadiri (tanpa preposisi)",
+     "nuance": "Transitif: attend a meeting, bukan attend to.",
+     "formality": "formal",
+     "ex": [
+      "Over 200 employees attended the training session.",
+      "Lebih dari 200 karyawan menghadiri sesi pelatihan itu."
+     ]
+    },
+    {
+     "w": "join",
+     "meaning": "bergabung, ikut (dengan/di)",
+     "nuance": "Menjadi bagian dari kelompok, perusahaan, atau kegiatan.",
+     "formality": "netral",
+     "ex": [
+      "Would you like to join us for lunch?",
+      "Maukah Anda bergabung dengan kami untuk makan siang?"
+     ]
+    },
+    {
+     "w": "participate",
+     "meaning": "berpartisipasi (diikuti in)",
+     "nuance": "Intransitif: participate in; aktif terlibat.",
+     "formality": "formal",
+     "ex": [
+      "All staff are encouraged to participate in the survey.",
+      "Semua staf didorong untuk berpartisipasi dalam survei."
+     ]
+    }
+   ],
+   "swap": "tidak",
+   "shift": "Pola preposisi berbeda: attend + objek langsung (*attend in the meeting* salah), participate in, join + objek langsung.",
+   "note": "Attend tanpa preposisi; participate selalu in; join + orang/kelompok.",
+   "review": "ai"
+  },
+  {
+   "id": "check-inspect-examine-review",
+   "title": "check, inspect, examine, review",
+   "words": [
+    {
+     "w": "check",
+     "meaning": "memeriksa (cepat, memastikan)",
+     "nuance": "Umum dan santai: memastikan sesuatu benar atau ada.",
+     "formality": "netral",
+     "ex": [
+      "Please check the schedule before you book the room.",
+      "Mohon periksa jadwal sebelum Anda memesan ruangan."
+     ]
+    },
+    {
+     "w": "inspect",
+     "meaning": "memeriksa dengan teliti (resmi, kualitas/keamanan)",
+     "nuance": "Sering oleh petugas atau inspektur terhadap tempat atau barang.",
+     "formality": "formal",
+     "ex": [
+      "Officials will inspect the building next week.",
+      "Petugas akan memeriksa gedung itu minggu depan."
+     ]
+    },
+    {
+     "w": "examine",
+     "meaning": "meneliti (detail, mendalam)",
+     "nuance": "Mengkaji dengan cermat: dokumen, bukti, pasien.",
+     "formality": "formal",
+     "ex": [
+      "The accountant will examine the financial records.",
+      "Akuntan akan meneliti catatan keuangan itu."
+     ]
+    },
+    {
+     "w": "review",
+     "meaning": "meninjau ulang (menilai kembali)",
+     "nuance": "Melihat kembali untuk menilai atau memperbaiki.",
+     "formality": "netral",
+     "ex": [
+      "We need to review the contract before signing.",
+      "Kami perlu meninjau kontrak sebelum menandatangani."
+     ]
+    }
+   ],
+   "swap": "sebagian",
+   "shift": "Check bersifat cepat; inspect dan examine lebih teliti; review menekankan penilaian ulang terhadap sesuatu yang sudah ada.",
+   "note": "Dokumen sebelum tanda tangan: review; pabrik/gedung: inspect; pemeriksaan cepat: check.",
+   "review": "ai"
+  },
+  {
+   "id": "produce-manufacture-make",
+   "title": "produce, manufacture, make",
+   "words": [
+    {
+     "w": "produce",
+     "meaning": "menghasilkan, memproduksi",
+     "nuance": "Umum; juga untuk hasil pertanian, film, laporan.",
+     "formality": "netral",
+     "ex": [
+      "The plant can produce 1,000 units per day.",
+      "Pabrik itu dapat memproduksi 1.000 unit per hari."
+     ]
+    },
+    {
+     "w": "manufacture",
+     "meaning": "membuat dalam skala industri dengan mesin",
+     "nuance": "Formal; barang jadi di pabrik.",
+     "formality": "formal",
+     "ex": [
+      "The company manufactures electronic components.",
+      "Perusahaan itu memproduksi komponen elektronik."
+     ]
+    },
+    {
+     "w": "make",
+     "meaning": "membuat (umum)",
+     "nuance": "Kata paling umum; banyak kolokasi: make a decision, make a reservation.",
+     "formality": "santai",
+     "ex": [
+      "She wants to make a presentation for the clients.",
+      "Dia ingin membuat presentasi untuk para klien."
+     ]
+    }
+   ],
+   "swap": "sebagian",
+   "shift": "Manufacture hanya untuk produksi industri; *manufacture a decision* salah. Make memiliki banyak kolokasi tetap yang tidak bisa diganti produce.",
+   "note": "Pabrik/barang jadi: manufacture; hasil/output: produce; kolokasi tetap: make.",
+   "review": "ai"
+  },
+  {
+   "id": "supply-provide-deliver",
+   "title": "supply, provide, deliver",
+   "words": [
+    {
+     "w": "supply",
+     "meaning": "memasok (barang secara teratur)",
+     "nuance": "Pola: supply A with B atau supply B to A.",
+     "formality": "netral",
+     "ex": [
+      "The company supplies fresh vegetables to local hotels.",
+      "Perusahaan itu memasok sayuran segar ke hotel-hotel setempat."
+     ]
+    },
+    {
+     "w": "provide",
+     "meaning": "menyediakan, memberikan",
+     "nuance": "Pola: provide A with B atau provide B for A; lebih umum, bisa non-benda.",
+     "formality": "netral",
+     "ex": [
+      "The hotel provides free internet access to all guests.",
+      "Hotel menyediakan akses internet gratis untuk semua tamu."
+     ]
+    },
+    {
+     "w": "deliver",
+     "meaning": "mengantarkan, menyampaikan",
+     "nuance": "Mengantarkan barang ke tujuan; juga deliver a speech.",
+     "formality": "netral",
+     "ex": [
+      "The courier will deliver the package by noon.",
+      "Kurir akan mengantarkan paket itu sebelum siang."
+     ]
+    }
+   ],
+   "swap": "sebagian",
+   "shift": "Deliver fokus pada pengantaran ke tujuan, supply pada pemasokan teratur, provide pada penyediaan. Preposisi: provide A with B / provide B for A, bukan *provide A B*.",
+   "note": "Provide for/with; supply to/with; deliver to.",
+   "review": "ai"
+  },
+  {
+   "id": "send-ship-mail",
+   "title": "send, ship, mail",
+   "words": [
+    {
+     "w": "send",
+     "meaning": "mengirim (umum)",
+     "nuance": "Cara apa pun, termasuk email, surat, barang.",
+     "formality": "netral",
+     "ex": [
+      "Please send the report to the finance department.",
+      "Mohon kirim laporan itu ke departemen keuangan."
+     ]
+    },
+    {
+     "w": "ship",
+     "meaning": "mengirimkan barang (kargo/barang dagangan)",
+     "nuance": "Barang dalam jumlah besar atau pesanan toko, lewat laut/udara/darat.",
+     "formality": "netral",
+     "ex": [
+      "We ship all orders within two business days.",
+      "Kami mengirim semua pesanan dalam dua hari kerja."
+     ]
+    },
+    {
+     "w": "mail",
+     "meaning": "mengirim lewat pos (AS)",
+     "nuance": "Lewat layanan pos; juga kata benda: surat, pos.",
+     "formality": "netral",
+     "ex": [
+      "I will mail the contract to your office today.",
+      "Saya akan mengirim kontrak itu lewat pos ke kantor Anda hari ini."
+     ]
+    }
+   ],
+   "swap": "sebagian",
+   "shift": "Send paling umum dan bisa untuk email; ship khusus barang dagangan; mail lewat pos. *Ship an email* salah.",
+   "note": "Email: send; paket pesanan toko: ship; surat lewat pos: mail.",
+   "review": "ai"
+  },
+  {
+   "id": "raise-increase-grow-rise",
+   "title": "raise, increase, grow, rise",
+   "words": [
+    {
+     "w": "raise",
+     "meaning": "menaikkan (butuh objek)",
+     "nuance": "Transitif: seseorang menaikkan sesuatu: raise prices.",
+     "formality": "netral",
+     "ex": [
+      "The firm decided to raise its prices next year.",
+      "Perusahaan memutuskan menaikkan harganya tahun depan."
+     ]
+    },
+    {
+     "w": "increase",
+     "meaning": "bertambah/meningkatkan (naik jumlah)",
+     "nuance": "Bisa transitif atau intransitif; netral dan formal.",
+     "formality": "netral",
+     "ex": [
+      "Sales increased by ten percent last quarter.",
+      "Penjualan meningkat sepuluh persen pada kuartal lalu."
+     ]
+    },
+    {
+     "w": "grow",
+     "meaning": "tumbuh, berkembang",
+     "nuance": "Intransitif; perlahan; juga menumbuhkan: grow a business.",
+     "formality": "netral",
+     "ex": [
+      "The company continues to grow rapidly.",
+      "Perusahaan itu terus tumbuh dengan cepat."
+     ]
+    },
+    {
+     "w": "rise",
+     "meaning": "naik (tanpa objek)",
+     "nuance": "Intransitif: sesuatu naik sendiri, tak ada pelaku.",
+     "formality": "netral",
+     "ex": [
+      "Housing prices rise every year in this city.",
+      "Harga rumah naik setiap tahun di kota ini."
+     ]
+    }
+   ],
+   "swap": "sebagian",
+   "shift": "Raise butuh objek: *Prices raised* salah; Prices rose / raised prices. Rise tidak punya objek: *rise the price* salah.",
+   "note": "Raise + objek; rise tanpa objek; increase bisa keduanya.",
+   "review": "ai"
+  },
+  {
+   "id": "decrease-reduce-decline-drop",
+   "title": "decrease, reduce, decline, drop",
+   "words": [
+    {
+     "w": "decrease",
+     "meaning": "berkurang/mengurangi",
+     "nuance": "Bisa transitif atau intransitif; lawan increase.",
+     "formality": "netral",
+     "ex": [
+      "The number of complaints decreased last month.",
+      "Jumlah keluhan berkurang bulan lalu."
+     ]
+    },
+    {
+     "w": "reduce",
+     "meaning": "mengurangi, menurunkan (butuh objek)",
+     "nuance": "Transitif: pelaku menurunkan sesuatu.",
+     "formality": "netral",
+     "ex": [
+      "The store reduced prices on all winter coats.",
+      "Toko itu menurunkan harga semua mantel musim dingin."
+     ]
+    },
+    {
+     "w": "decline",
+     "meaning": "menurun; juga menolak dengan sopan",
+     "nuance": "Intransitif untuk angka; juga menolak undangan atau tawaran.",
+     "formality": "formal",
+     "ex": [
+      "Profits declined slightly in the third quarter.",
+      "Laba menurun sedikit pada kuartal ketiga."
+     ]
+    },
+    {
+     "w": "drop",
+     "meaning": "turun/menjatuhkan (tajam)",
+     "nuance": "Santai; turun mendadak atau tajam.",
+     "formality": "santai",
+     "ex": [
+      "Stock prices drop sharply after the announcement.",
+      "Harga saham turun tajam setelah pengumuman itu."
+     ]
+    }
+   ],
+   "swap": "sebagian",
+   "shift": "Reduce selalu butuh objek: *Sales reduced* kurang tepat (pakai decrease/decline). Decline juga berarti menolak.",
+   "note": "Subjek angka tanpa objek: decrease/decline/drop; ada objek: reduce.",
+   "review": "ai"
+  },
+  {
+   "id": "resign-retire-quit-dismiss",
+   "title": "resign, retire, quit, dismiss",
+   "words": [
+    {
+     "w": "resign",
+     "meaning": "mengundurkan diri (resmi)",
+     "nuance": "Keputusan sendiri, biasanya dengan surat pengunduran diri.",
+     "formality": "formal",
+     "ex": [
+      "The manager resigned to start her own company.",
+      "Manajer itu mengundurkan diri untuk memulai perusahaannya sendiri."
+     ]
+    },
+    {
+     "w": "retire",
+     "meaning": "pensiun",
+     "nuance": "Berhenti bekerja karena usia atau masa kerja.",
+     "formality": "netral",
+     "ex": [
+      "He plans to retire at the age of sixty.",
+      "Dia berencana pensiun pada usia enam puluh tahun."
+     ]
+    },
+    {
+     "w": "quit",
+     "meaning": "berhenti (kerja), santai",
+     "nuance": "Berhenti mendadak atau tanpa banyak formalitas.",
+     "formality": "santai",
+     "ex": [
+      "Several workers quit after the schedule changed.",
+      "Beberapa pekerja berhenti setelah jadwal berubah."
+     ]
+    },
+    {
+     "w": "dismiss",
+     "meaning": "memberhentikan (oleh perusahaan)",
+     "nuance": "Dilakukan oleh pihak perusahaan; formal.",
+     "formality": "formal",
+     "ex": [
+      "The company dismissed two employees for misconduct.",
+      "Perusahaan memberhentikan dua karyawan karena pelanggaran."
+     ]
+    }
+   ],
+   "swap": "tidak",
+   "shift": "Resign, retire, quit pelaku adalah pekerja; dismiss pelaku adalah perusahaan. *He dismissed from his job* salah; he was dismissed / he resigned.",
+   "note": "Resign = keputusan sendiri; retire = usia; dismiss = diberhentikan pihak lain.",
+   "review": "ai"
+  },
+  {
+   "id": "employee-worker-staff-colleague",
+   "title": "employee, worker, staff, colleague",
+   "words": [
+    {
+     "w": "employee",
+     "meaning": "karyawan (terikat kontrak kerja)",
+     "nuance": "Orang yang dipekerjakan perusahaan; lawan employer.",
+     "formality": "netral",
+     "ex": [
+      "Each employee receives a health insurance card.",
+      "Setiap karyawan menerima kartu asuransi kesehatan."
+     ]
+    },
+    {
+     "w": "worker",
+     "meaning": "pekerja (umum, sering fisik/pabrik)",
+     "nuance": "Orang yang bekerja, bukan hanya di kantor.",
+     "formality": "netral",
+     "ex": [
+      "The factory workers start at seven o'clock.",
+      "Para pekerja pabrik mulai pukul tujuh."
+     ]
+    },
+    {
+     "w": "staff",
+     "meaning": "staf (seluruh karyawan sebagai kelompok)",
+     "nuance": "Kata benda kolektif; tak memakai -s: staff members.",
+     "formality": "netral",
+     "ex": [
+      "The hotel staff are very friendly and helpful.",
+      "Staf hotel sangat ramah dan membantu."
+     ]
+    },
+    {
+     "w": "colleague",
+     "meaning": "rekan kerja",
+     "nuance": "Orang yang bekerja bersama Anda di tempat yang sama.",
+     "formality": "netral",
+     "ex": [
+      "My colleague will cover my shift tomorrow.",
+      "Rekan kerja saya akan menggantikan giliran saya besok."
+     ]
+    }
+   ],
+   "swap": "sebagian",
+   "shift": "Staff bersifat kolektif: *a staff* berarti satu kelompok, bukan satu orang; untuk satu orang pakai staff member. Colleague menunjuk hubungan, bukan jabatan.",
+   "note": "Satu orang: employee/staff member; kelompok: staff; sesama kerja: colleague.",
+   "review": "ai"
+  },
+  {
+   "id": "profit-revenue-income",
+   "title": "profit, revenue, income",
+   "words": [
+    {
+     "w": "profit",
+     "meaning": "laba (setelah dikurangi biaya)",
+     "nuance": "Sisa setelah biaya dikurangkan.",
+     "formality": "netral",
+     "ex": [
+      "The company made a profit of two million dollars.",
+      "Perusahaan itu membukukan laba dua juta dolar."
+     ]
+    },
+    {
+     "w": "revenue",
+     "meaning": "pendapatan/omzet (sebelum biaya)",
+     "nuance": "Total uang masuk dari penjualan sebelum dikurangi biaya.",
+     "formality": "formal",
+     "ex": [
+      "Annual revenue grew despite the economic slowdown.",
+      "Pendapatan tahunan tumbuh meski ekonomi melambat."
+     ]
+    },
+    {
+     "w": "income",
+     "meaning": "penghasilan (orang/perusahaan)",
+     "nuance": "Penghasilan yang diterima; untuk orang atau perusahaan.",
+     "formality": "netral",
+     "ex": [
+      "The firm's net income rose in the last quarter.",
+      "Penghasilan bersih perusahaan naik pada kuartal terakhir."
+     ]
+    }
+   ],
+   "swap": "tidak",
+   "shift": "Revenue adalah angka sebelum biaya, profit sesudah biaya. Menukar keduanya mengubah arti angka yang dilaporkan.",
+   "note": "Penjualan kotor: revenue; sisa setelah biaya: profit.",
+   "review": "ai"
+  },
+  {
+   "id": "approve-accept-agree",
+   "title": "approve, accept, agree",
+   "words": [
+    {
+     "w": "approve",
+     "meaning": "menyetujui (memberi izin resmi)",
+     "nuance": "Dilakukan pihak berwenang; objek: rencana, anggaran.",
+     "formality": "formal",
+     "ex": [
+      "The board approved the new budget on Monday.",
+      "Dewan menyetujui anggaran baru pada hari Senin."
+     ]
+    },
+    {
+     "w": "accept",
+     "meaning": "menerima (tawaran, pekerjaan)",
+     "nuance": "Menerima sesuatu yang ditawarkan.",
+     "formality": "netral",
+     "ex": [
+      "She decided to accept the job offer.",
+      "Dia memutuskan menerima tawaran pekerjaan itu."
+     ]
+    },
+    {
+     "w": "agree",
+     "meaning": "setuju (dengan orang/rencana)",
+     "nuance": "Intransitif: agree with a person, agree to a plan, agree on a price.",
+     "formality": "netral",
+     "ex": [
+      "We agree to the terms of the contract.",
+      "Kami setuju dengan syarat-syarat kontrak itu."
+     ]
+    }
+   ],
+   "swap": "tidak",
+   "shift": "Approve dan accept langsung diikuti objek; agree memakai preposisi: *agree the plan* kurang lazim; agree to/with/on. Approve butuh wewenang.",
+   "note": "Pimpinan menyetujui rencana: approve; menerima tawaran: accept; setuju: agree + preposisi.",
+   "review": "ai"
+  },
+  {
+   "id": "assist-help-support-aid",
+   "title": "assist, help, support, aid",
+   "words": [
+    {
+     "w": "assist",
+     "meaning": "membantu (formal, pelayanan)",
+     "nuance": "Formal; sering di kantor dan layanan pelanggan.",
+     "formality": "formal",
+     "ex": [
+      "A staff member will assist you at the front desk.",
+      "Seorang staf akan membantu Anda di meja depan."
+     ]
+    },
+    {
+     "w": "help",
+     "meaning": "membantu (umum)",
+     "nuance": "Paling umum; help + bare infinitive: help him finish.",
+     "formality": "netral",
+     "ex": [
+      "Can you help me prepare the slides?",
+      "Bisakah Anda membantu saya menyiapkan slide?"
+     ]
+    },
+    {
+     "w": "support",
+     "meaning": "mendukung (moral/finansial/teknis)",
+     "nuance": "Memberi dukungan berkelanjutan; juga kata benda: dukungan teknis.",
+     "formality": "netral",
+     "ex": [
+      "The foundation supports local small businesses.",
+      "Yayasan itu mendukung usaha kecil setempat."
+     ]
+    },
+    {
+     "w": "aid",
+     "meaning": "bantuan (kemanusiaan/hukum); membantu (formal)",
+     "nuance": "Sering kata benda dalam konteks bantuan resmi.",
+     "formality": "formal",
+     "ex": [
+      "The organization sends aid to areas hit by floods.",
+      "Organisasi itu mengirim bantuan ke daerah yang dilanda banjir."
+     ]
+    }
+   ],
+   "swap": "sebagian",
+   "shift": "Help paling umum dan bisa diikuti kata kerja dasar; assist biasanya diikuti in + -ing atau to; aid lebih formal dan jarang untuk bantuan sehari-hari.",
+   "note": "Pola: help (to) do; assist in doing; support = dukungan berkelanjutan.",
+   "review": "ai"
+  },
+  {
+   "id": "accept-except",
+   "title": "accept, except",
+   "words": [
+    {
+     "w": "accept",
+     "meaning": "menerima",
+     "nuance": "Kata kerja: menerima sesuatu (tawaran, undangan, pembayaran).",
+     "formality": "netral",
+     "ex": [
+      "The company will accept credit cards starting next month.",
+      "Perusahaan akan menerima kartu kredit mulai bulan depan."
+     ]
+    },
+    {
+     "w": "except",
+     "meaning": "kecuali",
+     "nuance": "Umumnya preposisi: mengecualikan sesuatu dari kelompok; sering muncul dalam 'except for'.",
+     "formality": "netral",
+     "ex": [
+      "All branches are open on Sunday except the one downtown.",
+      "Semua cabang buka pada hari Minggu kecuali yang di pusat kota."
+     ]
+    }
+   ],
+   "swap": "tidak",
+   "shift": "Bunyinya hampir sama, tetapi 'accept' kata kerja (menerima), 'except' berarti kecuali. *Everyone accept Tom* salah; harus *Everyone except Tom*.",
+   "note": "Bila ada kata kerja dan objek yang diterima, pilih accept; bila bermakna 'kecuali', pilih except.",
+   "review": "ai"
+  },
+  {
+   "id": "advice-advise",
+   "title": "advice, advise",
+   "words": [
+    {
+     "w": "advice",
+     "meaning": "nasihat (kata benda)",
+     "nuance": "Kata benda tak terhitung: tidak memakai 'an' atau bentuk jamak 'advices'.",
+     "formality": "netral",
+     "ex": [
+      "I need some advice about the new contract.",
+      "Saya butuh nasihat tentang kontrak baru itu."
+     ]
+    },
+    {
+     "w": "advise",
+     "meaning": "menasihati, menyarankan (kata kerja)",
+     "nuance": "Kata kerja; pola umum: advise someone to do something.",
+     "formality": "netral",
+     "ex": [
+      "The lawyer will advise us to sign the agreement.",
+      "Pengacara akan menyarankan kami untuk menandatangani perjanjian itu."
+     ]
+    }
+   ],
+   "swap": "tidak",
+   "shift": "Beda kelas kata: *She gave me good advise* salah; harus *good advice*. *He advice me to wait* salah; harus *advised*.",
+   "note": "Kata benda berakhir -ice (advice), kata kerja berakhir -ise (advise). Lihat posisi kata di kalimat.",
+   "review": "ai"
+  },
+  {
+   "id": "access-excess",
+   "title": "access, excess",
+   "words": [
+    {
+     "w": "access",
+     "meaning": "akses, jalan masuk; mengakses",
+     "nuance": "Kata benda atau kata kerja: kemampuan atau hak untuk masuk atau memakai sesuatu.",
+     "formality": "netral",
+     "ex": [
+      "Only managers have access to the payroll files.",
+      "Hanya manajer yang memiliki akses ke berkas gaji."
+     ]
+    },
+    {
+     "w": "excess",
+     "meaning": "kelebihan, berlebih",
+     "nuance": "Jumlah yang melampaui batas; sering dalam 'excess baggage' atau 'in excess of'.",
+     "formality": "formal",
+     "ex": [
+      "Passengers must pay a fee for excess baggage.",
+      "Penumpang harus membayar biaya untuk bagasi berlebih."
+     ]
+    }
+   ],
+   "swap": "tidak",
+   "shift": "Artinya bertolak belakang: *excess to the building* salah (maksudnya akses); *access baggage* salah (maksudnya bagasi berlebih).",
+   "note": "Access = masuk/memakai; excess = melebihi batas. Kata kunci 'baggage', 'in excess of' mengarah ke excess.",
+   "review": "ai"
+  },
+  {
+   "id": "adapt-adopt",
+   "title": "adapt, adopt",
+   "words": [
+    {
+     "w": "adapt",
+     "meaning": "menyesuaikan, beradaptasi",
+     "nuance": "Mengubah sesuatu atau diri sendiri agar cocok dengan keadaan baru; sering 'adapt to'.",
+     "formality": "netral",
+     "ex": [
+      "Employees must adapt to the new software quickly.",
+      "Karyawan harus cepat menyesuaikan diri dengan perangkat lunak baru."
+     ]
+    },
+    {
+     "w": "adopt",
+     "meaning": "mengadopsi, menerapkan",
+     "nuance": "Mengambil dan mulai memakai sesuatu (kebijakan, metode, anak).",
+     "formality": "netral",
+     "ex": [
+      "The firm decided to adopt a flexible work policy.",
+      "Perusahaan memutuskan untuk menerapkan kebijakan kerja fleksibel."
+     ]
+    }
+   ],
+   "swap": "tidak",
+   "shift": "Bila tertukar maknanya bergeser: *adopt to the change* salah (harus adapt to); *adapt a policy* berarti mengubah kebijakan, bukan menerapkannya.",
+   "note": "Adapt sering diikuti 'to' (menyesuaikan diri); adopt langsung diikuti objek (policy, method, plan).",
+   "review": "ai"
+  },
+  {
+   "id": "principal-principle",
+   "title": "principal, principle",
+   "words": [
+    {
+     "w": "principal",
+     "meaning": "kepala sekolah; utama",
+     "nuance": "Bisa kata benda (kepala sekolah, pimpinan) atau kata sifat (utama, terpenting).",
+     "formality": "netral",
+     "ex": [
+      "The principal reason for the delay was a shortage of parts.",
+      "Alasan utama keterlambatan adalah kekurangan suku cadang."
+     ]
+    },
+    {
+     "w": "principle",
+     "meaning": "prinsip",
+     "nuance": "Kata benda saja: aturan dasar atau keyakinan.",
+     "formality": "netral",
+     "ex": [
+      "The company operates on the principle of honesty.",
+      "Perusahaan beroperasi dengan prinsip kejujuran."
+     ]
+    }
+   ],
+   "swap": "tidak",
+   "shift": "Ejaan mirip, kelas kata berbeda: *a principle reason* salah (harus principal reason); *the principal of honesty* salah (harus principle).",
+   "note": "Principle selalu kata benda 'prinsip'. Sebagai kata sifat 'utama' hanya principal.",
+   "review": "ai"
+  },
+  {
+   "id": "loose-lose",
+   "title": "loose, lose",
+   "words": [
+    {
+     "w": "loose",
+     "meaning": "longgar, lepas",
+     "nuance": "Kata sifat: tidak ketat atau tidak terikat; bunyi 'luus'.",
+     "formality": "netral",
+     "ex": [
+      "This jacket is too loose around the shoulders.",
+      "Jaket ini terlalu longgar di bagian bahu."
+     ]
+    },
+    {
+     "w": "lose",
+     "meaning": "kehilangan; kalah",
+     "nuance": "Kata kerja: tidak lagi memiliki sesuatu atau tidak menang; bunyi 'luuz'.",
+     "formality": "netral",
+     "ex": [
+      "We could lose the client if we miss this deadline.",
+      "Kita bisa kehilangan klien bila melewatkan tenggat ini."
+     ]
+    }
+   ],
+   "swap": "tidak",
+   "shift": "*Don't loose your ticket* salah; harus *Don't lose your ticket*. *a lose screw* salah; harus *a loose screw*.",
+   "note": "Satu 'o' = kata kerja lose; dua 'o' = kata sifat loose. Kata kerja 'kehilangan' selalu lose.",
+   "review": "ai"
+  },
+  {
+   "id": "quiet-quite",
+   "title": "quiet, quite",
+   "words": [
+    {
+     "w": "quiet",
+     "meaning": "tenang, sepi",
+     "nuance": "Kata sifat (atau kata benda): tidak bising.",
+     "formality": "netral",
+     "ex": [
+      "Please keep the meeting room quiet during the interview.",
+      "Mohon jaga ruang rapat tetap tenang selama wawancara."
+     ]
+    },
+    {
+     "w": "quite",
+     "meaning": "cukup, agak; sama sekali",
+     "nuance": "Kata keterangan penguat: 'quite good' = cukup bagus; 'not quite' = belum sepenuhnya.",
+     "formality": "netral",
+     "ex": [
+      "The new office is quite far from the station.",
+      "Kantor baru itu cukup jauh dari stasiun."
+     ]
+    }
+   ],
+   "swap": "tidak",
+   "shift": "Hanya beda urutan huruf, tetapi kelas katanya lain: *a quite room* salah; *The room is quiet* benar.",
+   "note": "Quiet menggambarkan suasana (tenang); quite memodifikasi kata sifat atau kata keterangan lain (cukup).",
+   "review": "ai"
+  },
+  {
+   "id": "former-latter",
+   "title": "former, latter",
+   "words": [
+    {
+     "w": "former",
+     "meaning": "yang pertama disebut; mantan",
+     "nuance": "Dari dua hal yang disebut, yang di depan; juga 'mantan' (the former CEO).",
+     "formality": "formal",
+     "ex": [
+      "We offered a car and a bicycle, and most staff chose the former.",
+      "Kami menawarkan mobil dan sepeda, dan kebanyakan staf memilih yang pertama."
+     ]
+    },
+    {
+     "w": "latter",
+     "meaning": "yang kedua disebut",
+     "nuance": "Dari dua hal yang disebut, yang di belakang; hanya untuk dua pilihan.",
+     "formality": "formal",
+     "ex": [
+      "Of the two plans, the latter is much cheaper.",
+      "Dari kedua rencana itu, yang disebut terakhir jauh lebih murah."
+     ]
+    }
+   ],
+   "swap": "tidak",
+   "shift": "Bila tertukar acuannya terbalik: former menunjuk pilihan pertama, latter pilihan kedua.",
+   "note": "Former dan latter hanya untuk dua hal. Untuk tiga hal atau lebih, pakai 'the first' dan 'the last'.",
+   "review": "ai"
+  },
+  {
+   "id": "pass-past",
+   "title": "pass, past",
+   "words": [
+    {
+     "w": "pass",
+     "meaning": "melewati; lulus; menyerahkan",
+     "nuance": "Kata kerja: bergerak melewati, lulus ujian, atau memberikan sesuatu.",
+     "formality": "netral",
+     "ex": [
+      "Applicants must pass a short test before the interview.",
+      "Pelamar harus lulus tes singkat sebelum wawancara."
+     ]
+    },
+    {
+     "w": "past",
+     "meaning": "masa lalu; melewati; lewat",
+     "nuance": "Kata benda, kata sifat, atau preposisi: 'in the past', 'past experience', 'walk past the bank'.",
+     "formality": "netral",
+     "ex": [
+      "The bank is just past the post office on the left.",
+      "Bank itu tepat setelah kantor pos di sebelah kiri."
+     ]
+    }
+   ],
+   "swap": "tidak",
+   "shift": "Past bukan kata kerja: *She past the exam* salah; harus *passed* (bentuk lampau dari pass). Sebagai penunjuk tempat dipakai past, bukan pass.",
+   "note": "Kata kerja = pass/passed; sisanya (masa lalu, 'melewati' sebagai preposisi) = past.",
+   "review": "ai"
+  },
+  {
+   "id": "brake-break",
+   "title": "brake, break",
+   "words": [
+    {
+     "w": "brake",
+     "meaning": "rem; mengerem",
+     "nuance": "Alat penghenti kendaraan.",
+     "formality": "netral",
+     "ex": [
+      "The mechanic will check the brake on the delivery van.",
+      "Montir akan memeriksa rem mobil boks pengiriman itu."
+     ]
+    },
+    {
+     "w": "break",
+     "meaning": "pecah, rusak; istirahat",
+     "nuance": "Kata kerja atau kata benda: pecah, putus, atau jeda istirahat.",
+     "formality": "netral",
+     "ex": [
+      "Let's take a short break before the next presentation.",
+      "Mari kita istirahat sebentar sebelum presentasi berikutnya."
+     ]
+    }
+   ],
+   "swap": "tidak",
+   "shift": "Bunyinya sama: *take a brake* salah bila maksudnya istirahat; *the break failed* salah bila maksudnya rem.",
+   "note": "Brake hanya urusan kendaraan; hampir semua makna lain (pecah, istirahat, putus) memakai break.",
+   "review": "ai"
+  },
+  {
+   "id": "complement-compliment",
+   "title": "complement, compliment",
+   "words": [
+    {
+     "w": "complement",
+     "meaning": "pelengkap; melengkapi",
+     "nuance": "Sesuatu yang menyempurnakan yang lain.",
+     "formality": "netral",
+     "ex": [
+      "The new menu will complement our existing dishes.",
+      "Menu baru akan melengkapi hidangan kami yang sudah ada."
+     ]
+    },
+    {
+     "w": "compliment",
+     "meaning": "pujian; memuji",
+     "nuance": "Ucapan kekaguman.",
+     "formality": "netral",
+     "ex": [
+      "The manager paid her a compliment on the report.",
+      "Manajer memberinya pujian atas laporannya."
+     ]
+    }
+   ],
+   "swap": "tidak",
+   "shift": "Bila tertukar maknanya melenceng: *complement her work* berarti melengkapi pekerjaannya, bukan memujinya.",
+   "note": "Ingat: compLEment = LEngkap, compLIment = pujIan (i = 'I like it').",
+   "review": "ai"
+  },
+  {
+   "id": "council-counsel",
+   "title": "council, counsel",
+   "words": [
+    {
+     "w": "council",
+     "meaning": "dewan",
+     "nuance": "Kelompok orang yang memerintah atau memutuskan: city council.",
+     "formality": "netral",
+     "ex": [
+      "The city council approved the plan for a new bridge.",
+      "Dewan kota menyetujui rencana pembangunan jembatan baru."
+     ]
+    },
+    {
+     "w": "counsel",
+     "meaning": "nasihat, penasihat hukum; menasihati",
+     "nuance": "Dalam bisnis sering berarti penasihat hukum (legal counsel); sebagai kata kerja berarti memberi bimbingan.",
+     "formality": "formal",
+     "ex": [
+      "Our legal counsel reviewed the contract carefully.",
+      "Penasihat hukum kami meninjau kontrak itu dengan teliti."
+     ]
+    }
+   ],
+   "swap": "tidak",
+   "shift": "Bunyi sama tetapi arti beda: council = badan atau dewan, counsel = nasihat atau penasihat.",
+   "note": "Council = lembaga (dewan); counsel = orang atau tindakan memberi nasihat.",
+   "review": "ai"
+  },
+  {
+   "id": "ensure-insure-assure",
+   "title": "ensure, insure, assure",
+   "words": [
+    {
+     "w": "ensure",
+     "meaning": "memastikan",
+     "nuance": "Membuat suatu hal pasti terjadi; objeknya biasanya hal atau klausa 'that'.",
+     "formality": "netral",
+     "ex": [
+      "Please ensure that all invoices are signed.",
+      "Mohon pastikan semua faktur sudah ditandatangani."
+     ]
+    },
+    {
+     "w": "insure",
+     "meaning": "mengasuransikan",
+     "nuance": "Melindungi dengan polis asuransi.",
+     "formality": "netral",
+     "ex": [
+      "The company will insure the shipment against damage.",
+      "Perusahaan akan mengasuransikan kiriman itu terhadap kerusakan."
+     ]
+    },
+    {
+     "w": "assure",
+     "meaning": "meyakinkan (seseorang)",
+     "nuance": "Objeknya orang: assure someone that ...; menghilangkan keraguan.",
+     "formality": "formal",
+     "ex": [
+      "I assure you that the order will arrive on time.",
+      "Saya meyakinkan Anda bahwa pesanan akan tiba tepat waktu."
+     ]
+    }
+   ],
+   "swap": "sebagian",
+   "shift": "Ensure dan insure sering dipertukarkan dalam bahasa Inggris Amerika, tetapi untuk asuransi paling aman insure. Assure memerlukan orang sebagai objek: *assure the quality* kurang tepat; pakai ensure.",
+   "note": "Mau 'memastikan hal' pilih ensure; 'asuransi' pilih insure; 'meyakinkan orang' pilih assure.",
+   "review": "ai"
+  },
+  {
+   "id": "moral-morale",
+   "title": "moral, morale",
+   "words": [
+    {
+     "w": "moral",
+     "meaning": "moral, bersifat etis",
+     "nuance": "Kata sifat atau kata benda: soal benar-salah; tekanan pada suku kata pertama.",
+     "formality": "netral",
+     "ex": [
+      "Employees have a moral duty to report errors.",
+      "Karyawan memiliki kewajiban moral untuk melaporkan kesalahan."
+     ]
+    },
+    {
+     "w": "morale",
+     "meaning": "semangat (kelompok)",
+     "nuance": "Kata benda: tingkat semangat dan kepercayaan diri sekelompok orang; tekanan pada suku kata kedua.",
+     "formality": "netral",
+     "ex": [
+      "The bonus helped improve staff morale.",
+      "Bonus itu membantu meningkatkan semangat staf."
+     ]
+    }
+   ],
+   "swap": "tidak",
+   "shift": "*boost the moral of the team* salah; harus *boost the morale of the team*.",
+   "note": "Morale hampir selalu berpasangan dengan staff, employee, team: staff morale.",
+   "review": "ai"
+  },
+  {
+   "id": "personal-personnel",
+   "title": "personal, personnel",
+   "words": [
+    {
+     "w": "personal",
+     "meaning": "pribadi",
+     "nuance": "Kata sifat: menyangkut individu; bukan urusan kantor.",
+     "formality": "netral",
+     "ex": [
+      "Please do not use the company phone for personal calls.",
+      "Mohon jangan memakai telepon kantor untuk panggilan pribadi."
+     ]
+    },
+    {
+     "w": "personnel",
+     "meaning": "personel, karyawan; bagian SDM",
+     "nuance": "Kata benda: seluruh pegawai suatu organisasi; sering 'personnel department'.",
+     "formality": "formal",
+     "ex": [
+      "All personnel must wear badges inside the building.",
+      "Seluruh personel wajib memakai tanda pengenal di dalam gedung."
+     ]
+    }
+   ],
+   "swap": "tidak",
+   "shift": "Ejaan hampir sama: *a personnel call* salah; *personal manager* salah bila maksudnya manajer SDM (harus personnel manager).",
+   "note": "Personal = pribadi (kata sifat). Personnel = orang-orang yang bekerja (kata benda).",
+   "review": "ai"
+  },
+  {
+   "id": "precede-proceed",
+   "title": "precede, proceed",
+   "words": [
+    {
+     "w": "precede",
+     "meaning": "mendahului",
+     "nuance": "Terjadi atau berada sebelum sesuatu yang lain.",
+     "formality": "formal",
+     "ex": [
+      "A short welcome speech will precede the main presentation.",
+      "Sambutan singkat akan mendahului presentasi utama."
+     ]
+    },
+    {
+     "w": "proceed",
+     "meaning": "melanjutkan; menuju",
+     "nuance": "Meneruskan kegiatan; sering 'proceed to' (menuju) atau 'proceed with'.",
+     "formality": "formal",
+     "ex": [
+      "Passengers should proceed to Gate 12 for boarding.",
+      "Penumpang diminta menuju Gerbang 12 untuk naik pesawat."
+     ]
+    }
+   ],
+   "swap": "tidak",
+   "shift": "Arti berlawanan arah waktu: precede = datang lebih dulu; proceed = maju atau lanjut.",
+   "note": "Pre- = sebelum (precede). Proceed hampir selalu diikuti to atau with.",
+   "review": "ai"
+  },
+  {
+   "id": "site-sight-cite",
+   "title": "site, sight, cite",
+   "words": [
+    {
+     "w": "site",
+     "meaning": "lokasi, tapak; situs",
+     "nuance": "Tempat kegiatan atau halaman web: construction site, website.",
+     "formality": "netral",
+     "ex": [
+      "The construction site will be closed on weekends.",
+      "Lokasi konstruksi akan ditutup pada akhir pekan."
+     ]
+    },
+    {
+     "w": "sight",
+     "meaning": "penglihatan; pemandangan",
+     "nuance": "Kemampuan melihat atau sesuatu yang dilihat: sightseeing.",
+     "formality": "netral",
+     "ex": [
+      "The old castle is a popular sight for tourists.",
+      "Kastil tua itu adalah pemandangan yang populer bagi turis."
+     ]
+    },
+    {
+     "w": "cite",
+     "meaning": "mengutip, menyebut",
+     "nuance": "Kata kerja: menyebutkan sumber atau contoh.",
+     "formality": "formal",
+     "ex": [
+      "The report will cite several studies on customer habits.",
+      "Laporan itu akan mengutip beberapa penelitian tentang kebiasaan pelanggan."
+     ]
+    }
+   ],
+   "swap": "tidak",
+   "shift": "Ketiganya berbunyi sama tetapi tidak bisa ditukar: cite adalah kata kerja, site tempat, sight penglihatan.",
+   "note": "Cite = kata kerja; site = tempat atau situs; sight = penglihatan atau objek wisata.",
+   "review": "ai"
+  },
+  {
+   "id": "weather-whether",
+   "title": "weather, whether",
+   "words": [
+    {
+     "w": "weather",
+     "meaning": "cuaca",
+     "nuance": "Kata benda: kondisi udara.",
+     "formality": "netral",
+     "ex": [
+      "The weather forecast says it will rain tomorrow.",
+      "Prakiraan cuaca mengatakan besok akan hujan."
+     ]
+    },
+    {
+     "w": "whether",
+     "meaning": "apakah; entah",
+     "nuance": "Kata penghubung: memperkenalkan pilihan atau pertanyaan tidak langsung.",
+     "formality": "netral",
+     "ex": [
+      "We have not decided whether to renew the lease.",
+      "Kami belum memutuskan apakah akan memperpanjang sewa."
+     ]
+    }
+   ],
+   "swap": "tidak",
+   "shift": "*I wonder weather he will come* salah; harus *whether*.",
+   "note": "Whether selalu bisa diikuti 'or not' dan memperkenalkan klausa; weather adalah cuaca.",
+   "review": "ai"
+  },
+  {
+   "id": "then-than",
+   "title": "then, than",
+   "words": [
+    {
+     "w": "then",
+     "meaning": "lalu, kemudian; saat itu",
+     "nuance": "Kata keterangan waktu atau urutan.",
+     "formality": "netral",
+     "ex": [
+      "Finish the report, then send it to the director.",
+      "Selesaikan laporan, lalu kirim ke direktur."
+     ]
+    },
+    {
+     "w": "than",
+     "meaning": "daripada",
+     "nuance": "Kata penghubung untuk perbandingan, setelah bentuk komparatif.",
+     "formality": "netral",
+     "ex": [
+      "This printer is faster than the old one.",
+      "Printer ini lebih cepat daripada yang lama."
+     ]
+    }
+   ],
+   "swap": "tidak",
+   "shift": "*faster then the old one* salah; harus *faster than*. *First read, than sign* salah; harus *then*.",
+   "note": "Perbandingan (more/-er ... than) selalu than; urutan waktu selalu then.",
+   "review": "ai"
+  },
+  {
+   "id": "their-there",
+   "title": "their, there",
+   "words": [
+    {
+     "w": "their",
+     "meaning": "milik mereka",
+     "nuance": "Kata ganti kepemilikan.",
+     "formality": "netral",
+     "ex": [
+      "The staff left their coats in the lobby.",
+      "Para staf meninggalkan mantel mereka di lobi."
+     ]
+    },
+    {
+     "w": "there",
+     "meaning": "di sana; (there is/are) ada",
+     "nuance": "Penunjuk tempat atau subjek bantu pada 'there is/are'.",
+     "formality": "netral",
+     "ex": [
+      "There are three vacant desks near the window.",
+      "Ada tiga meja kosong di dekat jendela."
+     ]
+    }
+   ],
+   "swap": "tidak",
+   "shift": "*There coats* salah; harus *their coats*. *Their are three desks* salah; harus *There are*.",
+   "note": "Their diikuti kata benda (their office); there dipakai untuk tempat atau 'there is/are'.",
+   "review": "ai"
+  },
+  {
+   "id": "diary-journal",
+   "title": "diary, journal",
+   "words": [
+    {
+     "w": "diary",
+     "meaning": "buku harian; agenda",
+     "nuance": "Catatan pribadi harian; juga buku agenda janji.",
+     "formality": "netral",
+     "ex": [
+      "She writes in her diary every night.",
+      "Dia menulis di buku hariannya setiap malam."
+     ]
+    },
+    {
+     "w": "journal",
+     "meaning": "jurnal; majalah profesional",
+     "nuance": "Terbitan ilmiah atau profesional; juga catatan tertulis berkala.",
+     "formality": "formal",
+     "ex": [
+      "The study was published in a medical journal.",
+      "Penelitian itu diterbitkan dalam sebuah jurnal kedokteran."
+     ]
+    }
+   ],
+   "swap": "sebagian",
+   "shift": "Untuk catatan pribadi keduanya kadang dipakai; tetapi terbitan ilmiah atau bisnis hanya journal: *a scientific diary* salah.",
+   "note": "Publikasi (trade journal, academic journal) = journal; catatan pribadi harian = diary.",
+   "review": "ai"
+  },
+  {
+   "id": "scenery-scene",
+   "title": "scenery, scene",
+   "words": [
+    {
+     "w": "scenery",
+     "meaning": "pemandangan alam",
+     "nuance": "Kata benda tak terhitung: panorama alam sekitar; tanpa -s.",
+     "formality": "netral",
+     "ex": [
+      "Visitors enjoy the beautiful scenery along the coast.",
+      "Pengunjung menikmati pemandangan indah di sepanjang pantai."
+     ]
+    },
+    {
+     "w": "scene",
+     "meaning": "adegan; tempat kejadian",
+     "nuance": "Kata benda terhitung: bagian film, atau lokasi suatu peristiwa.",
+     "formality": "netral",
+     "ex": [
+      "Police arrived at the scene within minutes.",
+      "Polisi tiba di tempat kejadian dalam hitungan menit."
+     ]
+    }
+   ],
+   "swap": "tidak",
+   "shift": "*a beautiful scenery* salah karena scenery tidak terhitung; *the scenery of the accident* salah, harus scene.",
+   "note": "Scenery tidak punya bentuk jamak dan tidak memakai 'a'. Scene bisa: a scene, scenes.",
+   "review": "ai"
+  },
+  {
+   "id": "rob-steal",
+   "title": "rob, steal",
+   "words": [
+    {
+     "w": "rob",
+     "meaning": "merampok",
+     "nuance": "Objeknya orang atau tempat yang dirampok: rob a bank, rob someone of something.",
+     "formality": "netral",
+     "ex": [
+      "Armed men plan to rob the jewelry store.",
+      "Pria bersenjata merencanakan perampokan toko perhiasan itu."
+     ]
+    },
+    {
+     "w": "steal",
+     "meaning": "mencuri",
+     "nuance": "Objeknya benda yang dicuri: steal a laptop.",
+     "formality": "netral",
+     "ex": [
+      "Someone tried to steal a laptop from the office.",
+      "Seseorang mencoba mencuri laptop dari kantor itu."
+     ]
+    }
+   ],
+   "swap": "tidak",
+   "shift": "*They stole the bank* salah; harus *robbed the bank*. *He robbed my wallet* salah; harus *stole my wallet*.",
+   "note": "Rob + orang/tempat; steal + benda.",
+   "review": "ai"
+  },
+  {
+   "id": "lose-miss",
+   "title": "lose, miss",
+   "words": [
+    {
+     "w": "lose",
+     "meaning": "kehilangan; kalah",
+     "nuance": "Tidak lagi punya sesuatu, atau tidak menang.",
+     "formality": "netral",
+     "ex": [
+      "Customers lose patience when delivery is late.",
+      "Pelanggan kehilangan kesabaran bila pengiriman terlambat."
+     ]
+    },
+    {
+     "w": "miss",
+     "meaning": "ketinggalan; melewatkan; merindukan",
+     "nuance": "Gagal menangkap, menghadiri, atau mengejar sesuatu; juga rindu.",
+     "formality": "netral",
+     "ex": [
+      "I missed the train, so I will be late for the meeting.",
+      "Saya ketinggalan kereta, jadi saya akan terlambat ke rapat."
+     ]
+    }
+   ],
+   "swap": "tidak",
+   "shift": "*I lost the bus* kurang tepat bila maksudnya ketinggalan; pakai *missed the bus*. *miss my keys* salah bila maksudnya hilang; pakai *lost my keys*.",
+   "note": "Hilang karena tak ketemu = lose; ketinggalan acara atau kendaraan = miss.",
+   "review": "ai"
+  },
+  {
+   "id": "beat-win",
+   "title": "beat, win",
+   "words": [
+    {
+     "w": "beat",
+     "meaning": "mengalahkan",
+     "nuance": "Objeknya lawan: beat a competitor.",
+     "formality": "netral",
+     "ex": [
+      "Our team hopes to beat last year's sales record.",
+      "Tim kami berharap dapat mengalahkan rekor penjualan tahun lalu."
+     ]
+    },
+    {
+     "w": "win",
+     "meaning": "menang; memenangkan",
+     "nuance": "Objeknya pertandingan, hadiah, atau kontrak: win a prize, win a contract.",
+     "formality": "netral",
+     "ex": [
+      "The firm hopes to win the new government contract.",
+      "Perusahaan berharap memenangkan kontrak pemerintah yang baru."
+     ]
+    }
+   ],
+   "swap": "tidak",
+   "shift": "*We won our rival* salah; harus *beat our rival*. *beat the contract* salah; harus *win the contract*.",
+   "note": "Beat + lawan atau rekor; win + pertandingan, hadiah, atau kontrak.",
+   "review": "ai"
+  },
+  {
+   "id": "remember-remind-recall",
+   "title": "remember, remind, recall",
+   "words": [
+    {
+     "w": "remember",
+     "meaning": "ingat; tidak lupa",
+     "nuance": "Mengingat sesuatu sendiri; bisa 'remember to do' (ingat untuk melakukan).",
+     "formality": "netral",
+     "ex": [
+      "Please remember to lock the office door.",
+      "Tolong ingat untuk mengunci pintu kantor."
+     ]
+    },
+    {
+     "w": "remind",
+     "meaning": "mengingatkan (orang lain)",
+     "nuance": "Selalu ada orang sebagai objek: remind someone to do / of something.",
+     "formality": "netral",
+     "ex": [
+      "Please remind me to call the supplier tomorrow.",
+      "Tolong ingatkan saya untuk menelepon pemasok besok."
+     ]
+    },
+    {
+     "w": "recall",
+     "meaning": "mengingat kembali; menarik kembali (produk)",
+     "nuance": "Agak formal; dalam bisnis juga 'recall a product' (penarikan produk cacat).",
+     "formality": "formal",
+     "ex": [
+      "The manufacturer will recall the defective batteries.",
+      "Produsen akan menarik kembali baterai yang cacat."
+     ]
+    }
+   ],
+   "swap": "tidak",
+   "shift": "*Remember me to call* salah; harus *Remind me to call*. Remind selalu butuh objek orang.",
+   "note": "Remember = ingat sendiri; remind = membuat orang lain ingat; recall = mengingat kembali atau menarik produk.",
+   "review": "ai"
+  },
+  {
+   "id": "learn-study-teach",
+   "title": "learn, study, teach",
+   "words": [
+    {
+     "w": "learn",
+     "meaning": "belajar; mempelajari, mengetahui",
+     "nuance": "Hasil memperoleh pengetahuan atau keterampilan.",
+     "formality": "netral",
+     "ex": [
+      "New employees learn the system in the first week.",
+      "Karyawan baru mempelajari sistem itu pada minggu pertama."
+     ]
+    },
+    {
+     "w": "study",
+     "meaning": "belajar, mempelajari, meneliti",
+     "nuance": "Proses menekuni suatu bidang atau menelaah dengan saksama.",
+     "formality": "netral",
+     "ex": [
+      "She will study marketing at a university in Sydney.",
+      "Dia akan belajar pemasaran di sebuah universitas di Sydney."
+     ]
+    },
+    {
+     "w": "teach",
+     "meaning": "mengajar",
+     "nuance": "Memberi pengetahuan kepada orang lain.",
+     "formality": "netral",
+     "ex": [
+      "He will teach a course on project management.",
+      "Dia akan mengajar kursus manajemen proyek."
+     ]
+    }
+   ],
+   "swap": "tidak",
+   "shift": "*He teaches English from his father* salah; harus *learns*. *She teaches for the exam* salah; maksudnya study.",
+   "note": "Teach = memberi ilmu; learn = menerima ilmu atau keterampilan; study = menekuni atau mendalami.",
+   "review": "ai"
+  },
+  {
+   "id": "look-see-watch",
+   "title": "look, see, watch",
+   "words": [
+    {
+     "w": "look",
+     "meaning": "melihat (dengan sengaja ke arah tertentu)",
+     "nuance": "Biasanya 'look at'; juga 'look like' dan 'look for'.",
+     "formality": "netral",
+     "ex": [
+      "Please look at the chart on page five.",
+      "Silakan lihat grafik di halaman lima."
+     ]
+    },
+    {
+     "w": "see",
+     "meaning": "melihat; menemui",
+     "nuance": "Menangkap dengan mata tanpa harus berniat; juga 'bertemu': see a doctor.",
+     "formality": "netral",
+     "ex": [
+      "I can see the main entrance from my desk.",
+      "Saya bisa melihat pintu masuk utama dari meja saya."
+     ]
+    },
+    {
+     "w": "watch",
+     "meaning": "menonton; mengawasi",
+     "nuance": "Memperhatikan sesuatu yang bergerak atau berlangsung.",
+     "formality": "netral",
+     "ex": [
+      "Staff will watch a short safety video this morning.",
+      "Staf akan menonton video keselamatan singkat pagi ini."
+     ]
+    }
+   ],
+   "swap": "tidak",
+   "shift": "*Look the video* salah (harus watch the video); *watch at the chart* salah (harus look at).",
+   "note": "Look at = mengarahkan mata; see = hasil terlihat; watch = memperhatikan hal yang bergerak.",
+   "review": "ai"
+  },
+  {
+   "id": "listen-hear",
+   "title": "listen, hear",
+   "words": [
+    {
+     "w": "listen",
+     "meaning": "mendengarkan (dengan sengaja)",
+     "nuance": "Selalu 'listen to' sebelum objek.",
+     "formality": "netral",
+     "ex": [
+      "Employees should listen to the instructions carefully.",
+      "Karyawan sebaiknya mendengarkan petunjuk dengan saksama."
+     ]
+    },
+    {
+     "w": "hear",
+     "meaning": "mendengar",
+     "nuance": "Menangkap bunyi, tidak harus sengaja; langsung diikuti objek.",
+     "formality": "netral",
+     "ex": [
+      "I cannot hear you well because of the noise.",
+      "Saya tidak bisa mendengar Anda dengan jelas karena bising."
+     ]
+    }
+   ],
+   "swap": "tidak",
+   "shift": "*I listen the music* salah; harus *listen to the music*. *hear to the speaker* salah.",
+   "note": "Listen to + objek; hear + objek tanpa to.",
+   "review": "ai"
+  },
+  {
+   "id": "sensible-sensitive",
+   "title": "sensible, sensitive",
+   "words": [
+    {
+     "w": "sensible",
+     "meaning": "masuk akal, bijaksana",
+     "nuance": "Berdasarkan pertimbangan yang baik.",
+     "formality": "netral",
+     "ex": [
+      "Hiring more staff is a sensible solution.",
+      "Menambah staf adalah solusi yang masuk akal."
+     ]
+    },
+    {
+     "w": "sensitive",
+     "meaning": "peka; sensitif; rahasia",
+     "nuance": "Mudah terpengaruh atau tersinggung; juga 'sensitive information' (informasi rahasia).",
+     "formality": "netral",
+     "ex": [
+      "Please keep sensitive customer data secure.",
+      "Mohon jaga keamanan data pelanggan yang sensitif."
+     ]
+    }
+   ],
+   "swap": "tidak",
+   "shift": "Jangan terkecoh bentuknya: sensible bukan 'sensitif'. *a sensible customer* artinya pelanggan yang bijak, bukan yang mudah tersinggung.",
+   "note": "Sensible = bijak; sensitive = peka atau rahasia.",
+   "review": "ai"
+  },
+  {
+   "id": "historic-historical",
+   "title": "historic, historical",
+   "words": [
+    {
+     "w": "historic",
+     "meaning": "bersejarah (penting dalam sejarah)",
+     "nuance": "Peristiwa atau tempat yang sangat penting dan akan dikenang.",
+     "formality": "netral",
+     "ex": [
+      "The two companies signed a historic agreement.",
+      "Kedua perusahaan itu menandatangani perjanjian bersejarah."
+     ]
+    },
+    {
+     "w": "historical",
+     "meaning": "terkait sejarah; historis",
+     "nuance": "Berhubungan dengan masa lalu atau studi sejarah.",
+     "formality": "netral",
+     "ex": [
+      "The museum keeps historical records of the city.",
+      "Museum itu menyimpan catatan historis kota tersebut."
+     ]
+    }
+   ],
+   "swap": "sebagian",
+   "shift": "Historic menyiratkan penting; historical sekadar berkaitan dengan masa lalu. *a historic novel* tidak tepat; harus *a historical novel*.",
+   "note": "Historic = sangat penting (historic event); historical = berkaitan dengan sejarah (historical data).",
+   "review": "ai"
+  },
+  {
+   "id": "imminent-eminent",
+   "title": "imminent, eminent",
+   "words": [
+    {
+     "w": "imminent",
+     "meaning": "segera terjadi, di ambang",
+     "nuance": "Sesuatu (biasanya hal buruk atau penting) akan terjadi sebentar lagi.",
+     "formality": "formal",
+     "ex": [
+      "A storm is imminent, so the outdoor event is cancelled.",
+      "Badai akan segera datang, jadi acara luar ruangan dibatalkan."
+     ]
+    },
+    {
+     "w": "eminent",
+     "meaning": "terkemuka, terhormat",
+     "nuance": "Untuk orang yang dihormati karena prestasi.",
+     "formality": "formal",
+     "ex": [
+      "The conference will feature an eminent scientist.",
+      "Konferensi itu akan menampilkan seorang ilmuwan terkemuka."
+     ]
+    }
+   ],
+   "swap": "tidak",
+   "shift": "Mirip ejaan, arti jauh berbeda: imminent = waktu (segera); eminent = reputasi (terkemuka).",
+   "note": "Imminent = sebentar lagi terjadi; eminent = terkenal dan dihormati.",
+   "review": "ai"
+  },
+  {
+   "id": "continual-continuous",
+   "title": "continual, continuous",
+   "words": [
+    {
+     "w": "continual",
+     "meaning": "berulang-ulang, terus-menerus (dengan jeda)",
+     "nuance": "Terjadi berulang kali, ada jeda di antaranya.",
+     "formality": "formal",
+     "ex": [
+      "Continual interruptions made it hard to finish the report.",
+      "Gangguan yang berulang-ulang membuat laporan sulit diselesaikan."
+     ]
+    },
+    {
+     "w": "continuous",
+     "meaning": "tanpa henti",
+     "nuance": "Berlangsung tanpa jeda sama sekali.",
+     "formality": "formal",
+     "ex": [
+      "The factory offers continuous service day and night.",
+      "Pabrik itu menyediakan layanan tanpa henti siang dan malam."
+     ]
+    }
+   ],
+   "swap": "sebagian",
+   "shift": "Dalam percakapan sehari-hari sering dipakai bergantian, tetapi secara tegas continual = ada jeda, continuous = tidak ada jeda.",
+   "note": "Bila tidak ada jeda (continuous production), pilih continuous; bila berulang-ulang, continual.",
+   "review": "ai"
+  },
+  {
+   "id": "price-prize",
+   "title": "price, prize",
+   "words": [
+    {
+     "w": "price",
+     "meaning": "harga",
+     "nuance": "Jumlah uang yang harus dibayar.",
+     "formality": "netral",
+     "ex": [
+      "The price of the tickets increased this month.",
+      "Harga tiket naik bulan ini."
+     ]
+    },
+    {
+     "w": "prize",
+     "meaning": "hadiah",
+     "nuance": "Penghargaan yang diberikan kepada pemenang.",
+     "formality": "netral",
+     "ex": [
+      "The winner will receive a cash prize.",
+      "Pemenang akan menerima hadiah uang tunai."
+     ]
+    }
+   ],
+   "swap": "tidak",
+   "shift": "Hanya beda satu huruf: *the first price* salah bila maksudnya hadiah pertama (prize); *the prize of the item* salah bila maksudnya harga.",
+   "note": "Price = harga di toko; prize = hadiah lomba atau undian.",
+   "review": "ai"
+  },
+  {
+   "id": "raise-rise",
+   "title": "raise, rise",
+   "words": [
+    {
+     "w": "raise",
+     "meaning": "menaikkan; membesarkan",
+     "nuance": "Kata kerja transitif: perlu objek: raise prices, raise a question.",
+     "formality": "netral",
+     "ex": [
+      "The company plans to raise prices next quarter.",
+      "Perusahaan berencana menaikkan harga pada kuartal depan."
+     ]
+    },
+    {
+     "w": "rise",
+     "meaning": "naik, meningkat",
+     "nuance": "Kata kerja intransitif: tidak memakai objek: prices rise.",
+     "formality": "netral",
+     "ex": [
+      "Fuel costs rise every summer.",
+      "Biaya bahan bakar naik setiap musim panas."
+     ]
+    }
+   ],
+   "swap": "tidak",
+   "shift": "*Prices raised sharply* salah (tanpa objek, harus rose). *They rise prices* salah; harus *raise prices*.",
+   "note": "Raise + objek; rise tanpa objek. Rise berbentuk tak beraturan: rise-rose-risen.",
+   "review": "ai"
+  },
+  {
+   "id": "late-lately",
+   "title": "late, lately",
+   "words": [
+    {
+     "w": "late",
+     "meaning": "terlambat; larut",
+     "nuance": "Kata sifat atau keterangan: tidak tepat waktu atau menjelang akhir.",
+     "formality": "netral",
+     "ex": [
+      "The shipment arrived late because of the storm.",
+      "Kiriman tiba terlambat karena badai."
+     ]
+    },
+    {
+     "w": "lately",
+     "meaning": "akhir-akhir ini",
+     "nuance": "Kata keterangan waktu: baru-baru ini, biasanya dengan present perfect.",
+     "formality": "netral",
+     "ex": [
+      "Sales have grown steadily lately.",
+      "Penjualan tumbuh stabil akhir-akhir ini."
+     ]
+    }
+   ],
+   "swap": "tidak",
+   "shift": "*He came lately* salah bila maksudnya terlambat; harus *late*. *I have been busy late* salah; harus *lately*.",
+   "note": "Late dipakai untuk waktu tiba (arrive late); lately berarti 'baru-baru ini'.",
+   "review": "ai"
+  },
+  {
+   "id": "hard-hardly",
+   "title": "hard, hardly",
+   "words": [
+    {
+     "w": "hard",
+     "meaning": "keras; sulit; dengan sungguh-sungguh",
+     "nuance": "Sebagai keterangan: bekerja dengan sungguh-sungguh (work hard).",
+     "formality": "netral",
+     "ex": [
+      "The team worked hard to meet the deadline.",
+      "Tim bekerja keras untuk memenuhi tenggat."
+     ]
+    },
+    {
+     "w": "hardly",
+     "meaning": "hampir tidak",
+     "nuance": "Bermakna negatif: hampir tidak sama sekali.",
+     "formality": "netral",
+     "ex": [
+      "We could hardly hear the speaker at the back.",
+      "Kami hampir tidak bisa mendengar pembicara dari belakang."
+     ]
+    }
+   ],
+   "swap": "tidak",
+   "shift": "*He works hardly* salah; harus *works hard*. *hardly* bukan bentuk keterangan dari hard; artinya hampir tidak dan sudah bermakna negatif.",
+   "note": "Hardly sudah negatif: jangan tambahkan not (*can't hardly* salah).",
+   "review": "ai"
+  },
+  {
+   "id": "under-below-beneath-underneath",
+   "title": "under, below, beneath, underneath",
+   "words": [
+    {
+     "w": "under",
+     "meaning": "di bawah (tertutup/tersentuh; juga di bawah kondisi atau batas usia)",
+     "nuance": "Sering berarti tepat di bawah dan tertutup atau tersentuh; juga untuk keadaan: under review, under construction, under 18.",
+     "formality": "netral",
+     "ex": [
+      "The report is under the folder on my desk.",
+      "Laporan itu ada di bawah map di meja saya."
+     ]
+    },
+    {
+     "w": "below",
+     "meaning": "di bawah (lebih rendah posisi/tingkat/angka)",
+     "nuance": "Menunjukkan tingkat lebih rendah pada skala atau posisi; lawannya above. Tidak harus bersentuhan.",
+     "formality": "netral",
+     "ex": [
+      "Sales were below our forecast this quarter.",
+      "Penjualan kuartal ini di bawah perkiraan kami."
+     ]
+    },
+    {
+     "w": "beneath",
+     "meaning": "di bawah (sastra/formal; sering tertutup)",
+     "nuance": "Lebih formal dan puitis daripada under; sering untuk benda yang tertutup atau tersembunyi.",
+     "formality": "formal",
+     "ex": [
+      "The old pipes run beneath the street.",
+      "Pipa-pipa tua itu membentang di bawah jalan."
+     ]
+    },
+    {
+     "w": "underneath",
+     "meaning": "di bawah (tepat di bawah, tersembunyi)",
+     "nuance": "Menekankan bagian tersembunyi di bawah permukaan; bisa jadi kata keterangan tanpa objek.",
+     "formality": "netral",
+     "ex": [
+      "The key was underneath the mat.",
+      "Kuncinya ada di bawah keset."
+     ]
+    }
+   ],
+   "swap": "sebagian",
+   "shift": "Under dipakai untuk keadaan/proses (under construction, under review); *below construction* salah. Below untuk skala/angka (below average); *under average* terdengar kurang tepat dalam konteks standar.",
+   "note": "Untuk 'sedang diproses' pilih under (under review, under contract). Untuk angka atau tingkat pilih below (below zero, below average).",
+   "review": "ai"
+  },
+  {
+   "id": "above-over",
+   "title": "above, over",
+   "words": [
+    {
+     "w": "above",
+     "meaning": "di atas (lebih tinggi/tingkat lebih tinggi; tanpa menutupi)",
+     "nuance": "Menunjukkan posisi atau tingkat lebih tinggi; lawannya below. Dipakai juga untuk 'tersebut di atas' dalam dokumen.",
+     "formality": "netral",
+     "ex": [
+      "The meeting room is on the floor above the lobby.",
+      "Ruang rapat ada di lantai di atas lobi."
+     ]
+    },
+    {
+     "w": "over",
+     "meaning": "di atas (menutupi/melintasi; lebih dari jumlah)",
+     "nuance": "Bisa berarti menutupi, melintasi, atau lebih dari (jumlah): over 500 employees, over the phone.",
+     "formality": "netral",
+     "ex": [
+      "Over 200 guests attended the conference.",
+      "Lebih dari 200 tamu menghadiri konferensi itu."
+     ]
+    }
+   ],
+   "swap": "sebagian",
+   "shift": "Untuk jumlah, over bisa bergantian dengan more than, tetapi *above 200 guests* kurang alami untuk hitungan. Untuk melintasi/menutupi hanya over: *a bridge above the river* berubah makna menjadi sekadar lebih tinggi.",
+   "note": "Above = lebih tinggi pada skala atau halaman (the figures above); over = lebih dari jumlah, melintasi, atau lewat medium (over the phone).",
+   "review": "ai"
+  },
+  {
+   "id": "notable-noticeable-remarkable",
+   "title": "notable, noticeable, remarkable",
+   "words": [
+    {
+     "w": "notable",
+     "meaning": "patut dicatat; terkenal",
+     "nuance": "Penting atau menonjol sehingga layak diperhatikan; sering untuk orang atau pencapaian: a notable increase, notable clients.",
+     "formality": "formal",
+     "ex": [
+      "The firm has several notable clients in the retail sector.",
+      "Perusahaan itu punya beberapa klien terkemuka di sektor ritel."
+     ]
+    },
+    {
+     "w": "noticeable",
+     "meaning": "terlihat jelas, kentara",
+     "nuance": "Dapat dilihat atau disadari dengan mudah; tidak harus penting atau bagus.",
+     "formality": "netral",
+     "ex": [
+      "There was a noticeable drop in customer complaints.",
+      "Ada penurunan keluhan pelanggan yang kentara."
+     ]
+    },
+    {
+     "w": "remarkable",
+     "meaning": "luar biasa, mengagumkan",
+     "nuance": "Sangat mengesankan atau tak biasa sehingga layak dikomentari; biasanya bernada positif.",
+     "formality": "netral",
+     "ex": [
+      "The team made remarkable progress on the project.",
+      "Tim itu membuat kemajuan luar biasa pada proyek itu."
+     ]
+    }
+   ],
+   "swap": "sebagian",
+   "shift": "Noticeable hanya berarti mudah terlihat dan netral; remarkable menyiratkan kesan kuat. *A noticeable client* tidak lazim; untuk klien terkenal pakai notable.",
+   "note": "Mudah terlihat = noticeable; patut dicatat/terkenal = notable; luar biasa = remarkable.",
+   "review": "ai"
+  },
+  {
+   "id": "successful-successive",
+   "title": "successful, successive",
+   "words": [
+    {
+     "w": "successful",
+     "meaning": "berhasil, sukses",
+     "nuance": "Mencapai tujuan atau hasil yang diinginkan.",
+     "formality": "netral",
+     "ex": [
+      "The company launched a successful marketing campaign.",
+      "Perusahaan itu meluncurkan kampanye pemasaran yang sukses."
+     ]
+    },
+    {
+     "w": "successive",
+     "meaning": "berturut-turut",
+     "nuance": "Datang satu demi satu tanpa jeda; biasanya dengan kata benda jamak atau hitungan waktu.",
+     "formality": "formal",
+     "ex": [
+      "The firm reported growth for the fifth successive year.",
+      "Perusahaan melaporkan pertumbuhan selama tahun kelima berturut-turut."
+     ]
+    }
+   ],
+   "swap": "tidak",
+   "shift": "*successive campaign* bermakna kampanye yang beruntun, bukan sukses; *successful year* bermakna tahun yang berhasil, bukan tahun berturut-turut.",
+   "note": "Ada kata 'berturut-turut' atau urutan = successive; ada 'hasil baik' = successful.",
+   "review": "ai"
+  },
+  {
+   "id": "considerable-considerate",
+   "title": "considerable, considerate",
+   "words": [
+    {
+     "w": "considerable",
+     "meaning": "cukup besar, cukup banyak",
+     "nuance": "Menyatakan jumlah atau tingkat yang besar: considerable savings.",
+     "formality": "netral",
+     "ex": [
+      "The new system will save us a considerable amount of time.",
+      "Sistem baru itu akan menghemat banyak waktu kita."
+     ]
+    },
+    {
+     "w": "considerate",
+     "meaning": "penuh perhatian pada orang lain",
+     "nuance": "Menyangkut sikap yang memikirkan perasaan atau kebutuhan orang lain.",
+     "formality": "netral",
+     "ex": [
+      "It was considerate of her to reschedule the meeting for us.",
+      "Dia perhatian sekali menjadwal ulang rapat untuk kami."
+     ]
+    }
+   ],
+   "swap": "tidak",
+   "shift": "Considerable menggambarkan jumlah/besaran; considerate menggambarkan sikap orang. *a considerable colleague* salah.",
+   "note": "Jumlah besar = considerable; sikap perhatian = considerate (sering dengan of + orang).",
+   "review": "ai"
+  },
+  {
+   "id": "careful-cautious",
+   "title": "careful, cautious",
+   "words": [
+    {
+     "w": "careful",
+     "meaning": "teliti, hati-hati (agar tak salah)",
+     "nuance": "Memberi perhatian penuh pada detail supaya tidak ada kesalahan atau bahaya.",
+     "formality": "netral",
+     "ex": [
+      "Be careful when you enter the customer's account number.",
+      "Hati-hati saat memasukkan nomor rekening pelanggan."
+     ]
+    },
+    {
+     "w": "cautious",
+     "meaning": "waspada, berhati-hati (menghindari risiko)",
+     "nuance": "Menghindari risiko karena khawatir akan kemungkinan buruk; cenderung ragu mengambil langkah.",
+     "formality": "formal",
+     "ex": [
+      "Investors are cautious about the new market.",
+      "Para investor berhati-hati terhadap pasar baru itu."
+     ]
+    }
+   ],
+   "swap": "sebagian",
+   "shift": "Careful fokus pada ketelitian, cautious pada penghindaran risiko. *a cautious worker* berarti pekerja yang tidak berani ambil risiko, bukan teliti.",
+   "note": "Teliti = careful (about/with); waspada terhadap risiko = cautious (about/of).",
+   "review": "ai"
+  },
+  {
+   "id": "rare-scarce",
+   "title": "rare, scarce",
+   "words": [
+    {
+     "w": "rare",
+     "meaning": "langka, jarang terjadi",
+     "nuance": "Jarang ditemukan atau terjadi; tidak berarti kekurangan.",
+     "formality": "netral",
+     "ex": [
+      "It is rare for the train to arrive late.",
+      "Jarang sekali kereta itu datang terlambat."
+     ]
+    },
+    {
+     "w": "scarce",
+     "meaning": "langka, kurang tersedia",
+     "nuance": "Persediaan tidak cukup dibandingkan kebutuhan; sering untuk sumber daya atau tenaga.",
+     "formality": "netral",
+     "ex": [
+      "Skilled workers are scarce in this region.",
+      "Pekerja terampil sulit didapat di daerah ini."
+     ]
+    }
+   ],
+   "swap": "sebagian",
+   "shift": "Rare menekankan jarang ada/terjadi; scarce menekankan kekurangan pasokan terhadap kebutuhan. *a scarce event* salah; *rare resources* mungkin tidak menekankan kekurangan.",
+   "note": "Peristiwa/barang unik = rare; pasokan kurang = scarce.",
+   "review": "ai"
+  },
+  {
+   "id": "fast-quick-rapid-swift",
+   "title": "fast, quick, rapid, swift",
+   "words": [
+    {
+     "w": "fast",
+     "meaning": "cepat (kecepatan gerak/proses)",
+     "nuance": "Bergerak atau bekerja pada kecepatan tinggi; juga kata keterangan tanpa -ly: drive fast.",
+     "formality": "netral",
+     "ex": [
+      "This copier is fast and very quiet.",
+      "Mesin fotokopi ini cepat dan sangat senyap."
+     ]
+    },
+    {
+     "w": "quick",
+     "meaning": "cepat (singkat, tidak memakan waktu)",
+     "nuance": "Menekankan waktu yang singkat: a quick question, a quick reply.",
+     "formality": "netral",
+     "ex": [
+      "Thank you for your quick reply.",
+      "Terima kasih atas balasan cepat Anda."
+     ]
+    },
+    {
+     "w": "rapid",
+     "meaning": "pesat (perubahan cepat)",
+     "nuance": "Sering untuk perubahan atau pertumbuhan: rapid growth, rapid change.",
+     "formality": "formal",
+     "ex": [
+      "The company experienced rapid growth last year.",
+      "Perusahaan mengalami pertumbuhan pesat tahun lalu."
+     ]
+    },
+    {
+     "w": "swift",
+     "meaning": "gesit, sigap (cepat dan efisien)",
+     "nuance": "Cepat dan lancar; sering untuk tindakan atau respons.",
+     "formality": "formal",
+     "ex": [
+      "The manager took swift action to solve the problem.",
+      "Manajer mengambil tindakan sigap untuk menyelesaikan masalah itu."
+     ]
+    }
+   ],
+   "swap": "sebagian",
+   "shift": "Fast adalah kata keterangan juga (*drive fast*), tetapi quick, rapid, swift bukan kata keterangan. *drive quick* salah; *a fast question* tidak lazim.",
+   "note": "Fast juga kata keterangan; quick = singkat; rapid = pesat untuk pertumbuhan/perubahan; swift = sigap untuk tindakan.",
+   "review": "ai"
+  },
+  {
+   "id": "big-large-great-huge",
+   "title": "big, large, great, huge",
+   "words": [
+    {
+     "w": "big",
+     "meaning": "besar (informal, ukuran/penting)",
+     "nuance": "Paling umum untuk ukuran dan pentingnya sesuatu dalam percakapan.",
+     "formality": "santai",
+     "ex": [
+      "We have a big meeting tomorrow morning.",
+      "Kami punya rapat penting besok pagi."
+     ]
+    },
+    {
+     "w": "large",
+     "meaning": "besar (ukuran/jumlah, lebih formal)",
+     "nuance": "Dipakai untuk ukuran, jumlah, atau skala; umum dalam tulisan bisnis: a large order, a large number of.",
+     "formality": "netral",
+     "ex": [
+      "The store received a large order from a hotel.",
+      "Toko itu menerima pesanan besar dari sebuah hotel."
+     ]
+    },
+    {
+     "w": "great",
+     "meaning": "hebat; besar (tingkat, dengan kata tak terhitung)",
+     "nuance": "Bermakna sangat baik, atau besar dalam derajat: great importance, great deal of.",
+     "formality": "netral",
+     "ex": [
+      "The new policy is of great importance to all employees.",
+      "Kebijakan baru itu sangat penting bagi semua karyawan."
+     ]
+    },
+    {
+     "w": "huge",
+     "meaning": "sangat besar",
+     "nuance": "Lebih kuat daripada big/large; ukuran atau jumlah sangat besar.",
+     "formality": "netral",
+     "ex": [
+      "The software update caused a huge problem.",
+      "Pembaruan perangkat lunak itu menyebabkan masalah besar."
+     ]
+    }
+   ],
+   "swap": "sebagian",
+   "shift": "Untuk jumlah pakai large (a large number of), bukan *a big number of*; untuk tingkat abstrak pakai great (great importance), bukan *large importance*.",
+   "note": "Idiom tetap: a large number of, a large amount of, a great deal of, of great importance.",
+   "review": "ai"
+  },
+  {
+   "id": "tall-high",
+   "title": "tall, high",
+   "words": [
+    {
+     "w": "tall",
+     "meaning": "tinggi (orang, pohon, gedung ramping)",
+     "nuance": "Untuk orang dan benda berdiri yang tinggi serta relatif sempit.",
+     "formality": "netral",
+     "ex": [
+      "The tall building near the station houses our new office.",
+      "Gedung tinggi di dekat stasiun itu menjadi kantor baru kami."
+     ]
+    },
+    {
+     "w": "high",
+     "meaning": "tinggi (letak, tingkat, angka)",
+     "nuance": "Untuk jarak dari tanah, ketinggian gunung, atau tingkat abstrak: high price, high quality.",
+     "formality": "netral",
+     "ex": [
+      "The shelf is too high for me to reach.",
+      "Rak itu terlalu tinggi untuk saya jangkau."
+     ]
+    }
+   ],
+   "swap": "sebagian",
+   "shift": "Abstrak hanya high: *tall price* salah. Orang hanya tall: *a high man* salah.",
+   "note": "Orang/pohon = tall; harga, kualitas, suhu, posisi = high.",
+   "review": "ai"
+  },
+  {
+   "id": "small-little-tiny",
+   "title": "small, little, tiny",
+   "words": [
+    {
+     "w": "small",
+     "meaning": "kecil (ukuran, jumlah)",
+     "nuance": "Kata umum untuk ukuran kecil atau jumlah kecil.",
+     "formality": "netral",
+     "ex": [
+      "We are a small company with fifty employees.",
+      "Kami perusahaan kecil dengan lima puluh karyawan."
+     ]
+    },
+    {
+     "w": "little",
+     "meaning": "sedikit (tak terhitung); kecil (emosional)",
+     "nuance": "Dengan kata benda tak terhitung berarti sedikit: little time. Sebagai ukuran, nuansanya akrab.",
+     "formality": "netral",
+     "ex": [
+      "We have little time before the deadline.",
+      "Kami punya sedikit waktu sebelum tenggat."
+     ]
+    },
+    {
+     "w": "tiny",
+     "meaning": "sangat kecil",
+     "nuance": "Lebih kecil daripada small, menekankan ukuran yang mungil.",
+     "formality": "netral",
+     "ex": [
+      "The text on the label is tiny.",
+      "Tulisan pada label itu sangat kecil."
+     ]
+    }
+   ],
+   "swap": "sebagian",
+   "shift": "Little + kata benda tak terhitung berarti 'hampir tidak ada' (little time), berbeda dari a little time (ada sedikit). *small time* salah.",
+   "note": "Jumlah: little + kata benda tak terhitung (little information); ukuran: small.",
+   "review": "ai"
+  },
+  {
+   "id": "close-near-nearby",
+   "title": "close, near, nearby",
+   "words": [
+    {
+     "w": "close",
+     "meaning": "dekat (jarak/hubungan)",
+     "nuance": "Bisa untuk jarak maupun hubungan; sebagai kata keterangan dibaca [klous]: stay close.",
+     "formality": "netral",
+     "ex": [
+      "Our office is close to the airport.",
+      "Kantor kami dekat dengan bandara."
+     ]
+    },
+    {
+     "w": "near",
+     "meaning": "dekat (jarak/waktu)",
+     "nuance": "Preposisi atau kata sifat: near the station, in the near future.",
+     "formality": "netral",
+     "ex": [
+      "There is a bank near the hotel.",
+      "Ada bank di dekat hotel."
+     ]
+    },
+    {
+     "w": "nearby",
+     "meaning": "di dekat sini, di sekitar",
+     "nuance": "Kata sifat atau keterangan tanpa objek.",
+     "formality": "netral",
+     "ex": [
+      "There are several restaurants nearby.",
+      "Ada beberapa restoran di dekat sini."
+     ]
+    }
+   ],
+   "swap": "sebagian",
+   "shift": "Close harus diikuti to bila ada objek (close to the airport); near tidak (near the airport). Nearby tidak memakai objek: *nearby the hotel* salah, pakai near the hotel.",
+   "note": "Close to + objek; near + objek tanpa to; nearby berdiri sendiri.",
+   "review": "ai"
+  },
+  {
+   "id": "near-nearly",
+   "title": "near, nearly",
+   "words": [
+    {
+     "w": "near",
+     "meaning": "dekat",
+     "nuance": "Bermakna dekat (jarak atau waktu).",
+     "formality": "netral",
+     "ex": [
+      "The conference center is near the central station.",
+      "Pusat konferensi itu dekat dengan stasiun pusat."
+     ]
+    },
+    {
+     "w": "nearly",
+     "meaning": "hampir",
+     "nuance": "Bermakna mendekati jumlah atau tingkat tertentu.",
+     "formality": "netral",
+     "ex": [
+      "Nearly 300 people attended the seminar.",
+      "Hampir 300 orang menghadiri seminar itu."
+     ]
+    }
+   ],
+   "swap": "tidak",
+   "shift": "*nearly the station* salah; *near 300 people* salah maknanya.",
+   "note": "Dekat tempat/waktu = near; hampir jumlah/keadaan = nearly.",
+   "review": "ai"
+  },
+  {
+   "id": "high-highly",
+   "title": "high, highly",
+   "words": [
+    {
+     "w": "high",
+     "meaning": "tinggi (letak/tingkat)",
+     "nuance": "Sebagai keterangan menyatakan ketinggian fisik: fly high.",
+     "formality": "netral",
+     "ex": [
+      "The balloon flew high above the city.",
+      "Balon itu terbang tinggi di atas kota."
+     ]
+    },
+    {
+     "w": "highly",
+     "meaning": "sangat; amat (derajat)",
+     "nuance": "Untuk derajat dengan kata sifat/participle: highly recommended, highly skilled.",
+     "formality": "netral",
+     "ex": [
+      "She is a highly skilled engineer.",
+      "Dia seorang insinyur yang sangat terampil."
+     ]
+    }
+   ],
+   "swap": "tidak",
+   "shift": "*highly flew* tidak wajar; *high recommended* salah.",
+   "note": "Pasangan tetap: highly recommended, highly qualified, highly likely. Ketinggian fisik = high.",
+   "review": "ai"
+  },
+  {
+   "id": "mostly-almost",
+   "title": "mostly, almost",
+   "words": [
+    {
+     "w": "mostly",
+     "meaning": "sebagian besar, kebanyakan",
+     "nuance": "Menyatakan mayoritas atau umumnya.",
+     "formality": "netral",
+     "ex": [
+      "Our customers are mostly small businesses.",
+      "Pelanggan kami kebanyakan usaha kecil."
+     ]
+    },
+    {
+     "w": "almost",
+     "meaning": "hampir",
+     "nuance": "Mendekati tetapi belum mencapai; dengan all, every, always, never: almost every day.",
+     "formality": "netral",
+     "ex": [
+      "We are almost ready to start the meeting.",
+      "Kami hampir siap memulai rapat."
+     ]
+    }
+   ],
+   "swap": "tidak",
+   "shift": "*almost small businesses* salah; *mostly ready* berarti sebagian besar siap, bukan hampir siap.",
+   "note": "Hampir = almost (almost every, almost all); sebagian besar = mostly.",
+   "review": "ai"
+  },
+  {
+   "id": "quite-rather-fairly",
+   "title": "quite, rather, fairly",
+   "words": [
+    {
+     "w": "quite",
+     "meaning": "cukup; sangat (tergantung kata)",
+     "nuance": "Dengan kata sifat bertingkat: cukup; dengan kata mutlak: sepenuhnya.",
+     "formality": "netral",
+     "ex": [
+      "The training session was quite useful.",
+      "Sesi pelatihan itu cukup berguna."
+     ]
+    },
+    {
+     "w": "rather",
+     "meaning": "agak (sering kurang diinginkan)",
+     "nuance": "Sering menunjukkan sesuatu agak berlebihan atau tak terduga.",
+     "formality": "formal",
+     "ex": [
+      "The report was rather long.",
+      "Laporan itu agak panjang."
+     ]
+    },
+    {
+     "w": "fairly",
+     "meaning": "cukup (positif, lebih lemah dari very)",
+     "nuance": "Tingkat sedang yang cenderung positif: fairly good.",
+     "formality": "netral",
+     "ex": [
+      "The hotel is fairly close to the venue.",
+      "Hotel itu cukup dekat dengan lokasi acara."
+     ]
+    }
+   ],
+   "swap": "sebagian",
+   "shift": "Fairly cenderung dengan hal baik; rather sering dengan hal kurang baik atau mengejutkan. *fairly bad* kurang lazim, *rather bad* lebih wajar.",
+   "note": "Urutan: quite a long day, rather a long day. Fairly cenderung untuk hal positif, rather untuk hal kurang diinginkan.",
+   "review": "ai"
+  },
+  {
+   "id": "enough-sufficient-adequate",
+   "title": "enough, sufficient, adequate",
+   "words": [
+    {
+     "w": "enough",
+     "meaning": "cukup (jumlah)",
+     "nuance": "Paling umum; setelah kata sifat/keterangan: good enough; sebelum kata benda: enough time.",
+     "formality": "netral",
+     "ex": [
+      "We do not have enough chairs for the guests.",
+      "Kami tidak punya cukup kursi untuk para tamu."
+     ]
+    },
+    {
+     "w": "sufficient",
+     "meaning": "cukup (memenuhi kebutuhan)",
+     "nuance": "Lebih formal daripada enough; terletak sebelum kata benda.",
+     "formality": "formal",
+     "ex": [
+      "Please provide sufficient evidence to support your claim.",
+      "Mohon sertakan bukti yang cukup untuk mendukung klaim Anda."
+     ]
+    },
+    {
+     "w": "adequate",
+     "meaning": "memadai (cukup baik)",
+     "nuance": "Menyatakan memenuhi standar minimum, tidak lebih.",
+     "formality": "formal",
+     "ex": [
+      "The hotel offers adequate parking for guests.",
+      "Hotel itu menyediakan parkir yang memadai bagi tamu."
+     ]
+    }
+   ],
+   "swap": "sebagian",
+   "shift": "Enough bisa mengikuti kata sifat (old enough); sufficient dan adequate tidak: *sufficient old* salah.",
+   "note": "Pola: adjective + enough; enough + noun. Sufficient/adequate = formal, dalam surat bisnis.",
+   "review": "ai"
+  },
+  {
+   "id": "expensive-costly",
+   "title": "expensive, costly",
+   "words": [
+    {
+     "w": "expensive",
+     "meaning": "mahal (harga tinggi)",
+     "nuance": "Harga tinggi untuk barang atau jasa.",
+     "formality": "netral",
+     "ex": [
+      "The hotel near the airport is very expensive.",
+      "Hotel dekat bandara sangat mahal."
+     ]
+    },
+    {
+     "w": "costly",
+     "meaning": "mahal; berbiaya besar (akibat)",
+     "nuance": "Sering untuk kesalahan atau keputusan yang menimbulkan kerugian besar: a costly mistake.",
+     "formality": "formal",
+     "ex": [
+      "The delay was a costly mistake for the company.",
+      "Penundaan itu menjadi kesalahan yang mahal bagi perusahaan."
+     ]
+    }
+   ],
+   "swap": "sebagian",
+   "shift": "Untuk barang di toko biasanya expensive; *a costly shirt* terdengar janggal. Untuk kesalahan: costly mistake lebih lazim.",
+   "note": "Barang berharga tinggi = expensive; kesalahan/proses berbiaya besar = costly.",
+   "review": "ai"
+  },
+  {
+   "id": "cheap-inexpensive-affordable-reasonable",
+   "title": "cheap, inexpensive, affordable, reasonable",
+   "words": [
+    {
+     "w": "cheap",
+     "meaning": "murah (kadang murahan)",
+     "nuance": "Harga rendah; bisa bernada kualitas rendah.",
+     "formality": "santai",
+     "ex": [
+      "We found a cheap flight to Singapore.",
+      "Kami menemukan penerbangan murah ke Singapura."
+     ]
+    },
+    {
+     "w": "inexpensive",
+     "meaning": "murah (netral, tak berkesan murahan)",
+     "nuance": "Murah tanpa nada negatif tentang kualitas.",
+     "formality": "netral",
+     "ex": [
+      "This inexpensive camera takes excellent photos.",
+      "Kamera murah ini menghasilkan foto yang sangat bagus."
+     ]
+    },
+    {
+     "w": "affordable",
+     "meaning": "terjangkau",
+     "nuance": "Harga bisa dibayar oleh kebanyakan orang.",
+     "formality": "netral",
+     "ex": [
+      "The company offers affordable housing for its workers.",
+      "Perusahaan menawarkan perumahan terjangkau bagi pekerjanya."
+     ]
+    },
+    {
+     "w": "reasonable",
+     "meaning": "wajar (harga)",
+     "nuance": "Harga tidak berlebihan sesuai nilai.",
+     "formality": "netral",
+     "ex": [
+      "The restaurant offers reasonable prices.",
+      "Restoran itu menawarkan harga yang wajar."
+     ]
+    }
+   ],
+   "swap": "sebagian",
+   "shift": "Cheap kadang bernada merendahkan kualitas; dalam iklan atau surat bisnis pilih inexpensive, affordable, atau reasonable.",
+   "note": "Dalam konteks bisnis, hindari cheap; pakai affordable atau reasonable. Pola: reasonable price.",
+   "review": "ai"
+  },
+  {
+   "id": "familiar-aware-conscious",
+   "title": "familiar, aware, conscious",
+   "words": [
+    {
+     "w": "familiar",
+     "meaning": "akrab, dikenal baik",
+     "nuance": "Be familiar with = mengenal baik; something is familiar to someone.",
+     "formality": "netral",
+     "ex": [
+      "I am familiar with this accounting software.",
+      "Saya mengenal baik perangkat lunak akuntansi ini."
+     ]
+    },
+    {
+     "w": "aware",
+     "meaning": "sadar, mengetahui (adanya)",
+     "nuance": "Menyadari fakta atau situasi: aware of / that.",
+     "formality": "netral",
+     "ex": [
+      "Are you aware of the new safety rules?",
+      "Apakah Anda mengetahui aturan keselamatan yang baru?"
+     ]
+    },
+    {
+     "w": "conscious",
+     "meaning": "sadar (batin/sengaja)",
+     "nuance": "Sadar secara batin atau sengaja; juga sadar diri atau sadar akan sesuatu.",
+     "formality": "formal",
+     "ex": [
+      "We made a conscious decision to cut costs.",
+      "Kami membuat keputusan yang disengaja untuk memangkas biaya."
+     ]
+    }
+   ],
+   "swap": "sebagian",
+   "shift": "Familiar dipakai dengan with (orang yang mengenal) atau to (yang dikenal): *familiar of* salah. Aware dengan of: *aware with* salah.",
+   "note": "Familiar with, aware of, conscious of: perhatikan preposisinya.",
+   "review": "ai"
+  }
+ ]
+}
