@@ -22767,6 +22767,2470 @@
         "friendlily": "\"friendlily\" bukan bentuk yang lazim."
       },
       "context": "Di kantor pos: seorang petugas menjelaskan cara mengirim paket ke luar negeri."
+    },
+    {
+      "id": "passive:u1",
+      "concept": "passive",
+      "format": "MCQ",
+      "diff": 900,
+      "prompt": "English ____ in many countries.",
+      "options": [
+        "is speaking",
+        "spoke",
+        "speaks",
+        "is spoken"
+      ],
+      "answers": [
+        "is spoken"
+      ],
+      "why": "Pasif kini: is + participle (is spoken).",
+      "whyWrong": {
+        "speaks": "\"speaks\" adalah bentuk aktif dan butuh pelaku.",
+        "is speaking": "\"is speaking\" adalah aktif sedang berlangsung.",
+        "spoke": "\"spoke\" adalah bentuk aktif lampau."
+      },
+      "context": "Di rapat mingguan: seorang manajer meninjau agenda bersama timnya."
+    },
+    {
+      "id": "passive:u2",
+      "concept": "passive",
+      "format": "MCQ",
+      "diff": 900,
+      "prompt": "The invoices ____ every month.",
+      "options": [
+        "send",
+        "are sending",
+        "is sent",
+        "are sent"
+      ],
+      "answers": [
+        "are sent"
+      ],
+      "why": "Subjek jamak, pasif kini: are sent.",
+      "whyWrong": {
+        "send": "\"send\" adalah bentuk aktif.",
+        "is sent": "\"is sent\" tidak cocok dengan subjek jamak invoices.",
+        "are sending": "\"are sending\" adalah aktif sedang berlangsung."
+      },
+      "context": "Di bandara: seorang penumpang membaca papan pengumuman sambil menunggu penerbangan."
+    },
+    {
+      "id": "passive:u3",
+      "concept": "passive",
+      "format": "MCQ",
+      "diff": 900,
+      "prompt": "The new office ____ next year.",
+      "options": [
+        "will be built",
+        "is building",
+        "will build",
+        "builds"
+      ],
+      "answers": [
+        "will be built"
+      ],
+      "why": "Pasif masa depan: will be + participle.",
+      "whyWrong": {
+        "will build": "\"will build\" adalah aktif dan butuh objek.",
+        "builds": "\"builds\" adalah aktif dan butuh objek.",
+        "is building": "\"is building\" adalah aktif sedang berlangsung."
+      },
+      "context": "Di toko: seorang pelanggan bertanya kepada pramuniaga tentang pesanannya."
+    },
+    {
+      "id": "passive:u4",
+      "concept": "passive",
+      "format": "MCQ",
+      "diff": 900,
+      "prompt": "The meeting ____ because of the storm.",
+      "options": [
+        "is canceling",
+        "was canceled",
+        "cancels",
+        "canceled"
+      ],
+      "answers": [
+        "was canceled"
+      ],
+      "why": "Pasif lampau: was canceled.",
+      "whyWrong": {
+        "canceled": "\"canceled\" tanpa be adalah aktif dan butuh objek.",
+        "cancels": "\"cancels\" adalah aktif kini dan butuh objek.",
+        "is canceling": "\"is canceling\" adalah aktif sedang berlangsung."
+      },
+      "context": "Di pabrik: seorang penyelia memeriksa laporan produksi akhir shift."
+    },
+    {
+      "id": "passive:u5",
+      "concept": "passive",
+      "format": "MCQ",
+      "diff": 900,
+      "prompt": "All employees ____ to attend the training.",
+      "options": [
+        "require",
+        "is required",
+        "requiring",
+        "are required"
+      ],
+      "answers": [
+        "are required"
+      ],
+      "why": "Subjek jamak, pasif kini: are required.",
+      "whyWrong": {
+        "require": "\"require\" adalah aktif dan butuh objek.",
+        "is required": "\"is required\" tidak cocok dengan subjek jamak.",
+        "requiring": "\"requiring\" tidak membentuk predikat tanpa be."
+      },
+      "context": "Di ruang IT: seorang teknisi menjelaskan masalah jaringan kepada pengguna."
+    },
+    {
+      "id": "passive:u6",
+      "concept": "passive",
+      "format": "MCQ",
+      "diff": 950,
+      "prompt": "The package ____ to the wrong address last week.",
+      "options": [
+        "is delivered",
+        "was delivered",
+        "delivered",
+        "has delivering"
+      ],
+      "answers": [
+        "was delivered"
+      ],
+      "why": "Pasif lampau, last week: was delivered.",
+      "whyWrong": {
+        "delivered": "\"delivered\" tanpa be adalah aktif dan butuh objek.",
+        "is delivered": "\"is delivered\" menyatakan kini, tidak cocok dengan last week.",
+        "has delivering": "\"has delivering\" tidak tata bahasa."
+      },
+      "context": "Di ruang kerja bersama: dua rekan berdiskusi soal jadwal proyek minggu ini."
+    },
+    {
+      "id": "passive:u7",
+      "concept": "passive",
+      "format": "MCQ",
+      "diff": 950,
+      "prompt": "The contract ____ yet.",
+      "options": [
+        "has not been signed",
+        "is not signing",
+        "did not sign",
+        "has not signed"
+      ],
+      "answers": [
+        "has not been signed"
+      ],
+      "why": "Pasif present perfect: has not been signed.",
+      "whyWrong": {
+        "did not sign": "\"did not sign\" adalah aktif lampau.",
+        "is not signing": "\"is not signing\" adalah aktif sedang berlangsung.",
+        "has not signed": "\"has not signed\" adalah aktif dan butuh pelaku."
+      },
+      "context": "Di bagian pemasaran: seorang staf menyusun pengumuman produk baru."
+    },
+    {
+      "id": "passive:u8",
+      "concept": "passive",
+      "format": "MCQ",
+      "diff": 950,
+      "prompt": "The documents ____ by the assistant right now.",
+      "options": [
+        "are copied",
+        "are being copied",
+        "were copied",
+        "copy"
+      ],
+      "answers": [
+        "are being copied"
+      ],
+      "why": "Pasif sedang berlangsung: are being + participle.",
+      "whyWrong": {
+        "are copied": "\"are copied\" menyatakan kebiasaan atau fakta, bukan sedang berlangsung.",
+        "were copied": "\"were copied\" menunjuk masa lalu.",
+        "copy": "\"copy\" adalah bentuk aktif."
+      },
+      "context": "Di bank: seorang nasabah mengisi formulir dibantu petugas."
+    },
+    {
+      "id": "passive:u9",
+      "concept": "passive",
+      "format": "MCQ",
+      "diff": 950,
+      "prompt": "The invoice must ____ before Friday.",
+      "options": [
+        "paid",
+        "paying",
+        "be paid",
+        "pay"
+      ],
+      "answers": [
+        "be paid"
+      ],
+      "why": "Modal pasif: must be + participle.",
+      "whyWrong": {
+        "pay": "\"pay\" aktif butuh pelaku dan objek.",
+        "paid": "\"paid\" tanpa be tidak membentuk pasif setelah must.",
+        "paying": "\"paying\" tidak membentuk pasif setelah must."
+      },
+      "context": "Di kantor pengiriman: seorang staf memberi tahu pelanggan status kiriman barangnya."
+    },
+    {
+      "id": "passive:u10",
+      "concept": "passive",
+      "format": "MCQ",
+      "diff": 950,
+      "prompt": "Our products ____ in more than 30 countries.",
+      "options": [
+        "are selling",
+        "is sold",
+        "sell",
+        "are sold"
+      ],
+      "answers": [
+        "are sold"
+      ],
+      "why": "Subjek jamak, pasif kini: are sold.",
+      "whyWrong": {
+        "sell": "\"sell\" adalah aktif dan butuh objek.",
+        "is sold": "\"is sold\" tidak cocok dengan subjek jamak.",
+        "are selling": "\"are selling\" adalah aktif sedang berlangsung."
+      },
+      "context": "Di meja resepsionis: petugas menjawab pertanyaan seorang tamu yang baru tiba."
+    },
+    {
+      "id": "passive:u11",
+      "concept": "passive",
+      "format": "MCQ",
+      "diff": 950,
+      "prompt": "The conference ____ in Singapore last year.",
+      "options": [
+        "held",
+        "holding",
+        "was held",
+        "is held"
+      ],
+      "answers": [
+        "was held"
+      ],
+      "why": "Pasif lampau: was held.",
+      "whyWrong": {
+        "held": "\"held\" tanpa be adalah aktif dan butuh objek.",
+        "is held": "\"is held\" menyatakan kini, tidak cocok dengan last year.",
+        "holding": "\"holding\" tidak membentuk predikat tanpa be."
+      },
+      "context": "Di ruang pelatihan: seorang instruktur menuliskan contoh kalimat di papan tulis."
+    },
+    {
+      "id": "passive:u12",
+      "concept": "passive",
+      "format": "MCQ",
+      "diff": 1000,
+      "prompt": "The new policy ____ by all departments by next month.",
+      "options": [
+        "is adopting",
+        "will have been adopted",
+        "has adopted",
+        "will adopt"
+      ],
+      "answers": [
+        "will have been adopted"
+      ],
+      "why": "Pasif future perfect: will have been adopted.",
+      "whyWrong": {
+        "will adopt": "\"will adopt\" adalah aktif.",
+        "has adopted": "\"has adopted\" adalah aktif.",
+        "is adopting": "\"is adopting\" adalah aktif sedang berlangsung."
+      },
+      "context": "Di kantor pos: seorang petugas menjelaskan cara mengirim paket ke luar negeri."
+    },
+    {
+      "id": "passive:u13",
+      "concept": "passive",
+      "format": "MCQ",
+      "diff": 1000,
+      "prompt": "The employees ____ of the schedule change yesterday.",
+      "options": [
+        "were informed",
+        "informed",
+        "are informing",
+        "inform"
+      ],
+      "answers": [
+        "were informed"
+      ],
+      "why": "Pasif lampau: were informed.",
+      "whyWrong": {
+        "informed": "\"informed\" tanpa be adalah aktif dan butuh objek.",
+        "are informing": "\"are informing\" adalah aktif sedang berlangsung.",
+        "inform": "\"inform\" adalah aktif dan butuh objek."
+      },
+      "context": "Di klinik: resepsionis mencatat janji temu seorang pasien."
+    },
+    {
+      "id": "passive:u14",
+      "concept": "passive",
+      "format": "MCQ",
+      "diff": 1000,
+      "prompt": "The building ____ for renovation since March.",
+      "options": [
+        "was closing",
+        "has been closed",
+        "has closed",
+        "is closing"
+      ],
+      "answers": [
+        "has been closed"
+      ],
+      "why": "Pasif present perfect dengan since: has been closed.",
+      "whyWrong": {
+        "is closing": "\"is closing\" adalah aktif sedang berlangsung.",
+        "was closing": "\"was closing\" adalah aktif lampau berlangsung.",
+        "has closed": "\"has closed\" adalah aktif dan butuh objek."
+      },
+      "context": "Di kantor konsultan: seorang analis menyiapkan ringkasan untuk klien."
+    },
+    {
+      "id": "passive:u15",
+      "concept": "passive",
+      "format": "MCQ",
+      "diff": 1000,
+      "prompt": "The results ____ on the company website next week.",
+      "options": [
+        "are publishing",
+        "will publish",
+        "will be published",
+        "published"
+      ],
+      "answers": [
+        "will be published"
+      ],
+      "why": "Pasif masa depan: will be published.",
+      "whyWrong": {
+        "will publish": "\"will publish\" adalah aktif dan butuh pelaku.",
+        "are publishing": "\"are publishing\" adalah aktif sedang berlangsung.",
+        "published": "\"published\" tanpa be adalah aktif lampau."
+      },
+      "context": "Di hotel: petugas front office menjelaskan fasilitas kepada tamu yang baru check-in."
+    },
+    {
+      "id": "passive:u16",
+      "concept": "passive",
+      "format": "MCQ",
+      "diff": 1000,
+      "prompt": "The machine ____ regularly by a technician.",
+      "options": [
+        "checks",
+        "checking",
+        "is checking",
+        "is checked"
+      ],
+      "answers": [
+        "is checked"
+      ],
+      "why": "Pasif kini dengan regularly: is checked.",
+      "whyWrong": {
+        "checks": "\"checks\" adalah aktif dan butuh objek.",
+        "is checking": "\"is checking\" adalah aktif sedang berlangsung.",
+        "checking": "\"checking\" tidak membentuk predikat tanpa be."
+      },
+      "context": "Di kelas bahasa Inggris: seorang murid membaca kalimat latihan dengan suara keras."
+    },
+    {
+      "id": "passive:u17",
+      "concept": "passive",
+      "format": "MCQ",
+      "diff": 1000,
+      "prompt": "The mistake ____ before the report was sent.",
+      "options": [
+        "is correcting",
+        "corrected",
+        "corrects",
+        "was corrected"
+      ],
+      "answers": [
+        "was corrected"
+      ],
+      "why": "Pasif lampau: was corrected.",
+      "whyWrong": {
+        "corrected": "\"corrected\" tanpa be adalah aktif dan butuh objek.",
+        "corrects": "\"corrects\" adalah aktif kini.",
+        "is correcting": "\"is correcting\" adalah aktif sedang berlangsung."
+      },
+      "context": "Di perpustakaan kantor: seorang karyawan menyalin informasi dari sebuah brosur."
+    },
+    {
+      "id": "passive:u18",
+      "concept": "passive",
+      "format": "MCQ",
+      "diff": 1000,
+      "prompt": "Dinner ____ at 7:00 p.m. in the hotel restaurant.",
+      "options": [
+        "serves",
+        "is served",
+        "is serving",
+        "served"
+      ],
+      "answers": [
+        "is served"
+      ],
+      "why": "Pasif kini: is served.",
+      "whyWrong": {
+        "serves": "\"serves\" adalah aktif dan butuh objek.",
+        "is serving": "\"is serving\" adalah aktif sedang berlangsung.",
+        "served": "\"served\" tanpa be adalah aktif lampau."
+      },
+      "context": "Di toko buku: seorang pembeli bertanya tentang buku yang baru terbit."
+    },
+    {
+      "id": "passive:u19",
+      "concept": "passive",
+      "format": "MCQ",
+      "diff": 1050,
+      "prompt": "The package, along with two letters, ____ to the client yesterday.",
+      "options": [
+        "were sent",
+        "sent",
+        "is sent",
+        "was sent"
+      ],
+      "answers": [
+        "was sent"
+      ],
+      "why": "Subjek utama the package tunggal: was sent.",
+      "whyWrong": {
+        "were sent": "\"were sent\" mengikuti two letters, padahal subjeknya the package.",
+        "sent": "\"sent\" tanpa be adalah aktif.",
+        "is sent": "\"is sent\" menyatakan kini, tidak cocok dengan yesterday."
+      },
+      "context": "Di kantor cabang: seorang asisten menulis email singkat kepada atasannya."
+    },
+    {
+      "id": "passive:u20",
+      "concept": "passive",
+      "format": "MCQ",
+      "diff": 1050,
+      "prompt": "Several errors ____ in the financial report.",
+      "options": [
+        "finding",
+        "was found",
+        "found",
+        "were found"
+      ],
+      "answers": [
+        "were found"
+      ],
+      "why": "Subjek jamak, pasif lampau: were found.",
+      "whyWrong": {
+        "found": "\"found\" tanpa be adalah aktif.",
+        "was found": "\"was found\" tidak cocok dengan subjek jamak.",
+        "finding": "\"finding\" tidak membentuk predikat tanpa be."
+      },
+      "context": "Di bagian keuangan: seorang akuntan memeriksa laporan sebelum dikirim."
+    },
+    {
+      "id": "passive:u21",
+      "concept": "passive",
+      "format": "MCQ",
+      "diff": 1050,
+      "prompt": "The manager ____ to attend the board meeting.",
+      "options": [
+        "asks",
+        "asked",
+        "was asked",
+        "is asking"
+      ],
+      "answers": [
+        "was asked"
+      ],
+      "why": "Pasif lampau: was asked to.",
+      "whyWrong": {
+        "asked": "\"asked\" tanpa be adalah aktif dan butuh objek.",
+        "asks": "\"asks\" adalah aktif kini.",
+        "is asking": "\"is asking\" adalah aktif sedang berlangsung."
+      },
+      "context": "Di ruang arsip: seorang staf mencari berkas lama untuk atasannya."
+    },
+    {
+      "id": "passive:u22",
+      "concept": "passive",
+      "format": "MCQ",
+      "diff": 1050,
+      "prompt": "Our new branch ____ to open next month.",
+      "options": [
+        "scheduling",
+        "is scheduled",
+        "scheduled",
+        "schedules"
+      ],
+      "answers": [
+        "is scheduled"
+      ],
+      "why": "Pasif kini: is scheduled to.",
+      "whyWrong": {
+        "schedules": "\"schedules\" adalah aktif dan butuh objek.",
+        "scheduling": "\"scheduling\" tidak membentuk predikat tanpa be.",
+        "scheduled": "\"scheduled\" tanpa be tidak membentuk predikat lengkap."
+      },
+      "context": "Di agen perjalanan: seorang staf menjelaskan paket wisata kepada calon pelanggan."
+    },
+    {
+      "id": "passive:u23",
+      "concept": "passive",
+      "format": "MCQ",
+      "diff": 1050,
+      "prompt": "The company's new logo ____ by a famous designer.",
+      "options": [
+        "created",
+        "is creating",
+        "creates",
+        "was created"
+      ],
+      "answers": [
+        "was created"
+      ],
+      "why": "Pasif lampau dengan by: was created.",
+      "whyWrong": {
+        "created": "\"created\" tanpa be adalah aktif.",
+        "creates": "\"creates\" adalah aktif kini.",
+        "is creating": "\"is creating\" adalah aktif sedang berlangsung."
+      },
+      "context": "Di bagian personalia: seorang staf menyiapkan dokumen untuk karyawan baru."
+    },
+    {
+      "id": "passive:u24",
+      "concept": "passive",
+      "format": "MCQ",
+      "diff": 1050,
+      "prompt": "Passengers ____ to keep their seat belts fastened.",
+      "options": [
+        "is advised",
+        "advise",
+        "advising",
+        "are advised"
+      ],
+      "answers": [
+        "are advised"
+      ],
+      "why": "Subjek jamak, pasif kini: are advised.",
+      "whyWrong": {
+        "advise": "\"advise\" adalah aktif dan butuh objek.",
+        "is advised": "\"is advised\" tidak cocok dengan subjek jamak.",
+        "advising": "\"advising\" tidak membentuk predikat tanpa be."
+      },
+      "context": "Di kafetaria kantor: dua rekan membahas rencana acara akhir bulan."
+    },
+    {
+      "id": "passive:u25",
+      "concept": "passive",
+      "format": "MCQ",
+      "diff": 1100,
+      "prompt": "The renovation ____ completed by the end of June.",
+      "options": [
+        "expected",
+        "is expecting to",
+        "expects to be",
+        "is expected to be"
+      ],
+      "answers": [
+        "is expected to be"
+      ],
+      "why": "Pasif dengan to be: is expected to be completed.",
+      "whyWrong": {
+        "expects to be": "\"expects to be\" adalah aktif dan butuh pelaku.",
+        "is expecting to": "\"is expecting to\" tidak diikuti participle yang tepat di sini.",
+        "expected": "\"expected\" tanpa be tidak membentuk predikat."
+      },
+      "context": "Di restoran: pelayan menjelaskan menu hari ini kepada rombongan tamu."
+    },
+    {
+      "id": "passive:u26",
+      "concept": "passive",
+      "format": "MCQ",
+      "diff": 1100,
+      "prompt": "Mr. Kim ____ to the position of regional director last year.",
+      "options": [
+        "was promoted",
+        "promotes",
+        "promoted",
+        "has promoted"
+      ],
+      "answers": [
+        "was promoted"
+      ],
+      "why": "Pasif lampau: was promoted.",
+      "whyWrong": {
+        "promoted": "\"promoted\" tanpa be adalah aktif dan butuh objek.",
+        "has promoted": "\"has promoted\" adalah aktif.",
+        "promotes": "\"promotes\" adalah aktif kini."
+      },
+      "context": "Di ruang tunggu: seorang tamu membaca pengumuman yang ditempel di dinding."
+    },
+    {
+      "id": "passive:u27",
+      "concept": "passive",
+      "format": "MCQ",
+      "diff": 1100,
+      "prompt": "The new system ____ by our IT department since January.",
+      "options": [
+        "was testing",
+        "is testing",
+        "has tested",
+        "has been tested"
+      ],
+      "answers": [
+        "has been tested"
+      ],
+      "why": "Pasif present perfect: has been tested.",
+      "whyWrong": {
+        "is testing": "\"is testing\" adalah aktif sedang berlangsung.",
+        "was testing": "\"was testing\" adalah aktif lampau berlangsung.",
+        "has tested": "\"has tested\" adalah aktif dan butuh objek."
+      },
+      "context": "Di ruang rapat kantor: seorang staf membaca ulang catatan sebelum presentasi dimulai."
+    },
+    {
+      "id": "passive:u28",
+      "concept": "passive",
+      "format": "MCQ",
+      "diff": 1100,
+      "prompt": "All requests for leave ____ at least two weeks in advance.",
+      "options": [
+        "must be submitting",
+        "must submit",
+        "must be submitted",
+        "must submitted"
+      ],
+      "answers": [
+        "must be submitted"
+      ],
+      "why": "Modal pasif: must be + participle.",
+      "whyWrong": {
+        "must submit": "\"must submit\" adalah aktif dan butuh pelaku.",
+        "must be submitting": "\"must be submitting\" adalah aktif berlangsung.",
+        "must submitted": "\"must submitted\" tidak tata bahasa."
+      },
+      "context": "Di gudang: seorang pegawai mencatat barang yang baru datang."
+    },
+    {
+      "id": "passive:u29",
+      "concept": "passive",
+      "format": "MCQ",
+      "diff": 1100,
+      "prompt": "The order cannot ____ until we receive payment.",
+      "options": [
+        "process",
+        "processing",
+        "processed",
+        "be processed"
+      ],
+      "answers": [
+        "be processed"
+      ],
+      "why": "Modal pasif: cannot be processed.",
+      "whyWrong": {
+        "process": "\"process\" adalah aktif dan butuh objek.",
+        "processed": "\"processed\" tanpa be tidak membentuk pasif.",
+        "processing": "\"processing\" tidak membentuk pasif."
+      },
+      "context": "Di stasiun: seorang petugas membacakan informasi jadwal kepada penumpang."
+    },
+    {
+      "id": "passive:u30",
+      "concept": "passive",
+      "format": "MCQ",
+      "diff": 1100,
+      "prompt": "The new employees ____ by the HR manager tomorrow morning.",
+      "options": [
+        "will be welcomed",
+        "will welcome",
+        "welcome",
+        "are welcoming"
+      ],
+      "answers": [
+        "will be welcomed"
+      ],
+      "why": "Pasif masa depan: will be welcomed.",
+      "whyWrong": {
+        "will welcome": "\"will welcome\" adalah aktif dan butuh objek.",
+        "welcome": "\"welcome\" adalah aktif.",
+        "are welcoming": "\"are welcoming\" adalah aktif sedang berlangsung."
+      },
+      "context": "Di acara konferensi: panitia menyampaikan pengumuman kepada para peserta."
+    },
+    {
+      "id": "passive:u31",
+      "concept": "passive",
+      "format": "MCQ",
+      "diff": 1150,
+      "prompt": "The proposal ____ by the board before it was sent to the client.",
+      "options": [
+        "had been reviewed",
+        "had reviewed",
+        "was reviewing",
+        "has been reviewing"
+      ],
+      "answers": [
+        "had been reviewed"
+      ],
+      "why": "Pasif past perfect: had been reviewed.",
+      "whyWrong": {
+        "had reviewed": "\"had reviewed\" adalah aktif.",
+        "was reviewing": "\"was reviewing\" adalah aktif berlangsung.",
+        "has been reviewing": "\"has been reviewing\" adalah aktif berlangsung kini."
+      },
+      "context": "Di rapat mingguan: seorang manajer meninjau agenda bersama timnya."
+    },
+    {
+      "id": "passive:u32",
+      "concept": "passive",
+      "format": "MCQ",
+      "diff": 1150,
+      "prompt": "Please make sure that the doors ____ at night.",
+      "options": [
+        "are locked",
+        "are locking",
+        "locking",
+        "lock"
+      ],
+      "answers": [
+        "are locked"
+      ],
+      "why": "Pasif kini: are locked.",
+      "whyWrong": {
+        "lock": "\"lock\" adalah aktif dan butuh objek.",
+        "are locking": "\"are locking\" adalah aktif sedang berlangsung.",
+        "locking": "\"locking\" tidak membentuk predikat tanpa be."
+      },
+      "context": "Di bandara: seorang penumpang membaca papan pengumuman sambil menunggu penerbangan."
+    },
+    {
+      "id": "passive:u33",
+      "concept": "passive",
+      "format": "MCQ",
+      "diff": 1150,
+      "prompt": "The workers ____ by the manager before the safety inspection.",
+      "options": [
+        "were training",
+        "trained",
+        "trains",
+        "were trained"
+      ],
+      "answers": [
+        "were trained"
+      ],
+      "why": "Pasif lampau: were trained.",
+      "whyWrong": {
+        "trained": "\"trained\" tanpa be adalah aktif.",
+        "were training": "\"were training\" adalah aktif berlangsung.",
+        "trains": "\"trains\" adalah aktif kini."
+      },
+      "context": "Di toko: seorang pelanggan bertanya kepada pramuniaga tentang pesanannya."
+    },
+    {
+      "id": "passive:u34",
+      "concept": "passive",
+      "format": "MCQ",
+      "diff": 1150,
+      "prompt": "The damaged goods ____ if the customer returns them within seven days.",
+      "options": [
+        "replace",
+        "replaced",
+        "will be replaced",
+        "will replace"
+      ],
+      "answers": [
+        "will be replaced"
+      ],
+      "why": "Pasif masa depan: will be replaced.",
+      "whyWrong": {
+        "will replace": "\"will replace\" adalah aktif dan butuh objek.",
+        "replaced": "\"replaced\" tanpa be tidak membentuk pasif.",
+        "replace": "\"replace\" adalah aktif."
+      },
+      "context": "Di pabrik: seorang penyelia memeriksa laporan produksi akhir shift."
+    },
+    {
+      "id": "passive:u35",
+      "concept": "passive",
+      "format": "MCQ",
+      "diff": 1200,
+      "prompt": "The information ____ confidential by all employees.",
+      "options": [
+        "must be keeping",
+        "must be kept",
+        "must kept",
+        "must keep"
+      ],
+      "answers": [
+        "must be kept"
+      ],
+      "why": "Modal pasif: must be kept.",
+      "whyWrong": {
+        "must keep": "\"must keep\" adalah aktif.",
+        "must be keeping": "\"must be keeping\" adalah aktif berlangsung.",
+        "must kept": "\"must kept\" tidak tata bahasa."
+      },
+      "context": "Di ruang IT: seorang teknisi menjelaskan masalah jaringan kepada pengguna."
+    },
+    {
+      "id": "passive:u36",
+      "concept": "passive",
+      "format": "MCQ",
+      "diff": 1200,
+      "prompt": "The proposal needs ____ before Friday.",
+      "options": [
+        "to be revised",
+        "revise",
+        "revised",
+        "to revising"
+      ],
+      "answers": [
+        "to be revised"
+      ],
+      "why": "Need + to be + participle: needs to be revised.",
+      "whyWrong": {
+        "revise": "\"revise\" tidak membentuk pasif dengan needs.",
+        "revised": "\"revised\" tanpa to be tidak lazim setelah needs.",
+        "to revising": "\"to revising\" tidak tata bahasa."
+      },
+      "context": "Di ruang kerja bersama: dua rekan berdiskusi soal jadwal proyek minggu ini."
+    },
+    {
+      "id": "passive:u37",
+      "concept": "passive",
+      "format": "ERROR",
+      "diff": 900,
+      "prompt": "Mana bagian yang salah? \"The report was wrote by the new analyst.\"",
+      "options": [
+        "The report",
+        "was wrote",
+        "by",
+        "the new analyst"
+      ],
+      "answers": [
+        "was wrote"
+      ],
+      "why": "Setelah was dibutuhkan participle: was written.",
+      "whyWrong": {
+        "The report": "\"The report\" benar sebagai subjek.",
+        "by": "\"by\" benar sebagai kata depan untuk pelaku.",
+        "the new analyst": "\"the new analyst\" benar sebagai pelaku."
+      },
+      "context": "Di bagian pemasaran: seorang staf menyusun pengumuman produk baru."
+    },
+    {
+      "id": "passive:u38",
+      "concept": "passive",
+      "format": "ERROR",
+      "diff": 950,
+      "prompt": "Mana bagian yang salah? \"The documents is checked every week.\"",
+      "options": [
+        "The documents",
+        "is checked",
+        "every",
+        "week"
+      ],
+      "answers": [
+        "is checked"
+      ],
+      "why": "Documents jamak, jadi are checked.",
+      "whyWrong": {
+        "The documents": "\"The documents\" benar sebagai subjek jamak.",
+        "every": "\"every\" benar sebagai penentu.",
+        "week": "\"week\" benar sebagai kata benda waktu."
+      },
+      "context": "Di bank: seorang nasabah mengisi formulir dibantu petugas."
+    },
+    {
+      "id": "passive:u39",
+      "concept": "passive",
+      "format": "ERROR",
+      "diff": 950,
+      "prompt": "Mana bagian yang salah? \"The meeting was cancel because of the rain.\"",
+      "options": [
+        "The meeting",
+        "was cancel",
+        "because of",
+        "the rain"
+      ],
+      "answers": [
+        "was cancel"
+      ],
+      "why": "Pasif butuh participle: was canceled.",
+      "whyWrong": {
+        "The meeting": "\"The meeting\" benar sebagai subjek.",
+        "because of": "\"because of\" benar sebagai kata depan.",
+        "the rain": "\"the rain\" benar sebagai penyebab."
+      },
+      "context": "Di kantor pengiriman: seorang staf memberi tahu pelanggan status kiriman barangnya."
+    },
+    {
+      "id": "passive:u40",
+      "concept": "passive",
+      "format": "ERROR",
+      "diff": 1000,
+      "prompt": "Mana bagian yang salah? \"The new rules will announced next week.\"",
+      "options": [
+        "The new rules",
+        "will announced",
+        "next",
+        "week"
+      ],
+      "answers": [
+        "will announced"
+      ],
+      "why": "Pasif masa depan: will be announced.",
+      "whyWrong": {
+        "The new rules": "\"The new rules\" benar sebagai subjek.",
+        "next": "\"next\" benar sebagai penentu.",
+        "week": "\"week\" benar sebagai kata benda waktu."
+      },
+      "context": "Di meja resepsionis: petugas menjawab pertanyaan seorang tamu yang baru tiba."
+    },
+    {
+      "id": "passive:u41",
+      "concept": "passive",
+      "format": "ERROR",
+      "diff": 1050,
+      "prompt": "Mana bagian yang salah? \"The contract must signed by both parties.\"",
+      "options": [
+        "The contract",
+        "must signed",
+        "by",
+        "both parties"
+      ],
+      "answers": [
+        "must signed"
+      ],
+      "why": "Modal pasif: must be signed.",
+      "whyWrong": {
+        "The contract": "\"The contract\" benar sebagai subjek.",
+        "by": "\"by\" benar sebagai kata depan.",
+        "both parties": "\"both parties\" benar sebagai pelaku."
+      },
+      "context": "Di ruang pelatihan: seorang instruktur menuliskan contoh kalimat di papan tulis."
+    },
+    {
+      "id": "passive:u42",
+      "concept": "passive",
+      "format": "ERROR",
+      "diff": 1100,
+      "prompt": "Mana bagian yang salah? \"The results was announced by the director yesterday.\"",
+      "options": [
+        "The results",
+        "was announced",
+        "by the director",
+        "yesterday"
+      ],
+      "answers": [
+        "was announced"
+      ],
+      "why": "Results jamak, jadi were announced.",
+      "whyWrong": {
+        "The results": "\"The results\" benar sebagai subjek jamak.",
+        "by the director": "\"by the director\" benar sebagai pelaku.",
+        "yesterday": "\"yesterday\" benar sebagai keterangan waktu."
+      },
+      "context": "Di kantor pos: seorang petugas menjelaskan cara mengirim paket ke luar negeri."
+    },
+    {
+      "id": "passive:u43",
+      "concept": "passive",
+      "format": "WHY",
+      "diff": 950,
+      "prompt": "Kenapa \"The report was written by Ms. Lee\" memakai pasif?",
+      "options": [
+        "Karena written kata benda",
+        "Karena yang ditekankan adalah laporannya, bukan pelakunya",
+        "Karena Ms. Lee jamak"
+      ],
+      "answers": [
+        "Karena yang ditekankan adalah laporannya, bukan pelakunya"
+      ],
+      "why": "Pasif dipakai bila penerima tindakan lebih penting.",
+      "whyWrong": {
+        "Karena Ms. Lee jamak": "Ms. Lee tunggal, bukan jamak.",
+        "Karena written kata benda": "Written adalah participle (kata kerja), bukan kata benda."
+      },
+      "context": "Di klinik: resepsionis mencatat janji temu seorang pasien."
+    },
+    {
+      "id": "passive:u44",
+      "concept": "passive",
+      "format": "WHY",
+      "diff": 1000,
+      "prompt": "Kenapa \"The order will be shipped\" memakai be sebelum shipped?",
+      "options": [
+        "Karena pasif dibentuk dengan be + participle",
+        "Karena shipped kata benda",
+        "Karena will selalu diikuti participle"
+      ],
+      "answers": [
+        "Karena pasif dibentuk dengan be + participle"
+      ],
+      "why": "Pasif = be + participle (V3).",
+      "whyWrong": {
+        "Karena shipped kata benda": "Shipped di sini participle (kata kerja), bukan kata benda.",
+        "Karena will selalu diikuti participle": "Will diikuti kata kerja bentuk dasar; di pasif bentuk dasarnya be."
+      },
+      "context": "Di kantor konsultan: seorang analis menyiapkan ringkasan untuk klien."
+    },
+    {
+      "id": "passive:u45",
+      "concept": "passive",
+      "format": "WHY",
+      "diff": 1050,
+      "prompt": "Kenapa \"The package has been delivered\" memakai been?",
+      "options": [
+        "Karena pasif present perfect dibentuk has/have + been + participle",
+        "Karena has selalu diikuti been",
+        "Karena delivered kata benda"
+      ],
+      "answers": [
+        "Karena pasif present perfect dibentuk has/have + been + participle"
+      ],
+      "why": "Present perfect pasif: has been + V3.",
+      "whyWrong": {
+        "Karena delivered kata benda": "Delivered adalah participle (kata kerja).",
+        "Karena has selalu diikuti been": "Has tidak selalu diikuti been; been muncul pada pasif perfect."
+      },
+      "context": "Di hotel: petugas front office menjelaskan fasilitas kepada tamu yang baru check-in."
+    },
+    {
+      "id": "passive:u46",
+      "concept": "passive",
+      "format": "REWRITE",
+      "diff": 1000,
+      "prompt": "Mana kalimat yang benar? Posisi: tagihan itu sudah dibayar kemarin.",
+      "options": [
+        "The bill is paying yesterday.",
+        "The bill was paid yesterday.",
+        "The bill paid yesterday."
+      ],
+      "answers": [
+        "The bill was paid yesterday."
+      ],
+      "why": "Pasif lampau: was paid.",
+      "whyWrong": {
+        "The bill paid yesterday.": "\"paid\" tanpa be tidak membentuk pasif.",
+        "The bill is paying yesterday.": "\"is paying\" adalah aktif sedang berlangsung dan tidak cocok dengan yesterday."
+      },
+      "context": "Di kelas bahasa Inggris: seorang murid membaca kalimat latihan dengan suara keras."
+    },
+    {
+      "id": "passive:u47",
+      "concept": "passive",
+      "format": "REWRITE",
+      "diff": 1100,
+      "prompt": "Mana kalimat yang benar? Posisi: pekerjaan itu harus selesai besok.",
+      "options": [
+        "The work must finished tomorrow.",
+        "The work must be finishing tomorrow.",
+        "The work must be finished tomorrow."
+      ],
+      "answers": [
+        "The work must be finished tomorrow."
+      ],
+      "why": "Modal pasif: must be finished.",
+      "whyWrong": {
+        "The work must finished tomorrow.": "\"must finished\" tidak tata bahasa.",
+        "The work must be finishing tomorrow.": "\"must be finishing\" adalah aktif berlangsung."
+      },
+      "context": "Di perpustakaan kantor: seorang karyawan menyalin informasi dari sebuah brosur."
+    },
+    {
+      "id": "passive:u48",
+      "concept": "passive",
+      "format": "MCQ",
+      "diff": 900,
+      "prompt": "Lunch ____ in the cafeteria at noon.",
+      "options": [
+        "served",
+        "is served",
+        "is serving",
+        "serve"
+      ],
+      "answers": [
+        "is served"
+      ],
+      "why": "Pasif kini: is served.",
+      "whyWrong": {
+        "serve": "\"serve\" adalah aktif dan butuh pelaku.",
+        "is serving": "\"is serving\" adalah aktif sedang berlangsung.",
+        "served": "\"served\" tanpa be adalah aktif lampau."
+      },
+      "context": "Di toko buku: seorang pembeli bertanya tentang buku yang baru terbit."
+    },
+    {
+      "id": "passive:u49",
+      "concept": "passive",
+      "format": "MCQ",
+      "diff": 950,
+      "prompt": "The tickets ____ online until Friday.",
+      "options": [
+        "can be purchasing",
+        "can be purchased",
+        "can purchase",
+        "can purchased"
+      ],
+      "answers": [
+        "can be purchased"
+      ],
+      "why": "Modal pasif: can be purchased.",
+      "whyWrong": {
+        "can purchase": "\"can purchase\" adalah aktif dan butuh pelaku.",
+        "can purchased": "\"can purchased\" tidak tata bahasa.",
+        "can be purchasing": "\"can be purchasing\" adalah aktif berlangsung."
+      },
+      "context": "Di kantor cabang: seorang asisten menulis email singkat kepada atasannya."
+    },
+    {
+      "id": "passive:u50",
+      "concept": "passive",
+      "format": "MCQ",
+      "diff": 1000,
+      "prompt": "The factory ____ in 1985 and still operates today.",
+      "options": [
+        "was established",
+        "has established",
+        "established",
+        "is establishing"
+      ],
+      "answers": [
+        "was established"
+      ],
+      "why": "Pasif lampau: was established.",
+      "whyWrong": {
+        "established": "\"established\" tanpa be adalah aktif dan butuh objek.",
+        "has established": "\"has established\" adalah aktif.",
+        "is establishing": "\"is establishing\" adalah aktif sedang berlangsung."
+      },
+      "context": "Di bagian keuangan: seorang akuntan memeriksa laporan sebelum dikirim."
+    },
+    {
+      "id": "passive:u51",
+      "concept": "passive",
+      "format": "MCQ",
+      "diff": 1000,
+      "prompt": "All visitors ____ to sign in at the front desk.",
+      "options": [
+        "asking",
+        "is asked",
+        "are asked",
+        "ask"
+      ],
+      "answers": [
+        "are asked"
+      ],
+      "why": "Subjek jamak, pasif kini: are asked.",
+      "whyWrong": {
+        "ask": "\"ask\" adalah aktif dan butuh objek.",
+        "is asked": "\"is asked\" tidak cocok dengan subjek jamak.",
+        "asking": "\"asking\" tidak membentuk predikat tanpa be."
+      },
+      "context": "Di ruang arsip: seorang staf mencari berkas lama untuk atasannya."
+    },
+    {
+      "id": "passive:u52",
+      "concept": "passive",
+      "format": "MCQ",
+      "diff": 1050,
+      "prompt": "The budget ____ by the board next Tuesday.",
+      "options": [
+        "is discussing",
+        "will discuss",
+        "discusses",
+        "will be discussed"
+      ],
+      "answers": [
+        "will be discussed"
+      ],
+      "why": "Pasif masa depan: will be discussed.",
+      "whyWrong": {
+        "will discuss": "\"will discuss\" adalah aktif.",
+        "discusses": "\"discusses\" adalah aktif kini.",
+        "is discussing": "\"is discussing\" adalah aktif sedang berlangsung."
+      },
+      "context": "Di agen perjalanan: seorang staf menjelaskan paket wisata kepada calon pelanggan."
+    },
+    {
+      "id": "passive:u53",
+      "concept": "passive",
+      "format": "MCQ",
+      "diff": 1050,
+      "prompt": "The offices ____ cleaned every evening by the night staff.",
+      "options": [
+        "were being",
+        "is",
+        "are",
+        "be"
+      ],
+      "answers": [
+        "are"
+      ],
+      "why": "Subjek jamak, pasif kini: are cleaned.",
+      "whyWrong": {
+        "is": "\"is\" tidak cocok dengan subjek jamak.",
+        "were being": "\"were being\" menunjuk masa lalu.",
+        "be": "\"be\" tidak dipakai langsung setelah subjek jamak."
+      },
+      "context": "Di bagian personalia: seorang staf menyiapkan dokumen untuk karyawan baru."
+    },
+    {
+      "id": "passive:u54",
+      "concept": "passive",
+      "format": "MCQ",
+      "diff": 1100,
+      "prompt": "The manager said that the project ____ by the end of the month.",
+      "options": [
+        "completed",
+        "completes",
+        "will complete",
+        "would be completed"
+      ],
+      "answers": [
+        "would be completed"
+      ],
+      "why": "Pasif dalam kalimat tidak langsung masa lalu: would be completed.",
+      "whyWrong": {
+        "will complete": "\"will complete\" adalah aktif dan tidak sejajar dengan said.",
+        "completes": "\"completes\" adalah aktif kini.",
+        "completed": "\"completed\" tanpa be adalah aktif."
+      },
+      "context": "Di kafetaria kantor: dua rekan membahas rencana acara akhir bulan."
+    },
+    {
+      "id": "passive:u55",
+      "concept": "passive",
+      "format": "MCQ",
+      "diff": 1150,
+      "prompt": "The software ____ twice since it was installed.",
+      "options": [
+        "has updated",
+        "has been updated",
+        "was updating",
+        "is updating"
+      ],
+      "answers": [
+        "has been updated"
+      ],
+      "why": "Pasif present perfect: has been updated.",
+      "whyWrong": {
+        "has updated": "\"has updated\" adalah aktif dan butuh objek.",
+        "is updating": "\"is updating\" adalah aktif berlangsung.",
+        "was updating": "\"was updating\" adalah aktif lampau berlangsung."
+      },
+      "context": "Di restoran: pelayan menjelaskan menu hari ini kepada rombongan tamu."
+    },
+    {
+      "id": "modals:u1",
+      "concept": "modals",
+      "format": "MCQ",
+      "diff": 850,
+      "prompt": "You ____ wear a helmet on the construction site.",
+      "options": [
+        "must",
+        "might",
+        "may",
+        "can"
+      ],
+      "answers": [
+        "must"
+      ],
+      "why": "Kewajiban atau aturan tegas: must.",
+      "whyWrong": {
+        "may": "\"may\" menyatakan izin atau kemungkinan, bukan kewajiban.",
+        "might": "\"might\" menyatakan kemungkinan kecil.",
+        "can": "\"can\" menyatakan kemampuan atau izin."
+      },
+      "context": "Di agen perjalanan: seorang staf menjelaskan paket wisata kepada calon pelanggan."
+    },
+    {
+      "id": "modals:u2",
+      "concept": "modals",
+      "format": "MCQ",
+      "diff": 850,
+      "prompt": "I ____ speak three languages.",
+      "options": [
+        "can",
+        "should",
+        "would",
+        "must"
+      ],
+      "answers": [
+        "can"
+      ],
+      "why": "Kemampuan: can.",
+      "whyWrong": {
+        "must": "\"must\" menyatakan kewajiban.",
+        "should": "\"should\" menyatakan saran.",
+        "would": "\"would\" menyatakan pengandaian atau permintaan sopan."
+      },
+      "context": "Di bagian personalia: seorang staf menyiapkan dokumen untuk karyawan baru."
+    },
+    {
+      "id": "modals:u3",
+      "concept": "modals",
+      "format": "MCQ",
+      "diff": 850,
+      "prompt": "____ I borrow your pen, please?",
+      "options": [
+        "Should",
+        "May",
+        "Must",
+        "Would"
+      ],
+      "answers": [
+        "May"
+      ],
+      "why": "Meminta izin: May I...?",
+      "whyWrong": {
+        "Must": "\"Must\" menyatakan kewajiban.",
+        "Should": "\"Should\" menyatakan saran.",
+        "Would": "\"Would\" tidak lazim untuk meminta izin dengan I."
+      },
+      "context": "Di kafetaria kantor: dua rekan membahas rencana acara akhir bulan."
+    },
+    {
+      "id": "modals:u4",
+      "concept": "modals",
+      "format": "MCQ",
+      "diff": 900,
+      "prompt": "You ____ see a doctor if you feel sick.",
+      "options": [
+        "can",
+        "should",
+        "might",
+        "will"
+      ],
+      "answers": [
+        "should"
+      ],
+      "why": "Saran: should.",
+      "whyWrong": {
+        "can": "\"can\" menyatakan kemampuan atau izin.",
+        "will": "\"will\" menyatakan niat atau prediksi.",
+        "might": "\"might\" menyatakan kemungkinan kecil."
+      },
+      "context": "Di restoran: pelayan menjelaskan menu hari ini kepada rombongan tamu."
+    },
+    {
+      "id": "modals:u5",
+      "concept": "modals",
+      "format": "MCQ",
+      "diff": 900,
+      "prompt": "We ____ finish the project by Friday; it is the deadline.",
+      "options": [
+        "must",
+        "might",
+        "may",
+        "would"
+      ],
+      "answers": [
+        "must"
+      ],
+      "why": "Kewajiban karena tenggat: must.",
+      "whyWrong": {
+        "may": "\"may\" menyatakan kemungkinan atau izin.",
+        "might": "\"might\" menyatakan kemungkinan kecil.",
+        "would": "\"would\" menyatakan pengandaian."
+      },
+      "context": "Di ruang tunggu: seorang tamu membaca pengumuman yang ditempel di dinding."
+    },
+    {
+      "id": "modals:u6",
+      "concept": "modals",
+      "format": "MCQ",
+      "diff": 900,
+      "prompt": "It ____ rain this afternoon, so take an umbrella.",
+      "options": [
+        "might",
+        "shall",
+        "must",
+        "need"
+      ],
+      "answers": [
+        "might"
+      ],
+      "why": "Kemungkinan: might.",
+      "whyWrong": {
+        "must": "\"must\" menyatakan kewajiban atau kesimpulan kuat.",
+        "shall": "\"shall\" tidak lazim untuk kemungkinan cuaca.",
+        "need": "\"need\" bukan bentuk modal yang cocok di sini."
+      },
+      "context": "Di ruang rapat kantor: seorang staf membaca ulang catatan sebelum presentasi dimulai."
+    },
+    {
+      "id": "modals:u7",
+      "concept": "modals",
+      "format": "MCQ",
+      "diff": 900,
+      "prompt": "____ you please send me the report?",
+      "options": [
+        "Must",
+        "Could",
+        "Might",
+        "Shall"
+      ],
+      "answers": [
+        "Could"
+      ],
+      "why": "Permintaan sopan: Could you...?",
+      "whyWrong": {
+        "Must": "\"Must\" menyatakan kewajiban.",
+        "Might": "\"Might\" tidak lazim untuk permintaan.",
+        "Shall": "\"Shall\" tidak lazim untuk meminta orang lain."
+      },
+      "context": "Di gudang: seorang pegawai mencatat barang yang baru datang."
+    },
+    {
+      "id": "modals:u8",
+      "concept": "modals",
+      "format": "MCQ",
+      "diff": 950,
+      "prompt": "She ____ speak Japanese when she lived in Tokyo.",
+      "options": [
+        "must",
+        "should",
+        "can",
+        "could"
+      ],
+      "answers": [
+        "could"
+      ],
+      "why": "Kemampuan di masa lalu: could.",
+      "whyWrong": {
+        "can": "\"can\" untuk kemampuan kini.",
+        "must": "\"must\" menyatakan kewajiban.",
+        "should": "\"should\" menyatakan saran."
+      },
+      "context": "Di stasiun: seorang petugas membacakan informasi jadwal kepada penumpang."
+    },
+    {
+      "id": "modals:u9",
+      "concept": "modals",
+      "format": "MCQ",
+      "diff": 950,
+      "prompt": "You ____ bring your ID, but it is not required.",
+      "options": [
+        "may",
+        "have to",
+        "need to",
+        "must"
+      ],
+      "answers": [
+        "may"
+      ],
+      "why": "Boleh tapi tidak wajib: may.",
+      "whyWrong": {
+        "must": "\"must\" menyatakan kewajiban.",
+        "have to": "\"have to\" menyatakan kewajiban.",
+        "need to": "\"need to\" menyatakan kebutuhan atau kewajiban."
+      },
+      "context": "Di acara konferensi: panitia menyampaikan pengumuman kepada para peserta."
+    },
+    {
+      "id": "modals:u10",
+      "concept": "modals",
+      "format": "MCQ",
+      "diff": 950,
+      "prompt": "We ____ better leave now, or we will miss the train.",
+      "options": [
+        "had",
+        "should",
+        "would",
+        "have"
+      ],
+      "answers": [
+        "had"
+      ],
+      "why": "Ungkapan had better: sebaiknya.",
+      "whyWrong": {
+        "have": "\"have better\" tidak tata bahasa dalam ungkapan ini.",
+        "would": "\"would better\" tidak tata bahasa dalam ungkapan ini.",
+        "should": "\"should better\" tidak tata bahasa dalam ungkapan ini."
+      },
+      "context": "Di rapat mingguan: seorang manajer meninjau agenda bersama timnya."
+    },
+    {
+      "id": "modals:u11",
+      "concept": "modals",
+      "format": "MCQ",
+      "diff": 950,
+      "prompt": "The manager ____ not be happy with the results.",
+      "options": [
+        "ought",
+        "need",
+        "shall",
+        "may"
+      ],
+      "answers": [
+        "may"
+      ],
+      "why": "Kemungkinan: may not be happy.",
+      "whyWrong": {
+        "shall": "\"shall not\" tidak lazim di sini.",
+        "need": "\"need not\" bermakna tidak perlu, bukan kemungkinan.",
+        "ought": "\"ought not\" butuh to dan bermakna tidak seharusnya."
+      },
+      "context": "Di bandara: seorang penumpang membaca papan pengumuman sambil menunggu penerbangan."
+    },
+    {
+      "id": "modals:u12",
+      "concept": "modals",
+      "format": "MCQ",
+      "diff": 1000,
+      "prompt": "You ____ have called me; I would have helped.",
+      "options": [
+        "may",
+        "must",
+        "should",
+        "would"
+      ],
+      "answers": [
+        "should"
+      ],
+      "why": "Penyesalan atau kritik atas masa lalu: should have + V3.",
+      "whyWrong": {
+        "must": "\"must have called\" menyatakan kesimpulan.",
+        "may": "\"may have called\" menyatakan kemungkinan.",
+        "would": "\"would have called\" tidak cocok dengan makna menyesalkan."
+      },
+      "context": "Di toko: seorang pelanggan bertanya kepada pramuniaga tentang pesanannya."
+    },
+    {
+      "id": "modals:u13",
+      "concept": "modals",
+      "format": "MCQ",
+      "diff": 1000,
+      "prompt": "He ____ have forgotten the meeting; he is never late.",
+      "options": [
+        "should",
+        "may",
+        "shall",
+        "must"
+      ],
+      "answers": [
+        "must"
+      ],
+      "why": "Kesimpulan kuat: must have forgotten.",
+      "whyWrong": {
+        "should": "\"should have forgotten\" bermakna seharusnya lupa.",
+        "may": "\"may have forgotten\" hanya kemungkinan.",
+        "shall": "\"shall have forgotten\" tidak lazim."
+      },
+      "context": "Di pabrik: seorang penyelia memeriksa laporan produksi akhir shift."
+    },
+    {
+      "id": "modals:u14",
+      "concept": "modals",
+      "format": "MCQ",
+      "diff": 1000,
+      "prompt": "Employees ____ to wear a uniform at work.",
+      "options": [
+        "are required",
+        "would",
+        "might",
+        "can"
+      ],
+      "answers": [
+        "are required"
+      ],
+      "why": "Aturan: are required to.",
+      "whyWrong": {
+        "can": "\"can to wear\" tidak tata bahasa.",
+        "might": "\"might to wear\" tidak tata bahasa.",
+        "would": "\"would to wear\" tidak tata bahasa."
+      },
+      "context": "Di ruang IT: seorang teknisi menjelaskan masalah jaringan kepada pengguna."
+    },
+    {
+      "id": "modals:u15",
+      "concept": "modals",
+      "format": "MCQ",
+      "diff": 1000,
+      "prompt": "We ____ discuss the budget today, but let's wait until tomorrow.",
+      "options": [
+        "could",
+        "shall",
+        "will",
+        "must"
+      ],
+      "answers": [
+        "could"
+      ],
+      "why": "Kemungkinan atau opsi: could.",
+      "whyWrong": {
+        "must": "\"must\" menyatakan kewajiban.",
+        "shall": "\"shall\" tidak lazim di sini.",
+        "will": "\"will\" menyatakan keputusan pasti."
+      },
+      "context": "Di ruang kerja bersama: dua rekan berdiskusi soal jadwal proyek minggu ini."
+    },
+    {
+      "id": "modals:u16",
+      "concept": "modals",
+      "format": "MCQ",
+      "diff": 1000,
+      "prompt": "If I were you, I ____ take the job.",
+      "options": [
+        "can",
+        "will",
+        "would",
+        "must"
+      ],
+      "answers": [
+        "would"
+      ],
+      "why": "Pengandaian: would.",
+      "whyWrong": {
+        "will": "\"will\" menyatakan prediksi nyata.",
+        "must": "\"must\" menyatakan kewajiban.",
+        "can": "\"can\" menyatakan kemampuan."
+      },
+      "context": "Di bagian pemasaran: seorang staf menyusun pengumuman produk baru."
+    },
+    {
+      "id": "modals:u17",
+      "concept": "modals",
+      "format": "MCQ",
+      "diff": 1000,
+      "prompt": "You ____ to submit the form today; the deadline is next week.",
+      "options": [
+        "don't have",
+        "shouldn't",
+        "can't",
+        "mustn't"
+      ],
+      "answers": [
+        "don't have"
+      ],
+      "why": "Tidak wajib: don't have to.",
+      "whyWrong": {
+        "mustn't": "\"mustn't\" menyatakan larangan.",
+        "can't": "\"can't\" menyatakan tidak bisa.",
+        "shouldn't": "\"shouldn't\" menyatakan tidak disarankan."
+      },
+      "context": "Di bank: seorang nasabah mengisi formulir dibantu petugas."
+    },
+    {
+      "id": "modals:u18",
+      "concept": "modals",
+      "format": "MCQ",
+      "diff": 1000,
+      "prompt": "____ you mind closing the window?",
+      "options": [
+        "Shall",
+        "Would",
+        "Might",
+        "Must"
+      ],
+      "answers": [
+        "Would"
+      ],
+      "why": "Permintaan sopan: Would you mind...?",
+      "whyWrong": {
+        "Must": "\"Must\" menyatakan kewajiban.",
+        "Shall": "\"Shall\" tidak lazim di sini.",
+        "Might": "\"Might\" tidak lazim di sini."
+      },
+      "context": "Di kantor pengiriman: seorang staf memberi tahu pelanggan status kiriman barangnya."
+    },
+    {
+      "id": "modals:u19",
+      "concept": "modals",
+      "format": "MCQ",
+      "diff": 1050,
+      "prompt": "You ____ be careful when handling these chemicals.",
+      "options": [
+        "must",
+        "would",
+        "may",
+        "might"
+      ],
+      "answers": [
+        "must"
+      ],
+      "why": "Kewajiban demi keselamatan: must.",
+      "whyWrong": {
+        "would": "\"would\" menyatakan pengandaian.",
+        "may": "\"may\" menyatakan kemungkinan.",
+        "might": "\"might\" menyatakan kemungkinan kecil."
+      },
+      "context": "Di meja resepsionis: petugas menjawab pertanyaan seorang tamu yang baru tiba."
+    },
+    {
+      "id": "modals:u20",
+      "concept": "modals",
+      "format": "MCQ",
+      "diff": 1050,
+      "prompt": "We ____ have to wait long; the line is short.",
+      "options": [
+        "can't",
+        "mustn't",
+        "needn't",
+        "won't"
+      ],
+      "answers": [
+        "won't"
+      ],
+      "why": "Tidak akan harus menunggu lama: won't have to.",
+      "whyWrong": {
+        "mustn't": "\"mustn't have to\" tidak tata bahasa.",
+        "can't": "\"can't have to\" tidak tata bahasa.",
+        "needn't": "\"needn't have to\" tidak tata bahasa."
+      },
+      "context": "Di ruang pelatihan: seorang instruktur menuliskan contoh kalimat di papan tulis."
+    },
+    {
+      "id": "modals:u21",
+      "concept": "modals",
+      "format": "MCQ",
+      "diff": 1050,
+      "prompt": "Passengers ____ not use their phones during takeoff.",
+      "options": [
+        "could",
+        "must",
+        "might",
+        "would"
+      ],
+      "answers": [
+        "must"
+      ],
+      "why": "Larangan resmi: must not.",
+      "whyWrong": {
+        "might": "\"might not\" menyatakan kemungkinan.",
+        "could": "\"could not\" menyatakan ketidakmampuan.",
+        "would": "\"would not\" tidak lazim untuk larangan."
+      },
+      "context": "Di kantor pos: seorang petugas menjelaskan cara mengirim paket ke luar negeri."
+    },
+    {
+      "id": "modals:u22",
+      "concept": "modals",
+      "format": "MCQ",
+      "diff": 1050,
+      "prompt": "You ____ pay in cash or by credit card.",
+      "options": [
+        "must",
+        "would",
+        "shall",
+        "can"
+      ],
+      "answers": [
+        "can"
+      ],
+      "why": "Pilihan: can pay.",
+      "whyWrong": {
+        "must": "\"must\" menyatakan kewajiban memilih satu.",
+        "shall": "\"shall\" tidak lazim.",
+        "would": "\"would\" tidak lazim."
+      },
+      "context": "Di klinik: resepsionis mencatat janji temu seorang pasien."
+    },
+    {
+      "id": "modals:u23",
+      "concept": "modals",
+      "format": "MCQ",
+      "diff": 1100,
+      "prompt": "I ____ rather work from home than commute every day.",
+      "options": [
+        "should",
+        "will",
+        "must",
+        "would"
+      ],
+      "answers": [
+        "would"
+      ],
+      "why": "Would rather: lebih suka.",
+      "whyWrong": {
+        "will": "\"will rather\" tidak lazim.",
+        "must": "\"must rather\" tidak tata bahasa.",
+        "should": "\"should rather\" tidak lazim."
+      },
+      "context": "Di kantor konsultan: seorang analis menyiapkan ringkasan untuk klien."
+    },
+    {
+      "id": "modals:u24",
+      "concept": "modals",
+      "format": "MCQ",
+      "diff": 1100,
+      "prompt": "Visitors ____ not enter the laboratory without permission.",
+      "options": [
+        "may",
+        "would",
+        "will",
+        "might"
+      ],
+      "answers": [
+        "may"
+      ],
+      "why": "Larangan resmi: may not.",
+      "whyWrong": {
+        "might": "\"might not\" menyatakan kemungkinan.",
+        "would": "\"would not\" tidak lazim untuk larangan.",
+        "will": "\"will not\" menyatakan penolakan atau prediksi."
+      },
+      "context": "Di hotel: petugas front office menjelaskan fasilitas kepada tamu yang baru check-in."
+    },
+    {
+      "id": "modals:u25",
+      "concept": "modals",
+      "format": "MCQ",
+      "diff": 1100,
+      "prompt": "You ____ have told me earlier; now it is too late.",
+      "options": [
+        "should",
+        "can",
+        "will",
+        "would"
+      ],
+      "answers": [
+        "should"
+      ],
+      "why": "Kritik atas masa lalu: should have told.",
+      "whyWrong": {
+        "would": "\"would have told\" tidak cocok dengan makna kritik.",
+        "will": "\"will have told\" menunjuk masa depan.",
+        "can": "\"can have told\" tidak lazim."
+      },
+      "context": "Di kelas bahasa Inggris: seorang murid membaca kalimat latihan dengan suara keras."
+    },
+    {
+      "id": "modals:u26",
+      "concept": "modals",
+      "format": "MCQ",
+      "diff": 1150,
+      "prompt": "The meeting ____ be postponed if the manager is still abroad.",
+      "options": [
+        "ought",
+        "shall",
+        "may",
+        "dare"
+      ],
+      "answers": [
+        "may"
+      ],
+      "why": "Kemungkinan: may be postponed.",
+      "whyWrong": {
+        "shall": "\"shall be postponed\" tidak lazim di sini.",
+        "ought": "\"ought be postponed\" butuh to.",
+        "dare": "\"dare be postponed\" tidak lazim."
+      },
+      "context": "Di perpustakaan kantor: seorang karyawan menyalin informasi dari sebuah brosur."
+    },
+    {
+      "id": "modals:u27",
+      "concept": "modals",
+      "format": "MCQ",
+      "diff": 1150,
+      "prompt": "It is important that every employee ____ the safety rules.",
+      "options": [
+        "followed",
+        "follows",
+        "follow",
+        "will follow"
+      ],
+      "answers": [
+        "follow"
+      ],
+      "why": "Setelah It is important that, bentuk subjunctive memakai kata kerja dasar: follow.",
+      "whyWrong": {
+        "follows": "\"follows\" memakai -s, padahal subjunctive memakai bentuk dasar.",
+        "followed": "\"followed\" adalah bentuk lampau.",
+        "will follow": "\"will follow\" tidak lazim dalam pola ini."
+      },
+      "context": "Di toko buku: seorang pembeli bertanya tentang buku yang baru terbit."
+    },
+    {
+      "id": "modals:u28",
+      "concept": "modals",
+      "format": "MCQ",
+      "diff": 1150,
+      "prompt": "We suggest that she ____ the report before the meeting.",
+      "options": [
+        "review",
+        "is reviewing",
+        "reviewed",
+        "reviews"
+      ],
+      "answers": [
+        "review"
+      ],
+      "why": "Setelah suggest that, bentuk subjunctive memakai kata kerja dasar: review.",
+      "whyWrong": {
+        "reviews": "\"reviews\" memakai -s, padahal subjunctive memakai bentuk dasar.",
+        "reviewed": "\"reviewed\" adalah bentuk lampau.",
+        "is reviewing": "\"is reviewing\" tidak lazim dalam pola ini."
+      },
+      "context": "Di kantor cabang: seorang asisten menulis email singkat kepada atasannya."
+    },
+    {
+      "id": "modals:u29",
+      "concept": "modals",
+      "format": "MCQ",
+      "diff": 1200,
+      "prompt": "He ____ have known about the problem; nobody told him.",
+      "options": [
+        "shan't",
+        "needn't",
+        "mustn't",
+        "can't"
+      ],
+      "answers": [
+        "can't"
+      ],
+      "why": "Kesimpulan negatif kuat: can't have known.",
+      "whyWrong": {
+        "mustn't": "\"mustn't have known\" tidak lazim.",
+        "shan't": "\"shan't have known\" tidak lazim.",
+        "needn't": "\"needn't have known\" bermakna tidak perlu."
+      },
+      "context": "Di bagian keuangan: seorang akuntan memeriksa laporan sebelum dikirim."
+    },
+    {
+      "id": "modals:u30",
+      "concept": "modals",
+      "format": "ERROR",
+      "diff": 900,
+      "prompt": "Mana bagian yang salah? \"She can speaks three languages.\"",
+      "options": [
+        "She",
+        "can speaks",
+        "three",
+        "languages"
+      ],
+      "answers": [
+        "can speaks"
+      ],
+      "why": "Setelah can, kata kerja bentuk dasar: can speak.",
+      "whyWrong": {
+        "She": "\"She\" benar sebagai subjek.",
+        "three": "\"three\" benar sebagai penentu.",
+        "languages": "\"languages\" benar sebagai objek jamak."
+      },
+      "context": "Di ruang arsip: seorang staf mencari berkas lama untuk atasannya."
+    },
+    {
+      "id": "modals:u31",
+      "concept": "modals",
+      "format": "ERROR",
+      "diff": 900,
+      "prompt": "Mana bagian yang salah? \"You must to wear a helmet here.\"",
+      "options": [
+        "You",
+        "must to wear",
+        "a helmet",
+        "here"
+      ],
+      "answers": [
+        "must to wear"
+      ],
+      "why": "Setelah must tidak ada to: must wear.",
+      "whyWrong": {
+        "You": "\"You\" benar sebagai subjek.",
+        "a helmet": "\"a helmet\" benar sebagai objek.",
+        "here": "\"here\" benar sebagai keterangan tempat."
+      },
+      "context": "Di agen perjalanan: seorang staf menjelaskan paket wisata kepada calon pelanggan."
+    },
+    {
+      "id": "modals:u32",
+      "concept": "modals",
+      "format": "ERROR",
+      "diff": 1000,
+      "prompt": "Mana bagian yang salah? \"They might arrived late because of the traffic.\"",
+      "options": [
+        "They",
+        "might arrived",
+        "late",
+        "because of the traffic"
+      ],
+      "answers": [
+        "might arrived"
+      ],
+      "why": "Setelah might, bentuk dasar: might arrive.",
+      "whyWrong": {
+        "They": "\"They\" benar sebagai subjek.",
+        "late": "\"late\" benar sebagai kata sifat.",
+        "because of the traffic": "\"because of the traffic\" benar sebagai alasan."
+      },
+      "context": "Di bagian personalia: seorang staf menyiapkan dokumen untuk karyawan baru."
+    },
+    {
+      "id": "modals:u33",
+      "concept": "modals",
+      "format": "ERROR",
+      "diff": 1050,
+      "prompt": "Mana bagian yang salah? \"You should have went to the meeting.\"",
+      "options": [
+        "You",
+        "should have",
+        "went",
+        "to the meeting"
+      ],
+      "answers": [
+        "went"
+      ],
+      "why": "Setelah should have dibutuhkan participle: gone.",
+      "whyWrong": {
+        "You": "\"You\" benar sebagai subjek.",
+        "should have": "\"should have\" benar sebagai bentuk modal perfect.",
+        "to the meeting": "\"to the meeting\" benar sebagai tujuan."
+      },
+      "context": "Di kafetaria kantor: dua rekan membahas rencana acara akhir bulan."
+    },
+    {
+      "id": "modals:u34",
+      "concept": "modals",
+      "format": "WHY",
+      "diff": 900,
+      "prompt": "Kenapa \"You must not park here\" berarti dilarang?",
+      "options": [
+        "Karena park kata benda",
+        "Karena must not menyatakan larangan tegas",
+        "Karena here berarti di sini"
+      ],
+      "answers": [
+        "Karena must not menyatakan larangan tegas"
+      ],
+      "why": "Must not = dilarang.",
+      "whyWrong": {
+        "Karena park kata benda": "Park di sini kata kerja, bukan kata benda.",
+        "Karena here berarti di sini": "Arti here tidak menentukan makna larangan."
+      },
+      "context": "Di restoran: pelayan menjelaskan menu hari ini kepada rombongan tamu."
+    },
+    {
+      "id": "modals:u35",
+      "concept": "modals",
+      "format": "WHY",
+      "diff": 1000,
+      "prompt": "Kenapa \"You don't have to come\" berbeda dari \"You must not come\"?",
+      "options": [
+        "Karena come kata benda",
+        "Karena you jamak",
+        "Karena don't have to berarti tidak wajib, sedangkan must not berarti dilarang"
+      ],
+      "answers": [
+        "Karena don't have to berarti tidak wajib, sedangkan must not berarti dilarang"
+      ],
+      "why": "Don't have to = tidak perlu; must not = dilarang.",
+      "whyWrong": {
+        "Karena come kata benda": "Come di sini kata kerja.",
+        "Karena you jamak": "You tidak memengaruhi perbedaan makna."
+      },
+      "context": "Di ruang tunggu: seorang tamu membaca pengumuman yang ditempel di dinding."
+    },
+    {
+      "id": "modals:u36",
+      "concept": "modals",
+      "format": "WHY",
+      "diff": 1100,
+      "prompt": "Kenapa \"She must have left\" menyatakan kesimpulan kuat?",
+      "options": [
+        "Karena must have + V3 dipakai untuk menyimpulkan kejadian lampau berdasarkan bukti",
+        "Karena she jamak",
+        "Karena left kata benda"
+      ],
+      "answers": [
+        "Karena must have + V3 dipakai untuk menyimpulkan kejadian lampau berdasarkan bukti"
+      ],
+      "why": "Must have + V3 = pasti sudah.",
+      "whyWrong": {
+        "Karena left kata benda": "Left di sini participle (kata kerja).",
+        "Karena she jamak": "She tunggal; yang menentukan adalah pola must have."
+      },
+      "context": "Di ruang rapat kantor: seorang staf membaca ulang catatan sebelum presentasi dimulai."
+    },
+    {
+      "id": "modals:u37",
+      "concept": "modals",
+      "format": "REWRITE",
+      "diff": 1000,
+      "prompt": "Mana kalimat yang benar? Posisi: sebaiknya kamu mengirim email itu sekarang.",
+      "options": [
+        "You should to send the email now.",
+        "You should send the email now.",
+        "You should sends the email now."
+      ],
+      "answers": [
+        "You should send the email now."
+      ],
+      "why": "Should + kata kerja dasar.",
+      "whyWrong": {
+        "You should to send the email now.": "Setelah should tidak ada to.",
+        "You should sends the email now.": "Setelah should, kata kerja tanpa -s."
+      },
+      "context": "Di gudang: seorang pegawai mencatat barang yang baru datang."
+    },
+    {
+      "id": "modals:u38",
+      "concept": "modals",
+      "format": "REWRITE",
+      "diff": 1100,
+      "prompt": "Mana kalimat yang benar? Posisi: seharusnya dia datang lebih awal.",
+      "options": [
+        "She should has arrived earlier.",
+        "She should have arrive earlier.",
+        "She should have arrived earlier."
+      ],
+      "answers": [
+        "She should have arrived earlier."
+      ],
+      "why": "Should have + participle.",
+      "whyWrong": {
+        "She should have arrive earlier.": "Setelah should have dibutuhkan participle (arrived).",
+        "She should has arrived earlier.": "Setelah should dipakai have, bukan has."
+      },
+      "context": "Di stasiun: seorang petugas membacakan informasi jadwal kepada penumpang."
+    },
+    {
+      "id": "modals:u39",
+      "concept": "modals",
+      "format": "MCQ",
+      "diff": 850,
+      "prompt": "She ____ type 80 words a minute.",
+      "options": [
+        "shall",
+        "must",
+        "ought",
+        "can"
+      ],
+      "answers": [
+        "can"
+      ],
+      "why": "Kemampuan: can.",
+      "whyWrong": {
+        "must": "\"must\" menyatakan kewajiban.",
+        "shall": "\"shall\" tidak lazim untuk kemampuan.",
+        "ought": "\"ought\" butuh to dan menyatakan saran."
+      },
+      "context": "Di acara konferensi: panitia menyampaikan pengumuman kepada para peserta."
+    },
+    {
+      "id": "modals:u40",
+      "concept": "modals",
+      "format": "MCQ",
+      "diff": 900,
+      "prompt": "You ____ to apply before the deadline.",
+      "options": [
+        "must",
+        "can",
+        "should",
+        "have"
+      ],
+      "answers": [
+        "have"
+      ],
+      "why": "Ungkapan have to: harus.",
+      "whyWrong": {
+        "must": "\"must to apply\" tidak tata bahasa.",
+        "can": "\"can to apply\" tidak tata bahasa.",
+        "should": "\"should to apply\" tidak tata bahasa."
+      },
+      "context": "Di rapat mingguan: seorang manajer meninjau agenda bersama timnya."
+    },
+    {
+      "id": "modals:u41",
+      "concept": "modals",
+      "format": "MCQ",
+      "diff": 900,
+      "prompt": "Our flight ____ be delayed because of the storm.",
+      "options": [
+        "shall",
+        "must",
+        "may",
+        "would"
+      ],
+      "answers": [
+        "may"
+      ],
+      "why": "Kemungkinan: may be delayed.",
+      "whyWrong": {
+        "must": "\"must\" menyatakan kesimpulan kuat atau kewajiban.",
+        "shall": "\"shall\" tidak lazim untuk kemungkinan.",
+        "would": "\"would\" menyatakan pengandaian."
+      },
+      "context": "Di bandara: seorang penumpang membaca papan pengumuman sambil menunggu penerbangan."
+    },
+    {
+      "id": "modals:u42",
+      "concept": "modals",
+      "format": "MCQ",
+      "diff": 950,
+      "prompt": "____ you help me with this report, please?",
+      "options": [
+        "May",
+        "Must",
+        "Could",
+        "Shall"
+      ],
+      "answers": [
+        "Could"
+      ],
+      "why": "Permintaan sopan: Could you...?",
+      "whyWrong": {
+        "Must": "\"Must\" menyatakan kewajiban.",
+        "Shall": "\"Shall\" tidak lazim untuk meminta orang lain.",
+        "May": "\"May\" lazimnya meminta izin dengan I."
+      },
+      "context": "Di toko: seorang pelanggan bertanya kepada pramuniaga tentang pesanannya."
+    },
+    {
+      "id": "modals:u43",
+      "concept": "modals",
+      "format": "MCQ",
+      "diff": 950,
+      "prompt": "We ____ meet at the main entrance at eight.",
+      "options": [
+        "must to",
+        "should to",
+        "can to",
+        "will"
+      ],
+      "answers": [
+        "will"
+      ],
+      "why": "Keputusan atau janji: will meet.",
+      "whyWrong": {
+        "must to": "\"must to meet\" tidak tata bahasa.",
+        "can to": "\"can to meet\" tidak tata bahasa.",
+        "should to": "\"should to meet\" tidak tata bahasa."
+      },
+      "context": "Di pabrik: seorang penyelia memeriksa laporan produksi akhir shift."
+    },
+    {
+      "id": "modals:u44",
+      "concept": "modals",
+      "format": "MCQ",
+      "diff": 950,
+      "prompt": "You ____ not worry; everything is under control.",
+      "options": [
+        "shall",
+        "must",
+        "might",
+        "need"
+      ],
+      "answers": [
+        "need"
+      ],
+      "why": "Need not: tidak perlu.",
+      "whyWrong": {
+        "must": "\"must not\" menyatakan larangan.",
+        "shall": "\"shall not\" tidak lazim di sini.",
+        "might": "\"might not\" menyatakan kemungkinan."
+      },
+      "context": "Di ruang IT: seorang teknisi menjelaskan masalah jaringan kepada pengguna."
+    },
+    {
+      "id": "modals:u45",
+      "concept": "modals",
+      "format": "MCQ",
+      "diff": 1000,
+      "prompt": "The report ____ be finished by Friday, or we will miss the deadline.",
+      "options": [
+        "would",
+        "can",
+        "has to",
+        "might"
+      ],
+      "answers": [
+        "has to"
+      ],
+      "why": "Kewajiban karena tenggat: has to.",
+      "whyWrong": {
+        "can": "\"can\" menyatakan kemampuan.",
+        "might": "\"might\" menyatakan kemungkinan kecil.",
+        "would": "\"would\" menyatakan pengandaian."
+      },
+      "context": "Di ruang kerja bersama: dua rekan berdiskusi soal jadwal proyek minggu ini."
+    },
+    {
+      "id": "modals:u46",
+      "concept": "modals",
+      "format": "MCQ",
+      "diff": 1000,
+      "prompt": "I ____ attend the seminar, but I am not sure yet.",
+      "options": [
+        "shall",
+        "must",
+        "need",
+        "might"
+      ],
+      "answers": [
+        "might"
+      ],
+      "why": "Kemungkinan kecil: might.",
+      "whyWrong": {
+        "must": "\"must\" menyatakan kewajiban.",
+        "shall": "\"shall\" tidak lazim untuk ketidakpastian.",
+        "need": "\"need\" bukan modal yang cocok di sini."
+      },
+      "context": "Di bagian pemasaran: seorang staf menyusun pengumuman produk baru."
+    },
+    {
+      "id": "modals:u47",
+      "concept": "modals",
+      "format": "MCQ",
+      "diff": 1000,
+      "prompt": "Passengers ____ show their boarding pass at the gate.",
+      "options": [
+        "might",
+        "must",
+        "could",
+        "would"
+      ],
+      "answers": [
+        "must"
+      ],
+      "why": "Aturan wajib: must.",
+      "whyWrong": {
+        "might": "\"might\" menyatakan kemungkinan kecil.",
+        "could": "\"could\" menyatakan kemungkinan atau kemampuan.",
+        "would": "\"would\" menyatakan pengandaian."
+      },
+      "context": "Di bank: seorang nasabah mengisi formulir dibantu petugas."
+    },
+    {
+      "id": "modals:u48",
+      "concept": "modals",
+      "format": "MCQ",
+      "diff": 1050,
+      "prompt": "She ____ have missed the train; she is not here yet.",
+      "options": [
+        "shall",
+        "need",
+        "may",
+        "must not"
+      ],
+      "answers": [
+        "may"
+      ],
+      "why": "Kemungkinan: may have missed.",
+      "whyWrong": {
+        "must not": "\"must not have missed\" menyatakan kesimpulan kuat berlawanan.",
+        "shall": "\"shall have missed\" tidak lazim.",
+        "need": "\"need have missed\" tidak lazim."
+      },
+      "context": "Di kantor pengiriman: seorang staf memberi tahu pelanggan status kiriman barangnya."
+    },
+    {
+      "id": "modals:u49",
+      "concept": "modals",
+      "format": "MCQ",
+      "diff": 1050,
+      "prompt": "You ____ have to pay extra; the delivery is free.",
+      "options": [
+        "don't",
+        "mustn't",
+        "shouldn't",
+        "can't"
+      ],
+      "answers": [
+        "don't"
+      ],
+      "why": "Tidak perlu: don't have to.",
+      "whyWrong": {
+        "mustn't": "\"mustn't have to\" tidak tata bahasa.",
+        "can't": "\"can't have to\" tidak tata bahasa.",
+        "shouldn't": "\"shouldn't have to\" tidak sesuai makna."
+      },
+      "context": "Di meja resepsionis: petugas menjawab pertanyaan seorang tamu yang baru tiba."
+    },
+    {
+      "id": "modals:u50",
+      "concept": "modals",
+      "format": "MCQ",
+      "diff": 1100,
+      "prompt": "If the plan fails, we ____ have to start over.",
+      "options": [
+        "could to",
+        "will",
+        "should to",
+        "must to"
+      ],
+      "answers": [
+        "will"
+      ],
+      "why": "Konsekuensi: will have to.",
+      "whyWrong": {
+        "must to": "\"must to\" tidak tata bahasa.",
+        "could to": "\"could to\" tidak tata bahasa.",
+        "should to": "\"should to\" tidak tata bahasa."
+      },
+      "context": "Di ruang pelatihan: seorang instruktur menuliskan contoh kalimat di papan tulis."
+    },
+    {
+      "id": "modals:u51",
+      "concept": "modals",
+      "format": "MCQ",
+      "diff": 1100,
+      "prompt": "They ____ have finished by now; they started three hours ago.",
+      "options": [
+        "dare",
+        "shall",
+        "should",
+        "need"
+      ],
+      "answers": [
+        "should"
+      ],
+      "why": "Harapan masuk akal: should have finished.",
+      "whyWrong": {
+        "shall": "\"shall have finished\" tidak lazim.",
+        "need": "\"need have finished\" tidak lazim.",
+        "dare": "\"dare have finished\" tidak lazim."
+      },
+      "context": "Di kantor pos: seorang petugas menjelaskan cara mengirim paket ke luar negeri."
+    },
+    {
+      "id": "modals:u52",
+      "concept": "modals",
+      "format": "MCQ",
+      "diff": 1150,
+      "prompt": "The manager insisted that the report ____ on time.",
+      "options": [
+        "be submitted",
+        "submits",
+        "is submitted",
+        "was submitted"
+      ],
+      "answers": [
+        "be submitted"
+      ],
+      "why": "Setelah insist that, bentuk subjunctive: be submitted.",
+      "whyWrong": {
+        "is submitted": "\"is submitted\" tidak memakai bentuk subjunctive.",
+        "was submitted": "\"was submitted\" tidak memakai bentuk subjunctive.",
+        "submits": "\"submits\" tidak memakai bentuk subjunctive."
+      },
+      "context": "Di klinik: resepsionis mencatat janji temu seorang pasien."
+    },
+    {
+      "id": "modals:u53",
+      "concept": "modals",
+      "format": "MCQ",
+      "diff": 1000,
+      "prompt": "Applicants ____ submit a résumé along with the form.",
+      "options": [
+        "would",
+        "might",
+        "must",
+        "could"
+      ],
+      "answers": [
+        "must"
+      ],
+      "why": "Persyaratan wajib: must.",
+      "whyWrong": {
+        "might": "\"might\" menyatakan kemungkinan kecil.",
+        "could": "\"could\" menyatakan kemungkinan atau kemampuan.",
+        "would": "\"would\" menyatakan pengandaian."
+      },
+      "context": "Di kantor konsultan: seorang analis menyiapkan ringkasan untuk klien."
     }
   ],
   "istilah": {
