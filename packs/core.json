@@ -28,7 +28,47 @@
         "a": 0,
         "hint": "Jamak = lebih dari satu."
       },
-      "ringkas": "Bentuk jamak (plural) dipakai bila kata benda (noun) lebih dari satu; kata benda diberi -s/-es (atau bentuk khusus) dan kata kerjanya ikut jamak."
+      "ringkas": "Bentuk jamak (plural) dipakai bila kata benda (noun) lebih dari satu; kata benda diberi -s/-es (atau bentuk khusus) dan kata kerjanya ikut jamak.",
+      "kunci": [
+        "jamak",
+        "kata benda",
+        "noun",
+        "plural"
+      ],
+      "periksa": {
+        "petunjuk": "Tulis satu kalimat tentang benda lebih dari satu, dengan kata seperti two, many, several, atau these. Contoh: We have two meetings today.",
+        "wajib": {
+          "pola": "\\b(two|three|four|five|six|seven|eight|nine|ten|many|several|few|these|those|both|\\d+)\\b",
+          "pesan": "Kalimatmu belum menyebut jumlah lebih dari satu (two, many, several, these ...)."
+        },
+        "salah": [
+          {
+            "pola": "\\b(two|three|four|five|six|seven|eight|nine|ten|many|several|few|these|those|both|\\d+) (book|car|day|report|meeting|employee|client|office|ticket|invoice|customer|manager|document|email|desk|chair|company|city|box|bus|child|man|woman|person|boy|girl|student|teacher|problem|question|idea|file|project|task|room|phone|computer|flight|plan)\\b",
+            "pesan": "Setelah jumlah lebih dari satu, kata benda dibuat jamak: two meetings, many employees."
+          },
+          {
+            "pola": "\\b(childs|mans|womans|persons|foots|tooths|mouses|peoples)\\b",
+            "pesan": "Bentuk jamak khusus: children, men, women, people, feet, teeth, mice."
+          },
+          {
+            "pola": "\\b(these|those|two|three|many|several) \\w+s (is|was)\\b",
+            "pesan": "Kata benda jamak memakai are atau were: These reports are ready."
+          }
+        ],
+        "lolos": [
+          "We have two meetings today.",
+          "Many employees work in this office.",
+          "These reports are ready.",
+          "I sent three emails."
+        ],
+        "gagal": [
+          "We have two meeting today.",
+          "Many employee work in this office.",
+          "She has three child.",
+          "These reports is ready.",
+          "We saw two childs today."
+        ]
+      }
     },
     {
       "id": "articles",
@@ -60,7 +100,46 @@
         "a": 0,
         "hint": "The = yang spesifik."
       },
-      "ringkas": "A/an untuk satu benda yang belum spesifik, the untuk yang spesifik; a/an tidak dipakai di depan jamak."
+      "ringkas": "A/an untuk satu benda yang belum spesifik, the untuk yang spesifik; a/an tidak dipakai di depan jamak.",
+      "kunci": [
+        "an",
+        "the",
+        "spesifik",
+        "jamak"
+      ],
+      "periksa": {
+        "petunjuk": "Tulis satu kalimat dengan a, an, atau the. Contoh: She bought an umbrella.",
+        "wajib": {
+          "pola": "\\b(a|an|the)\\b",
+          "pesan": "Kalimatmu belum memakai a, an, atau the."
+        },
+        "salah": [
+          {
+            "pola": "\\ba (apple|egg|orange|office|idea|email|invoice|employee|engineer|agreement|appointment|offer|order|item|answer|assistant|accountant|airport|interview|issue|update|announcement|opportunity|elevator|umbrella|hour)\\b",
+            "pesan": "Sebelum bunyi vokal pakai an: an apple, an email, an hour."
+          },
+          {
+            "pola": "\\ban (book|car|day|report|meeting|client|manager|document|desk|chair|company|city|ticket|customer|boy|girl|student|teacher|problem|question|computer|phone|table|flight|price|plan|bus|bank|team)\\b",
+            "pesan": "An hanya sebelum bunyi vokal; sebelum bunyi konsonan pakai a."
+          },
+          {
+            "pola": "\\b(a|an) (books|cars|days|reports|meetings|employees|clients|managers|documents|desks|chairs|companies|tickets|customers|students|problems|questions|computers|flights|plans|emails|offices|invoices)\\b",
+            "pesan": "A dan an hanya untuk kata benda tunggal; jamak tanpa a/an."
+          }
+        ],
+        "lolos": [
+          "I need a pen.",
+          "She bought an umbrella.",
+          "The manager sent an email.",
+          "We waited for an hour."
+        ],
+        "gagal": [
+          "I need a umbrella.",
+          "She ate a apple.",
+          "He is an manager.",
+          "They sell a books."
+        ]
+      }
     },
     {
       "id": "tobe",
@@ -92,7 +171,46 @@
         "a": 0,
         "hint": "Lihat subjeknya."
       },
-      "ringkas": "To be menyatakan keadaan; am untuk I, is untuk subjek tunggal, are untuk you/we/they dan subjek jamak."
+      "ringkas": "To be menyatakan keadaan; am untuk I, is untuk subjek tunggal, are untuk you/we/they dan subjek jamak.",
+      "kunci": [
+        "am",
+        "is",
+        "are",
+        "keadaan"
+      ],
+      "periksa": {
+        "petunjuk": "Tulis satu kalimat bahasa Inggris dengan am, is, atau are. Contoh: She is late today.",
+        "wajib": {
+          "pola": "\\b(am|is|are)\\b",
+          "pesan": "Kalimatmu belum memakai am, is, atau are."
+        },
+        "salah": [
+          {
+            "pola": "\\bi (is|are)\\b",
+            "pesan": "Dengan I pakai am: I am ..."
+          },
+          {
+            "pola": "\\b(he|she|it) (am|are)\\b",
+            "pesan": "Dengan he, she, atau it pakai is: she is ..."
+          },
+          {
+            "pola": "\\b(you|we|they) (am|is)\\b",
+            "pesan": "Dengan you, we, atau they pakai are: they are ..."
+          }
+        ],
+        "lolos": [
+          "I am a student.",
+          "She is late today.",
+          "They are in the meeting room.",
+          "We are ready for the meeting."
+        ],
+        "gagal": [
+          "I is a student.",
+          "She are late today.",
+          "They is in the meeting room.",
+          "He am tired."
+        ]
+      }
     },
     {
       "id": "simplepresent",
@@ -124,7 +242,47 @@
         "a": 0,
         "hint": "Kebiasaan dan fakta."
       },
-      "ringkas": "Simple present untuk kebiasaan dan fakta; tambahkan -s/-es pada he/she/it atau subjek tunggal."
+      "ringkas": "Simple present untuk kebiasaan dan fakta; tambahkan -s/-es pada he/she/it atau subjek tunggal.",
+      "kunci": [
+        "kebiasaan",
+        "fakta",
+        "subjek tunggal",
+        "she"
+      ],
+      "periksa": {
+        "petunjuk": "Tulis satu kalimat kebiasaan dengan kata seperti always, usually, often, every day. Contoh: She usually works from home.",
+        "wajib": {
+          "pola": "\\b(always|usually|often|sometimes|never|every|daily|each)\\b",
+          "pesan": "Kalimat kebiasaan biasanya memakai always, usually, often, sometimes, never, atau every day."
+        },
+        "salah": [
+          {
+            "pola": "\\b(he|she|it) ((always|usually|often|sometimes|never) )?(go|work|eat|study|live|need|want|like|have|do|play|read|write|teach|come|make|take|drink|start|finish|check|send|call|visit)\\b",
+            "pesan": "Dengan he, she, atau it tambahkan -s atau -es pada kata kerja: goes, works, has."
+          },
+          {
+            "pola": "\\b(i|you|we|they) ((always|usually|often|sometimes|never) )?(goes|works|eats|studies|lives|needs|wants|likes|has|does|plays|reads|writes|teaches|comes|makes|takes|drinks|starts|finishes|checks|sends|calls|visits)\\b",
+            "pesan": "Dengan I, you, we, atau they kata kerja tidak memakai -s."
+          },
+          {
+            "pola": "\\b(he|she|it) do not\\b",
+            "pesan": "Dengan he, she, atau it pakai does not."
+          }
+        ],
+        "lolos": [
+          "She usually works from home.",
+          "I always drink coffee in the morning.",
+          "He goes to the office every day.",
+          "They never miss a meeting."
+        ],
+        "gagal": [
+          "She usually work from home.",
+          "He go to the office every day.",
+          "I always drinks coffee in the morning.",
+          "It never work.",
+          "He do not work on Sundays every week."
+        ]
+      }
     },
     {
       "id": "past",
@@ -156,7 +314,46 @@
         "a": 0,
         "hint": "Sudah selesai di masa lalu."
       },
-      "ringkas": "Simple past untuk kejadian yang sudah selesai; kata kerja berubah bentuk dan sama untuk semua subjek."
+      "ringkas": "Simple past untuk kejadian yang sudah selesai; kata kerja berubah bentuk dan sama untuk semua subjek.",
+      "kunci": [
+        "selesai",
+        "lampau",
+        "kata kerja",
+        "subjek"
+      ],
+      "periksa": {
+        "petunjuk": "Tulis satu kalimat kejadian yang sudah selesai dengan penanda waktu seperti yesterday, last week, atau two days ago. Contoh: I went to the bank yesterday.",
+        "wajib": {
+          "pola": "\\b(yesterday|ago|last (week|month|year|night|monday|tuesday|wednesday|thursday|friday)|in (19|20)\\d\\d)\\b",
+          "pesan": "Kalimat lampau biasanya memakai penanda waktu seperti yesterday, last week, atau two days ago."
+        },
+        "salah": [
+          {
+            "pola": "\\b(i|you|he|she|it|we|they) (go|eat|see|take|make|come|buy|meet|write|run|begin|leave|send|give|get|have|do|say|think|work|finish|call|start|visit|check)\\b",
+            "pesan": "Kejadian yang sudah selesai memakai bentuk lampau: went, ate, saw, worked."
+          },
+          {
+            "pola": "\\bdid (not )?(went|ate|saw|took|made|worked|studied|came|had|was|were|bought|met|wrote|sent|gave|got|said|finished|called|started|visited|checked)\\b",
+            "pesan": "Setelah did pakai bentuk dasar: did go, did not work."
+          },
+          {
+            "pola": "\\b(goed|eated|buyed|maked|taked|comed|writed|seed|haved|gived|getted|sended|meeted)\\b",
+            "pesan": "Bentuk lampau itu tidak beraturan: went, ate, bought, made, took, came, wrote, saw, had, gave, got, sent, met."
+          }
+        ],
+        "lolos": [
+          "I went to the bank yesterday.",
+          "She sent the invoice last week.",
+          "We met them two days ago.",
+          "They finished the report last night."
+        ],
+        "gagal": [
+          "I go to the bank yesterday.",
+          "She send the invoice last week.",
+          "We buyed a ticket yesterday.",
+          "He did went there yesterday."
+        ]
+      }
     },
     {
       "id": "future",
@@ -188,7 +385,47 @@
         "a": 0,
         "hint": "will + V1."
       },
-      "ringkas": "Will + kata kerja bentuk dasar dipakai untuk rencana, janji, dan perkiraan masa depan."
+      "ringkas": "Will + kata kerja bentuk dasar dipakai untuk rencana, janji, dan perkiraan masa depan.",
+      "kunci": [
+        "will",
+        "rencana",
+        "janji",
+        "perkiraan"
+      ],
+      "periksa": {
+        "petunjuk": "Tulis satu kalimat rencana atau janji dengan will. Contoh: I will call you tomorrow.",
+        "wajib": {
+          "pola": "\\b(will|won't)\\b",
+          "pesan": "Kalimatmu belum memakai will."
+        },
+        "salah": [
+          {
+            "pola": "\\bwill (goes|works|studies|has|does|is|are|am|was|were|been|being|went|worked|taken|taking|going)\\b",
+            "pesan": "Setelah will pakai kata kerja bentuk dasar: will go, will work, will be."
+          },
+          {
+            "pola": "\\bwill to\\b",
+            "pesan": "Setelah will tidak pakai to: will go, bukan will to go."
+          },
+          {
+            "pola": "\\bwon't (goes|works|has|does|went|worked)\\b",
+            "pesan": "Setelah won't pakai kata kerja bentuk dasar."
+          }
+        ],
+        "lolos": [
+          "I will call you tomorrow.",
+          "She will attend the meeting.",
+          "We will not be late.",
+          "They will arrive at noon."
+        ],
+        "gagal": [
+          "I will goes to the office.",
+          "She will to attend the meeting.",
+          "He will is late.",
+          "They will worked tomorrow.",
+          "He won't goes to the meeting."
+        ]
+      }
     },
     {
       "id": "wordforms",
@@ -221,7 +458,13 @@
         "a": 0,
         "hint": "Clue lalu Function."
       },
-      "ringkas": "Lihat kata di sekitar titik kosong, tentukan fungsi yang dibutuhkan, baru pilih bentuk kata yang cocok."
+      "ringkas": "Lihat kata di sekitar titik kosong, tentukan fungsi yang dibutuhkan, baru pilih bentuk kata yang cocok.",
+      "kunci": [
+        "fungsi",
+        "bentuk kata",
+        "titik kosong",
+        "jenis kata"
+      ]
     },
     {
       "id": "prepositions",
@@ -258,7 +501,47 @@
         "a": 0,
         "hint": "Below zero."
       },
-      "ringkas": "Below untuk angka dan tingkat; under dan beneath untuk posisi fisik di bawah, beneath lebih formal."
+      "ringkas": "Below untuk angka dan tingkat; under dan beneath untuk posisi fisik di bawah, beneath lebih formal.",
+      "kunci": [
+        "below",
+        "under",
+        "beneath",
+        "angka",
+        "formal"
+      ],
+      "periksa": {
+        "petunjuk": "Tulis satu kalimat dengan below, under, atau beneath. Contoh: Sales fell below the target.",
+        "wajib": {
+          "pola": "\\b(below|under|beneath)\\b",
+          "pesan": "Kalimatmu belum memakai below, under, atau beneath."
+        },
+        "salah": [
+          {
+            "pola": "\\bbeneath (the )?(average|target|\\d+|zero|minimum|maximum)\\b",
+            "pesan": "Untuk angka atau tingkat pakai below; beneath untuk posisi fisik atau gaya formal."
+          },
+          {
+            "pola": "\\b(below|under|beneath) to\\b",
+            "pesan": "Setelah below, under, atau beneath tidak pakai to."
+          },
+          {
+            "pola": "\\b(below|under|beneath) of\\b",
+            "pesan": "Setelah below, under, atau beneath tidak pakai of."
+          }
+        ],
+        "lolos": [
+          "The meeting room is under the stairs.",
+          "Sales fell below the target.",
+          "The documents are beneath the folder.",
+          "Temperatures dropped below 10 degrees."
+        ],
+        "gagal": [
+          "Sales fell beneath the target.",
+          "The files are under to the desk.",
+          "The price is below of the average.",
+          "Sales were beneath 100 units."
+        ]
+      }
     },
     {
       "id": "passive",
@@ -291,7 +574,13 @@
         "a": 0,
         "hint": "Fokus pada hasil."
       },
-      "ringkas": "Kalimat pasif (passive voice) = be + V3, dipakai saat hasil atau bendanya yang penting, bukan pelakunya."
+      "ringkas": "Kalimat pasif (passive voice) = be + V3, dipakai saat hasil atau bendanya yang penting, bukan pelakunya.",
+      "kunci": [
+        "pasif",
+        "be",
+        "v3",
+        "hasil"
+      ]
     },
     {
       "id": "comparison",
@@ -333,7 +622,13 @@
         "a": 0,
         "hint": "Dua hal dengan than memakai bentuk perbandingan (comparative): faster than."
       },
-      "ringkas": "Dua hal: comparative + than (faster than, more reliable than). Satu dari kelompok: the + superlative (the fastest, the most reliable). Setara: as + bentuk dasar + as. Menerangkan kata kerja (verb): kata keterangan (adverb) seperti carefully, well, hard; always sesudah be tetapi sebelum kata kerja utama."
+      "ringkas": "Dua hal: comparative + than (faster than, more reliable than). Satu dari kelompok: the + superlative (the fastest, the most reliable). Setara: as + bentuk dasar + as. Menerangkan kata kerja (verb): kata keterangan (adverb) seperti carefully, well, hard; always sesudah be tetapi sebelum kata kerja utama.",
+      "kunci": [
+        "comparative",
+        "than",
+        "superlative",
+        "adverb"
+      ]
     },
     {
       "id": "conjunctions",
@@ -375,7 +670,13 @@
         "a": 0,
         "hint": "However adalah adverbia penghubung (conjunctive adverb): titik koma di depan, koma sesudahnya."
       },
-      "ringkas": "And, but, or, so: kata sambung koordinatif (coordinating conjunction), cukup koma. Because, although, while, unless: kata sambung subordinatif (subordinating conjunction) di awal klausa bawahan. However, therefore, moreover: adverbia penghubung (conjunctive adverb), butuh titik koma atau titik di depan dan koma sesudahnya. Satu hubungan, satu penghubung."
+      "ringkas": "And, but, or, so: kata sambung koordinatif (coordinating conjunction), cukup koma. Because, although, while, unless: kata sambung subordinatif (subordinating conjunction) di awal klausa bawahan. However, therefore, moreover: adverbia penghubung (conjunctive adverb), butuh titik koma atau titik di depan dan koma sesudahnya. Satu hubungan, satu penghubung.",
+      "kunci": [
+        "koordinatif",
+        "subordinatif",
+        "however",
+        "koma"
+      ]
     },
     {
       "id": "pronouns",
@@ -417,7 +718,13 @@
         "a": 0,
         "hint": "Sebelum kata benda \"report\" dibutuhkan possessive adjective."
       },
-      "ringkas": "Pilih bentuk menurut posisi: subjek sebelum kata kerja, objek setelah kata kerja atau kata depan, possessive adjective sebelum kata benda, possessive pronoun berdiri sendiri, refleksif bila pelaku sama dengan penerima; cocokkan dengan antecedent."
+      "ringkas": "Pilih bentuk menurut posisi: subjek sebelum kata kerja, objek setelah kata kerja atau kata depan, possessive adjective sebelum kata benda, possessive pronoun berdiri sendiri, refleksif bila pelaku sama dengan penerima; cocokkan dengan antecedent.",
+      "kunci": [
+        "subjek",
+        "objek",
+        "possessive",
+        "refleksif"
+      ]
     },
     {
       "id": "modals",
@@ -459,7 +766,46 @@
         "a": 0,
         "hint": "Setelah modal verb dipakai bentuk dasar tanpa -s dan tanpa to."
       },
-      "ringkas": "Modal verb + bentuk dasar. must = wajib, should = saran, may/could = izin atau permintaan sopan, might = mungkin, can = mampu, will = rencana atau janji; negatif dan pertanyaan memakai modal itu sendiri, tanpa do/does."
+      "ringkas": "Modal verb + bentuk dasar. must = wajib, should = saran, may/could = izin atau permintaan sopan, might = mungkin, can = mampu, will = rencana atau janji; negatif dan pertanyaan memakai modal itu sendiri, tanpa do/does.",
+      "kunci": [
+        "modal",
+        "must",
+        "should",
+        "might"
+      ],
+      "periksa": {
+        "petunjuk": "Tulis satu kalimat dengan kata kerja bantu modal seperti must, should, can, might. Contoh: You must wear a badge.",
+        "wajib": {
+          "pola": "\\b(must|should|may|might|could|can|would|shall|cannot|can't|couldn't|shouldn't|mustn't)\\b",
+          "pesan": "Kalimatmu belum memakai modal seperti must, should, can, atau might."
+        },
+        "salah": [
+          {
+            "pola": "\\b(must|should|may|might|could|can|would|shall) to \\w+",
+            "pesan": "Setelah modal tidak pakai to: must go, bukan must to go."
+          },
+          {
+            "pola": "\\b(must|should|may|might|could|can|would|shall) (goes|works|studies|has|does|is|are|am|was|were|went|worked|taken|being|going|checks|sends|comes|makes)\\b",
+            "pesan": "Setelah modal pakai kata kerja bentuk dasar: can go, should check, must be."
+          },
+          {
+            "pola": "\\b(does|do|did) (not )?(must|should|can|could|may|might)\\b",
+            "pesan": "Modal tidak memakai do, does, atau did: She cannot come."
+          }
+        ],
+        "lolos": [
+          "You must wear a badge.",
+          "She should check the report.",
+          "We can meet on Friday.",
+          "It might rain tomorrow."
+        ],
+        "gagal": [
+          "You must to wear a badge.",
+          "She should checks the report.",
+          "He can goes there.",
+          "She does not can come."
+        ]
+      }
     },
     {
       "id": "gerundinf",
@@ -502,7 +848,13 @@
         "a": 1,
         "hint": "avoid termasuk kata kerja yang diikuti gerund (kata kerja + -ing)."
       },
-      "ringkas": "enjoy/avoid/consider/finish/suggest + gerund; want/decide/plan/hope/agree + to-infinitive; preposisi (preposition) + gerund (before signing, look forward to meeting); tujuan = to + kata kerja dasar."
+      "ringkas": "enjoy/avoid/consider/finish/suggest + gerund; want/decide/plan/hope/agree + to-infinitive; preposisi (preposition) + gerund (before signing, look forward to meeting); tujuan = to + kata kerja dasar.",
+      "kunci": [
+        "gerund",
+        "infinitive",
+        "enjoy",
+        "want"
+      ]
     },
     {
       "id": "verbpatterns",
@@ -544,7 +896,13 @@
         "a": 1,
         "hint": "let termasuk kelompok make/let/have: objek lalu kata kerja dasar tanpa to."
       },
-      "ringkas": "ask/allow/remind/enable/require + objek + to-infinitive; make/let/have + objek + kata kerja dasar; depend on, apply for, participate in; discuss, attend, reach, contact langsung diikuti objek tanpa preposisi."
+      "ringkas": "ask/allow/remind/enable/require + objek + to-infinitive; make/let/have + objek + kata kerja dasar; depend on, apply for, participate in; discuss, attend, reach, contact langsung diikuti objek tanpa preposisi.",
+      "kunci": [
+        "objek",
+        "infinitive",
+        "make",
+        "preposisi"
+      ]
     },
     {
       "id": "conditionals",
@@ -587,7 +945,42 @@
         "a": 0,
         "hint": "Tipe 2: klausa if memakai waktu lampau (simple past), kalimat utama would + kata kerja dasar."
       },
-      "ringkas": "Tipe 0: if + simple present, simple present (fakta). Tipe 1: if + simple present, will + kata kerja dasar. Tipe 2: if + simple past, would + kata kerja dasar. Tipe 3: if + past perfect, would have + past participle. Formal: Should/Were/Had + subjek menggantikan if. Unless = if ... not. Jangan pakai will langsung setelah if."
+      "ringkas": "Tipe 0: if + simple present, simple present (fakta). Tipe 1: if + simple present, will + kata kerja dasar. Tipe 2: if + simple past, would + kata kerja dasar. Tipe 3: if + past perfect, would have + past participle. Formal: Should/Were/Had + subjek menggantikan if. Unless = if ... not. Jangan pakai will langsung setelah if.",
+      "kunci": [
+        "if",
+        "would",
+        "unless",
+        "tipe"
+      ],
+      "periksa": {
+        "petunjuk": "Tulis satu kalimat bersyarat dengan if atau unless. Contoh: If it rains, we will stay inside.",
+        "wajib": {
+          "pola": "\\b(if|unless)\\b",
+          "pesan": "Kalimatmu belum memakai if atau unless."
+        },
+        "salah": [
+          {
+            "pola": "\\bif (i|you|he|she|it|we|they|the \\w+) will\\b",
+            "pesan": "Setelah if jangan pakai will; pakai simple present: if it rains, ..."
+          },
+          {
+            "pola": "\\bunless (\\w+ ){0,3}(not|don't|doesn't|didn't|won't|isn't|aren't)\\b",
+            "pesan": "Unless sudah berarti if ... not, jadi tidak perlu not lagi."
+          }
+        ],
+        "lolos": [
+          "If it rains, we will stay inside.",
+          "Unless you hurry, you will miss the train.",
+          "If I had more time, I would study.",
+          "If she calls, I will answer."
+        ],
+        "gagal": [
+          "If it will rain, we will stay inside.",
+          "If you will hurry, we will make it.",
+          "Unless you don't hurry, you will miss the train.",
+          "If she will call, I will answer."
+        ]
+      }
     },
     {
       "id": "relclauses",
@@ -629,7 +1022,13 @@
         "a": 0,
         "hint": "Boleh dibuang hanya bila berperan objek di klausa tanpa koma; setelahnya sudah ada subjek baru."
       },
-      "ringkas": "who untuk orang (subjek), whom untuk orang (objek atau setelah kata depan), which untuk benda, that untuk orang atau benda (hanya tanpa koma, tidak setelah kata depan), whose untuk kepemilikan + kata benda, where untuk tempat. Kata ganti objek di klausa tanpa koma boleh dibuang; kata ganti subjek tidak. Klausa tambahan (non-defining) diapit koma dan tidak memakai that."
+      "ringkas": "who untuk orang (subjek), whom untuk orang (objek atau setelah kata depan), which untuk benda, that untuk orang atau benda (hanya tanpa koma, tidak setelah kata depan), whose untuk kepemilikan + kata benda, where untuk tempat. Kata ganti objek di klausa tanpa koma boleh dibuang; kata ganti subjek tidak. Klausa tambahan (non-defining) diapit koma dan tidak memakai that.",
+      "kunci": [
+        "who",
+        "which",
+        "whose",
+        "where"
+      ]
     },
     {
       "id": "agreement",
@@ -672,7 +1071,55 @@
         "a": 0,
         "hint": "The number of = angkanya, tunggal."
       },
-      "ringkas": "Kata kerja mengikuti inti subjek, bukan kata yang menyelip. Each, every, either, neither tunggal; a number of jamak, the number of tunggal; and = jamak; or dan nor mengikuti subjek terdekat; there is/are mengikuti kata benda sesudahnya."
+      "ringkas": "Kata kerja mengikuti inti subjek, bukan kata yang menyelip. Each, every, either, neither tunggal; a number of jamak, the number of tunggal; and = jamak; or dan nor mengikuti subjek terdekat; there is/are mengikuti kata benda sesudahnya.",
+      "kunci": [
+        "subjek",
+        "tunggal",
+        "jamak",
+        "each"
+      ],
+      "periksa": {
+        "petunjuk": "Tulis satu kalimat dengan each, every, a number of, the number of, atau there is/are. Contoh: Each employee has a badge.",
+        "wajib": {
+          "pola": "\\b(each|every|either|neither|a number of|the number of|there is|there are)\\b",
+          "pesan": "Kalimatmu belum memakai each, every, a number of, the number of, atau there is/are."
+        },
+        "salah": [
+          {
+            "pola": "\\b(each|every|either|neither) (of the )?\\w+ (are|were|have|do)\\b",
+            "pesan": "Each, every, either, dan neither memakai kata kerja tunggal: is, was, has, does."
+          },
+          {
+            "pola": "\\ba number of \\w+ (is|was|has)\\b",
+            "pesan": "A number of diikuti kata kerja jamak: are, were, have."
+          },
+          {
+            "pola": "\\bthe number of \\w+ (are|were|have)\\b",
+            "pesan": "The number of diikuti kata kerja tunggal: is, was, has."
+          },
+          {
+            "pola": "\\bthere is (two|three|four|five|many|several|some|a few|\\d+)\\b",
+            "pesan": "There are untuk benda jamak: there are many chairs."
+          },
+          {
+            "pola": "\\bthere are (a|an|one|each|every)\\b",
+            "pesan": "There is untuk benda tunggal: there is a chair."
+          }
+        ],
+        "lolos": [
+          "Each employee has a badge.",
+          "A number of guests have arrived.",
+          "The number of guests has grown.",
+          "There are many chairs in the room."
+        ],
+        "gagal": [
+          "Each employee have a badge.",
+          "A number of guests has arrived.",
+          "The number of guests have grown.",
+          "There is many chairs in the room.",
+          "There are a chair in the room."
+        ]
+      }
     },
     {
       "id": "paraphrase",
@@ -714,7 +1161,13 @@
         "a": 0,
         "hint": "Lend = memberi pinjaman."
       },
-      "ringkas": "Pilih kata menurut arti dan konteks bisnis. Affect (kata kerja) dan effect (kata benda); borrow (menerima) dan lend (memberi); raise (berobjek) dan rise (tanpa objek); attend (hadir) dan assist (membantu). Parafrase: pesan sama, kata berbeda."
+      "ringkas": "Pilih kata menurut arti dan konteks bisnis. Affect (kata kerja) dan effect (kata benda); borrow (menerima) dan lend (memberi); raise (berobjek) dan rise (tanpa objek); attend (hadir) dan assist (membantu). Parafrase: pesan sama, kata berbeda.",
+      "kunci": [
+        "affect",
+        "effect",
+        "parafrase",
+        "arti"
+      ]
     },
     {
       "id": "perfecttense",
@@ -757,7 +1210,13 @@
         "a": 0,
         "hint": "Since + titik awal masih berlanjut memakai present perfect."
       },
-      "ringkas": "Present perfect (have/has + bentuk ketiga) untuk hasil sekarang, pengalaman, dan keadaan sampai sekarang; simple past bila waktu lampau pasti disebut; present continuous bila sedang berlangsung sekarang."
+      "ringkas": "Present perfect (have/has + bentuk ketiga) untuk hasil sekarang, pengalaman, dan keadaan sampai sekarang; simple past bila waktu lampau pasti disebut; present continuous bila sedang berlangsung sekarang.",
+      "kunci": [
+        "present perfect",
+        "simple past",
+        "continuous",
+        "hasil"
+      ]
     },
     {
       "id": "phrasalverbs",
@@ -799,7 +1258,13 @@
         "a": 1,
         "hint": "Kata ganti (pronoun) berada di tengah pada phrasal verb separable."
       },
-      "ringkas": "Phrasal verb = kata kerja (verb) + partikel (particle) dengan arti baru. Pada yang separable (fill out, turn down, hand in), kata ganti (pronoun) wajib di tengah: turn it down. Pada yang inseparable (look into, run out of), objek selalu sesudah partikel. Hafalkan juga padanan formal: put off = postpone, turn down = reject, hand in = submit."
+      "ringkas": "Phrasal verb = kata kerja (verb) + partikel (particle) dengan arti baru. Pada yang separable (fill out, turn down, hand in), kata ganti (pronoun) wajib di tengah: turn it down. Pada yang inseparable (look into, run out of), objek selalu sesudah partikel. Hafalkan juga padanan formal: put off = postpone, turn down = reject, hand in = submit.",
+      "kunci": [
+        "phrasal verb",
+        "partikel",
+        "separable",
+        "kata ganti"
+      ]
     },
     {
       "id": "collocations",
@@ -841,7 +1306,13 @@
         "a": 1,
         "hint": "Keputusan adalah hasil yang dibuat: make a decision."
       },
-      "ringkas": "Hafalkan pasangan kata sebagai paket: make a decision, reach an agreement, hold a meeting, meet a deadline, take a break, heavy traffic, tight schedule. Make untuk hasil, do untuk tugas, take untuk tindakan singkat, have untuk pengalaman."
+      "ringkas": "Hafalkan pasangan kata sebagai paket: make a decision, reach an agreement, hold a meeting, meet a deadline, take a break, heavy traffic, tight schedule. Make untuk hasil, do untuk tugas, take untuk tindakan singkat, have untuk pengalaman.",
+      "kunci": [
+        "pasangan kata",
+        "make",
+        "take",
+        "paket"
+      ]
     },
     {
       "id": "vocab_travel",
@@ -883,7 +1354,13 @@
         "a": 0,
         "hint": "Vacant adalah kata sifat (adjective) berarti kosong; vacation adalah liburan."
       },
-      "ringkas": "Hafalkan kata inti perjalanan beserta jenis katanya. Luggage dan baggage tak terhitung (uncountable); trip terhitung (countable) sedangkan travel tak terhitung. Fare untuk ongkos angkutan, fee untuk biaya jasa. Complimentary berarti gratis. Arrive in untuk kota, arrive at untuk titik tertentu, tidak pernah arrive to."
+      "ringkas": "Hafalkan kata inti perjalanan beserta jenis katanya. Luggage dan baggage tak terhitung (uncountable); trip terhitung (countable) sedangkan travel tak terhitung. Fare untuk ongkos angkutan, fee untuk biaya jasa. Complimentary berarti gratis. Arrive in untuk kota, arrive at untuk titik tertentu, tidak pernah arrive to.",
+      "kunci": [
+        "luggage",
+        "fare",
+        "fee",
+        "arrive"
+      ]
     },
     {
       "id": "participles",
@@ -926,7 +1403,13 @@
         "a": 1,
         "hint": "Pelanggan yang mengalami perasaan kecewa memakai bentuk -ed."
       },
-      "ringkas": "Partisipel sekarang (-ing) = penyebab atau aktif (an interesting report, a growing company); partisipel lampau (-ed atau bentuk ketiga) = yang dikenai atau merasakan, pasif (an interested client, the broken printer, the attached file). Frasa partisipel dapat menggantikan klausa (employees working overtime, Attached is the report, Please find the document attached). Pelaku frasa partisipel di depan kalimat harus sama dengan subjek kalimat utama; jika tidak, terjadi dangling participle (salah: Walking into the room, the lights were off)."
+      "ringkas": "Partisipel sekarang (-ing) = penyebab atau aktif (an interesting report, a growing company); partisipel lampau (-ed atau bentuk ketiga) = yang dikenai atau merasakan, pasif (an interested client, the broken printer, the attached file). Frasa partisipel dapat menggantikan klausa (employees working overtime, Attached is the report, Please find the document attached). Pelaku frasa partisipel di depan kalimat harus sama dengan subjek kalimat utama; jika tidak, terjadi dangling participle (salah: Walking into the room, the lights were off).",
+      "kunci": [
+        "partisipel",
+        "aktif",
+        "pasif",
+        "dangling"
+      ]
     },
     {
       "id": "reported",
@@ -969,7 +1452,13 @@
         "a": 0,
         "hint": "Cek tiga hal: kata ganti (I menjadi she), tense (will menjadi would), dan keterangan waktu (tomorrow menjadi the next day)."
       },
-      "ringkas": "Ubah ucapan langsung menjadi kalimat tidak langsung: (1) mundur tense: simple present (sekarang) menjadi simple past (lampau), will menjadi would, can menjadi could, is atau are menjadi was atau were, present perfect (sekarang sempurna) dan simple past (lampau) menjadi past perfect (lampau sempurna); (2) kata ganti mengikuti sudut pandang pelapor; (3) keterangan waktu dan tempat: tomorrow menjadi the next day, yesterday menjadi the day before, next week menjadi the following week, here menjadi there, now menjadi then; (4) kata kerja pelapor: say that, tell + orang + that, ask if atau whether, ask + kata tanya wh, tell atau ask + orang + to + kata kerja; (5) pertanyaan dilaporkan sebagai pernyataan tanpa inversi (inversion) dan tanpa do: she asked where the meeting was."
+      "ringkas": "Ubah ucapan langsung menjadi kalimat tidak langsung: (1) mundur tense: simple present (sekarang) menjadi simple past (lampau), will menjadi would, can menjadi could, is atau are menjadi was atau were, present perfect (sekarang sempurna) dan simple past (lampau) menjadi past perfect (lampau sempurna); (2) kata ganti mengikuti sudut pandang pelapor; (3) keterangan waktu dan tempat: tomorrow menjadi the next day, yesterday menjadi the day before, next week menjadi the following week, here menjadi there, now menjadi then; (4) kata kerja pelapor: say that, tell + orang + that, ask if atau whether, ask + kata tanya wh, tell atau ask + orang + to + kata kerja; (5) pertanyaan dilaporkan sebagai pernyataan tanpa inversi (inversion) dan tanpa do: she asked where the meeting was.",
+      "kunci": [
+        "mundur",
+        "kata ganti",
+        "tomorrow",
+        "ask"
+      ]
     },
     {
       "id": "vocab_workplace",
@@ -1011,7 +1500,13 @@
         "a": 1,
         "hint": "Catatan resmi apa yang dibahas dan diputuskan dalam rapat disebut notulen (minutes), selalu berbentuk jamak (plural)."
       },
-      "ringkas": "Kosakata (vocabulary) kerja: pastikan arti cocok dan jenis kata benar. Raise butuh objek, rise tidak. Borrow = meminjam, lend = meminjamkan. Employer memberi kerja, employee bekerja. Agenda sebelum rapat, minutes sesudahnya."
+      "ringkas": "Kosakata (vocabulary) kerja: pastikan arti cocok dan jenis kata benar. Raise butuh objek, rise tidak. Borrow = meminjam, lend = meminjamkan. Employer memberi kerja, employee bekerja. Agenda sebelum rapat, minutes sesudahnya.",
+      "kunci": [
+        "raise",
+        "borrow",
+        "employer",
+        "agenda"
+      ]
     },
     {
       "id": "vocab_business",
@@ -1053,7 +1548,13 @@
         "a": 0,
         "hint": "Revenue adalah total sebelum biaya; yang tersisa setelah biaya adalah profit."
       },
-      "ringkas": "Hafalkan kata bisnis bersama arti, jenis kata, dan kata yang mirip. Invoice meminta bayar, receipt bukti bayar. Revenue sebelum biaya, profit setelah biaya. Fare untuk ongkos perjalanan, fee untuk jasa, price untuk barang."
+      "ringkas": "Hafalkan kata bisnis bersama arti, jenis kata, dan kata yang mirip. Invoice meminta bayar, receipt bukti bayar. Revenue sebelum biaya, profit setelah biaya. Fare untuk ongkos perjalanan, fee untuk jasa, price untuk barang.",
+      "kunci": [
+        "invoice",
+        "receipt",
+        "revenue",
+        "profit"
+      ]
     },
     {
       "id": "wordfamily",
@@ -1090,7 +1591,13 @@
         "a": 0,
         "hint": "Lihat imbuhan di ujung kata."
       },
-      "ringkas": "Kenali akar dan imbuhannya; imbuhan memberi petunjuk kelas kata dan arti turunan, lalu cocokkan dengan fungsi di titik kosong."
+      "ringkas": "Kenali akar dan imbuhannya; imbuhan memberi petunjuk kelas kata dan arti turunan, lalu cocokkan dengan fungsi di titik kosong.",
+      "kunci": [
+        "akar",
+        "imbuhan",
+        "kelas kata",
+        "fungsi"
+      ]
     }
   ],
   "bank": [
