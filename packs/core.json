@@ -17367,7 +17367,25 @@
           "suspect": null
         }
       ],
-      "context": "Pagi di kantor: beberapa rekan kerja saling menyapa sambil bersiap untuk rapat."
+      "context": "Pagi di kantor: beberapa rekan kerja saling menyapa sambil bersiap untuk rapat.",
+      "sentence": "{s} {a} ready.",
+      "analysis": [
+        {
+          "fn": "subject",
+          "text": "{s}"
+        },
+        {
+          "fn": "verb",
+          "text": "{a}",
+          "cls": "verb",
+          "cons": "kata kerja be"
+        },
+        {
+          "fn": "complement",
+          "text": "ready",
+          "cls": "adj"
+        }
+      ]
     },
     {
       "id": "simplepresent.single",
@@ -17548,7 +17566,24 @@
           "suspect": null
         }
       ],
-      "context": "Wawancara kerja: pelamar menceritakan rutinitas orang-orang di tempat kerjanya."
+      "context": "Wawancara kerja: pelamar menceritakan rutinitas orang-orang di tempat kerjanya.",
+      "sentence": "{s} {third(b)} every day.",
+      "analysis": [
+        {
+          "fn": "subject",
+          "text": "{s}"
+        },
+        {
+          "fn": "verb",
+          "text": "{third(b)}",
+          "cls": "verb",
+          "cons": "present simple, orang ketiga"
+        },
+        {
+          "fn": "adverbial",
+          "text": "every day"
+        }
+      ]
     },
     {
       "id": "simplepresent.plural",
@@ -17736,7 +17771,24 @@
           "suspect": null
         }
       ],
-      "context": "Kantin perusahaan: karyawan mengobrol santai saat istirahat makan siang."
+      "context": "Kantin perusahaan: karyawan mengobrol santai saat istirahat makan siang.",
+      "sentence": "{s} {b} every day.",
+      "analysis": [
+        {
+          "fn": "subject",
+          "text": "{s}"
+        },
+        {
+          "fn": "verb",
+          "text": "{b}",
+          "cls": "verb",
+          "cons": "present simple"
+        },
+        {
+          "fn": "adverbial",
+          "text": "every day"
+        }
+      ]
     },
     {
       "id": "past.mcq",
@@ -17939,7 +17991,31 @@
           "d": 1050
         }
       ],
-      "context": "Rapat mingguan: seorang manajer menanyakan perkembangan tugas kepada timnya."
+      "context": "Rapat mingguan: seorang manajer menanyakan perkembangan tugas kepada timnya.",
+      "sentence": "Yesterday, he {p} it.",
+      "analysis": [
+        {
+          "fn": "adverbial",
+          "text": "Yesterday",
+          "cls": "adv"
+        },
+        {
+          "fn": "subject",
+          "text": "he",
+          "cls": "pron"
+        },
+        {
+          "fn": "verb",
+          "text": "{p}",
+          "cls": "verb",
+          "cons": "past simple"
+        },
+        {
+          "fn": "object",
+          "text": "it",
+          "cls": "pron"
+        }
+      ]
     },
     {
       "id": "past.type",
@@ -18375,7 +18451,29 @@
           "d": 1100
         }
       ],
-      "context": "Kantor: rekan kerja membahas pembagian tugas di papan jadwal tim."
+      "context": "Kantor: rekan kerja membahas pembagian tugas di papan jadwal tim.",
+      "sentence": "Tomorrow, {lc1(s)} will {v} {o}.",
+      "analysis": [
+        {
+          "fn": "adverbial",
+          "text": "Tomorrow",
+          "cls": "adv"
+        },
+        {
+          "fn": "subject",
+          "text": "{lc1(s)}"
+        },
+        {
+          "fn": "verb",
+          "text": "will {v}",
+          "cons": "future dengan will"
+        },
+        {
+          "fn": "object",
+          "text": "{o}",
+          "cls": "noun"
+        }
+      ]
     },
     {
       "options": [
@@ -18667,7 +18765,26 @@
           "d": 1100
         }
       ],
-      "context": "Restoran: pelayan mengecek catatan pesanan yang akan dibacakan ke dapur."
+      "context": "Restoran: pelayan mengecek catatan pesanan yang akan dibacakan ke dapur.",
+      "sentence": "Three {p} are ready.",
+      "analysis": [
+        {
+          "fn": "subject",
+          "text": "Three {p}",
+          "cls": "noun"
+        },
+        {
+          "fn": "verb",
+          "text": "are",
+          "cls": "verb",
+          "cons": "kata kerja be"
+        },
+        {
+          "fn": "complement",
+          "text": "ready",
+          "cls": "adj"
+        }
+      ]
     },
     {
       "options": [
@@ -18815,7 +18932,26 @@
           "d": 950
         }
       ],
-      "context": "Pameran dagang: pemandu memperkenalkan orang dan benda kepada para pengunjung."
+      "context": "Pameran dagang: pemandu memperkenalkan orang dan benda kepada para pengunjung.",
+      "sentence": "This is {art(h)} {w}.",
+      "analysis": [
+        {
+          "fn": "subject",
+          "text": "This",
+          "cls": "pron"
+        },
+        {
+          "fn": "verb",
+          "text": "is",
+          "cls": "verb",
+          "cons": "kata kerja be"
+        },
+        {
+          "fn": "complement",
+          "text": "{art(h)} {w}",
+          "cls": "noun"
+        }
+      ]
     },
     {
       "options": [
@@ -18963,7 +19099,31 @@
           "d": 950
         }
       ],
-      "context": "Email kantor: seorang staf memeriksa ulang tulisannya sebelum dikirim ke atasan."
+      "context": "Email kantor: seorang staf memeriksa ulang tulisannya sebelum dikirim ke atasan.",
+      "sentence": "I saw {art(h)} {w} yesterday.",
+      "analysis": [
+        {
+          "fn": "subject",
+          "text": "I",
+          "cls": "pron"
+        },
+        {
+          "fn": "verb",
+          "text": "saw",
+          "cls": "verb",
+          "cons": "past simple"
+        },
+        {
+          "fn": "object",
+          "text": "{art(h)} {w}",
+          "cls": "noun"
+        },
+        {
+          "fn": "adverbial",
+          "text": "yesterday",
+          "cls": "adv"
+        }
+      ]
     },
     {
       "options": [
@@ -19173,7 +19333,25 @@
           "suspect": null
         }
       ],
-      "context": "Ruang tunggu kantor: para tamu dan staf berbincang sebelum pertemuan dimulai."
+      "context": "Ruang tunggu kantor: para tamu dan staf berbincang sebelum pertemuan dimulai.",
+      "sentence": "{s} {a} {f}.",
+      "analysis": [
+        {
+          "fn": "subject",
+          "text": "{s}"
+        },
+        {
+          "fn": "verb",
+          "text": "{a}",
+          "cls": "verb",
+          "cons": "kata kerja be"
+        },
+        {
+          "fn": "complement",
+          "text": "{f}",
+          "cls": "adj"
+        }
+      ]
     },
     {
       "options": [
@@ -20706,7 +20884,29 @@
           "d": 1450
         }
       ],
-      "context": "Laporan kantor: seorang staf menulis ringkasan pekerjaan yang diselesaikan timnya."
+      "context": "Laporan kantor: seorang staf menulis ringkasan pekerjaan yang diselesaikan timnya.",
+      "sentence": "{sg} was {v3} by {agent} yesterday.",
+      "analysis": [
+        {
+          "fn": "subject",
+          "text": "{sg}",
+          "cls": "noun"
+        },
+        {
+          "fn": "verb",
+          "text": "was {v3}",
+          "cons": "kalimat pasif"
+        },
+        {
+          "fn": "adverbial",
+          "text": "by {agent}",
+          "cons": "pelaku (agent) dengan by"
+        },
+        {
+          "fn": "adverbial",
+          "text": "yesterday"
+        }
+      ]
     },
     {
       "options": [
@@ -20834,7 +21034,29 @@
           "d": 1450
         }
       ],
-      "context": "Notulen rapat: sekretaris mencatat pekerjaan yang sudah dikerjakan di perusahaan."
+      "context": "Notulen rapat: sekretaris mencatat pekerjaan yang sudah dikerjakan di perusahaan.",
+      "sentence": "{pl} were {v3} by {agent} yesterday.",
+      "analysis": [
+        {
+          "fn": "subject",
+          "text": "{pl}",
+          "cls": "noun"
+        },
+        {
+          "fn": "verb",
+          "text": "were {v3}",
+          "cons": "kalimat pasif"
+        },
+        {
+          "fn": "adverbial",
+          "text": "by {agent}",
+          "cons": "pelaku (agent) dengan by"
+        },
+        {
+          "fn": "adverbial",
+          "text": "yesterday"
+        }
+      ]
     },
     {
       "options": [
@@ -20962,7 +21184,29 @@
           "d": 1450
         }
       ],
-      "context": "Prosedur perusahaan: seorang karyawan baru membaca penjelasan alur kerja kantor."
+      "context": "Prosedur perusahaan: seorang karyawan baru membaca penjelasan alur kerja kantor.",
+      "sentence": "{sg} is {v3} by {agent} every week.",
+      "analysis": [
+        {
+          "fn": "subject",
+          "text": "{sg}",
+          "cls": "noun"
+        },
+        {
+          "fn": "verb",
+          "text": "is {v3}",
+          "cons": "kalimat pasif"
+        },
+        {
+          "fn": "adverbial",
+          "text": "by {agent}",
+          "cons": "pelaku (agent) dengan by"
+        },
+        {
+          "fn": "adverbial",
+          "text": "every week"
+        }
+      ]
     },
     {
       "options": [
@@ -21090,7 +21334,29 @@
           "d": 1450
         }
       ],
-      "context": "Buku panduan karyawan: bagian tentang tugas rutin di sebuah perusahaan."
+      "context": "Buku panduan karyawan: bagian tentang tugas rutin di sebuah perusahaan.",
+      "sentence": "{pl} are {v3} by {agent} every week.",
+      "analysis": [
+        {
+          "fn": "subject",
+          "text": "{pl}",
+          "cls": "noun"
+        },
+        {
+          "fn": "verb",
+          "text": "are {v3}",
+          "cons": "kalimat pasif"
+        },
+        {
+          "fn": "adverbial",
+          "text": "by {agent}",
+          "cons": "pelaku (agent) dengan by"
+        },
+        {
+          "fn": "adverbial",
+          "text": "every week"
+        }
+      ]
     },
     {
       "id": "comparison.comp",
