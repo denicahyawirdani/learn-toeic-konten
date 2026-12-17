@@ -20211,6 +20211,2562 @@
         "becoming": "Bentuk -ing tanpa kata kerja bantu tidak lengkap."
       },
       "context": "Di toko buku: seorang pembeli bertanya tentang buku yang baru terbit."
+    },
+    {
+      "id": "prepositions:u1",
+      "concept": "prepositions",
+      "format": "MCQ",
+      "diff": 850,
+      "prompt": "The meeting starts ____ 9:00 a.m.",
+      "options": [
+        "on",
+        "by",
+        "at",
+        "in"
+      ],
+      "answers": [
+        "at"
+      ],
+      "why": "Jam tertentu memakai at.",
+      "whyWrong": {
+        "in": "\"in\" dipakai untuk bulan, tahun, atau bagian hari, bukan jam tertentu.",
+        "on": "\"on\" dipakai untuk hari dan tanggal, bukan jam.",
+        "by": "\"by\" berarti paling lambat, bukan titik waktu mulai."
+      },
+      "context": "Di kelas bahasa Inggris: seorang murid membaca kalimat latihan dengan suara keras."
+    },
+    {
+      "id": "prepositions:u2",
+      "concept": "prepositions",
+      "format": "MCQ",
+      "diff": 850,
+      "prompt": "My birthday is ____ July.",
+      "options": [
+        "by",
+        "in",
+        "on",
+        "at"
+      ],
+      "answers": [
+        "in"
+      ],
+      "why": "Bulan memakai in.",
+      "whyWrong": {
+        "on": "\"on\" dipakai untuk hari dan tanggal.",
+        "at": "\"at\" dipakai untuk jam atau titik tertentu.",
+        "by": "\"by\" berarti paling lambat, bukan menyatakan bulan."
+      },
+      "context": "Di perpustakaan kantor: seorang karyawan menyalin informasi dari sebuah brosur."
+    },
+    {
+      "id": "prepositions:u3",
+      "concept": "prepositions",
+      "format": "MCQ",
+      "diff": 850,
+      "prompt": "We have a staff meeting ____ Monday.",
+      "options": [
+        "in",
+        "at",
+        "by",
+        "on"
+      ],
+      "answers": [
+        "on"
+      ],
+      "why": "Hari memakai on.",
+      "whyWrong": {
+        "in": "\"in\" dipakai untuk bulan atau tahun.",
+        "at": "\"at\" dipakai untuk jam tertentu.",
+        "by": "\"by\" berarti paling lambat, bukan menyatakan hari berlangsung."
+      },
+      "context": "Di toko buku: seorang pembeli bertanya tentang buku yang baru terbit."
+    },
+    {
+      "id": "prepositions:u4",
+      "concept": "prepositions",
+      "format": "MCQ",
+      "diff": 850,
+      "prompt": "She lives ____ Jakarta.",
+      "options": [
+        "to",
+        "at",
+        "in",
+        "on"
+      ],
+      "answers": [
+        "in"
+      ],
+      "why": "Nama kota memakai in.",
+      "whyWrong": {
+        "on": "\"on\" dipakai untuk permukaan atau jalan.",
+        "at": "\"at\" dipakai untuk titik atau alamat tertentu.",
+        "to": "\"to\" menyatakan arah, bukan lokasi."
+      },
+      "context": "Di kantor cabang: seorang asisten menulis email singkat kepada atasannya."
+    },
+    {
+      "id": "prepositions:u5",
+      "concept": "prepositions",
+      "format": "MCQ",
+      "diff": 850,
+      "prompt": "The keys are ____ the table.",
+      "options": [
+        "on",
+        "by",
+        "in",
+        "at"
+      ],
+      "answers": [
+        "on"
+      ],
+      "why": "Di atas permukaan: on.",
+      "whyWrong": {
+        "in": "\"in\" berarti di dalam sesuatu.",
+        "at": "\"at\" menunjuk titik umum, bukan permukaan.",
+        "by": "\"by\" berarti di dekat, bukan di atas permukaan."
+      },
+      "context": "Di bagian keuangan: seorang akuntan memeriksa laporan sebelum dikirim."
+    },
+    {
+      "id": "prepositions:u6",
+      "concept": "prepositions",
+      "format": "MCQ",
+      "diff": 850,
+      "prompt": "He is waiting ____ the bus stop.",
+      "options": [
+        "to",
+        "on",
+        "in",
+        "at"
+      ],
+      "answers": [
+        "at"
+      ],
+      "why": "Titik tempat tertentu: at the bus stop.",
+      "whyWrong": {
+        "in": "\"in\" berarti di dalam ruang tertutup.",
+        "on": "\"on\" berarti di atas permukaan.",
+        "to": "\"to\" menyatakan arah, bukan lokasi."
+      },
+      "context": "Di ruang arsip: seorang staf mencari berkas lama untuk atasannya."
+    },
+    {
+      "id": "prepositions:u7",
+      "concept": "prepositions",
+      "format": "MCQ",
+      "diff": 850,
+      "prompt": "I usually go to work ____ bus.",
+      "options": [
+        "with",
+        "in",
+        "by",
+        "at"
+      ],
+      "answers": [
+        "by"
+      ],
+      "why": "Alat transportasi umum memakai by: by bus.",
+      "whyWrong": {
+        "in": "\"in\" biasanya dipakai untuk \"in a car\", bukan \"in bus\" tanpa artikel.",
+        "with": "\"with\" tidak dipakai untuk alat transportasi umum.",
+        "at": "\"at\" tidak dipakai untuk alat transportasi."
+      },
+      "context": "Di agen perjalanan: seorang staf menjelaskan paket wisata kepada calon pelanggan."
+    },
+    {
+      "id": "prepositions:u8",
+      "concept": "prepositions",
+      "format": "MCQ",
+      "diff": 900,
+      "prompt": "We have worked here ____ 2019.",
+      "options": [
+        "by",
+        "for",
+        "during",
+        "since"
+      ],
+      "answers": [
+        "since"
+      ],
+      "why": "Titik awal waktu memakai since.",
+      "whyWrong": {
+        "for": "\"for\" dipakai untuk lamanya waktu, bukan titik awal.",
+        "during": "\"during\" dipakai untuk periode berlangsung.",
+        "by": "\"by\" menyatakan tenggat."
+      },
+      "context": "Di bagian personalia: seorang staf menyiapkan dokumen untuk karyawan baru."
+    },
+    {
+      "id": "prepositions:u9",
+      "concept": "prepositions",
+      "format": "MCQ",
+      "diff": 900,
+      "prompt": "She has been waiting ____ two hours.",
+      "options": [
+        "during",
+        "by",
+        "for",
+        "since"
+      ],
+      "answers": [
+        "for"
+      ],
+      "why": "Lamanya waktu memakai for.",
+      "whyWrong": {
+        "since": "\"since\" dipakai untuk titik awal, bukan lamanya.",
+        "during": "\"during\" dipakai dengan periode yang disebut namanya.",
+        "by": "\"by\" menyatakan tenggat."
+      },
+      "context": "Di kafetaria kantor: dua rekan membahas rencana acara akhir bulan."
+    },
+    {
+      "id": "prepositions:u10",
+      "concept": "prepositions",
+      "format": "MCQ",
+      "diff": 900,
+      "prompt": "Please do not use your phone ____ the presentation.",
+      "options": [
+        "while",
+        "for",
+        "during",
+        "since"
+      ],
+      "answers": [
+        "during"
+      ],
+      "why": "During + kata benda (periode kegiatan).",
+      "whyWrong": {
+        "while": "\"while\" diikuti klausa lengkap, bukan kata benda.",
+        "since": "\"since\" menunjuk titik awal.",
+        "for": "\"for\" dipakai dengan lamanya waktu."
+      },
+      "context": "Di restoran: pelayan menjelaskan menu hari ini kepada rombongan tamu."
+    },
+    {
+      "id": "prepositions:u11",
+      "concept": "prepositions",
+      "format": "MCQ",
+      "diff": 900,
+      "prompt": "The store is open ____ nine ____ five.",
+      "options": [
+        "at / by",
+        "of / at",
+        "in / on",
+        "from / to"
+      ],
+      "answers": [
+        "from / to"
+      ],
+      "why": "Rentang waktu: from ... to.",
+      "whyWrong": {
+        "at / by": "\"at ... by\" tidak membentuk rentang waktu.",
+        "in / on": "\"in ... on\" tidak membentuk rentang waktu.",
+        "of / at": "\"of ... at\" tidak membentuk rentang waktu."
+      },
+      "context": "Di ruang tunggu: seorang tamu membaca pengumuman yang ditempel di dinding."
+    },
+    {
+      "id": "prepositions:u12",
+      "concept": "prepositions",
+      "format": "MCQ",
+      "diff": 900,
+      "prompt": "The bank is ____ the post office and the pharmacy.",
+      "options": [
+        "between",
+        "beside",
+        "against",
+        "among"
+      ],
+      "answers": [
+        "between"
+      ],
+      "why": "Di antara dua tempat: between.",
+      "whyWrong": {
+        "among": "\"among\" dipakai untuk lebih dari dua benda.",
+        "beside": "\"beside\" berarti di samping satu benda.",
+        "against": "\"against\" berarti menempel atau melawan."
+      },
+      "context": "Di ruang rapat kantor: seorang staf membaca ulang catatan sebelum presentasi dimulai."
+    },
+    {
+      "id": "prepositions:u13",
+      "concept": "prepositions",
+      "format": "MCQ",
+      "diff": 950,
+      "prompt": "She is responsible ____ the monthly report.",
+      "options": [
+        "of",
+        "for",
+        "at",
+        "to"
+      ],
+      "answers": [
+        "for"
+      ],
+      "why": "Be responsible for: bertanggung jawab atas.",
+      "whyWrong": {
+        "of": "\"of\" tidak lazim dengan responsible.",
+        "to": "\"to\" lazimnya untuk \"responsible to someone\".",
+        "at": "\"at\" tidak lazim dengan responsible."
+      },
+      "context": "Di gudang: seorang pegawai mencatat barang yang baru datang."
+    },
+    {
+      "id": "prepositions:u14",
+      "concept": "prepositions",
+      "format": "MCQ",
+      "diff": 950,
+      "prompt": "We are interested ____ your proposal.",
+      "options": [
+        "in",
+        "at",
+        "on",
+        "for"
+      ],
+      "answers": [
+        "in"
+      ],
+      "why": "Be interested in: tertarik pada.",
+      "whyWrong": {
+        "at": "\"at\" tidak lazim dengan interested.",
+        "on": "\"on\" tidak lazim dengan interested.",
+        "for": "\"for\" tidak lazim dengan interested."
+      },
+      "context": "Di stasiun: seorang petugas membacakan informasi jadwal kepada penumpang."
+    },
+    {
+      "id": "prepositions:u15",
+      "concept": "prepositions",
+      "format": "MCQ",
+      "diff": 950,
+      "prompt": "He is good ____ solving customer problems.",
+      "options": [
+        "for",
+        "at",
+        "in",
+        "on"
+      ],
+      "answers": [
+        "at"
+      ],
+      "why": "Be good at: pandai dalam.",
+      "whyWrong": {
+        "in": "\"in\" tidak lazim dengan good untuk kemampuan.",
+        "on": "\"on\" tidak lazim dengan good untuk kemampuan.",
+        "for": "\"for\" dipakai untuk kegunaan atau manfaat, bukan kemampuan."
+      },
+      "context": "Di acara konferensi: panitia menyampaikan pengumuman kepada para peserta."
+    },
+    {
+      "id": "prepositions:u16",
+      "concept": "prepositions",
+      "format": "MCQ",
+      "diff": 950,
+      "prompt": "The manager depends ____ his assistant for scheduling.",
+      "options": [
+        "to",
+        "of",
+        "on",
+        "at"
+      ],
+      "answers": [
+        "on"
+      ],
+      "why": "Depend on: bergantung pada.",
+      "whyWrong": {
+        "of": "\"of\" tidak lazim dengan depend.",
+        "to": "\"to\" tidak lazim dengan depend.",
+        "at": "\"at\" tidak lazim dengan depend."
+      },
+      "context": "Di rapat mingguan: seorang manajer meninjau agenda bersama timnya."
+    },
+    {
+      "id": "prepositions:u17",
+      "concept": "prepositions",
+      "format": "MCQ",
+      "diff": 950,
+      "prompt": "Please reply ____ my email by Thursday.",
+      "options": [
+        "for",
+        "at",
+        "on",
+        "to"
+      ],
+      "answers": [
+        "to"
+      ],
+      "why": "Reply to: membalas.",
+      "whyWrong": {
+        "at": "\"at\" tidak lazim dengan reply.",
+        "on": "\"on\" tidak lazim dengan reply.",
+        "for": "\"for\" tidak lazim dengan reply."
+      },
+      "context": "Di bandara: seorang penumpang membaca papan pengumuman sambil menunggu penerbangan."
+    },
+    {
+      "id": "prepositions:u18",
+      "concept": "prepositions",
+      "format": "MCQ",
+      "diff": 950,
+      "prompt": "We are looking forward ____ meeting you.",
+      "options": [
+        "at",
+        "for",
+        "on",
+        "to"
+      ],
+      "answers": [
+        "to"
+      ],
+      "why": "Look forward to + -ing: menantikan.",
+      "whyWrong": {
+        "at": "\"at\" tidak lazim dengan look forward.",
+        "for": "\"for\" tidak lazim dengan look forward.",
+        "on": "\"on\" tidak lazim dengan look forward."
+      },
+      "context": "Di toko: seorang pelanggan bertanya kepada pramuniaga tentang pesanannya."
+    },
+    {
+      "id": "prepositions:u19",
+      "concept": "prepositions",
+      "format": "MCQ",
+      "diff": 950,
+      "prompt": "The flight was delayed ____ bad weather.",
+      "options": [
+        "because of",
+        "because",
+        "so",
+        "although"
+      ],
+      "answers": [
+        "because of"
+      ],
+      "why": "Because of + kata benda.",
+      "whyWrong": {
+        "because": "\"because\" diikuti klausa lengkap.",
+        "although": "\"although\" menyatakan kontras dan diikuti klausa.",
+        "so": "\"so\" menyatakan akibat dan diikuti klausa."
+      },
+      "context": "Di pabrik: seorang penyelia memeriksa laporan produksi akhir shift."
+    },
+    {
+      "id": "prepositions:u20",
+      "concept": "prepositions",
+      "format": "MCQ",
+      "diff": 950,
+      "prompt": "The conference will be held ____ Hotel Mulia.",
+      "options": [
+        "in",
+        "at",
+        "on",
+        "by"
+      ],
+      "answers": [
+        "at"
+      ],
+      "why": "Alamat atau lokasi tertentu seperti nama hotel: at.",
+      "whyWrong": {
+        "in": "\"in\" cocok untuk kota atau ruang tertutup, tetapi untuk nama tempat tertentu dipakai at.",
+        "on": "\"on\" dipakai untuk permukaan atau jalan.",
+        "by": "\"by\" berarti di dekat."
+      },
+      "context": "Di ruang IT: seorang teknisi menjelaskan masalah jaringan kepada pengguna."
+    },
+    {
+      "id": "prepositions:u21",
+      "concept": "prepositions",
+      "format": "MCQ",
+      "diff": 950,
+      "prompt": "There is a meeting room ____ the third floor.",
+      "options": [
+        "in",
+        "by",
+        "at",
+        "on"
+      ],
+      "answers": [
+        "on"
+      ],
+      "why": "Lantai bangunan memakai on.",
+      "whyWrong": {
+        "at": "\"at\" dipakai untuk titik umum.",
+        "in": "\"in the third floor\" tidak lazim.",
+        "by": "\"by\" berarti di dekat."
+      },
+      "context": "Di ruang kerja bersama: dua rekan berdiskusi soal jadwal proyek minggu ini."
+    },
+    {
+      "id": "prepositions:u22",
+      "concept": "prepositions",
+      "format": "MCQ",
+      "diff": 1000,
+      "prompt": "The company was founded ____ 1998.",
+      "options": [
+        "by",
+        "in",
+        "on",
+        "at"
+      ],
+      "answers": [
+        "in"
+      ],
+      "why": "Tahun memakai in.",
+      "whyWrong": {
+        "at": "\"at\" dipakai untuk jam atau titik.",
+        "on": "\"on\" dipakai untuk hari dan tanggal.",
+        "by": "\"by\" berarti paling lambat."
+      },
+      "context": "Di bagian pemasaran: seorang staf menyusun pengumuman produk baru."
+    },
+    {
+      "id": "prepositions:u23",
+      "concept": "prepositions",
+      "format": "MCQ",
+      "diff": 1000,
+      "prompt": "We will arrive ____ about ten minutes.",
+      "options": [
+        "in",
+        "at",
+        "by",
+        "on"
+      ],
+      "answers": [
+        "in"
+      ],
+      "why": "In + durasi: sepuluh menit lagi.",
+      "whyWrong": {
+        "at": "\"at\" dipakai untuk titik waktu.",
+        "on": "\"on\" dipakai untuk hari dan tanggal.",
+        "by": "\"by\" menyatakan tenggat."
+      },
+      "context": "Di bank: seorang nasabah mengisi formulir dibantu petugas."
+    },
+    {
+      "id": "prepositions:u24",
+      "concept": "prepositions",
+      "format": "MCQ",
+      "diff": 1000,
+      "prompt": "The new policy will take effect ____ January 1.",
+      "options": [
+        "at",
+        "on",
+        "in",
+        "by"
+      ],
+      "answers": [
+        "on"
+      ],
+      "why": "Tanggal memakai on.",
+      "whyWrong": {
+        "in": "\"in\" dipakai untuk bulan atau tahun.",
+        "at": "\"at\" dipakai untuk jam.",
+        "by": "\"by\" menyatakan tenggat."
+      },
+      "context": "Di kantor pengiriman: seorang staf memberi tahu pelanggan status kiriman barangnya."
+    },
+    {
+      "id": "prepositions:u25",
+      "concept": "prepositions",
+      "format": "MCQ",
+      "diff": 1000,
+      "prompt": "We will start the meeting ____ the manager arrives.",
+      "options": [
+        "when",
+        "between",
+        "until",
+        "during"
+      ],
+      "answers": [
+        "when"
+      ],
+      "why": "When + klausa.",
+      "whyWrong": {
+        "during": "\"during\" diikuti kata benda.",
+        "until": "\"until\" bermakna sampai dan tidak cocok.",
+        "between": "\"between\" membutuhkan dua titik."
+      },
+      "context": "Di meja resepsionis: petugas menjawab pertanyaan seorang tamu yang baru tiba."
+    },
+    {
+      "id": "prepositions:u26",
+      "concept": "prepositions",
+      "format": "MCQ",
+      "diff": 1000,
+      "prompt": "The office is closed ____ public holidays.",
+      "options": [
+        "on",
+        "at",
+        "in",
+        "to"
+      ],
+      "answers": [
+        "on"
+      ],
+      "why": "Hari libur: on public holidays.",
+      "whyWrong": {
+        "at": "\"at\" dipakai untuk jam.",
+        "in": "\"in\" dipakai untuk bulan atau tahun.",
+        "to": "\"to\" menyatakan arah."
+      },
+      "context": "Di ruang pelatihan: seorang instruktur menuliskan contoh kalimat di papan tulis."
+    },
+    {
+      "id": "prepositions:u27",
+      "concept": "prepositions",
+      "format": "MCQ",
+      "diff": 1000,
+      "prompt": "He has worked at the company ____ ten years.",
+      "options": [
+        "for",
+        "during",
+        "since",
+        "by"
+      ],
+      "answers": [
+        "for"
+      ],
+      "why": "Lamanya: for ten years.",
+      "whyWrong": {
+        "since": "\"since\" dipakai untuk titik awal.",
+        "during": "\"during\" dipakai dengan periode yang disebut namanya.",
+        "by": "\"by\" menyatakan tenggat."
+      },
+      "context": "Di kantor pos: seorang petugas menjelaskan cara mengirim paket ke luar negeri."
+    },
+    {
+      "id": "prepositions:u28",
+      "concept": "prepositions",
+      "format": "MCQ",
+      "diff": 1000,
+      "prompt": "The report was written ____ our new analyst.",
+      "options": [
+        "at",
+        "with",
+        "on",
+        "by"
+      ],
+      "answers": [
+        "by"
+      ],
+      "why": "Pelaku dalam pasif: by.",
+      "whyWrong": {
+        "with": "\"with\" menyatakan alat atau penyerta.",
+        "at": "\"at\" tidak dipakai untuk pelaku.",
+        "on": "\"on\" tidak dipakai untuk pelaku."
+      },
+      "context": "Di klinik: resepsionis mencatat janji temu seorang pasien."
+    },
+    {
+      "id": "prepositions:u29",
+      "concept": "prepositions",
+      "format": "MCQ",
+      "diff": 1050,
+      "prompt": "The seminar will be held ____ the week of June 3.",
+      "options": [
+        "between",
+        "while",
+        "since",
+        "during"
+      ],
+      "answers": [
+        "during"
+      ],
+      "why": "During + kata benda.",
+      "whyWrong": {
+        "while": "\"while\" diikuti klausa.",
+        "since": "\"since\" menyatakan titik awal.",
+        "between": "\"between\" membutuhkan dua titik."
+      },
+      "context": "Di kantor konsultan: seorang analis menyiapkan ringkasan untuk klien."
+    },
+    {
+      "id": "prepositions:u30",
+      "concept": "prepositions",
+      "format": "MCQ",
+      "diff": 1050,
+      "prompt": "Please wait ____ the lobby until your name is called.",
+      "options": [
+        "in",
+        "by",
+        "of",
+        "on"
+      ],
+      "answers": [
+        "in"
+      ],
+      "why": "Di dalam ruang: in the lobby.",
+      "whyWrong": {
+        "on": "\"on\" dipakai untuk permukaan.",
+        "by": "\"by\" berarti di dekat.",
+        "of": "\"of\" tidak dipakai untuk menunjukkan lokasi."
+      },
+      "context": "Di hotel: petugas front office menjelaskan fasilitas kepada tamu yang baru check-in."
+    },
+    {
+      "id": "prepositions:u31",
+      "concept": "prepositions",
+      "format": "MCQ",
+      "diff": 1050,
+      "prompt": "All employees must follow the rules ____ the company.",
+      "options": [
+        "to",
+        "of",
+        "in",
+        "at"
+      ],
+      "answers": [
+        "of"
+      ],
+      "why": "The rules of the company: aturan perusahaan.",
+      "whyWrong": {
+        "at": "\"at\" tidak lazim untuk menyatakan kepemilikan.",
+        "to": "\"to\" tidak lazim di sini.",
+        "in": "\"in\" tidak lazim di sini."
+      },
+      "context": "Di kelas bahasa Inggris: seorang murid membaca kalimat latihan dengan suara keras."
+    },
+    {
+      "id": "prepositions:u32",
+      "concept": "prepositions",
+      "format": "MCQ",
+      "diff": 1050,
+      "prompt": "The cost is ____ the budget.",
+      "options": [
+        "through",
+        "between",
+        "across",
+        "within"
+      ],
+      "answers": [
+        "within"
+      ],
+      "why": "Within: dalam batas anggaran.",
+      "whyWrong": {
+        "between": "\"between\" membutuhkan dua titik.",
+        "through": "\"through\" berarti melalui.",
+        "across": "\"across\" berarti melintasi."
+      },
+      "context": "Di perpustakaan kantor: seorang karyawan menyalin informasi dari sebuah brosur."
+    },
+    {
+      "id": "prepositions:u33",
+      "concept": "prepositions",
+      "format": "MCQ",
+      "diff": 1050,
+      "prompt": "The store offers a discount ____ orders over $100.",
+      "options": [
+        "by",
+        "on",
+        "at",
+        "to"
+      ],
+      "answers": [
+        "on"
+      ],
+      "why": "Discount on: potongan harga atas.",
+      "whyWrong": {
+        "at": "\"at\" tidak lazim dengan discount.",
+        "by": "\"by\" tidak lazim dengan discount.",
+        "to": "\"to\" tidak lazim dengan discount."
+      },
+      "context": "Di toko buku: seorang pembeli bertanya tentang buku yang baru terbit."
+    },
+    {
+      "id": "prepositions:u34",
+      "concept": "prepositions",
+      "format": "MCQ",
+      "diff": 1050,
+      "prompt": "The company is known ____ its excellent customer service.",
+      "options": [
+        "of",
+        "at",
+        "for",
+        "to"
+      ],
+      "answers": [
+        "for"
+      ],
+      "why": "Be known for: terkenal karena.",
+      "whyWrong": {
+        "of": "\"of\" tidak lazim dengan known untuk alasan.",
+        "to": "\"to\" dipakai untuk \"known to someone\".",
+        "at": "\"at\" tidak lazim dengan known."
+      },
+      "context": "Di kantor cabang: seorang asisten menulis email singkat kepada atasannya."
+    },
+    {
+      "id": "prepositions:u35",
+      "concept": "prepositions",
+      "format": "MCQ",
+      "diff": 1050,
+      "prompt": "He was absent ____ the meeting because he was ill.",
+      "options": [
+        "of",
+        "from",
+        "at",
+        "in"
+      ],
+      "answers": [
+        "from"
+      ],
+      "why": "Absent from: tidak hadir di.",
+      "whyWrong": {
+        "of": "\"of\" tidak lazim dengan absent.",
+        "at": "\"at\" tidak lazim dengan absent.",
+        "in": "\"in\" tidak lazim dengan absent."
+      },
+      "context": "Di bagian keuangan: seorang akuntan memeriksa laporan sebelum dikirim."
+    },
+    {
+      "id": "prepositions:u36",
+      "concept": "prepositions",
+      "format": "MCQ",
+      "diff": 1050,
+      "prompt": "There is a big difference ____ the two proposals.",
+      "options": [
+        "in",
+        "from",
+        "between",
+        "among"
+      ],
+      "answers": [
+        "between"
+      ],
+      "why": "Difference between + dua hal.",
+      "whyWrong": {
+        "among": "\"among\" dipakai untuk lebih dari dua benda.",
+        "in": "\"in\" tidak lazim untuk membandingkan dua hal.",
+        "from": "\"from\" tidak lazim dengan difference."
+      },
+      "context": "Di ruang arsip: seorang staf mencari berkas lama untuk atasannya."
+    },
+    {
+      "id": "prepositions:u37",
+      "concept": "prepositions",
+      "format": "MCQ",
+      "diff": 1100,
+      "prompt": "The meeting was postponed ____ the manager's illness.",
+      "options": [
+        "although",
+        "despite of",
+        "because of",
+        "due"
+      ],
+      "answers": [
+        "because of"
+      ],
+      "why": "Because of + kata benda.",
+      "whyWrong": {
+        "due": "\"due\" harus diikuti to (due to).",
+        "although": "\"although\" diikuti klausa.",
+        "despite of": "\"despite of\" tidak tata bahasa; despite tidak memakai of."
+      },
+      "context": "Di agen perjalanan: seorang staf menjelaskan paket wisata kepada calon pelanggan."
+    },
+    {
+      "id": "prepositions:u38",
+      "concept": "prepositions",
+      "format": "MCQ",
+      "diff": 1100,
+      "prompt": "____ the heavy rain, the outdoor event went ahead as planned.",
+      "options": [
+        "Although",
+        "Because",
+        "During",
+        "Despite"
+      ],
+      "answers": [
+        "Despite"
+      ],
+      "why": "Despite + kata benda.",
+      "whyWrong": {
+        "Although": "\"Although\" diikuti klausa lengkap.",
+        "Because": "\"Because\" menyatakan sebab dan diikuti klausa.",
+        "During": "\"During\" menyatakan waktu, bukan kontras."
+      },
+      "context": "Di bagian personalia: seorang staf menyiapkan dokumen untuk karyawan baru."
+    },
+    {
+      "id": "prepositions:u39",
+      "concept": "prepositions",
+      "format": "MCQ",
+      "diff": 1100,
+      "prompt": "Employees may enter the building ____ the side door.",
+      "options": [
+        "among",
+        "through",
+        "between",
+        "across"
+      ],
+      "answers": [
+        "through"
+      ],
+      "why": "Through: melalui (jalan masuk).",
+      "whyWrong": {
+        "across": "\"across\" berarti melintasi suatu permukaan.",
+        "among": "\"among\" dipakai untuk di antara banyak benda.",
+        "between": "\"between\" membutuhkan dua titik."
+      },
+      "context": "Di kafetaria kantor: dua rekan membahas rencana acara akhir bulan."
+    },
+    {
+      "id": "prepositions:u40",
+      "concept": "prepositions",
+      "format": "MCQ",
+      "diff": 1100,
+      "prompt": "We need to finish the project ____ the deadline.",
+      "options": [
+        "during",
+        "before",
+        "until",
+        "since"
+      ],
+      "answers": [
+        "before"
+      ],
+      "why": "Before: sebelum.",
+      "whyWrong": {
+        "until": "\"until\" menyatakan sampai suatu waktu.",
+        "during": "\"during\" dipakai untuk periode berlangsung.",
+        "since": "\"since\" menyatakan titik awal."
+      },
+      "context": "Di restoran: pelayan menjelaskan menu hari ini kepada rombongan tamu."
+    },
+    {
+      "id": "prepositions:u41",
+      "concept": "prepositions",
+      "format": "MCQ",
+      "diff": 1100,
+      "prompt": "The store will stay open ____ midnight on weekends.",
+      "options": [
+        "during",
+        "until",
+        "by",
+        "since"
+      ],
+      "answers": [
+        "until"
+      ],
+      "why": "Until: sampai (berlangsung terus).",
+      "whyWrong": {
+        "by": "\"by\" berarti paling lambat.",
+        "during": "\"during\" dipakai untuk periode.",
+        "since": "\"since\" menyatakan titik awal."
+      },
+      "context": "Di ruang tunggu: seorang tamu membaca pengumuman yang ditempel di dinding."
+    },
+    {
+      "id": "prepositions:u42",
+      "concept": "prepositions",
+      "format": "MCQ",
+      "diff": 1100,
+      "prompt": "She is in charge ____ the marketing team.",
+      "options": [
+        "at",
+        "to",
+        "for",
+        "of"
+      ],
+      "answers": [
+        "of"
+      ],
+      "why": "In charge of: bertanggung jawab atas.",
+      "whyWrong": {
+        "at": "\"at\" tidak lazim dengan in charge.",
+        "to": "\"to\" tidak lazim dengan in charge.",
+        "for": "\"for\" tidak lazim dengan in charge."
+      },
+      "context": "Di ruang rapat kantor: seorang staf membaca ulang catatan sebelum presentasi dimulai."
+    },
+    {
+      "id": "prepositions:u43",
+      "concept": "prepositions",
+      "format": "MCQ",
+      "diff": 1150,
+      "prompt": "He apologized ____ the delay.",
+      "options": [
+        "for",
+        "on",
+        "of",
+        "at"
+      ],
+      "answers": [
+        "for"
+      ],
+      "why": "Apologize for: meminta maaf atas.",
+      "whyWrong": {
+        "of": "\"of\" tidak lazim dengan apologize.",
+        "at": "\"at\" tidak lazim dengan apologize.",
+        "on": "\"on\" tidak lazim dengan apologize."
+      },
+      "context": "Di gudang: seorang pegawai mencatat barang yang baru datang."
+    },
+    {
+      "id": "prepositions:u44",
+      "concept": "prepositions",
+      "format": "MCQ",
+      "diff": 1150,
+      "prompt": "We are pleased to announce that sales have increased ____ 15 percent.",
+      "options": [
+        "to",
+        "by",
+        "of",
+        "at"
+      ],
+      "answers": [
+        "by"
+      ],
+      "why": "Increase by: naik sebesar.",
+      "whyWrong": {
+        "at": "\"at\" tidak lazim untuk selisih kenaikan.",
+        "of": "\"of\" tidak lazim untuk selisih kenaikan.",
+        "to": "\"to\" menyatakan nilai akhir, bukan selisih."
+      },
+      "context": "Di stasiun: seorang petugas membacakan informasi jadwal kepada penumpang."
+    },
+    {
+      "id": "prepositions:u45",
+      "concept": "prepositions",
+      "format": "ERROR",
+      "diff": 900,
+      "prompt": "Mana bagian yang salah? \"The meeting starts in 9:00 a.m.\"",
+      "options": [
+        "The meeting",
+        "starts",
+        "in",
+        "9:00 a.m."
+      ],
+      "answers": [
+        "in"
+      ],
+      "why": "Jam tertentu memakai at.",
+      "whyWrong": {
+        "The meeting": "\"The meeting\" benar sebagai subjek.",
+        "starts": "\"starts\" benar karena subjek tunggal.",
+        "9:00 a.m.": "\"9:00 a.m.\" benar sebagai jam; kesalahan ada di kata depan."
+      },
+      "context": "Di acara konferensi: panitia menyampaikan pengumuman kepada para peserta."
+    },
+    {
+      "id": "prepositions:u46",
+      "concept": "prepositions",
+      "format": "ERROR",
+      "diff": 900,
+      "prompt": "Mana bagian yang salah? \"I will see you at Monday.\"",
+      "options": [
+        "I will see",
+        "you",
+        "at",
+        "Monday"
+      ],
+      "answers": [
+        "at"
+      ],
+      "why": "Hari memakai on.",
+      "whyWrong": {
+        "I will see": "\"I will see\" benar.",
+        "you": "\"you\" benar sebagai objek.",
+        "Monday": "\"Monday\" benar sebagai nama hari; kesalahan ada di kata depan."
+      },
+      "context": "Di rapat mingguan: seorang manajer meninjau agenda bersama timnya."
+    },
+    {
+      "id": "prepositions:u47",
+      "concept": "prepositions",
+      "format": "ERROR",
+      "diff": 950,
+      "prompt": "Mana bagian yang salah? \"She has worked here since three years.\"",
+      "options": [
+        "She has worked",
+        "here",
+        "since",
+        "three years"
+      ],
+      "answers": [
+        "since"
+      ],
+      "why": "Lamanya waktu memakai for.",
+      "whyWrong": {
+        "She has worked": "\"She has worked\" benar.",
+        "here": "\"here\" benar sebagai keterangan tempat.",
+        "three years": "\"three years\" benar sebagai lamanya waktu; kesalahan ada di kata depan."
+      },
+      "context": "Di bandara: seorang penumpang membaca papan pengumuman sambil menunggu penerbangan."
+    },
+    {
+      "id": "prepositions:u48",
+      "concept": "prepositions",
+      "format": "ERROR",
+      "diff": 950,
+      "prompt": "Mana bagian yang salah? \"He is interested on learning Japanese.\"",
+      "options": [
+        "He is",
+        "interested",
+        "on",
+        "learning Japanese"
+      ],
+      "answers": [
+        "on"
+      ],
+      "why": "Be interested in.",
+      "whyWrong": {
+        "He is": "\"He is\" benar.",
+        "interested": "\"interested\" benar sebagai kata sifat.",
+        "learning Japanese": "\"learning Japanese\" benar sebagai bentuk -ing setelah kata depan."
+      },
+      "context": "Di toko: seorang pelanggan bertanya kepada pramuniaga tentang pesanannya."
+    },
+    {
+      "id": "prepositions:u49",
+      "concept": "prepositions",
+      "format": "ERROR",
+      "diff": 1000,
+      "prompt": "Mana bagian yang salah? \"Please send the form until Friday.\"",
+      "options": [
+        "Please send",
+        "the form",
+        "until",
+        "Friday"
+      ],
+      "answers": [
+        "until"
+      ],
+      "why": "Tenggat memakai by.",
+      "whyWrong": {
+        "Please send": "\"Please send\" benar.",
+        "the form": "\"the form\" benar sebagai objek.",
+        "Friday": "\"Friday\" benar sebagai hari."
+      },
+      "context": "Di pabrik: seorang penyelia memeriksa laporan produksi akhir shift."
+    },
+    {
+      "id": "prepositions:u50",
+      "concept": "prepositions",
+      "format": "ERROR",
+      "diff": 1000,
+      "prompt": "Mana bagian yang salah? \"We are looking forward to hear from you.\"",
+      "options": [
+        "We are",
+        "looking forward",
+        "to hear",
+        "from you"
+      ],
+      "answers": [
+        "to hear"
+      ],
+      "why": "Look forward to + -ing: to hearing.",
+      "whyWrong": {
+        "We are": "\"We are\" benar.",
+        "looking forward": "\"looking forward\" benar sebagai bagian ungkapan.",
+        "from you": "\"from you\" benar sebagai pelengkap."
+      },
+      "context": "Di ruang IT: seorang teknisi menjelaskan masalah jaringan kepada pengguna."
+    },
+    {
+      "id": "prepositions:u51",
+      "concept": "prepositions",
+      "format": "ERROR",
+      "diff": 1050,
+      "prompt": "Mana bagian yang salah? \"Despite of the rain, we continued the tour.\"",
+      "options": [
+        "Despite of",
+        "the rain",
+        "we continued",
+        "the tour"
+      ],
+      "answers": [
+        "Despite of"
+      ],
+      "why": "Despite tidak memakai of.",
+      "whyWrong": {
+        "the rain": "\"the rain\" benar sebagai kata benda setelah despite.",
+        "we continued": "\"we continued\" benar sebagai klausa utama.",
+        "the tour": "\"the tour\" benar sebagai objek."
+      },
+      "context": "Di ruang kerja bersama: dua rekan berdiskusi soal jadwal proyek minggu ini."
+    },
+    {
+      "id": "prepositions:u52",
+      "concept": "prepositions",
+      "format": "WHY",
+      "diff": 950,
+      "prompt": "Kenapa \"since 2019\" dan bukan \"for 2019\"?",
+      "options": [
+        "Karena for lebih panjang",
+        "Karena since dipakai untuk titik awal waktu",
+        "Karena 2019 adalah kata kerja"
+      ],
+      "answers": [
+        "Karena since dipakai untuk titik awal waktu"
+      ],
+      "why": "Since + titik awal; for + lamanya.",
+      "whyWrong": {
+        "Karena 2019 adalah kata kerja": "2019 adalah angka tahun, bukan kata kerja.",
+        "Karena for lebih panjang": "Panjang kata tidak menentukan pilihan; yang menentukan adalah titik awal atau lamanya."
+      },
+      "context": "Di bagian pemasaran: seorang staf menyusun pengumuman produk baru."
+    },
+    {
+      "id": "prepositions:u53",
+      "concept": "prepositions",
+      "format": "WHY",
+      "diff": 1000,
+      "prompt": "Kenapa \"due by Friday\" bermakna tenggat paling lambat?",
+      "options": [
+        "Karena due berarti jam",
+        "Karena Friday kata kerja",
+        "Karena by menyatakan batas waktu paling lambat"
+      ],
+      "answers": [
+        "Karena by menyatakan batas waktu paling lambat"
+      ],
+      "why": "By + waktu = paling lambat.",
+      "whyWrong": {
+        "Karena Friday kata kerja": "Friday adalah nama hari, bukan kata kerja.",
+        "Karena due berarti jam": "Due berarti jatuh tempo, bukan jam."
+      },
+      "context": "Di bank: seorang nasabah mengisi formulir dibantu petugas."
+    },
+    {
+      "id": "prepositions:u54",
+      "concept": "prepositions",
+      "format": "WHY",
+      "diff": 1050,
+      "prompt": "Kenapa \"during the meeting\" dan bukan \"while the meeting\"?",
+      "options": [
+        "Karena during lebih sopan",
+        "Karena while diikuti klausa, sedangkan during diikuti kata benda",
+        "Karena meeting kata kerja"
+      ],
+      "answers": [
+        "Karena while diikuti klausa, sedangkan during diikuti kata benda"
+      ],
+      "why": "During + kata benda; while + klausa.",
+      "whyWrong": {
+        "Karena meeting kata kerja": "Meeting di sini kata benda (noun).",
+        "Karena during lebih sopan": "Kesopanan tidak menentukan pilihan; yang menentukan adalah jenis kata sesudahnya."
+      },
+      "context": "Di kantor pengiriman: seorang staf memberi tahu pelanggan status kiriman barangnya."
+    },
+    {
+      "id": "prepositions:u55",
+      "concept": "prepositions",
+      "format": "REWRITE",
+      "diff": 1050,
+      "prompt": "Mana kalimat yang benar? Posisi: kantor tutup pada hari libur nasional.",
+      "options": [
+        "The office is closed at public holidays.",
+        "The office is closed on public holidays.",
+        "The office is closed in public holidays."
+      ],
+      "answers": [
+        "The office is closed on public holidays."
+      ],
+      "why": "Hari libur memakai on.",
+      "whyWrong": {
+        "The office is closed at public holidays.": "\"at\" dipakai untuk titik waktu seperti jam.",
+        "The office is closed in public holidays.": "\"in\" dipakai untuk periode panjang seperti bulan."
+      },
+      "context": "Di meja resepsionis: petugas menjawab pertanyaan seorang tamu yang baru tiba."
+    },
+    {
+      "id": "prepositions:u56",
+      "concept": "prepositions",
+      "format": "REWRITE",
+      "diff": 1100,
+      "prompt": "Mana kalimat yang benar? Posisi: kami berterima kasih atas bantuan Anda.",
+      "options": [
+        "We are grateful of your help.",
+        "We are grateful at your help.",
+        "We are grateful for your help."
+      ],
+      "answers": [
+        "We are grateful for your help."
+      ],
+      "why": "Be grateful for: berterima kasih atas.",
+      "whyWrong": {
+        "We are grateful of your help.": "\"of\" tidak lazim dengan grateful.",
+        "We are grateful at your help.": "\"at\" tidak lazim dengan grateful."
+      },
+      "context": "Di ruang pelatihan: seorang instruktur menuliskan contoh kalimat di papan tulis."
+    },
+    {
+      "id": "prepositions:u57",
+      "concept": "prepositions",
+      "format": "MCQ",
+      "diff": 950,
+      "prompt": "The invoice must be paid ____ thirty days.",
+      "options": [
+        "since",
+        "at",
+        "within",
+        "on"
+      ],
+      "answers": [
+        "within"
+      ],
+      "why": "Within + durasi: dalam jangka.",
+      "whyWrong": {
+        "at": "\"at\" dipakai untuk titik waktu.",
+        "on": "\"on\" dipakai untuk hari dan tanggal.",
+        "since": "\"since\" menyatakan titik awal."
+      },
+      "context": "Di kantor pos: seorang petugas menjelaskan cara mengirim paket ke luar negeri."
+    },
+    {
+      "id": "prepositions:u58",
+      "concept": "prepositions",
+      "format": "MCQ",
+      "diff": 1000,
+      "prompt": "I am writing ____ reference to your advertisement.",
+      "options": [
+        "at",
+        "with",
+        "on",
+        "by"
+      ],
+      "answers": [
+        "with"
+      ],
+      "why": "With reference to: sehubungan dengan.",
+      "whyWrong": {
+        "at": "\"at reference\" tidak lazim.",
+        "on": "\"on reference\" tidak lazim.",
+        "by": "\"by reference\" tidak lazim."
+      },
+      "context": "Di klinik: resepsionis mencatat janji temu seorang pasien."
+    },
+    {
+      "id": "wordforms:u1",
+      "concept": "wordforms",
+      "format": "MCQ",
+      "diff": 950,
+      "prompt": "The company made a ____ decision to expand overseas.",
+      "options": [
+        "wise",
+        "wiseness",
+        "wisely",
+        "wisdom"
+      ],
+      "answers": [
+        "wise"
+      ],
+      "why": "Sebelum kata benda decision dibutuhkan kata sifat (adjective): wise.",
+      "whyWrong": {
+        "wisely": "\"wisely\" adalah kata keterangan (adverb) dan tidak menerangkan kata benda.",
+        "wisdom": "\"wisdom\" adalah kata benda (noun) dan tidak lazim di depan kata benda lain di sini.",
+        "wiseness": "\"wiseness\" adalah kata benda (noun) yang jarang dipakai dan bukan kata sifat."
+      },
+      "context": "Di kantor cabang: seorang asisten menulis email singkat kepada atasannya."
+    },
+    {
+      "id": "wordforms:u2",
+      "concept": "wordforms",
+      "format": "MCQ",
+      "diff": 950,
+      "prompt": "She answered the questions ____ during the interview.",
+      "options": [
+        "confidently",
+        "confident",
+        "confide",
+        "confidence"
+      ],
+      "answers": [
+        "confidently"
+      ],
+      "why": "Kata keterangan (adverb) menerangkan kata kerja answered: confidently.",
+      "whyWrong": {
+        "confident": "\"confident\" adalah kata sifat (adjective) dan tidak menerangkan kata kerja.",
+        "confidence": "\"confidence\" adalah kata benda (noun).",
+        "confide": "\"confide\" adalah kata kerja (verb) dan tidak cocok setelah objek the questions."
+      },
+      "context": "Di bagian keuangan: seorang akuntan memeriksa laporan sebelum dikirim."
+    },
+    {
+      "id": "wordforms:u3",
+      "concept": "wordforms",
+      "format": "MCQ",
+      "diff": 950,
+      "prompt": "Our new manager is very ____ with the filing system.",
+      "options": [
+        "familiar",
+        "familiarity",
+        "familiarize",
+        "familiarly"
+      ],
+      "answers": [
+        "familiar"
+      ],
+      "why": "Setelah is very dibutuhkan kata sifat (adjective): familiar.",
+      "whyWrong": {
+        "familiarly": "\"familiarly\" adalah kata keterangan (adverb).",
+        "familiarity": "\"familiarity\" adalah kata benda (noun).",
+        "familiarize": "\"familiarize\" adalah kata kerja (verb)."
+      },
+      "context": "Di ruang arsip: seorang staf mencari berkas lama untuk atasannya."
+    },
+    {
+      "id": "wordforms:u4",
+      "concept": "wordforms",
+      "format": "MCQ",
+      "diff": 950,
+      "prompt": "The ____ of the new software was completed last week.",
+      "options": [
+        "installation",
+        "installing",
+        "install",
+        "installed"
+      ],
+      "answers": [
+        "installation"
+      ],
+      "why": "Setelah the dibutuhkan kata benda (noun) yang menjadi subjek: installation.",
+      "whyWrong": {
+        "install": "\"install\" adalah kata kerja (verb).",
+        "installed": "\"installed\" adalah bentuk kata kerja atau kata sifat, bukan kata benda subjek.",
+        "installing": "\"installing\" bukan kata benda lazim di sini dan kurang cocok dengan was completed."
+      },
+      "context": "Di agen perjalanan: seorang staf menjelaskan paket wisata kepada calon pelanggan."
+    },
+    {
+      "id": "wordforms:u5",
+      "concept": "wordforms",
+      "format": "MCQ",
+      "diff": 1000,
+      "prompt": "Please read the ____ carefully before you sign the contract.",
+      "options": [
+        "instructive",
+        "instructions",
+        "instruct",
+        "instructively"
+      ],
+      "answers": [
+        "instructions"
+      ],
+      "why": "Setelah the dibutuhkan kata benda (noun) yang menjadi objek read: instructions.",
+      "whyWrong": {
+        "instruct": "\"instruct\" adalah kata kerja (verb).",
+        "instructive": "\"instructive\" adalah kata sifat (adjective) dan butuh kata benda sesudahnya.",
+        "instructively": "\"instructively\" adalah kata keterangan (adverb)."
+      },
+      "context": "Di bagian personalia: seorang staf menyiapkan dokumen untuk karyawan baru."
+    },
+    {
+      "id": "wordforms:u6",
+      "concept": "wordforms",
+      "format": "MCQ",
+      "diff": 1000,
+      "prompt": "The firm is known for its ____ customer service.",
+      "options": [
+        "except",
+        "exceptional",
+        "exceptionally",
+        "exception"
+      ],
+      "answers": [
+        "exceptional"
+      ],
+      "why": "Sebelum customer service dibutuhkan kata sifat (adjective): exceptional.",
+      "whyWrong": {
+        "exception": "\"exception\" adalah kata benda (noun).",
+        "exceptionally": "\"exceptionally\" adalah kata keterangan (adverb) dan lazim mendahului kata sifat.",
+        "except": "\"except\" adalah kata depan (preposition)."
+      },
+      "context": "Di kafetaria kantor: dua rekan membahas rencana acara akhir bulan."
+    },
+    {
+      "id": "wordforms:u7",
+      "concept": "wordforms",
+      "format": "MCQ",
+      "diff": 1000,
+      "prompt": "We need to ____ the budget before the end of the month.",
+      "options": [
+        "finally",
+        "finalize",
+        "final",
+        "finality"
+      ],
+      "answers": [
+        "finalize"
+      ],
+      "why": "Setelah to dibutuhkan kata kerja (verb): finalize.",
+      "whyWrong": {
+        "final": "\"final\" adalah kata sifat (adjective).",
+        "finally": "\"finally\" adalah kata keterangan (adverb).",
+        "finality": "\"finality\" adalah kata benda (noun)."
+      },
+      "context": "Di restoran: pelayan menjelaskan menu hari ini kepada rombongan tamu."
+    },
+    {
+      "id": "wordforms:u8",
+      "concept": "wordforms",
+      "format": "MCQ",
+      "diff": 1000,
+      "prompt": "The report was prepared by a team of ____ analysts.",
+      "options": [
+        "experience",
+        "experienced",
+        "experiencing",
+        "experiences"
+      ],
+      "answers": [
+        "experienced"
+      ],
+      "why": "Sebelum analysts dibutuhkan kata sifat (adjective): experienced.",
+      "whyWrong": {
+        "experience": "\"experience\" adalah kata benda (noun) atau kata kerja.",
+        "experiencing": "\"experiencing\" bermakna sedang mengalami dan tidak cocok menerangkan analysts.",
+        "experiences": "\"experiences\" adalah kata benda jamak (plural noun)."
+      },
+      "context": "Di ruang tunggu: seorang tamu membaca pengumuman yang ditempel di dinding."
+    },
+    {
+      "id": "wordforms:u9",
+      "concept": "wordforms",
+      "format": "MCQ",
+      "diff": 1000,
+      "prompt": "Sales have increased ____ over the past year.",
+      "options": [
+        "significant",
+        "significance",
+        "signify",
+        "significantly"
+      ],
+      "answers": [
+        "significantly"
+      ],
+      "why": "Kata keterangan (adverb) menerangkan have increased: significantly.",
+      "whyWrong": {
+        "significant": "\"significant\" adalah kata sifat (adjective).",
+        "significance": "\"significance\" adalah kata benda (noun).",
+        "signify": "\"signify\" adalah kata kerja (verb)."
+      },
+      "context": "Di ruang rapat kantor: seorang staf membaca ulang catatan sebelum presentasi dimulai."
+    },
+    {
+      "id": "wordforms:u10",
+      "concept": "wordforms",
+      "format": "MCQ",
+      "diff": 1000,
+      "prompt": "The ____ of the project depends on good teamwork.",
+      "options": [
+        "success",
+        "succeed",
+        "successful",
+        "successfully"
+      ],
+      "answers": [
+        "success"
+      ],
+      "why": "Setelah the dibutuhkan kata benda (noun) yang menjadi subjek: success.",
+      "whyWrong": {
+        "succeed": "\"succeed\" adalah kata kerja (verb).",
+        "successful": "\"successful\" adalah kata sifat (adjective).",
+        "successfully": "\"successfully\" adalah kata keterangan (adverb)."
+      },
+      "context": "Di gudang: seorang pegawai mencatat barang yang baru datang."
+    },
+    {
+      "id": "wordforms:u11",
+      "concept": "wordforms",
+      "format": "MCQ",
+      "diff": 1000,
+      "prompt": "Mr. Park is ____ for managing the sales team.",
+      "options": [
+        "responsibility",
+        "respond",
+        "responsibly",
+        "responsible"
+      ],
+      "answers": [
+        "responsible"
+      ],
+      "why": "Setelah is dibutuhkan kata sifat (adjective): responsible.",
+      "whyWrong": {
+        "responsibly": "\"responsibly\" adalah kata keterangan (adverb).",
+        "responsibility": "\"responsibility\" adalah kata benda (noun).",
+        "respond": "\"respond\" adalah kata kerja (verb)."
+      },
+      "context": "Di stasiun: seorang petugas membacakan informasi jadwal kepada penumpang."
+    },
+    {
+      "id": "wordforms:u12",
+      "concept": "wordforms",
+      "format": "MCQ",
+      "diff": 1000,
+      "prompt": "The training session was both ____ and enjoyable.",
+      "options": [
+        "informatively",
+        "inform",
+        "informative",
+        "information"
+      ],
+      "answers": [
+        "informative"
+      ],
+      "why": "Sejajar dengan enjoyable (kata sifat): informative.",
+      "whyWrong": {
+        "information": "\"information\" adalah kata benda (noun).",
+        "inform": "\"inform\" adalah kata kerja (verb).",
+        "informatively": "\"informatively\" adalah kata keterangan (adverb)."
+      },
+      "context": "Di acara konferensi: panitia menyampaikan pengumuman kepada para peserta."
+    },
+    {
+      "id": "wordforms:u13",
+      "concept": "wordforms",
+      "format": "MCQ",
+      "diff": 1050,
+      "prompt": "The committee will ____ each application carefully.",
+      "options": [
+        "evaluator",
+        "evaluative",
+        "evaluate",
+        "evaluation"
+      ],
+      "answers": [
+        "evaluate"
+      ],
+      "why": "Setelah will dibutuhkan kata kerja (verb): evaluate.",
+      "whyWrong": {
+        "evaluation": "\"evaluation\" adalah kata benda (noun).",
+        "evaluative": "\"evaluative\" adalah kata sifat (adjective).",
+        "evaluator": "\"evaluator\" adalah kata benda (noun) yang berarti orang yang menilai."
+      },
+      "context": "Di rapat mingguan: seorang manajer meninjau agenda bersama timnya."
+    },
+    {
+      "id": "wordforms:u14",
+      "concept": "wordforms",
+      "format": "MCQ",
+      "diff": 1050,
+      "prompt": "Employees are ____ to submit their timesheets by Friday.",
+      "options": [
+        "requirement",
+        "require",
+        "required",
+        "requiring"
+      ],
+      "answers": [
+        "required"
+      ],
+      "why": "Pasif are + participle: are required to.",
+      "whyWrong": {
+        "require": "\"require\" adalah bentuk dasar dan tidak membentuk pasif dengan are.",
+        "requiring": "\"requiring\" membentuk makna aktif, bukan pasif.",
+        "requirement": "\"requirement\" adalah kata benda (noun)."
+      },
+      "context": "Di bandara: seorang penumpang membaca papan pengumuman sambil menunggu penerbangan."
+    },
+    {
+      "id": "wordforms:u15",
+      "concept": "wordforms",
+      "format": "MCQ",
+      "diff": 1050,
+      "prompt": "The hotel offers ____ rooms at reasonable prices.",
+      "options": [
+        "comforting",
+        "comfort",
+        "comfortable",
+        "comfortably"
+      ],
+      "answers": [
+        "comfortable"
+      ],
+      "why": "Sebelum rooms dibutuhkan kata sifat (adjective): comfortable.",
+      "whyWrong": {
+        "comfortably": "\"comfortably\" adalah kata keterangan (adverb).",
+        "comfort": "\"comfort\" adalah kata benda (noun) dan jarang mendahului rooms dalam makna ini.",
+        "comforting": "\"comforting\" bermakna menenangkan dan tidak cocok untuk kamar hotel."
+      },
+      "context": "Di toko: seorang pelanggan bertanya kepada pramuniaga tentang pesanannya."
+    },
+    {
+      "id": "wordforms:u16",
+      "concept": "wordforms",
+      "format": "MCQ",
+      "diff": 1050,
+      "prompt": "We were ____ by the quality of the presentation.",
+      "options": [
+        "impressive",
+        "impressively",
+        "impressed",
+        "impression"
+      ],
+      "answers": [
+        "impressed"
+      ],
+      "why": "Pasif was/were + participle dengan perasaan: impressed.",
+      "whyWrong": {
+        "impressive": "\"impressive\" adalah kata sifat yang menerangkan hal yang membuat terkesan, bukan orang yang terkesan.",
+        "impression": "\"impression\" adalah kata benda (noun).",
+        "impressively": "\"impressively\" adalah kata keterangan (adverb)."
+      },
+      "context": "Di pabrik: seorang penyelia memeriksa laporan produksi akhir shift."
+    },
+    {
+      "id": "wordforms:u17",
+      "concept": "wordforms",
+      "format": "MCQ",
+      "diff": 1050,
+      "prompt": "The ____ of employees has increased since last year.",
+      "options": [
+        "number",
+        "numerically",
+        "numb",
+        "numerous"
+      ],
+      "answers": [
+        "number"
+      ],
+      "why": "Setelah the dibutuhkan kata benda (noun): number.",
+      "whyWrong": {
+        "numerous": "\"numerous\" adalah kata sifat (adjective).",
+        "numerically": "\"numerically\" adalah kata keterangan (adverb).",
+        "numb": "\"numb\" adalah kata sifat yang berarti mati rasa."
+      },
+      "context": "Di ruang IT: seorang teknisi menjelaskan masalah jaringan kepada pengguna."
+    },
+    {
+      "id": "wordforms:u18",
+      "concept": "wordforms",
+      "format": "MCQ",
+      "diff": 1050,
+      "prompt": "Please ____ your seat belts during takeoff.",
+      "options": [
+        "fastening",
+        "fastener",
+        "fasten",
+        "fastened"
+      ],
+      "answers": [
+        "fasten"
+      ],
+      "why": "Kalimat perintah memakai kata kerja bentuk dasar: fasten.",
+      "whyWrong": {
+        "fastening": "\"fastening\" adalah bentuk -ing yang tidak membuka kalimat perintah.",
+        "fastened": "\"fastened\" adalah bentuk lampau atau participle.",
+        "fastener": "\"fastener\" adalah kata benda (noun)."
+      },
+      "context": "Di ruang kerja bersama: dua rekan berdiskusi soal jadwal proyek minggu ini."
+    },
+    {
+      "id": "wordforms:u19",
+      "concept": "wordforms",
+      "format": "MCQ",
+      "diff": 1050,
+      "prompt": "The proposal was ____ rejected by the board.",
+      "options": [
+        "unanimity",
+        "unanimousness",
+        "unanimous",
+        "unanimously"
+      ],
+      "answers": [
+        "unanimously"
+      ],
+      "why": "Kata keterangan (adverb) menerangkan rejected: unanimously.",
+      "whyWrong": {
+        "unanimous": "\"unanimous\" adalah kata sifat (adjective).",
+        "unanimity": "\"unanimity\" adalah kata benda (noun).",
+        "unanimousness": "\"unanimousness\" bukan bentuk yang lazim dipakai."
+      },
+      "context": "Di bagian pemasaran: seorang staf menyusun pengumuman produk baru."
+    },
+    {
+      "id": "wordforms:u20",
+      "concept": "wordforms",
+      "format": "MCQ",
+      "diff": 1050,
+      "prompt": "We are ____ to announce the opening of our new branch.",
+      "options": [
+        "pleased",
+        "pleasantly",
+        "pleasant",
+        "please"
+      ],
+      "answers": [
+        "pleased"
+      ],
+      "why": "Setelah are dibutuhkan kata sifat (adjective) berperasaan: pleased.",
+      "whyWrong": {
+        "please": "\"please\" adalah kata kerja (verb) atau kata seru.",
+        "pleasant": "\"pleasant\" menggambarkan hal yang menyenangkan, bukan perasaan pembicara.",
+        "pleasantly": "\"pleasantly\" adalah kata keterangan (adverb)."
+      },
+      "context": "Di bank: seorang nasabah mengisi formulir dibantu petugas."
+    },
+    {
+      "id": "wordforms:u21",
+      "concept": "wordforms",
+      "format": "MCQ",
+      "diff": 1100,
+      "prompt": "The ____ between the two companies ended last month.",
+      "options": [
+        "partnership",
+        "partner",
+        "partnering",
+        "partnered"
+      ],
+      "answers": [
+        "partnership"
+      ],
+      "why": "Setelah the dibutuhkan kata benda (noun) yang menjadi subjek: partnership.",
+      "whyWrong": {
+        "partner": "\"partner\" adalah satu mitra, bukan hubungan antara dua perusahaan.",
+        "partnered": "\"partnered\" adalah bentuk lampau kata kerja.",
+        "partnering": "\"partnering\" adalah bentuk -ing dan tidak lazim sebagai subjek di sini."
+      },
+      "context": "Di kantor pengiriman: seorang staf memberi tahu pelanggan status kiriman barangnya."
+    },
+    {
+      "id": "wordforms:u22",
+      "concept": "wordforms",
+      "format": "MCQ",
+      "diff": 1100,
+      "prompt": "It is ____ to arrive at least ten minutes early.",
+      "options": [
+        "advise",
+        "advisable",
+        "advisor",
+        "advisably"
+      ],
+      "answers": [
+        "advisable"
+      ],
+      "why": "Setelah It is dibutuhkan kata sifat (adjective): advisable.",
+      "whyWrong": {
+        "advise": "\"advise\" adalah kata kerja (verb).",
+        "advisor": "\"advisor\" adalah kata benda (noun) untuk orang.",
+        "advisably": "\"advisably\" adalah kata keterangan (adverb) yang jarang dipakai."
+      },
+      "context": "Di meja resepsionis: petugas menjawab pertanyaan seorang tamu yang baru tiba."
+    },
+    {
+      "id": "wordforms:u23",
+      "concept": "wordforms",
+      "format": "MCQ",
+      "diff": 1100,
+      "prompt": "The ____ analysis showed several areas for improvement.",
+      "options": [
+        "thoroughbred",
+        "thorough",
+        "thoroughly",
+        "thoroughness"
+      ],
+      "answers": [
+        "thorough"
+      ],
+      "why": "Sebelum analysis dibutuhkan kata sifat (adjective): thorough.",
+      "whyWrong": {
+        "thoroughly": "\"thoroughly\" adalah kata keterangan (adverb).",
+        "thoroughness": "\"thoroughness\" adalah kata benda (noun).",
+        "thoroughbred": "\"thoroughbred\" adalah kata benda untuk kuda berdarah murni."
+      },
+      "context": "Di ruang pelatihan: seorang instruktur menuliskan contoh kalimat di papan tulis."
+    },
+    {
+      "id": "wordforms:u24",
+      "concept": "wordforms",
+      "format": "MCQ",
+      "diff": 1100,
+      "prompt": "Customers are ____ satisfied with the new service.",
+      "options": [
+        "height",
+        "highly",
+        "high",
+        "heighten"
+      ],
+      "answers": [
+        "highly"
+      ],
+      "why": "Kata keterangan (adverb) menerangkan kata sifat satisfied: highly.",
+      "whyWrong": {
+        "high": "\"high\" adalah kata sifat atau keterangan tempat, bukan penerang satisfied dalam makna ini.",
+        "height": "\"height\" adalah kata benda (noun).",
+        "heighten": "\"heighten\" adalah kata kerja (verb)."
+      },
+      "context": "Di kantor pos: seorang petugas menjelaskan cara mengirim paket ke luar negeri."
+    },
+    {
+      "id": "wordforms:u25",
+      "concept": "wordforms",
+      "format": "MCQ",
+      "diff": 1100,
+      "prompt": "The manager gave a ____ of the new procedures.",
+      "options": [
+        "demonstrate",
+        "demonstrative",
+        "demonstrably",
+        "demonstration"
+      ],
+      "answers": [
+        "demonstration"
+      ],
+      "why": "Setelah a dibutuhkan kata benda (noun): demonstration.",
+      "whyWrong": {
+        "demonstrate": "\"demonstrate\" adalah kata kerja (verb).",
+        "demonstrative": "\"demonstrative\" adalah kata sifat (adjective).",
+        "demonstrably": "\"demonstrably\" adalah kata keterangan (adverb)."
+      },
+      "context": "Di klinik: resepsionis mencatat janji temu seorang pasien."
+    },
+    {
+      "id": "wordforms:u26",
+      "concept": "wordforms",
+      "format": "MCQ",
+      "diff": 1100,
+      "prompt": "Her ____ to the company is greatly appreciated.",
+      "options": [
+        "dedicate",
+        "dedicatedly",
+        "dedication",
+        "dedicated"
+      ],
+      "answers": [
+        "dedication"
+      ],
+      "why": "Setelah her dibutuhkan kata benda (noun): dedication.",
+      "whyWrong": {
+        "dedicate": "\"dedicate\" adalah kata kerja (verb).",
+        "dedicated": "\"dedicated\" adalah kata sifat (adjective) dan tidak menjadi subjek tanpa kata benda.",
+        "dedicatedly": "\"dedicatedly\" adalah kata keterangan (adverb)."
+      },
+      "context": "Di kantor konsultan: seorang analis menyiapkan ringkasan untuk klien."
+    },
+    {
+      "id": "wordforms:u27",
+      "concept": "wordforms",
+      "format": "MCQ",
+      "diff": 1100,
+      "prompt": "The software is ____ to all employees.",
+      "options": [
+        "availability",
+        "availably",
+        "avail",
+        "available"
+      ],
+      "answers": [
+        "available"
+      ],
+      "why": "Setelah is dibutuhkan kata sifat (adjective): available.",
+      "whyWrong": {
+        "availability": "\"availability\" adalah kata benda (noun).",
+        "avail": "\"avail\" adalah kata kerja (verb).",
+        "availably": "\"availably\" bukan kata yang lazim."
+      },
+      "context": "Di hotel: petugas front office menjelaskan fasilitas kepada tamu yang baru check-in."
+    },
+    {
+      "id": "wordforms:u28",
+      "concept": "wordforms",
+      "format": "MCQ",
+      "diff": 1100,
+      "prompt": "Several ____ applied for the position of sales manager.",
+      "options": [
+        "candidate",
+        "candidacy",
+        "candidly",
+        "candidates"
+      ],
+      "answers": [
+        "candidates"
+      ],
+      "why": "Several + kata benda jamak: candidates.",
+      "whyWrong": {
+        "candidate": "\"candidate\" tunggal tidak cocok dengan several.",
+        "candidacy": "\"candidacy\" adalah kata benda abstrak yang bukan orang.",
+        "candidly": "\"candidly\" adalah kata keterangan (adverb)."
+      },
+      "context": "Di kelas bahasa Inggris: seorang murid membaca kalimat latihan dengan suara keras."
+    },
+    {
+      "id": "wordforms:u29",
+      "concept": "wordforms",
+      "format": "MCQ",
+      "diff": 1150,
+      "prompt": "The ____ of the contract was extended by six months.",
+      "options": [
+        "during",
+        "durable",
+        "duration",
+        "duly"
+      ],
+      "answers": [
+        "duration"
+      ],
+      "why": "Setelah the dibutuhkan kata benda (noun): duration.",
+      "whyWrong": {
+        "durable": "\"durable\" adalah kata sifat (adjective).",
+        "duly": "\"duly\" adalah kata keterangan (adverb).",
+        "during": "\"during\" adalah kata depan (preposition)."
+      },
+      "context": "Di perpustakaan kantor: seorang karyawan menyalin informasi dari sebuah brosur."
+    },
+    {
+      "id": "wordforms:u30",
+      "concept": "wordforms",
+      "format": "MCQ",
+      "diff": 1150,
+      "prompt": "Her proposal was ____ received by the committee.",
+      "options": [
+        "favor",
+        "favorably",
+        "favorite",
+        "favorable"
+      ],
+      "answers": [
+        "favorably"
+      ],
+      "why": "Kata keterangan (adverb) menerangkan received: favorably.",
+      "whyWrong": {
+        "favorable": "\"favorable\" adalah kata sifat (adjective).",
+        "favor": "\"favor\" adalah kata benda atau kata kerja.",
+        "favorite": "\"favorite\" adalah kata sifat atau kata benda."
+      },
+      "context": "Di toko buku: seorang pembeli bertanya tentang buku yang baru terbit."
+    },
+    {
+      "id": "wordforms:u31",
+      "concept": "wordforms",
+      "format": "MCQ",
+      "diff": 1150,
+      "prompt": "The ____ to the building is restricted to authorized personnel.",
+      "options": [
+        "accessible",
+        "accessibly",
+        "access",
+        "accessing"
+      ],
+      "answers": [
+        "access"
+      ],
+      "why": "Setelah the dibutuhkan kata benda (noun) yang menjadi subjek: access.",
+      "whyWrong": {
+        "accessible": "\"accessible\" adalah kata sifat (adjective).",
+        "accessibly": "\"accessibly\" adalah kata keterangan (adverb).",
+        "accessing": "\"accessing\" adalah bentuk -ing yang tidak lazim sebagai subjek di sini."
+      },
+      "context": "Di kantor cabang: seorang asisten menulis email singkat kepada atasannya."
+    },
+    {
+      "id": "wordforms:u32",
+      "concept": "wordforms",
+      "format": "MCQ",
+      "diff": 1150,
+      "prompt": "Mr. Yamada is a very ____ negotiator.",
+      "options": [
+        "skills",
+        "skillfully",
+        "skilled",
+        "skill"
+      ],
+      "answers": [
+        "skilled"
+      ],
+      "why": "Sebelum negotiator dibutuhkan kata sifat (adjective): skilled.",
+      "whyWrong": {
+        "skill": "\"skill\" adalah kata benda (noun).",
+        "skillfully": "\"skillfully\" adalah kata keterangan (adverb).",
+        "skills": "\"skills\" adalah kata benda jamak (plural noun)."
+      },
+      "context": "Di bagian keuangan: seorang akuntan memeriksa laporan sebelum dikirim."
+    },
+    {
+      "id": "wordforms:u33",
+      "concept": "wordforms",
+      "format": "MCQ",
+      "diff": 1150,
+      "prompt": "We need a more ____ way to process these forms.",
+      "options": [
+        "efficiently",
+        "efficiencies",
+        "efficient",
+        "efficiency"
+      ],
+      "answers": [
+        "efficient"
+      ],
+      "why": "Setelah more dan sebelum way dibutuhkan kata sifat (adjective): efficient.",
+      "whyWrong": {
+        "efficiency": "\"efficiency\" adalah kata benda (noun).",
+        "efficiently": "\"efficiently\" adalah kata keterangan (adverb).",
+        "efficiencies": "\"efficiencies\" adalah kata benda jamak (plural noun)."
+      },
+      "context": "Di ruang arsip: seorang staf mencari berkas lama untuk atasannya."
+    },
+    {
+      "id": "wordforms:u34",
+      "concept": "wordforms",
+      "format": "MCQ",
+      "diff": 1200,
+      "prompt": "The sales team met ____ to discuss the new targets.",
+      "options": [
+        "briefly",
+        "briefs",
+        "briefness",
+        "brief"
+      ],
+      "answers": [
+        "briefly"
+      ],
+      "why": "Kata keterangan (adverb) menerangkan met: briefly.",
+      "whyWrong": {
+        "brief": "\"brief\" adalah kata sifat atau kata benda.",
+        "briefness": "\"briefness\" adalah kata benda (noun).",
+        "briefs": "\"briefs\" adalah kata benda jamak (plural noun)."
+      },
+      "context": "Di agen perjalanan: seorang staf menjelaskan paket wisata kepada calon pelanggan."
+    },
+    {
+      "id": "wordforms:u35",
+      "concept": "wordforms",
+      "format": "MCQ",
+      "diff": 1200,
+      "prompt": "The new policy is ____ to improve productivity.",
+      "options": [
+        "expectation",
+        "expected",
+        "expect",
+        "expectantly"
+      ],
+      "answers": [
+        "expected"
+      ],
+      "why": "Pasif is expected to: diharapkan.",
+      "whyWrong": {
+        "expect": "\"expect\" adalah bentuk dasar yang tidak membentuk pasif dengan is.",
+        "expectation": "\"expectation\" adalah kata benda (noun).",
+        "expectantly": "\"expectantly\" adalah kata keterangan (adverb)."
+      },
+      "context": "Di bagian personalia: seorang staf menyiapkan dokumen untuk karyawan baru."
+    },
+    {
+      "id": "wordforms:u36",
+      "concept": "wordforms",
+      "format": "MCQ",
+      "diff": 1200,
+      "prompt": "A ____ analysis of the data will be provided next week.",
+      "options": [
+        "detail",
+        "detailing",
+        "detailed",
+        "details"
+      ],
+      "answers": [
+        "detailed"
+      ],
+      "why": "Sebelum analysis dibutuhkan kata sifat (adjective): detailed.",
+      "whyWrong": {
+        "detail": "\"detail\" adalah kata benda (noun) atau kata kerja.",
+        "detailing": "\"detailing\" adalah bentuk -ing.",
+        "details": "\"details\" adalah kata benda jamak (plural noun)."
+      },
+      "context": "Di kafetaria kantor: dua rekan membahas rencana acara akhir bulan."
+    },
+    {
+      "id": "wordforms:u37",
+      "concept": "wordforms",
+      "format": "MCQ",
+      "diff": 1200,
+      "prompt": "The new regulations are ____ complicated for small businesses.",
+      "options": [
+        "unnecessarily",
+        "necessitate",
+        "necessity",
+        "unnecessary"
+      ],
+      "answers": [
+        "unnecessarily"
+      ],
+      "why": "Kata keterangan (adverb) menerangkan kata sifat complicated: unnecessarily.",
+      "whyWrong": {
+        "unnecessary": "\"unnecessary\" adalah kata sifat (adjective).",
+        "necessity": "\"necessity\" adalah kata benda (noun).",
+        "necessitate": "\"necessitate\" adalah kata kerja (verb)."
+      },
+      "context": "Di restoran: pelayan menjelaskan menu hari ini kepada rombongan tamu."
+    },
+    {
+      "id": "wordforms:u38",
+      "concept": "wordforms",
+      "format": "MCQ",
+      "diff": 1250,
+      "prompt": "Mr. Chen is ____ of the department's budget.",
+      "options": [
+        "chargeable",
+        "charged",
+        "charging",
+        "in charge"
+      ],
+      "answers": [
+        "in charge"
+      ],
+      "why": "Be in charge of: bertanggung jawab atas.",
+      "whyWrong": {
+        "charging": "\"charging\" tidak membentuk ungkapan tetap dengan of.",
+        "charged": "\"charged\" tidak membentuk ungkapan dengan of dalam makna ini.",
+        "chargeable": "\"chargeable\" tidak membentuk ungkapan dengan of dalam makna ini."
+      },
+      "context": "Di ruang tunggu: seorang tamu membaca pengumuman yang ditempel di dinding."
+    },
+    {
+      "id": "wordforms:u39",
+      "concept": "wordforms",
+      "format": "ERROR",
+      "diff": 1000,
+      "prompt": "Mana bagian yang salah? \"The company wants to hire a skillfully engineer.\"",
+      "options": [
+        "The company",
+        "wants to hire",
+        "a",
+        "skillfully engineer"
+      ],
+      "answers": [
+        "skillfully engineer"
+      ],
+      "why": "Sebelum engineer dibutuhkan kata sifat: skilled engineer.",
+      "whyWrong": {
+        "The company": "\"The company\" benar sebagai subjek.",
+        "wants to hire": "\"wants to hire\" benar sebagai kata kerja.",
+        "a": "\"a\" benar sebagai artikel sebelum kata sifat berkonsonan."
+      },
+      "context": "Di ruang rapat kantor: seorang staf membaca ulang catatan sebelum presentasi dimulai."
+    },
+    {
+      "id": "wordforms:u40",
+      "concept": "wordforms",
+      "format": "ERROR",
+      "diff": 1050,
+      "prompt": "Mana bagian yang salah? \"Sales have increased significant this year.\"",
+      "options": [
+        "Sales",
+        "have increased",
+        "significant",
+        "this year"
+      ],
+      "answers": [
+        "significant"
+      ],
+      "why": "Kata keterangan (adverb) menerangkan increased: significantly.",
+      "whyWrong": {
+        "Sales": "\"Sales\" benar sebagai subjek.",
+        "have increased": "\"have increased\" benar sebagai kata kerja.",
+        "this year": "\"this year\" benar sebagai keterangan waktu."
+      },
+      "context": "Di gudang: seorang pegawai mencatat barang yang baru datang."
+    },
+    {
+      "id": "wordforms:u41",
+      "concept": "wordforms",
+      "format": "ERROR",
+      "diff": 1100,
+      "prompt": "Mana bagian yang salah? \"The manager gave us a clearly explanation of the process.\"",
+      "options": [
+        "The manager",
+        "gave us",
+        "a clearly explanation",
+        "of the process"
+      ],
+      "answers": [
+        "a clearly explanation"
+      ],
+      "why": "Sebelum explanation dibutuhkan kata sifat: a clear explanation.",
+      "whyWrong": {
+        "The manager": "\"The manager\" benar sebagai subjek.",
+        "gave us": "\"gave us\" benar sebagai kata kerja.",
+        "of the process": "\"of the process\" benar sebagai pelengkap."
+      },
+      "context": "Di stasiun: seorang petugas membacakan informasi jadwal kepada penumpang."
+    },
+    {
+      "id": "wordforms:u42",
+      "concept": "wordforms",
+      "format": "ERROR",
+      "diff": 1100,
+      "prompt": "Mana bagian yang salah? \"Her responsible for the project is very important.\"",
+      "options": [
+        "Her",
+        "responsible",
+        "for the project",
+        "is very important"
+      ],
+      "answers": [
+        "responsible"
+      ],
+      "why": "Setelah her dibutuhkan kata benda: Her responsibility.",
+      "whyWrong": {
+        "Her": "\"Her\" benar sebagai kata ganti milik.",
+        "for the project": "\"for the project\" benar sebagai pelengkap.",
+        "is very important": "\"is very important\" benar sebagai predikat."
+      },
+      "context": "Di acara konferensi: panitia menyampaikan pengumuman kepada para peserta."
+    },
+    {
+      "id": "wordforms:u43",
+      "concept": "wordforms",
+      "format": "ERROR",
+      "diff": 1150,
+      "prompt": "Mana bagian yang salah? \"We were please with the results of the survey.\"",
+      "options": [
+        "We were",
+        "please",
+        "with",
+        "the results"
+      ],
+      "answers": [
+        "please"
+      ],
+      "why": "Setelah were dibutuhkan kata sifat: pleased.",
+      "whyWrong": {
+        "We were": "\"We were\" benar.",
+        "with": "\"with\" benar sebagai kata depan.",
+        "the results": "\"the results\" benar sebagai objek."
+      },
+      "context": "Di rapat mingguan: seorang manajer meninjau agenda bersama timnya."
+    },
+    {
+      "id": "wordforms:u44",
+      "concept": "wordforms",
+      "format": "ERROR",
+      "diff": 1200,
+      "prompt": "Mana bagian yang salah? \"The importance of this meeting cannot be overestimation.\"",
+      "options": [
+        "The importance",
+        "of this meeting",
+        "cannot be",
+        "overestimation"
+      ],
+      "answers": [
+        "overestimation"
+      ],
+      "why": "Setelah cannot be dibutuhkan participle: overestimated.",
+      "whyWrong": {
+        "The importance": "\"The importance\" benar sebagai subjek.",
+        "of this meeting": "\"of this meeting\" benar sebagai pelengkap.",
+        "cannot be": "\"cannot be\" benar sebagai bentuk pasif."
+      },
+      "context": "Di bandara: seorang penumpang membaca papan pengumuman sambil menunggu penerbangan."
+    },
+    {
+      "id": "wordforms:u45",
+      "concept": "wordforms",
+      "format": "WHY",
+      "diff": 1000,
+      "prompt": "Kenapa \"a successful meeting\" memakai successful, bukan success?",
+      "options": [
+        "Karena sebelum kata benda meeting dibutuhkan kata sifat (adjective)",
+        "Karena success lebih panjang",
+        "Karena meeting kata kerja"
+      ],
+      "answers": [
+        "Karena sebelum kata benda meeting dibutuhkan kata sifat (adjective)"
+      ],
+      "why": "Kata sifat menerangkan kata benda.",
+      "whyWrong": {
+        "Karena meeting kata kerja": "Meeting di sini kata benda (noun).",
+        "Karena success lebih panjang": "Panjang kata tidak menentukan bentuk kata."
+      },
+      "context": "Di toko: seorang pelanggan bertanya kepada pramuniaga tentang pesanannya."
+    },
+    {
+      "id": "wordforms:u46",
+      "concept": "wordforms",
+      "format": "WHY",
+      "diff": 1050,
+      "prompt": "Kenapa \"She speaks fluently\" memakai fluently, bukan fluent?",
+      "options": [
+        "Karena she jamak",
+        "Karena fluent kata benda",
+        "Karena kata keterangan (adverb) menerangkan kata kerja"
+      ],
+      "answers": [
+        "Karena kata keterangan (adverb) menerangkan kata kerja"
+      ],
+      "why": "Adverb menerangkan kata kerja.",
+      "whyWrong": {
+        "Karena she jamak": "She tunggal; masalahnya jenis kata yang menerangkan kata kerja.",
+        "Karena fluent kata benda": "Fluent adalah kata sifat (adjective), bukan kata benda."
+      },
+      "context": "Di pabrik: seorang penyelia memeriksa laporan produksi akhir shift."
+    },
+    {
+      "id": "wordforms:u47",
+      "concept": "wordforms",
+      "format": "WHY",
+      "diff": 1100,
+      "prompt": "Kenapa \"an increase in sales\" memakai increase (kata benda) setelah an?",
+      "options": [
+        "Karena in kata kerja",
+        "Karena sales kata sifat",
+        "Karena setelah artikel dibutuhkan kata benda atau frasa kata benda"
+      ],
+      "answers": [
+        "Karena setelah artikel dibutuhkan kata benda atau frasa kata benda"
+      ],
+      "why": "Artikel diikuti kata benda atau kata sifat + kata benda.",
+      "whyWrong": {
+        "Karena sales kata sifat": "Sales di sini kata benda (noun) jamak.",
+        "Karena in kata kerja": "In adalah kata depan (preposition), bukan kata kerja."
+      },
+      "context": "Di ruang IT: seorang teknisi menjelaskan masalah jaringan kepada pengguna."
+    },
+    {
+      "id": "wordforms:u48",
+      "concept": "wordforms",
+      "format": "REWRITE",
+      "diff": 1100,
+      "prompt": "Mana kalimat yang benar? Posisi: dia dengan hati-hati memeriksa angka-angkanya.",
+      "options": [
+        "She carefulness checked the figures.",
+        "She carefully checked the figures.",
+        "She careful checked the figures."
+      ],
+      "answers": [
+        "She carefully checked the figures."
+      ],
+      "why": "Kata keterangan (adverb) menerangkan kata kerja: carefully.",
+      "whyWrong": {
+        "She careful checked the figures.": "\"careful\" adalah kata sifat dan tidak menerangkan kata kerja.",
+        "She carefulness checked the figures.": "\"carefulness\" adalah kata benda (noun)."
+      },
+      "context": "Di ruang kerja bersama: dua rekan berdiskusi soal jadwal proyek minggu ini."
+    },
+    {
+      "id": "wordforms:u49",
+      "concept": "wordforms",
+      "format": "REWRITE",
+      "diff": 1150,
+      "prompt": "Mana kalimat yang benar? Posisi: pertumbuhan perusahaan itu sangat mengesankan.",
+      "options": [
+        "The growth of the company is impressive.",
+        "The grow of the company is impressive.",
+        "The growing of the company is impressively."
+      ],
+      "answers": [
+        "The growth of the company is impressive."
+      ],
+      "why": "Setelah the dibutuhkan kata benda: growth.",
+      "whyWrong": {
+        "The grow of the company is impressive.": "\"grow\" adalah kata kerja, bukan kata benda.",
+        "The growing of the company is impressively.": "\"impressively\" adalah kata keterangan dan tidak cocok setelah is."
+      },
+      "context": "Di bagian pemasaran: seorang staf menyusun pengumuman produk baru."
+    },
+    {
+      "id": "wordforms:u50",
+      "concept": "wordforms",
+      "format": "MCQ",
+      "diff": 1000,
+      "prompt": "The ____ of this job include answering phone calls and filing documents.",
+      "options": [
+        "duty",
+        "dutifully",
+        "dutiful",
+        "duties"
+      ],
+      "answers": [
+        "duties"
+      ],
+      "why": "Subjek jamak dengan include: duties.",
+      "whyWrong": {
+        "duty": "\"duty\" tunggal tidak cocok dengan include.",
+        "dutiful": "\"dutiful\" adalah kata sifat (adjective).",
+        "dutifully": "\"dutifully\" adalah kata keterangan (adverb)."
+      },
+      "context": "Di bank: seorang nasabah mengisi formulir dibantu petugas."
+    },
+    {
+      "id": "wordforms:u51",
+      "concept": "wordforms",
+      "format": "MCQ",
+      "diff": 1100,
+      "prompt": "We would like to express our ____ for your cooperation.",
+      "options": [
+        "appreciation",
+        "appreciate",
+        "appreciative",
+        "appreciatively"
+      ],
+      "answers": [
+        "appreciation"
+      ],
+      "why": "Setelah our dibutuhkan kata benda (noun): appreciation.",
+      "whyWrong": {
+        "appreciate": "\"appreciate\" adalah kata kerja (verb).",
+        "appreciative": "\"appreciative\" adalah kata sifat (adjective).",
+        "appreciatively": "\"appreciatively\" adalah kata keterangan (adverb)."
+      },
+      "context": "Di kantor pengiriman: seorang staf memberi tahu pelanggan status kiriman barangnya."
+    },
+    {
+      "id": "wordforms:u52",
+      "concept": "wordforms",
+      "format": "MCQ",
+      "diff": 1150,
+      "prompt": "The ____ of the new system saved us a lot of time.",
+      "options": [
+        "implementing",
+        "implement",
+        "implementation",
+        "implemented"
+      ],
+      "answers": [
+        "implementation"
+      ],
+      "why": "Setelah the dibutuhkan kata benda (noun) yang menjadi subjek: implementation.",
+      "whyWrong": {
+        "implement": "\"implement\" adalah kata kerja (verb).",
+        "implemented": "\"implemented\" adalah bentuk lampau atau participle.",
+        "implementing": "\"implementing\" bukan kata benda lazim sebagai subjek di sini."
+      },
+      "context": "Di meja resepsionis: petugas menjawab pertanyaan seorang tamu yang baru tiba."
+    },
+    {
+      "id": "wordforms:u53",
+      "concept": "wordforms",
+      "format": "MCQ",
+      "diff": 1200,
+      "prompt": "This is a ____ designed office chair.",
+      "options": [
+        "care",
+        "carefully",
+        "careful",
+        "caring"
+      ],
+      "answers": [
+        "carefully"
+      ],
+      "why": "Kata keterangan (adverb) menerangkan participle designed: carefully.",
+      "whyWrong": {
+        "careful": "\"careful\" adalah kata sifat (adjective) yang tidak menerangkan participle.",
+        "care": "\"care\" adalah kata benda (noun).",
+        "caring": "\"caring\" bermakna peduli dan tidak cocok menerangkan designed."
+      },
+      "context": "Di ruang pelatihan: seorang instruktur menuliskan contoh kalimat di papan tulis."
+    },
+    {
+      "id": "wordforms:u54",
+      "concept": "wordforms",
+      "format": "MCQ",
+      "diff": 1000,
+      "prompt": "The ____ staff at the hotel made our stay enjoyable.",
+      "options": [
+        "friendly",
+        "friend",
+        "friendlily",
+        "friendship"
+      ],
+      "answers": [
+        "friendly"
+      ],
+      "why": "Sebelum staff dibutuhkan kata sifat (adjective): friendly.",
+      "whyWrong": {
+        "friend": "\"friend\" adalah kata benda (noun).",
+        "friendship": "\"friendship\" adalah kata benda (noun).",
+        "friendlily": "\"friendlily\" bukan bentuk yang lazim."
+      },
+      "context": "Di kantor pos: seorang petugas menjelaskan cara mengirim paket ke luar negeri."
     }
   ],
   "istilah": {
