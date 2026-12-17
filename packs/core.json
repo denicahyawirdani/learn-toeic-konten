@@ -1054,6 +1054,43 @@
         "hint": "Revenue adalah total sebelum biaya; yang tersisa setelah biaya adalah profit."
       },
       "ringkas": "Hafalkan kata bisnis bersama arti, jenis kata, dan kata yang mirip. Invoice meminta bayar, receipt bukti bayar. Revenue sebelum biaya, profit setelah biaya. Fare untuk ongkos perjalanan, fee untuk jasa, price untuk barang."
+    },
+    {
+      "id": "wordfamily",
+      "name": "Keluarga kata (word families)",
+      "bab": "Kosakata TOEIC (Part 5)",
+      "prereq": [
+        "wordforms"
+      ],
+      "tujuan": "Satu akar kata melahirkan kata-kata lain lewat imbuhan: construct, construction, constructive, constructively. Soal TOEIC sering menyodorkan satu keluarga sekaligus dan meminta kata yang tepat di titik kosong. Dengan mengenali imbuhan (-tion, -ive, -ly, un-), kamu bisa menebak kelas kata dan arti tanpa menghafal satu-satu.",
+      "contoh": [
+        {
+          "text": "construct → construction",
+          "ipa": "",
+          "note": "-tion mengubah kata kerja menjadi kata benda (noun)"
+        },
+        {
+          "text": "construction → constructive",
+          "ipa": "",
+          "note": "-ive membentuk kata sifat (adjective): berguna membangun"
+        },
+        {
+          "text": "constructive → constructively",
+          "ipa": "",
+          "note": "-ly membentuk kata keterangan (adverb)"
+        }
+      ],
+      "cek": {
+        "q": "Apa yang paling membantu menentukan kelas kata sebuah turunan (misalnya constructive)?",
+        "opts": [
+          "Akhirannya (imbuhan), misalnya -ive biasanya kata sifat",
+          "Panjang katanya",
+          "Huruf pertamanya"
+        ],
+        "a": 0,
+        "hint": "Lihat imbuhan di ujung kata."
+      },
+      "ringkas": "Kenali akar dan imbuhannya; imbuhan memberi petunjuk kelas kata dan arti turunan, lalu cocokkan dengan fungsi di titik kosong."
     }
   ],
   "bank": [
@@ -15528,6 +15565,33 @@
         "en": "preposition",
         "arti": "kata penghubung seperti for, on, by, in; misalnya discount on orders"
       }
+    ],
+    "wordfamily": [
+      {
+        "id": "kata benda",
+        "en": "noun",
+        "arti": "nama orang, benda, atau tempat, misalnya construction"
+      },
+      {
+        "id": "kata kerja",
+        "en": "verb",
+        "arti": "kata yang menyatakan perbuatan, misalnya construct"
+      },
+      {
+        "id": "kata sifat",
+        "en": "adjective",
+        "arti": "menjelaskan kata benda, misalnya constructive"
+      },
+      {
+        "id": "kata keterangan",
+        "en": "adverb",
+        "arti": "menjelaskan kata kerja atau sifat, misalnya constructively"
+      },
+      {
+        "id": "imbuhan",
+        "en": "affix",
+        "arti": "awalan atau akhiran yang membentuk kata baru dari akar, misalnya -tion, -ive, un-"
+      }
     ]
   },
   "dict": [
@@ -16817,6 +16881,25 @@
         [
           "The fare is $3, but the fee is $20.",
           "fare untuk ongkos perjalanan, fee untuk bayaran jasa"
+        ]
+      ]
+    },
+    {
+      "concept": "wordfamily",
+      "title": "Keluarga kata (word families)",
+      "alias": "keluarga kata word family imbuhan akhiran awalan prefix suffix turunan kata",
+      "ex": [
+        [
+          "construct (verb) → construction (noun)",
+          ""
+        ],
+        [
+          "construct → constructive (adjective)",
+          ""
+        ],
+        [
+          "constructive → constructively (adverb)",
+          ""
         ]
       ]
     }
@@ -37030,9 +37113,9 @@
     },
     {
       "id": "wordfamily.mcq3",
-      "concept": "wordforms",
+      "concept": "wordfamily",
       "format": "MCQ",
-      "idPattern": "wordforms:fam3:{id}",
+      "idPattern": "wordfamily:fam3:{id}",
       "prompt": "{s}",
       "answer": "{a}",
       "options": [
@@ -40255,9 +40338,9 @@
     },
     {
       "id": "wordfamily.mcq4",
-      "concept": "wordforms",
+      "concept": "wordfamily",
       "format": "MCQ",
-      "idPattern": "wordforms:fam4:{id}",
+      "idPattern": "wordfamily:fam4:{id}",
       "prompt": "{s}",
       "answer": "{a}",
       "options": [
