@@ -27308,6 +27308,1947 @@
         "did we signed": "\"did we signed\" salah karena setelah did bentuk dasar."
       },
       "context": "Di bandara: seorang penumpang membaca papan pengumuman sambil menunggu penerbangan."
+    },
+    {
+      "id": "pronouns:u1",
+      "concept": "pronouns",
+      "format": "MCQ",
+      "diff": 850,
+      "prompt": "The manager asked ____ to send the report.",
+      "options": [
+        "mine",
+        "my",
+        "me",
+        "I"
+      ],
+      "answers": [
+        "me"
+      ],
+      "why": "Setelah kata kerja dibutuhkan kata ganti objek: me.",
+      "whyWrong": {
+        "I": "\"I\" adalah kata ganti subjek.",
+        "my": "\"my\" adalah kata ganti milik yang butuh kata benda sesudahnya.",
+        "mine": "\"mine\" adalah kata ganti milik yang berdiri sendiri."
+      },
+      "context": "Di meja resepsionis: petugas menjawab pertanyaan seorang tamu yang baru tiba."
+    },
+    {
+      "id": "pronouns:u2",
+      "concept": "pronouns",
+      "format": "MCQ",
+      "diff": 850,
+      "prompt": "____ is the new assistant manager.",
+      "options": [
+        "Herself",
+        "Hers",
+        "Her",
+        "She"
+      ],
+      "answers": [
+        "She"
+      ],
+      "why": "Kata ganti subjek: She.",
+      "whyWrong": {
+        "Her": "\"Her\" adalah kata ganti objek atau milik.",
+        "Hers": "\"Hers\" adalah kata ganti milik yang berdiri sendiri.",
+        "Herself": "\"Herself\" adalah kata ganti refleksif."
+      },
+      "context": "Di ruang pelatihan: seorang instruktur menuliskan contoh kalimat di papan tulis."
+    },
+    {
+      "id": "pronouns:u3",
+      "concept": "pronouns",
+      "format": "MCQ",
+      "diff": 850,
+      "prompt": "This is ____ desk, and that one is yours.",
+      "options": [
+        "my",
+        "I",
+        "me",
+        "mine"
+      ],
+      "answers": [
+        "my"
+      ],
+      "why": "Sebelum kata benda dibutuhkan kata ganti milik: my.",
+      "whyWrong": {
+        "me": "\"me\" adalah kata ganti objek.",
+        "I": "\"I\" adalah kata ganti subjek.",
+        "mine": "\"mine\" berdiri sendiri tanpa kata benda sesudahnya."
+      },
+      "context": "Di kantor pos: seorang petugas menjelaskan cara mengirim paket ke luar negeri."
+    },
+    {
+      "id": "pronouns:u4",
+      "concept": "pronouns",
+      "format": "MCQ",
+      "diff": 850,
+      "prompt": "The clients are waiting for ____ in the lobby.",
+      "options": [
+        "us",
+        "we",
+        "our",
+        "ours"
+      ],
+      "answers": [
+        "us"
+      ],
+      "why": "Setelah kata depan dibutuhkan kata ganti objek: us.",
+      "whyWrong": {
+        "we": "\"we\" adalah kata ganti subjek.",
+        "our": "\"our\" butuh kata benda sesudahnya.",
+        "ours": "\"ours\" adalah kata ganti milik yang berdiri sendiri."
+      },
+      "context": "Di klinik: resepsionis mencatat janji temu seorang pasien."
+    },
+    {
+      "id": "pronouns:u5",
+      "concept": "pronouns",
+      "format": "MCQ",
+      "diff": 850,
+      "prompt": "Please give ____ the documents.",
+      "options": [
+        "them",
+        "theirs",
+        "they",
+        "their"
+      ],
+      "answers": [
+        "them"
+      ],
+      "why": "Setelah kata kerja give dibutuhkan kata ganti objek: them.",
+      "whyWrong": {
+        "they": "\"they\" adalah kata ganti subjek.",
+        "their": "\"their\" butuh kata benda sesudahnya.",
+        "theirs": "\"theirs\" adalah kata ganti milik yang berdiri sendiri."
+      },
+      "context": "Di kantor konsultan: seorang analis menyiapkan ringkasan untuk klien."
+    },
+    {
+      "id": "pronouns:u6",
+      "concept": "pronouns",
+      "format": "MCQ",
+      "diff": 900,
+      "prompt": "The decision was made by ____.",
+      "options": [
+        "them",
+        "they",
+        "themself",
+        "their"
+      ],
+      "answers": [
+        "them"
+      ],
+      "why": "Setelah by dibutuhkan kata ganti objek: them.",
+      "whyWrong": {
+        "they": "\"they\" adalah kata ganti subjek.",
+        "their": "\"their\" butuh kata benda sesudahnya.",
+        "themself": "\"themself\" bukan bentuk baku di sini."
+      },
+      "context": "Di hotel: petugas front office menjelaskan fasilitas kepada tamu yang baru check-in."
+    },
+    {
+      "id": "pronouns:u7",
+      "concept": "pronouns",
+      "format": "MCQ",
+      "diff": 900,
+      "prompt": "That laptop is not ____; it belongs to Mr. Park.",
+      "options": [
+        "my",
+        "I",
+        "mine",
+        "me"
+      ],
+      "answers": [
+        "mine"
+      ],
+      "why": "Kata ganti milik berdiri sendiri: mine.",
+      "whyWrong": {
+        "my": "\"my\" butuh kata benda sesudahnya.",
+        "me": "\"me\" adalah kata ganti objek.",
+        "I": "\"I\" adalah kata ganti subjek."
+      },
+      "context": "Di kelas bahasa Inggris: seorang murid membaca kalimat latihan dengan suara keras."
+    },
+    {
+      "id": "pronouns:u8",
+      "concept": "pronouns",
+      "format": "MCQ",
+      "diff": 900,
+      "prompt": "He prepared the presentation by ____.",
+      "options": [
+        "his",
+        "himself",
+        "he",
+        "him"
+      ],
+      "answers": [
+        "himself"
+      ],
+      "why": "By + refleksif (sendirian): himself.",
+      "whyWrong": {
+        "him": "\"him\" adalah kata ganti objek.",
+        "his": "\"his\" adalah kata ganti milik.",
+        "he": "\"he\" adalah kata ganti subjek."
+      },
+      "context": "Di perpustakaan kantor: seorang karyawan menyalin informasi dari sebuah brosur."
+    },
+    {
+      "id": "pronouns:u9",
+      "concept": "pronouns",
+      "format": "MCQ",
+      "diff": 900,
+      "prompt": "We finished the project ____.",
+      "options": [
+        "our",
+        "us",
+        "ourselves",
+        "we"
+      ],
+      "answers": [
+        "ourselves"
+      ],
+      "why": "Refleksif untuk subjek we: ourselves.",
+      "whyWrong": {
+        "us": "\"us\" adalah kata ganti objek.",
+        "our": "\"our\" butuh kata benda sesudahnya.",
+        "we": "\"we\" adalah kata ganti subjek."
+      },
+      "context": "Di toko buku: seorang pembeli bertanya tentang buku yang baru terbit."
+    },
+    {
+      "id": "pronouns:u10",
+      "concept": "pronouns",
+      "format": "MCQ",
+      "diff": 900,
+      "prompt": "The company announced ____ new policy yesterday.",
+      "options": [
+        "its",
+        "their's",
+        "it",
+        "it's"
+      ],
+      "answers": [
+        "its"
+      ],
+      "why": "Kata ganti milik untuk benda tunggal: its.",
+      "whyWrong": {
+        "it's": "\"it's\" adalah singkatan it is atau it has.",
+        "their's": "\"their's\" tidak ada dalam bahasa Inggris baku.",
+        "it": "\"it\" adalah kata ganti subjek atau objek."
+      },
+      "context": "Di kantor cabang: seorang asisten menulis email singkat kepada atasannya."
+    },
+    {
+      "id": "pronouns:u11",
+      "concept": "pronouns",
+      "format": "MCQ",
+      "diff": 900,
+      "prompt": "____ are interested in the job should apply online.",
+      "options": [
+        "Those whom",
+        "Those who",
+        "Who",
+        "They who"
+      ],
+      "answers": [
+        "Those who"
+      ],
+      "why": "Those who: mereka yang.",
+      "whyWrong": {
+        "Who": "\"Who\" tanpa pendahulu tidak cocok sebagai subjek di awal kalimat.",
+        "They who": "\"They who\" tidak lazim.",
+        "Those whom": "\"Those whom\" memakai bentuk objek whom yang tidak cocok sebagai subjek."
+      },
+      "context": "Di bagian keuangan: seorang akuntan memeriksa laporan sebelum dikirim."
+    },
+    {
+      "id": "pronouns:u12",
+      "concept": "pronouns",
+      "format": "MCQ",
+      "diff": 950,
+      "prompt": "Ms. Kim and ____ will attend the conference.",
+      "options": [
+        "mine",
+        "my",
+        "me",
+        "I"
+      ],
+      "answers": [
+        "I"
+      ],
+      "why": "Sebagai bagian dari subjek: I.",
+      "whyWrong": {
+        "me": "\"me\" adalah kata ganti objek.",
+        "my": "\"my\" butuh kata benda sesudahnya.",
+        "mine": "\"mine\" adalah kata ganti milik yang berdiri sendiri."
+      },
+      "context": "Di ruang arsip: seorang staf mencari berkas lama untuk atasannya."
+    },
+    {
+      "id": "pronouns:u13",
+      "concept": "pronouns",
+      "format": "MCQ",
+      "diff": 950,
+      "prompt": "The manager gave the report to Mr. Lee and ____.",
+      "options": [
+        "I",
+        "myself",
+        "me",
+        "my"
+      ],
+      "answers": [
+        "me"
+      ],
+      "why": "Setelah to dibutuhkan kata ganti objek: me.",
+      "whyWrong": {
+        "I": "\"I\" adalah kata ganti subjek.",
+        "my": "\"my\" butuh kata benda sesudahnya.",
+        "myself": "\"myself\" refleksif tidak cocok di sini."
+      },
+      "context": "Di agen perjalanan: seorang staf menjelaskan paket wisata kepada calon pelanggan."
+    },
+    {
+      "id": "pronouns:u14",
+      "concept": "pronouns",
+      "format": "MCQ",
+      "diff": 950,
+      "prompt": "Please let ____ know if you need anything.",
+      "options": [
+        "us",
+        "ours",
+        "we",
+        "our"
+      ],
+      "answers": [
+        "us"
+      ],
+      "why": "Setelah let dibutuhkan kata ganti objek: us.",
+      "whyWrong": {
+        "we": "\"we\" adalah kata ganti subjek.",
+        "our": "\"our\" butuh kata benda sesudahnya.",
+        "ours": "\"ours\" adalah kata ganti milik yang berdiri sendiri."
+      },
+      "context": "Di bagian personalia: seorang staf menyiapkan dokumen untuk karyawan baru."
+    },
+    {
+      "id": "pronouns:u15",
+      "concept": "pronouns",
+      "format": "MCQ",
+      "diff": 950,
+      "prompt": "Each employee must bring ____ own laptop.",
+      "options": [
+        "their's",
+        "his or her",
+        "they",
+        "them"
+      ],
+      "answers": [
+        "his or her"
+      ],
+      "why": "Each + tunggal: his or her.",
+      "whyWrong": {
+        "their's": "\"their's\" tidak ada dalam bahasa Inggris baku.",
+        "them": "\"them\" adalah kata ganti objek.",
+        "they": "\"they\" adalah kata ganti subjek."
+      },
+      "context": "Di kafetaria kantor: dua rekan membahas rencana acara akhir bulan."
+    },
+    {
+      "id": "pronouns:u16",
+      "concept": "pronouns",
+      "format": "MCQ",
+      "diff": 950,
+      "prompt": "The two companies share ____ resources.",
+      "options": [
+        "its",
+        "their",
+        "whose",
+        "his"
+      ],
+      "answers": [
+        "their"
+      ],
+      "why": "Dua perusahaan (jamak): their.",
+      "whyWrong": {
+        "its": "\"its\" untuk satu benda tunggal.",
+        "his": "\"his\" untuk laki-laki tunggal.",
+        "whose": "\"whose\" adalah kata ganti relatif."
+      },
+      "context": "Di restoran: pelayan menjelaskan menu hari ini kepada rombongan tamu."
+    },
+    {
+      "id": "pronouns:u17",
+      "concept": "pronouns",
+      "format": "MCQ",
+      "diff": 950,
+      "prompt": "The report is better than ____.",
+      "options": [
+        "my",
+        "me",
+        "I",
+        "mine"
+      ],
+      "answers": [
+        "mine"
+      ],
+      "why": "Perbandingan dengan kata ganti milik berdiri sendiri: mine.",
+      "whyWrong": {
+        "my": "\"my\" butuh kata benda sesudahnya.",
+        "me": "\"me\" adalah kata ganti objek.",
+        "I": "\"I\" adalah kata ganti subjek."
+      },
+      "context": "Di ruang tunggu: seorang tamu membaca pengumuman yang ditempel di dinding."
+    },
+    {
+      "id": "pronouns:u18",
+      "concept": "pronouns",
+      "format": "MCQ",
+      "diff": 1000,
+      "prompt": "Neither of the managers brought ____ laptop.",
+      "options": [
+        "their's",
+        "his or her",
+        "they",
+        "them"
+      ],
+      "answers": [
+        "his or her"
+      ],
+      "why": "Neither of tunggal: his or her.",
+      "whyWrong": {
+        "their's": "\"their's\" tidak ada dalam bahasa Inggris baku.",
+        "them": "\"them\" adalah kata ganti objek.",
+        "they": "\"they\" adalah kata ganti subjek."
+      },
+      "context": "Di ruang rapat kantor: seorang staf membaca ulang catatan sebelum presentasi dimulai."
+    },
+    {
+      "id": "pronouns:u19",
+      "concept": "pronouns",
+      "format": "MCQ",
+      "diff": 1000,
+      "prompt": "The new employees introduced ____ at the meeting.",
+      "options": [
+        "them",
+        "themselves",
+        "they",
+        "theirs"
+      ],
+      "answers": [
+        "themselves"
+      ],
+      "why": "Refleksif untuk subjek jamak: themselves.",
+      "whyWrong": {
+        "them": "\"them\" adalah kata ganti objek.",
+        "theirs": "\"theirs\" adalah kata ganti milik berdiri sendiri.",
+        "they": "\"they\" adalah kata ganti subjek."
+      },
+      "context": "Di gudang: seorang pegawai mencatat barang yang baru datang."
+    },
+    {
+      "id": "pronouns:u20",
+      "concept": "pronouns",
+      "format": "MCQ",
+      "diff": 1000,
+      "prompt": "The manager praised ____ for finishing early.",
+      "options": [
+        "us",
+        "our",
+        "we",
+        "ours"
+      ],
+      "answers": [
+        "us"
+      ],
+      "why": "Objek langsung: us.",
+      "whyWrong": {
+        "we": "\"we\" adalah kata ganti subjek.",
+        "our": "\"our\" butuh kata benda sesudahnya.",
+        "ours": "\"ours\" adalah kata ganti milik berdiri sendiri."
+      },
+      "context": "Di stasiun: seorang petugas membacakan informasi jadwal kepada penumpang."
+    },
+    {
+      "id": "pronouns:u21",
+      "concept": "pronouns",
+      "format": "MCQ",
+      "diff": 1000,
+      "prompt": "Is this umbrella ____, or does it belong to the client?",
+      "options": [
+        "yourself",
+        "you",
+        "your",
+        "yours"
+      ],
+      "answers": [
+        "yours"
+      ],
+      "why": "Kata ganti milik berdiri sendiri: yours.",
+      "whyWrong": {
+        "your": "\"your\" butuh kata benda sesudahnya.",
+        "you": "\"you\" adalah kata ganti subjek atau objek.",
+        "yourself": "\"yourself\" adalah kata ganti refleksif."
+      },
+      "context": "Di acara konferensi: panitia menyampaikan pengumuman kepada para peserta."
+    },
+    {
+      "id": "pronouns:u22",
+      "concept": "pronouns",
+      "format": "MCQ",
+      "diff": 1000,
+      "prompt": "The supervisor, ____ was out of the office, could not reply.",
+      "options": [
+        "whose",
+        "whom",
+        "which",
+        "who"
+      ],
+      "answers": [
+        "who"
+      ],
+      "why": "Subjek klausa relatif untuk orang: who.",
+      "whyWrong": {
+        "whom": "\"whom\" adalah bentuk objek.",
+        "whose": "\"whose\" menyatakan kepemilikan.",
+        "which": "\"which\" dipakai untuk benda."
+      },
+      "context": "Di rapat mingguan: seorang manajer meninjau agenda bersama timnya."
+    },
+    {
+      "id": "pronouns:u23",
+      "concept": "pronouns",
+      "format": "MCQ",
+      "diff": 1000,
+      "prompt": "The company ____ products are sold worldwide is based in Seoul.",
+      "options": [
+        "who",
+        "which",
+        "whom",
+        "whose"
+      ],
+      "answers": [
+        "whose"
+      ],
+      "why": "Kepemilikan: whose.",
+      "whyWrong": {
+        "who": "\"who\" dipakai sebagai subjek.",
+        "whom": "\"whom\" dipakai sebagai objek.",
+        "which": "\"which\" tidak menyatakan kepemilikan."
+      },
+      "context": "Di bandara: seorang penumpang membaca papan pengumuman sambil menunggu penerbangan."
+    },
+    {
+      "id": "pronouns:u24",
+      "concept": "pronouns",
+      "format": "MCQ",
+      "diff": 1050,
+      "prompt": "Please send the form to ____ is in charge of the budget.",
+      "options": [
+        "whatever",
+        "whichever",
+        "whoever",
+        "whomever"
+      ],
+      "answers": [
+        "whoever"
+      ],
+      "why": "Subjek klausa relatif tak tentu untuk orang: whoever.",
+      "whyWrong": {
+        "whomever": "\"whomever\" adalah bentuk objek.",
+        "whichever": "\"whichever\" menyatakan pilihan.",
+        "whatever": "\"whatever\" dipakai untuk benda."
+      },
+      "context": "Di toko: seorang pelanggan bertanya kepada pramuniaga tentang pesanannya."
+    },
+    {
+      "id": "pronouns:u25",
+      "concept": "pronouns",
+      "format": "MCQ",
+      "diff": 1050,
+      "prompt": "The customers, most of ____ were satisfied, filled in the survey.",
+      "options": [
+        "whom",
+        "whose",
+        "which",
+        "who"
+      ],
+      "answers": [
+        "whom"
+      ],
+      "why": "Setelah of dibutuhkan bentuk objek: whom.",
+      "whyWrong": {
+        "who": "\"who\" bentuk subjek tidak dipakai setelah of.",
+        "which": "\"which\" dipakai untuk benda.",
+        "whose": "\"whose\" menyatakan kepemilikan."
+      },
+      "context": "Di pabrik: seorang penyelia memeriksa laporan produksi akhir shift."
+    },
+    {
+      "id": "pronouns:u26",
+      "concept": "pronouns",
+      "format": "MCQ",
+      "diff": 1050,
+      "prompt": "The manager hired two assistants, ____ were trained last month.",
+      "options": [
+        "both of whom",
+        "whose both",
+        "both of which",
+        "who both"
+      ],
+      "answers": [
+        "both of whom"
+      ],
+      "why": "Setelah of untuk orang: both of whom.",
+      "whyWrong": {
+        "both of which": "\"both of which\" dipakai untuk benda.",
+        "who both": "\"who both\" tidak tata bahasa dalam pola ini.",
+        "whose both": "\"whose both\" tidak tata bahasa."
+      },
+      "context": "Di ruang IT: seorang teknisi menjelaskan masalah jaringan kepada pengguna."
+    },
+    {
+      "id": "pronouns:u27",
+      "concept": "pronouns",
+      "format": "MCQ",
+      "diff": 1050,
+      "prompt": "____ of the two proposals was approved.",
+      "options": [
+        "None",
+        "Neither",
+        "Neither of",
+        "Either of"
+      ],
+      "answers": [
+        "Neither"
+      ],
+      "why": "Neither + kata kerja tunggal: Neither was approved.",
+      "whyWrong": {
+        "None": "\"None\" lazimnya untuk lebih dari dua.",
+        "Neither of": "\"Neither of\" butuh benda jamak sesudahnya.",
+        "Either of": "\"Either of\" tidak sejalan dengan makna tidak disetujui."
+      },
+      "context": "Di ruang kerja bersama: dua rekan berdiskusi soal jadwal proyek minggu ini."
+    },
+    {
+      "id": "pronouns:u28",
+      "concept": "pronouns",
+      "format": "MCQ",
+      "diff": 1050,
+      "prompt": "We have two printers; ____ of them works.",
+      "options": [
+        "none",
+        "nobody",
+        "nothing",
+        "neither"
+      ],
+      "answers": [
+        "neither"
+      ],
+      "why": "Neither: tidak satu pun dari dua.",
+      "whyWrong": {
+        "none": "\"none\" lazimnya untuk lebih dari dua.",
+        "nobody": "\"nobody\" untuk orang.",
+        "nothing": "\"nothing\" untuk benda tak terhitung."
+      },
+      "context": "Di bagian pemasaran: seorang staf menyusun pengumuman produk baru."
+    },
+    {
+      "id": "pronouns:u29",
+      "concept": "pronouns",
+      "format": "MCQ",
+      "diff": 1100,
+      "prompt": "The workers ____ were absent will receive a notice.",
+      "options": [
+        "who",
+        "whom",
+        "which",
+        "whose"
+      ],
+      "answers": [
+        "who"
+      ],
+      "why": "Subjek klausa relatif untuk orang: who.",
+      "whyWrong": {
+        "whom": "\"whom\" adalah bentuk objek.",
+        "whose": "\"whose\" menyatakan kepemilikan.",
+        "which": "\"which\" dipakai untuk benda."
+      },
+      "context": "Di bank: seorang nasabah mengisi formulir dibantu petugas."
+    },
+    {
+      "id": "pronouns:u30",
+      "concept": "pronouns",
+      "format": "MCQ",
+      "diff": 1100,
+      "prompt": "Do you know ____ the new manager is?",
+      "options": [
+        "which",
+        "whom",
+        "who",
+        "whose"
+      ],
+      "answers": [
+        "who"
+      ],
+      "why": "Pertanyaan tidak langsung dengan subjek: who.",
+      "whyWrong": {
+        "whom": "\"whom\" adalah bentuk objek.",
+        "whose": "\"whose\" menyatakan kepemilikan.",
+        "which": "\"which\" butuh pilihan terbatas."
+      },
+      "context": "Di kantor pengiriman: seorang staf memberi tahu pelanggan status kiriman barangnya."
+    },
+    {
+      "id": "pronouns:u31",
+      "concept": "pronouns",
+      "format": "MCQ",
+      "diff": 1100,
+      "prompt": "He did all the work ____.",
+      "options": [
+        "him",
+        "he",
+        "his",
+        "himself"
+      ],
+      "answers": [
+        "himself"
+      ],
+      "why": "Refleksif penekanan: himself.",
+      "whyWrong": {
+        "him": "\"him\" adalah kata ganti objek.",
+        "his": "\"his\" adalah kata ganti milik.",
+        "he": "\"he\" adalah kata ganti subjek."
+      },
+      "context": "Di meja resepsionis: petugas menjawab pertanyaan seorang tamu yang baru tiba."
+    },
+    {
+      "id": "pronouns:u32",
+      "concept": "pronouns",
+      "format": "MCQ",
+      "diff": 1150,
+      "prompt": "The team leaders gave ____ the instructions.",
+      "options": [
+        "our",
+        "us",
+        "we",
+        "ours"
+      ],
+      "answers": [
+        "us"
+      ],
+      "why": "Objek tak langsung: us.",
+      "whyWrong": {
+        "we": "\"we\" adalah kata ganti subjek.",
+        "our": "\"our\" butuh kata benda sesudahnya.",
+        "ours": "\"ours\" adalah kata ganti milik berdiri sendiri."
+      },
+      "context": "Di ruang pelatihan: seorang instruktur menuliskan contoh kalimat di papan tulis."
+    },
+    {
+      "id": "pronouns:u33",
+      "concept": "pronouns",
+      "format": "MCQ",
+      "diff": 1150,
+      "prompt": "Mr. Kim's presentation was more detailed than ____.",
+      "options": [
+        "herself",
+        "she",
+        "hers",
+        "her"
+      ],
+      "answers": [
+        "hers"
+      ],
+      "why": "Perbandingan dengan kata ganti milik berdiri sendiri: hers.",
+      "whyWrong": {
+        "her": "\"her\" butuh kata benda sesudahnya.",
+        "she": "\"she\" adalah kata ganti subjek.",
+        "herself": "\"herself\" adalah kata ganti refleksif."
+      },
+      "context": "Di kantor pos: seorang petugas menjelaskan cara mengirim paket ke luar negeri."
+    },
+    {
+      "id": "pronouns:u34",
+      "concept": "pronouns",
+      "format": "ERROR",
+      "diff": 950,
+      "prompt": "Mana bagian yang salah? \"The manager gave the report to she.\"",
+      "options": [
+        "The manager",
+        "gave",
+        "the report",
+        "to she"
+      ],
+      "answers": [
+        "to she"
+      ],
+      "why": "Setelah to dibutuhkan kata ganti objek: her.",
+      "whyWrong": {
+        "The manager": "\"The manager\" benar sebagai subjek.",
+        "gave": "\"gave\" benar sebagai kata kerja.",
+        "the report": "\"the report\" benar sebagai objek."
+      },
+      "context": "Di klinik: resepsionis mencatat janji temu seorang pasien."
+    },
+    {
+      "id": "pronouns:u35",
+      "concept": "pronouns",
+      "format": "ERROR",
+      "diff": 1000,
+      "prompt": "Mana bagian yang salah? \"The company changed it's policy last year.\"",
+      "options": [
+        "The company",
+        "changed",
+        "it's",
+        "policy last year"
+      ],
+      "answers": [
+        "it's"
+      ],
+      "why": "Kata ganti milik: its.",
+      "whyWrong": {
+        "The company": "\"The company\" benar sebagai subjek.",
+        "changed": "\"changed\" benar sebagai predikat.",
+        "policy last year": "\"policy last year\" benar sebagai objek."
+      },
+      "context": "Di kantor konsultan: seorang analis menyiapkan ringkasan untuk klien."
+    },
+    {
+      "id": "pronouns:u36",
+      "concept": "pronouns",
+      "format": "WHY",
+      "diff": 900,
+      "prompt": "Kenapa \"The manager asked me\" memakai me, bukan I?",
+      "options": [
+        "Karena setelah kata kerja dibutuhkan kata ganti objek",
+        "Karena asked kata benda",
+        "Karena manager jamak"
+      ],
+      "answers": [
+        "Karena setelah kata kerja dibutuhkan kata ganti objek"
+      ],
+      "why": "Objek kata kerja memakai kata ganti objek.",
+      "whyWrong": {
+        "Karena manager jamak": "Manager tunggal; yang menentukan adalah posisi objek.",
+        "Karena asked kata benda": "Asked adalah kata kerja lampau."
+      },
+      "context": "Di hotel: petugas front office menjelaskan fasilitas kepada tamu yang baru check-in."
+    },
+    {
+      "id": "pronouns:u37",
+      "concept": "pronouns",
+      "format": "WHY",
+      "diff": 1000,
+      "prompt": "Kenapa \"Is this book yours?\" memakai yours, bukan your?",
+      "options": [
+        "Karena is kata benda",
+        "Karena tidak ada kata benda sesudahnya",
+        "Karena book jamak"
+      ],
+      "answers": [
+        "Karena tidak ada kata benda sesudahnya"
+      ],
+      "why": "Kata ganti milik berdiri sendiri tidak diikuti kata benda.",
+      "whyWrong": {
+        "Karena book jamak": "Book tunggal, bukan jamak.",
+        "Karena is kata benda": "Is adalah kata kerja."
+      },
+      "context": "Di kelas bahasa Inggris: seorang murid membaca kalimat latihan dengan suara keras."
+    },
+    {
+      "id": "pronouns:u38",
+      "concept": "pronouns",
+      "format": "REWRITE",
+      "diff": 1000,
+      "prompt": "Mana kalimat yang benar? Posisi: dia membuat laporan itu sendiri.",
+      "options": [
+        "She wrote the report she.",
+        "She wrote the report her.",
+        "She wrote the report herself."
+      ],
+      "answers": [
+        "She wrote the report herself."
+      ],
+      "why": "Refleksif: herself.",
+      "whyWrong": {
+        "She wrote the report her.": "\"her\" adalah kata ganti objek.",
+        "She wrote the report she.": "\"she\" adalah kata ganti subjek."
+      },
+      "context": "Di perpustakaan kantor: seorang karyawan menyalin informasi dari sebuah brosur."
+    },
+    {
+      "id": "pronouns:u39",
+      "concept": "pronouns",
+      "format": "MCQ",
+      "diff": 900,
+      "prompt": "Mr. Tanaka forgot ____ umbrella at the office.",
+      "options": [
+        "himself",
+        "he",
+        "his",
+        "him"
+      ],
+      "answers": [
+        "his"
+      ],
+      "why": "Sebelum kata benda dibutuhkan kata ganti milik: his.",
+      "whyWrong": {
+        "him": "\"him\" adalah kata ganti objek.",
+        "he": "\"he\" adalah kata ganti subjek.",
+        "himself": "\"himself\" adalah kata ganti refleksif."
+      },
+      "context": "Di toko buku: seorang pembeli bertanya tentang buku yang baru terbit."
+    },
+    {
+      "id": "pronouns:u40",
+      "concept": "pronouns",
+      "format": "MCQ",
+      "diff": 900,
+      "prompt": "The assistant sent ____ an email this morning.",
+      "options": [
+        "ours",
+        "our",
+        "we",
+        "us"
+      ],
+      "answers": [
+        "us"
+      ],
+      "why": "Objek tak langsung: us.",
+      "whyWrong": {
+        "we": "\"we\" adalah kata ganti subjek.",
+        "our": "\"our\" butuh kata benda sesudahnya.",
+        "ours": "\"ours\" adalah kata ganti milik berdiri sendiri."
+      },
+      "context": "Di kantor cabang: seorang asisten menulis email singkat kepada atasannya."
+    },
+    {
+      "id": "pronouns:u41",
+      "concept": "pronouns",
+      "format": "MCQ",
+      "diff": 950,
+      "prompt": "The clients liked ____ presentation very much.",
+      "options": [
+        "us",
+        "we",
+        "our",
+        "ours"
+      ],
+      "answers": [
+        "our"
+      ],
+      "why": "Sebelum kata benda dibutuhkan kata ganti milik: our.",
+      "whyWrong": {
+        "us": "\"us\" adalah kata ganti objek.",
+        "we": "\"we\" adalah kata ganti subjek.",
+        "ours": "\"ours\" berdiri sendiri tanpa kata benda sesudahnya."
+      },
+      "context": "Di bagian keuangan: seorang akuntan memeriksa laporan sebelum dikirim."
+    },
+    {
+      "id": "pronouns:u42",
+      "concept": "pronouns",
+      "format": "MCQ",
+      "diff": 1000,
+      "prompt": "You should check the figures ____ before submitting the report.",
+      "options": [
+        "you",
+        "your",
+        "yours",
+        "yourself"
+      ],
+      "answers": [
+        "yourself"
+      ],
+      "why": "Refleksif: yourself.",
+      "whyWrong": {
+        "you": "\"you\" adalah kata ganti subjek atau objek.",
+        "your": "\"your\" butuh kata benda sesudahnya.",
+        "yours": "\"yours\" adalah kata ganti milik berdiri sendiri."
+      },
+      "context": "Di ruang arsip: seorang staf mencari berkas lama untuk atasannya."
+    },
+    {
+      "id": "pronouns:u43",
+      "concept": "pronouns",
+      "format": "MCQ",
+      "diff": 1050,
+      "prompt": "The employees ____ desks are near the window will move next week.",
+      "options": [
+        "whom",
+        "who",
+        "which",
+        "whose"
+      ],
+      "answers": [
+        "whose"
+      ],
+      "why": "Kepemilikan: whose.",
+      "whyWrong": {
+        "who": "\"who\" dipakai sebagai subjek.",
+        "whom": "\"whom\" dipakai sebagai objek.",
+        "which": "\"which\" dipakai untuk benda."
+      },
+      "context": "Di agen perjalanan: seorang staf menjelaskan paket wisata kepada calon pelanggan."
+    },
+    {
+      "id": "conjunctions:u1",
+      "concept": "conjunctions",
+      "format": "MCQ",
+      "diff": 850,
+      "prompt": "I like coffee ____ I do not like tea.",
+      "options": [
+        "or",
+        "so",
+        "but",
+        "and"
+      ],
+      "answers": [
+        "but"
+      ],
+      "why": "Kontras: but.",
+      "whyWrong": {
+        "and": "\"and\" menambahkan hal sejalan.",
+        "or": "\"or\" menyatakan pilihan.",
+        "so": "\"so\" menyatakan akibat."
+      },
+      "context": "Di kelas bahasa Inggris: seorang murid membaca kalimat latihan dengan suara keras."
+    },
+    {
+      "id": "conjunctions:u2",
+      "concept": "conjunctions",
+      "format": "MCQ",
+      "diff": 850,
+      "prompt": "We have a meeting at nine ____ a lunch at noon.",
+      "options": [
+        "and",
+        "because",
+        "but",
+        "although"
+      ],
+      "answers": [
+        "and"
+      ],
+      "why": "Menambahkan: and.",
+      "whyWrong": {
+        "but": "\"but\" menyatakan kontras.",
+        "because": "\"because\" menyatakan sebab.",
+        "although": "\"although\" menyatakan kontras."
+      },
+      "context": "Di perpustakaan kantor: seorang karyawan menyalin informasi dari sebuah brosur."
+    },
+    {
+      "id": "conjunctions:u3",
+      "concept": "conjunctions",
+      "format": "MCQ",
+      "diff": 850,
+      "prompt": "Do you want tea ____ coffee?",
+      "options": [
+        "but",
+        "and",
+        "so",
+        "or"
+      ],
+      "answers": [
+        "or"
+      ],
+      "why": "Pilihan: or.",
+      "whyWrong": {
+        "and": "\"and\" menambahkan.",
+        "but": "\"but\" menyatakan kontras.",
+        "so": "\"so\" menyatakan akibat."
+      },
+      "context": "Di toko buku: seorang pembeli bertanya tentang buku yang baru terbit."
+    },
+    {
+      "id": "conjunctions:u4",
+      "concept": "conjunctions",
+      "format": "MCQ",
+      "diff": 850,
+      "prompt": "The store was closed, ____ we went home.",
+      "options": [
+        "but",
+        "although",
+        "or",
+        "so"
+      ],
+      "answers": [
+        "so"
+      ],
+      "why": "Akibat: so.",
+      "whyWrong": {
+        "but": "\"but\" menyatakan kontras.",
+        "or": "\"or\" menyatakan pilihan.",
+        "although": "\"although\" menyatakan kontras."
+      },
+      "context": "Di kantor cabang: seorang asisten menulis email singkat kepada atasannya."
+    },
+    {
+      "id": "conjunctions:u5",
+      "concept": "conjunctions",
+      "format": "MCQ",
+      "diff": 900,
+      "prompt": "He was late ____ the traffic was heavy.",
+      "options": [
+        "but",
+        "so",
+        "because",
+        "although"
+      ],
+      "answers": [
+        "because"
+      ],
+      "why": "Sebab: because.",
+      "whyWrong": {
+        "so": "\"so\" menyatakan akibat.",
+        "but": "\"but\" menyatakan kontras.",
+        "although": "\"although\" menyatakan kontras."
+      },
+      "context": "Di bagian keuangan: seorang akuntan memeriksa laporan sebelum dikirim."
+    },
+    {
+      "id": "conjunctions:u6",
+      "concept": "conjunctions",
+      "format": "MCQ",
+      "diff": 900,
+      "prompt": "____ it was raining, the event continued.",
+      "options": [
+        "Because",
+        "So",
+        "Although",
+        "Or"
+      ],
+      "answers": [
+        "Although"
+      ],
+      "why": "Kontras: Although.",
+      "whyWrong": {
+        "Because": "\"Because\" menyatakan sebab.",
+        "So": "\"So\" tidak membuka klausa kontras.",
+        "Or": "\"Or\" menyatakan pilihan."
+      },
+      "context": "Di ruang arsip: seorang staf mencari berkas lama untuk atasannya."
+    },
+    {
+      "id": "conjunctions:u7",
+      "concept": "conjunctions",
+      "format": "MCQ",
+      "diff": 900,
+      "prompt": "Please call me ____ you arrive.",
+      "options": [
+        "although",
+        "or",
+        "but",
+        "when"
+      ],
+      "answers": [
+        "when"
+      ],
+      "why": "Waktu: when.",
+      "whyWrong": {
+        "but": "\"but\" menyatakan kontras.",
+        "or": "\"or\" menyatakan pilihan.",
+        "although": "\"although\" menyatakan kontras."
+      },
+      "context": "Di agen perjalanan: seorang staf menjelaskan paket wisata kepada calon pelanggan."
+    },
+    {
+      "id": "conjunctions:u8",
+      "concept": "conjunctions",
+      "format": "MCQ",
+      "diff": 900,
+      "prompt": "You must finish the report ____ you leave the office.",
+      "options": [
+        "during",
+        "despite",
+        "because of",
+        "before"
+      ],
+      "answers": [
+        "before"
+      ],
+      "why": "Urutan waktu + klausa: before.",
+      "whyWrong": {
+        "during": "\"during\" dipakai dengan kata benda.",
+        "despite": "\"despite\" dipakai dengan kata benda.",
+        "because of": "\"because of\" dipakai dengan kata benda."
+      },
+      "context": "Di bagian personalia: seorang staf menyiapkan dokumen untuk karyawan baru."
+    },
+    {
+      "id": "conjunctions:u9",
+      "concept": "conjunctions",
+      "format": "MCQ",
+      "diff": 900,
+      "prompt": "We will start ____ everyone arrives.",
+      "options": [
+        "so",
+        "or",
+        "when",
+        "but"
+      ],
+      "answers": [
+        "when"
+      ],
+      "why": "Waktu: when.",
+      "whyWrong": {
+        "but": "\"but\" menyatakan kontras.",
+        "or": "\"or\" menyatakan pilihan.",
+        "so": "\"so\" menyatakan akibat."
+      },
+      "context": "Di kafetaria kantor: dua rekan membahas rencana acara akhir bulan."
+    },
+    {
+      "id": "conjunctions:u10",
+      "concept": "conjunctions",
+      "format": "MCQ",
+      "diff": 950,
+      "prompt": "She was tired, ____ she finished the report.",
+      "options": [
+        "so",
+        "but",
+        "or",
+        "because"
+      ],
+      "answers": [
+        "but"
+      ],
+      "why": "Kontras: but.",
+      "whyWrong": {
+        "because": "\"because\" menyatakan sebab.",
+        "so": "\"so\" menyatakan akibat.",
+        "or": "\"or\" menyatakan pilihan."
+      },
+      "context": "Di restoran: pelayan menjelaskan menu hari ini kepada rombongan tamu."
+    },
+    {
+      "id": "conjunctions:u11",
+      "concept": "conjunctions",
+      "format": "MCQ",
+      "diff": 950,
+      "prompt": "____ the weather was bad, we canceled the tour.",
+      "options": [
+        "Although",
+        "Because",
+        "However",
+        "Despite"
+      ],
+      "answers": [
+        "Because"
+      ],
+      "why": "Sebab dengan klausa: Because.",
+      "whyWrong": {
+        "Although": "\"Although\" menyatakan kontras.",
+        "Despite": "\"Despite\" diikuti kata benda.",
+        "However": "\"However\" adalah keterangan."
+      },
+      "context": "Di ruang tunggu: seorang tamu membaca pengumuman yang ditempel di dinding."
+    },
+    {
+      "id": "conjunctions:u12",
+      "concept": "conjunctions",
+      "format": "MCQ",
+      "diff": 950,
+      "prompt": "We can go by train ____ by bus.",
+      "options": [
+        "but",
+        "or",
+        "so",
+        "and"
+      ],
+      "answers": [
+        "or"
+      ],
+      "why": "Pilihan: or.",
+      "whyWrong": {
+        "and": "\"and\" menambahkan.",
+        "but": "\"but\" menyatakan kontras.",
+        "so": "\"so\" menyatakan akibat."
+      },
+      "context": "Di ruang rapat kantor: seorang staf membaca ulang catatan sebelum presentasi dimulai."
+    },
+    {
+      "id": "conjunctions:u13",
+      "concept": "conjunctions",
+      "format": "MCQ",
+      "diff": 950,
+      "prompt": "____ you submit the form, you will receive a confirmation.",
+      "options": [
+        "During",
+        "Despite",
+        "Once",
+        "Because of"
+      ],
+      "answers": [
+        "Once"
+      ],
+      "why": "Setelah klausa: Once.",
+      "whyWrong": {
+        "Despite": "\"Despite\" diikuti kata benda.",
+        "During": "\"During\" diikuti kata benda.",
+        "Because of": "\"Because of\" diikuti kata benda."
+      },
+      "context": "Di gudang: seorang pegawai mencatat barang yang baru datang."
+    },
+    {
+      "id": "conjunctions:u14",
+      "concept": "conjunctions",
+      "format": "MCQ",
+      "diff": 950,
+      "prompt": "I will wait here ____ the manager comes back.",
+      "options": [
+        "until",
+        "during",
+        "since",
+        "despite"
+      ],
+      "answers": [
+        "until"
+      ],
+      "why": "Sampai: until.",
+      "whyWrong": {
+        "during": "\"during\" diikuti kata benda.",
+        "despite": "\"despite\" diikuti kata benda.",
+        "since": "\"since\" menyatakan titik awal."
+      },
+      "context": "Di stasiun: seorang petugas membacakan informasi jadwal kepada penumpang."
+    },
+    {
+      "id": "conjunctions:u15",
+      "concept": "conjunctions",
+      "format": "MCQ",
+      "diff": 950,
+      "prompt": "He works hard, ____ he earns a good salary.",
+      "options": [
+        "but",
+        "although",
+        "or",
+        "so"
+      ],
+      "answers": [
+        "so"
+      ],
+      "why": "Akibat: so.",
+      "whyWrong": {
+        "but": "\"but\" menyatakan kontras.",
+        "or": "\"or\" menyatakan pilihan.",
+        "although": "\"although\" menyatakan kontras."
+      },
+      "context": "Di acara konferensi: panitia menyampaikan pengumuman kepada para peserta."
+    },
+    {
+      "id": "conjunctions:u16",
+      "concept": "conjunctions",
+      "format": "MCQ",
+      "diff": 1000,
+      "prompt": "____ she was new, she learned the system quickly.",
+      "options": [
+        "Although",
+        "Or",
+        "Because",
+        "So"
+      ],
+      "answers": [
+        "Although"
+      ],
+      "why": "Kontras: Although.",
+      "whyWrong": {
+        "Because": "\"Because\" menyatakan sebab.",
+        "So": "\"So\" tidak membuka klausa kontras.",
+        "Or": "\"Or\" menyatakan pilihan."
+      },
+      "context": "Di rapat mingguan: seorang manajer meninjau agenda bersama timnya."
+    },
+    {
+      "id": "conjunctions:u17",
+      "concept": "conjunctions",
+      "format": "MCQ",
+      "diff": 1000,
+      "prompt": "The meeting was canceled ____ the manager was ill.",
+      "options": [
+        "during",
+        "because",
+        "although",
+        "despite"
+      ],
+      "answers": [
+        "because"
+      ],
+      "why": "Sebab dengan klausa: because.",
+      "whyWrong": {
+        "despite": "\"despite\" diikuti kata benda.",
+        "during": "\"during\" diikuti kata benda.",
+        "although": "\"although\" menyatakan kontras."
+      },
+      "context": "Di bandara: seorang penumpang membaca papan pengumuman sambil menunggu penerbangan."
+    },
+    {
+      "id": "conjunctions:u18",
+      "concept": "conjunctions",
+      "format": "MCQ",
+      "diff": 1000,
+      "prompt": "We need to hire more staff ____ we cannot meet the demand.",
+      "options": [
+        "but",
+        "because of",
+        "during",
+        "or else"
+      ],
+      "answers": [
+        "or else"
+      ],
+      "why": "Or else: kalau tidak.",
+      "whyWrong": {
+        "but": "\"but\" menyatakan kontras.",
+        "because of": "\"because of\" diikuti kata benda.",
+        "during": "\"during\" diikuti kata benda."
+      },
+      "context": "Di toko: seorang pelanggan bertanya kepada pramuniaga tentang pesanannya."
+    },
+    {
+      "id": "conjunctions:u19",
+      "concept": "conjunctions",
+      "format": "MCQ",
+      "diff": 1000,
+      "prompt": "____ you have any questions, please call us.",
+      "options": [
+        "Because",
+        "If",
+        "Although",
+        "Unless"
+      ],
+      "answers": [
+        "If"
+      ],
+      "why": "Syarat: If.",
+      "whyWrong": {
+        "Unless": "\"Unless\" berarti kecuali.",
+        "Although": "\"Although\" menyatakan kontras.",
+        "Because": "\"Because\" menyatakan sebab."
+      },
+      "context": "Di pabrik: seorang penyelia memeriksa laporan produksi akhir shift."
+    },
+    {
+      "id": "conjunctions:u20",
+      "concept": "conjunctions",
+      "format": "MCQ",
+      "diff": 1000,
+      "prompt": "The project will fail ____ we get more funding.",
+      "options": [
+        "although",
+        "if",
+        "unless",
+        "because"
+      ],
+      "answers": [
+        "unless"
+      ],
+      "why": "Unless: kecuali jika.",
+      "whyWrong": {
+        "if": "\"if\" menyatakan syarat positif; maknanya terbalik.",
+        "although": "\"although\" menyatakan kontras.",
+        "because": "\"because\" menyatakan sebab."
+      },
+      "context": "Di ruang IT: seorang teknisi menjelaskan masalah jaringan kepada pengguna."
+    },
+    {
+      "id": "conjunctions:u21",
+      "concept": "conjunctions",
+      "format": "MCQ",
+      "diff": 1000,
+      "prompt": "____ the manager arrives, we cannot start the meeting.",
+      "options": [
+        "During",
+        "Until",
+        "Despite",
+        "Because of"
+      ],
+      "answers": [
+        "Until"
+      ],
+      "why": "Until: sampai.",
+      "whyWrong": {
+        "Despite": "\"Despite\" diikuti kata benda.",
+        "During": "\"During\" diikuti kata benda.",
+        "Because of": "\"Because of\" diikuti kata benda."
+      },
+      "context": "Di ruang kerja bersama: dua rekan berdiskusi soal jadwal proyek minggu ini."
+    },
+    {
+      "id": "conjunctions:u22",
+      "concept": "conjunctions",
+      "format": "MCQ",
+      "diff": 1000,
+      "prompt": "He studied hard ____ he could pass the exam.",
+      "options": [
+        "because",
+        "despite",
+        "so that",
+        "although"
+      ],
+      "answers": [
+        "so that"
+      ],
+      "why": "Tujuan: so that.",
+      "whyWrong": {
+        "because": "\"because\" menyatakan sebab.",
+        "although": "\"although\" menyatakan kontras.",
+        "despite": "\"despite\" diikuti kata benda."
+      },
+      "context": "Di bagian pemasaran: seorang staf menyusun pengumuman produk baru."
+    },
+    {
+      "id": "conjunctions:u23",
+      "concept": "conjunctions",
+      "format": "MCQ",
+      "diff": 1050,
+      "prompt": "____ the delay, the project was completed on time.",
+      "options": [
+        "Since",
+        "Despite",
+        "Although",
+        "Because"
+      ],
+      "answers": [
+        "Despite"
+      ],
+      "why": "Despite + kata benda.",
+      "whyWrong": {
+        "Although": "\"Although\" diikuti klausa.",
+        "Because": "\"Because\" diikuti klausa.",
+        "Since": "\"Since\" diikuti klausa."
+      },
+      "context": "Di bank: seorang nasabah mengisi formulir dibantu petugas."
+    },
+    {
+      "id": "conjunctions:u24",
+      "concept": "conjunctions",
+      "format": "MCQ",
+      "diff": 1050,
+      "prompt": "____ the budget was limited, the team delivered excellent results.",
+      "options": [
+        "Because of",
+        "Despite",
+        "Due to",
+        "Even though"
+      ],
+      "answers": [
+        "Even though"
+      ],
+      "why": "Even though + klausa.",
+      "whyWrong": {
+        "Despite": "\"Despite\" diikuti kata benda.",
+        "Because of": "\"Because of\" diikuti kata benda.",
+        "Due to": "\"Due to\" diikuti kata benda."
+      },
+      "context": "Di kantor pengiriman: seorang staf memberi tahu pelanggan status kiriman barangnya."
+    },
+    {
+      "id": "conjunctions:u25",
+      "concept": "conjunctions",
+      "format": "MCQ",
+      "diff": 1050,
+      "prompt": "Both the manager ____ the assistant attended the seminar.",
+      "options": [
+        "but",
+        "nor",
+        "and",
+        "or"
+      ],
+      "answers": [
+        "and"
+      ],
+      "why": "Both ... and.",
+      "whyWrong": {
+        "or": "\"or\" tidak berpasangan dengan both.",
+        "but": "\"but\" tidak berpasangan dengan both.",
+        "nor": "\"nor\" tidak berpasangan dengan both."
+      },
+      "context": "Di meja resepsionis: petugas menjawab pertanyaan seorang tamu yang baru tiba."
+    },
+    {
+      "id": "conjunctions:u26",
+      "concept": "conjunctions",
+      "format": "MCQ",
+      "diff": 1050,
+      "prompt": "You can pay either by cash ____ by credit card.",
+      "options": [
+        "or",
+        "but",
+        "nor",
+        "and"
+      ],
+      "answers": [
+        "or"
+      ],
+      "why": "Either ... or.",
+      "whyWrong": {
+        "and": "\"and\" tidak berpasangan dengan either.",
+        "nor": "\"nor\" berpasangan dengan neither.",
+        "but": "\"but\" tidak berpasangan dengan either."
+      },
+      "context": "Di ruang pelatihan: seorang instruktur menuliskan contoh kalimat di papan tulis."
+    },
+    {
+      "id": "conjunctions:u27",
+      "concept": "conjunctions",
+      "format": "MCQ",
+      "diff": 1050,
+      "prompt": "Neither the manager ____ the assistant was available.",
+      "options": [
+        "but",
+        "and",
+        "or",
+        "nor"
+      ],
+      "answers": [
+        "nor"
+      ],
+      "why": "Neither ... nor.",
+      "whyWrong": {
+        "or": "\"or\" berpasangan dengan either.",
+        "and": "\"and\" tidak berpasangan dengan neither.",
+        "but": "\"but\" tidak berpasangan dengan neither."
+      },
+      "context": "Di kantor pos: seorang petugas menjelaskan cara mengirim paket ke luar negeri."
+    },
+    {
+      "id": "conjunctions:u28",
+      "concept": "conjunctions",
+      "format": "MCQ",
+      "diff": 1050,
+      "prompt": "Not only the director ____ also the staff attended.",
+      "options": [
+        "but",
+        "and",
+        "nor",
+        "or"
+      ],
+      "answers": [
+        "but"
+      ],
+      "why": "Not only ... but also.",
+      "whyWrong": {
+        "and": "\"and\" tidak berpasangan dengan not only.",
+        "or": "\"or\" tidak berpasangan dengan not only.",
+        "nor": "\"nor\" berpasangan dengan neither."
+      },
+      "context": "Di klinik: resepsionis mencatat janji temu seorang pasien."
+    },
+    {
+      "id": "conjunctions:u29",
+      "concept": "conjunctions",
+      "format": "MCQ",
+      "diff": 1100,
+      "prompt": "We will cancel the event ____ the weather improves.",
+      "options": [
+        "so that",
+        "if",
+        "unless",
+        "because"
+      ],
+      "answers": [
+        "unless"
+      ],
+      "why": "Unless: kecuali jika.",
+      "whyWrong": {
+        "if": "\"if\" membalikkan makna.",
+        "because": "\"because\" menyatakan sebab.",
+        "so that": "\"so that\" menyatakan tujuan."
+      },
+      "context": "Di kantor konsultan: seorang analis menyiapkan ringkasan untuk klien."
+    },
+    {
+      "id": "conjunctions:u30",
+      "concept": "conjunctions",
+      "format": "MCQ",
+      "diff": 1100,
+      "prompt": "____ you finish the report, please send it to me.",
+      "options": [
+        "During",
+        "Despite",
+        "Because of",
+        "As soon as"
+      ],
+      "answers": [
+        "As soon as"
+      ],
+      "why": "As soon as + klausa.",
+      "whyWrong": {
+        "Despite": "\"Despite\" diikuti kata benda.",
+        "During": "\"During\" diikuti kata benda.",
+        "Because of": "\"Because of\" diikuti kata benda."
+      },
+      "context": "Di hotel: petugas front office menjelaskan fasilitas kepada tamu yang baru check-in."
+    },
+    {
+      "id": "conjunctions:u31",
+      "concept": "conjunctions",
+      "format": "MCQ",
+      "diff": 1100,
+      "prompt": "The company is growing; ____, it plans to hire new staff.",
+      "options": [
+        "therefore",
+        "because",
+        "although",
+        "unless"
+      ],
+      "answers": [
+        "therefore"
+      ],
+      "why": "Therefore: oleh karena itu.",
+      "whyWrong": {
+        "although": "\"although\" menyatakan kontras.",
+        "because": "\"because\" membuka klausa sebab, bukan penghubung antarkalimat.",
+        "unless": "\"unless\" menyatakan kecuali."
+      },
+      "context": "Di kelas bahasa Inggris: seorang murid membaca kalimat latihan dengan suara keras."
+    },
+    {
+      "id": "conjunctions:u32",
+      "concept": "conjunctions",
+      "format": "MCQ",
+      "diff": 1100,
+      "prompt": "The prices are high; ____, customers keep buying.",
+      "options": [
+        "because",
+        "so that",
+        "therefore",
+        "however"
+      ],
+      "answers": [
+        "however"
+      ],
+      "why": "However: namun.",
+      "whyWrong": {
+        "therefore": "\"therefore\" menyatakan akibat.",
+        "because": "\"because\" membuka klausa sebab.",
+        "so that": "\"so that\" menyatakan tujuan."
+      },
+      "context": "Di perpustakaan kantor: seorang karyawan menyalin informasi dari sebuah brosur."
+    },
+    {
+      "id": "conjunctions:u33",
+      "concept": "conjunctions",
+      "format": "MCQ",
+      "diff": 1100,
+      "prompt": "____ he had a cold, he came to work.",
+      "options": [
+        "Because",
+        "Despite",
+        "Although",
+        "Unless"
+      ],
+      "answers": [
+        "Although"
+      ],
+      "why": "Although + klausa.",
+      "whyWrong": {
+        "Despite": "\"Despite\" diikuti kata benda.",
+        "Because": "\"Because\" menyatakan sebab.",
+        "Unless": "\"Unless\" menyatakan kecuali."
+      },
+      "context": "Di toko buku: seorang pembeli bertanya tentang buku yang baru terbit."
+    },
+    {
+      "id": "conjunctions:u34",
+      "concept": "conjunctions",
+      "format": "MCQ",
+      "diff": 1150,
+      "prompt": "The manager will approve the plan ____ it is within the budget.",
+      "options": [
+        "although",
+        "provided that",
+        "despite",
+        "because of"
+      ],
+      "answers": [
+        "provided that"
+      ],
+      "why": "Provided that: asalkan.",
+      "whyWrong": {
+        "although": "\"although\" menyatakan kontras.",
+        "despite": "\"despite\" diikuti kata benda.",
+        "because of": "\"because of\" diikuti kata benda."
+      },
+      "context": "Di kantor cabang: seorang asisten menulis email singkat kepada atasannya."
+    },
+    {
+      "id": "conjunctions:u35",
+      "concept": "conjunctions",
+      "format": "MCQ",
+      "diff": 1150,
+      "prompt": "____ the seminar was long, it was very informative.",
+      "options": [
+        "Because",
+        "Unless",
+        "While",
+        "Or"
+      ],
+      "answers": [
+        "While"
+      ],
+      "why": "While menyatakan kontras.",
+      "whyWrong": {
+        "Because": "\"Because\" menyatakan sebab.",
+        "Unless": "\"Unless\" menyatakan kecuali.",
+        "Or": "\"Or\" menyatakan pilihan."
+      },
+      "context": "Di bagian keuangan: seorang akuntan memeriksa laporan sebelum dikirim."
+    },
+    {
+      "id": "conjunctions:u36",
+      "concept": "conjunctions",
+      "format": "ERROR",
+      "diff": 950,
+      "prompt": "Mana bagian yang salah? \"Because it was raining, but we went outside.\"",
+      "options": [
+        "Because",
+        "it was raining",
+        "but",
+        "we went outside"
+      ],
+      "answers": [
+        "but"
+      ],
+      "why": "Because dan but tidak dipakai bersamaan.",
+      "whyWrong": {
+        "Because": "\"Because\" benar sebagai pembuka.",
+        "it was raining": "\"it was raining\" benar sebagai klausa.",
+        "we went outside": "\"we went outside\" benar sebagai klausa."
+      },
+      "context": "Di ruang arsip: seorang staf mencari berkas lama untuk atasannya."
+    },
+    {
+      "id": "conjunctions:u37",
+      "concept": "conjunctions",
+      "format": "ERROR",
+      "diff": 1000,
+      "prompt": "Mana bagian yang salah? \"Despite it was late, we continued the meeting.\"",
+      "options": [
+        "Despite",
+        "it was late",
+        "we continued",
+        "the meeting"
+      ],
+      "answers": [
+        "Despite"
+      ],
+      "why": "Despite diikuti kata benda; untuk klausa: Although.",
+      "whyWrong": {
+        "it was late": "\"it was late\" benar sebagai klausa.",
+        "we continued": "\"we continued\" benar sebagai klausa.",
+        "the meeting": "\"the meeting\" benar sebagai objek."
+      },
+      "context": "Di agen perjalanan: seorang staf menjelaskan paket wisata kepada calon pelanggan."
+    },
+    {
+      "id": "conjunctions:u38",
+      "concept": "conjunctions",
+      "format": "ERROR",
+      "diff": 1050,
+      "prompt": "Mana bagian yang salah? \"Neither the manager or the assistant was present.\"",
+      "options": [
+        "Neither",
+        "the manager",
+        "or",
+        "the assistant was present"
+      ],
+      "answers": [
+        "or"
+      ],
+      "why": "Neither berpasangan dengan nor.",
+      "whyWrong": {
+        "Neither": "\"Neither\" benar sebagai pembuka.",
+        "the manager": "\"the manager\" benar sebagai subjek.",
+        "the assistant was present": "\"the assistant was present\" benar sebagai bagian akhir."
+      },
+      "context": "Di bagian personalia: seorang staf menyiapkan dokumen untuk karyawan baru."
+    },
+    {
+      "id": "conjunctions:u39",
+      "concept": "conjunctions",
+      "format": "WHY",
+      "diff": 950,
+      "prompt": "Kenapa \"Although it rained, we went out\" memakai although?",
+      "options": [
+        "Karena we jamak",
+        "Karena kalimat menyatakan kontras antara dua klausa",
+        "Karena rained kata benda"
+      ],
+      "answers": [
+        "Karena kalimat menyatakan kontras antara dua klausa"
+      ],
+      "why": "Although = meskipun.",
+      "whyWrong": {
+        "Karena rained kata benda": "Rained adalah kata kerja lampau.",
+        "Karena we jamak": "We jamak tetapi tidak menentukan pilihan penghubung."
+      },
+      "context": "Di kafetaria kantor: dua rekan membahas rencana acara akhir bulan."
+    },
+    {
+      "id": "conjunctions:u40",
+      "concept": "conjunctions",
+      "format": "WHY",
+      "diff": 1050,
+      "prompt": "Kenapa \"Despite the rain\" bukan \"Despite it rained\"?",
+      "options": [
+        "Karena rain kata kerja",
+        "Karena it jamak",
+        "Karena despite diikuti kata benda, bukan klausa"
+      ],
+      "answers": [
+        "Karena despite diikuti kata benda, bukan klausa"
+      ],
+      "why": "Despite + kata benda; although + klausa.",
+      "whyWrong": {
+        "Karena rain kata kerja": "Rain di sini kata benda.",
+        "Karena it jamak": "It tunggal; pilihan despite ditentukan oleh jenis kata sesudahnya."
+      },
+      "context": "Di restoran: pelayan menjelaskan menu hari ini kepada rombongan tamu."
+    },
+    {
+      "id": "conjunctions:u41",
+      "concept": "conjunctions",
+      "format": "REWRITE",
+      "diff": 1000,
+      "prompt": "Mana kalimat yang benar? Posisi: meskipun lelah, dia terus bekerja.",
+      "options": [
+        "Although he was tired, he kept working.",
+        "Although of being tired, he kept working.",
+        "Despite he was tired, he kept working."
+      ],
+      "answers": [
+        "Although he was tired, he kept working."
+      ],
+      "why": "Although + klausa.",
+      "whyWrong": {
+        "Despite he was tired, he kept working.": "\"Despite\" diikuti kata benda.",
+        "Although of being tired, he kept working.": "\"Although of\" tidak tata bahasa."
+      },
+      "context": "Di ruang tunggu: seorang tamu membaca pengumuman yang ditempel di dinding."
+    },
+    {
+      "id": "conjunctions:u42",
+      "concept": "conjunctions",
+      "format": "REWRITE",
+      "diff": 1100,
+      "prompt": "Mana kalimat yang benar? Posisi: karena hujan lebat, acara ditunda.",
+      "options": [
+        "Because the heavy rain, the event was postponed.",
+        "Because of the rain was heavy, the event was postponed.",
+        "Because of the heavy rain, the event was postponed."
+      ],
+      "answers": [
+        "Because of the heavy rain, the event was postponed."
+      ],
+      "why": "Because of + kata benda.",
+      "whyWrong": {
+        "Because the heavy rain, the event was postponed.": "\"Because\" butuh klausa lengkap.",
+        "Because of the rain was heavy, the event was postponed.": "\"Because of\" tidak diikuti klausa."
+      },
+      "context": "Di ruang rapat kantor: seorang staf membaca ulang catatan sebelum presentasi dimulai."
     }
   ],
   "istilah": {
