@@ -5,17 +5,27 @@
       "name": "Bentuk jamak (plural)",
       "bab": "Dasar kata benda",
       "prereq": [],
-      "tujuan": "Dipakai untuk menunjukkan LEBIH DARI SATU kata benda (noun). Tanpa konsep ini, \"box\" (tunggal/singular: satu kotak) dan \"boxes\" (jamak/plural: banyak kotak) terlihat sama saja, padahal arti dan bunyinya berbeda. Bentuk jamak juga menentukan kata kerja: \"The box is...\" tetapi \"The boxes are...\".",
+      "tujuan": "Bandingkan dua kalimat ini: \"The box is ready.\" dan \"The boxes are ready.\" Bedanya kecil, cuma huruf -es di belakang box, tapi artinya lain: yang pertama satu kotak, yang kedua banyak kotak. Perhatikan juga kata is yang ikut berubah jadi are. Jadi bentuk jamak bukan sekadar \"tambah s\". Ia memberi tahu pembaca berapa jumlah bendanya, dan kata lain di kalimat ikut menyesuaikan. Satu benda disebut tunggal (singular), lebih dari satu disebut jamak (plural), dan nama bendanya disebut kata benda (noun). Kebanyakan kata benda cukup diberi -s, tetapi yang berakhir bunyi s, x, ch, atau sh diberi -es karena lebih mudah diucapkan (box jadi boxes, bus jadi buses). Ada juga yang berubah bentuk (child jadi children). Konsep ini dipelajari paling awal karena Konsep lain, seperti is/are, a/an, dan kesesuaian kata kerja, bertumpu padanya.",
       "contoh": [
         {
           "text": "box",
           "ipa": "/bɒks/",
-          "note": "satu kotak"
+          "note": "satu kotak (tunggal)"
         },
         {
           "text": "boxes",
           "ipa": "/ˈbɒksɪz/",
-          "note": "dua kotak atau lebih"
+          "note": "dua kotak atau lebih (jamak): ada suku kata tambahan /ɪz/ di akhir, jadi terdengar berbeda dari box"
+        },
+        {
+          "text": "The box is ready. / The boxes are ready.",
+          "ipa": "",
+          "note": "kata bendanya jamak, jadi kata kerja ikut berubah dari is menjadi are"
+        },
+        {
+          "text": "one child / two children",
+          "ipa": "",
+          "note": "tidak semua jamak memakai -s: child berubah bentuk menjadi children"
         }
       ],
       "cek": {
@@ -26,9 +36,9 @@
           "Saat kejadiannya sudah lewat"
         ],
         "a": 0,
-        "hint": "Jamak = lebih dari satu."
+        "hint": "Jamak = lebih dari satu. Bandingkan box dan boxes."
       },
-      "ringkas": "Bentuk jamak (plural) dipakai bila kata benda (noun) lebih dari satu; kata benda diberi -s/-es (atau bentuk khusus) dan kata kerjanya ikut jamak.",
+      "ringkas": "Bentuk jamak (plural) menunjukkan kata benda (noun) lebih dari satu. Umumnya ditambah -s; bila berakhir bunyi s, x, ch, atau sh ditambah -es; ada bentuk khusus seperti child menjadi children. Kata kerja di kalimat ikut menyesuaikan: The box is..., The boxes are....",
       "kunci": [
         "jamak",
         "kata benda",
@@ -77,17 +87,27 @@
       "prereq": [
         "plural"
       ],
-      "tujuan": "Dipakai untuk memberi tahu apakah kata benda (noun) itu SATU yang belum spesifik (artikel a/an) atau yang spesifik dan sudah diketahui (artikel the). A/an hanya untuk kata benda tunggal (singular), jadi tidak pernah di depan bentuk jamak (plural).",
+      "tujuan": "Bandingkan: \"I need a pen.\" dan \"Please pass me the pen.\" Pada kalimat pertama kamu butuh pena apa saja, yang mana pun boleh. Pada kalimat kedua kamu menunjuk satu pena tertentu yang sama-sama dilihat dan diketahui oleh kamu dan lawan bicara. Itulah beda a dan the. A/an dipakai untuk \"salah satu, yang mana saja\", sedangkan the untuk \"yang itu, yang kita berdua tahu\". Kata kecil ini disebut artikel (article). A dan an hanya untuk benda tunggal (singular), jadi tidak pernah dipasang di depan bentuk jamak (plural): kamu bilang \"a box\" atau \"some boxes\", tidak pernah \"a boxes\". Pilihan antara a dan an ditentukan oleh BUNYI awal kata sesudahnya, bukan hurufnya: \"an engineer\" (bunyi vokal), tetapi \"a university\" (bunyi awalnya /j/, konsonan) dan \"an hour\" (huruf h tidak dibunyikan).",
       "contoh": [
         {
           "text": "an engineer",
           "ipa": "/ən ˌendʒɪˈnɪər/",
-          "note": "salah satu insinyur (bunyi vokal, pakai an)"
+          "note": "salah satu insinyur, yang mana saja. Engineer diawali bunyi vokal, jadi an"
+        },
+        {
+          "text": "a university",
+          "ipa": "",
+          "note": "universitas diawali bunyi /j/ (konsonan) walau hurufnya u, jadi a"
+        },
+        {
+          "text": "Please pass me a pen. / Please pass me the pen.",
+          "ipa": "",
+          "note": "a pen = pena apa saja; the pen = pena tertentu yang sama-sama kita tahu"
         },
         {
           "text": "the door",
           "ipa": "/ðə dɔːr/",
-          "note": "pintu yang sama-sama kita tahu"
+          "note": "pintu yang sama-sama kita tahu, jadi the"
         }
       ],
       "cek": {
@@ -98,9 +118,9 @@
           "Saat kata dimulai huruf vokal"
         ],
         "a": 0,
-        "hint": "The = yang spesifik."
+        "hint": "The = yang spesifik dan sudah sama-sama diketahui. A/an = salah satu, yang mana saja."
       },
-      "ringkas": "A/an untuk satu benda yang belum spesifik, the untuk yang spesifik; a/an tidak dipakai di depan jamak.",
+      "ringkas": "Artikel (article) a/an untuk satu benda yang belum spesifik; the untuk benda spesifik yang sudah diketahui kedua pihak. A/an ditentukan bunyi awal kata berikutnya (a university, an hour) dan tidak dipakai di depan benda jamak.",
       "kunci": [
         "an",
         "the",
@@ -148,17 +168,27 @@
       "prereq": [
         "plural"
       ],
-      "tujuan": "Dipakai untuk MENYATAKAN KEADAAN atau IDENTITAS (\"She is ready.\"). Pilihan am/is/are ditentukan oleh subjek (subject): tunggal (singular) atau jamak (plural). Karena itu kamu perlu paham bentuk jamak lebih dulu.",
+      "tujuan": "Coba ucapkan: \"She is ready.\" Kata is di situ tidak menyatakan gerakan apa pun. Ia seperti tanda sama dengan: she = ready, yaitu keadaannya siap. Kata kerja to be (am, is, are) dipakai untuk menyatakan keadaan atau identitas: \"I am a manager\", \"The box is ready\", \"They are late\". Bentuknya berubah menurut siapa yang dibicarakan (subjek atau subject): I memakai am, subjek tunggal (singular) seperti she, he, it, dan the box memakai is, sedangkan you, we, they, dan subjek jamak (plural) seperti the boxes memakai are. Bandingkan \"The box is ready\" dengan \"The boxes are ready\": isinya sama, tetapi karena subjeknya satu atau banyak, kata kerjanya berubah. Karena itu kamu perlu paham bentuk jamak lebih dulu.",
       "contoh": [
+        {
+          "text": "I am late.",
+          "ipa": "",
+          "note": "subjek I selalu memakai am"
+        },
         {
           "text": "The box is ready.",
           "ipa": "",
-          "note": "satu kotak, pakai is"
+          "note": "satu kotak (tunggal), jadi is"
         },
         {
           "text": "The boxes are ready.",
           "ipa": "",
-          "note": "banyak kotak, pakai are"
+          "note": "banyak kotak (jamak), jadi are"
+        },
+        {
+          "text": "You are welcome.",
+          "ipa": "",
+          "note": "you selalu memakai are, baik satu orang maupun banyak"
         }
       ],
       "cek": {
@@ -169,9 +199,9 @@
           "Panjang kalimatnya"
         ],
         "a": 0,
-        "hint": "Lihat subjeknya."
+        "hint": "Lihat subjeknya: siapa yang dibicarakan, satu atau banyak?"
       },
-      "ringkas": "To be menyatakan keadaan; am untuk I, is untuk subjek tunggal, are untuk you/we/they dan subjek jamak.",
+      "ringkas": "To be menyatakan keadaan atau identitas. Am untuk I; is untuk subjek tunggal (he, she, it, the box); are untuk you, we, they, dan subjek jamak (the boxes).",
       "kunci": [
         "am",
         "is",
@@ -219,17 +249,27 @@
       "prereq": [
         "tobe"
       ],
-      "tujuan": "Dipakai untuk KEBIASAAN dan FAKTA yang berulang (\"She works every day.\"). Pada subjek tunggal orang ketiga (third person singular: he, she, it), kata kerja (verb) diberi -s/-es; pada I/you/we/they tidak.",
+      "tujuan": "Bandingkan: \"She works every day.\" dan \"They work every day.\" Keduanya bercerita tentang kebiasaan yang berulang, tetapi kata kerja pertama punya -s dan yang kedua tidak. Alasannya ada di subjek: she adalah satu orang (bukan I dan bukan you), sedangkan they banyak orang. Aturannya: untuk he, she, it, atau satu orang atau benda, kata kerja diberi -s (disebut orang ketiga tunggal atau third person singular); untuk I, you, we, they, kata kerja tetap bentuk dasar. Pola ini dipakai untuk kebiasaan dan fakta yang berulang, misalnya \"The bank opens at nine.\" Satu hal lagi yang sering membingungkan: pada pertanyaan dan kalimat tidak (negatif), -s pindah ke kata bantu does. Kamu bilang \"She works\", tetapi \"Does she work?\" dan \"She doesn't work\". Does sudah membawa tanda tunggalnya, jadi kata kerja kembali ke bentuk dasar. Untuk I, you, we, they, kata bantunya do atau don't (\"Do they work?\").",
       "contoh": [
         {
           "text": "She works every day.",
           "ipa": "",
-          "note": "kebiasaan, subjek tunggal: works"
+          "note": "kebiasaan, subjek tunggal: works dengan -s"
         },
         {
           "text": "They work every day.",
           "ipa": "",
-          "note": "subjek jamak: work"
+          "note": "subjek jamak: work tanpa -s"
+        },
+        {
+          "text": "Does she work on Saturdays?",
+          "ipa": "",
+          "note": "-s pindah ke does, jadi kata kerjanya kembali ke work"
+        },
+        {
+          "text": "He doesn't work on Sundays.",
+          "ipa": "",
+          "note": "doesn't membawa tanda tunggal, jadi kata kerja tanpa -s"
         }
       ],
       "cek": {
@@ -240,9 +280,9 @@
           "Rencana besok"
         ],
         "a": 0,
-        "hint": "Kebiasaan dan fakta."
+        "hint": "Kebiasaan dan fakta yang berulang, bukan kejadian kemarin atau rencana."
       },
-      "ringkas": "Simple present untuk kebiasaan dan fakta; tambahkan -s/-es pada he/she/it atau subjek tunggal.",
+      "ringkas": "Simple present untuk kebiasaan dan fakta. Subjek tunggal (he/she/it, atau satu orang atau benda): kata kerja + -s/-es. I/you/we/they: bentuk dasar. Pertanyaan dan negatif memakai do/does dan don't/doesn't, lalu kata kerja kembali ke bentuk dasar.",
       "kunci": [
         "kebiasaan",
         "fakta",
@@ -291,17 +331,27 @@
       "prereq": [
         "simplepresent"
       ],
-      "tujuan": "Dipakai untuk kejadian yang SUDAH SELESAI di masa lalu (\"She finished it yesterday.\"). Bentuk kata kerja (verb) berubah (beraturan: -ed; tak beraturan: bentuk khusus), dan sama untuk semua subjek.",
+      "tujuan": "Bandingkan: \"She works here.\" dan \"She worked here.\" Bedanya hanya -ed, tetapi yang kedua bercerita tentang sesuatu yang sudah selesai di masa lalu. Bentuk ini disebut waktu lampau (simple past) dan dipakai untuk kejadian yang sudah selesai, biasanya dengan petunjuk waktu seperti yesterday atau last week. Kata kerja beraturan (regular verb) cukup diberi -ed (finish menjadi finished). Kata kerja tak beraturan (irregular verb) berubah bentuk sendiri-sendiri (go menjadi went, bring menjadi brought), jadi perlu dikenali satu per satu. Kabar baiknya, bentuk lampau sama untuk semua subjek: she went, they went. Seperti pada simple present, pertanyaan dan kalimat tidak memakai kata bantu, yaitu did dan didn't. Did sudah membawa tanda lampaunya, jadi kata kerja kembali ke bentuk dasar: \"She finished the report\" tetapi \"Did she finish the report?\" dan \"She didn't finish the report\".",
       "contoh": [
         {
           "text": "finished",
           "ipa": "/ˈfɪnɪʃt/",
-          "note": "bentuk lampau beraturan (-ed)"
+          "note": "bentuk lampau beraturan: finish + -ed"
         },
         {
           "text": "went",
           "ipa": "/went/",
-          "note": "bentuk lampau khusus dari go"
+          "note": "bentuk lampau tak beraturan dari go: berubah bentuk"
+        },
+        {
+          "text": "Did she finish the report?",
+          "ipa": "",
+          "note": "did membawa tanda lampau, jadi kata kerjanya kembali ke finish"
+        },
+        {
+          "text": "She didn't go to the meeting.",
+          "ipa": "",
+          "note": "setelah didn't, kata kerja bentuk dasar (go), bukan went"
         }
       ],
       "cek": {
@@ -312,9 +362,9 @@
           "Rencana di masa depan"
         ],
         "a": 0,
-        "hint": "Sudah selesai di masa lalu."
+        "hint": "Sudah selesai di masa lalu, biasanya ada petunjuk seperti yesterday atau last week."
       },
-      "ringkas": "Simple past untuk kejadian yang sudah selesai; kata kerja berubah bentuk dan sama untuk semua subjek.",
+      "ringkas": "Simple past untuk kejadian yang sudah selesai di masa lalu; bentuknya sama untuk semua subjek. Beraturan: + -ed; tak beraturan: bentuk khusus. Pertanyaan dan negatif memakai did/didn't + kata kerja bentuk dasar.",
       "kunci": [
         "selesai",
         "lampau",
@@ -362,17 +412,27 @@
       "prereq": [
         "simplepresent"
       ],
-      "tujuan": "Dipakai untuk RENCANA, JANJI, atau PERKIRAAN di masa depan (\"The manager will review it.\"). Setelah will (kata kerja bantu/modal verb), kata kerja (verb) selalu bentuk dasar (base form, V1) tanpa -s.",
+      "tujuan": "Bandingkan: \"The manager reviews the report.\" dan \"The manager will review the report.\" Kalimat kedua bercerita tentang sesuatu yang belum terjadi: rencana, janji, atau perkiraan. Kata will di depan kata kerja menjadi penanda masa depannya (will termasuk kata kerja bantu modal atau modal verb). Perhatikan dua hal: pertama, kata kerja sesudah will selalu bentuk dasar (base form), sehingga \"will review\" dan bukan \"will reviews\", walau subjeknya satu orang; kedua, will sudah menanggung makna masa depan, jadi kata kerja utamanya tidak perlu diubah lagi. Bentuk negatifnya will not (won't), dan pertanyaannya memindahkan will ke depan: \"Will the manager review it?\" Will dipakai untuk janji, keputusan saat itu juga (\"I'll help you\"), dan perkiraan.",
       "contoh": [
         {
-          "text": "will review",
+          "text": "The manager will review the report.",
           "ipa": "",
-          "note": "will + V1"
+          "note": "will + kata kerja bentuk dasar"
         },
         {
-          "text": "will send",
+          "text": "We will send the invoice tomorrow.",
           "ipa": "",
-          "note": "tanpa -s walau subjeknya tunggal"
+          "note": "tanpa -s walau subjeknya we; tomorrow menegaskan masa depan"
+        },
+        {
+          "text": "Will you join us for lunch?",
+          "ipa": "",
+          "note": "pertanyaan: will pindah ke depan subjek"
+        },
+        {
+          "text": "I won't be late.",
+          "ipa": "",
+          "note": "negatif: will not disingkat won't, lalu be"
         }
       ],
       "cek": {
@@ -383,9 +443,9 @@
           "Bentuk -ing"
         ],
         "a": 0,
-        "hint": "will + V1."
+        "hint": "Setelah will, kata kerja selalu bentuk dasar, tanpa -s dan tanpa to."
       },
-      "ringkas": "Will + kata kerja bentuk dasar dipakai untuk rencana, janji, dan perkiraan masa depan.",
+      "ringkas": "Will + kata kerja bentuk dasar untuk rencana, janji, keputusan spontan, dan perkiraan masa depan. Tidak ada -s dan tidak ada to setelah will. Negatif: will not (won't). Pertanyaan: Will + subjek + kata kerja.",
       "kunci": [
         "will",
         "rencana",
@@ -435,17 +495,27 @@
         "articles",
         "simplepresent"
       ],
-      "tujuan": "Dipakai untuk MENENTUKAN KATA APA yang cocok di titik kosong. Soal TOEIC sering memberi satu kata dalam beberapa bentuk (construct, construction, constructive). Kamu harus melihat posisi kosong: butuh kata benda (noun), kata kerja (verb), kata sifat (adjective), atau kata keterangan (adverb).",
+      "tujuan": "Satu akar kata bisa punya beberapa bentuk: construct, construction, constructive, constructively. Dalam soal TOEIC keempatnya sering muncul sebagai pilihan jawaban, dan hanya satu yang cocok di titik kosong. Cara memilihnya bukan dengan menebak arti, melainkan dengan melihat PERAN apa yang dibutuhkan titik kosong itu. Lihat kata di sekitarnya. \"The ____ of the bridge took two years\": setelah the dan sebelum of dibutuhkan nama sesuatu, jadi kata benda (noun): construction. \"They will ____ a new bridge\": setelah will dibutuhkan tindakan, jadi kata kerja (verb): construct. \"A ____ suggestion\": sebelum kata benda dibutuhkan penjelas, jadi kata sifat (adjective): constructive. \"She worked ____\": setelah kata kerja dibutuhkan penjelas cara, jadi kata keterangan (adverb): constructively. Jadi langkahnya dua: tentukan dulu peran yang dibutuhkan kosongnya (benda, tindakan, penjelas benda, penjelas cara), baru pilih bentuk kata yang cocok.",
       "contoh": [
         {
-          "text": "the ____ of",
+          "text": "the ____ of the bridge",
           "ipa": "",
-          "note": "setelah the, sebelum of: noun"
+          "note": "setelah the dan sebelum of dibutuhkan nama sesuatu: kata benda (noun) construction"
         },
         {
-          "text": "worked ____",
+          "text": "They will ____ a new bridge.",
           "ipa": "",
-          "note": "setelah kata kerja (verb): adverb"
+          "note": "setelah will dibutuhkan tindakan: kata kerja (verb) construct"
+        },
+        {
+          "text": "a ____ suggestion",
+          "ipa": "",
+          "note": "sebelum kata benda dibutuhkan penjelas benda: kata sifat (adjective) constructive"
+        },
+        {
+          "text": "She worked ____.",
+          "ipa": "",
+          "note": "setelah kata kerja dibutuhkan penjelas cara: kata keterangan (adverb) constructively"
         }
       ],
       "cek": {
@@ -456,9 +526,9 @@
           "Pilih jawaban yang paling sering muncul"
         ],
         "a": 0,
-        "hint": "Clue lalu Function."
+        "hint": "Lihat kata sebelum dan sesudah kosong, lalu tentukan peran yang dibutuhkan."
       },
-      "ringkas": "Lihat kata di sekitar titik kosong, tentukan fungsi yang dibutuhkan, baru pilih bentuk kata yang cocok.",
+      "ringkas": "Langkah pertama: lihat posisi titik kosong, lalu tentukan fungsi atau peran yang dibutuhkan di situ. Setelah the/a atau sebagai subjek atau objek = kata benda; setelah subjek atau will = kata kerja; sebelum kata benda atau setelah be = kata sifat; menerangkan kata kerja = kata keterangan. Baru pilih bentuk kata yang cocok dari jenis kata itu.",
       "kunci": [
         "fungsi",
         "bentuk kata",
@@ -473,22 +543,27 @@
       "prereq": [
         "articles"
       ],
-      "tujuan": "Dipakai untuk menyatakan POSISI sesuatu terhadap benda lain, lewat kata depan (preposition). Under, below, dan beneath sama-sama berarti \"di bawah\", tetapi dipakai berbeda: below untuk tingkat atau angka, under dan beneath untuk posisi fisik di bawah (beneath lebih formal).",
+      "tujuan": "Bandingkan: \"The cat is under the table.\" dan \"The temperature fell below zero.\" Keduanya berarti \"di bawah\", tetapi kamu tidak bisa menukarnya dengan nyaman: \"below the table\" terdengar aneh untuk kucing, dan \"under zero\" terdengar aneh untuk suhu. Kata yang menunjukkan posisi sesuatu terhadap benda lain disebut kata depan (preposition). Aturannya: under dan beneath dipakai untuk posisi fisik, yaitu sesuatu yang benar-benar berada di bawah benda lain (beneath lebih formal dan sering dipakai dalam tulisan); below dipakai untuk tingkat atau angka (below zero, below average). Kamu perlu membedakannya karena soal TOEIC sering menyodorkan ketiganya sebagai pilihan, ditambah kata yang tampak mirip tetapi artinya lain seperti behind (di belakang) atau beside (di samping).",
       "contoh": [
         {
-          "text": "below zero",
+          "text": "The cat is under the table.",
           "ipa": "",
-          "note": "tingkat atau angka"
+          "note": "posisi fisik di bawah benda: under"
         },
         {
-          "text": "under the table",
+          "text": "The keys are beneath the papers.",
           "ipa": "",
-          "note": "posisi fisik"
+          "note": "posisi fisik, lebih formal: beneath"
         },
         {
-          "text": "beneath the papers",
+          "text": "The temperature fell below zero.",
           "ipa": "",
-          "note": "posisi fisik, formal"
+          "note": "tingkat atau angka: below"
+        },
+        {
+          "text": "Sales are below average.",
+          "ipa": "",
+          "note": "below juga untuk membandingkan tingkat"
         }
       ],
       "cek": {
@@ -499,9 +574,9 @@
           "behind"
         ],
         "a": 0,
-        "hint": "Below zero."
+        "hint": "Suhu adalah angka atau tingkat, bukan posisi benda."
       },
-      "ringkas": "Below untuk angka dan tingkat; under dan beneath untuk posisi fisik di bawah, beneath lebih formal.",
+      "ringkas": "Under dan beneath untuk posisi fisik di bawah benda (beneath lebih formal); below untuk tingkat atau angka. Behind = di belakang, beside = di samping.",
       "kunci": [
         "below",
         "under",
@@ -551,17 +626,27 @@
         "past",
         "tobe"
       ],
-      "tujuan": "Dipakai saat PELAKU tidak penting atau tidak diketahui dan yang ditonjolkan adalah HASIL atau BENDANYA (\"The report was written yesterday.\"). Bentuknya be + kata kerja bentuk ketiga (past participle, V3).",
+      "tujuan": "Bandingkan: \"The manager wrote the report.\" dan \"The report was written.\" Pada kalimat pertama kamu bercerita tentang siapa yang melakukan sesuatu. Pada kalimat kedua yang menjadi pusat cerita adalah laporannya, dan siapa yang menulis tidak disebut karena tidak penting atau tidak diketahui. Bentuk kedua disebut kalimat pasif (passive voice), dan kalimat biasa seperti yang pertama disebut kalimat aktif (active voice). Cara membentuknya: be + kata kerja bentuk ketiga. Karena istilah ini sering salah dipahami, penjelasannya begini. Kata kerja punya tiga bentuk utama: V1 (bentuk dasar, write), V2 (bentuk untuk masa lampau, wrote), dan V3 (bentuk yang dipakai bersama kata bantu seperti be dan have, written; disebut past participle). Pada kalimat pasif, V3 selalu muncul setelah be: \"was written\", \"are sent\", \"will be reviewed\". Waktu kejadian ditunjukkan oleh be-nya (was = lampau, are = kini, will be = masa depan), sedangkan V3-nya tetap. Jika pelakunya ingin disebut, ditambahkan by (\"written by the manager\").",
       "contoh": [
         {
-          "text": "was written",
+          "text": "The manager wrote the report.",
           "ipa": "",
-          "note": "be + V3, lampau"
+          "note": "aktif: fokus pada siapa yang menulis"
         },
         {
-          "text": "are sent",
+          "text": "The report was written yesterday.",
           "ipa": "",
-          "note": "be + V3, kebiasaan"
+          "note": "pasif: was (lampau) + written (V3); pelaku tidak disebut"
+        },
+        {
+          "text": "Invoices are sent every Friday.",
+          "ipa": "",
+          "note": "are (kini) + sent (V3): hasilnya yang penting, bukan pengirimnya"
+        },
+        {
+          "text": "The results will be announced soon.",
+          "ipa": "",
+          "note": "will be + announced (V3): masa depan"
         }
       ],
       "cek": {
@@ -572,9 +657,9 @@
           "Saat membicarakan masa depan"
         ],
         "a": 0,
-        "hint": "Fokus pada hasil."
+        "hint": "Fokus pada hasil atau bendanya, bukan pada siapa pelakunya."
       },
-      "ringkas": "Kalimat pasif (passive voice) = be + V3, dipakai saat hasil atau bendanya yang penting, bukan pelakunya.",
+      "ringkas": "Pasif = be + V3. V1 = bentuk dasar (write), V2 = bentuk lampau (wrote), V3 = bentuk yang dipakai bersama be/have (written). Be menunjukkan waktu: was/were (lampau), am/is/are (kini), will be (depan). Dipakai saat benda atau hasil yang penting, bukan pelakunya; pelaku, bila perlu, memakai by.",
       "kunci": [
         "pasif",
         "be",
@@ -589,27 +674,27 @@
       "prereq": [
         "wordforms"
       ],
-      "tujuan": "Dipakai untuk membandingkan dua hal atau lebih dengan bentuk perbandingan (comparative) dan bentuk paling (superlative), menyatakan kesetaraan dengan as ... as, serta memilih kata keterangan (adverb) yang tepat untuk cara (manner), frekuensi (frequency), atau derajat (degree). Di Part 5 TOEIC kamu memilih Konsep ini ketika di kalimat ada than, the ... of all, as ... as, atau kata kerja (verb) yang perlu diterangkan dengan kata keterangan (adverb), bukan kata sifat (adjective) yang dipakai untuk kata benda (noun).",
+      "tujuan": "Bandingkan tiga kalimat: \"This printer is fast.\" \"This printer is faster than that one.\" \"This is the fastest printer in the office.\" Kalimat pertama hanya menggambarkan satu benda. Yang kedua membandingkan DUA benda (kata sifat diberi -er atau didahului more, lalu ada than): ini bentuk perbandingan (comparative). Yang ketiga memilih yang paling dari seluruh kelompok (kata sifat diberi -est atau didahului most, dan didahului the): ini bentuk paling (superlative). Kalau dua benda sama, dipakai as ... as (\"as fast as\"). Untuk kata sifat pendek biasanya ditambah -er/-est (fast, faster, fastest); untuk yang panjang dipakai more dan most (reliable, more reliable, the most reliable); dan ada yang tidak beraturan (good, better, best). Bagian kedua Konsep ini adalah kata keterangan (adverb), yaitu kata yang menjelaskan KATA KERJA: \"She is careful\" (kata sifat, menggambarkan dia) berbeda dengan \"She works carefully\" (kata keterangan, menjelaskan cara dia bekerja). Kata keterangan cara umumnya berakhiran -ly, tetapi ada yang bentuknya sama dengan kata sifat (fast, hard) dan ada yang berubah (good menjadi well).",
       "contoh": [
         {
           "text": "The new printer is faster than the old one.",
           "ipa": "",
-          "note": "than: dua hal dibandingkan, bentuk perbandingan (comparative) faster"
+          "note": "dua benda dibandingkan, ada than: faster (comparative)"
         },
         {
           "text": "This is the most reliable software on the market.",
           "ipa": "",
-          "note": "satu hal dari seluruh kelompok: the most + kata sifat (adjective)"
+          "note": "satu dari seluruh kelompok: the most + kata sifat (superlative)"
         },
         {
           "text": "Our prices are as low as theirs.",
           "ipa": "",
-          "note": "as ... as: setara, bentuk dasar (base form) di tengah"
+          "note": "as ... as: setara, kata sifat dalam bentuk dasar di tengah"
         },
         {
-          "text": "She always arrives early and works carefully.",
+          "text": "She is careful. / She works carefully.",
           "ipa": "",
-          "note": "always: kata keterangan frekuensi (adverb of frequency); carefully: kata keterangan cara (adverb of manner)"
+          "note": "careful menggambarkan orangnya; carefully menjelaskan cara bekerja"
         }
       ],
       "cek": {
@@ -620,9 +705,9 @@
           "This machine is more fast that one."
         ],
         "a": 0,
-        "hint": "Dua hal dengan than memakai bentuk perbandingan (comparative): faster than."
+        "hint": "Dua benda dengan than memakai comparative: faster than."
       },
-      "ringkas": "Dua hal: comparative + than (faster than, more reliable than). Satu dari kelompok: the + superlative (the fastest, the most reliable). Setara: as + bentuk dasar + as. Menerangkan kata kerja (verb): kata keterangan (adverb) seperti carefully, well, hard; always sesudah be tetapi sebelum kata kerja utama.",
+      "ringkas": "Dua hal: comparative + than (faster than, more reliable than). Satu dari kelompok: the + superlative (the fastest, the most reliable). Setara: as + bentuk dasar + as. Kata sifat menggambarkan benda atau orang; kata keterangan (carefully, well, hard) menjelaskan kata kerja.",
       "kunci": [
         "comparative",
         "than",
@@ -637,27 +722,27 @@
       "prereq": [
         "simplepresent"
       ],
-      "tujuan": "Dipakai untuk menghubungkan dua kata atau dua klausa (clause) dengan hubungan makna yang jelas: tambahan, pertentangan, pilihan, sebab, akibat, syarat. Di Part 5 TOEIC kamu memilih kata sambung (conjunction) ketika di kalimat ada dua klausa lengkap, dan memilih adverbia penghubung (conjunctive adverb) seperti however atau therefore ketika dua klausa dipisah titik koma atau titik. Bedanya penting: kata sambung menggabungkan klausa, adverbia penghubung tidak.",
+      "tujuan": "Bandingkan: \"The hotel is expensive. The location is excellent.\" dengan \"The hotel is expensive, but the location is excellent.\" Kalimat kedua lebih jelas karena kata but memberi tahu hubungan antara dua bagian: pertentangan. Kata penghubung seperti ini disebut kata sambung (conjunction), dan tiap kata menyatakan hubungan tertentu: and (tambahan), but (pertentangan), or (pilihan), so (akibat), because (sebab), although (pertentangan), unless (syarat negatif). Satu hubungan, satu kata sambung: \"Although it rained, but the event went ahead\" salah karena pertentangan dinyatakan dua kali. Yang sering menjebak di TOEIC adalah kata seperti however dan therefore. Kata ini tampak seperti kata sambung tetapi tidak bisa menggabungkan dua kalimat hanya dengan koma. Kalau kamu memakainya, dua bagian itu harus dipisah titik koma atau titik: \"The flight was late; however, we arrived on time.\" Kata sambung seperti and, but, so cukup didahului koma, sedangkan although, because, unless membuka bagian bawahan dan boleh diletakkan di depan kalimat.",
       "contoh": [
         {
           "text": "The hotel is expensive, but the location is excellent.",
           "ipa": "",
-          "note": "but: kata sambung koordinatif (coordinating conjunction), cukup koma"
+          "note": "but = pertentangan, cukup didahului koma"
         },
         {
           "text": "Although it rained, the event went ahead.",
           "ipa": "",
-          "note": "although: kata sambung subordinatif (subordinating conjunction), pertentangan"
+          "note": "although = pertentangan, membuka bagian bawahan; tanpa but"
         },
         {
           "text": "We cannot start unless the budget is approved.",
           "ipa": "",
-          "note": "unless: syarat negatif, klausanya memakai kala kini sederhana (simple present)"
+          "note": "unless = kecuali jika; sesudahnya waktu kini, bukan will"
         },
         {
           "text": "The budget was cut; therefore, we postponed the project.",
           "ipa": "",
-          "note": "therefore: adverbia penghubung (conjunctive adverb), butuh titik koma dan koma"
+          "note": "therefore berbeda dari kata sambung: butuh titik koma di depan dan koma sesudahnya"
         }
       ],
       "cek": {
@@ -668,9 +753,9 @@
           "The flight was late however; we arrived on time."
         ],
         "a": 0,
-        "hint": "However adalah adverbia penghubung (conjunctive adverb): titik koma di depan, koma sesudahnya."
+        "hint": "However bukan kata sambung biasa: titik koma di depan, koma sesudahnya."
       },
-      "ringkas": "And, but, or, so: kata sambung koordinatif (coordinating conjunction), cukup koma. Because, although, while, unless: kata sambung subordinatif (subordinating conjunction) di awal klausa bawahan. However, therefore, moreover: adverbia penghubung (conjunctive adverb), butuh titik koma atau titik di depan dan koma sesudahnya. Satu hubungan, satu penghubung.",
+      "ringkas": "And, but, or, so: kata sambung koordinatif (coordinating conjunction), cukup koma. Because, although, while, unless: kata sambung subordinatif (subordinating conjunction), membuka bagian bawahan. However, therefore, moreover: adverbia penghubung (conjunctive adverb), butuh titik koma atau titik di depan dan koma sesudahnya. Satu hubungan, satu penghubung.",
       "kunci": [
         "koordinatif",
         "subordinatif",
@@ -685,27 +770,27 @@
       "prereq": [
         "tobe"
       ],
-      "tujuan": "Dipakai agar kalimat tidak mengulang nama atau kata benda (noun) yang sama berkali-kali, dengan kata ganti (pronoun) yang BENTUKNYA berubah menurut posisi: kata ganti subjek (subject pronoun) sebelum kata kerja (verb), kata ganti objek (object pronoun) setelah kata kerja atau kata depan (preposition), possessive adjective sebelum kata benda, possessive pronoun berdiri sendiri, dan kata ganti refleksif (reflexive pronoun) bila pelaku dan penerima sama. Di soal Part 5 TOEIC inilah penentunya: pilih bentuk menurut posisi di kalimat, lalu cocokkan dengan antecedent (kata benda yang diacu) dalam jumlah dan jenis.",
+      "tujuan": "Coba baca: \"Ms. Lee sent Ms. Lee's report to the client and the client thanked Ms. Lee.\" Capek, kan, mendengar nama yang sama terus. Kata ganti (pronoun) menyelesaikan masalah ini: \"She sent her report to us.\" Bentuk katanya berubah menurut POSISINYA di kalimat. Sebelum kata kerja ia jadi pelaku (she, I, we, they: kata ganti subjek). Sesudah kata kerja atau kata depan ia jadi penerima (her, me, us, them: kata ganti objek). Sebelum kata benda ia menunjukkan kepemilikan (her report, our office: kata sifat kepemilikan atau possessive adjective). Kalau berdiri sendiri tanpa kata benda, bentuknya lain lagi (The report is hers, mine, ours: kata ganti kepemilikan atau possessive pronoun). Dan kalau pelaku dan penerimanya orang yang sama, dipakai bentuk -self (He fixed it himself: kata ganti refleksif atau reflexive pronoun). Di soal TOEIC kamu hanya perlu melihat posisi kosongnya, lalu memilih bentuk yang cocok. Hati-hati dengan its (milik benda) dan it's (singkatan it is).",
       "contoh": [
         {
           "text": "She sent her report to us.",
           "ipa": "",
-          "note": "she = subjek, her = kata sifat kepemilikan (possessive adjective) sebelum report, us = objek setelah to"
+          "note": "she = pelaku (sebelum kata kerja); her = kepemilikan (sebelum kata benda report); us = penerima (setelah to)"
         },
         {
           "text": "The report is hers, not mine.",
           "ipa": "",
-          "note": "hers dan mine = kata ganti kepemilikan (possessive pronoun), berdiri sendiri tanpa kata benda"
+          "note": "hers dan mine berdiri sendiri, tanpa kata benda sesudahnya"
         },
         {
           "text": "He fixed the printer himself.",
           "ipa": "",
-          "note": "himself = kata ganti refleksif: pelaku dan penekanan sama"
+          "note": "pelaku dan penekanannya orang yang sama: himself"
         },
         {
           "text": "The company changed its policy.",
           "ipa": "",
-          "note": "its (tanpa apostrof) = kata sifat kepemilikan (possessive adjective); it's = it is"
+          "note": "its (tanpa apostrof) = milik company; it's selalu berarti it is atau it has"
         }
       ],
       "cek": {
@@ -716,9 +801,9 @@
           "hers"
         ],
         "a": 0,
-        "hint": "Sebelum kata benda \"report\" dibutuhkan possessive adjective."
+        "hint": "Lihat kata sesudah titik kosong: ada kata benda (report), berarti dibutuhkan bentuk kepemilikan."
       },
-      "ringkas": "Pilih bentuk menurut posisi: subjek sebelum kata kerja, objek setelah kata kerja atau kata depan, possessive adjective sebelum kata benda, possessive pronoun berdiri sendiri, refleksif bila pelaku sama dengan penerima; cocokkan dengan antecedent.",
+      "ringkas": "Pilih bentuk menurut posisi: sebelum kata kerja = subjek (I, she, we, they); sesudah kata kerja atau kata depan = objek (me, her, us, them); sebelum kata benda = possessive adjective (my, her, our, their, its); berdiri sendiri = possessive pronoun (hers, mine, ours, theirs); pelaku sama dengan penerima = refleksif (-self). Cocokkan dengan benda yang diacu.",
       "kunci": [
         "subjek",
         "objek",
@@ -733,12 +818,17 @@
       "prereq": [
         "simplepresent"
       ],
-      "tujuan": "Dipakai untuk menambahkan MAKNA pada kata kerja (verb): kemampuan, izin, kewajiban, saran, kemungkinan, atau permintaan sopan, lewat kata kerja bantu modal (modal verb) seperti can, could, may, might, must, should, would, dan will. Kapan memilih yang mana: must untuk aturan yang wajib, should untuk saran, may atau could untuk izin dan permintaan sopan, might untuk kemungkinan kecil, will untuk janji atau rencana. Aturan bentuknya selalu sama dan sering diuji di Part 5 TOEIC: modal verb diikuti kata kerja bentuk dasar, tanpa -s, tanpa to, dan tanpa bentuk lampau atau -ing.",
+      "tujuan": "Bandingkan: \"She speaks French.\" \"She can speak French.\" \"She must speak French.\" Kalimat pertama hanya menyatakan fakta. Kalimat kedua menambahkan kemampuan, dan yang ketiga menambahkan kewajiban. Kata kecil di depan kata kerja yang menambahkan makna seperti ini disebut kata kerja bantu modal (modal verb): can, could, may, might, must, should, would, dan will. Tiap kata membawa rasa yang berbeda. Must menyatakan kewajiban atau aturan (\"Employees must wear ID badges\"). Should menyatakan saran (\"You should back up your files\"). Could dan may dipakai untuk izin dan permintaan sopan (\"Could you send me the schedule?\"). Might menyatakan kemungkinan yang kecil (\"The shipment might arrive late\"). Will menyatakan rencana atau janji. Would dipakai untuk permintaan atau tawaran sopan (\"Would you like some coffee?\") dan untuk pengandaian (\"I would help if I could\"). Aturan bentuknya selalu sama: setelah modal, kata kerja bentuk dasar, tanpa -s, tanpa to, tanpa -ing. Pertanyaan dan negatifnya memakai modal itu sendiri, tidak memakai do atau does: \"Can she speak French?\" dan \"She can't speak French\".",
       "contoh": [
+        {
+          "text": "She can speak French.",
+          "ipa": "",
+          "note": "can = kemampuan; speak tanpa -s"
+        },
         {
           "text": "Employees must wear ID badges.",
           "ipa": "",
-          "note": "must = kewajiban; wear = bentuk dasar"
+          "note": "must = kewajiban"
         },
         {
           "text": "You should back up your files.",
@@ -748,12 +838,17 @@
         {
           "text": "The shipment might arrive late.",
           "ipa": "",
-          "note": "might = kemungkinan yang belum pasti; arrive tanpa -s"
+          "note": "might = kemungkinan yang kecil"
         },
         {
           "text": "Could you send me the schedule?",
           "ipa": "",
           "note": "could = permintaan sopan; send tanpa to"
+        },
+        {
+          "text": "Would you like some coffee?",
+          "ipa": "",
+          "note": "would like = tawaran sopan"
         }
       ],
       "cek": {
@@ -764,9 +859,9 @@
           "She can to speak French."
         ],
         "a": 0,
-        "hint": "Setelah modal verb dipakai bentuk dasar tanpa -s dan tanpa to."
+        "hint": "Setelah modal, kata kerja bentuk dasar tanpa -s dan tanpa to."
       },
-      "ringkas": "Modal verb + bentuk dasar. must = wajib, should = saran, may/could = izin atau permintaan sopan, might = mungkin, can = mampu, will = rencana atau janji; negatif dan pertanyaan memakai modal itu sendiri, tanpa do/does.",
+      "ringkas": "Modal + kata kerja bentuk dasar (tanpa -s, tanpa to, tanpa -ing). must = wajib, should = saran, may/could = izin atau permintaan sopan, might = mungkin, can = mampu, will = rencana atau janji, would = sopan atau pengandaian. Pertanyaan dan negatif memakai modal itu sendiri, tanpa do/does.",
       "kunci": [
         "modal",
         "must",
@@ -815,8 +910,18 @@
         "simplepresent",
         "wordforms"
       ],
-      "tujuan": "Dipakai saat dua kata kerja (verb) muncul berurutan dan kamu harus memilih bentuk kata kerja kedua: -ing (gerund) atau to + kata kerja dasar (to-infinitive). Pilihannya ditentukan oleh kata kerja pertama (enjoy + gerund, want + to-infinitive) atau oleh preposisi (preposition) sebelum titik kosong (before + gerund); tujuan sebuah tindakan memakai to-infinitive. Soal Part 5 sering memakai pola ini: pengecohnya adalah bentuk kata kerja yang salah (kata kerja dasar, -ing, to + kata kerja dasar, bentuk lampau).",
+      "tujuan": "Mulai dari dua kalimat yang kata terakhirnya sama persis: \"I'm driving to the office.\" dan \"I like driving.\" Pada kalimat pertama kamu sedang mengemudi saat ini, driving menjelaskan kegiatan yang sedang berlangsung. Pada kalimat kedua kamu tidak sedang mengemudi sama sekali; kamu membicarakan kegiatan mengemudi sebagai sesuatu yang kamu suka. Bentuk kata kerja -ing yang dipakai sebagai nama sebuah kegiatan, seperti driving pada \"I like driving\", disebut gerund. Dengan cara yang sama, \"Thank you for waiting\" artinya terima kasih atas kegiatan menunggu itu. Masalah muncul saat dua kata kerja berurutan, dan kata kerja kedua harus dipilih bentuknya. Ada dua bentuk yang mungkin: -ing (gerund) atau to + kata kerja dasar (to-infinitive, misalnya want to move). Pilihannya ditentukan kata kerja pertama. Enjoy, avoid, finish, consider, dan suggest diikuti -ing (\"She enjoys working here\"). Want, decide, plan, hope, dan agree diikuti to (\"We decided to move the meeting\"). Setelah kata depan (preposition) seperti before, for, atau about, selalu dipakai -ing karena kegiatan itu berfungsi sebagai nama: \"before signing the form\". Dan bila kamu menjelaskan TUJUAN sebuah tindakan, dipakai to: \"He called the hotel to book a room\" (untuk memesan kamar). Di Part 5 TOEIC, pengecohnya adalah bentuk yang salah dari kata kerja yang sama, jadi lihat dulu kata apa yang berdiri tepat sebelum titik kosong.",
       "contoh": [
+        {
+          "text": "I'm driving to the office.",
+          "ipa": "",
+          "note": "driving = kegiatan yang sedang berlangsung (bukan gerund; ini kala kini berlangsung atau present continuous)"
+        },
+        {
+          "text": "I like driving.",
+          "ipa": "",
+          "note": "driving = kegiatan mengemudi sebagai hal yang disukai: gerund"
+        },
         {
           "text": "She enjoys working here.",
           "ipa": "",
@@ -830,12 +935,12 @@
         {
           "text": "Please read this before signing the form.",
           "ipa": "",
-          "note": "preposisi (preposition) before + gerund (bentuk -ing sebagai kata benda)"
+          "note": "setelah kata depan (preposition) before dipakai -ing"
         },
         {
           "text": "He called the hotel to book a room.",
           "ipa": "",
-          "note": "to-infinitive (infinitif dengan to) untuk tujuan (purpose)"
+          "note": "to + kata kerja dasar untuk menyatakan tujuan (purpose)"
         }
       ],
       "cek": {
@@ -846,9 +951,9 @@
           "meet"
         ],
         "a": 1,
-        "hint": "avoid termasuk kata kerja yang diikuti gerund (kata kerja + -ing)."
+        "hint": "Lihat kata kerja pertama: avoid termasuk kelompok yang diikuti kata kerja -ing (gerund)."
       },
-      "ringkas": "enjoy/avoid/consider/finish/suggest + gerund; want/decide/plan/hope/agree + to-infinitive; preposisi (preposition) + gerund (before signing, look forward to meeting); tujuan = to + kata kerja dasar.",
+      "ringkas": "Gerund = kata kerja -ing yang dipakai sebagai nama kegiatan (I like driving). Enjoy/avoid/finish/consider/suggest + gerund. Want/decide/plan/hope/agree + to + kata kerja dasar. Setelah kata depan (before, for, about, look forward to) dipakai gerund. Tujuan sebuah tindakan = to + kata kerja dasar.",
       "kunci": [
         "gerund",
         "infinitive",
@@ -863,27 +968,27 @@
       "prereq": [
         "gerundinf"
       ],
-      "tujuan": "Dipakai untuk memilih bentuk apa yang boleh mengikuti sebuah kata kerja (verb): langsung objek (object) atau tidak (kata kerja transitif/transitive verb vs intransitif/intransitive verb), objek + to-infinitive (ask, allow, remind, enable, require), objek + kata kerja dasar (make, let, have), dan preposisi (preposition) tetap (depend on, apply for, tetapi discuss tanpa about). Dipilih sesudah Konsep gerund dan infinitive: di sana yang dipilih bentuk kata kerja kedua, di sini yang dipilih struktur di sekitar kata kerja. Soal Part 5 memakai pola ini sebagai pengecoh yang menggoda.",
+      "tujuan": "Bandingkan: \"The manager asked her assistant to send the invoice.\" dan \"The delay made the clients cancel their orders.\" Keduanya punya pola yang sama: kata kerja, lalu orang, lalu tindakan. Tetapi pada kalimat pertama tindakannya memakai to (to send), pada kalimat kedua tanpa to (cancel). Tiap kata kerja punya kebiasaan sendiri tentang apa yang boleh mengikutinya, dan kebiasaan itulah yang diuji. Ask, allow, remind, enable, dan require diikuti orang lalu to + kata kerja dasar. Make, let, dan have diikuti orang lalu kata kerja dasar saja, tanpa to (\"The boss let us leave early\"). Selain itu, ada kata kerja yang langsung diikuti benda tanpa kata depan: discuss, attend, reach, dan contact (\"discuss the plan\", bukan \"discuss about the plan\"), disebut kata kerja transitif (transitive verb). Dan ada yang selalu berpasangan dengan kata depan (preposition) tertentu: depend on, apply for, participate in. Konsep ini dipelajari sesudah gerund dan infinitive. Di sana yang dipilih adalah bentuk kata kerja kedua; di sini yang dipilih adalah susunan di sekeliling kata kerja.",
       "contoh": [
         {
           "text": "The manager asked her assistant to send the invoice.",
           "ipa": "",
-          "note": "ask + objek (object) + to-infinitive (infinitif dengan to)"
+          "note": "ask + orang + to + kata kerja dasar"
         },
         {
           "text": "The delay made the clients cancel their orders.",
           "ipa": "",
-          "note": "make + objek (object) + kata kerja dasar tanpa to"
+          "note": "make + orang + kata kerja dasar, tanpa to"
         },
         {
           "text": "Our bonus depends on the quarterly sales.",
           "ipa": "",
-          "note": "kata kerja + preposisi (preposition) tetap: depend on"
+          "note": "depend selalu berpasangan dengan on"
         },
         {
           "text": "The directors will discuss the plan on Monday.",
           "ipa": "",
-          "note": "kata kerja transitif (transitive verb): tanpa about"
+          "note": "discuss langsung diikuti benda; tidak pakai about"
         }
       ],
       "cek": {
@@ -894,9 +999,9 @@
           "leaving"
         ],
         "a": 1,
-        "hint": "let termasuk kelompok make/let/have: objek lalu kata kerja dasar tanpa to."
+        "hint": "Let termasuk kelompok make/let/have: orang lalu kata kerja dasar tanpa to."
       },
-      "ringkas": "ask/allow/remind/enable/require + objek + to-infinitive; make/let/have + objek + kata kerja dasar; depend on, apply for, participate in; discuss, attend, reach, contact langsung diikuti objek tanpa preposisi.",
+      "ringkas": "ask/allow/remind/enable/require + orang + to + kata kerja dasar (to-infinitive, to + kata kerja dasar). make/let/have + orang + kata kerja dasar (tanpa to). depend on, apply for, participate in berpasangan dengan preposisi tertentu. discuss, attend, reach, contact langsung diikuti objek, tanpa preposisi.",
       "kunci": [
         "objek",
         "infinitive",
@@ -912,27 +1017,27 @@
         "past",
         "future"
       ],
-      "tujuan": "Dipakai untuk menyatakan SYARAT dan AKIBATNYA: \"jika X terjadi, maka Y\". Pilihan bentuknya ditentukan oleh seberapa nyata syaratnya: tipe 0 untuk fakta atau aturan, tipe 1 untuk kemungkinan nyata di masa depan, tipe 2 untuk situasi tidak nyata, tipe 3 untuk masa lalu yang tidak terjadi. Di TOEIC Part 5 kamu harus memilih bentuk kata kerja (verb) di klausa if (if-clause) atau kalimat utama (main clause), atau membuka kalimat formal dengan inversi (inversion) seperti \"Should you need ...\". Konsep ini bertumpu pada waktu lampau (simple past) dan masa depan (future).",
+      "tujuan": "Bandingkan tiga kalimat: \"If the shipment arrives today, we will send the invoice.\" \"If we had more staff, we would finish earlier.\" \"If she had checked the schedule, she would have caught the train.\" Ketiganya \"jika X, maka Y\", tetapi seberapa nyata X-nya berbeda. Kalimat pertama membicarakan kemungkinan nyata: kapal bisa saja datang hari ini. Kalimat kedua membicarakan hal yang tidak nyata saat ini: kenyataannya staf tidak cukup. Kalimat ketiga membicarakan hal yang tidak terjadi di masa lalu: dia tidak memeriksa jadwal dan ketinggalan kereta. Bentuk kata kerjanya mengikuti tingkat kenyataan itu, dan ini disebut kalimat bersyarat (conditional sentence). Kemungkinan nyata: if + simple present, will + kata kerja dasar. Tidak nyata saat ini: if + simple past, would + kata kerja dasar. Tidak terjadi di masa lalu: if + had + kata kerja bentuk ketiga (V3, misalnya checked, caught, been), would have + V3. Ada juga fakta atau aturan: if + simple present, simple present (\"If you heat ice, it melts\"). Satu jebakan: jangan pakai will langsung setelah if. Di surat resmi, if bisa dibuang dengan membalik urutan: \"Should you need help, please call us.\"",
       "contoh": [
         {
           "text": "If the shipment arrives today, we will send the invoice.",
           "ipa": "",
-          "note": "Tipe 1: kemungkinan nyata. If + waktu sekarang (simple present), will + kata kerja dasar."
+          "note": "kemungkinan nyata: if + simple present, will + kata kerja dasar"
         },
         {
           "text": "If we had more staff, we would finish earlier.",
           "ipa": "",
-          "note": "Tipe 2: situasi tidak nyata. If + waktu lampau (simple past), would + kata kerja dasar."
+          "note": "tidak nyata sekarang: if + simple past, would + kata kerja dasar"
         },
         {
           "text": "If she had checked the schedule, she would have caught the train.",
           "ipa": "",
-          "note": "Tipe 3: masa lalu yang tidak terjadi. If + had + bentuk kata kerja ketiga (past participle), would have + past participle."
+          "note": "tidak terjadi di masa lalu: if + had + V3, would have + V3"
         },
         {
           "text": "Should you need help, please call us.",
           "ipa": "",
-          "note": "Inversi formal pengganti If you need help (tipe 1)."
+          "note": "bentuk formal pengganti If you need help"
         }
       ],
       "cek": {
@@ -943,9 +1048,9 @@
           "If we have had more staff, we will finished earlier."
         ],
         "a": 0,
-        "hint": "Tipe 2: klausa if memakai waktu lampau (simple past), kalimat utama would + kata kerja dasar."
+        "hint": "Tidak nyata sekarang: klausa if memakai simple past, kalimat utama would + kata kerja dasar."
       },
-      "ringkas": "Tipe 0: if + simple present, simple present (fakta). Tipe 1: if + simple present, will + kata kerja dasar. Tipe 2: if + simple past, would + kata kerja dasar. Tipe 3: if + past perfect, would have + past participle. Formal: Should/Were/Had + subjek menggantikan if. Unless = if ... not. Jangan pakai will langsung setelah if.",
+      "ringkas": "Tipe 0 (fakta): if + simple present, simple present. Tipe 1 (nyata): if + simple present, will + kata kerja dasar. Tipe 2 (tidak nyata sekarang): if + simple past, would + kata kerja dasar. Tipe 3 (tidak terjadi di masa lalu): if + had + V3, would have + V3. Jangan pakai will langsung setelah if. Unless = if ... not. Formal: Should/Were/Had + subjek menggantikan if.",
       "kunci": [
         "if",
         "would",
@@ -989,27 +1094,27 @@
       "prereq": [
         "pronouns"
       ],
-      "tujuan": "Dipakai untuk MENERANGKAN sebuah kata benda (noun) tanpa memulai kalimat baru: \"The manager who called me is new.\" Kata ganti relatif (relative pronoun) who, whom, which, that, whose dan kata keterangan relatif (relative adverb) where menyambungkan keterangan itu. Pilihan katanya ditentukan oleh siapa atau apa yang diterangkan (orang, benda, tempat, kepemilikan) dan oleh peran kata itu di dalam klausa (subjek atau objek). Di TOEIC Part 5 kamu juga harus tahu kapan kata ganti boleh dibuang dan kapan klausa harus diapit koma (non-defining). Konsep ini bertumpu pada kata ganti (pronoun).",
+      "tujuan": "Bandingkan: \"The manager is new. She called me.\" dan \"The manager who called me is new.\" Kalimat kedua menyatukan keduanya: bagian \"who called me\" menjelaskan manager yang mana, tanpa memulai kalimat baru. Bagian penjelas seperti ini disebut klausa relatif (relative clause), dan kata yang menyambungnya (who, whom, which, that, whose, where) disebut kata ganti relatif (relative pronoun). Pilih kata sambungnya dengan dua pertanyaan. Pertama, siapa atau apa yang dijelaskan? Orang: who atau whom. Benda: which. Tempat: where. Kepemilikan: whose (\"a company whose products are sold worldwide\"). That bisa untuk orang maupun benda. Kedua, kata itu berperan sebagai apa di dalam klausanya? Kalau ia pelaku (langsung diikuti kata kerja), pakai who. Kalau ia penerima (sesudahnya ada subjek lain), pakai whom, dan kata itu boleh dibuang: \"The report (that) you wrote was clear\". Terakhir, kalau klausa hanya tambahan informasi, ia diapit koma dan tidak boleh memakai that: \"Ms. Han, who leads the HR team, will retire next year\".",
       "contoh": [
         {
           "text": "The employee who won the award will be promoted.",
           "ipa": "",
-          "note": "who = orang, berperan subjek (langsung diikuti kata kerja won)."
+          "note": "who = orang, pelaku (langsung diikuti kata kerja won)"
         },
         {
           "text": "The report (that) you wrote was very clear.",
           "ipa": "",
-          "note": "that berperan objek (setelahnya ada subjek you), jadi boleh dibuang."
+          "note": "that = penerima (sesudahnya ada subjek you), jadi boleh dibuang"
         },
         {
           "text": "Ms. Han, who leads the HR team, will retire next year.",
           "ipa": "",
-          "note": "Klausa tambahan (non-defining) diapit koma; tidak boleh memakai that."
+          "note": "informasi tambahan diapit koma; tidak boleh that"
         },
         {
           "text": "The company whose products are sold worldwide is expanding.",
           "ipa": "",
-          "note": "whose + kata benda = kepemilikan (its products)."
+          "note": "whose + kata benda = kepemilikan"
         }
       ],
       "cek": {
@@ -1020,9 +1125,9 @@
           "Ms. Han, (who) leads HR, will retire."
         ],
         "a": 0,
-        "hint": "Boleh dibuang hanya bila berperan objek di klausa tanpa koma; setelahnya sudah ada subjek baru."
+        "hint": "Dibuang hanya bila berperan sebagai penerima dan klausa tanpa koma: sesudahnya sudah ada subjek."
       },
-      "ringkas": "who untuk orang (subjek), whom untuk orang (objek atau setelah kata depan), which untuk benda, that untuk orang atau benda (hanya tanpa koma, tidak setelah kata depan), whose untuk kepemilikan + kata benda, where untuk tempat. Kata ganti objek di klausa tanpa koma boleh dibuang; kata ganti subjek tidak. Klausa tambahan (non-defining) diapit koma dan tidak memakai that.",
+      "ringkas": "who = orang (pelaku); whom = orang (penerima); which = benda; that = orang atau benda (tanpa koma); whose = kepemilikan + kata benda; where = tempat. Kata ganti relatif yang menjadi penerima, pada klausa tanpa koma, boleh dibuang; yang menjadi pelaku tidak. Klausa tambahan diapit koma dan tidak memakai that.",
       "kunci": [
         "who",
         "which",
@@ -1038,27 +1143,27 @@
         "plural",
         "simplepresent"
       ],
-      "tujuan": "Dipakai agar kata kerja (verb) selalu cocok dengan subjeknya: subjek tunggal (singular) memakai bentuk tunggal, subjek jamak (plural) memakai bentuk jamak. Ini muncul terus di Part 5 dan Part 6 TOEIC karena jebakan utamanya adalah kata yang menyelip di antara subjek dan kata kerja, kata seperti each, every, either, neither, a number of, the number of, kata benda kolektif (collective noun), kalimat dengan there is/are, dan subjek gabungan dengan and atau or. Pilih Konsep ini bila yang ditanyakan adalah bentuk kata kerja, bukan waktunya (waktu kejadian dibahas di Konsep lain).",
+      "tujuan": "Bandingkan: \"The manager reviews the budget.\" dan \"The managers review the budget.\" Kata kerja ikut berubah mengikuti subjeknya, satu orang atau banyak orang. Itu mudah selama subjek dan kata kerja bersebelahan. Soal TOEIC menyulitkannya dengan menyelipkan kata di antara keduanya: \"The manager of the two branches reviews the budget.\" Dekat dengan kata kerja ada branches (jamak), tetapi yang melakukan pekerjaan adalah manager (tunggal), jadi reviews. Triknya: cari inti subjeknya dulu, jangan terkecoh kata yang kebetulan berada di dekat kata kerja. Ada juga beberapa kata yang punya aturan sendiri. Each, every, either, neither dianggap tunggal (Each of the invoices has a number). A number of berarti \"banyak\" sehingga jamak, sedangkan the number of berarti \"jumlahnya\" sehingga tunggal. Dua subjek yang digabung and umumnya jamak, tetapi dengan or atau nor, kata kerja mengikuti subjek yang paling dekat. Konsep ini membahas bentuk kata kerja, bukan waktunya.",
       "contoh": [
         {
           "text": "The manager of the two branches reviews the budget.",
           "ipa": "",
-          "note": "inti subjek manager tunggal; two branches hanya keterangan"
+          "note": "inti subjek adalah manager (tunggal); two branches hanya keterangan di tengah"
         },
         {
           "text": "Each of the invoices has a number.",
           "ipa": "",
-          "note": "each selalu tunggal"
+          "note": "each selalu dianggap tunggal, walau invoices jamak"
         },
         {
           "text": "A number of guests have arrived.",
           "ipa": "",
-          "note": "a number of = banyak, jamak"
+          "note": "a number of = banyak: jamak"
         },
         {
           "text": "The number of guests has grown.",
           "ipa": "",
-          "note": "the number of = angkanya, tunggal"
+          "note": "the number of = jumlahnya: tunggal"
         }
       ],
       "cek": {
@@ -1069,9 +1174,9 @@
           "have been"
         ],
         "a": 0,
-        "hint": "The number of = angkanya, tunggal."
+        "hint": "Cari inti subjeknya dulu: the number of = jumlahnya, jadi tunggal."
       },
-      "ringkas": "Kata kerja mengikuti inti subjek, bukan kata yang menyelip. Each, every, either, neither tunggal; a number of jamak, the number of tunggal; and = jamak; or dan nor mengikuti subjek terdekat; there is/are mengikuti kata benda sesudahnya.",
+      "ringkas": "Kata kerja mengikuti inti subjek, bukan kata yang menyelip di tengah. Each, every, either, neither: tunggal. A number of: jamak; the number of: tunggal. Dua subjek dengan and: jamak. Dengan or atau nor: ikut subjek yang terdekat. There is/are: ikut kata benda sesudahnya.",
       "kunci": [
         "subjek",
         "tunggal",
@@ -1128,27 +1233,27 @@
       "prereq": [
         "wordforms"
       ],
-      "tujuan": "Dipakai untuk memahami makna kata TOEIC dalam konteks bisnis dan mengenali pesan yang sama yang ditulis dengan kata berbeda (parafrase, paraphrase). Banyak Soal TOEIC menguji sinonim dekat (near synonym) yang dipakai berbeda, misalnya raise dan rise, serta pasangan yang sering tertukar seperti affect dan effect, borrow dan lend, assist dan attend. Pilih Konsep ini bila yang ditanyakan adalah arti atau pilihan kata yang tepat, bukan bentuk kata (itu Konsep wordforms).",
+      "tujuan": "Coba ucapkan kalimat ini dengan dua cara: \"The company will raise salaries.\" dan \"Salaries will rise.\" Maknanya berkaitan, tetapi raise dan rise berbeda: raise butuh benda yang dinaikkan (salaries), sedangkan rise naik sendiri tanpa benda. Di TOEIC, banyak soal menguji pasangan kata yang mirip tetapi dipakai berbeda: affect (kata kerja: mempengaruhi) dan effect (kata benda: dampak); borrow (menerima pinjaman) dan lend (memberi pinjaman); attend (menghadiri) dan assist (membantu). Konsep ini juga melatih parafrase (paraphrase), yaitu mengenali pesan yang sama yang ditulis dengan kata berbeda, misalnya \"The meeting was put off\" dan \"The meeting was postponed\". Pilih Konsep ini bila soal menanyakan arti atau pilihan kata yang tepat, bukan bentuk kata (itu Konsep Jenis kata).",
       "contoh": [
         {
           "text": "The strike will affect delivery times.",
           "ipa": "",
-          "note": "affect = kata kerja, mempengaruhi"
+          "note": "affect = kata kerja: mempengaruhi"
         },
         {
           "text": "The policy had a positive effect on morale.",
           "ipa": "",
-          "note": "effect = kata benda, dampak"
+          "note": "effect = kata benda: dampak"
         },
         {
-          "text": "The board will raise salaries.",
+          "text": "The board will raise salaries. / Prices continue to rise.",
           "ipa": "",
-          "note": "raise berobjek, menaikkan"
+          "note": "raise membutuhkan objek yang dinaikkan; rise naik sendiri tanpa objek"
         },
         {
-          "text": "Prices continue to rise.",
+          "text": "Could you lend me your pen? / May I borrow your pen?",
           "ipa": "",
-          "note": "rise tanpa objek, naik sendiri"
+          "note": "lend = memberi pinjaman; borrow = menerima pinjaman"
         }
       ],
       "cek": {
@@ -1159,9 +1264,9 @@
           "raise"
         ],
         "a": 0,
-        "hint": "Lend = memberi pinjaman."
+        "hint": "Lend = memberi pinjaman; borrow = menerima pinjaman."
       },
-      "ringkas": "Pilih kata menurut arti dan konteks bisnis. Affect (kata kerja) dan effect (kata benda); borrow (menerima) dan lend (memberi); raise (berobjek) dan rise (tanpa objek); attend (hadir) dan assist (membantu). Parafrase: pesan sama, kata berbeda.",
+      "ringkas": "Pilih kata menurut arti dan konteks. Affect (kata kerja) vs effect (kata benda); borrow (menerima) vs lend (memberi); raise (butuh objek) vs rise (tanpa objek); attend (hadir) vs assist (membantu). Parafrase: pesan sama, kata berbeda.",
       "kunci": [
         "affect",
         "effect",
@@ -1177,22 +1282,22 @@
         "past",
         "simplepresent"
       ],
-      "tujuan": "Dipakai untuk memilih tense (bentuk waktu kata kerja) yang tepat: present perfect (have/has + bentuk ketiga kata kerja atau past participle) untuk hasil yang terasa sekarang, pengalaman, dan keadaan yang berlanjut sejak dulu sampai sekarang (for, since, already, yet, just, ever, never); simple past (waktu lampau selesai) bila waktu pasti disebut (yesterday, last week, in 2019); dan present continuous (kegiatan sedang berlangsung) bila ada now, currently, at the moment, this week. Di kantor dan soal TOEIC, keterangan waktu hampir selalu menentukan jawabannya.",
+      "tujuan": "Bandingkan: \"We signed the contract last week.\" dan \"We have signed the contract.\" Kalimat pertama menyebut waktu yang pasti dan sudah lewat (last week), jadi pakai simple past. Kalimat kedua tidak menyebut kapan, tetapi hasilnya masih terasa sekarang: kontraknya sudah beres. Bentuk ini disebut present perfect, dibuat dari have atau has + kata kerja bentuk ketiga (V3: signed, gone, seen). V3 adalah bentuk yang dipakai bersama kata bantu seperti have. Present perfect dipakai untuk tiga hal: hasil yang terasa sekarang, pengalaman (\"Have you ever visited Japan?\"), dan keadaan yang mulai dulu dan masih berlangsung (\"She has worked here since 2018\"). Kata for, since, already, yet, just, ever, dan never biasanya menyertainya. Kalau waktu pasti disebut (yesterday, last week, in 2019), kembali ke simple past. Dan kalau kegiatannya sedang berlangsung sekarang (now, currently, at the moment), pakai present continuous: be + -ing, \"The team is meeting the client now\". Keterangan waktu hampir selalu menentukan jawabannya.",
       "contoh": [
         {
-          "text": "The manager has signed the contract.",
+          "text": "We signed the contract last week.",
           "ipa": "",
-          "note": "present perfect: hasilnya terasa sekarang (kontrak sudah ditandatangani)"
+          "note": "simple past: last week adalah waktu pasti yang sudah lewat"
+        },
+        {
+          "text": "We have signed the contract.",
+          "ipa": "",
+          "note": "present perfect: hasilnya terasa sekarang (kontraknya sudah beres)"
         },
         {
           "text": "She has worked here since 2018.",
           "ipa": "",
-          "note": "since + titik awal, masih berlanjut sampai sekarang"
-        },
-        {
-          "text": "We signed the contract last week.",
-          "ipa": "",
-          "note": "simple past: last week adalah waktu lampau selesai"
+          "note": "since + titik awal, dan masih berlangsung sampai sekarang"
         },
         {
           "text": "The team is meeting the client now.",
@@ -1208,9 +1313,9 @@
           "He is living here since 2015."
         ],
         "a": 0,
-        "hint": "Since + titik awal masih berlanjut memakai present perfect."
+        "hint": "Since + titik awal yang masih berlangsung memakai present perfect."
       },
-      "ringkas": "Present perfect (have/has + bentuk ketiga) untuk hasil sekarang, pengalaman, dan keadaan sampai sekarang; simple past bila waktu lampau pasti disebut; present continuous bila sedang berlangsung sekarang.",
+      "ringkas": "Present perfect (have/has + V3) untuk hasil yang terasa sekarang, pengalaman, dan keadaan yang berlangsung sampai sekarang (for, since, already, yet, ever, never). Waktu pasti disebut (yesterday, last week): simple past. Sedang berlangsung sekarang: present continuous (be + -ing).",
       "kunci": [
         "present perfect",
         "simple past",
@@ -1225,7 +1330,7 @@
       "prereq": [
         "verbpatterns"
       ],
-      "tujuan": "Dipakai untuk memahami dan memilih kata kerja frasa (phrasal verb), yaitu kata kerja (verb) ditambah partikel (particle) berupa kata keterangan (adverb) atau kata depan (preposition) yang mengubah arti, misalnya put off = menunda, turn down = menolak. Di TOEIC kamu perlu memilih partikel yang tepat, menaruh kata ganti (pronoun) di tengah pada phrasal verb yang bisa dipisah (separable), dan mengenali padanan formalnya seperti postpone atau reject saat soal sinonim dan paraphrase.",
+      "tujuan": "Bandingkan: \"turn\" dan \"turn down\". Turn berarti memutar atau berbelok, tetapi \"turn down an offer\" berarti menolak tawaran. Menambahkan kata kecil di belakang kata kerja bisa mengubah artinya sama sekali, dan gabungan itu disebut kata kerja frasa (phrasal verb): put off berarti menunda, turn down menolak, look into menyelidiki. Kata kecil itu disebut partikel (particle). Karena artinya tidak bisa ditebak dari kata per kata, kamu perlu mengenalinya sebagai satu paket, termasuk padanannya yang lebih formal (put off = postpone, turn down = reject, hand in = submit), karena soal sinonim sering menanyakannya. Satu aturan yang diuji: pada phrasal verb yang bisa dipisah (separable), benda boleh diletakkan di tengah, tetapi kalau bendanya berupa kata ganti (it, them), ia WAJIB di tengah: \"turn it down\" dan bukan \"turn down it\". Pada yang tidak bisa dipisah (inseparable) seperti look into dan run out of, bendanya selalu sesudah partikel.",
       "contoh": [
         {
           "text": "We had to put off the meeting until Monday.",
@@ -1235,12 +1340,12 @@
         {
           "text": "She turned it down.",
           "ipa": "",
-          "note": "turn down bisa dipisah; kata ganti (pronoun) di tengah"
+          "note": "turn down bisa dipisah; kata ganti it wajib di tengah"
         },
         {
           "text": "The auditors looked into the matter.",
           "ipa": "",
-          "note": "look into tak bisa dipisah; objek sesudah partikel"
+          "note": "look into tidak bisa dipisah; objek sesudah partikel"
         },
         {
           "text": "We are running out of paper.",
@@ -1256,9 +1361,9 @@
           "Please it turn down."
         ],
         "a": 1,
-        "hint": "Kata ganti (pronoun) berada di tengah pada phrasal verb separable."
+        "hint": "Kata ganti (it) berada di tengah pada phrasal verb yang bisa dipisah."
       },
-      "ringkas": "Phrasal verb = kata kerja (verb) + partikel (particle) dengan arti baru. Pada yang separable (fill out, turn down, hand in), kata ganti (pronoun) wajib di tengah: turn it down. Pada yang inseparable (look into, run out of), objek selalu sesudah partikel. Hafalkan juga padanan formal: put off = postpone, turn down = reject, hand in = submit.",
+      "ringkas": "Phrasal verb = kata kerja + partikel dengan arti baru. Yang separable (bisa dipisah: fill out, turn down, hand in): kata ganti wajib di tengah (turn it down). Yang inseparable (look into, run out of): objek sesudah partikel. Hafalkan padanan formal: put off = postpone, turn down = reject, hand in = submit.",
       "kunci": [
         "phrasal verb",
         "partikel",
@@ -1273,7 +1378,7 @@
       "prereq": [
         "wordforms"
       ],
-      "tujuan": "Dipakai untuk memilih kata yang lazim berdampingan dengan kata lain, disebut kolokasi (collocation). Bahasa Inggris punya pasangan kata yang sudah mapan: make a decision, bukan do a decision; heavy traffic, bukan strong traffic. Pasangan ini tidak bisa ditebak dari terjemahan kata per kata, jadi di Part 5 dan Part 6 TOEIC kata kerja (verb), kata sifat (adjective), atau kata benda (noun) yang tepat harus dikenali sebagai satu paket. Pilih kolokasi ini ketika kalimat menuntut kata yang bergandengan secara alami, bukan sekadar yang artinya mirip.",
+      "tujuan": "Bandingkan: \"make a decision\" dan \"do a decision\". Kalau kamu menerjemahkan kata per kata, keduanya terasa sama, tetapi penutur asli hanya memakai yang pertama. Begitu juga \"heavy traffic\" (bukan \"strong traffic\"). Bahasa Inggris punya pasangan kata yang sudah mapan, disebut kolokasi (collocation). Pasangan ini tidak bisa ditebak dari arti, jadi cara terbaik adalah mengingatnya sebagai satu paket. Beberapa pola membantu: make dipakai untuk hasil yang diciptakan (make a decision, make progress), do untuk tugas atau pekerjaan (do business, do research), take untuk tindakan singkat (take a break, take a look), hold untuk acara (hold a meeting), dan reach untuk mencapai sesuatu (reach an agreement). Di Part 5 dan 6 TOEIC, pengecohnya adalah kata yang artinya mirip tetapi tidak lazim berpasangan, jadi pilihlah yang terdengar alami sebagai satu paket.",
       "contoh": [
         {
           "text": "make a decision / reach an agreement",
@@ -1283,7 +1388,7 @@
         {
           "text": "hold a meeting / give a presentation",
           "ipa": "",
-          "note": "rapat diselenggarakan (hold); presentasi dibawakan (give)"
+          "note": "rapat diadakan (hold); presentasi dibawakan (give)"
         },
         {
           "text": "heavy traffic / tight schedule",
@@ -1321,27 +1426,27 @@
       "prereq": [
         "wordforms"
       ],
-      "tujuan": "Konsep ini melatih kosakata perjalanan dan hotel yang sering muncul di TOEIC: itinerary, reservation, boarding pass, fare, luggage, check-in, amenities, dan lainnya. Pilih kata yang tepat berdasarkan makna dan jenis kata: kata benda terhitung (countable noun) seperti trip, kata benda tak terhitung (uncountable noun) seperti luggage, kata kerja (verb) seperti reserve, atau kata sifat (adjective) seperti vacant. Konsep ini juga membedakan pasangan yang mirip: trip dan travel, fare dan fee, complimentary dan complementary, serta arrive in dan arrive at.",
+      "tujuan": "Konsep ini melatih kosakata perjalanan dan hotel yang sering muncul di TOEIC: itinerary (rencana perjalanan), reservation (pemesanan), boarding pass (kartu naik pesawat), fare (ongkos angkutan), luggage (bagasi), check-in, amenities (fasilitas). Dua hal membantu kamu memilih. Pertama, jenis kata: luggage tidak bisa dijamakkan, kamu bilang \"some luggage\" dan bukan \"luggages\", sedangkan trip bisa (\"two trips\"). Kedua, pasangan yang mirip tetapi artinya lain: fare adalah ongkos untuk naik kendaraan, sedangkan fee adalah biaya jasa; complimentary berarti gratis, sedangkan complementary berarti saling melengkapi; trip adalah satu perjalanan, sedangkan travel adalah kegiatan bepergian secara umum. Satu lagi yang sering diuji: arrive in dipakai untuk kota atau negara (\"arrive in Seoul\"), arrive at untuk titik tertentu seperti bandara atau hotel, dan tidak pernah arrive to.",
       "contoh": [
         {
           "text": "Our itinerary includes a two-hour layover in Dubai.",
           "ipa": "",
-          "note": "Itinerary (rencana perjalanan) dan layover (waktu singgah antar-penerbangan)."
+          "note": "itinerary = rencana perjalanan; layover = singgah antar-penerbangan"
         },
         {
           "text": "Show your boarding pass at the gate before boarding.",
           "ipa": "",
-          "note": "Boarding pass adalah kartu naik pesawat."
+          "note": "boarding pass adalah kartu naik pesawat"
         },
         {
           "text": "The hotel offers complimentary breakfast to all guests.",
           "ipa": "",
-          "note": "Complimentary berarti gratis; bukan complementary."
+          "note": "complimentary = gratis; bukan complementary"
         },
         {
           "text": "The delegation will arrive in Seoul on Thursday.",
           "ipa": "",
-          "note": "Arrive in untuk kota atau negara; arrive at untuk titik tertentu seperti bandara."
+          "note": "arrive in untuk kota atau negara; arrive at untuk titik tertentu"
         }
       ],
       "cek": {
@@ -1352,9 +1457,9 @@
           "venue"
         ],
         "a": 0,
-        "hint": "Vacant adalah kata sifat (adjective) berarti kosong; vacation adalah liburan."
+        "hint": "Vacant adalah kata sifat berarti kosong; vacation adalah liburan."
       },
-      "ringkas": "Hafalkan kata inti perjalanan beserta jenis katanya. Luggage dan baggage tak terhitung (uncountable); trip terhitung (countable) sedangkan travel tak terhitung. Fare untuk ongkos angkutan, fee untuk biaya jasa. Complimentary berarti gratis. Arrive in untuk kota, arrive at untuk titik tertentu, tidak pernah arrive to.",
+      "ringkas": "Hafalkan kata inti perjalanan beserta jenis katanya. Luggage dan baggage tidak bisa dijamakkan; trip bisa, travel tidak. Fare = ongkos angkutan, fee = biaya jasa. Complimentary = gratis. Arrive in untuk kota, arrive at untuk titik tertentu, tidak pernah arrive to.",
       "kunci": [
         "luggage",
         "fare",
@@ -1370,27 +1475,27 @@
         "gerundinf",
         "passive"
       ],
-      "tujuan": "Dipakai untuk menerangkan kata benda (noun) dengan bentuk kata kerja (verb): partisipel sekarang (present participle, -ing) untuk penyebab atau yang melakukan, dan partisipel lampau (past participle, -ed atau bentuk ketiga) untuk yang dikenai atau yang merasakan. Di Part 5 TOEIC kamu sering diminta memilih antara -ing dan -ed (an interesting report vs an interested client), dan di Part 6 dan 7 frasa partisipel meringkas klausa (the attached file, employees working overtime). Pilih Konsep ini bila yang ditanyakan adalah bentuk kata sifat (adjective) dari kata kerja; untuk -ing sebagai kata benda dipakai Konsep gerund dan infinitif (gerund and infinitive), dan untuk kalimat pasif lengkap dipakai Konsep kalimat pasif (passive voice).",
+      "tujuan": "Bandingkan: \"The report is interesting.\" dan \"The client is interested.\" Keduanya memakai kata kerja interest, tetapi -ing dan -ed memberi arti berbeda. Laporan itu menarik (ia yang membuat orang tertarik: penyebab), sedangkan klien itu tertarik (ia yang merasakan ketertarikan). Bentuk kata kerja yang dipakai untuk menjelaskan benda seperti ini disebut partisipel (participle). Yang berakhiran -ing (present participle) menunjuk penyebab atau yang melakukan: \"an interesting report\", \"a growing company\". Yang berakhiran -ed atau bentuk ketiga kata kerja (past participle, V3) menunjuk yang dikenai atau yang merasakan: \"an interested client\", \"the broken printer\", \"the attached file\". Di surat dan e-mail, frasa partisipel meringkas klausa: \"employees working overtime\" artinya \"employees who are working overtime\", dan \"the attached file\" artinya \"the file that is attached\". Satu jebakan: pelaku frasa di awal kalimat harus sama dengan subjek kalimatnya. \"Walking into the room, the lights were off\" salah karena lampu tidak berjalan; yang berjalan adalah seseorang (disebut dangling participle).",
       "contoh": [
         {
           "text": "The interesting report surprised the board.",
           "ipa": "",
-          "note": "-ing: report adalah penyebab ketertarikan"
+          "note": "-ing: laporan adalah penyebab ketertarikan"
         },
         {
           "text": "The interested client asked for details.",
           "ipa": "",
-          "note": "-ed: klien yang mengalami ketertarikan"
+          "note": "-ed: klien yang merasakan ketertarikan"
         },
         {
           "text": "Please open the attached file.",
           "ipa": "",
-          "note": "-ed bermakna pasif: file dilampirkan"
+          "note": "-ed bermakna pasif: file yang dilampirkan"
         },
         {
           "text": "The employees working overtime will receive a bonus.",
           "ipa": "",
-          "note": "frasa partisipel meringkas \"who are working\""
+          "note": "frasa partisipel meringkas \"who are working overtime\""
         }
       ],
       "cek": {
@@ -1401,9 +1506,9 @@
           "disappoint"
         ],
         "a": 1,
-        "hint": "Pelanggan yang mengalami perasaan kecewa memakai bentuk -ed."
+        "hint": "Pelanggan yang MERASAKAN kecewa memakai bentuk -ed."
       },
-      "ringkas": "Partisipel sekarang (-ing) = penyebab atau aktif (an interesting report, a growing company); partisipel lampau (-ed atau bentuk ketiga) = yang dikenai atau merasakan, pasif (an interested client, the broken printer, the attached file). Frasa partisipel dapat menggantikan klausa (employees working overtime, Attached is the report, Please find the document attached). Pelaku frasa partisipel di depan kalimat harus sama dengan subjek kalimat utama; jika tidak, terjadi dangling participle (salah: Walking into the room, the lights were off).",
+      "ringkas": "Partisipel sekarang (-ing) = penyebab atau yang melakukan, bermakna aktif (an interesting report). Partisipel lampau (-ed atau V3) = yang dikenai atau merasakan, bermakna pasif (an interested client, the attached file). Frasa partisipel dapat meringkas klausa. Pelaku frasa di awal kalimat harus sama dengan subjek kalimat utama; bila tidak, terjadi dangling participle.",
       "kunci": [
         "partisipel",
         "aktif",
@@ -1419,27 +1524,27 @@
         "past",
         "future"
       ],
-      "tujuan": "Dipakai untuk MELAPORKAN ucapan orang lain tanpa mengutip kata-katanya: dalam e-mail, notulen rapat, dan Part 7 TOEIC kamu sering membaca \"The manager said that the shipment was delayed.\" Ucapan langsung (direct speech) diubah menjadi kalimat tidak langsung (reported speech): kata kerja mundur satu langkah (backshift), kata ganti (pronoun) menyesuaikan sudut pandang pelapor, dan keterangan waktu atau tempat berubah (tomorrow menjadi the next day, here menjadi there). Kata kerja pelapor (reporting verb) menentukan polanya: say that, tell + orang + that, ask + if atau whether, ask + kata tanya wh, serta tell atau ask + orang + to + kata kerja. Pilih konsep ini bila kamu menyampaikan ucapan orang lain; pilih kalimat langsung bila mengutip persis. Konsep ini bertumpu pada kala lampau (past) dan kala depan (future).",
+      "tujuan": "Bandingkan: Ms. Hall berkata, \"I will send the file tomorrow.\" dan laporan seminggu kemudian: \"Ms. Hall said that she would send the file the next day.\" Tiga hal berubah. Pertama, kata ganti mengikuti sudut pandang pelapor: I menjadi she. Kedua, kata kerjanya umumnya mundur satu langkah ke masa lalu: will menjadi would, is menjadi was, can menjadi could. Ketiga, keterangan waktu dan tempat menyesuaikan: tomorrow menjadi the next day, here menjadi there. Cara melaporkan ucapan orang lain ini disebut kalimat tidak langsung (reported speech), dan ucapan aslinya disebut kalimat langsung (direct speech). Kata kerja yang membuka laporan menentukan polanya: say that, tell + orang + that (\"told me that\"), ask if atau whether untuk pertanyaan ya/tidak, dan ask + orang + to + kata kerja dasar untuk permintaan. Pertanyaan dilaporkan sebagai pernyataan, tanpa membalik urutan: \"She asked where the meeting was\" dan bukan \"where was the meeting\". Kalau hal yang dilaporkan masih berlaku saat dilaporkan, mundurnya boleh dilewati, tetapi di soal TOEIC polanya hampir selalu mundur.",
       "contoh": [
         {
           "text": "Mr. Lee said that the shipment was delayed.",
           "ipa": "",
-          "note": "Ucapan: \"The shipment is delayed.\" is mundur menjadi was karena said berbentuk lampau."
+          "note": "ucapan \"The shipment is delayed.\" mundur menjadi was karena said berbentuk lampau"
         },
         {
           "text": "She told me that she would send the contract the next day.",
           "ipa": "",
-          "note": "will menjadi would, I menjadi she, tomorrow menjadi the next day; tell wajib punya objek orang (me)."
+          "note": "will menjadi would, I menjadi she, tomorrow menjadi the next day; tell wajib diikuti orang (me)"
         },
         {
           "text": "The secretary asked where the meeting was.",
           "ipa": "",
-          "note": "Pertanyaan tidak langsung: tanpa inversi (inversion), subjek lalu kata kerja (bukan where was the meeting)."
+          "note": "pertanyaan dilaporkan tanpa membalik urutan: subjek lalu kata kerja"
         },
         {
           "text": "Ms. Ray asked us to call the vendor.",
           "ipa": "",
-          "note": "Permintaan: ask + orang + to + kata kerja bentuk dasar (base form)."
+          "note": "permintaan: ask + orang + to + kata kerja dasar"
         }
       ],
       "cek": {
@@ -1452,7 +1557,7 @@
         "a": 0,
         "hint": "Cek tiga hal: kata ganti (I menjadi she), tense (will menjadi would), dan keterangan waktu (tomorrow menjadi the next day)."
       },
-      "ringkas": "Ubah ucapan langsung menjadi kalimat tidak langsung: (1) mundur tense: simple present (sekarang) menjadi simple past (lampau), will menjadi would, can menjadi could, is atau are menjadi was atau were, present perfect (sekarang sempurna) dan simple past (lampau) menjadi past perfect (lampau sempurna); (2) kata ganti mengikuti sudut pandang pelapor; (3) keterangan waktu dan tempat: tomorrow menjadi the next day, yesterday menjadi the day before, next week menjadi the following week, here menjadi there, now menjadi then; (4) kata kerja pelapor: say that, tell + orang + that, ask if atau whether, ask + kata tanya wh, tell atau ask + orang + to + kata kerja; (5) pertanyaan dilaporkan sebagai pernyataan tanpa inversi (inversion) dan tanpa do: she asked where the meeting was.",
+      "ringkas": "Ucapan langsung diubah menjadi kalimat tidak langsung: kata kerja umumnya mundur satu langkah (is menjadi was, will menjadi would, can menjadi could); kata ganti mengikuti sudut pandang pelapor; tomorrow menjadi the next day, yesterday menjadi the day before, here menjadi there. Say that, tell + orang + that, ask if/whether, ask + orang + to + kata kerja dasar. Pertanyaan dilaporkan tanpa membalik urutan.",
       "kunci": [
         "mundur",
         "kata ganti",
@@ -1467,27 +1572,27 @@
       "prereq": [
         "wordforms"
       ],
-      "tujuan": "Konsep ini dipakai untuk memilih kata yang tepat dalam soal TOEIC bisnis tentang kantor dan sumber daya manusia (human resources): lowongan, perekrutan, jabatan, gaji, dan rapat. Pilih kosakata (vocabulary) berdasarkan arti dan jenis katanya: apakah kalimat butuh kata kerja (verb), kata benda (noun), atau kata sifat (adjective), dan apakah artinya cocok. Konsep ini berbeda dari wordforms yang hanya menilai bentuk kata; di sini arti juga menentukan jawaban, termasuk pasangan yang sering tertukar seperti employee dan employer, raise dan rise, serta lend dan borrow.",
+      "tujuan": "Bandingkan: \"The company has a vacancy\" dan \"The company has a vacation.\" Bunyinya mirip, tetapi vacancy berarti lowongan sedangkan vacation berarti liburan. Konsep ini melatih kosakata kantor dan sumber daya manusia (human resources) yang sering muncul di TOEIC: lowongan, perekrutan, jabatan, gaji, dan rapat. Selain arti, kamu perlu memperhatikan jenis katanya: retire adalah kata kerja yang tidak diikuti objek (Mr. Dalton will retire), reimburse berarti mengganti uang yang sudah dikeluarkan (kata bendanya reimbursement), dan overtime tidak bisa dijamakkan (\"work overtime\", bukan \"overtimes\"). Pasangan yang sering tertukar: employee (yang bekerja) dan employer (yang memberi pekerjaan), agenda (daftar bahasan sebelum rapat) dan minutes (catatan hasil rapat sesudahnya), serta raise dan rise, lend dan borrow. Konsep ini berbeda dari Jenis kata: di sini arti ikut menentukan jawaban.",
       "contoh": [
         {
           "text": "The company has a vacancy for a senior accountant.",
           "ipa": "/ˈveɪkənsi/",
-          "note": "vacancy (kata benda (noun)) berarti lowongan; kolokasi (collocation) yang lazim: a vacancy for + jabatan."
+          "note": "vacancy = lowongan (kata benda); pola a vacancy for + jabatan"
         },
         {
           "text": "Mr. Dalton will retire at the end of June.",
           "ipa": "/rɪˈtaɪər/",
-          "note": "retire adalah kata kerja intransitif (intransitive verb) yang berarti pensiun, tanpa objek."
+          "note": "retire = pensiun; tanpa objek"
         },
         {
           "text": "The firm will reimburse your travel costs.",
           "ipa": "/ˌriːɪmˈbɜːrs/",
-          "note": "reimburse (kata kerja (verb)) berarti mengganti uang yang sudah dikeluarkan; kata benda (noun)-nya adalah reimbursement."
+          "note": "reimburse = mengganti uang yang sudah dikeluarkan; kata bendanya reimbursement"
         },
         {
           "text": "Staff who work overtime are paid extra.",
           "ipa": "",
-          "note": "overtime adalah kata benda tak terhitung (uncountable noun) sehingga tidak memakai -s."
+          "note": "overtime tidak bisa dijamakkan"
         }
       ],
       "cek": {
@@ -1498,9 +1603,9 @@
           "benefits"
         ],
         "a": 1,
-        "hint": "Catatan resmi apa yang dibahas dan diputuskan dalam rapat disebut notulen (minutes), selalu berbentuk jamak (plural)."
+        "hint": "Catatan resmi hasil rapat disebut minutes, dan selalu berbentuk jamak."
       },
-      "ringkas": "Kosakata (vocabulary) kerja: pastikan arti cocok dan jenis kata benar. Raise butuh objek, rise tidak. Borrow = meminjam, lend = meminjamkan. Employer memberi kerja, employee bekerja. Agenda sebelum rapat, minutes sesudahnya.",
+      "ringkas": "Pastikan arti cocok dan jenis kata benar. Employer memberi kerja, employee bekerja. Agenda sebelum rapat, minutes sesudahnya. Raise butuh objek, rise tidak. Borrow = menerima pinjaman, lend = memberi pinjaman.",
       "kunci": [
         "raise",
         "borrow",
@@ -1515,27 +1620,27 @@
       "prereq": [
         "wordforms"
       ],
-      "tujuan": "Dipakai untuk memilih kata bisnis dan keuangan yang tepat di Part 5 dan Part 6 TOEIC. Banyak pilihan jawaban terlihat mirip (cost, price, fee, fare, charge; bill, invoice, receipt; income, revenue; economic, economical), jadi kamu harus tahu ARTI dan JENIS KATA: kata benda (noun) seperti refund atau deficit, kata kerja (verb) seperti reimburse atau negotiate, dan kata sifat (adjective) seperti quarterly atau outstanding. Pilih Konsep ini saat soal menguji makna kata, bukan bentuk kata.",
+      "tujuan": "Bandingkan: \"The invoice is due on May 1.\" dan \"Please keep the receipt.\" Invoice adalah tagihan yang dikirim agar kamu membayar, sedangkan receipt adalah bukti bahwa kamu sudah membayar. Satu kata bisnis sering punya \"tetangga\" yang mirip tetapi artinya berbeda, dan soal TOEIC sengaja memasang tetangganya sebagai pengecoh: cost, price, fee, fare, dan charge (semuanya menyangkut biaya tetapi dipakai untuk hal berbeda); bill, invoice, dan receipt; income dan revenue; economic (berkaitan dengan ekonomi) dan economical (hemat). Cara menjawabnya: tahu arti kata dan jenis katanya, misalnya refund dan deficit adalah kata benda, reimburse dan negotiate kata kerja, quarterly dan outstanding kata sifat. Contoh pembeda yang penting: revenue adalah total pemasukan sebelum biaya, sedangkan profit adalah sisa sesudah biaya dibayar. Pilih Konsep ini bila soal menguji makna kata, bukan bentuk kata.",
       "contoh": [
         {
           "text": "The invoice is due on May 1.",
           "ipa": "",
-          "note": "invoice (tagihan) dikirim agar dibayar; due berarti jatuh tempo"
+          "note": "invoice = tagihan yang harus dibayar; due = jatuh tempo"
         },
         {
           "text": "Please keep the receipt.",
           "ipa": "",
-          "note": "receipt adalah bukti bahwa uang sudah dibayar"
+          "note": "receipt = bukti bahwa uang sudah dibayar"
         },
         {
           "text": "The company will reimburse you for the taxi fare.",
           "ipa": "",
-          "note": "reimburse someone for something; taxi fare adalah ongkos"
+          "note": "reimburse someone for something; taxi fare = ongkos"
         },
         {
           "text": "Revenue rose, but profit fell.",
           "ipa": "",
-          "note": "revenue adalah total pemasukan; profit adalah sisa setelah biaya"
+          "note": "revenue = total pemasukan; profit = sisa setelah biaya"
         }
       ],
       "cek": {
@@ -1548,7 +1653,7 @@
         "a": 0,
         "hint": "Revenue adalah total sebelum biaya; yang tersisa setelah biaya adalah profit."
       },
-      "ringkas": "Hafalkan kata bisnis bersama arti, jenis kata, dan kata yang mirip. Invoice meminta bayar, receipt bukti bayar. Revenue sebelum biaya, profit setelah biaya. Fare untuk ongkos perjalanan, fee untuk jasa, price untuk barang.",
+      "ringkas": "Hafalkan kata bisnis bersama arti, jenis kata, dan kata yang mirip. Invoice meminta bayar, receipt bukti bayar. Revenue sebelum biaya, profit sesudah biaya. Fare = ongkos perjalanan, fee = biaya jasa, price = harga barang.",
       "kunci": [
         "invoice",
         "receipt",
@@ -1563,7 +1668,7 @@
       "prereq": [
         "wordforms"
       ],
-      "tujuan": "Satu akar kata melahirkan kata-kata lain lewat imbuhan: construct, construction, constructive, constructively. Soal TOEIC sering menyodorkan satu keluarga sekaligus dan meminta kata yang tepat di titik kosong. Dengan mengenali imbuhan (-tion, -ive, -ly, un-), kamu bisa menebak kelas kata dan arti tanpa menghafal satu-satu.",
+      "tujuan": "Perhatikan kata-kata ini: construct, construction, constructive, constructively. Keempatnya satu keluarga: akarnya sama, tetapi ujungnya berbeda, dan ujung itu memberi tahu peran katanya. Kalau kamu bertemu kata baru berakhiran -tion, ada kemungkinan besar itu kata benda (noun): construction adalah nama sesuatu. Berakhiran -ive biasanya kata sifat (adjective): constructive adalah penjelas benda (\"a constructive suggestion\"). Berakhiran -ly biasanya kata keterangan (adverb): constructively menjelaskan cara (\"She worked constructively\"). Dengan mengenali ujung kata, kamu bisa menebak peran dan arti kata baru tanpa menghafal satu-satu. Di soal TOEIC, kenali dulu peran yang dibutuhkan titik kosong (Konsep Jenis kata), lalu cari anggota keluarga kata dengan ujung yang cocok. Imbuhan di depan kata (misalnya un-, re-) biasanya mengubah arti.",
       "contoh": [
         {
           "text": "construct → construction",
@@ -1573,12 +1678,12 @@
         {
           "text": "construction → constructive",
           "ipa": "",
-          "note": "-ive membentuk kata sifat (adjective): berguna membangun"
+          "note": "-ive membentuk kata sifat (adjective): bersifat membangun"
         },
         {
           "text": "constructive → constructively",
           "ipa": "",
-          "note": "-ly membentuk kata keterangan (adverb)"
+          "note": "-ly membentuk kata keterangan (adverb): dengan cara membangun"
         }
       ],
       "cek": {
@@ -1589,9 +1694,9 @@
           "Huruf pertamanya"
         ],
         "a": 0,
-        "hint": "Lihat imbuhan di ujung kata."
+        "hint": "Lihat ujung kata: -ive biasanya menunjukkan kata sifat."
       },
-      "ringkas": "Kenali akar dan imbuhannya; imbuhan memberi petunjuk kelas kata dan arti turunan, lalu cocokkan dengan fungsi di titik kosong.",
+      "ringkas": "Kenali akar dan imbuhan (akhiran seperti -tion, -ive, -ly). Imbuhan memberi petunjuk kelas kata: -tion/-ment/-ness sering kata benda; -ive/-ful/-al sering kata sifat; -ly sering kata keterangan; -ize/-ate sering kata kerja. Lalu cocokkan dengan fungsi yang dibutuhkan titik kosong.",
       "kunci": [
         "akar",
         "imbuhan",
@@ -33114,12 +33219,20 @@
       "alias": "plural jamak banyak",
       "ex": [
         [
-          "box → boxes",
-          "/bɒks/ → /ˈbɒksɪz/"
+          "box",
+          "satu kotak (tunggal)"
         ],
         [
-          "child → children",
-          "bentuk khusus"
+          "boxes",
+          "dua kotak atau lebih (jamak): ada suku kata tambahan /ɪz/ di akhir, jadi terdengar berbeda dari box"
+        ],
+        [
+          "The box is ready. / The boxes are ready.",
+          "kata bendanya jamak, jadi kata kerja ikut berubah dari is menjadi are"
+        ],
+        [
+          "one child / two children",
+          "tidak semua jamak memakai -s: child berubah bentuk menjadi children"
         ]
       ]
     },
@@ -33129,12 +33242,20 @@
       "alias": "past lampau kemarin selesai",
       "ex": [
         [
-          "She finished it yesterday.",
-          ""
+          "finished",
+          "bentuk lampau beraturan: finish + -ed"
         ],
         [
-          "They went home early.",
-          ""
+          "went",
+          "bentuk lampau tak beraturan dari go: berubah bentuk"
+        ],
+        [
+          "Did she finish the report?",
+          "did membawa tanda lampau, jadi kata kerjanya kembali ke finish"
+        ],
+        [
+          "She didn't go to the meeting.",
+          "setelah didn't, kata kerja bentuk dasar (go), bukan went"
         ]
       ]
     },
@@ -33145,11 +33266,19 @@
       "ex": [
         [
           "The manager will review the report.",
-          ""
+          "will + kata kerja bentuk dasar"
         ],
         [
           "We will send the invoice tomorrow.",
-          ""
+          "tanpa -s walau subjeknya we; tomorrow menegaskan masa depan"
+        ],
+        [
+          "Will you join us for lunch?",
+          "pertanyaan: will pindah ke depan subjek"
+        ],
+        [
+          "I won't be late.",
+          "negatif: will not disingkat won't, lalu be"
         ]
       ]
     },
@@ -33160,15 +33289,19 @@
       "ex": [
         [
           "an engineer",
-          "bunyi awal vokal"
+          "salah satu insinyur, yang mana saja. Engineer diawali bunyi vokal, jadi an"
         ],
         [
           "a university",
-          "bunyi awal /j/ (konsonan)"
+          "universitas diawali bunyi /j/ (konsonan) walau hurufnya u, jadi a"
         ],
         [
-          "an hour",
-          "h tidak berbunyi"
+          "Please pass me a pen. / Please pass me the pen.",
+          "a pen = pena apa saja; the pen = pena tertentu yang sama-sama kita tahu"
+        ],
+        [
+          "the door",
+          "pintu yang sama-sama kita tahu, jadi the"
         ]
       ]
     },
@@ -33178,16 +33311,20 @@
       "alias": "to be am is are",
       "ex": [
         [
-          "I am ready.",
-          ""
+          "I am late.",
+          "subjek I selalu memakai am"
         ],
         [
-          "She is ready.",
-          ""
+          "The box is ready.",
+          "satu kotak (tunggal), jadi is"
         ],
         [
-          "They are ready.",
-          ""
+          "The boxes are ready.",
+          "banyak kotak (jamak), jadi are"
+        ],
+        [
+          "You are welcome.",
+          "you selalu memakai are, baik satu orang maupun banyak"
         ]
       ]
     },
@@ -33198,11 +33335,19 @@
       "ex": [
         [
           "She works every day.",
-          "subjek tunggal: works"
+          "kebiasaan, subjek tunggal: works dengan -s"
         ],
         [
           "They work every day.",
-          "subjek jamak: work"
+          "subjek jamak: work tanpa -s"
+        ],
+        [
+          "Does she work on Saturdays?",
+          "-s pindah ke does, jadi kata kerjanya kembali ke work"
+        ],
+        [
+          "He doesn't work on Sundays.",
+          "doesn't membawa tanda tunggal, jadi kata kerja tanpa -s"
         ]
       ]
     },
@@ -33212,20 +33357,20 @@
       "alias": "jenis kata noun verb adjective adverb kata benda kata kerja kata sifat kata keterangan word forms",
       "ex": [
         [
-          "the decision (noun)",
-          ""
+          "the ____ of the bridge",
+          "setelah the dan sebelum of dibutuhkan nama sesuatu: kata benda (noun) construction"
         ],
         [
-          "decide (verb)",
-          ""
+          "They will ____ a new bridge.",
+          "setelah will dibutuhkan tindakan: kata kerja (verb) construct"
         ],
         [
-          "decisive (adjective)",
-          ""
+          "a ____ suggestion",
+          "sebelum kata benda dibutuhkan penjelas benda: kata sifat (adjective) constructive"
         ],
         [
-          "decisively (adverb)",
-          ""
+          "She worked ____.",
+          "setelah kata kerja dibutuhkan penjelas cara: kata keterangan (adverb) constructively"
         ]
       ]
     },
@@ -33235,16 +33380,20 @@
       "alias": "kata depan preposition under below beneath at on in",
       "ex": [
         [
-          "at 9 a.m.",
-          "jam tepat"
+          "The cat is under the table.",
+          "posisi fisik di bawah benda: under"
         ],
         [
-          "on Friday",
-          "hari"
+          "The keys are beneath the papers.",
+          "posisi fisik, lebih formal: beneath"
         ],
         [
-          "in 2019",
-          "tahun"
+          "The temperature fell below zero.",
+          "tingkat atau angka: below"
+        ],
+        [
+          "Sales are below average.",
+          "below juga untuk membandingkan tingkat"
         ]
       ]
     },
@@ -33254,12 +33403,20 @@
       "alias": "pasif passive voice be v3",
       "ex": [
         [
-          "The report was written yesterday.",
-          "was + V3"
+          "The manager wrote the report.",
+          "aktif: fokus pada siapa yang menulis"
         ],
         [
-          "Invoices are sent every month.",
-          "are + V3"
+          "The report was written yesterday.",
+          "pasif: was (lampau) + written (V3); pelaku tidak disebut"
+        ],
+        [
+          "Invoices are sent every Friday.",
+          "are (kini) + sent (V3): hasilnya yang penting, bukan pengirimnya"
+        ],
+        [
+          "The results will be announced soon.",
+          "will be + announced (V3): masa depan"
         ]
       ]
     },
@@ -33269,24 +33426,20 @@
       "alias": "perbandingan kata keterangan comparison adverb comparative superlative lebih paling sama as than the most adverb manner frequency degree",
       "ex": [
         [
-          "faster than the old one",
-          "comparative (bentuk lebih) pendek: -er + than"
+          "The new printer is faster than the old one.",
+          "dua benda dibandingkan, ada than: faster (comparative)"
         ],
         [
-          "more reliable than Supplier A",
-          "kata sifat panjang: more + kata sifat"
+          "This is the most reliable software on the market.",
+          "satu dari seluruh kelompok: the most + kata sifat (superlative)"
         ],
         [
-          "the best presentation of the conference",
-          "superlative (bentuk paling) dengan the"
+          "Our prices are as low as theirs.",
+          "as ... as: setara, kata sifat dalam bentuk dasar di tengah"
         ],
         [
-          "as cheap as theirs",
-          "setara: as + bentuk dasar + as"
-        ],
-        [
-          "She always arrives early.",
-          "always sebelum kata kerja utama"
+          "She is careful. / She works carefully.",
+          "careful menggambarkan orangnya; carefully menjelaskan cara bekerja"
         ]
       ]
     },
@@ -33297,19 +33450,19 @@
       "ex": [
         [
           "The hotel is expensive, but the location is excellent.",
-          "but: koma sebelum but"
+          "but = pertentangan, cukup didahului koma"
         ],
         [
-          "Because it rained, we stayed inside.",
-          "because: sebab"
+          "Although it rained, the event went ahead.",
+          "although = pertentangan, membuka bagian bawahan; tanpa but"
         ],
         [
           "We cannot start unless the budget is approved.",
-          "unless: kecuali jika"
+          "unless = kecuali jika; sesudahnya waktu kini, bukan will"
         ],
         [
-          "The budget was cut; therefore, we postponed it.",
-          "therefore: titik koma di depan, koma sesudah"
+          "The budget was cut; therefore, we postponed the project.",
+          "therefore berbeda dari kata sambung: butuh titik koma di depan dan koma sesudahnya"
         ]
       ]
     },
@@ -33320,19 +33473,19 @@
       "ex": [
         [
           "She sent her report to us.",
-          "subjek, kata sifat kepemilikan (possessive adjective), objek"
+          "she = pelaku (sebelum kata kerja); her = kepemilikan (sebelum kata benda report); us = penerima (setelah to)"
         ],
         [
-          "The bag is mine.",
-          "kata ganti kepemilikan (possessive pronoun) berdiri sendiri"
+          "The report is hers, not mine.",
+          "hers dan mine berdiri sendiri, tanpa kata benda sesudahnya"
         ],
         [
-          "He did it himself.",
-          "kata ganti refleksif (reflexive pronoun): dia sendiri"
+          "He fixed the printer himself.",
+          "pelaku dan penekanannya orang yang sama: himself"
         ],
         [
-          "The company changed its logo.",
-          "its tanpa apostrof untuk kepemilikan"
+          "The company changed its policy.",
+          "its (tanpa apostrof) = milik company; it's selalu berarti it is atau it has"
         ]
       ]
     },
@@ -33342,24 +33495,28 @@
       "alias": "kata kerja bantu modal modal verb can could may might must should would will izin kewajiban saran kemungkinan bentuk dasar",
       "ex": [
         [
-          "Staff must wear badges.",
-          "kewajiban: must + bentuk dasar"
+          "She can speak French.",
+          "can = kemampuan; speak tanpa -s"
+        ],
+        [
+          "Employees must wear ID badges.",
+          "must = kewajiban"
         ],
         [
           "You should back up your files.",
-          "saran: should"
+          "should = saran"
         ],
         [
-          "The train might be late.",
-          "kemungkinan belum pasti: might"
+          "The shipment might arrive late.",
+          "might = kemungkinan yang kecil"
         ],
         [
-          "May I borrow your pen?",
-          "izin sopan: may"
+          "Could you send me the schedule?",
+          "could = permintaan sopan; send tanpa to"
         ],
         [
-          "She can speak French.",
-          "kemampuan; speak tanpa -s"
+          "Would you like some coffee?",
+          "would like = tawaran sopan"
         ]
       ]
     },
@@ -33369,6 +33526,14 @@
       "alias": "gerund infinitive kata kerja ing to infinitif preposisi tujuan enjoy avoid consider want decide plan",
       "ex": [
         [
+          "I'm driving to the office.",
+          "driving = kegiatan yang sedang berlangsung (bukan gerund; ini kala kini berlangsung atau present continuous)"
+        ],
+        [
+          "I like driving.",
+          "driving = kegiatan mengemudi sebagai hal yang disukai: gerund"
+        ],
+        [
           "She enjoys working here.",
           "enjoy + gerund (kata kerja + -ing)"
         ],
@@ -33377,16 +33542,12 @@
           "decide + to-infinitive (to + kata kerja dasar)"
         ],
         [
-          "Thank you for waiting.",
-          "preposisi (preposition) for + gerund (bentuk -ing sebagai kata benda)"
+          "Please read this before signing the form.",
+          "setelah kata depan (preposition) before dipakai -ing"
         ],
         [
-          "He stayed late to finish the report.",
-          "to-infinitive (infinitif dengan to) untuk tujuan (purpose)"
-        ],
-        [
-          "We look forward to meeting you.",
-          "'to' di look forward to adalah preposisi (preposition), jadi diikuti gerund (bentuk -ing sebagai kata benda)"
+          "He called the hotel to book a room.",
+          "to + kata kerja dasar untuk menyatakan tujuan (purpose)"
         ]
       ]
     },
@@ -33397,23 +33558,19 @@
       "ex": [
         [
           "The manager asked her assistant to send the invoice.",
-          "ask + objek + to-infinitive (infinitif dengan to)"
+          "ask + orang + to + kata kerja dasar"
         ],
         [
           "The delay made the clients cancel their orders.",
-          "make + objek + kata kerja dasar"
+          "make + orang + kata kerja dasar, tanpa to"
         ],
         [
           "Our bonus depends on the quarterly sales.",
-          "depend on (preposisi tetap)"
+          "depend selalu berpasangan dengan on"
         ],
         [
-          "The directors will discuss the plan.",
-          "discuss: transitif, tanpa about"
-        ],
-        [
-          "Ms. Kim applied for the position.",
-          "apply for = melamar"
+          "The directors will discuss the plan on Monday.",
+          "discuss langsung diikuti benda; tidak pakai about"
         ]
       ]
     },
@@ -33423,24 +33580,20 @@
       "alias": "kalimat bersyarat conditional sentence if unless jika kecuali tipe type 0 1 2 3 should were had inversi inversion",
       "ex": [
         [
-          "If the temperature rises above 30 degrees, the system sends an alert.",
-          "Tipe 0: fakta atau aturan; kedua klausa memakai simple present."
+          "If the shipment arrives today, we will send the invoice.",
+          "kemungkinan nyata: if + simple present, will + kata kerja dasar"
         ],
         [
-          "If the board approves the budget, we will hire two analysts.",
-          "Tipe 1: kemungkinan nyata; if + simple present, will + kata kerja dasar."
+          "If we had more staff, we would finish earlier.",
+          "tidak nyata sekarang: if + simple past, would + kata kerja dasar"
         ],
         [
-          "If I were you, I would accept the offer.",
-          "Tipe 2: berandai-andai; were untuk semua subjek, would + kata kerja dasar."
+          "If she had checked the schedule, she would have caught the train.",
+          "tidak terjadi di masa lalu: if + had + V3, would have + V3"
         ],
         [
-          "If they had read the contract, they would have noticed the error.",
-          "Tipe 3: masa lalu yang tidak terjadi; had + past participle (bentuk ketiga kata kerja), would have + past participle."
-        ],
-        [
-          "Unless you confirm by noon, we will release your room.",
-          "Unless = if ... not; kata kerja sesudahnya positif."
+          "Should you need help, please call us.",
+          "bentuk formal pengganti If you need help"
         ]
       ]
     },
@@ -33450,24 +33603,20 @@
       "alias": "klausa relatif relative clause who whom which that whose where kata ganti relatif defining non-defining koma pronoun dibuang",
       "ex": [
         [
-          "The engineer who designed the bridge won an award.",
-          "who = orang sebagai subjek."
+          "The employee who won the award will be promoted.",
+          "who = orang, pelaku (langsung diikuti kata kerja won)"
         ],
         [
-          "The software which we use every day needs an update.",
-          "which = benda; bisa juga that."
+          "The report (that) you wrote was very clear.",
+          "that = penerima (sesudahnya ada subjek you), jadi boleh dibuang"
         ],
         [
-          "The report (that) you wrote was clear.",
-          "that sebagai objek boleh dibuang."
+          "Ms. Han, who leads the HR team, will retire next year.",
+          "informasi tambahan diapit koma; tidak boleh that"
         ],
         [
           "The company whose products are sold worldwide is expanding.",
-          "whose + kata benda = kepemilikan."
-        ],
-        [
-          "The Seoul office, which opened in 2019, now employs 200 people.",
-          "Klausa tambahan diapit koma, tidak memakai that."
+          "whose + kata benda = kepemilikan"
         ]
       ]
     },
@@ -33478,23 +33627,19 @@
       "ex": [
         [
           "The manager of the two branches reviews the budget.",
-          "Inti subjek manager tunggal, kata kerja ber-s."
-        ],
-        [
-          "The boxes on the top shelf are ready.",
-          "Inti subjek boxes jamak, bukan shelf."
+          "inti subjek adalah manager (tunggal); two branches hanya keterangan di tengah"
         ],
         [
           "Each of the invoices has a number.",
-          "Each tunggal."
+          "each selalu dianggap tunggal, walau invoices jamak"
         ],
         [
-          "A number of guests have arrived; the number of guests has grown.",
-          "A number of jamak, the number of tunggal."
+          "A number of guests have arrived.",
+          "a number of = banyak: jamak"
         ],
         [
-          "Either the manager or the assistants are responsible.",
-          "Kata kerja mengikuti subjek terdekat."
+          "The number of guests has grown.",
+          "the number of = jumlahnya: tunggal"
         ]
       ]
     },
@@ -33505,19 +33650,19 @@
       "ex": [
         [
           "The strike will affect delivery times.",
-          "affect = kata kerja (verb) mempengaruhi"
+          "affect = kata kerja: mempengaruhi"
         ],
         [
           "The policy had a positive effect on morale.",
-          "effect = kata benda (noun) dampak"
+          "effect = kata benda: dampak"
         ],
         [
-          "Prices rise; the board raises salaries.",
-          "rise tanpa objek, raise dengan objek"
+          "The board will raise salaries. / Prices continue to rise.",
+          "raise membutuhkan objek yang dinaikkan; rise naik sendiri tanpa objek"
         ],
         [
-          "Could I borrow your pen? Could you lend me your pen?",
-          "borrow menerima, lend memberi"
+          "Could you lend me your pen? / May I borrow your pen?",
+          "lend = memberi pinjaman; borrow = menerima pinjaman"
         ]
       ]
     },
@@ -33527,24 +33672,20 @@
       "alias": "present perfect continuous have has pernah sudah belum sejak selama since for already yet just ever never sedang berlangsung bentuk ketiga past participle",
       "ex": [
         [
-          "She has finished the report.",
-          "Present perfect: hasil selesai terasa sekarang."
+          "We signed the contract last week.",
+          "simple past: last week adalah waktu pasti yang sudah lewat"
         ],
         [
-          "We have used this supplier for six years.",
-          "For + durasi sampai sekarang."
+          "We have signed the contract.",
+          "present perfect: hasilnya terasa sekarang (kontraknya sudah beres)"
         ],
         [
-          "They signed the contract in 2019.",
-          "Waktu pasti (in 2019) memakai simple past."
+          "She has worked here since 2018.",
+          "since + titik awal, dan masih berlangsung sampai sekarang"
         ],
         [
-          "The team is working on the budget at the moment.",
-          "At the moment: present continuous."
-        ],
-        [
-          "The engineers have been working since 8 a.m.",
-          "Present perfect continuous: berlangsung sampai sekarang."
+          "The team is meeting the client now.",
+          "present continuous: sedang berlangsung sekarang"
         ]
       ]
     },
@@ -33554,24 +33695,20 @@
       "alias": "kata kerja frasa phrasal verb partikel particle separable inseparable put off turn down fill out look into run out of",
       "ex": [
         [
-          "Please fill out the form. / Please fill the form out. / Please fill it out.",
-          "Separable: objek kata benda boleh di tengah atau sesudah partikel; kata ganti wajib di tengah."
+          "We had to put off the meeting until Monday.",
+          "put off = menunda (postpone)"
+        ],
+        [
+          "She turned it down.",
+          "turn down bisa dipisah; kata ganti it wajib di tengah"
         ],
         [
           "The auditors looked into the matter.",
-          "Inseparable: objek selalu sesudah partikel."
+          "look into tidak bisa dipisah; objek sesudah partikel"
         ],
         [
-          "We ran out of paper.",
-          "Run out of = kehabisan; tiga kata dan tidak dipisah."
-        ],
-        [
-          "The meeting was called off.",
-          "Call off = membatalkan (cancel)."
-        ],
-        [
-          "He handed in his report.",
-          "Hand in = menyerahkan (submit)."
+          "We are running out of paper.",
+          "run out of = kehabisan; of wajib ada"
         ]
       ]
     },
@@ -33582,23 +33719,19 @@
       "ex": [
         [
           "make a decision / reach an agreement",
-          "keputusan dibuat dengan make; kesepakatan dicapai dengan reach"
+          "keputusan dibuat (make); kesepakatan dicapai (reach)"
         ],
         [
           "hold a meeting / give a presentation",
-          "rapat diselenggarakan (hold); presentasi dibawakan (give)"
-        ],
-        [
-          "meet a deadline / place an order",
-          "batas waktu dipenuhi (meet); pesanan disampaikan (place)"
+          "rapat diadakan (hold); presentasi dibawakan (give)"
         ],
         [
           "heavy traffic / tight schedule",
-          "kata sifat (adjective) yang lazim: heavy untuk lalu lintas, tight untuk jadwal"
+          "kata sifat (adjective) yang lazim untuk lalu lintas dan jadwal"
         ],
         [
-          "make a mistake, do the filing, take a break, have trouble",
-          "make untuk hasil, do untuk tugas, take untuk tindakan singkat, have untuk pengalaman"
+          "take a break / do business",
+          "take untuk tindakan singkat; do business adalah frasa tetap"
         ]
       ]
     },
@@ -33608,24 +33741,20 @@
       "alias": "kosakata perjalanan hotel travel vocabulary itinerary reservation booking boarding pass luggage baggage fare fee complimentary amenities vacancy arrive",
       "ex": [
         [
-          "We have a three-day itinerary for the trip.",
-          "Itinerary adalah rencana perjalanan (kata benda, noun)."
+          "Our itinerary includes a two-hour layover in Dubai.",
+          "itinerary = rencana perjalanan; layover = singgah antar-penerbangan"
         ],
         [
-          "The luggage is at carousel 3.",
-          "Luggage tak terhitung (uncountable noun), kata kerja tunggal."
+          "Show your boarding pass at the gate before boarding.",
+          "boarding pass adalah kartu naik pesawat"
         ],
         [
-          "The bus fare is $2.50; the service fee is $20.",
-          "Fare ongkos angkutan, fee biaya jasa."
+          "The hotel offers complimentary breakfast to all guests.",
+          "complimentary = gratis; bukan complementary"
         ],
         [
-          "The team arrived in Seoul and then at the hotel.",
-          "At untuk titik tertentu, in untuk kota."
-        ],
-        [
-          "The room is vacant, so we have vacancies.",
-          "Vacant kata sifat (adjective), vacancies kata benda jamak (plural noun)."
+          "The delegation will arrive in Seoul on Thursday.",
+          "arrive in untuk kota atau negara; arrive at untuk titik tertentu"
         ]
       ]
     },
@@ -33635,24 +33764,20 @@
       "alias": "partisipel participle kata sifat adjective present participle past participle ing ed interesting interested bored boring dangling attached",
       "ex": [
         [
-          "an interesting report vs an interested client",
-          "-ing = penyebab; -ed = yang merasakan"
+          "The interesting report surprised the board.",
+          "-ing: laporan adalah penyebab ketertarikan"
         ],
         [
-          "the broken printer, the revised schedule",
-          "-ed bermakna pasif: printer dirusak, jadwal direvisi"
+          "The interested client asked for details.",
+          "-ed: klien yang merasakan ketertarikan"
         ],
         [
-          "a growing company, the remaining seats",
-          "-ing bermakna aktif atau sedang berlangsung"
+          "Please open the attached file.",
+          "-ed bermakna pasif: file yang dilampirkan"
         ],
         [
-          "Please find the document attached.",
-          "partisipel lampau setelah kata benda = which is attached"
-        ],
-        [
-          "Having finished the audit, she sent the report.",
-          "pelaku frasa partisipel = subjek kalimat utama (she)"
+          "The employees working overtime will receive a bonus.",
+          "frasa partisipel meringkas \"who are working overtime\""
         ]
       ]
     },
@@ -33663,23 +33788,19 @@
       "ex": [
         [
           "Mr. Lee said that the shipment was delayed.",
-          "is menjadi was setelah said (lampau)."
+          "ucapan \"The shipment is delayed.\" mundur menjadi was karena said berbentuk lampau"
         ],
         [
-          "She told me that she would call the next day.",
-          "will menjadi would; tomorrow menjadi the next day; tell butuh objek orang."
+          "She told me that she would send the contract the next day.",
+          "will menjadi would, I menjadi she, tomorrow menjadi the next day; tell wajib diikuti orang (me)"
         ],
         [
-          "The clerk asked whether the room was available.",
-          "Pertanyaan ya atau tidak: whether atau if, tanpa inversi (inversion)."
+          "The secretary asked where the meeting was.",
+          "pertanyaan dilaporkan tanpa membalik urutan: subjek lalu kata kerja"
         ],
         [
-          "He asked where the meeting was.",
-          "Kata tanya wh + subjek + kata kerja (tanpa did, tanpa inversi atau inversion)."
-        ],
-        [
-          "Ms. Ray told us to arrive early.",
-          "Perintah: tell atau ask + orang + to + bentuk dasar."
+          "Ms. Ray asked us to call the vendor.",
+          "permintaan: ask + orang + to + kata kerja dasar"
         ]
       ]
     },
@@ -33690,23 +33811,19 @@
       "ex": [
         [
           "The company has a vacancy for a senior accountant.",
-          "vacancy = lowongan kerja."
+          "vacancy = lowongan (kata benda); pola a vacancy for + jabatan"
+        ],
+        [
+          "Mr. Dalton will retire at the end of June.",
+          "retire = pensiun; tanpa objek"
+        ],
+        [
+          "The firm will reimburse your travel costs.",
+          "reimburse = mengganti uang yang sudah dikeluarkan; kata bendanya reimbursement"
         ],
         [
           "Staff who work overtime are paid extra.",
-          "overtime = jam lembur; tidak memakai -s."
-        ],
-        [
-          "Please review the agenda before the meeting.",
-          "agenda = daftar topik sebelum rapat; minutes = notulen sesudahnya."
-        ],
-        [
-          "Could I borrow your stapler?",
-          "borrow = meminjam; lend = meminjamkan."
-        ],
-        [
-          "Prices have risen sharply.",
-          "rise tidak punya objek; raise butuh objek."
+          "overtime tidak bisa dijamakkan"
         ]
       ]
     },
@@ -33717,23 +33834,19 @@
       "ex": [
         [
           "The invoice is due on May 1.",
-          "invoice adalah tagihan yang harus dibayar sebelum jatuh tempo (due)"
+          "invoice = tagihan yang harus dibayar; due = jatuh tempo"
         ],
         [
-          "Please keep your receipt.",
-          "receipt adalah bukti pembayaran sudah dilakukan"
+          "Please keep the receipt.",
+          "receipt = bukti bahwa uang sudah dibayar"
         ],
         [
-          "The firm reported a budget deficit.",
-          "deficit adalah pengeluaran lebih besar dari pemasukan"
+          "The company will reimburse you for the taxi fare.",
+          "reimburse someone for something; taxi fare = ongkos"
         ],
         [
           "Revenue rose, but profit fell.",
-          "revenue adalah pemasukan sebelum biaya; profit adalah sisa setelah biaya"
-        ],
-        [
-          "The fare is $3, but the fee is $20.",
-          "fare untuk ongkos perjalanan, fee untuk bayaran jasa"
+          "revenue = total pemasukan; profit = sisa setelah biaya"
         ]
       ]
     },
@@ -33743,16 +33856,16 @@
       "alias": "keluarga kata word family imbuhan akhiran awalan prefix suffix turunan kata",
       "ex": [
         [
-          "construct (verb) → construction (noun)",
-          ""
+          "construct → construction",
+          "-tion mengubah kata kerja menjadi kata benda (noun)"
         ],
         [
-          "construct → constructive (adjective)",
-          ""
+          "construction → constructive",
+          "-ive membentuk kata sifat (adjective): bersifat membangun"
         ],
         [
-          "constructive → constructively (adverb)",
-          ""
+          "constructive → constructively",
+          "-ly membentuk kata keterangan (adverb): dengan cara membangun"
         ]
       ]
     }
