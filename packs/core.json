@@ -31397,6 +31397,4601 @@
         "sending": "Bentuk -ing tanpa kata kerja bantu tidak lengkap."
       },
       "context": "Di ruang arsip: seorang staf mencari berkas lama untuk atasannya."
+    },
+    {
+      "id": "simplepresent:u57",
+      "concept": "simplepresent",
+      "format": "LISTEN",
+      "diff": 900,
+      "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+      "options": [
+        "No, she works in marketing.",
+        "Yes, she did last year.",
+        "At nine o'clock."
+      ],
+      "answers": [
+        "No, she works in marketing."
+      ],
+      "why": "Pertanyaan Does + subjek tunggal dijawab dengan simple present: she works in marketing.",
+      "whyWrong": {
+        "Yes, she did last year.": "\"Yes, she did\" memakai did (lampau), tidak sepadan dengan Does (kini).",
+        "At nine o'clock.": "\"At nine o'clock\" menjawab pertanyaan When, bukan pertanyaan ya/tidak."
+      },
+      "say": "Does Ms. Lee work in the accounting department?",
+      "part": 2,
+      "context": "Di ruang arsip: seorang staf mencari berkas lama untuk atasannya."
+    },
+    {
+      "id": "simplepresent:u58",
+      "concept": "simplepresent",
+      "format": "LISTEN",
+      "diff": 900,
+      "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+      "options": [
+        "Yes, he does.",
+        "No, thanks. I'm almost finished.",
+        "It starts at noon."
+      ],
+      "answers": [
+        "No, thanks. I'm almost finished."
+      ],
+      "why": "Do you dijawab tentang kebutuhan Anda sendiri: tidak, sudah hampir selesai.",
+      "whyWrong": {
+        "Yes, he does.": "\"Yes, he does\" memakai subjek he, padahal ditanya tentang you.",
+        "It starts at noon.": "\"It starts at noon\" menjawab pertanyaan When, bukan Do you need."
+      },
+      "say": "Do you need any help with the report?",
+      "part": 2,
+      "context": "Di agen perjalanan: seorang staf menjelaskan paket wisata kepada calon pelanggan."
+    },
+    {
+      "id": "simplepresent:u59",
+      "concept": "simplepresent",
+      "format": "LISTEN",
+      "diff": 950,
+      "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+      "options": [
+        "Only from noon to five.",
+        "The store is on Main Street.",
+        "Yes, I opened it yesterday."
+      ],
+      "answers": [
+        "Only from noon to five."
+      ],
+      "why": "Pertanyaan tentang jadwal buka dijawab dengan jam buka.",
+      "whyWrong": {
+        "Yes, I opened it yesterday.": "\"I opened it yesterday\" memakai lampau dan tidak menjawab jadwal buka.",
+        "The store is on Main Street.": "\"on Main Street\" menjawab pertanyaan Where."
+      },
+      "say": "Does the store open on Sundays?",
+      "part": 2,
+      "context": "Di bagian personalia: seorang staf menyiapkan dokumen untuk karyawan baru."
+    },
+    {
+      "id": "simplepresent:u60",
+      "concept": "simplepresent",
+      "format": "LISTEN",
+      "diff": 950,
+      "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+      "options": [
+        "Yes, at ten in the conference room.",
+        "No, he doesn't.",
+        "They meet it."
+      ],
+      "answers": [
+        "Yes, at ten in the conference room."
+      ],
+      "why": "Subjek jamak the managers dijawab Yes + keterangan rapat.",
+      "whyWrong": {
+        "No, he doesn't.": "\"he doesn't\" memakai he, padahal ditanya tentang the managers (jamak).",
+        "They meet it.": "\"They meet it\" tidak tata bahasa dan tidak menjawab."
+      },
+      "say": "Do the managers meet every Monday?",
+      "part": 2,
+      "context": "Di kafetaria kantor: dua rekan membahas rencana acara akhir bulan."
+    },
+    {
+      "id": "simplepresent:u61",
+      "concept": "simplepresent",
+      "format": "LISTEN",
+      "diff": 1000,
+      "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+      "options": [
+        "The bank closed last year.",
+        "At five thirty on weekdays.",
+        "Yes, it does."
+      ],
+      "answers": [
+        "At five thirty on weekdays."
+      ],
+      "why": "What time dijawab dengan jam.",
+      "whyWrong": {
+        "Yes, it does.": "\"Yes, it does\" menjawab pertanyaan ya/tidak, bukan What time.",
+        "The bank closed last year.": "\"closed last year\" memakai lampau dan tidak menjawab jam tutup."
+      },
+      "say": "What time does the bank close?",
+      "part": 2,
+      "context": "Di restoran: pelayan menjelaskan menu hari ini kepada rombongan tamu."
+    },
+    {
+      "id": "simplepresent:u62",
+      "concept": "simplepresent",
+      "format": "LISTEN",
+      "diff": 1000,
+      "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+      "options": [
+        "At twelve thirty.",
+        "In the cafeteria on the third floor.",
+        "Yes, I usually do."
+      ],
+      "answers": [
+        "In the cafeteria on the third floor."
+      ],
+      "why": "Where dijawab dengan tempat.",
+      "whyWrong": {
+        "Yes, I usually do.": "\"Yes, I usually do\" menjawab ya/tidak, bukan Where.",
+        "At twelve thirty.": "\"At twelve thirty\" menjawab When, bukan Where."
+      },
+      "say": "Where do you usually have lunch?",
+      "part": 2,
+      "context": "Di ruang tunggu: seorang tamu membaca pengumuman yang ditempel di dinding."
+    },
+    {
+      "id": "simplepresent:u63",
+      "concept": "simplepresent",
+      "format": "LISTEN",
+      "diff": 1050,
+      "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+      "options": [
+        "The finance team does.",
+        "Yes, every quarter.",
+        "It's due on Friday."
+      ],
+      "answers": [
+        "The finance team does."
+      ],
+      "why": "Who dijawab dengan orang atau tim.",
+      "whyWrong": {
+        "Yes, every quarter.": "\"Yes\" tidak cocok dengan pertanyaan Who.",
+        "It's due on Friday.": "\"due on Friday\" menjawab When, bukan Who."
+      },
+      "say": "Who does the budget report every quarter?",
+      "part": 2,
+      "context": "Di ruang rapat kantor: seorang staf membaca ulang catatan sebelum presentasi dimulai."
+    },
+    {
+      "id": "simplepresent:u64",
+      "concept": "simplepresent",
+      "format": "LISTEN",
+      "diff": 1050,
+      "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+      "options": [
+        "It's out of paper.",
+        "Yes, it does.",
+        "On the second floor."
+      ],
+      "answers": [
+        "It's out of paper."
+      ],
+      "why": "Why dijawab dengan alasan.",
+      "whyWrong": {
+        "Yes, it does.": "\"Yes, it does\" menjawab ya/tidak dan malah berlawanan dengan isi pertanyaan.",
+        "On the second floor.": "\"On the second floor\" menjawab Where, bukan Why."
+      },
+      "say": "Why doesn't the printer work?",
+      "part": 2,
+      "context": "Di gudang: seorang pegawai mencatat barang yang baru datang."
+    },
+    {
+      "id": "simplepresent:u65",
+      "concept": "simplepresent",
+      "format": "LISTEN",
+      "diff": 1050,
+      "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+      "options": [
+        "Yes, it started yesterday.",
+        "Two copies, please.",
+        "Not anymore; we start at nine now."
+      ],
+      "answers": [
+        "Not anymore; we start at nine now."
+      ],
+      "why": "Pertanyaan negatif dijawab menurut kenyataan: sekarang mulai jam sembilan.",
+      "whyWrong": {
+        "Yes, it started yesterday.": "\"it started yesterday\" memakai lampau dan tidak menjawab jam mulai.",
+        "Two copies, please.": "\"Two copies, please\" tidak berkaitan dengan jam kerja."
+      },
+      "say": "Doesn't your office start work at eight?",
+      "part": 2,
+      "context": "Di stasiun: seorang petugas membacakan informasi jadwal kepada penumpang."
+    },
+    {
+      "id": "simplepresent:u66",
+      "concept": "simplepresent",
+      "format": "LISTEN",
+      "diff": 1100,
+      "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+      "options": [
+        "I'd love to, but I have a deadline.",
+        "Yes, she does.",
+        "At the Italian restaurant."
+      ],
+      "answers": [
+        "I'd love to, but I have a deadline."
+      ],
+      "why": "Ajakan yang ditanyakan dengan Don't you dijawab dengan alasan tidak ikut.",
+      "whyWrong": {
+        "Yes, she does.": "\"Yes, she does\" memakai she, padahal ditanya tentang you.",
+        "At the Italian restaurant.": "\"At the Italian restaurant\" menjawab Where, bukan ajakan."
+      },
+      "say": "Don't you want to join us for dinner?",
+      "part": 2,
+      "context": "Di acara konferensi: panitia menyampaikan pengumuman kepada para peserta."
+    },
+    {
+      "id": "simplepresent:u67",
+      "concept": "simplepresent",
+      "format": "LISTEN",
+      "diff": 1100,
+      "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+      "options": [
+        "Yes, he spoke yesterday.",
+        "About two hours.",
+        "Mr. Park does."
+      ],
+      "answers": [
+        "Mr. Park does."
+      ],
+      "why": "Does anyone dijawab dengan menyebut orangnya.",
+      "whyWrong": {
+        "Yes, he spoke yesterday.": "\"he spoke yesterday\" memakai lampau dan tidak menyebut orang yang bisa.",
+        "About two hours.": "\"About two hours\" menjawab How long, bukan Does anyone."
+      },
+      "say": "Does anyone here speak Korean?",
+      "part": 2,
+      "context": "Di rapat mingguan: seorang manajer meninjau agenda bersama timnya."
+    },
+    {
+      "id": "simplepresent:u68",
+      "concept": "simplepresent",
+      "format": "LISTEN",
+      "diff": 950,
+      "prompt": "Dengarkan, lalu pilih kalimat yang kamu dengar. (Listen and choose the sentence you hear.)",
+      "options": [
+        "She didn't work on weekends.",
+        "She don't work on weekends.",
+        "She doesn't work on weekends."
+      ],
+      "answers": [
+        "She doesn't work on weekends."
+      ],
+      "why": "Yang diucapkan \"doesn't work\" (kini, subjek tunggal).",
+      "whyWrong": {
+        "She don't work on weekends.": "\"don't\" dipakai untuk I/you/we/they, bukan she.",
+        "She didn't work on weekends.": "\"didn't\" adalah lampau; yang diucapkan doesn't."
+      },
+      "say": "She doesn't work on weekends.",
+      "part": 2,
+      "context": "Di bandara: seorang penumpang membaca papan pengumuman sambil menunggu penerbangan."
+    },
+    {
+      "id": "simplepresent:u69",
+      "concept": "simplepresent",
+      "format": "LISTEN",
+      "diff": 1000,
+      "prompt": "Dengarkan, lalu pilih kalimat yang kamu dengar. (Listen and choose the sentence you hear.)",
+      "options": [
+        "Do they ship orders overseas?",
+        "Did they ship orders overseas?",
+        "Does he ship orders overseas?"
+      ],
+      "answers": [
+        "Do they ship orders overseas?"
+      ],
+      "why": "Yang diucapkan \"Do they ship\" (kini, subjek jamak).",
+      "whyWrong": {
+        "Did they ship orders overseas?": "\"Did they ship\" adalah lampau.",
+        "Does he ship orders overseas?": "\"Does he ship\" memakai subjek he, bukan they."
+      },
+      "say": "Do they ship orders overseas?",
+      "part": 2,
+      "context": "Di toko: seorang pelanggan bertanya kepada pramuniaga tentang pesanannya."
+    },
+    {
+      "id": "simplepresent:u70",
+      "concept": "simplepresent",
+      "format": "LISTEN",
+      "diff": 1050,
+      "prompt": "Dengarkan, lalu pilih kalimat yang kamu dengar. (Listen and choose the sentence you hear.)",
+      "options": [
+        "He doesn't need a visa.",
+        "He didn't need a visa.",
+        "He don't need a visa."
+      ],
+      "answers": [
+        "He doesn't need a visa."
+      ],
+      "why": "Yang diucapkan \"doesn't need\" (kini).",
+      "whyWrong": {
+        "He didn't need a visa.": "\"didn't need\" adalah lampau.",
+        "He don't need a visa.": "\"don't\" tidak cocok dengan subjek he."
+      },
+      "say": "He doesn't need a visa.",
+      "part": 2,
+      "context": "Di pabrik: seorang penyelia memeriksa laporan produksi akhir shift."
+    },
+    {
+      "id": "simplepresent:u71",
+      "concept": "simplepresent",
+      "format": "MCQ",
+      "diff": 850,
+      "prompt": "____ she work on Saturdays?",
+      "options": [
+        "Do",
+        "Does",
+        "Is",
+        "Did"
+      ],
+      "answers": [
+        "Does"
+      ],
+      "why": "Subjek she tunggal, simple present: Does.",
+      "whyWrong": {
+        "Do": "\"Do\" untuk I/you/we/they.",
+        "Is": "\"Is\" tidak dipakai di depan kata kerja dasar work.",
+        "Did": "\"Did\" adalah lampau."
+      },
+      "context": "Di ruang IT: seorang teknisi menjelaskan masalah jaringan kepada pengguna."
+    },
+    {
+      "id": "simplepresent:u72",
+      "concept": "simplepresent",
+      "format": "MCQ",
+      "diff": 850,
+      "prompt": "They ____ not work on Sundays.",
+      "options": [
+        "does",
+        "did",
+        "are",
+        "do"
+      ],
+      "answers": [
+        "do"
+      ],
+      "why": "Subjek they jamak: do not.",
+      "whyWrong": {
+        "does": "\"does\" untuk subjek tunggal orang ketiga.",
+        "did": "\"did\" adalah lampau; kalimat menyatakan kebiasaan kini.",
+        "are": "\"are not work\" tidak tata bahasa."
+      },
+      "context": "Di ruang kerja bersama: dua rekan berdiskusi soal jadwal proyek minggu ini."
+    },
+    {
+      "id": "simplepresent:u73",
+      "concept": "simplepresent",
+      "format": "MCQ",
+      "diff": 850,
+      "prompt": "My manager ____ not like long meetings.",
+      "options": [
+        "is",
+        "does",
+        "do",
+        "did"
+      ],
+      "answers": [
+        "does"
+      ],
+      "why": "Subjek tunggal: does not.",
+      "whyWrong": {
+        "do": "\"do\" untuk I/you/we/they.",
+        "did": "\"did\" adalah lampau.",
+        "is": "\"is not like\" tidak tata bahasa."
+      },
+      "context": "Di bagian pemasaran: seorang staf menyusun pengumuman produk baru."
+    },
+    {
+      "id": "simplepresent:u74",
+      "concept": "simplepresent",
+      "format": "MCQ",
+      "diff": 850,
+      "prompt": "____ you live near the office?",
+      "options": [
+        "Do",
+        "Does",
+        "Are",
+        "Did"
+      ],
+      "answers": [
+        "Do"
+      ],
+      "why": "You memakai Do pada pertanyaan simple present.",
+      "whyWrong": {
+        "Does": "\"Does\" untuk subjek tunggal orang ketiga.",
+        "Are": "\"Are\" tidak dipakai di depan kata kerja dasar live.",
+        "Did": "\"Did\" adalah lampau."
+      },
+      "context": "Di bank: seorang nasabah mengisi formulir dibantu petugas."
+    },
+    {
+      "id": "simplepresent:u75",
+      "concept": "simplepresent",
+      "format": "MCQ",
+      "diff": 900,
+      "prompt": "I ____ not understand the instructions.",
+      "options": [
+        "am",
+        "did",
+        "does",
+        "do"
+      ],
+      "answers": [
+        "do"
+      ],
+      "why": "Subjek I: do not.",
+      "whyWrong": {
+        "does": "\"does\" untuk subjek tunggal orang ketiga.",
+        "did": "\"did\" adalah lampau.",
+        "am": "\"am not understand\" tidak tata bahasa."
+      },
+      "context": "Di kantor pengiriman: seorang staf memberi tahu pelanggan status kiriman barangnya."
+    },
+    {
+      "id": "simplepresent:u76",
+      "concept": "simplepresent",
+      "format": "MCQ",
+      "diff": 900,
+      "prompt": "Yes, he ____.",
+      "options": [
+        "does",
+        "do",
+        "did",
+        "is"
+      ],
+      "answers": [
+        "does"
+      ],
+      "why": "Jawaban singkat untuk Does he ...?: Yes, he does.",
+      "whyWrong": {
+        "do": "\"do\" tidak cocok dengan he.",
+        "did": "\"did\" adalah lampau.",
+        "is": "\"is\" tidak dipakai untuk jawaban singkat Does."
+      },
+      "context": "Di meja resepsionis: petugas menjawab pertanyaan seorang tamu yang baru tiba."
+    },
+    {
+      "id": "simplepresent:u77",
+      "concept": "simplepresent",
+      "format": "MCQ",
+      "diff": 900,
+      "prompt": "No, they ____.",
+      "options": [
+        "don't",
+        "didn't",
+        "doesn't",
+        "aren't"
+      ],
+      "answers": [
+        "don't"
+      ],
+      "why": "Jawaban singkat untuk Do they ...?: No, they don't.",
+      "whyWrong": {
+        "doesn't": "\"doesn't\" tidak cocok dengan they.",
+        "didn't": "\"didn't\" adalah lampau.",
+        "aren't": "\"aren't\" tidak dipakai untuk jawaban singkat Do."
+      },
+      "context": "Di ruang pelatihan: seorang instruktur menuliskan contoh kalimat di papan tulis."
+    },
+    {
+      "id": "simplepresent:u78",
+      "concept": "simplepresent",
+      "format": "MCQ",
+      "diff": 950,
+      "prompt": "Where ____ your assistant work?",
+      "options": [
+        "does",
+        "is",
+        "did",
+        "do"
+      ],
+      "answers": [
+        "does"
+      ],
+      "why": "Your assistant tunggal: does.",
+      "whyWrong": {
+        "do": "\"do\" untuk I/you/we/they.",
+        "is": "\"is\" tidak dipakai di depan kata kerja dasar work.",
+        "did": "\"did\" adalah lampau."
+      },
+      "context": "Di kantor pos: seorang petugas menjelaskan cara mengirim paket ke luar negeri."
+    },
+    {
+      "id": "simplepresent:u79",
+      "concept": "simplepresent",
+      "format": "MCQ",
+      "diff": 950,
+      "prompt": "What time ____ the meeting start?",
+      "options": [
+        "do",
+        "does",
+        "is",
+        "are"
+      ],
+      "answers": [
+        "does"
+      ],
+      "why": "The meeting tunggal: does.",
+      "whyWrong": {
+        "do": "\"do\" untuk I/you/we/they.",
+        "is": "\"is\" tidak dipakai di depan kata kerja dasar start.",
+        "are": "\"are\" tidak dipakai di depan kata kerja dasar start."
+      },
+      "context": "Di klinik: resepsionis mencatat janji temu seorang pasien."
+    },
+    {
+      "id": "simplepresent:u80",
+      "concept": "simplepresent",
+      "format": "MCQ",
+      "diff": 950,
+      "prompt": "How many employees ____ the company have?",
+      "options": [
+        "are",
+        "do",
+        "is",
+        "does"
+      ],
+      "answers": [
+        "does"
+      ],
+      "why": "The company tunggal: does.",
+      "whyWrong": {
+        "do": "\"do\" untuk I/you/we/they.",
+        "is": "\"is\" tidak dipakai di depan kata kerja dasar have.",
+        "are": "\"are\" tidak dipakai di depan kata kerja dasar have."
+      },
+      "context": "Di kantor konsultan: seorang analis menyiapkan ringkasan untuk klien."
+    },
+    {
+      "id": "simplepresent:u81",
+      "concept": "simplepresent",
+      "format": "MCQ",
+      "diff": 950,
+      "prompt": "Why ____ the clients prefer our service?",
+      "options": [
+        "is",
+        "do",
+        "did",
+        "does"
+      ],
+      "answers": [
+        "do"
+      ],
+      "why": "The clients jamak: do.",
+      "whyWrong": {
+        "does": "\"does\" untuk subjek tunggal.",
+        "is": "\"is\" tidak dipakai di depan kata kerja dasar prefer.",
+        "did": "\"did\" adalah lampau."
+      },
+      "context": "Di hotel: petugas front office menjelaskan fasilitas kepada tamu yang baru check-in."
+    },
+    {
+      "id": "simplepresent:u82",
+      "concept": "simplepresent",
+      "format": "MCQ",
+      "diff": 950,
+      "prompt": "We ____ not accept credit cards.",
+      "options": [
+        "does",
+        "did",
+        "are",
+        "do"
+      ],
+      "answers": [
+        "do"
+      ],
+      "why": "Subjek we: do not.",
+      "whyWrong": {
+        "does": "\"does\" untuk subjek tunggal.",
+        "did": "\"did\" adalah lampau.",
+        "are": "\"are not accept\" tidak tata bahasa."
+      },
+      "context": "Di kelas bahasa Inggris: seorang murid membaca kalimat latihan dengan suara keras."
+    },
+    {
+      "id": "simplepresent:u83",
+      "concept": "simplepresent",
+      "format": "MCQ",
+      "diff": 1000,
+      "prompt": "Mr. Kim ____ not know the answer.",
+      "options": [
+        "does",
+        "did",
+        "is",
+        "do"
+      ],
+      "answers": [
+        "does"
+      ],
+      "why": "Subjek tunggal: does not.",
+      "whyWrong": {
+        "do": "\"do\" untuk I/you/we/they.",
+        "did": "\"did\" adalah lampau.",
+        "is": "\"is not know\" tidak tata bahasa."
+      },
+      "context": "Di perpustakaan kantor: seorang karyawan menyalin informasi dari sebuah brosur."
+    },
+    {
+      "id": "simplepresent:u84",
+      "concept": "simplepresent",
+      "format": "MCQ",
+      "diff": 1000,
+      "prompt": "____ the new employees receive training?",
+      "options": [
+        "Does",
+        "Did",
+        "Is",
+        "Do"
+      ],
+      "answers": [
+        "Do"
+      ],
+      "why": "Employees jamak: Do.",
+      "whyWrong": {
+        "Does": "\"Does\" untuk subjek tunggal.",
+        "Is": "\"Is\" tidak dipakai di depan kata kerja dasar receive.",
+        "Did": "\"Did\" adalah lampau."
+      },
+      "context": "Di toko buku: seorang pembeli bertanya tentang buku yang baru terbit."
+    },
+    {
+      "id": "simplepresent:u85",
+      "concept": "simplepresent",
+      "format": "MCQ",
+      "diff": 1000,
+      "prompt": "She ____ not usually eat lunch at her desk.",
+      "options": [
+        "do",
+        "does",
+        "is",
+        "did"
+      ],
+      "answers": [
+        "does"
+      ],
+      "why": "Subjek she: does not.",
+      "whyWrong": {
+        "do": "\"do\" untuk I/you/we/they.",
+        "did": "\"did\" adalah lampau.",
+        "is": "\"is not eat\" tidak tata bahasa."
+      },
+      "context": "Di kantor cabang: seorang asisten menulis email singkat kepada atasannya."
+    },
+    {
+      "id": "simplepresent:u86",
+      "concept": "simplepresent",
+      "format": "MCQ",
+      "diff": 1000,
+      "prompt": "Which department ____ handle customer complaints?",
+      "options": [
+        "are",
+        "do",
+        "does",
+        "is"
+      ],
+      "answers": [
+        "does"
+      ],
+      "why": "Which department tunggal: does.",
+      "whyWrong": {
+        "do": "\"do\" untuk subjek jamak.",
+        "is": "\"is\" tidak dipakai di depan kata kerja dasar handle.",
+        "are": "\"are\" tidak dipakai di depan kata kerja dasar handle."
+      },
+      "context": "Di bagian keuangan: seorang akuntan memeriksa laporan sebelum dikirim."
+    },
+    {
+      "id": "simplepresent:u87",
+      "concept": "simplepresent",
+      "format": "MCQ",
+      "diff": 1000,
+      "prompt": "____ the printer need new ink?",
+      "options": [
+        "Is",
+        "Are",
+        "Does",
+        "Do"
+      ],
+      "answers": [
+        "Does"
+      ],
+      "why": "The printer tunggal: Does.",
+      "whyWrong": {
+        "Do": "\"Do\" untuk subjek jamak.",
+        "Is": "\"Is\" tidak dipakai di depan kata kerja dasar need.",
+        "Are": "\"Are\" tidak dipakai di depan kata kerja dasar need."
+      },
+      "context": "Di ruang arsip: seorang staf mencari berkas lama untuk atasannya."
+    },
+    {
+      "id": "simplepresent:u88",
+      "concept": "simplepresent",
+      "format": "MCQ",
+      "diff": 1050,
+      "prompt": "They ____ not usually work late, but today is an exception.",
+      "options": [
+        "did",
+        "are",
+        "does",
+        "do"
+      ],
+      "answers": [
+        "do"
+      ],
+      "why": "They: do not; usually menandai kebiasaan.",
+      "whyWrong": {
+        "does": "\"does\" untuk subjek tunggal.",
+        "did": "\"did\" adalah lampau.",
+        "are": "\"are not work\" tidak tata bahasa."
+      },
+      "context": "Di agen perjalanan: seorang staf menjelaskan paket wisata kepada calon pelanggan."
+    },
+    {
+      "id": "simplepresent:u89",
+      "concept": "simplepresent",
+      "format": "MCQ",
+      "diff": 1050,
+      "prompt": "The supplier ____ deliver on weekends, so please plan ahead.",
+      "options": [
+        "didn't",
+        "isn't",
+        "doesn't",
+        "don't"
+      ],
+      "answers": [
+        "doesn't"
+      ],
+      "why": "Subjek tunggal, aturan kini: doesn't deliver.",
+      "whyWrong": {
+        "don't": "\"don't\" untuk I/you/we/they.",
+        "didn't": "\"didn't\" adalah lampau.",
+        "isn't": "\"isn't deliver\" tidak tata bahasa."
+      },
+      "context": "Di bagian personalia: seorang staf menyiapkan dokumen untuk karyawan baru."
+    },
+    {
+      "id": "simplepresent:u90",
+      "concept": "simplepresent",
+      "format": "MCQ",
+      "diff": 1050,
+      "prompt": "No one in the team ____ know the new password.",
+      "options": [
+        "did",
+        "is",
+        "does",
+        "do"
+      ],
+      "answers": [
+        "does"
+      ],
+      "why": "No one tunggal: does not.",
+      "whyWrong": {
+        "do": "\"do\" untuk subjek jamak.",
+        "did": "\"did\" adalah lampau.",
+        "is": "\"is know\" tidak tata bahasa."
+      },
+      "context": "Di kafetaria kantor: dua rekan membahas rencana acara akhir bulan."
+    },
+    {
+      "id": "simplepresent:u91",
+      "concept": "simplepresent",
+      "format": "MCQ",
+      "diff": 1100,
+      "prompt": "Neither of my colleagues ____ work on Fridays.",
+      "options": [
+        "did",
+        "is",
+        "do",
+        "does"
+      ],
+      "answers": [
+        "does"
+      ],
+      "why": "Neither of tunggal: does.",
+      "whyWrong": {
+        "do": "\"do\" cocok dengan subjek jamak; neither diperlakukan tunggal.",
+        "did": "\"did\" adalah lampau.",
+        "is": "\"is work\" tidak tata bahasa."
+      },
+      "context": "Di restoran: pelayan menjelaskan menu hari ini kepada rombongan tamu."
+    },
+    {
+      "id": "simplepresent:u92",
+      "concept": "simplepresent",
+      "format": "ERROR",
+      "diff": 900,
+      "prompt": "Mana bagian yang salah? \"Does she works in the finance department?\"",
+      "options": [
+        "Does",
+        "she",
+        "works",
+        "in the finance department"
+      ],
+      "answers": [
+        "works"
+      ],
+      "why": "Setelah Does, kata kerja dasar: work.",
+      "whyWrong": {
+        "Does": "\"Does\" benar untuk subjek she.",
+        "she": "\"she\" benar sebagai subjek.",
+        "in the finance department": "\"in the finance department\" benar sebagai keterangan tempat."
+      },
+      "context": "Di ruang tunggu: seorang tamu membaca pengumuman yang ditempel di dinding."
+    },
+    {
+      "id": "simplepresent:u93",
+      "concept": "simplepresent",
+      "format": "ERROR",
+      "diff": 950,
+      "prompt": "Mana bagian yang salah? \"My manager don't like long meetings.\"",
+      "options": [
+        "My manager",
+        "don't",
+        "like",
+        "long meetings"
+      ],
+      "answers": [
+        "don't"
+      ],
+      "why": "Subjek tunggal: doesn't.",
+      "whyWrong": {
+        "My manager": "\"My manager\" benar sebagai subjek tunggal.",
+        "like": "\"like\" benar sebagai kata kerja dasar.",
+        "long meetings": "\"long meetings\" benar sebagai objek."
+      },
+      "context": "Di ruang rapat kantor: seorang staf membaca ulang catatan sebelum presentasi dimulai."
+    },
+    {
+      "id": "simplepresent:u94",
+      "concept": "simplepresent",
+      "format": "ERROR",
+      "diff": 1000,
+      "prompt": "Mana bagian yang salah? \"Do your supervisor speak English?\"",
+      "options": [
+        "Do",
+        "your supervisor",
+        "speak",
+        "English"
+      ],
+      "answers": [
+        "Do"
+      ],
+      "why": "Supervisor tunggal: Does.",
+      "whyWrong": {
+        "your supervisor": "\"your supervisor\" benar sebagai subjek.",
+        "speak": "\"speak\" benar sebagai kata kerja dasar.",
+        "English": "\"English\" benar sebagai objek."
+      },
+      "context": "Di gudang: seorang pegawai mencatat barang yang baru datang."
+    },
+    {
+      "id": "simplepresent:u95",
+      "concept": "simplepresent",
+      "format": "ERROR",
+      "diff": 1050,
+      "prompt": "Mana bagian yang salah? \"The company doesn't offers free parking.\"",
+      "options": [
+        "The company",
+        "doesn't",
+        "offers",
+        "free parking"
+      ],
+      "answers": [
+        "offers"
+      ],
+      "why": "Setelah doesn't, kata kerja dasar: offer.",
+      "whyWrong": {
+        "The company": "\"The company\" benar sebagai subjek.",
+        "doesn't": "\"doesn't\" benar untuk subjek tunggal.",
+        "free parking": "\"free parking\" benar sebagai objek."
+      },
+      "context": "Di stasiun: seorang petugas membacakan informasi jadwal kepada penumpang."
+    },
+    {
+      "id": "simplepresent:u96",
+      "concept": "simplepresent",
+      "format": "WHY",
+      "diff": 1000,
+      "prompt": "Kenapa \"They don't work here\" memakai don't, bukan doesn't?",
+      "options": [
+        "Karena subjek they jamak",
+        "Karena work kata benda",
+        "Karena here berarti tidak"
+      ],
+      "answers": [
+        "Karena subjek they jamak"
+      ],
+      "why": "Do/don't untuk I/you/we/they; does/doesn't untuk he/she/it.",
+      "whyWrong": {
+        "Karena work kata benda": "Work di sini kata kerja.",
+        "Karena here berarti tidak": "Arti here tidak memengaruhi pilihan don't/doesn't."
+      },
+      "context": "Di acara konferensi: panitia menyampaikan pengumuman kepada para peserta."
+    },
+    {
+      "id": "simplepresent:u97",
+      "concept": "simplepresent",
+      "format": "REWRITE",
+      "diff": 950,
+      "prompt": "Mana kalimat yang benar? Posisi: dia tidak tinggal dekat kantor.",
+      "options": [
+        "She doesn't live near the office.",
+        "She doesn't lives near the office.",
+        "She don't live near the office."
+      ],
+      "answers": [
+        "She doesn't live near the office."
+      ],
+      "why": "Subjek tunggal: doesn't + kata kerja dasar.",
+      "whyWrong": {
+        "She don't live near the office.": "\"don't\" tidak cocok dengan she.",
+        "She doesn't lives near the office.": "Setelah doesn't, kata kerja tanpa -s."
+      },
+      "context": "Di rapat mingguan: seorang manajer meninjau agenda bersama timnya."
+    },
+    {
+      "id": "simplepresent:u98",
+      "concept": "simplepresent",
+      "format": "REWRITE",
+      "diff": 1050,
+      "prompt": "Mana kalimat yang benar? Posisi: apakah mereka menerima pembayaran tunai?",
+      "options": [
+        "Does they accept cash?",
+        "Do they accepts cash?",
+        "Do they accept cash?"
+      ],
+      "answers": [
+        "Do they accept cash?"
+      ],
+      "why": "They: Do + kata kerja dasar.",
+      "whyWrong": {
+        "Does they accept cash?": "\"Does\" tidak cocok dengan they.",
+        "Do they accepts cash?": "Setelah Do, kata kerja tanpa -s."
+      },
+      "context": "Di bandara: seorang penumpang membaca papan pengumuman sambil menunggu penerbangan."
+    },
+    {
+      "id": "past:u1",
+      "concept": "past",
+      "format": "LISTEN",
+      "diff": 900,
+      "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+      "options": [
+        "Yes, I do.",
+        "In the top drawer.",
+        "Yes, I sent it this morning."
+      ],
+      "answers": [
+        "Yes, I sent it this morning."
+      ],
+      "why": "Did you dijawab dengan lampau: Yes, I sent it.",
+      "whyWrong": {
+        "Yes, I do.": "\"Yes, I do\" memakai do (kini), tidak sepadan dengan Did (lampau).",
+        "In the top drawer.": "\"In the top drawer\" menjawab Where, bukan pertanyaan ya/tidak."
+      },
+      "say": "Did you send the invoice to the client?",
+      "part": 2,
+      "context": "Di pabrik: seorang penyelia memeriksa laporan produksi akhir shift."
+    },
+    {
+      "id": "past:u2",
+      "concept": "past",
+      "format": "LISTEN",
+      "diff": 900,
+      "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+      "options": [
+        "No, it started ten minutes late.",
+        "At the main office.",
+        "No, it doesn't."
+      ],
+      "answers": [
+        "No, it started ten minutes late."
+      ],
+      "why": "Did dijawab dengan lampau: it started late.",
+      "whyWrong": {
+        "No, it doesn't.": "\"No, it doesn't\" memakai doesn't (kini).",
+        "At the main office.": "\"At the main office\" menjawab Where."
+      },
+      "say": "Did the meeting start on time?",
+      "part": 2,
+      "context": "Di ruang IT: seorang teknisi menjelaskan masalah jaringan kepada pengguna."
+    },
+    {
+      "id": "past:u3",
+      "concept": "past",
+      "format": "LISTEN",
+      "diff": 950,
+      "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+      "options": [
+        "He is in Osaka now.",
+        "Yes, he does.",
+        "Yes, around noon."
+      ],
+      "answers": [
+        "Yes, around noon."
+      ],
+      "why": "Did dijawab dengan waktu lampau: around noon.",
+      "whyWrong": {
+        "Yes, he does.": "\"he does\" memakai does (kini), tidak sepadan dengan Did.",
+        "He is in Osaka now.": "\"in Osaka now\" tidak menjawab apakah ia menelepon kemarin."
+      },
+      "say": "Did Mr. Tanaka call you yesterday?",
+      "part": 2,
+      "context": "Di ruang kerja bersama: dua rekan berdiskusi soal jadwal proyek minggu ini."
+    },
+    {
+      "id": "past:u4",
+      "concept": "past",
+      "format": "LISTEN",
+      "diff": 950,
+      "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+      "options": [
+        "No, it came on Wednesday.",
+        "Yes, it arrives every Monday.",
+        "Two boxes of paper."
+      ],
+      "answers": [
+        "No, it came on Wednesday."
+      ],
+      "why": "Pertanyaan negatif dijawab menurut kenyataan lampau: datang hari Rabu.",
+      "whyWrong": {
+        "Yes, it arrives every Monday.": "\"arrives every Monday\" memakai kini dan tidak menjawab kejadian lampau.",
+        "Two boxes of paper.": "\"Two boxes of paper\" menjawab What/How many."
+      },
+      "say": "Didn't the shipment arrive on Monday?",
+      "part": 2,
+      "context": "Di bagian pemasaran: seorang staf menyusun pengumuman produk baru."
+    },
+    {
+      "id": "past:u5",
+      "concept": "past",
+      "format": "LISTEN",
+      "diff": 1000,
+      "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+      "options": [
+        "Last March.",
+        "Yes, she did.",
+        "In the human resources office."
+      ],
+      "answers": [
+        "Last March."
+      ],
+      "why": "When dijawab dengan waktu: Last March.",
+      "whyWrong": {
+        "Yes, she did.": "\"Yes, she did\" menjawab ya/tidak, bukan When.",
+        "In the human resources office.": "\"In the human resources office\" menjawab Where."
+      },
+      "say": "When did the new manager join the company?",
+      "part": 2,
+      "context": "Di bank: seorang nasabah mengisi formulir dibantu petugas."
+    },
+    {
+      "id": "past:u6",
+      "concept": "past",
+      "format": "LISTEN",
+      "diff": 1000,
+      "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+      "options": [
+        "On your desk, next to the phone.",
+        "Yes, I put it there.",
+        "At two o'clock."
+      ],
+      "answers": [
+        "On your desk, next to the phone."
+      ],
+      "why": "Where dijawab dengan tempat.",
+      "whyWrong": {
+        "Yes, I put it there.": "\"Yes, I put it there\" menjawab ya/tidak, bukan Where.",
+        "At two o'clock.": "\"At two o'clock\" menjawab When."
+      },
+      "say": "Where did you put the sales report?",
+      "part": 2,
+      "context": "Di kantor pengiriman: seorang staf memberi tahu pelanggan status kiriman barangnya."
+    },
+    {
+      "id": "past:u7",
+      "concept": "past",
+      "format": "LISTEN",
+      "diff": 1000,
+      "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+      "options": [
+        "It leaves at six.",
+        "Yes, it did.",
+        "Because of the storm."
+      ],
+      "answers": [
+        "Because of the storm."
+      ],
+      "why": "Why dijawab dengan alasan.",
+      "whyWrong": {
+        "It leaves at six.": "\"It leaves at six\" memakai kini dan tidak memberi alasan.",
+        "Yes, it did.": "\"Yes, it did\" menjawab ya/tidak, bukan Why."
+      },
+      "say": "Why did the flight get canceled?",
+      "part": 2,
+      "context": "Di meja resepsionis: petugas menjawab pertanyaan seorang tamu yang baru tiba."
+    },
+    {
+      "id": "past:u8",
+      "concept": "past",
+      "format": "LISTEN",
+      "diff": 1000,
+      "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+      "options": [
+        "At the convention center.",
+        "Yes, I met him.",
+        "The head of a software company."
+      ],
+      "answers": [
+        "The head of a software company."
+      ],
+      "why": "Who dijawab dengan orang.",
+      "whyWrong": {
+        "At the convention center.": "\"At the convention center\" menjawab Where.",
+        "Yes, I met him.": "\"Yes, I met him\" menjawab ya/tidak, bukan Who."
+      },
+      "say": "Who did you meet at the conference?",
+      "part": 2,
+      "context": "Di ruang pelatihan: seorang instruktur menuliskan contoh kalimat di papan tulis."
+    },
+    {
+      "id": "past:u9",
+      "concept": "past",
+      "format": "LISTEN",
+      "diff": 1050,
+      "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+      "options": [
+        "Very well; they offered me the job.",
+        "At the downtown office.",
+        "Yes, it did."
+      ],
+      "answers": [
+        "Very well; they offered me the job."
+      ],
+      "why": "How did ... go dijawab dengan penilaian hasil.",
+      "whyWrong": {
+        "Yes, it did.": "\"Yes, it did\" menjawab ya/tidak, bukan How.",
+        "At the downtown office.": "\"At the downtown office\" menjawab Where."
+      },
+      "say": "How did the interview go?",
+      "part": 2,
+      "context": "Di kantor pos: seorang petugas menjelaskan cara mengirim paket ke luar negeri."
+    },
+    {
+      "id": "past:u10",
+      "concept": "past",
+      "format": "LISTEN",
+      "diff": 1050,
+      "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+      "options": [
+        "Yes, he did.",
+        "On Thursday afternoon.",
+        "He wants some changes to the budget."
+      ],
+      "answers": [
+        "He wants some changes to the budget."
+      ],
+      "why": "What dijawab dengan isi ucapan.",
+      "whyWrong": {
+        "Yes, he did.": "\"Yes, he did\" menjawab ya/tidak, bukan What.",
+        "On Thursday afternoon.": "\"On Thursday afternoon\" menjawab When."
+      },
+      "say": "What did the client say about the proposal?",
+      "part": 2,
+      "context": "Di klinik: resepsionis mencatat janji temu seorang pasien."
+    },
+    {
+      "id": "past:u11",
+      "concept": "past",
+      "format": "LISTEN",
+      "diff": 1100,
+      "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+      "options": [
+        "Yes, I did.",
+        "Room 305.",
+        "I had another meeting."
+      ],
+      "answers": [
+        "I had another meeting."
+      ],
+      "why": "Why didn't dijawab dengan alasan.",
+      "whyWrong": {
+        "Yes, I did.": "\"Yes, I did\" menjawab ya/tidak dan berlawanan dengan isi pertanyaan.",
+        "Room 305.": "\"Room 305\" menjawab Where."
+      },
+      "say": "Why didn't you attend the training session?",
+      "part": 2,
+      "context": "Di kantor konsultan: seorang analis menyiapkan ringkasan untuk klien."
+    },
+    {
+      "id": "past:u12",
+      "concept": "past",
+      "format": "LISTEN",
+      "diff": 1100,
+      "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+      "options": [
+        "Next to the copier.",
+        "Just one person, but he didn't leave a message.",
+        "Yes, she is out."
+      ],
+      "answers": [
+        "Just one person, but he didn't leave a message."
+      ],
+      "why": "Did anyone dijawab dengan keterangan penelepon.",
+      "whyWrong": {
+        "Yes, she is out.": "\"she is out\" memakai kini dan tidak menjawab soal telepon.",
+        "Next to the copier.": "\"Next to the copier\" menjawab Where."
+      },
+      "say": "Did anyone call while I was out?",
+      "part": 2,
+      "context": "Di hotel: petugas front office menjelaskan fasilitas kepada tamu yang baru check-in."
+    },
+    {
+      "id": "past:u13",
+      "concept": "past",
+      "format": "LISTEN",
+      "diff": 950,
+      "prompt": "Dengarkan, lalu pilih kalimat yang kamu dengar. (Listen and choose the sentence you hear.)",
+      "options": [
+        "We didn't finish the report.",
+        "We didn't finished the report.",
+        "We don't finish the report."
+      ],
+      "answers": [
+        "We didn't finish the report."
+      ],
+      "why": "Yang diucapkan \"didn't finish\" (lampau).",
+      "whyWrong": {
+        "We don't finish the report.": "\"don't finish\" adalah kini.",
+        "We didn't finished the report.": "\"didn't finished\" tidak tata bahasa; setelah didn't kata kerja dasar."
+      },
+      "say": "We didn't finish the report.",
+      "part": 2,
+      "context": "Di kelas bahasa Inggris: seorang murid membaca kalimat latihan dengan suara keras."
+    },
+    {
+      "id": "past:u14",
+      "concept": "past",
+      "format": "LISTEN",
+      "diff": 1000,
+      "prompt": "Dengarkan, lalu pilih kalimat yang kamu dengar. (Listen and choose the sentence you hear.)",
+      "options": [
+        "Did she attend the meeting?",
+        "Did he attend the meeting?",
+        "Does she attend the meeting?"
+      ],
+      "answers": [
+        "Did she attend the meeting?"
+      ],
+      "why": "Yang diucapkan \"Did she attend\" (lampau, she).",
+      "whyWrong": {
+        "Does she attend the meeting?": "\"Does she attend\" adalah kini.",
+        "Did he attend the meeting?": "\"Did he attend\" memakai he, bukan she."
+      },
+      "say": "Did she attend the meeting?",
+      "part": 2,
+      "context": "Di perpustakaan kantor: seorang karyawan menyalin informasi dari sebuah brosur."
+    },
+    {
+      "id": "past:u15",
+      "concept": "past",
+      "format": "LISTEN",
+      "diff": 1050,
+      "prompt": "Dengarkan, lalu pilih kalimat yang kamu dengar. (Listen and choose the sentence you hear.)",
+      "options": [
+        "He didn't receive the order.",
+        "They didn't receive the order.",
+        "They don't receive the order."
+      ],
+      "answers": [
+        "They didn't receive the order."
+      ],
+      "why": "Yang diucapkan \"They didn't receive\" (lampau, they).",
+      "whyWrong": {
+        "They don't receive the order.": "\"don't receive\" adalah kini.",
+        "He didn't receive the order.": "\"He didn't\" memakai he, bukan they."
+      },
+      "say": "They didn't receive the order.",
+      "part": 2,
+      "context": "Di toko buku: seorang pembeli bertanya tentang buku yang baru terbit."
+    },
+    {
+      "id": "past:u16",
+      "concept": "past",
+      "format": "MCQ",
+      "diff": 850,
+      "prompt": "____ you finish the report yesterday?",
+      "options": [
+        "Do",
+        "Does",
+        "Did",
+        "Are"
+      ],
+      "answers": [
+        "Did"
+      ],
+      "why": "Yesterday: pertanyaan lampau memakai Did.",
+      "whyWrong": {
+        "Do": "\"Do\" adalah kini.",
+        "Does": "\"Does\" adalah kini.",
+        "Are": "\"Are\" tidak dipakai di depan kata kerja dasar finish."
+      },
+      "context": "Di kantor cabang: seorang asisten menulis email singkat kepada atasannya."
+    },
+    {
+      "id": "past:u17",
+      "concept": "past",
+      "format": "MCQ",
+      "diff": 850,
+      "prompt": "She ____ not attend the meeting last week.",
+      "options": [
+        "was",
+        "do",
+        "did",
+        "does"
+      ],
+      "answers": [
+        "did"
+      ],
+      "why": "Last week: lampau, did not.",
+      "whyWrong": {
+        "does": "\"does\" adalah kini.",
+        "do": "\"do\" adalah kini.",
+        "was": "\"was not attend\" tidak tata bahasa."
+      },
+      "context": "Di bagian keuangan: seorang akuntan memeriksa laporan sebelum dikirim."
+    },
+    {
+      "id": "past:u18",
+      "concept": "past",
+      "format": "MCQ",
+      "diff": 850,
+      "prompt": "We ____ not receive your email.",
+      "options": [
+        "are",
+        "were",
+        "did",
+        "does"
+      ],
+      "answers": [
+        "did"
+      ],
+      "why": "Menyatakan hal lampau yang tidak terjadi: did not receive.",
+      "whyWrong": {
+        "does": "\"does\" adalah kini.",
+        "are": "\"are not receive\" tidak tata bahasa.",
+        "were": "\"were not receive\" tidak tata bahasa."
+      },
+      "context": "Di ruang arsip: seorang staf mencari berkas lama untuk atasannya."
+    },
+    {
+      "id": "past:u19",
+      "concept": "past",
+      "format": "MCQ",
+      "diff": 850,
+      "prompt": "Yes, I ____.",
+      "options": [
+        "was",
+        "do",
+        "did",
+        "have"
+      ],
+      "answers": [
+        "did"
+      ],
+      "why": "Jawaban singkat untuk Did you ...?: Yes, I did.",
+      "whyWrong": {
+        "do": "\"do\" adalah kini.",
+        "was": "\"was\" tidak dipakai untuk jawaban singkat Did.",
+        "have": "\"have\" tidak dipakai untuk jawaban singkat Did."
+      },
+      "context": "Di agen perjalanan: seorang staf menjelaskan paket wisata kepada calon pelanggan."
+    },
+    {
+      "id": "past:u20",
+      "concept": "past",
+      "format": "MCQ",
+      "diff": 900,
+      "prompt": "No, he ____.",
+      "options": [
+        "doesn't",
+        "didn't",
+        "wasn't",
+        "isn't"
+      ],
+      "answers": [
+        "didn't"
+      ],
+      "why": "Jawaban singkat untuk Did he ...?: No, he didn't.",
+      "whyWrong": {
+        "doesn't": "\"doesn't\" adalah kini.",
+        "wasn't": "\"wasn't\" tidak dipakai untuk jawaban singkat Did.",
+        "isn't": "\"isn't\" tidak dipakai untuk jawaban singkat Did."
+      },
+      "context": "Di bagian personalia: seorang staf menyiapkan dokumen untuk karyawan baru."
+    },
+    {
+      "id": "past:u21",
+      "concept": "past",
+      "format": "MCQ",
+      "diff": 900,
+      "prompt": "When ____ the package arrive?",
+      "options": [
+        "does",
+        "do",
+        "did",
+        "was"
+      ],
+      "answers": [
+        "did"
+      ],
+      "why": "Pertanyaan lampau dengan arrive (dasar): did.",
+      "whyWrong": {
+        "does": "\"does\" adalah kini.",
+        "do": "\"do\" adalah kini.",
+        "was": "\"was\" tidak dipakai di depan kata kerja dasar arrive."
+      },
+      "context": "Di kafetaria kantor: dua rekan membahas rencana acara akhir bulan."
+    },
+    {
+      "id": "past:u22",
+      "concept": "past",
+      "format": "MCQ",
+      "diff": 900,
+      "prompt": "Where ____ you buy this laptop?",
+      "options": [
+        "did",
+        "does",
+        "do",
+        "were"
+      ],
+      "answers": [
+        "did"
+      ],
+      "why": "Pertanyaan lampau: did.",
+      "whyWrong": {
+        "do": "\"do\" adalah kini.",
+        "does": "\"does\" adalah kini.",
+        "were": "\"were\" tidak dipakai di depan kata kerja dasar buy."
+      },
+      "context": "Di restoran: pelayan menjelaskan menu hari ini kepada rombongan tamu."
+    },
+    {
+      "id": "past:u23",
+      "concept": "past",
+      "format": "MCQ",
+      "diff": 900,
+      "prompt": "I ____ not see him at the party.",
+      "options": [
+        "was",
+        "does",
+        "did",
+        "do"
+      ],
+      "answers": [
+        "did"
+      ],
+      "why": "Lampau: did not see.",
+      "whyWrong": {
+        "do": "\"do\" adalah kini.",
+        "does": "\"does\" adalah kini.",
+        "was": "\"was not see\" tidak tata bahasa."
+      },
+      "context": "Di ruang tunggu: seorang tamu membaca pengumuman yang ditempel di dinding."
+    },
+    {
+      "id": "past:u24",
+      "concept": "past",
+      "format": "MCQ",
+      "diff": 950,
+      "prompt": "What ____ the manager say about the budget?",
+      "options": [
+        "does",
+        "did",
+        "do",
+        "was"
+      ],
+      "answers": [
+        "did"
+      ],
+      "why": "Pertanyaan lampau: did.",
+      "whyWrong": {
+        "does": "\"does\" adalah kini.",
+        "do": "\"do\" adalah kini.",
+        "was": "\"was\" tidak dipakai di depan kata kerja dasar say."
+      },
+      "context": "Di ruang rapat kantor: seorang staf membaca ulang catatan sebelum presentasi dimulai."
+    },
+    {
+      "id": "past:u25",
+      "concept": "past",
+      "format": "MCQ",
+      "diff": 950,
+      "prompt": "____ the client sign the contract on Friday?",
+      "options": [
+        "Do",
+        "Was",
+        "Did",
+        "Does"
+      ],
+      "answers": [
+        "Did"
+      ],
+      "why": "Lampau: Did.",
+      "whyWrong": {
+        "Does": "\"Does\" adalah kini.",
+        "Do": "\"Do\" adalah kini.",
+        "Was": "\"Was\" tidak dipakai di depan kata kerja dasar sign."
+      },
+      "context": "Di gudang: seorang pegawai mencatat barang yang baru datang."
+    },
+    {
+      "id": "past:u26",
+      "concept": "past",
+      "format": "MCQ",
+      "diff": 950,
+      "prompt": "They ____ not complete the project on time.",
+      "options": [
+        "do",
+        "did",
+        "does",
+        "were"
+      ],
+      "answers": [
+        "did"
+      ],
+      "why": "Lampau: did not complete.",
+      "whyWrong": {
+        "does": "\"does\" adalah kini.",
+        "do": "\"do\" adalah kini.",
+        "were": "\"were not complete\" tidak tata bahasa."
+      },
+      "context": "Di stasiun: seorang petugas membacakan informasi jadwal kepada penumpang."
+    },
+    {
+      "id": "past:u27",
+      "concept": "past",
+      "format": "MCQ",
+      "diff": 950,
+      "prompt": "How long ____ the repair take?",
+      "options": [
+        "did",
+        "does",
+        "do",
+        "was"
+      ],
+      "answers": [
+        "did"
+      ],
+      "why": "Lampau: did.",
+      "whyWrong": {
+        "does": "\"does\" adalah kini.",
+        "do": "\"do\" adalah kini.",
+        "was": "\"was\" tidak dipakai di depan kata kerja dasar take."
+      },
+      "context": "Di acara konferensi: panitia menyampaikan pengumuman kepada para peserta."
+    },
+    {
+      "id": "past:u28",
+      "concept": "past",
+      "format": "MCQ",
+      "diff": 950,
+      "prompt": "Which candidate ____ you interview this morning?",
+      "options": [
+        "do",
+        "did",
+        "were",
+        "does"
+      ],
+      "answers": [
+        "did"
+      ],
+      "why": "This morning (sudah lewat): did.",
+      "whyWrong": {
+        "does": "\"does\" adalah kini.",
+        "do": "\"do\" adalah kini.",
+        "were": "\"were\" tidak dipakai di depan kata kerja dasar interview."
+      },
+      "context": "Di rapat mingguan: seorang manajer meninjau agenda bersama timnya."
+    },
+    {
+      "id": "past:u29",
+      "concept": "past",
+      "format": "MCQ",
+      "diff": 1000,
+      "prompt": "Who ____ you speak to at the bank?",
+      "options": [
+        "do",
+        "were",
+        "did",
+        "does"
+      ],
+      "answers": [
+        "did"
+      ],
+      "why": "Lampau: did.",
+      "whyWrong": {
+        "does": "\"does\" adalah kini.",
+        "do": "\"do\" adalah kini.",
+        "were": "\"were\" tidak dipakai di depan kata kerja dasar speak."
+      },
+      "context": "Di bandara: seorang penumpang membaca papan pengumuman sambil menunggu penerbangan."
+    },
+    {
+      "id": "past:u30",
+      "concept": "past",
+      "format": "MCQ",
+      "diff": 1000,
+      "prompt": "The manager ____ not approve the request, so we resubmitted it.",
+      "options": [
+        "did",
+        "do",
+        "is",
+        "does"
+      ],
+      "answers": [
+        "did"
+      ],
+      "why": "Lampau: did not approve (sejajar dengan resubmitted).",
+      "whyWrong": {
+        "does": "\"does\" adalah kini.",
+        "do": "\"do\" adalah kini.",
+        "is": "\"is not approve\" tidak tata bahasa."
+      },
+      "context": "Di toko: seorang pelanggan bertanya kepada pramuniaga tentang pesanannya."
+    },
+    {
+      "id": "past:u31",
+      "concept": "past",
+      "format": "MCQ",
+      "diff": 1000,
+      "prompt": "____ anyone tell you about the schedule change?",
+      "options": [
+        "Did",
+        "Do",
+        "Does",
+        "Is"
+      ],
+      "answers": [
+        "Did"
+      ],
+      "why": "Lampau: Did.",
+      "whyWrong": {
+        "Does": "\"Does\" adalah kini.",
+        "Do": "\"Do\" adalah kini.",
+        "Is": "\"Is\" tidak dipakai di depan kata kerja dasar tell."
+      },
+      "context": "Di pabrik: seorang penyelia memeriksa laporan produksi akhir shift."
+    },
+    {
+      "id": "past:u32",
+      "concept": "past",
+      "format": "MCQ",
+      "diff": 1050,
+      "prompt": "She ____ not know about the delay until yesterday.",
+      "options": [
+        "did",
+        "do",
+        "had",
+        "does"
+      ],
+      "answers": [
+        "did"
+      ],
+      "why": "Lampau: did not know.",
+      "whyWrong": {
+        "does": "\"does\" adalah kini.",
+        "do": "\"do\" adalah kini.",
+        "had": "\"had not know\" tidak tata bahasa."
+      },
+      "context": "Di ruang IT: seorang teknisi menjelaskan masalah jaringan kepada pengguna."
+    },
+    {
+      "id": "past:u33",
+      "concept": "past",
+      "format": "MCQ",
+      "diff": 1050,
+      "prompt": "Why ____ the supplier raise its prices last month?",
+      "options": [
+        "do",
+        "did",
+        "was",
+        "does"
+      ],
+      "answers": [
+        "did"
+      ],
+      "why": "Last month: did.",
+      "whyWrong": {
+        "does": "\"does\" adalah kini.",
+        "do": "\"do\" adalah kini.",
+        "was": "\"was\" tidak dipakai di depan kata kerja dasar raise."
+      },
+      "context": "Di ruang kerja bersama: dua rekan berdiskusi soal jadwal proyek minggu ini."
+    },
+    {
+      "id": "past:u34",
+      "concept": "past",
+      "format": "MCQ",
+      "diff": 1100,
+      "prompt": "The CEO ____ not attend the ceremony, and nobody explained why.",
+      "options": [
+        "did",
+        "has",
+        "do",
+        "does"
+      ],
+      "answers": [
+        "did"
+      ],
+      "why": "Lampau: did not attend.",
+      "whyWrong": {
+        "does": "\"does\" adalah kini.",
+        "do": "\"do\" adalah kini.",
+        "has": "\"has not attend\" tidak tata bahasa."
+      },
+      "context": "Di bagian pemasaran: seorang staf menyusun pengumuman produk baru."
+    },
+    {
+      "id": "past:u35",
+      "concept": "past",
+      "format": "MCQ",
+      "diff": 1100,
+      "prompt": "Only after the audit ____ the company discover the error.",
+      "options": [
+        "does",
+        "did",
+        "do",
+        "was"
+      ],
+      "answers": [
+        "did"
+      ],
+      "why": "Inversi setelah only after: did the company discover.",
+      "whyWrong": {
+        "does": "\"does\" adalah kini.",
+        "do": "\"do\" adalah kini.",
+        "was": "\"was\" tidak dipakai di depan kata kerja dasar discover."
+      },
+      "context": "Di bank: seorang nasabah mengisi formulir dibantu petugas."
+    },
+    {
+      "id": "past:u36",
+      "concept": "past",
+      "format": "ERROR",
+      "diff": 900,
+      "prompt": "Mana bagian yang salah? \"Did you finished the report yesterday?\"",
+      "options": [
+        "Did",
+        "you",
+        "finished",
+        "the report yesterday"
+      ],
+      "answers": [
+        "finished"
+      ],
+      "why": "Setelah Did, kata kerja dasar: finish.",
+      "whyWrong": {
+        "Did": "\"Did\" benar untuk pertanyaan lampau.",
+        "you": "\"you\" benar sebagai subjek.",
+        "the report yesterday": "\"the report yesterday\" benar sebagai objek dan keterangan waktu."
+      },
+      "context": "Di kantor pengiriman: seorang staf memberi tahu pelanggan status kiriman barangnya."
+    },
+    {
+      "id": "past:u37",
+      "concept": "past",
+      "format": "ERROR",
+      "diff": 950,
+      "prompt": "Mana bagian yang salah? \"She didn't went to the meeting.\"",
+      "options": [
+        "She",
+        "didn't",
+        "went",
+        "to the meeting"
+      ],
+      "answers": [
+        "went"
+      ],
+      "why": "Setelah didn't, kata kerja dasar: go.",
+      "whyWrong": {
+        "She": "\"She\" benar sebagai subjek.",
+        "didn't": "\"didn't\" benar untuk lampau negatif.",
+        "to the meeting": "\"to the meeting\" benar sebagai tujuan."
+      },
+      "context": "Di meja resepsionis: petugas menjawab pertanyaan seorang tamu yang baru tiba."
+    },
+    {
+      "id": "past:u38",
+      "concept": "past",
+      "format": "ERROR",
+      "diff": 1000,
+      "prompt": "Mana bagian yang salah? \"We didn't received your message.\"",
+      "options": [
+        "We",
+        "didn't",
+        "received",
+        "your message"
+      ],
+      "answers": [
+        "received"
+      ],
+      "why": "Setelah didn't, kata kerja dasar: receive.",
+      "whyWrong": {
+        "We": "\"We\" benar sebagai subjek.",
+        "didn't": "\"didn't\" benar untuk lampau negatif.",
+        "your message": "\"your message\" benar sebagai objek."
+      },
+      "context": "Di ruang pelatihan: seorang instruktur menuliskan contoh kalimat di papan tulis."
+    },
+    {
+      "id": "past:u39",
+      "concept": "past",
+      "format": "ERROR",
+      "diff": 1050,
+      "prompt": "Mana bagian yang salah? \"Where did the manager went after the meeting?\"",
+      "options": [
+        "Where",
+        "did",
+        "the manager went",
+        "after the meeting"
+      ],
+      "answers": [
+        "the manager went"
+      ],
+      "why": "Setelah did, kata kerja dasar: go.",
+      "whyWrong": {
+        "Where": "\"Where\" benar sebagai kata tanya tempat.",
+        "did": "\"did\" benar untuk pertanyaan lampau.",
+        "after the meeting": "\"after the meeting\" benar sebagai keterangan waktu."
+      },
+      "context": "Di kantor pos: seorang petugas menjelaskan cara mengirim paket ke luar negeri."
+    },
+    {
+      "id": "past:u40",
+      "concept": "past",
+      "format": "WHY",
+      "diff": 900,
+      "prompt": "Kenapa \"Did she call?\" memakai call, bukan called?",
+      "options": [
+        "Karena she jamak",
+        "Karena call kata benda",
+        "Karena Did sudah membawa penanda lampau, jadi kata kerja kembali ke bentuk dasar"
+      ],
+      "answers": [
+        "Karena Did sudah membawa penanda lampau, jadi kata kerja kembali ke bentuk dasar"
+      ],
+      "why": "Setelah did, kata kerja dasar.",
+      "whyWrong": {
+        "Karena she jamak": "She tunggal, bukan jamak.",
+        "Karena call kata benda": "Call di sini kata kerja."
+      },
+      "context": "Di klinik: resepsionis mencatat janji temu seorang pasien."
+    },
+    {
+      "id": "past:u41",
+      "concept": "past",
+      "format": "WHY",
+      "diff": 1000,
+      "prompt": "Kenapa \"I didn't see him\" tidak memakai saw?",
+      "options": [
+        "Karena setelah didn't kata kerja kembali ke bentuk dasar",
+        "Karena see kata benda",
+        "Karena him jamak"
+      ],
+      "answers": [
+        "Karena setelah didn't kata kerja kembali ke bentuk dasar"
+      ],
+      "why": "Penanda lampau sudah ada pada didn't.",
+      "whyWrong": {
+        "Karena see kata benda": "See di sini kata kerja.",
+        "Karena him jamak": "Him tunggal."
+      },
+      "context": "Di kantor konsultan: seorang analis menyiapkan ringkasan untuk klien."
+    },
+    {
+      "id": "past:u42",
+      "concept": "past",
+      "format": "REWRITE",
+      "diff": 950,
+      "prompt": "Mana kalimat yang benar? Posisi: apakah kamu mengirim emailnya kemarin?",
+      "options": [
+        "Do you sent the email yesterday?",
+        "Did you sent the email yesterday?",
+        "Did you send the email yesterday?"
+      ],
+      "answers": [
+        "Did you send the email yesterday?"
+      ],
+      "why": "Did + kata kerja dasar.",
+      "whyWrong": {
+        "Did you sent the email yesterday?": "Setelah Did, kata kerja dasar tanpa -ed atau bentuk lampau.",
+        "Do you sent the email yesterday?": "\"Do\" adalah kini dan tidak cocok dengan yesterday."
+      },
+      "context": "Di hotel: petugas front office menjelaskan fasilitas kepada tamu yang baru check-in."
+    },
+    {
+      "id": "past:u43",
+      "concept": "past",
+      "format": "REWRITE",
+      "diff": 1050,
+      "prompt": "Mana kalimat yang benar? Posisi: mereka tidak membalas pesan kami.",
+      "options": [
+        "They didn't reply to our message.",
+        "They don't replied to our message.",
+        "They didn't replied to our message."
+      ],
+      "answers": [
+        "They didn't reply to our message."
+      ],
+      "why": "Didn't + kata kerja dasar.",
+      "whyWrong": {
+        "They didn't replied to our message.": "Setelah didn't, kata kerja dasar.",
+        "They don't replied to our message.": "\"don't\" adalah kini dan tidak cocok dengan bentuk lampau."
+      },
+      "context": "Di kelas bahasa Inggris: seorang murid membaca kalimat latihan dengan suara keras."
+    },
+    {
+      "id": "modals:u54",
+      "concept": "modals",
+      "format": "LISTEN",
+      "diff": 900,
+      "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+      "options": [
+        "At the cafeteria.",
+        "Yes, please. With milk.",
+        "Yes, I did."
+      ],
+      "answers": [
+        "Yes, please. With milk."
+      ],
+      "why": "Would you like ...? adalah tawaran sopan; dijawab Yes, please.",
+      "whyWrong": {
+        "Yes, I did.": "\"Yes, I did\" memakai did (lampau), tidak cocok dengan tawaran.",
+        "At the cafeteria.": "\"At the cafeteria\" menjawab Where, bukan tawaran."
+      },
+      "say": "Would you like some coffee?",
+      "part": 2,
+      "context": "Di hotel: petugas front office menjelaskan fasilitas kepada tamu yang baru check-in."
+    },
+    {
+      "id": "modals:u55",
+      "concept": "modals",
+      "format": "LISTEN",
+      "diff": 950,
+      "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+      "options": [
+        "It was delicious.",
+        "Yes, he would.",
+        "I'd love to, but I have a meeting."
+      ],
+      "answers": [
+        "I'd love to, but I have a meeting."
+      ],
+      "why": "Ajakan dijawab dengan menerima atau menolak sopan.",
+      "whyWrong": {
+        "Yes, he would.": "\"Yes, he would\" memakai he, padahal ditanya tentang you.",
+        "It was delicious.": "\"It was delicious\" memakai lampau dan tidak menjawab ajakan."
+      },
+      "say": "Would you like to join us for lunch?",
+      "part": 2,
+      "context": "Di kelas bahasa Inggris: seorang murid membaca kalimat latihan dengan suara keras."
+    },
+    {
+      "id": "modals:u56",
+      "concept": "modals",
+      "format": "LISTEN",
+      "diff": 1000,
+      "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+      "options": [
+        "Yes, he did.",
+        "Sure. How about Thursday?",
+        "On the second floor."
+      ],
+      "answers": [
+        "Sure. How about Thursday?"
+      ],
+      "why": "Permintaan sopan dijawab dengan tawaran jadwal.",
+      "whyWrong": {
+        "Yes, he did.": "\"Yes, he did\" tidak berkaitan dengan permintaan.",
+        "On the second floor.": "\"On the second floor\" menjawab Where."
+      },
+      "say": "Would it be possible to reschedule the meeting?",
+      "part": 2,
+      "context": "Di perpustakaan kantor: seorang karyawan menyalin informasi dari sebuah brosur."
+    },
+    {
+      "id": "modals:u57",
+      "concept": "modals",
+      "format": "LISTEN",
+      "diff": 1000,
+      "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+      "options": [
+        "Yes, I would.",
+        "At the station.",
+        "The train is faster."
+      ],
+      "answers": [
+        "The train is faster."
+      ],
+      "why": "Would you rather ... or ...? adalah pertanyaan pilihan; dijawab dengan salah satu.",
+      "whyWrong": {
+        "Yes, I would.": "\"Yes, I would\" tidak memilih salah satu.",
+        "At the station.": "\"At the station\" menjawab Where."
+      },
+      "say": "Would you rather take the train or the bus?",
+      "part": 2,
+      "context": "Di toko buku: seorang pembeli bertanya tentang buku yang baru terbit."
+    },
+    {
+      "id": "modals:u58",
+      "concept": "modals",
+      "format": "LISTEN",
+      "diff": 1000,
+      "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+      "options": [
+        "Yes, I would.",
+        "In the larger conference room.",
+        "At three o'clock."
+      ],
+      "answers": [
+        "In the larger conference room."
+      ],
+      "why": "Where dijawab dengan tempat.",
+      "whyWrong": {
+        "Yes, I would.": "\"Yes, I would\" menjawab ya/tidak, bukan Where.",
+        "At three o'clock.": "\"At three o'clock\" menjawab When."
+      },
+      "say": "Where would you like to have the meeting?",
+      "part": 2,
+      "context": "Di kantor cabang: seorang asisten menulis email singkat kepada atasannya."
+    },
+    {
+      "id": "modals:u59",
+      "concept": "modals",
+      "format": "LISTEN",
+      "diff": 1050,
+      "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+      "options": [
+        "Yes, I would.",
+        "It was last year.",
+        "The old town tour is very popular."
+      ],
+      "answers": [
+        "The old town tour is very popular."
+      ],
+      "why": "What would you recommend dijawab dengan saran.",
+      "whyWrong": {
+        "Yes, I would.": "\"Yes, I would\" menjawab ya/tidak, bukan What.",
+        "It was last year.": "\"It was last year\" memakai lampau dan tidak memberi saran."
+      },
+      "say": "What would you recommend for a first-time visitor?",
+      "part": 2,
+      "context": "Di bagian keuangan: seorang akuntan memeriksa laporan sebelum dikirim."
+    },
+    {
+      "id": "modals:u60",
+      "concept": "modals",
+      "format": "LISTEN",
+      "diff": 1050,
+      "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+      "options": [
+        "Ms. Chen in accounting.",
+        "On the third floor.",
+        "Yes, it would be."
+      ],
+      "answers": [
+        "Ms. Chen in accounting."
+      ],
+      "why": "Who dijawab dengan orang.",
+      "whyWrong": {
+        "Yes, it would be.": "\"Yes, it would be\" menjawab ya/tidak, bukan Who.",
+        "On the third floor.": "\"On the third floor\" menjawab Where."
+      },
+      "say": "Who would be the best person to ask about the budget?",
+      "part": 2,
+      "context": "Di ruang arsip: seorang staf mencari berkas lama untuk atasannya."
+    },
+    {
+      "id": "modals:u61",
+      "concept": "modals",
+      "format": "LISTEN",
+      "diff": 1100,
+      "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+      "options": [
+        "Yes, I waited all day.",
+        "Good idea. We'll have more data by then.",
+        "About twenty minutes."
+      ],
+      "answers": [
+        "Good idea. We'll have more data by then."
+      ],
+      "why": "Wouldn't it be better ...? adalah saran; dijawab dengan persetujuan atau alasan.",
+      "whyWrong": {
+        "Yes, I waited all day.": "\"I waited all day\" memakai lampau dan tidak menanggapi saran.",
+        "About twenty minutes.": "\"About twenty minutes\" menjawab How long."
+      },
+      "say": "Wouldn't it be better to wait until next week?",
+      "part": 2,
+      "context": "Di agen perjalanan: seorang staf menjelaskan paket wisata kepada calon pelanggan."
+    },
+    {
+      "id": "modals:u62",
+      "concept": "modals",
+      "format": "LISTEN",
+      "diff": 1100,
+      "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+      "options": [
+        "Yes, I would.",
+        "Last Monday.",
+        "By credit card, please."
+      ],
+      "answers": [
+        "By credit card, please."
+      ],
+      "why": "How would you like to pay? dijawab dengan cara bayar.",
+      "whyWrong": {
+        "Yes, I would.": "\"Yes, I would\" menjawab ya/tidak, bukan How.",
+        "Last Monday.": "\"Last Monday\" menjawab When."
+      },
+      "say": "How would you like to pay?",
+      "part": 2,
+      "context": "Di bagian personalia: seorang staf menyiapkan dokumen untuk karyawan baru."
+    },
+    {
+      "id": "modals:u63",
+      "concept": "modals",
+      "format": "LISTEN",
+      "diff": 1000,
+      "prompt": "Dengarkan, lalu pilih kalimat yang kamu dengar. (Listen and choose the sentence you hear.)",
+      "options": [
+        "It will be helpful to have a map.",
+        "It would be helpful to have a map.",
+        "It would have been helpful to have a map."
+      ],
+      "answers": [
+        "It would be helpful to have a map."
+      ],
+      "why": "Yang diucapkan \"would be helpful\".",
+      "whyWrong": {
+        "It will be helpful to have a map.": "\"will be\" menyatakan masa depan, bukan pengandaian.",
+        "It would have been helpful to have a map.": "\"would have been\" adalah pengandaian lampau."
+      },
+      "say": "It would be helpful to have a map.",
+      "part": 2,
+      "context": "Di kafetaria kantor: dua rekan membahas rencana acara akhir bulan."
+    },
+    {
+      "id": "modals:u64",
+      "concept": "modals",
+      "format": "LISTEN",
+      "diff": 1050,
+      "prompt": "Dengarkan, lalu pilih kalimat yang kamu dengar. (Listen and choose the sentence you hear.)",
+      "options": [
+        "She would have been here by now.",
+        "She would be here by now.",
+        "She will be here by now."
+      ],
+      "answers": [
+        "She would be here by now."
+      ],
+      "why": "Yang diucapkan \"would be here\".",
+      "whyWrong": {
+        "She would have been here by now.": "\"would have been\" menambahkan have + been.",
+        "She will be here by now.": "\"will be\" menyatakan masa depan."
+      },
+      "say": "She would be here by now.",
+      "part": 2,
+      "context": "Di restoran: pelayan menjelaskan menu hari ini kepada rombongan tamu."
+    },
+    {
+      "id": "modals:u65",
+      "concept": "modals",
+      "format": "LISTEN",
+      "diff": 1100,
+      "prompt": "Dengarkan, lalu pilih kalimat yang kamu dengar. (Listen and choose the sentence you hear.)",
+      "options": [
+        "I won't say that.",
+        "I wouldn't say that.",
+        "I didn't say that."
+      ],
+      "answers": [
+        "I wouldn't say that."
+      ],
+      "why": "Yang diucapkan \"wouldn't say\".",
+      "whyWrong": {
+        "I won't say that.": "\"won't\" menyatakan penolakan atau masa depan.",
+        "I didn't say that.": "\"didn't say\" adalah lampau."
+      },
+      "say": "I wouldn't say that.",
+      "part": 2,
+      "context": "Di ruang tunggu: seorang tamu membaca pengumuman yang ditempel di dinding."
+    },
+    {
+      "id": "modals:u66",
+      "concept": "modals",
+      "format": "LISTEN",
+      "diff": 1100,
+      "prompt": "Dengarkan, lalu pilih kalimat yang kamu dengar. (Listen and choose the sentence you hear.)",
+      "options": [
+        "He would have called.",
+        "He would call.",
+        "He will have called."
+      ],
+      "answers": [
+        "He would have called."
+      ],
+      "why": "Yang diucapkan \"would have called\".",
+      "whyWrong": {
+        "He would call.": "\"would call\" tidak memakai have + participle.",
+        "He will have called.": "\"will have called\" memakai will, bukan would."
+      },
+      "say": "He would have called.",
+      "part": 2,
+      "context": "Di ruang rapat kantor: seorang staf membaca ulang catatan sebelum presentasi dimulai."
+    },
+    {
+      "id": "modals:u67",
+      "concept": "modals",
+      "format": "MCQ",
+      "diff": 850,
+      "prompt": "I ____ like a cup of tea, please.",
+      "options": [
+        "will",
+        "do",
+        "did",
+        "would"
+      ],
+      "answers": [
+        "would"
+      ],
+      "why": "Permintaan sopan: I would like.",
+      "whyWrong": {
+        "will": "\"will like\" bukan ungkapan permintaan sopan.",
+        "do": "\"do like\" tidak membentuk permintaan sopan.",
+        "did": "\"did like\" adalah lampau."
+      },
+      "context": "Di gudang: seorang pegawai mencatat barang yang baru datang."
+    },
+    {
+      "id": "modals:u68",
+      "concept": "modals",
+      "format": "MCQ",
+      "diff": 850,
+      "prompt": "____ you like some water?",
+      "options": [
+        "Would",
+        "Do",
+        "Are",
+        "Did"
+      ],
+      "answers": [
+        "Would"
+      ],
+      "why": "Tawaran sopan: Would you like...?",
+      "whyWrong": {
+        "Do": "\"Do you like\" menanyakan kesukaan umum.",
+        "Did": "\"Did you like\" adalah lampau.",
+        "Are": "\"Are you like\" tidak tata bahasa."
+      },
+      "context": "Di stasiun: seorang petugas membacakan informasi jadwal kepada penumpang."
+    },
+    {
+      "id": "modals:u69",
+      "concept": "modals",
+      "format": "MCQ",
+      "diff": 900,
+      "prompt": "____ you please send me the file?",
+      "options": [
+        "Would",
+        "Did",
+        "Are",
+        "Do"
+      ],
+      "answers": [
+        "Would"
+      ],
+      "why": "Permintaan sopan: Would you please ...?",
+      "whyWrong": {
+        "Do": "\"Do you please send\" tidak lazim.",
+        "Did": "\"Did you please send\" adalah lampau.",
+        "Are": "\"Are you please send\" tidak tata bahasa."
+      },
+      "context": "Di acara konferensi: panitia menyampaikan pengumuman kepada para peserta."
+    },
+    {
+      "id": "modals:u70",
+      "concept": "modals",
+      "format": "MCQ",
+      "diff": 900,
+      "prompt": "I would ____ to the meeting if I had time.",
+      "options": [
+        "going",
+        "went",
+        "goes",
+        "go"
+      ],
+      "answers": [
+        "go"
+      ],
+      "why": "Setelah would, kata kerja dasar: go.",
+      "whyWrong": {
+        "went": "\"went\" adalah lampau.",
+        "going": "\"going\" tidak lazim setelah would.",
+        "goes": "\"goes\" memakai -s."
+      },
+      "context": "Di rapat mingguan: seorang manajer meninjau agenda bersama timnya."
+    },
+    {
+      "id": "modals:u71",
+      "concept": "modals",
+      "format": "MCQ",
+      "diff": 950,
+      "prompt": "____ you mind waiting a few minutes?",
+      "options": [
+        "Did",
+        "Do",
+        "Would",
+        "Can"
+      ],
+      "answers": [
+        "Would"
+      ],
+      "why": "Pola Would you mind + -ing: sopan.",
+      "whyWrong": {
+        "Do": "\"Do you mind\" tidak sesopan Would you mind dalam permintaan formal.",
+        "Did": "\"Did you mind\" adalah lampau.",
+        "Can": "\"Can you mind\" tidak tata bahasa."
+      },
+      "context": "Di bandara: seorang penumpang membaca papan pengumuman sambil menunggu penerbangan."
+    },
+    {
+      "id": "modals:u72",
+      "concept": "modals",
+      "format": "MCQ",
+      "diff": 950,
+      "prompt": "I would rather ____ at home than go out tonight.",
+      "options": [
+        "stay",
+        "stayed",
+        "to stay",
+        "staying"
+      ],
+      "answers": [
+        "stay"
+      ],
+      "why": "Would rather + kata kerja dasar: stay.",
+      "whyWrong": {
+        "to stay": "\"to stay\" tidak dipakai setelah would rather.",
+        "stayed": "\"stayed\" adalah lampau.",
+        "staying": "\"staying\" tidak lazim setelah would rather."
+      },
+      "context": "Di toko: seorang pelanggan bertanya kepada pramuniaga tentang pesanannya."
+    },
+    {
+      "id": "modals:u73",
+      "concept": "modals",
+      "format": "MCQ",
+      "diff": 950,
+      "prompt": "If I were the manager, I ____ change the schedule.",
+      "options": [
+        "would",
+        "will",
+        "do",
+        "did"
+      ],
+      "answers": [
+        "would"
+      ],
+      "why": "Pengandaian: would change.",
+      "whyWrong": {
+        "will": "\"will change\" untuk kondisi nyata.",
+        "do": "\"do change\" tidak sesuai.",
+        "did": "\"did change\" adalah lampau."
+      },
+      "context": "Di pabrik: seorang penyelia memeriksa laporan produksi akhir shift."
+    },
+    {
+      "id": "modals:u74",
+      "concept": "modals",
+      "format": "MCQ",
+      "diff": 950,
+      "prompt": "It would be ____ to confirm the reservation first.",
+      "options": [
+        "wisdom",
+        "wise",
+        "wisely",
+        "wiseness"
+      ],
+      "answers": [
+        "wise"
+      ],
+      "why": "Setelah would be dibutuhkan kata sifat: wise.",
+      "whyWrong": {
+        "wisely": "\"wisely\" adalah kata keterangan.",
+        "wisdom": "\"wisdom\" adalah kata benda.",
+        "wiseness": "\"wiseness\" adalah kata benda yang jarang dipakai."
+      },
+      "context": "Di ruang IT: seorang teknisi menjelaskan masalah jaringan kepada pengguna."
+    },
+    {
+      "id": "modals:u75",
+      "concept": "modals",
+      "format": "MCQ",
+      "diff": 1000,
+      "prompt": "We would be ____ if you could reply by Friday.",
+      "options": [
+        "grateful",
+        "gratefully",
+        "grate",
+        "gratitude"
+      ],
+      "answers": [
+        "grateful"
+      ],
+      "why": "Setelah would be dibutuhkan kata sifat: grateful.",
+      "whyWrong": {
+        "gratefully": "\"gratefully\" adalah kata keterangan.",
+        "gratitude": "\"gratitude\" adalah kata benda.",
+        "grate": "\"grate\" adalah kata kerja."
+      },
+      "context": "Di ruang kerja bersama: dua rekan berdiskusi soal jadwal proyek minggu ini."
+    },
+    {
+      "id": "modals:u76",
+      "concept": "modals",
+      "format": "MCQ",
+      "diff": 1000,
+      "prompt": "The report ____ be ready by now if the team had started earlier.",
+      "options": [
+        "does",
+        "would",
+        "will",
+        "did"
+      ],
+      "answers": [
+        "would"
+      ],
+      "why": "Pengandaian: would be ready.",
+      "whyWrong": {
+        "will": "\"will be\" untuk masa depan nyata.",
+        "does": "\"does be\" tidak tata bahasa.",
+        "did": "\"did be\" tidak tata bahasa."
+      },
+      "context": "Di bagian pemasaran: seorang staf menyusun pengumuman produk baru."
+    },
+    {
+      "id": "modals:u77",
+      "concept": "modals",
+      "format": "MCQ",
+      "diff": 1000,
+      "prompt": "In that case, it ____ be better to hire a consultant.",
+      "options": [
+        "will to",
+        "did",
+        "would",
+        "do"
+      ],
+      "answers": [
+        "would"
+      ],
+      "why": "Saran: it would be better.",
+      "whyWrong": {
+        "will to": "\"will to be\" tidak tata bahasa.",
+        "do": "\"do be\" tidak tata bahasa.",
+        "did": "\"did be\" tidak tata bahasa."
+      },
+      "context": "Di bank: seorang nasabah mengisi formulir dibantu petugas."
+    },
+    {
+      "id": "modals:u78",
+      "concept": "modals",
+      "format": "MCQ",
+      "diff": 1050,
+      "prompt": "If you had told me earlier, I ____ have helped you.",
+      "options": [
+        "would",
+        "do",
+        "will",
+        "did"
+      ],
+      "answers": [
+        "would"
+      ],
+      "why": "Pengandaian lampau: would have helped.",
+      "whyWrong": {
+        "will": "\"will have helped\" menunjuk masa depan.",
+        "do": "\"do have helped\" tidak tata bahasa.",
+        "did": "\"did have helped\" tidak tata bahasa."
+      },
+      "context": "Di kantor pengiriman: seorang staf memberi tahu pelanggan status kiriman barangnya."
+    },
+    {
+      "id": "modals:u79",
+      "concept": "modals",
+      "format": "MCQ",
+      "diff": 1050,
+      "prompt": "They would have won the contract if they ____ a better offer.",
+      "options": [
+        "had made",
+        "made",
+        "have made",
+        "make"
+      ],
+      "answers": [
+        "had made"
+      ],
+      "why": "Conditional tipe 3: had made.",
+      "whyWrong": {
+        "made": "\"made\" bukan bentuk yang lazim pada klausa if tipe 3.",
+        "make": "\"make\" adalah kini.",
+        "have made": "\"have made\" bukan bentuk yang lazim pada klausa if tipe 3."
+      },
+      "context": "Di meja resepsionis: petugas menjawab pertanyaan seorang tamu yang baru tiba."
+    },
+    {
+      "id": "modals:u80",
+      "concept": "modals",
+      "format": "MCQ",
+      "diff": 1100,
+      "prompt": "I ____ never have accepted the offer if I had known.",
+      "options": [
+        "did",
+        "do",
+        "would",
+        "will"
+      ],
+      "answers": [
+        "would"
+      ],
+      "why": "Pengandaian lampau: would never have accepted.",
+      "whyWrong": {
+        "will": "\"will never have accepted\" menunjuk masa depan.",
+        "do": "\"do never have\" tidak tata bahasa.",
+        "did": "\"did never have\" tidak tata bahasa."
+      },
+      "context": "Di ruang pelatihan: seorang instruktur menuliskan contoh kalimat di papan tulis."
+    },
+    {
+      "id": "modals:u81",
+      "concept": "modals",
+      "format": "MCQ",
+      "diff": 1100,
+      "prompt": "Without your help, we ____ have finished on time.",
+      "options": [
+        "won't",
+        "didn't",
+        "don't",
+        "wouldn't"
+      ],
+      "answers": [
+        "wouldn't"
+      ],
+      "why": "Pengandaian lampau: wouldn't have finished.",
+      "whyWrong": {
+        "won't": "\"won't have finished\" menunjuk masa depan.",
+        "don't": "\"don't have finished\" tidak tata bahasa.",
+        "didn't": "\"didn't have finished\" tidak tata bahasa."
+      },
+      "context": "Di kantor pos: seorang petugas menjelaskan cara mengirim paket ke luar negeri."
+    },
+    {
+      "id": "modals:u82",
+      "concept": "modals",
+      "format": "MCQ",
+      "diff": 1150,
+      "prompt": "It would be better if everyone ____ on time tomorrow.",
+      "options": [
+        "arrives",
+        "arrived",
+        "will arrive",
+        "arrive"
+      ],
+      "answers": [
+        "arrived"
+      ],
+      "why": "Setelah It would be better if, bentuk lampau yang menyatakan pengandaian: arrived.",
+      "whyWrong": {
+        "arrives": "\"arrives\" lazim untuk kondisi nyata.",
+        "arrive": "\"arrive\" tidak lazim dalam pola ini.",
+        "will arrive": "\"will arrive\" tidak dipakai setelah if."
+      },
+      "context": "Di klinik: resepsionis mencatat janji temu seorang pasien."
+    },
+    {
+      "id": "modals:u83",
+      "concept": "modals",
+      "format": "ERROR",
+      "diff": 900,
+      "prompt": "Mana bagian yang salah? \"I would to like a cup of tea.\"",
+      "options": [
+        "I",
+        "would to",
+        "like",
+        "a cup of tea"
+      ],
+      "answers": [
+        "would to"
+      ],
+      "why": "Pola I would like: tanpa to setelah would.",
+      "whyWrong": {
+        "I": "\"I\" benar sebagai subjek.",
+        "like": "\"like\" benar sebagai kata kerja dasar.",
+        "a cup of tea": "\"a cup of tea\" benar sebagai objek."
+      },
+      "context": "Di kantor konsultan: seorang analis menyiapkan ringkasan untuk klien."
+    },
+    {
+      "id": "modals:u84",
+      "concept": "modals",
+      "format": "ERROR",
+      "diff": 950,
+      "prompt": "Mana bagian yang salah? \"Would you to close the window, please?\"",
+      "options": [
+        "Would",
+        "you",
+        "to close",
+        "the window, please"
+      ],
+      "answers": [
+        "to close"
+      ],
+      "why": "Setelah Would you, kata kerja dasar tanpa to: close.",
+      "whyWrong": {
+        "Would": "\"Would\" benar sebagai pembuka permintaan sopan.",
+        "you": "\"you\" benar sebagai subjek.",
+        "the window, please": "\"the window, please\" benar sebagai objek."
+      },
+      "context": "Di hotel: petugas front office menjelaskan fasilitas kepada tamu yang baru check-in."
+    },
+    {
+      "id": "modals:u85",
+      "concept": "modals",
+      "format": "ERROR",
+      "diff": 1000,
+      "prompt": "Mana bagian yang salah? \"She would goes to the meeting if she were free.\"",
+      "options": [
+        "She",
+        "would goes",
+        "to the meeting",
+        "if she were free"
+      ],
+      "answers": [
+        "would goes"
+      ],
+      "why": "Setelah would, kata kerja dasar: would go.",
+      "whyWrong": {
+        "She": "\"She\" benar sebagai subjek.",
+        "to the meeting": "\"to the meeting\" benar sebagai tujuan.",
+        "if she were free": "\"if she were free\" benar sebagai klausa pengandaian."
+      },
+      "context": "Di kelas bahasa Inggris: seorang murid membaca kalimat latihan dengan suara keras."
+    },
+    {
+      "id": "modals:u86",
+      "concept": "modals",
+      "format": "ERROR",
+      "diff": 1050,
+      "prompt": "Mana bagian yang salah? \"It would been better to wait.\"",
+      "options": [
+        "It",
+        "would been",
+        "better",
+        "to wait"
+      ],
+      "answers": [
+        "would been"
+      ],
+      "why": "Would be better, atau would have been better.",
+      "whyWrong": {
+        "It": "\"It\" benar sebagai subjek.",
+        "better": "\"better\" benar sebagai kata sifat.",
+        "to wait": "\"to wait\" benar sebagai infinitif."
+      },
+      "context": "Di perpustakaan kantor: seorang karyawan menyalin informasi dari sebuah brosur."
+    },
+    {
+      "id": "modals:u87",
+      "concept": "modals",
+      "format": "WHY",
+      "diff": 950,
+      "prompt": "Kenapa \"Would you like some tea?\" lebih sopan daripada \"Do you want some tea?\"?",
+      "options": [
+        "Karena tea kata kerja",
+        "Karena you jamak",
+        "Karena would like adalah ungkapan penawaran yang sopan"
+      ],
+      "answers": [
+        "Karena would like adalah ungkapan penawaran yang sopan"
+      ],
+      "why": "Would like = ungkapan sopan.",
+      "whyWrong": {
+        "Karena tea kata kerja": "Tea adalah kata benda.",
+        "Karena you jamak": "You tidak memengaruhi tingkat kesopanan."
+      },
+      "context": "Di toko buku: seorang pembeli bertanya tentang buku yang baru terbit."
+    },
+    {
+      "id": "modals:u88",
+      "concept": "modals",
+      "format": "WHY",
+      "diff": 1050,
+      "prompt": "Kenapa \"It would be helpful\" memakai be, bukan is?",
+      "options": [
+        "Karena it jamak",
+        "Karena helpful kata benda",
+        "Karena would diikuti kata kerja dasar, yaitu be"
+      ],
+      "answers": [
+        "Karena would diikuti kata kerja dasar, yaitu be"
+      ],
+      "why": "Would + kata kerja dasar; bentuk dasar be.",
+      "whyWrong": {
+        "Karena helpful kata benda": "Helpful adalah kata sifat.",
+        "Karena it jamak": "It tunggal; pola would be tetap."
+      },
+      "context": "Di kantor cabang: seorang asisten menulis email singkat kepada atasannya."
+    },
+    {
+      "id": "modals:u89",
+      "concept": "modals",
+      "format": "REWRITE",
+      "diff": 1000,
+      "prompt": "Mana kalimat yang benar? Posisi: saya ingin memesan meja untuk dua orang.",
+      "options": [
+        "I would liking to reserve a table for two.",
+        "I would like reserve a table for two.",
+        "I would like to reserve a table for two."
+      ],
+      "answers": [
+        "I would like to reserve a table for two."
+      ],
+      "why": "Would like + to + kata kerja dasar.",
+      "whyWrong": {
+        "I would like reserve a table for two.": "Setelah would like dibutuhkan to + kata kerja dasar.",
+        "I would liking to reserve a table for two.": "\"liking\" tidak lazim setelah would."
+      },
+      "context": "Di bagian keuangan: seorang akuntan memeriksa laporan sebelum dikirim."
+    },
+    {
+      "id": "conditionals:u1",
+      "concept": "conditionals",
+      "format": "LISTEN",
+      "diff": 1050,
+      "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+      "options": [
+        "I would book another one right away.",
+        "At gate twelve.",
+        "Yes, it was canceled."
+      ],
+      "answers": [
+        "I would book another one right away."
+      ],
+      "why": "What would you do if ...? dijawab dengan tindakan hipotetis: I would book another one.",
+      "whyWrong": {
+        "Yes, it was canceled.": "\"Yes, it was canceled\" menjawab ya/tidak, bukan What.",
+        "At gate twelve.": "\"At gate twelve\" menjawab Where."
+      },
+      "say": "What would you do if the flight were canceled?",
+      "part": 2,
+      "context": "Di kelas bahasa Inggris: seorang murid membaca kalimat latihan dengan suara keras."
+    },
+    {
+      "id": "conditionals:u2",
+      "concept": "conditionals",
+      "format": "LISTEN",
+      "diff": 1050,
+      "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+      "options": [
+        "In the main office.",
+        "Yes, we hired them last year.",
+        "Probably, by about two weeks."
+      ],
+      "answers": [
+        "Probably, by about two weeks."
+      ],
+      "why": "Pertanyaan hipotetis dijawab dengan perkiraan.",
+      "whyWrong": {
+        "Yes, we hired them last year.": "\"we hired them last year\" memakai lampau dan tidak menjawab pengandaian.",
+        "In the main office.": "\"In the main office\" menjawab Where."
+      },
+      "say": "If we hired more staff, would the project finish sooner?",
+      "part": 2,
+      "context": "Di perpustakaan kantor: seorang karyawan menyalin informasi dari sebuah brosur."
+    },
+    {
+      "id": "conditionals:u3",
+      "concept": "conditionals",
+      "format": "LISTEN",
+      "diff": 1100,
+      "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+      "options": [
+        "Yes, I accept it.",
+        "Yes, definitely.",
+        "Next to the entrance."
+      ],
+      "answers": [
+        "Yes, definitely."
+      ],
+      "why": "Pengandaian lampau dijawab Yes, definitely.",
+      "whyWrong": {
+        "Yes, I accept it.": "\"I accept it\" memakai kini dan tidak menjawab pengandaian lampau.",
+        "Next to the entrance.": "\"Next to the entrance\" menjawab Where."
+      },
+      "say": "Would you have accepted the offer if the salary had been higher?",
+      "part": 2,
+      "context": "Di toko buku: seorang pembeli bertanya tentang buku yang baru terbit."
+    },
+    {
+      "id": "conditionals:u4",
+      "concept": "conditionals",
+      "format": "LISTEN",
+      "diff": 1100,
+      "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+      "options": [
+        "Yes, it would.",
+        "We would have to find a new one quickly.",
+        "It happened last week."
+      ],
+      "answers": [
+        "We would have to find a new one quickly."
+      ],
+      "why": "What would happen dijawab dengan akibat hipotetis.",
+      "whyWrong": {
+        "It happened last week.": "\"It happened last week\" memakai lampau dan tidak menjawab pengandaian.",
+        "Yes, it would.": "\"Yes, it would\" menjawab ya/tidak, bukan What."
+      },
+      "say": "What would happen if the supplier went out of business?",
+      "part": 2,
+      "context": "Di kantor cabang: seorang asisten menulis email singkat kepada atasannya."
+    },
+    {
+      "id": "conditionals:u5",
+      "concept": "conditionals",
+      "format": "LISTEN",
+      "diff": 1100,
+      "prompt": "Dengarkan, lalu pilih kalimat yang kamu dengar. (Listen and choose the sentence you hear.)",
+      "options": [
+        "If I was you, I will call him.",
+        "If I were you, I called him.",
+        "If I were you, I would call him."
+      ],
+      "answers": [
+        "If I were you, I would call him."
+      ],
+      "why": "Yang diucapkan \"If I were you, I would call him.\"",
+      "whyWrong": {
+        "If I was you, I will call him.": "\"If I was you ... will\" tidak sama dengan yang diucapkan.",
+        "If I were you, I called him.": "\"I called him\" adalah lampau; yang diucapkan would call."
+      },
+      "say": "If I were you, I would call him.",
+      "part": 2,
+      "context": "Di bagian keuangan: seorang akuntan memeriksa laporan sebelum dikirim."
+    },
+    {
+      "id": "conditionals:u6",
+      "concept": "conditionals",
+      "format": "LISTEN",
+      "diff": 1150,
+      "prompt": "Dengarkan, lalu pilih kalimat yang kamu dengar. (Listen and choose the sentence you hear.)",
+      "options": [
+        "She would have called if she had known.",
+        "She would call if she had known.",
+        "She will have called if she knew."
+      ],
+      "answers": [
+        "She would have called if she had known."
+      ],
+      "why": "Yang diucapkan \"would have called if she had known\".",
+      "whyWrong": {
+        "She would call if she had known.": "\"would call if she had known\" tidak memakai have + participle di klausa utama.",
+        "She will have called if she knew.": "\"will have called if she knew\" berbeda dari yang diucapkan."
+      },
+      "say": "She would have called if she had known.",
+      "part": 2,
+      "context": "Di ruang arsip: seorang staf mencari berkas lama untuk atasannya."
+    },
+    {
+      "id": "conditionals:u7",
+      "concept": "conditionals",
+      "format": "MCQ",
+      "diff": 950,
+      "prompt": "If it rains tomorrow, we ____ the event.",
+      "options": [
+        "will cancel",
+        "would cancel",
+        "cancelled",
+        "cancel up"
+      ],
+      "answers": [
+        "will cancel"
+      ],
+      "why": "Kondisi nyata: will + kata kerja dasar.",
+      "whyWrong": {
+        "would cancel": "\"would cancel\" untuk kondisi tidak nyata.",
+        "cancelled": "\"cancelled\" adalah lampau.",
+        "cancel up": "\"cancel up\" tidak tata bahasa."
+      },
+      "context": "Di agen perjalanan: seorang staf menjelaskan paket wisata kepada calon pelanggan."
+    },
+    {
+      "id": "conditionals:u8",
+      "concept": "conditionals",
+      "format": "MCQ",
+      "diff": 1000,
+      "prompt": "If I ____ you, I would accept the offer.",
+      "options": [
+        "were",
+        "am",
+        "was being",
+        "be"
+      ],
+      "answers": [
+        "were"
+      ],
+      "why": "Pengandaian (tipe 2): If I were you.",
+      "whyWrong": {
+        "am": "\"am\" untuk kondisi nyata.",
+        "was being": "\"was being\" tidak lazim.",
+        "be": "\"be\" tidak dipakai setelah if I."
+      },
+      "context": "Di bagian personalia: seorang staf menyiapkan dokumen untuk karyawan baru."
+    },
+    {
+      "id": "conditionals:u9",
+      "concept": "conditionals",
+      "format": "MCQ",
+      "diff": 1000,
+      "prompt": "If we had more time, we ____ the report again.",
+      "options": [
+        "will check",
+        "would check",
+        "have checked",
+        "checked"
+      ],
+      "answers": [
+        "would check"
+      ],
+      "why": "Tipe 2: would + kata kerja dasar.",
+      "whyWrong": {
+        "will check": "\"will check\" untuk kondisi nyata.",
+        "checked": "\"checked\" adalah lampau.",
+        "have checked": "\"have checked\" adalah perfect."
+      },
+      "context": "Di kafetaria kantor: dua rekan membahas rencana acara akhir bulan."
+    },
+    {
+      "id": "conditionals:u10",
+      "concept": "conditionals",
+      "format": "MCQ",
+      "diff": 1000,
+      "prompt": "If the manager ____ here, he would solve the problem.",
+      "options": [
+        "is",
+        "will be",
+        "be",
+        "were"
+      ],
+      "answers": [
+        "were"
+      ],
+      "why": "Pengandaian tipe 2: were.",
+      "whyWrong": {
+        "is": "\"is\" untuk kondisi nyata.",
+        "be": "\"be\" tidak dipakai setelah if + subjek tunggal.",
+        "will be": "\"will be\" tidak dipakai di klausa if."
+      },
+      "context": "Di restoran: pelayan menjelaskan menu hari ini kepada rombongan tamu."
+    },
+    {
+      "id": "conditionals:u11",
+      "concept": "conditionals",
+      "format": "MCQ",
+      "diff": 1000,
+      "prompt": "If you ____ the instructions, you wouldn't have made that mistake.",
+      "options": [
+        "would read",
+        "read",
+        "had read",
+        "have read"
+      ],
+      "answers": [
+        "had read"
+      ],
+      "why": "Tipe 3: had + V3.",
+      "whyWrong": {
+        "read": "\"read\" bukan bentuk yang lazim pada klausa if tipe 3.",
+        "have read": "\"have read\" bukan bentuk yang lazim pada klausa if tipe 3.",
+        "would read": "\"would read\" tidak dipakai di klausa if."
+      },
+      "context": "Di ruang tunggu: seorang tamu membaca pengumuman yang ditempel di dinding."
+    },
+    {
+      "id": "conditionals:u12",
+      "concept": "conditionals",
+      "format": "MCQ",
+      "diff": 1050,
+      "prompt": "If the company ____ more profit, it would hire new staff.",
+      "options": [
+        "has made",
+        "makes",
+        "will make",
+        "made"
+      ],
+      "answers": [
+        "made"
+      ],
+      "why": "Tipe 2: simple past di klausa if.",
+      "whyWrong": {
+        "makes": "\"makes\" untuk kondisi nyata.",
+        "will make": "\"will make\" tidak dipakai di klausa if.",
+        "has made": "\"has made\" tidak lazim di klausa if tipe 2."
+      },
+      "context": "Di ruang rapat kantor: seorang staf membaca ulang catatan sebelum presentasi dimulai."
+    },
+    {
+      "id": "conditionals:u13",
+      "concept": "conditionals",
+      "format": "MCQ",
+      "diff": 1050,
+      "prompt": "We would be able to finish earlier if the printer ____ working.",
+      "options": [
+        "were",
+        "will be",
+        "be",
+        "is"
+      ],
+      "answers": [
+        "were"
+      ],
+      "why": "Tipe 2: were working.",
+      "whyWrong": {
+        "is": "\"is\" untuk kondisi nyata.",
+        "will be": "\"will be\" tidak dipakai di klausa if.",
+        "be": "\"be\" tidak dipakai di klausa if."
+      },
+      "context": "Di gudang: seorang pegawai mencatat barang yang baru datang."
+    },
+    {
+      "id": "conditionals:u14",
+      "concept": "conditionals",
+      "format": "MCQ",
+      "diff": 1050,
+      "prompt": "What ____ you do if you lost your passport abroad?",
+      "options": [
+        "did",
+        "do",
+        "will",
+        "would"
+      ],
+      "answers": [
+        "would"
+      ],
+      "why": "Tipe 2: would.",
+      "whyWrong": {
+        "will": "\"will\" untuk kondisi nyata.",
+        "did": "\"did\" tidak sesuai dengan pola.",
+        "do": "\"do\" tidak sesuai dengan pola."
+      },
+      "context": "Di stasiun: seorang petugas membacakan informasi jadwal kepada penumpang."
+    },
+    {
+      "id": "conditionals:u15",
+      "concept": "conditionals",
+      "format": "MCQ",
+      "diff": 1050,
+      "prompt": "If I ____ known about the delay, I would have called you.",
+      "options": [
+        "had",
+        "have",
+        "did",
+        "would"
+      ],
+      "answers": [
+        "had"
+      ],
+      "why": "Tipe 3: had known.",
+      "whyWrong": {
+        "have": "\"have known\" tidak lazim di klausa if tipe 3.",
+        "would": "\"would known\" tidak tata bahasa.",
+        "did": "\"did known\" tidak tata bahasa."
+      },
+      "context": "Di acara konferensi: panitia menyampaikan pengumuman kepada para peserta."
+    },
+    {
+      "id": "conditionals:u16",
+      "concept": "conditionals",
+      "format": "MCQ",
+      "diff": 1100,
+      "prompt": "If she ____ harder, she would have passed the exam.",
+      "options": [
+        "had studied",
+        "would study",
+        "studied",
+        "has studied"
+      ],
+      "answers": [
+        "had studied"
+      ],
+      "why": "Tipe 3: had studied.",
+      "whyWrong": {
+        "studied": "\"studied\" bukan bentuk yang lazim pada klausa if tipe 3.",
+        "has studied": "\"has studied\" tidak lazim di klausa if tipe 3.",
+        "would study": "\"would study\" tidak dipakai di klausa if."
+      },
+      "context": "Di rapat mingguan: seorang manajer meninjau agenda bersama timnya."
+    },
+    {
+      "id": "conditionals:u17",
+      "concept": "conditionals",
+      "format": "MCQ",
+      "diff": 1100,
+      "prompt": "If they had left earlier, they ____ the train.",
+      "options": [
+        "will catch",
+        "would catch",
+        "caught",
+        "would have caught"
+      ],
+      "answers": [
+        "would have caught"
+      ],
+      "why": "Tipe 3: would have + V3.",
+      "whyWrong": {
+        "would catch": "\"would catch\" untuk tipe 2.",
+        "will catch": "\"will catch\" untuk kondisi nyata.",
+        "caught": "\"caught\" tidak lazim di klausa utama tipe 3."
+      },
+      "context": "Di bandara: seorang penumpang membaca papan pengumuman sambil menunggu penerbangan."
+    },
+    {
+      "id": "conditionals:u18",
+      "concept": "conditionals",
+      "format": "MCQ",
+      "diff": 1100,
+      "prompt": "Unless you ____ the form, we cannot process your request.",
+      "options": [
+        "submitted",
+        "submit",
+        "will submit",
+        "submitting"
+      ],
+      "answers": [
+        "submit"
+      ],
+      "why": "Unless + simple present.",
+      "whyWrong": {
+        "will submit": "\"will submit\" tidak dipakai setelah unless.",
+        "submitted": "\"submitted\" adalah lampau.",
+        "submitting": "\"submitting\" tidak lazim."
+      },
+      "context": "Di toko: seorang pelanggan bertanya kepada pramuniaga tentang pesanannya."
+    },
+    {
+      "id": "conditionals:u19",
+      "concept": "conditionals",
+      "format": "MCQ",
+      "diff": 1100,
+      "prompt": "Had we known about the problem, we ____ it earlier.",
+      "options": [
+        "will fix",
+        "fixed",
+        "would fix",
+        "would have fixed"
+      ],
+      "answers": [
+        "would have fixed"
+      ],
+      "why": "Inversi tipe 3: would have fixed.",
+      "whyWrong": {
+        "would fix": "\"would fix\" untuk tipe 2.",
+        "will fix": "\"will fix\" untuk kondisi nyata.",
+        "fixed": "\"fixed\" tidak lazim di klausa utama tipe 3."
+      },
+      "context": "Di pabrik: seorang penyelia memeriksa laporan produksi akhir shift."
+    },
+    {
+      "id": "conditionals:u20",
+      "concept": "conditionals",
+      "format": "MCQ",
+      "diff": 1100,
+      "prompt": "If you ____ any questions, please contact us.",
+      "options": [
+        "have",
+        "would have",
+        "had had",
+        "will have"
+      ],
+      "answers": [
+        "have"
+      ],
+      "why": "Kondisi nyata: simple present have.",
+      "whyWrong": {
+        "will have": "\"will have\" tidak dipakai di klausa if.",
+        "had had": "\"had had\" untuk tipe 3.",
+        "would have": "\"would have\" tidak dipakai di klausa if."
+      },
+      "context": "Di ruang IT: seorang teknisi menjelaskan masalah jaringan kepada pengguna."
+    },
+    {
+      "id": "conditionals:u21",
+      "concept": "conditionals",
+      "format": "MCQ",
+      "diff": 1150,
+      "prompt": "I would be grateful if you ____ me know by Friday.",
+      "options": [
+        "could let",
+        "let to",
+        "can let",
+        "will let"
+      ],
+      "answers": [
+        "could let"
+      ],
+      "why": "Pola would be grateful if you could.",
+      "whyWrong": {
+        "can let": "\"can let\" kurang sopan.",
+        "let to": "\"let to\" tidak tata bahasa.",
+        "will let": "\"will let\" tidak dipakai setelah if."
+      },
+      "context": "Di ruang kerja bersama: dua rekan berdiskusi soal jadwal proyek minggu ini."
+    },
+    {
+      "id": "conditionals:u22",
+      "concept": "conditionals",
+      "format": "MCQ",
+      "diff": 1150,
+      "prompt": "If it ____ for his help, we would have failed.",
+      "options": [
+        "wasn't",
+        "weren't",
+        "isn't",
+        "hadn't been"
+      ],
+      "answers": [
+        "hadn't been"
+      ],
+      "why": "Tipe 3: If it hadn't been for.",
+      "whyWrong": {
+        "wasn't": "\"wasn't\" tidak lazim dalam pola ini.",
+        "isn't": "\"isn't\" untuk kondisi nyata.",
+        "weren't": "\"weren't\" untuk tipe 2."
+      },
+      "context": "Di bagian pemasaran: seorang staf menyusun pengumuman produk baru."
+    },
+    {
+      "id": "conditionals:u23",
+      "concept": "conditionals",
+      "format": "ERROR",
+      "diff": 1050,
+      "prompt": "Mana bagian yang salah? \"If I would be you, I would accept it.\"",
+      "options": [
+        "If",
+        "I would be you",
+        "I would accept",
+        "it"
+      ],
+      "answers": [
+        "I would be you"
+      ],
+      "why": "Klausa if tipe 2 memakai were: If I were you.",
+      "whyWrong": {
+        "If": "\"If\" benar sebagai kata penghubung.",
+        "I would accept": "\"I would accept\" benar sebagai klausa utama.",
+        "it": "\"it\" benar sebagai objek."
+      },
+      "context": "Di bank: seorang nasabah mengisi formulir dibantu petugas."
+    },
+    {
+      "id": "conditionals:u24",
+      "concept": "conditionals",
+      "format": "ERROR",
+      "diff": 1100,
+      "prompt": "Mana bagian yang salah? \"If she had known, she would called us.\"",
+      "options": [
+        "If she had known",
+        "she",
+        "would called",
+        "us"
+      ],
+      "answers": [
+        "would called"
+      ],
+      "why": "Tipe 3: would have called.",
+      "whyWrong": {
+        "If she had known": "\"If she had known\" benar sebagai klausa if.",
+        "she": "\"she\" benar sebagai subjek.",
+        "us": "\"us\" benar sebagai objek."
+      },
+      "context": "Di kantor pengiriman: seorang staf memberi tahu pelanggan status kiriman barangnya."
+    },
+    {
+      "id": "conditionals:u25",
+      "concept": "conditionals",
+      "format": "WHY",
+      "diff": 1050,
+      "prompt": "Kenapa \"If I were you\" memakai were, bukan was?",
+      "options": [
+        "Karena kondisi tidak nyata (pengandaian) memakai were untuk semua subjek",
+        "Karena I kata benda",
+        "Karena you jamak"
+      ],
+      "answers": [
+        "Karena kondisi tidak nyata (pengandaian) memakai were untuk semua subjek"
+      ],
+      "why": "Pengandaian memakai were.",
+      "whyWrong": {
+        "Karena you jamak": "You tunggal maupun jamak tidak menentukan pilihan ini.",
+        "Karena I kata benda": "I adalah kata ganti subjek."
+      },
+      "context": "Di meja resepsionis: petugas menjawab pertanyaan seorang tamu yang baru tiba."
+    },
+    {
+      "id": "conditionals:u26",
+      "concept": "conditionals",
+      "format": "REWRITE",
+      "diff": 1100,
+      "prompt": "Mana kalimat yang benar? Posisi: kalau saya punya waktu, saya akan membantu Anda.",
+      "options": [
+        "If I had time, I will help you.",
+        "If I had time, I would help you.",
+        "If I would have time, I would help you."
+      ],
+      "answers": [
+        "If I had time, I would help you."
+      ],
+      "why": "Tipe 2: had + would.",
+      "whyWrong": {
+        "If I would have time, I would help you.": "Klausa if tidak memakai would.",
+        "If I had time, I will help you.": "\"will\" tidak sesuai dengan pengandaian tipe 2."
+      },
+      "context": "Di ruang pelatihan: seorang instruktur menuliskan contoh kalimat di papan tulis."
+    },
+    {
+      "id": "tobe:u62",
+      "concept": "tobe",
+      "format": "LISTEN",
+      "diff": 900,
+      "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+      "options": [
+        "In the lobby.",
+        "Yes, it was.",
+        "No, she is traveling until Friday."
+      ],
+      "answers": [
+        "No, she is traveling until Friday."
+      ],
+      "why": "Is dijawab dengan keadaan sekarang.",
+      "whyWrong": {
+        "Yes, it was.": "\"it was\" memakai lampau dan subjek it, bukan manager.",
+        "In the lobby.": "\"In the lobby\" menjawab Where."
+      },
+      "say": "Is the manager available this afternoon?",
+      "part": 2,
+      "context": "Di ruang IT: seorang teknisi menjelaskan masalah jaringan kepada pengguna."
+    },
+    {
+      "id": "tobe:u63",
+      "concept": "tobe",
+      "format": "LISTEN",
+      "diff": 900,
+      "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+      "options": [
+        "Yes, he is.",
+        "Not yet. They will be ready tomorrow.",
+        "On the shelf."
+      ],
+      "answers": [
+        "Not yet. They will be ready tomorrow."
+      ],
+      "why": "Are the reports dijawab dengan keadaan sekarang.",
+      "whyWrong": {
+        "Yes, he is.": "\"he is\" memakai subjek he, padahal ditanya tentang reports.",
+        "On the shelf.": "\"On the shelf\" menjawab Where."
+      },
+      "say": "Are the reports ready yet?",
+      "part": 2,
+      "context": "Di ruang kerja bersama: dua rekan berdiskusi soal jadwal proyek minggu ini."
+    },
+    {
+      "id": "tobe:u64",
+      "concept": "tobe",
+      "format": "LISTEN",
+      "diff": 950,
+      "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+      "options": [
+        "Yes, I am.",
+        "Next Monday.",
+        "Yes, I was there from the start."
+      ],
+      "answers": [
+        "Yes, I was there from the start."
+      ],
+      "why": "Were you dijawab dengan lampau: I was.",
+      "whyWrong": {
+        "Yes, I am.": "\"Yes, I am\" memakai kini, tidak sepadan dengan Were.",
+        "Next Monday.": "\"Next Monday\" menjawab When dan menunjuk masa depan."
+      },
+      "say": "Were you at the meeting yesterday?",
+      "part": 2,
+      "context": "Di bagian pemasaran: seorang staf menyusun pengumuman produk baru."
+    },
+    {
+      "id": "tobe:u65",
+      "concept": "tobe",
+      "format": "LISTEN",
+      "diff": 950,
+      "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+      "options": [
+        "In the warehouse.",
+        "Yes, they were.",
+        "Yes, by two days."
+      ],
+      "answers": [
+        "Yes, by two days."
+      ],
+      "why": "Was the shipment dijawab dengan lampau.",
+      "whyWrong": {
+        "Yes, they were.": "\"they were\" memakai subjek jamak, padahal shipment tunggal.",
+        "In the warehouse.": "\"In the warehouse\" menjawab Where."
+      },
+      "say": "Was the shipment delayed?",
+      "part": 2,
+      "context": "Di bank: seorang nasabah mengisi formulir dibantu petugas."
+    },
+    {
+      "id": "tobe:u66",
+      "concept": "tobe",
+      "format": "LISTEN",
+      "diff": 1000,
+      "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+      "options": [
+        "Yes, it was.",
+        "In room 204.",
+        "I think so. We're almost done."
+      ],
+      "answers": [
+        "I think so. We're almost done."
+      ],
+      "why": "Will ... be dijawab dengan perkiraan masa depan.",
+      "whyWrong": {
+        "Yes, it was.": "\"Yes, it was\" memakai lampau.",
+        "In room 204.": "\"In room 204\" menjawab Where."
+      },
+      "say": "Will the presentation be ready on time?",
+      "part": 2,
+      "context": "Di kantor pengiriman: seorang staf memberi tahu pelanggan status kiriman barangnya."
+    },
+    {
+      "id": "tobe:u67",
+      "concept": "tobe",
+      "format": "LISTEN",
+      "diff": 1050,
+      "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+      "options": [
+        "Probably at the end of the month.",
+        "On Fifth Avenue.",
+        "Yes, it is."
+      ],
+      "answers": [
+        "Probably at the end of the month."
+      ],
+      "why": "When dijawab dengan waktu.",
+      "whyWrong": {
+        "Yes, it is.": "\"Yes, it is\" menjawab ya/tidak, bukan When.",
+        "On Fifth Avenue.": "\"On Fifth Avenue\" menjawab Where."
+      },
+      "say": "When will the new office be open?",
+      "part": 2,
+      "context": "Di meja resepsionis: petugas menjawab pertanyaan seorang tamu yang baru tiba."
+    },
+    {
+      "id": "tobe:u68",
+      "concept": "tobe",
+      "format": "LISTEN",
+      "diff": 1000,
+      "prompt": "Dengarkan, lalu pilih kalimat yang kamu dengar. (Listen and choose the sentence you hear.)",
+      "options": [
+        "There were two seats available.",
+        "There was two seats available.",
+        "There are two seats available."
+      ],
+      "answers": [
+        "There were two seats available."
+      ],
+      "why": "Yang diucapkan \"There were\".",
+      "whyWrong": {
+        "There was two seats available.": "\"There was\" tidak cocok dengan two seats (jamak).",
+        "There are two seats available.": "\"There are\" adalah kini."
+      },
+      "say": "There were two seats available.",
+      "part": 2,
+      "context": "Di ruang pelatihan: seorang instruktur menuliskan contoh kalimat di papan tulis."
+    },
+    {
+      "id": "tobe:u69",
+      "concept": "tobe",
+      "format": "LISTEN",
+      "diff": 1050,
+      "prompt": "Dengarkan, lalu pilih kalimat yang kamu dengar. (Listen and choose the sentence you hear.)",
+      "options": [
+        "The document was on the desk.",
+        "The documents were on the desk.",
+        "The documents are on the desk."
+      ],
+      "answers": [
+        "The documents were on the desk."
+      ],
+      "why": "Yang diucapkan \"documents were\" (jamak, lampau).",
+      "whyWrong": {
+        "The document was on the desk.": "\"The document was\" memakai tunggal.",
+        "The documents are on the desk.": "\"documents are\" adalah kini."
+      },
+      "say": "The documents were on the desk.",
+      "part": 2,
+      "context": "Di kantor pos: seorang petugas menjelaskan cara mengirim paket ke luar negeri."
+    },
+    {
+      "id": "tobe:u70",
+      "concept": "tobe",
+      "format": "MCQ",
+      "diff": 850,
+      "prompt": "The meeting ____ at ten o'clock tomorrow.",
+      "options": [
+        "will be",
+        "were",
+        "was",
+        "is being"
+      ],
+      "answers": [
+        "will be"
+      ],
+      "why": "Tomorrow: will be.",
+      "whyWrong": {
+        "is being": "\"is being\" menyatakan sedang menjadi.",
+        "was": "\"was\" adalah lampau.",
+        "were": "\"were\" adalah lampau."
+      },
+      "context": "Di klinik: resepsionis mencatat janji temu seorang pasien."
+    },
+    {
+      "id": "tobe:u71",
+      "concept": "tobe",
+      "format": "MCQ",
+      "diff": 850,
+      "prompt": "The office ____ closed yesterday because of the holiday.",
+      "options": [
+        "was",
+        "will be",
+        "are",
+        "is"
+      ],
+      "answers": [
+        "was"
+      ],
+      "why": "Yesterday: was.",
+      "whyWrong": {
+        "is": "\"is\" adalah kini.",
+        "will be": "\"will be\" adalah masa depan.",
+        "are": "\"are\" tidak cocok dengan subjek tunggal."
+      },
+      "context": "Di kantor konsultan: seorang analis menyiapkan ringkasan untuk klien."
+    },
+    {
+      "id": "tobe:u72",
+      "concept": "tobe",
+      "format": "MCQ",
+      "diff": 850,
+      "prompt": "We ____ very busy last week.",
+      "options": [
+        "will be",
+        "are",
+        "was",
+        "were"
+      ],
+      "answers": [
+        "were"
+      ],
+      "why": "Last week, subjek we: were.",
+      "whyWrong": {
+        "was": "\"was\" untuk subjek tunggal.",
+        "are": "\"are\" adalah kini.",
+        "will be": "\"will be\" adalah masa depan."
+      },
+      "context": "Di hotel: petugas front office menjelaskan fasilitas kepada tamu yang baru check-in."
+    },
+    {
+      "id": "tobe:u73",
+      "concept": "tobe",
+      "format": "MCQ",
+      "diff": 900,
+      "prompt": "The clients ____ happy with the service yesterday.",
+      "options": [
+        "was",
+        "are",
+        "be",
+        "were"
+      ],
+      "answers": [
+        "were"
+      ],
+      "why": "Yesterday, subjek jamak: were.",
+      "whyWrong": {
+        "was": "\"was\" untuk subjek tunggal.",
+        "are": "\"are\" adalah kini.",
+        "be": "\"be\" tidak dipakai langsung sebagai predikat lampau."
+      },
+      "context": "Di kelas bahasa Inggris: seorang murid membaca kalimat latihan dengan suara keras."
+    },
+    {
+      "id": "tobe:u74",
+      "concept": "tobe",
+      "format": "MCQ",
+      "diff": 900,
+      "prompt": "____ the new employees at the orientation yesterday?",
+      "options": [
+        "Were",
+        "Was",
+        "Did",
+        "Are"
+      ],
+      "answers": [
+        "Were"
+      ],
+      "why": "Jamak, lampau: Were.",
+      "whyWrong": {
+        "Was": "\"Was\" untuk subjek tunggal.",
+        "Are": "\"Are\" adalah kini.",
+        "Did": "\"Did\" tidak dipakai di depan keadaan be."
+      },
+      "context": "Di perpustakaan kantor: seorang karyawan menyalin informasi dari sebuah brosur."
+    },
+    {
+      "id": "tobe:u75",
+      "concept": "tobe",
+      "format": "MCQ",
+      "diff": 900,
+      "prompt": "____ the printer broken yesterday?",
+      "options": [
+        "Were",
+        "Was",
+        "Is",
+        "Did"
+      ],
+      "answers": [
+        "Was"
+      ],
+      "why": "Tunggal, lampau: Was.",
+      "whyWrong": {
+        "Were": "\"Were\" untuk subjek jamak.",
+        "Is": "\"Is\" adalah kini.",
+        "Did": "\"Did\" tidak dipakai di depan keadaan be."
+      },
+      "context": "Di toko buku: seorang pembeli bertanya tentang buku yang baru terbit."
+    },
+    {
+      "id": "tobe:u76",
+      "concept": "tobe",
+      "format": "MCQ",
+      "diff": 950,
+      "prompt": "I ____ at the airport when you called.",
+      "options": [
+        "will be",
+        "am",
+        "were",
+        "was"
+      ],
+      "answers": [
+        "was"
+      ],
+      "why": "Subjek I, lampau: was.",
+      "whyWrong": {
+        "were": "\"were\" untuk subjek jamak atau you.",
+        "am": "\"am\" adalah kini.",
+        "will be": "\"will be\" adalah masa depan."
+      },
+      "context": "Di kantor cabang: seorang asisten menulis email singkat kepada atasannya."
+    },
+    {
+      "id": "tobe:u77",
+      "concept": "tobe",
+      "format": "MCQ",
+      "diff": 950,
+      "prompt": "The package ____ here by Friday.",
+      "options": [
+        "will be",
+        "was",
+        "is being",
+        "were"
+      ],
+      "answers": [
+        "will be"
+      ],
+      "why": "Masa depan: will be.",
+      "whyWrong": {
+        "is being": "\"is being\" tidak lazim di sini.",
+        "was": "\"was\" adalah lampau.",
+        "were": "\"were\" adalah lampau."
+      },
+      "context": "Di bagian keuangan: seorang akuntan memeriksa laporan sebelum dikirim."
+    },
+    {
+      "id": "tobe:u78",
+      "concept": "tobe",
+      "format": "MCQ",
+      "diff": 950,
+      "prompt": "There ____ a problem with the system yesterday.",
+      "options": [
+        "will be",
+        "is",
+        "was",
+        "were"
+      ],
+      "answers": [
+        "was"
+      ],
+      "why": "Yesterday, tunggal: was.",
+      "whyWrong": {
+        "were": "\"were\" untuk subjek jamak.",
+        "is": "\"is\" adalah kini.",
+        "will be": "\"will be\" adalah masa depan."
+      },
+      "context": "Di ruang arsip: seorang staf mencari berkas lama untuk atasannya."
+    },
+    {
+      "id": "tobe:u79",
+      "concept": "tobe",
+      "format": "MCQ",
+      "diff": 1000,
+      "prompt": "They ____ here if the traffic weren't so heavy.",
+      "options": [
+        "will be",
+        "were",
+        "would be",
+        "are being"
+      ],
+      "answers": [
+        "would be"
+      ],
+      "why": "Pengandaian: would be.",
+      "whyWrong": {
+        "will be": "\"will be\" untuk kondisi nyata.",
+        "are being": "\"are being\" tidak sesuai.",
+        "were": "\"were\" tidak membentuk klausa utama pengandaian."
+      },
+      "context": "Di agen perjalanan: seorang staf menjelaskan paket wisata kepada calon pelanggan."
+    },
+    {
+      "id": "tobe:u80",
+      "concept": "tobe",
+      "format": "MCQ",
+      "diff": 1000,
+      "prompt": "It ____ helpful to have a copy of the contract.",
+      "options": [
+        "was be",
+        "is to",
+        "will to be",
+        "would be"
+      ],
+      "answers": [
+        "would be"
+      ],
+      "why": "Would be: pengandaian atau saran.",
+      "whyWrong": {
+        "will to be": "\"will to be\" tidak tata bahasa.",
+        "is to": "\"is to\" tidak lengkap.",
+        "was be": "\"was be\" tidak tata bahasa."
+      },
+      "context": "Di bagian personalia: seorang staf menyiapkan dokumen untuk karyawan baru."
+    },
+    {
+      "id": "tobe:u81",
+      "concept": "tobe",
+      "format": "MCQ",
+      "diff": 1000,
+      "prompt": "By next year, the new branch ____ open.",
+      "options": [
+        "is",
+        "were",
+        "was",
+        "will be"
+      ],
+      "answers": [
+        "will be"
+      ],
+      "why": "Next year: will be.",
+      "whyWrong": {
+        "is": "\"is\" adalah kini.",
+        "was": "\"was\" adalah lampau.",
+        "were": "\"were\" adalah lampau."
+      },
+      "context": "Di kafetaria kantor: dua rekan membahas rencana acara akhir bulan."
+    },
+    {
+      "id": "tobe:u82",
+      "concept": "tobe",
+      "format": "MCQ",
+      "diff": 1050,
+      "prompt": "If the weather ____ nice, we would have the event outside.",
+      "options": [
+        "be",
+        "is",
+        "was being",
+        "were"
+      ],
+      "answers": [
+        "were"
+      ],
+      "why": "Tipe 2: were.",
+      "whyWrong": {
+        "is": "\"is\" untuk kondisi nyata.",
+        "be": "\"be\" tidak dipakai setelah if + subjek.",
+        "was being": "\"was being\" tidak lazim."
+      },
+      "context": "Di restoran: pelayan menjelaskan menu hari ini kepada rombongan tamu."
+    },
+    {
+      "id": "tobe:u83",
+      "concept": "tobe",
+      "format": "ERROR",
+      "diff": 900,
+      "prompt": "Mana bagian yang salah? \"The reports was ready on Friday.\"",
+      "options": [
+        "The reports",
+        "was",
+        "ready",
+        "on Friday"
+      ],
+      "answers": [
+        "was"
+      ],
+      "why": "Reports jamak, lampau: were.",
+      "whyWrong": {
+        "The reports": "\"The reports\" benar sebagai subjek jamak.",
+        "ready": "\"ready\" benar sebagai kata sifat.",
+        "on Friday": "\"on Friday\" benar sebagai keterangan waktu."
+      },
+      "context": "Di ruang tunggu: seorang tamu membaca pengumuman yang ditempel di dinding."
+    },
+    {
+      "id": "tobe:u84",
+      "concept": "tobe",
+      "format": "ERROR",
+      "diff": 1000,
+      "prompt": "Mana bagian yang salah? \"There was three people waiting outside.\"",
+      "options": [
+        "There",
+        "was",
+        "three people",
+        "waiting outside"
+      ],
+      "answers": [
+        "was"
+      ],
+      "why": "Three people jamak: were.",
+      "whyWrong": {
+        "There": "\"There\" benar sebagai pembuka.",
+        "three people": "\"three people\" benar sebagai subjek jamak.",
+        "waiting outside": "\"waiting outside\" benar sebagai bentuk -ing."
+      },
+      "context": "Di ruang rapat kantor: seorang staf membaca ulang catatan sebelum presentasi dimulai."
+    },
+    {
+      "id": "tobe:u85",
+      "concept": "tobe",
+      "format": "WHY",
+      "diff": 1000,
+      "prompt": "Kenapa \"The reports were ready\" memakai were, bukan was?",
+      "options": [
+        "Karena ready kata kerja",
+        "Karena reports jamak dan kalimatnya lampau",
+        "Karena the jamak"
+      ],
+      "answers": [
+        "Karena reports jamak dan kalimatnya lampau"
+      ],
+      "why": "Were = lampau untuk subjek jamak.",
+      "whyWrong": {
+        "Karena ready kata kerja": "Ready adalah kata sifat.",
+        "Karena the jamak": "The tidak menentukan jamak atau tunggal."
+      },
+      "context": "Di gudang: seorang pegawai mencatat barang yang baru datang."
+    },
+    {
+      "id": "tobe:u86",
+      "concept": "tobe",
+      "format": "REWRITE",
+      "diff": 1050,
+      "prompt": "Mana kalimat yang benar? Posisi: laporan itu akan siap besok.",
+      "options": [
+        "The report will being ready tomorrow.",
+        "The report will be ready tomorrow.",
+        "The report will is ready tomorrow."
+      ],
+      "answers": [
+        "The report will be ready tomorrow."
+      ],
+      "why": "Will + be.",
+      "whyWrong": {
+        "The report will is ready tomorrow.": "Setelah will, kata kerja dasar be, bukan is.",
+        "The report will being ready tomorrow.": "\"being\" tidak lazim setelah will."
+      },
+      "context": "Di stasiun: seorang petugas membacakan informasi jadwal kepada penumpang."
+    },
+    {
+      "id": "modals:u90",
+      "concept": "modals",
+      "format": "LISTEN",
+      "diff": 900,
+      "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+      "options": [
+        "It costs forty dollars.",
+        "Sure. Where do you want it?",
+        "Yes, I could yesterday."
+      ],
+      "answers": [
+        "Sure. Where do you want it?"
+      ],
+      "why": "Could you ...? adalah permintaan; dijawab Sure.",
+      "whyWrong": {
+        "Yes, I could yesterday.": "\"I could yesterday\" memakai lampau dan tidak menanggapi permintaan.",
+        "It costs forty dollars.": "\"It costs forty dollars\" tidak berkaitan dengan permintaan."
+      },
+      "say": "Could you help me move this desk?",
+      "part": 2,
+      "context": "Di ruang arsip: seorang staf mencari berkas lama untuk atasannya."
+    },
+    {
+      "id": "modals:u91",
+      "concept": "modals",
+      "format": "LISTEN",
+      "diff": 1000,
+      "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+      "options": [
+        "Yes, I can speak Japanese.",
+        "At ten o'clock.",
+        "Of course. Here you are."
+      ],
+      "answers": [
+        "Of course. Here you are."
+      ],
+      "why": "Can I ...? adalah permintaan izin; dijawab Of course.",
+      "whyWrong": {
+        "Yes, I can speak Japanese.": "\"I can speak Japanese\" tidak menjawab permintaan izin.",
+        "At ten o'clock.": "\"At ten o'clock\" menjawab When."
+      },
+      "say": "Can I use your phone for a moment?",
+      "part": 2,
+      "context": "Di agen perjalanan: seorang staf menjelaskan paket wisata kepada calon pelanggan."
+    },
+    {
+      "id": "modals:u92",
+      "concept": "modals",
+      "format": "LISTEN",
+      "diff": 1050,
+      "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+      "options": [
+        "In the board room.",
+        "Let's wait for Mr. Lee first.",
+        "Yes, it began yesterday."
+      ],
+      "answers": [
+        "Let's wait for Mr. Lee first."
+      ],
+      "why": "Shall we ...? adalah ajakan; dijawab dengan tanggapan.",
+      "whyWrong": {
+        "Yes, it began yesterday.": "\"it began yesterday\" memakai lampau dan tidak menanggapi ajakan.",
+        "In the board room.": "\"In the board room\" menjawab Where."
+      },
+      "say": "Shall we begin the meeting now?",
+      "part": 2,
+      "context": "Di bagian personalia: seorang staf menyiapkan dokumen untuk karyawan baru."
+    },
+    {
+      "id": "modals:u93",
+      "concept": "modals",
+      "format": "LISTEN",
+      "diff": 1000,
+      "prompt": "Dengarkan, lalu pilih kalimat yang kamu dengar. (Listen and choose the sentence you hear.)",
+      "options": [
+        "He couldn't attend the meeting.",
+        "He can attend the meeting.",
+        "He can't attend the meeting."
+      ],
+      "answers": [
+        "He can't attend the meeting."
+      ],
+      "why": "Yang diucapkan \"can't attend\".",
+      "whyWrong": {
+        "He couldn't attend the meeting.": "\"couldn't\" adalah lampau.",
+        "He can attend the meeting.": "\"can attend\" tidak negatif."
+      },
+      "say": "He can't attend the meeting.",
+      "part": 2,
+      "context": "Di kafetaria kantor: dua rekan membahas rencana acara akhir bulan."
+    },
+    {
+      "id": "modals:u94",
+      "concept": "modals",
+      "format": "LISTEN",
+      "diff": 1050,
+      "prompt": "Dengarkan, lalu pilih kalimat yang kamu dengar. (Listen and choose the sentence you hear.)",
+      "options": [
+        "We weren't late.",
+        "We won't be late.",
+        "We wouldn't be late."
+      ],
+      "answers": [
+        "We won't be late."
+      ],
+      "why": "Yang diucapkan \"won't be late\".",
+      "whyWrong": {
+        "We wouldn't be late.": "\"wouldn't\" adalah pengandaian.",
+        "We weren't late.": "\"weren't\" adalah lampau."
+      },
+      "say": "We won't be late.",
+      "part": 2,
+      "context": "Di restoran: pelayan menjelaskan menu hari ini kepada rombongan tamu."
+    },
+    {
+      "id": "modals:u95",
+      "concept": "modals",
+      "format": "MCQ",
+      "diff": 900,
+      "prompt": "You ____ park here; it is reserved for visitors.",
+      "options": [
+        "didn't",
+        "won't to",
+        "don't",
+        "can't"
+      ],
+      "answers": [
+        "can't"
+      ],
+      "why": "Larangan atau ketidakbolehan: can't.",
+      "whyWrong": {
+        "don't": "\"don't park\" menyatakan tidak melakukan kebiasaan, bukan larangan khusus ini.",
+        "didn't": "\"didn't park\" adalah lampau.",
+        "won't to": "\"won't to\" tidak tata bahasa."
+      },
+      "context": "Di ruang tunggu: seorang tamu membaca pengumuman yang ditempel di dinding."
+    },
+    {
+      "id": "modals:u96",
+      "concept": "modals",
+      "format": "MCQ",
+      "diff": 950,
+      "prompt": "The system ____ work if the power goes out.",
+      "options": [
+        "don't to",
+        "didn't to",
+        "won't",
+        "doesn't to"
+      ],
+      "answers": [
+        "won't"
+      ],
+      "why": "Akibat di masa depan: won't work.",
+      "whyWrong": {
+        "doesn't to": "\"doesn't to\" tidak tata bahasa.",
+        "didn't to": "\"didn't to\" tidak tata bahasa.",
+        "don't to": "\"don't to\" tidak tata bahasa."
+      },
+      "context": "Di ruang rapat kantor: seorang staf membaca ulang catatan sebelum presentasi dimulai."
+    },
+    {
+      "id": "modals:u97",
+      "concept": "modals",
+      "format": "MCQ",
+      "diff": 950,
+      "prompt": "I ____ come to the party because I had to work.",
+      "options": [
+        "couldn't",
+        "can't",
+        "don't",
+        "won't"
+      ],
+      "answers": [
+        "couldn't"
+      ],
+      "why": "Ketidakmampuan di masa lalu: couldn't.",
+      "whyWrong": {
+        "can't": "\"can't\" adalah kini.",
+        "won't": "\"won't\" adalah masa depan.",
+        "don't": "\"don't\" tidak membentuk pola kemampuan di sini."
+      },
+      "context": "Di gudang: seorang pegawai mencatat barang yang baru datang."
+    },
+    {
+      "id": "modals:u98",
+      "concept": "modals",
+      "format": "MCQ",
+      "diff": 1000,
+      "prompt": "____ I speak to the manager, please?",
+      "options": [
+        "Do",
+        "Could",
+        "Did",
+        "Are"
+      ],
+      "answers": [
+        "Could"
+      ],
+      "why": "Meminta izin sopan: Could I ...?",
+      "whyWrong": {
+        "Do": "\"Do I speak\" tidak membentuk permintaan izin.",
+        "Did": "\"Did I speak\" adalah lampau.",
+        "Are": "\"Are I speak\" tidak tata bahasa."
+      },
+      "context": "Di stasiun: seorang petugas membacakan informasi jadwal kepada penumpang."
+    },
+    {
+      "id": "modals:u99",
+      "concept": "modals",
+      "format": "MCQ",
+      "diff": 1000,
+      "prompt": "We ____ be late, so please start without us.",
+      "options": [
+        "do",
+        "are",
+        "might",
+        "did"
+      ],
+      "answers": [
+        "might"
+      ],
+      "why": "Kemungkinan: might be late.",
+      "whyWrong": {
+        "do": "\"do be\" tidak tata bahasa.",
+        "did": "\"did be\" tidak tata bahasa.",
+        "are": "\"are be\" tidak tata bahasa."
+      },
+      "context": "Di acara konferensi: panitia menyampaikan pengumuman kepada para peserta."
+    },
+    {
+      "id": "modals:u100",
+      "concept": "modals",
+      "format": "MCQ",
+      "diff": 1050,
+      "prompt": "She ____ have left already; her coat is gone.",
+      "options": [
+        "is",
+        "does",
+        "did",
+        "must"
+      ],
+      "answers": [
+        "must"
+      ],
+      "why": "Kesimpulan kuat: must have left.",
+      "whyWrong": {
+        "does": "\"does have left\" tidak tata bahasa.",
+        "did": "\"did have left\" tidak tata bahasa.",
+        "is": "\"is have left\" tidak tata bahasa."
+      },
+      "context": "Di rapat mingguan: seorang manajer meninjau agenda bersama timnya."
+    },
+    {
+      "id": "modals:u101",
+      "concept": "modals",
+      "format": "MCQ",
+      "diff": 1050,
+      "prompt": "You ____ not smoke inside the building.",
+      "options": [
+        "did to",
+        "are to be",
+        "must",
+        "do to"
+      ],
+      "answers": [
+        "must"
+      ],
+      "why": "Larangan resmi: must not.",
+      "whyWrong": {
+        "do to": "\"do to not\" tidak tata bahasa.",
+        "did to": "\"did to not\" tidak tata bahasa.",
+        "are to be": "\"are to be not\" tidak tata bahasa."
+      },
+      "context": "Di bandara: seorang penumpang membaca papan pengumuman sambil menunggu penerbangan."
+    },
+    {
+      "id": "past:u44",
+      "concept": "past",
+      "format": "LISTEN",
+      "diff": 1000,
+      "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+      "options": [
+        "At the main entrance.",
+        "Yes, I do.",
+        "Yes, but it was moved to Monday."
+      ],
+      "answers": [
+        "Yes, but it was moved to Monday."
+      ],
+      "why": "Pertanyaan negatif dijawab dengan klarifikasi.",
+      "whyWrong": {
+        "Yes, I do.": "\"Yes, I do\" memakai do (kini), tidak sepadan dengan didn't.",
+        "At the main entrance.": "\"At the main entrance\" menjawab Where."
+      },
+      "say": "Didn't you say the deadline was Friday?",
+      "part": 2,
+      "context": "Di perpustakaan kantor: seorang karyawan menyalin informasi dari sebuah brosur."
+    },
+    {
+      "id": "past:u45",
+      "concept": "past",
+      "format": "LISTEN",
+      "diff": 1050,
+      "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+      "options": [
+        "Around four thirty.",
+        "Yes, it did.",
+        "In room 301."
+      ],
+      "answers": [
+        "Around four thirty."
+      ],
+      "why": "What time dijawab dengan jam.",
+      "whyWrong": {
+        "Yes, it did.": "\"Yes, it did\" menjawab ya/tidak, bukan What time.",
+        "In room 301.": "\"In room 301\" menjawab Where."
+      },
+      "say": "What time did the meeting end?",
+      "part": 2,
+      "context": "Di toko buku: seorang pembeli bertanya tentang buku yang baru terbit."
+    },
+    {
+      "id": "past:u46",
+      "concept": "past",
+      "format": "MCQ",
+      "diff": 950,
+      "prompt": "The company ____ over 100 new employees last year.",
+      "options": [
+        "hire",
+        "hired",
+        "was hire",
+        "hires"
+      ],
+      "answers": [
+        "hired"
+      ],
+      "why": "Last year: lampau hired.",
+      "whyWrong": {
+        "hire": "\"hire\" adalah kini.",
+        "hires": "\"hires\" adalah kini.",
+        "was hire": "\"was hire\" tidak tata bahasa."
+      },
+      "context": "Di kantor cabang: seorang asisten menulis email singkat kepada atasannya."
+    },
+    {
+      "id": "past:u47",
+      "concept": "past",
+      "format": "MCQ",
+      "diff": 950,
+      "prompt": "We ____ the meeting because the manager was ill.",
+      "options": [
+        "cancel",
+        "were cancel",
+        "cancels",
+        "canceled"
+      ],
+      "answers": [
+        "canceled"
+      ],
+      "why": "Lampau: canceled.",
+      "whyWrong": {
+        "cancel": "\"cancel\" adalah kini.",
+        "cancels": "\"cancels\" adalah kini.",
+        "were cancel": "\"were cancel\" tidak tata bahasa."
+      },
+      "context": "Di bagian keuangan: seorang akuntan memeriksa laporan sebelum dikirim."
+    },
+    {
+      "id": "past:u48",
+      "concept": "past",
+      "format": "MCQ",
+      "diff": 1000,
+      "prompt": "She ____ the report on Monday and sent it to the director.",
+      "options": [
+        "finish",
+        "finishes",
+        "was finish",
+        "finished"
+      ],
+      "answers": [
+        "finished"
+      ],
+      "why": "Lampau: finished.",
+      "whyWrong": {
+        "finish": "\"finish\" adalah kini.",
+        "finishes": "\"finishes\" adalah kini.",
+        "was finish": "\"was finish\" tidak tata bahasa."
+      },
+      "context": "Di ruang arsip: seorang staf mencari berkas lama untuk atasannya."
+    },
+    {
+      "id": "past:u49",
+      "concept": "past",
+      "format": "MCQ",
+      "diff": 1000,
+      "prompt": "I ____ him at the airport last night.",
+      "options": [
+        "was seeing",
+        "saw",
+        "see",
+        "seen"
+      ],
+      "answers": [
+        "saw"
+      ],
+      "why": "Lampau: saw.",
+      "whyWrong": {
+        "see": "\"see\" adalah kini.",
+        "seen": "\"seen\" adalah participle dan butuh have.",
+        "was seeing": "\"was seeing\" menyatakan sedang berlangsung."
+      },
+      "context": "Di agen perjalanan: seorang staf menjelaskan paket wisata kepada calon pelanggan."
+    },
+    {
+      "id": "past:u50",
+      "concept": "past",
+      "format": "MCQ",
+      "diff": 1050,
+      "prompt": "They ____ the contract after a long negotiation.",
+      "options": [
+        "signed",
+        "were sign",
+        "sign",
+        "signs"
+      ],
+      "answers": [
+        "signed"
+      ],
+      "why": "Lampau: signed.",
+      "whyWrong": {
+        "sign": "\"sign\" adalah kini.",
+        "signs": "\"signs\" adalah kini.",
+        "were sign": "\"were sign\" tidak tata bahasa."
+      },
+      "context": "Di bagian personalia: seorang staf menyiapkan dokumen untuk karyawan baru."
+    },
+    {
+      "id": "past:u51",
+      "concept": "past",
+      "format": "ERROR",
+      "diff": 1000,
+      "prompt": "Mana bagian yang salah? \"He didn't sees the message until noon.\"",
+      "options": [
+        "He",
+        "didn't",
+        "sees",
+        "the message until noon"
+      ],
+      "answers": [
+        "sees"
+      ],
+      "why": "Setelah didn't, kata kerja dasar: see.",
+      "whyWrong": {
+        "He": "\"He\" benar sebagai subjek.",
+        "didn't": "\"didn't\" benar untuk lampau negatif.",
+        "the message until noon": "\"the message until noon\" benar sebagai objek dan keterangan waktu."
+      },
+      "context": "Di kafetaria kantor: dua rekan membahas rencana acara akhir bulan."
+    },
+    {
+      "id": "simplepresent:u99",
+      "concept": "simplepresent",
+      "format": "LISTEN",
+      "diff": 1000,
+      "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+      "options": [
+        "Yes, I did yesterday.",
+        "At nine o'clock.",
+        "It's down the hall on the left."
+      ],
+      "answers": [
+        "It's down the hall on the left."
+      ],
+      "why": "Do you know where ...? dijawab dengan petunjuk tempat.",
+      "whyWrong": {
+        "Yes, I did yesterday.": "\"I did yesterday\" memakai lampau dan tidak memberi petunjuk.",
+        "At nine o'clock.": "\"At nine o'clock\" menjawab When."
+      },
+      "say": "Do you know where the supply room is?",
+      "part": 2,
+      "context": "Di toko: seorang pelanggan bertanya kepada pramuniaga tentang pesanannya."
+    },
+    {
+      "id": "simplepresent:u100",
+      "concept": "simplepresent",
+      "format": "LISTEN",
+      "diff": 1050,
+      "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+      "options": [
+        "No, you need number twelve.",
+        "Yes, it went there yesterday.",
+        "About thirty dollars."
+      ],
+      "answers": [
+        "No, you need number twelve."
+      ],
+      "why": "Does ... dijawab dengan informasi rute.",
+      "whyWrong": {
+        "Yes, it went there yesterday.": "\"it went there yesterday\" memakai lampau.",
+        "About thirty dollars.": "\"About thirty dollars\" menjawab How much."
+      },
+      "say": "Does this bus go to the airport?",
+      "part": 2,
+      "context": "Di pabrik: seorang penyelia memeriksa laporan produksi akhir shift."
+    },
+    {
+      "id": "simplepresent:u101",
+      "concept": "simplepresent",
+      "format": "MCQ",
+      "diff": 900,
+      "prompt": "He ____ coffee every morning.",
+      "options": [
+        "drink",
+        "does drink to",
+        "is drink",
+        "drinks"
+      ],
+      "answers": [
+        "drinks"
+      ],
+      "why": "Kebiasaan, subjek tunggal: drinks.",
+      "whyWrong": {
+        "drink": "\"drink\" tidak cocok dengan subjek tunggal.",
+        "is drink": "\"is drink\" tidak tata bahasa.",
+        "does drink to": "\"does drink to\" tidak tata bahasa."
+      },
+      "context": "Di ruang IT: seorang teknisi menjelaskan masalah jaringan kepada pengguna."
+    },
+    {
+      "id": "simplepresent:u102",
+      "concept": "simplepresent",
+      "format": "MCQ",
+      "diff": 1000,
+      "prompt": "My colleagues ____ not understand the new policy.",
+      "options": [
+        "is",
+        "does",
+        "did",
+        "do"
+      ],
+      "answers": [
+        "do"
+      ],
+      "why": "Subjek jamak: do not.",
+      "whyWrong": {
+        "does": "\"does\" untuk subjek tunggal.",
+        "did": "\"did\" adalah lampau.",
+        "is": "\"is not understand\" tidak tata bahasa."
+      },
+      "context": "Di ruang kerja bersama: dua rekan berdiskusi soal jadwal proyek minggu ini."
+    },
+    {
+      "id": "simplepresent:u103",
+      "concept": "simplepresent",
+      "format": "MCQ",
+      "diff": 1000,
+      "prompt": "The company ____ not accept returns after thirty days.",
+      "options": [
+        "does",
+        "did",
+        "is",
+        "do"
+      ],
+      "answers": [
+        "does"
+      ],
+      "why": "Subjek tunggal: does not.",
+      "whyWrong": {
+        "do": "\"do\" untuk subjek jamak.",
+        "did": "\"did\" adalah lampau.",
+        "is": "\"is not accept\" tidak tata bahasa."
+      },
+      "context": "Di bagian pemasaran: seorang staf menyusun pengumuman produk baru."
+    },
+    {
+      "id": "simplepresent:u104",
+      "concept": "simplepresent",
+      "format": "MCQ",
+      "diff": 1050,
+      "prompt": "Why ____ it take so long to process the application?",
+      "options": [
+        "does",
+        "is",
+        "do",
+        "did"
+      ],
+      "answers": [
+        "does"
+      ],
+      "why": "It tunggal: does.",
+      "whyWrong": {
+        "do": "\"do\" untuk I/you/we/they.",
+        "is": "\"is\" tidak dipakai di depan kata kerja dasar take.",
+        "did": "\"did\" adalah lampau."
+      },
+      "context": "Di bank: seorang nasabah mengisi formulir dibantu petugas."
+    },
+    {
+      "id": "simplepresent:u105",
+      "concept": "simplepresent",
+      "format": "MCQ",
+      "diff": 1050,
+      "prompt": "Who ____ the monthly report usually?",
+      "options": [
+        "writes",
+        "write",
+        "is writing",
+        "wrote to"
+      ],
+      "answers": [
+        "writes"
+      ],
+      "why": "Who sebagai subjek diperlakukan tunggal: writes.",
+      "whyWrong": {
+        "write": "\"write\" tidak cocok dengan who sebagai subjek tunggal.",
+        "is writing": "\"is writing\" menyatakan sedang berlangsung.",
+        "wrote to": "\"wrote to\" tidak tata bahasa."
+      },
+      "context": "Di kantor pengiriman: seorang staf memberi tahu pelanggan status kiriman barangnya."
+    },
+    {
+      "id": "simplepresent:u106",
+      "concept": "simplepresent",
+      "format": "MCQ",
+      "diff": 1100,
+      "prompt": "What ____ the sign say?",
+      "options": [
+        "is",
+        "do",
+        "does",
+        "are"
+      ],
+      "answers": [
+        "does"
+      ],
+      "why": "The sign tunggal: does say.",
+      "whyWrong": {
+        "do": "\"do\" untuk subjek jamak.",
+        "is": "\"is\" tidak dipakai di depan kata kerja dasar say.",
+        "are": "\"are\" tidak dipakai di depan kata kerja dasar say."
+      },
+      "context": "Di meja resepsionis: petugas menjawab pertanyaan seorang tamu yang baru tiba."
+    },
+    {
+      "id": "simplepresent:u107",
+      "concept": "simplepresent",
+      "format": "ERROR",
+      "diff": 1050,
+      "prompt": "Mana bagian yang salah? \"Where do your manager work?\"",
+      "options": [
+        "Where",
+        "do",
+        "your manager",
+        "work"
+      ],
+      "answers": [
+        "do"
+      ],
+      "why": "Manager tunggal: does.",
+      "whyWrong": {
+        "Where": "\"Where\" benar sebagai kata tanya.",
+        "your manager": "\"your manager\" benar sebagai subjek.",
+        "work": "\"work\" benar sebagai kata kerja dasar."
+      },
+      "context": "Di ruang pelatihan: seorang instruktur menuliskan contoh kalimat di papan tulis."
     }
   ],
   "istilah": {
