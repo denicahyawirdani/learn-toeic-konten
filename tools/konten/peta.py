@@ -175,10 +175,13 @@ def rekom_kontras(items, tak, dp):
         pil = {tuple(p) for p in g.get("pasangan", [])}
         for (a, b), (n, why, bc) in pasangan_kontras(items, g).items():
             if pil and (a, b) not in pil and (b, a) not in pil: continue
+            lt = g.get("letak", {}); kons = lt.get("default", "?")
+            for w_ in (a, b):
+                if w_ in lt.get("jika_kata", {}): kons = lt["jika_kata"][w_]
+            butuh_why = -(-g["target"] // 3) - why
+            if n >= g["target"] and butuh_why > 0:
+                out.append((skor("kontras", dp.get(kons, 0), butuh_why), f"kontras {g['nama']}: {a} vs {b} cukup ({n}) tapi WHY 'kenapa A bukan B' kurang {butuh_why} (ada {why}, minimal sepertiga target) -> letakkan di Konsep {kons}", butuh_why, "kontras", f"{a}|{b}"))
             if n < g["target"]:
-                lt = g.get("letak", {}); kons = lt.get("default", "?")
-                for w_ in (a, b):
-                    if w_ in lt.get("jika_kata", {}): kons = lt["jika_kata"][w_]
                 out.append((skor("kontras", dp.get(kons, 0), g["target"] - n), f"kontras {g['nama']}: {a} vs {b} kurang {g['target'] - n} (ada {n}, WHY {why}) -> letakkan di Konsep {kons}", g["target"] - n, "kontras", f"{a}|{b}"))
     return out
 

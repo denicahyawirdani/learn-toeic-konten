@@ -5,7 +5,7 @@ description: Dipakai bersama konten-inti saat AI membuat Soal teks baru (pilihan
 
 # Konten soal (Soal teks)
 
-Ikuti alur di `konten-inti`; skill ini mengisi langkah 1 dan 3 (acuan dan draf). Satu tiket ≤ 60 Soal untuk satu Konsep.
+Ikuti alur di `konten-inti`; skill ini mengisi langkah 1 dan 3 (acuan dan draf). Satu tiket ≤ 60 Soal. Tiket kontras boleh melintasi Konsep (mis. do/does di `simplepresent`, did/didn't di `past`) dalam satu `draf.json`; total tetap ≤ 60.
 
 Di luar cakupan skill ini: Soal LISTEN (pakai `konten-dengar`), Soal yang bergantung Bacaan (`konten-bacaan`), Templat (`templates` di paket; berhenti dan laporkan), dan Konsep baru (`konten-penjelasan`).
 
@@ -21,7 +21,7 @@ Satu butir = satu objek di berkas JSON (format lengkap di kepala `tools/konten/t
 
 **Format Tugas dan sebaran** (acuan bank sekarang; sesuaikan bila Konsepnya menuntut):
 - `MCQ` ± 55%: kalimat dengan titik kosong `____`, 3 sampai 4 pilihan.
-- `ERROR` ± 10%: `prompt` berbentuk `Mana bagian yang salah? "kalimat"`. `options` adalah potongan nyata dari kalimat itu, kata utuh (bukan placeholder, bukan `does` dari `doesn't`), `answer` satu potongan yang salah. Pastikan hanya satu potongan salah.
+- `ERROR` ± 10%: `prompt` berbentuk `Mana bagian yang salah? "kalimat"`. `options` adalah potongan nyata dari kalimat itu, kata utuh (bukan placeholder, bukan `does` dari `doesn't`), `answer` satu potongan yang salah. Pastikan hanya satu potongan salah. Jangan pakai ERROR untuk kesalahan dua bagian yang saling bergantung (kata bantu + kata kerja, subjek + kata kerja); pakai REWRITE atau MCQ (lihat jebakan-ambigu.md).
 - `WHY` ± 10%: pertanyaan "Kenapa ...?" dengan 3 pilihan alasan; satu alasan benar.
 - `REWRITE` ± 5%: `Mana kalimat yang benar? Posisi: <konteks Indonesia>`, 3 kalimat lengkap.
 - `TYPE`: jarang, hanya bila jawabannya satu kata yang jelas; `answer` wajib diisi; `options` dan `whyWrong` tidak dipakai (alat menolaknya bila terisi).
