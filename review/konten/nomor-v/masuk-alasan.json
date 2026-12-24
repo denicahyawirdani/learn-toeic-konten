@@ -1,0 +1,274 @@
+[
+  {
+    "n": 1,
+    "h": "715de500ea7e42d1",
+    "id": "future:why1",
+    "concept": "future",
+    "format": "WHY",
+    "prompt": "Kenapa \"The manager will review\" tidak memakai reviews?",
+    "options": [
+      "Karena setelah will kata kerja selalu bentuk dasar",
+      "Karena manager jamak",
+      "Karena review kata benda"
+    ],
+    "why": "Setelah will, kata kerja memakai V1 (bentuk pertama atau bentuk dasar, base form) dan tidak diberi -s: will review, bukan will reviews.",
+    "whyWrong": {
+      "Karena manager jamak": "\"manager\" tunggal; lagi pula setelah will bentuk kata kerja tetap dasar apa pun subjeknya.",
+      "Karena review kata benda": "Di kalimat ini \"review\" kata kerja (verb) setelah will; kata kerja setelah will memakai bentuk dasar, tanpa -s."
+    },
+    "context": "Rapat tim di kantor: seorang peserta membaca jadwal kerja dan bertanya soal bentuk kata kerjanya.",
+    "answer": "Karena setelah will kata kerja selalu bentuk dasar"
+  },
+  {
+    "n": 2,
+    "h": "43ab4197c8ccd986",
+    "id": "passive:1",
+    "concept": "passive",
+    "format": "MCQ",
+    "prompt": "The report ____ by the manager yesterday.",
+    "options": [
+      "was written",
+      "wrote",
+      "was writing",
+      "has write"
+    ],
+    "why": "Pasif lampau = was + V3 (bentuk ketiga atau past participle).",
+    "suspect": "past",
+    "whyWrong": {
+      "wrote": "\"wrote\" adalah bentuk aktif; pelaku (manager) disebut dengan \"by\", jadi butuh pasif was + V3 (bentuk ketiga atau past participle).",
+      "was writing": "\"was writing\" berbentuk lampau berlangsung (aktif), bukan pasif; pasif butuh was + V3 (bentuk ketiga atau past participle).",
+      "has write": "\"has write\" salah bentuk: setelah has butuh V3 (bentuk ketiga atau past participle) (written), dan kalimat ini butuh pasif."
+    },
+    "context": "Di kantor pusat: seorang sekretaris menjelaskan siapa yang mengerjakan dokumen untuk rapat direksi.",
+    "answer": "was written"
+  },
+  {
+    "n": 3,
+    "h": "c1484a6cc398d9ea",
+    "id": "passive:2",
+    "concept": "passive",
+    "format": "MCQ",
+    "prompt": "Invoices ____ to customers every month.",
+    "options": [
+      "are sent",
+      "send",
+      "are sending",
+      "is sent"
+    ],
+    "why": "Invoices jamak: are + V3 (bentuk ketiga atau past participle).",
+    "suspect": "tobe",
+    "whyWrong": {
+      "send": "\"send\" aktif dan tidak cocok dengan subjek benda \"Invoices\"; pasif butuh are + V3 (bentuk ketiga atau past participle).",
+      "are sending": "\"are sending\" bentuk aktif berlangsung; subjek invoices dikirim, jadi pasif are sent.",
+      "is sent": "\"is\" untuk subjek tunggal; Invoices jamak, jadi \"are sent\"."
+    },
+    "context": "Di bagian keuangan: staf menjelaskan prosedur penagihan rutin perusahaan kepada karyawan baru.",
+    "answer": "are sent"
+  },
+  {
+    "n": 4,
+    "h": "b4837a5ce6c88ec3",
+    "id": "passive:3",
+    "concept": "passive",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"The goods was delivered yesterday.\"",
+    "options": [
+      "The goods",
+      "was",
+      "delivered",
+      "yesterday"
+    ],
+    "why": "Goods jamak: were delivered.",
+    "suspect": "tobe",
+    "whyWrong": {
+      "The goods": "\"The goods\" subjek yang benar (jamak); kesalahannya di \"was\".",
+      "delivered": "\"delivered\" sudah benar sebagai V3 (bentuk ketiga atau past participle); yang salah adalah \"was\" untuk subjek jamak.",
+      "yesterday": "\"yesterday\" benar sebagai penanda lampau; kesalahan ada di \"was\"."
+    },
+    "context": "Gudang ekspedisi: seorang staf memeriksa catatan pengiriman barang untuk sebuah toko.",
+    "answer": "was"
+  },
+  {
+    "n": 5,
+    "h": "e244551806c735a4",
+    "id": "passive:5",
+    "concept": "passive",
+    "format": "TYPE",
+    "prompt": "Lengkapi dengan bentuk pasif: \"The staff checked the machines.\" = \"The machines ____ by the staff.\"",
+    "options": null,
+    "why": "Machines jamak, lampau: were + V3 (bentuk ketiga atau past participle).",
+    "suspect": "tobe",
+    "context": "Di pabrik kecil: supervisor menulis catatan pemeriksaan mesin untuk laporan bulanan.",
+    "answer": "were checked"
+  },
+  {
+    "n": 6,
+    "h": "3f700924684b54d8",
+    "id": "future:u16",
+    "concept": "future",
+    "format": "MCQ",
+    "prompt": "By the time you arrive, the meeting ____ already.",
+    "options": [
+      "started",
+      "starts",
+      "is starting",
+      "will have started"
+    ],
+    "why": "Pada by the time + simple present, kejadian yang sudah selesai pada waktu itu memakai will have + V3 (bentuk ketiga atau past participle).",
+    "whyWrong": {
+      "starts": "Simple present menyatakan kebiasaan atau jadwal, bukan kejadian yang sudah selesai sebelum kamu tiba.",
+      "started": "Started (lampau sederhana) menceritakan kejadian yang sudah lewat dari sekarang; kalimat ini membicarakan saat kamu tiba nanti (by the time you arrive), jadi yang dibutuhkan bentuk yang selesai sebelum titik masa depan itu.",
+      "is starting": "Is starting (present continuous) berarti sedang dimulai; sedangkan already menuntut rapat sudah selesai dimulai sebelum kamu tiba."
+    },
+    "context": "Di bagian pemasaran: seorang staf menyusun pengumuman produk baru.",
+    "answer": "will have started"
+  },
+  {
+    "n": 7,
+    "h": "0a7116ececcd0d12",
+    "id": "future:u17",
+    "concept": "future",
+    "format": "MCQ",
+    "prompt": "Next month, I ____ here for five years.",
+    "options": [
+      "will have worked",
+      "am working",
+      "work",
+      "worked"
+    ],
+    "why": "Pada next month, durasi hingga titik masa depan memakai will have + V3 (bentuk ketiga atau past participle).",
+    "whyWrong": {
+      "worked": "Bentuk lampau tidak cocok dengan titik waktu masa depan.",
+      "work": "Simple present tidak menyatakan durasi hingga masa depan.",
+      "am working": "\"am working\" tidak menyatakan durasi hingga titik masa depan."
+    },
+    "context": "Di bank: seorang nasabah mengisi formulir dibantu petugas.",
+    "answer": "will have worked"
+  },
+  {
+    "n": 8,
+    "h": "590b0d6e68b526a1",
+    "id": "future:u32",
+    "concept": "future",
+    "format": "MCQ",
+    "prompt": "By next Friday, we ____ the whole project.",
+    "options": [
+      "will have completed",
+      "are completing",
+      "completed",
+      "complete"
+    ],
+    "why": "By next Friday menunjuk selesai sebelum titik masa depan: will have + V3 (bentuk ketiga atau past participle).",
+    "whyWrong": {
+      "completed": "Bentuk lampau menunjuk masa lalu.",
+      "are completing": "\"are completing\" menyatakan sedang berlangsung, bukan selesai pada waktu itu.",
+      "complete": "Simple present tidak menyatakan selesai sebelum waktu masa depan."
+    },
+    "context": "Di bagian personalia: seorang staf menyiapkan dokumen untuk karyawan baru.",
+    "answer": "will have completed"
+  },
+  {
+    "n": 9,
+    "h": "b11de5a5f6ccd607",
+    "id": "passive:u44",
+    "concept": "passive",
+    "format": "WHY",
+    "prompt": "Kenapa \"The order will be shipped\" memakai be sebelum shipped?",
+    "options": [
+      "Karena pasif dibentuk dengan be + participle",
+      "Karena shipped kata benda",
+      "Karena will selalu diikuti participle"
+    ],
+    "why": "Pasif = be + participle V3 (bentuk ketiga atau past participle).",
+    "whyWrong": {
+      "Karena shipped kata benda": "Shipped di sini participle (kata kerja), bukan kata benda.",
+      "Karena will selalu diikuti participle": "Will diikuti kata kerja bentuk dasar; di pasif bentuk dasarnya be."
+    },
+    "context": "Di kantor konsultan: seorang analis menyiapkan ringkasan untuk klien.",
+    "answer": "Karena pasif dibentuk dengan be + participle"
+  },
+  {
+    "n": 10,
+    "h": "5db5a5b9bec6ab12",
+    "id": "passive:u45",
+    "concept": "passive",
+    "format": "WHY",
+    "prompt": "Kenapa \"The package has been delivered\" memakai been?",
+    "options": [
+      "Karena pasif present perfect dibentuk has/have + been + participle",
+      "Karena has selalu diikuti been",
+      "Karena delivered kata benda"
+    ],
+    "why": "Kalimat ini pasif: paketnya yang menerima tindakan (dikirim), pelakunya tidak disebut. Present perfect pasif dibentuk has/have + been + V3 (bentuk ketiga atau past participle), jadi been wajib ada di antara has dan delivered.",
+    "whyWrong": {
+      "Karena delivered kata benda": "Delivered adalah V3 (bentuk ketiga atau past participle) dari deliver, bentuk kata kerja, bukan kata benda.",
+      "Karena has selalu diikuti been": "Has tidak selalu diikuti been: pada kalimat aktif has langsung diikuti V3 (bentuk ketiga atau past participle), misalnya has delivered. Been dipakai di sini karena kalimatnya pasif: be (been) + V3."
+    },
+    "context": "Di hotel: petugas front office menjelaskan fasilitas kepada tamu yang baru check-in.",
+    "answer": "Karena pasif present perfect dibentuk has/have + been + participle"
+  },
+  {
+    "n": 11,
+    "h": "0dec7a859527f51e",
+    "id": "modals:u12",
+    "concept": "modals",
+    "format": "MCQ",
+    "prompt": "You ____ have called me; I would have helped.",
+    "options": [
+      "may",
+      "must",
+      "should",
+      "would"
+    ],
+    "why": "Kalimat berikutnya (I would have helped) menunjukkan kamu tidak menelepon, jadi ini teguran atas hal yang tidak dilakukan di masa lalu: should have + V3 (bentuk ketiga atau past participle), artinya seharusnya.",
+    "whyWrong": {
+      "must": "Must have called menyatakan kesimpulan bahwa kamu sudah menelepon; padahal kalimat berikutnya (I would have helped) menunjukkan kamu tidak menelepon.",
+      "may": "May have called menyatakan kemungkinan bahwa kamu menelepon (sebuah dugaan); kalimat ini justru mengkritik bahwa kamu tidak menelepon.",
+      "would": "Would have called menyatakan apa yang akan kamu lakukan dalam situasi hipotesis, bukan teguran karena tidak menelepon; di antara pilihan ini, should have yang paling cocok sebagai teguran."
+    },
+    "context": "Di toko: seorang pelanggan bertanya kepada pramuniaga tentang pesanannya.",
+    "answer": "should"
+  },
+  {
+    "n": 12,
+    "h": "ec564e7727aca307",
+    "id": "modals:u36",
+    "concept": "modals",
+    "format": "WHY",
+    "prompt": "Kenapa \"She must have left\" menyatakan kesimpulan kuat?",
+    "options": [
+      "Karena must have + V3 dipakai untuk menyimpulkan kejadian lampau berdasarkan bukti",
+      "Karena she jamak",
+      "Karena left kata benda"
+    ],
+    "why": "Must have + V3 (bentuk ketiga atau past participle) = pasti sudah.",
+    "whyWrong": {
+      "Karena left kata benda": "Left di sini participle (kata kerja).",
+      "Karena she jamak": "She tunggal; yang menentukan adalah pola must have."
+    },
+    "context": "Di ruang rapat kantor: seorang staf membaca ulang catatan sebelum presentasi dimulai.",
+    "answer": "Karena must have + V3 dipakai untuk menyimpulkan kejadian lampau berdasarkan bukti"
+  },
+  {
+    "n": 13,
+    "h": "abf089600eec968c",
+    "id": "perfecttense:u47",
+    "concept": "perfecttense",
+    "format": "MCQ",
+    "prompt": "No sooner ____ the contract than the client changed his mind.",
+    "options": [
+      "had we signed",
+      "did we signed",
+      "have we signed",
+      "we signed"
+    ],
+    "why": "No sooner + had + subjek + V3 (bentuk ketiga atau past participle).",
+    "whyWrong": {
+      "we signed": "\"we signed\" tidak membalik urutan setelah no sooner.",
+      "have we signed": "\"have we signed\" tidak cocok dengan than the client changed (lampau).",
+      "did we signed": "\"did we signed\" salah karena setelah did bentuk dasar."
+    },
+    "context": "Di bandara: seorang penumpang membaca papan pengumuman sambil menunggu penerbangan.",
+    "answer": "had we signed"
+  }
+]
