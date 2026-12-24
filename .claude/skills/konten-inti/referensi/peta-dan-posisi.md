@@ -8,7 +8,7 @@ Alat: `python3 tools/konten/peta.py` (hanya membaca). Aturan di sini dipakai di 
    - **Tugas tidak menyebut apa pun** ("tambah soal"): ambil rekomendasi teratas yang cocok jenis skill-mu. Jangan bertanya; alur tidak berhenti di tengah. Tulis di PR: rekomendasi yang diambil dan 3 berikutnya yang tidak dikerjakan.
    - **Tugas menyebut topik** ("kenapa does dibanding doesn't, do, did"): `peta.py --cari does` dan `peta.py --kontras`, lalu kerjakan celah yang cocok, urut dari yang paling kurang.
    - **Tugas menyebut Konsep dan jumlah**: `peta.py --konsep ID`, sebar jumlah itu ke celah di Konsep tersebut (subtopik, format, kesulitan), bukan satu pola saja.
-2. Untuk kosakata: `peta.py --kamus [--kelas noun|verb|adjective|adverb] [--n 40]`. Ambil kata yang belum terjangkau dari urutan atas; satu tiket Konsep kosakata = satu tema (mis. perjalanan, kantor), jangan mencampur kata acak. Kamus tidak punya data frekuensi atau tingkat TOEIC: jangan mengklaim kata itu "paling sering"; sebut hanya "belum terjangkau".
+2. Untuk kosakata: `peta.py --kamus [--kelas noun|verb|adjective|adverb] [--n 40]`. Ambil kata yang belum terjangkau dari urutan atas; satu tiket Konsep kosakata = satu tema (mis. perjalanan, kantor), jangan mencampur kata acak. Kata yang hanya muncul sebagai pilihan salah (pengecoh) tidak dihitung terjangkau. Makna yang dipakai di Soal harus sama dengan makna di entri Kamus; bila entri Kamus beda dari pemakaian TOEIC (mis. `cabin` = pondok, bukan kabin pesawat), tulis konteks yang memaksa makna Kamus, atau laporkan di PR agar manusia memperbaiki entrinya. Kamus tidak punya data frekuensi atau tingkat TOEIC: jangan mengklaim kata itu "paling sering"; sebut hanya "belum terjangkau".
 3. Peta menghitung Soal dari `bank` dan baris Templat. Subtopik dan kontras dihitung dari teks prompt, pilihan, dan kunci. `taksonomi.json` boleh ditambah (subtopik baru, pasangan baru) bila celah nyata belum terwakili; itu perubahan alat, jelaskan di PR.
 
 - Konsep di bawah 100 diurutkan dasar dulu (kedalaman kecil lebih dulu), lalu yang paling kurang.
@@ -39,4 +39,4 @@ Alat: `python3 tools/konten/peta.py` (hanya membaca). Aturan di sini dipakai di 
 
 ## Setelah menambah
 
-Jalankan `peta.py` lagi dan lampirkan di PR baris sebelum/sesudah untuk celah yang dikerjakan.
+Uji coba `--tulis` selalu di salinan repo (alat menulis ke `packs/core.json` di repo tempat alatnya berada). Jalankan `peta.py` lagi dan lampirkan di PR baris sebelum/sesudah untuk celah yang dikerjakan.

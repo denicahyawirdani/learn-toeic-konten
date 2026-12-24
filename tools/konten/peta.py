@@ -54,14 +54,15 @@ def ambil_item(d):
         if q.get("retired") or q.get("status") == "retired": continue
         opts = q.get("options") or []
         teks = " ".join([q.get("prompt", ""), q.get("say", "")] + [str(o) for o in opts] + [str(a) for a in q.get("answers", [])])
-        items.append({"c": q["concept"], "f": q["format"], "diff": q["diff"], "t": teks, "opt": " ".join(str(o) for o in opts),
+        cov = " ".join([q.get("prompt", ""), q.get("say", "")] + [str(a) for a in q.get("answers", [])] + [str(q.get("why", ""))])
+        items.append({"c": q["concept"], "f": q["format"], "diff": q["diff"], "t": teks, "cov": cov, "opt": " ".join(str(o) for o in opts),
                       "pr": q.get("prompt", "") + " " + q.get("say", ""), "bank": True})
     for t in d["templates"]:
         for r in t.get("rows", []):
             if t.get("diff") == "d": df = r.get("d", 1000) + t.get("diffAdd", 0)
             else: df = t["diff"] if isinstance(t.get("diff"), int) else 1000
             teks = " ".join([t.get("prompt", ""), str(t.get("answer", ""))] + [str(o) for o in (t.get("options") or [])] + [str(v) for v in r.values()])
-            items.append({"c": t["concept"], "f": t["format"], "diff": df, "t": teks, "opt": " ".join(str(o) for o in (t.get("options") or [])),
+            items.append({"c": t["concept"], "f": t["format"], "diff": df, "t": teks, "cov": teks, "opt": " ".join(str(o) for o in (t.get("options") or [])),
                           "pr": t.get("prompt", ""), "bank": False})
     return items
 
@@ -209,7 +210,7 @@ def bentuk_kata(w):
 def cmd_kamus(a, d, tak):
     k = json.load(open(a.kamus_file))["dict"]
     teks = []
-    for it in ambil_item(d): teks.append(it["t"])
+    for it in ambil_item(d): teks.append(it["cov"])  # pengecoh (pilihan salah) tidak dihitung sebagai terjangkau
     for r in d["readings"]: teks.append(r.get("title", "") + " " + r.get("text", ""))
     for l in d["listens"]: teks.append(json.dumps(l.get("lines", []), ensure_ascii=False))
     for c in d["concepts"]: teks.append(json.dumps(c.get("contoh", []), ensure_ascii=False))
@@ -235,6 +236,10 @@ def cmd_kamus(a, d, tak):
     pil.sort(key=skor)
     print(f"\nBELUM TERJANGKAU{' (kelas ' + a.kelas + ')' if a.kelas else ''}: {len(pil)} kata. Urutan saran = kata dalam paket kurasi (keluarga/kolokasi/pembeda/bentuk) dulu, lalu ber-Kelompok Pembeda, lalu yang lebih pendek.")
     print("PERHATIAN: Kamus tidak punya data frekuensi atau tingkat TOEIC, jadi urutan ini hanya heuristik; jangan menyebutnya 'paling sering'.")
+    cs, dp, per = analisis(d, tak)
+    voc = [(c["id"], len(per.get(c["id"], []))) for c in cs if tak.get("profil_konsep", {}).get(c["id"]) == "kosakata" or c["bab"].lower().startswith("kosakata")]
+    print("Konsep kosakata sasaran (jumlah Soal): " + ", ".join(f"{i} ({n}{', <100' if n < TARGET_MIN else ''})" for i, n in sorted(voc, key=lambda x: x[1])))
+    print("Satu tiket = satu tema dari daftar ini ke SATU Konsep kosakata; kata yang makna Kamusnya beda dari pemakaian TOEIC ditulis dengan konteks yang memaksa makna Kamus.")
     for e, c in pil[:a.n]:
         print(f"  {e['w']:<18}{c:<10}{'[kurasi] ' if e['w'].lower() in pem else ''}{'[group:' + e['group'] + '] ' if e.get('group') else ''}{e['id'][:50]}")
 
