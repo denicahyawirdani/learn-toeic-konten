@@ -29,13 +29,13 @@ def norm(s):
     return re.sub(r"[^a-z0-9 ]", "", re.sub(r"\s+", " ", s.lower())).strip()
 
 
-VKATA = {1: "dasar", 2: "lampau", 3: "ketiga|participle"}
+VKATA = {1: "pertama", 2: "kedua", 3: "ketiga"}
 def cek_v(teks):
     """Teks penjelasan yang menyebut V1..V3 harus memuat sendiri 'V<n> (nama bentuknya ...)'."""
     out = []
     if re.search(r"\bV[45]\b", teks): out.append(4)  # V4 dan V5 dilarang
     for n in sorted({int(x) for x in re.findall(r"\bV([1-3])\b", teks)}):
-        if not re.search(rf"V{n}\s*\([^)]*({VKATA[n]})", teks, re.I):
+        if not re.search(rf"V{n}\s*[(:,]\s*[^.;]{{0,60}}?({VKATA[n]})", teks, re.I):
             out.append(n)
     return out
 

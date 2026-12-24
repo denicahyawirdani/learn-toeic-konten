@@ -2,11 +2,11 @@
 
 Nomor V hanya sebutan ringkas untuk tiga bentuk kata kerja yang paling sering diajarkan. Jangan pernah menulis nomornya tanpa artinya.
 
-| Nomor | Nama (Indonesia, Inggris) | Dipakai untuk | work | bring | drive |
+| Nomor | Nama (urutan, Indonesia, Inggris) | Dipakai untuk | work | bring | drive |
 |---|---|---|---|---|---|
-| V1 | bentuk dasar (base form) | kalimat kini untuk I/you/we/they; setelah will, can, must, to, do/does/did | work | bring | drive |
-| V2 | bentuk lampau (simple past) | kejadian yang sudah selesai di masa lalu | worked | brought | drove |
-| V3 | bentuk ketiga (past participle) | bersama have/has/had (perfect) dan be (pasif); juga sebagai kata sifat | worked | brought | driven |
+| V1 | bentuk pertama = bentuk dasar (base form) | kalimat kini untuk I/you/we/they; setelah will, can, must, to, do/does/did | work | bring | drive |
+| V2 | bentuk kedua = bentuk lampau (simple past) | kejadian yang sudah selesai di masa lalu | worked | brought | drove |
+| V3 | bentuk ketiga = past participle | bersama have/has/had (perfect) dan be (pasif); juga sebagai kata sifat | worked | brought | driven |
 
 Catatan penting:
 - **V2 adalah bentuk lampau, bukan "present tense".** Present tense memakai V1 (dan bentuk -s/-es untuk he/she/it).
@@ -26,6 +26,8 @@ Bentuk -ing dan bentuk -s/-es **tidak diberi nomor** di proyek ini. Buku pelajar
 
 ## Aturan penulisan
 
-1. Pertama kali V1, V2, atau V3 muncul di sebuah teks, tulis dengan nama: `V3 (bentuk ketiga atau past participle, bentuk yang dipakai bersama have dan be)`. Setelah itu boleh `V3` saja.
+1. Pertama kali V1, V2, atau V3 muncul di sebuah teks, tulis dengan urutan dan nama: `V1 (bentuk pertama atau bentuk dasar, base form)`, `V2 (bentuk kedua atau bentuk lampau, simple past)`, `V3 (bentuk ketiga atau past participle, bentuk yang dipakai bersama have dan be)`. Setelah itu boleh `V3` saja.
+1a. Di `tujuan` Konsep, sebelum nomor pertama, tulis satu kalimat: "V adalah singkatan verb (kata kerja), dan angkanya urutan bentuk: V1 bentuk pertama, V2 kedua, V3 ketiga." Alat `bahan.py` menolak `tujuan` tanpa kalimat itu.
 2. Berikan contoh kalimat yang menunjukkan kenapa bentuk itu dipakai, bukan tabel untuk dihafal.
-3. Nomor V pada `tujuan` wajib dijelaskan di `tujuan` itu sendiri; pada `why` dan `whyWrong` wajib dijelaskan di tiap teks. Alat menolak yang melanggar.
+3. Konsep: nomor V di `tujuan` dijelaskan di `tujuan`; `ringkas` dan `contoh` tampil di layar yang sama, jadi cukup mengikuti `tujuan`. `hint` (layar latihan) harus berdiri sendiri. Soal: tiap `why` dan tiap `whyWrong` wajib menjelaskan sendiri. Alat menolak yang melanggar.
+4. Bentuk yang diterima alat: `V2 (bentuk kedua ...)`, `V2, bentuk kedua ...`, atau `V2: bentuk kedua ...` (kata urutan pertama/kedua/ketiga dalam 60 karakter sesudah nomor).

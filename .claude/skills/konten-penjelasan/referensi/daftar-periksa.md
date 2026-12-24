@@ -23,3 +23,8 @@ Dipakai penulis sebelum langkah 5 dan oleh peninjau. Temuan pertama pada dua pen
 - Contoh harus mendukung klaim yang sedang dibahas (klaim tentang every butuh contoh every, bukan hanya each).
 - Contoh kalimat harus natural. Hindari "A little time is left." dan sejenisnya yang memang bisa tetapi terdengar janggal.
 - `cek.hint` tegas dan tidak membuka pertanyaan baru.
+
+## Penanda waktu dan klausa (temuan uji aturan V)
+- Penanda "waktu lampau pasti" hanya yang jelas lampau (yesterday, last week, two days ago). `in 2019` dan `on May 3` bisa juga masa depan (will be held on May 3); jangan memasukkannya sebagai penanda lampau.
+- Aturan "setelah when/before/after/as soon as/if pakai bentuk kini" berlaku untuk klausa WAKTU dan KONDISI saja. Pertanyaan tidak langsung dan klausa objek tetap memakai will (I don't know when she will arrive; Do you know if she will come?). Sebutkan batas itu.
+- Nomor V: lihat [bentuk-kata-kerja.md](../../konten-inti/referensi/bentuk-kata-kerja.md). Teks yang memakai V1 sampai V3 harus memuat kalimat "V adalah singkatan verb" dan menyebut urutan (pertama, kedua, ketiga). Nomor yang muncul sebagai contoh salah (mis. "will + V3 salah") di Konsep yang baru, sebelum pemakainya belajar Konsep lain, harus tetap dijelaskan di tempat itu.

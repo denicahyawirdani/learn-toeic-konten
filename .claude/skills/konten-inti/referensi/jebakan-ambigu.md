@@ -20,6 +20,9 @@ Buang butir yang mengandung pola ini kecuali pilihan lainnya dibuat jelas salah.
 - `by the end of the week` vs `at the end of the week`: dua-duanya benar dengan makna sedikit beda (paling lambat vs pada akhir). Ditemukan peninjau buta pada kalibrasi, lolos dari penulis.
 - Partisipel `besides` untuk `except`: tidak selalu berarti sama.
 
+- Klausa when/if sesudah kata kerja tahu atau tanya (`Do you know when the shipment will arrive?`) memakai will; jangan menjadikan "when/if + will" jawaban salah mutlak.
+- `on May 3`, `in 2019` tanpa konteks bukan penanda lampau pasti; bisa masa depan.
+
 ## Kunci terlalu halus
 - Pilihan salah hanya salah karena register (formal vs santai), bukan karena tata bahasa.
 - Pilihan salah hanya salah karena "tidak lazim", tanpa aturan yang bisa dijelaskan di `whyWrong`.

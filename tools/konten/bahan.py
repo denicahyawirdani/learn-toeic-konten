@@ -23,13 +23,15 @@ PACK = "packs/core.json"
 WHO = {"Man", "Woman", "Speaker", "Narrator"}
 
 
-VKATA = {1: "dasar", 2: "lampau", 3: "ketiga|participle"}
+VKATA = {1: "pertama", 2: "kedua", 3: "ketiga"}
 def cek_v(teks_tujuan, semua_teks):
     """Nomor V1..V3 yang dipakai harus dijelaskan di tujuan: V<n> (... kata penjelas ...)."""
     pesan = []
+    if re.search(r"\bV[1-3]\b", semua_teks) and not re.search(r"singkatan[^.]{0,60}verb|verb[^.]{0,60}singkatan", teks_tujuan, re.I):
+        pesan.append("tujuan memakai V1-V3 tanpa kalimat 'V adalah singkatan verb (kata kerja); angkanya urutan bentuk: V1 bentuk pertama, V2 kedua, V3 ketiga'")
     if re.search(r"\bV[45]\b", semua_teks): pesan.append("V4 dan V5 dilarang (nomornya tidak seragam antar sumber); sebut 'bentuk -ing' atau 'bentuk -s/-es'")
     for n in sorted({int(x) for x in re.findall(r"\bV([1-3])\b", semua_teks)}):
-        if not re.search(rf"V{n}\s*\([^)]*({VKATA[n]})", teks_tujuan, re.I):
+        if not re.search(rf"V{n}\s*[(:,]\s*[^.;]{{0,60}}?({VKATA[n]})", teks_tujuan, re.I):
             pesan.append(f"V{n} dipakai tanpa penjelasan berbentuk 'V{n} (nama bentuknya ...)' di tujuan (lihat referensi/bentuk-kata-kerja.md)")
     return pesan
 
@@ -92,6 +94,7 @@ def main():
         for k in ("name", "bab", "tujuan", "ringkas"):
             if not c.get(k): err(f"Konsep {i}: {k} kosong")
         if len(c.get("tujuan", "")) < 400: err(f"Konsep {i}: tujuan terlalu pendek (<400); mulai dari contoh yang dibandingkan lalu jelaskan kenapa")
+        for m in cek_v(c.get("cek", {}).get("hint", ""), c.get("cek", {}).get("hint", "")): err(f"Konsep {i}: cek.hint {m} (hint harus berdiri sendiri)")
         for m in cek_v(c.get("tujuan", ""), " ".join([c.get("tujuan", ""), c.get("ringkas", "")] + [e.get("note", "") for e in c.get("contoh", [])])): err(f"Konsep {i}: {m}")
         pre = c.get("prereq", [])
         if not pre and i != "plural": err(f"Konsep {i}: prereq kosong; Konsep baru harus punya Prasyarat")
@@ -112,6 +115,8 @@ def main():
         if extra: err(f"ubah_konsep {i}: bidang tidak boleh diubah: {sorted(extra)} (id, prereq, kunci, nama, bab, dan soal tidak disentuh)")
         if "istilah" in u and (not u["istilah"] or any(not (x.get("id") and x.get("en") and x.get("arti")) for x in u["istilah"])): err(f"ubah_konsep {i}: istilah butuh id, en, arti (dua bahasa)")
         if "tujuan" in u and len(u["tujuan"]) < 400: err(f"ubah_konsep {i}: tujuan terlalu pendek (<400)")
+        if "hint" in u:
+            for m in cek_v(u["hint"], u["hint"]): err(f"ubah_konsep {i}: hint {m} (hint tampil di layar latihan; harus berdiri sendiri)")
         if "tujuan" in u or "ringkas" in u or "contoh" in u:
             tj = u.get("tujuan", cons[i]["tujuan"])
             for m in cek_v(tj, " ".join([tj, u.get("ringkas", ""), " ".join(e.get("note", "") for e in u.get("contoh", []))])): err(f"ubah_konsep {i}: {m}")
