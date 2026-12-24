@@ -21,7 +21,7 @@ Baca dua Bacaan lama dengan `part` dan `kind` yang sama di `packs/core.json` bes
 
 **Part 7** (teks 80 sampai 200 kata, 2 sampai 4 Soal): jenis pertanyaan campur: gagasan utama, detail, inferensi, arti kata dalam konteks, dan satu "NOT". `prompt` berbahasa Inggris; jawaban **harus bisa dibuktikan dari teks**, `whyWrong` mengutip bagian teks yang menyingkirkan pilihan itu. Dilarang mengandalkan pengetahuan di luar teks.
 
-**Semua Soal**: `reading` = id Bacaan, `concept` ada, `context` wajib (satu kalimat tentang adegan Bacaannya), dan aturan `konten-soal` untuk `why`, `whyWrong`, dan kunci tunggal (pakai [jebakan ambigu](../konten-inti/referensi/jebakan-ambigu.md)).
+**Semua Soal**: `reading` = id Bacaan, `concept` ada, `context` tidak dipakai (Soal yang merujuk Bacaan tidak memilikinya), dan aturan `konten-soal` untuk `why`, `whyWrong`, dan kunci tunggal (pakai [jebakan ambigu](../konten-inti/referensi/jebakan-ambigu.md)).
 
 ## Langkah 4 dan 5
 - `python3 tools/konten/bahan.py bahan.json` lalu `python3 tools/konten/tambah.py draf.json --bahan bahan.json`.

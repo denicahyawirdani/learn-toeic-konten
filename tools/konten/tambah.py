@@ -79,7 +79,7 @@ def main():
             pot = [o for o in opts if re.sub(r"\s+", " ", o) not in kal]
             if pot: errs.append(f"{tag}: potongan ERROR bukan bagian nyata dari kalimat: {pot}"); continue
         if not it.get("why") or len(it["why"].strip()) < 15: errs.append(f"{tag}: why kosong atau terlalu pendek"); continue
-        if not it.get("context"): errs.append(f"{tag}: context wajib"); continue
+        if not (it.get("reading") or it.get("listen")) and not it.get("context"): errs.append(f"{tag}: context wajib untuk Soal mandiri (Soal yang merujuk Bacaan atau Set Dengar tidak memakainya)"); continue
         if not isinstance(it.get("diff"), int): errs.append(f"{tag}: diff harus bilangan bulat"); continue
         rd, ls = it.get("reading"), it.get("listen")
         if rd and ls: errs.append(f"{tag}: pilih reading atau listen, bukan keduanya"); continue
@@ -110,7 +110,7 @@ def main():
         if f == "LISTEN" and not ls: q["say"] = it["say"]; q["part"] = it.get("part", 2)
         if rd: q["reading"] = rd; q["part"] = readings[rd]["part"]
         if ls: q["listen"] = ls; q["part"] = listens[ls]["part"]
-        q["context"] = it["context"]
+        if it.get("context") and not (rd or ls): q["context"] = it["context"]
         out.append(q)
     for e in errs: print("MASALAH", e)
     from collections import Counter
