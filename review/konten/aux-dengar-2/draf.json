@@ -1,0 +1,442 @@
+[
+  {
+    "concept": "past",
+    "format": "LISTEN",
+    "diff": 940,
+    "options": [
+      "Yes, I sent it this morning.",
+      "In the top drawer.",
+      "Yes, he is."
+    ],
+    "whyWrong": {
+      "In the top drawer.": "In the top drawer menyebut tempat menyimpan barang. Yang ditanyakan adalah apakah faktur sudah dikirim.",
+      "Yes, he is.": "He menunjuk orang lain, dan is untuk masa kini. Pertanyaan dengan Did you dijawab \"Yes, I did.\""
+    },
+    "context": "Di bagian penagihan: seorang atasan mengecek pekerjaan stafnya.",
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "say": "Did you send the invoice to the client?",
+    "part": 2,
+    "answer": "Yes, I sent it this morning.",
+    "why": "Did menanyakan kejadian yang sudah lewat. Jawabannya memakai I dan sent (bentuk lampau (simple past) dari send), lalu menyebut waktunya."
+  },
+  {
+    "concept": "past",
+    "format": "LISTEN",
+    "diff": 960,
+    "options": [
+      "In blue ink.",
+      "Yes, by two days.",
+      "Yes, they were."
+    ],
+    "whyWrong": {
+      "In blue ink.": "In blue ink menyebut warna tinta. Pertanyaannya tentang ketepatan waktu kiriman.",
+      "Yes, they were.": "They were menunjuk beberapa hal, sedangkan the shipment satu kiriman. Jawaban singkatnya \"Yes, it was.\""
+    },
+    "context": "Di gudang penerimaan: dua petugas membahas barang yang datang kemarin.",
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "say": "Was the shipment late?",
+    "part": 2,
+    "answer": "Yes, by two days.",
+    "why": "Yes membenarkan keterlambatannya, dan by two days menyebut selisihnya: terlambat dua hari."
+  },
+  {
+    "concept": "past",
+    "format": "LISTEN",
+    "diff": 1040,
+    "options": [
+      "Next Monday.",
+      "Yes, it was.",
+      "No, I was with a client."
+    ],
+    "whyWrong": {
+      "Next Monday.": "Next Monday menunjuk waktu yang akan datang, padahal pertanyaannya tentang yesterday dan kehadiran seseorang.",
+      "Yes, it was.": "It menunjuk benda atau hal. Yang ditanya adalah you, jadi jawaban singkatnya \"Yes, I was.\""
+    },
+    "context": "Di ruang istirahat: seorang rekan membawa catatan untuk dibagikan.",
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "say": "Were you at the meeting yesterday?",
+    "part": 2,
+    "answer": "No, I was with a client.",
+    "why": "Were you dijawab dengan I was. Ia tidak ada di rapat karena sedang bersama klien."
+  },
+  {
+    "concept": "past",
+    "format": "LISTEN",
+    "diff": 1070,
+    "options": [
+      "There was a power cut.",
+      "Yes, they were.",
+      "About ten dollars."
+    ],
+    "whyWrong": {
+      "Yes, they were.": "Why meminta alasan, jadi yes tidak menjawabnya. Isinya juga hanya menyatakan bahwa lampunya menyala.",
+      "About ten dollars.": "About ten dollars menyebut harga, cocok untuk \"How much\". Yang ditanyakan adalah sebab lampu mati."
+    },
+    "context": "Di kantor pengelola gedung: seorang penyewa datang untuk bertanya.",
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "say": "Why weren't the lights on last night?",
+    "part": 2,
+    "answer": "There was a power cut.",
+    "why": "Why menanyakan sebab. A power cut (listrik padam) menjelaskan kenapa lampunya tidak menyala."
+  },
+  {
+    "concept": "past",
+    "format": "LISTEN",
+    "diff": 1140,
+    "options": [
+      "At the main entrance.",
+      "Yes, but it moved to Monday.",
+      "Yes, she is."
+    ],
+    "whyWrong": {
+      "At the main entrance.": "At the main entrance menyebut lokasi. Pertanyaannya tentang hari tenggat.",
+      "Yes, she is.": "She is menunjuk orang lain di masa kini. Pertanyaan dengan Didn't you dijawab dengan I did."
+    },
+    "context": "Di ruang proyek: dua anggota tim melihat kalender.",
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "say": "Didn't you say the deadline was Friday?",
+    "part": 2,
+    "answer": "Yes, but it moved to Monday.",
+    "why": "Yes membenarkan bahwa ia pernah berkata begitu, lalu but menambahkan perubahannya: tenggat pindah ke hari Senin."
+  },
+  {
+    "concept": "past",
+    "format": "LISTEN",
+    "diff": 1190,
+    "options": [
+      "About two hours.",
+      "Yes, it was.",
+      "Only Mr. Grant."
+    ],
+    "whyWrong": {
+      "About two hours.": "About two hours menyebut lama waktu, cocok untuk \"How long was it?\" Yang ditanyakan adalah orangnya.",
+      "Yes, it was.": "Who meminta nama atau orang, jadi yes tidak menjawabnya. It was juga menunjuk acaranya, bukan orang."
+    },
+    "context": "Di bagian pelatihan: panitia memeriksa daftar hadir.",
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "say": "Who wasn't at the training session?",
+    "part": 2,
+    "answer": "Only Mr. Grant.",
+    "why": "Who menanyakan orang. Jawaban ini menyebut satu-satunya orang yang tidak hadir."
+  },
+  {
+    "concept": "past",
+    "format": "LISTEN",
+    "diff": 1040,
+    "options": [
+      "They didn't receive the final order.",
+      "They don't receive the final order.",
+      "He didn't receive the final order."
+    ],
+    "whyWrong": {
+      "They don't receive the final order.": "Don't menandai masa kini. Di rekaman terdengar didn't, dengan bunyi \"did\" di awalnya.",
+      "He didn't receive the final order.": "Kalimat ini tentang satu orang (he). Yang terdengar di awal rekaman adalah they."
+    },
+    "context": "Di kelas menyimak: peserta mendengar kalimat tentang pesanan barang.",
+    "prompt": "Dengarkan, lalu pilih kalimat yang kamu dengar.",
+    "say": "They didn't receive the final order.",
+    "part": 2,
+    "answer": "They didn't receive the final order.",
+    "why": "Yang terdengar adalah they didn't: pesanan terakhir itu tidak mereka terima, dan waktunya sudah lewat."
+  },
+  {
+    "concept": "past",
+    "format": "LISTEN",
+    "diff": 1120,
+    "options": [
+      "The guests weren't in the lobby.",
+      "The guest wasn't in the lobby.",
+      "The guest was in the lobby."
+    ],
+    "whyWrong": {
+      "The guests weren't in the lobby.": "Guests weren't bicara tentang lebih dari satu tamu. Yang terdengar guest tanpa -s, lalu wasn't.",
+      "The guest was in the lobby.": "Was tanpa n't berarti tamunya ada di lobi. Di rekaman terdengar wasn't, jadi maknanya negatif."
+    },
+    "context": "Di kelas menyimak: instruktur membacakan kalimat tentang tamu hotel.",
+    "prompt": "Dengarkan, lalu pilih kalimat yang kamu dengar.",
+    "say": "The guest wasn't in the lobby.",
+    "part": 2,
+    "answer": "The guest wasn't in the lobby.",
+    "why": "Yang terdengar adalah the guest wasn't: satu tamu, dan ia tidak ada di lobi saat itu."
+  },
+  {
+    "concept": "conditionals",
+    "format": "LISTEN",
+    "diff": 960,
+    "options": [
+      "Yes, it is.",
+      "On platform four.",
+      "I'll take a taxi."
+    ],
+    "whyWrong": {
+      "Yes, it is.": "What meminta sebuah tindakan, jadi yes tidak menjawabnya. \"It is\" cocok untuk \"Is the train late?\"",
+      "On platform four.": "On platform four menyebut tempat kereta. Yang ditanyakan adalah apa yang akan dilakukan."
+    },
+    "context": "Di stasiun: dua rekan akan menghadiri rapat di kota lain.",
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "say": "What will you do if the train is late?",
+    "part": 2,
+    "answer": "I'll take a taxi.",
+    "why": "Pertanyaannya tentang rencana bila keretanya terlambat. \"I'll take a taxi\" menyebut tindakan yang akan dilakukan."
+  },
+  {
+    "concept": "conditionals",
+    "format": "LISTEN",
+    "diff": 990,
+    "options": [
+      "Probably on Thursday.",
+      "It's made of wood.",
+      "Yes, you will."
+    ],
+    "whyWrong": {
+      "It's made of wood.": "Kalimat ini menyebut bahan mejanya. Pertanyaannya tentang kapan meja itu tiba.",
+      "Yes, you will.": "When meminta waktu, jadi yes tidak menjawabnya. subjek (subject) you juga tidak cocok, karena yang tiba adalah the desk."
+    },
+    "context": "Di toko perabot: seorang pembeli berbicara dengan penjual.",
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "say": "If I order today, when will the desk arrive?",
+    "part": 2,
+    "answer": "Probably on Thursday.",
+    "why": "When menanyakan waktu. Probably on Thursday menyebut perkiraan hari datangnya meja."
+  },
+  {
+    "concept": "conditionals",
+    "format": "LISTEN",
+    "diff": 1010,
+    "options": [
+      "Yes, it is yellow.",
+      "The front desk gives you a new one.",
+      "At seven thirty."
+    ],
+    "whyWrong": {
+      "Yes, it is yellow.": "Kalimat ini menyebut warna. Pertanyaan dengan What happens meminta akibat, bukan ciri kartunya.",
+      "At seven thirty.": "At seven thirty menyebut jam, cocok untuk \"What time\". Yang ditanyakan adalah apa yang terjadi."
+    },
+    "context": "Di meja resepsionis: seorang tamu baru menerima kunci kamarnya.",
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "say": "What happens if I lose my key card?",
+    "part": 2,
+    "answer": "The front desk gives you a new one.",
+    "why": "Pertanyaannya tentang akibat bila kartu hilang. Jawabannya menyebut akibat itu: petugas memberi kartu baru."
+  },
+  {
+    "concept": "conditionals",
+    "format": "LISTEN",
+    "diff": 1060,
+    "options": [
+      "At gate twelve.",
+      "Yes, it was.",
+      "I'd book another one right away."
+    ],
+    "whyWrong": {
+      "At gate twelve.": "At gate twelve menyebut lokasi di bandara. Yang ditanyakan adalah tindakan bila penerbangan dibatalkan.",
+      "Yes, it was.": "What meminta tindakan, jadi yes tidak menjawabnya. Pembatalannya pun hanya diandaikan, bukan sudah terjadi."
+    },
+    "context": "Di pelatihan perjalanan dinas: instruktur menguji kesiapan peserta.",
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "say": "What would you do if the flight were canceled?",
+    "part": 2,
+    "answer": "I'd book another one right away.",
+    "why": "Would you do menanyakan tindakan dalam pengandaian. I'd adalah singkatan I would, diikuti tindakannya: memesan penerbangan lain."
+  },
+  {
+    "concept": "conditionals",
+    "format": "LISTEN",
+    "diff": 1080,
+    "options": [
+      "Probably, by about two weeks.",
+      "In the main office.",
+      "Yes, he did."
+    ],
+    "whyWrong": {
+      "In the main office.": "In the main office menyebut tempat. Pertanyaannya tentang apakah proyek akan selesai lebih cepat.",
+      "Yes, he did.": "He did menunjuk seorang laki-laki di masa lalu. Pertanyaannya tentang the project dan memakai would."
+    },
+    "context": "Di rapat proyek: seorang direktur melihat jadwal yang mundur.",
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "say": "If we hired more staff, would the project finish sooner?",
+    "part": 2,
+    "answer": "Probably, by about two weeks.",
+    "why": "Probably berarti \"kemungkinan besar ya\", lalu by about two weeks menyebut lebih cepat berapa lama."
+  },
+  {
+    "concept": "conditionals",
+    "format": "LISTEN",
+    "diff": 1090,
+    "options": [
+      "Yes, it would.",
+      "We'd have to find a new one quickly.",
+      "It's a small box."
+    ],
+    "whyWrong": {
+      "Yes, it would.": "What would happen meminta akibat, jadi yes tidak menjawabnya. Jawaban singkat ini cocok untuk \"Would it close?\"",
+      "It's a small box.": "Kalimat ini menggambarkan sebuah kotak. Tidak ada akibat dari tutupnya pemasok yang disebut."
+    },
+    "context": "Di bagian pembelian: tim membahas risiko tahun depan.",
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "say": "What would happen if our supplier closed?",
+    "part": 2,
+    "answer": "We'd have to find a new one quickly.",
+    "why": "Pertanyaannya tentang akibat yang dibayangkan. We'd berarti we would, dan akibatnya: harus segera mencari pemasok baru."
+  },
+  {
+    "concept": "conditionals",
+    "format": "LISTEN",
+    "diff": 1100,
+    "options": [
+      "Since last May.",
+      "Yes, I would.",
+      "The one in Singapore."
+    ],
+    "whyWrong": {
+      "Since last May.": "Since last May menyebut sejak kapan sesuatu berlangsung. Yang ditanyakan adalah tempat kerja pilihannya.",
+      "Yes, I would.": "Where meminta tempat, jadi yes tidak menjawabnya. Jawaban ini cocok untuk \"Would you work abroad?\""
+    },
+    "context": "Di acara makan siang: dua rekan mengobrol tentang karier.",
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "say": "Where would you work if you could choose any branch?",
+    "part": 2,
+    "answer": "The one in Singapore.",
+    "why": "Where menanyakan tempat. \"The one\" menggantikan \"the branch\", jadi artinya cabang yang di Singapura."
+  },
+  {
+    "concept": "conditionals",
+    "format": "LISTEN",
+    "diff": 1110,
+    "options": [
+      "Sure, I'd love to.",
+      "Yes, he will.",
+      "It's a long table."
+    ],
+    "whyWrong": {
+      "Yes, he will.": "He menunjuk orang lain, padahal yang diajak adalah you. Jawaban singkatnya \"Yes, I will.\"",
+      "It's a long table.": "Kalimat ini menggambarkan meja. Ajakannya tidak diterima maupun ditolak."
+    },
+    "context": "Di ruang rapat sebelum pertemuan sore: beberapa rekan merencanakan makan malam.",
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "say": "Will you join us if the meeting ends early?",
+    "part": 2,
+    "answer": "Sure, I'd love to.",
+    "why": "Pertanyaannya sebuah ajakan dengan syarat. \"Sure, I'd love to\" menerima ajakan itu dengan ramah."
+  },
+  {
+    "concept": "conditionals",
+    "format": "LISTEN",
+    "diff": 1150,
+    "options": [
+      "Next to the entrance.",
+      "Yes, definitely.",
+      "Yes, she would."
+    ],
+    "whyWrong": {
+      "Next to the entrance.": "Next to the entrance menyebut lokasi. Pertanyaannya tentang keputusan menerima pekerjaan.",
+      "Yes, she would.": "She menunjuk orang lain. Yang ditanya adalah you, jadi jawabannya memakai I."
+    },
+    "context": "Di kafe: seorang teman lama bertanya tentang tawaran kerja tahun lalu.",
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "say": "Would you have accepted the job if the salary had been higher?",
+    "part": 2,
+    "answer": "Yes, definitely.",
+    "why": "Pertanyaannya mengandaikan gaji yang lebih tinggi di masa lalu. \"Yes, definitely\" berarti ia pasti akan menerimanya."
+  },
+  {
+    "concept": "conditionals",
+    "format": "LISTEN",
+    "diff": 1160,
+    "options": [
+      "Yes, you should.",
+      "It was very expensive.",
+      "The technician on the second floor."
+    ],
+    "whyWrong": {
+      "Yes, you should.": "Who meminta orang, jadi yes tidak menjawabnya. Jawaban ini cocok untuk \"Should I call him?\"",
+      "It was very expensive.": "Kalimat ini tentang harga. Yang ditanyakan adalah orang yang perlu dihubungi."
+    },
+    "context": "Di ruang administrasi: seorang staf baru saja selesai memakai mesin.",
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "say": "If the printer breaks again, who should I call?",
+    "part": 2,
+    "answer": "The technician on the second floor.",
+    "why": "Who menanyakan orang. Jawaban ini menyebut siapa yang perlu dihubungi, yaitu teknisi di lantai dua."
+  },
+  {
+    "concept": "conditionals",
+    "format": "LISTEN",
+    "diff": 1200,
+    "options": [
+      "I'd have offered a lower price.",
+      "Yes, he did.",
+      "Two new clients."
+    ],
+    "whyWrong": {
+      "Yes, he did.": "What meminta tindakan, jadi yes tidak menjawabnya. He did juga menyatakan kejadian nyata, bukan pengandaian.",
+      "Two new clients.": "Jawaban ini mengulang kata client, tetapi menyebut jumlah. Yang ditanyakan adalah tindakan pembicara."
+    },
+    "context": "Di ruang tim penjualan: dua rekan membahas negosiasi yang sudah berhasil.",
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "say": "What would you have done if the client had said no?",
+    "part": 2,
+    "answer": "I'd have offered a lower price.",
+    "why": "Pertanyaannya mengandaikan masa lalu yang tidak terjadi. I'd have offered berarti \"saya akan menawarkan\", tindakan dalam pengandaian itu."
+  },
+  {
+    "concept": "conditionals",
+    "format": "LISTEN",
+    "diff": 1070,
+    "options": [
+      "If I were there, I would sell the car.",
+      "If I were you, I would sell the car.",
+      "If I were you, I wouldn't sell the car."
+    ],
+    "whyWrong": {
+      "If I were there, I would sell the car.": "Kalimat ini memakai there (di sana), jadi mengandaikan tempat. Yang terdengar sesudah were adalah you.",
+      "If I were you, I wouldn't sell the car.": "Wouldn't berarti nasihatnya justru jangan menjual mobilnya. Di rekaman terdengar would tanpa n't."
+    },
+    "context": "Di kelas menyimak: peserta mendengar kalimat tentang sebuah mobil.",
+    "prompt": "Dengarkan, lalu pilih kalimat yang kamu dengar.",
+    "say": "If I were you, I would sell the car.",
+    "part": 2,
+    "answer": "If I were you, I would sell the car.",
+    "why": "Yang terdengar adalah \"I were you\" dan \"I would sell\": nasihat dalam bentuk pengandaian, \"kalau saya jadi kamu\"."
+  },
+  {
+    "concept": "conditionals",
+    "format": "LISTEN",
+    "diff": 1140,
+    "options": [
+      "If it rained, we'd cancel the tour.",
+      "If it rains, we'll change the tour.",
+      "If it rains, we'll cancel the tour."
+    ],
+    "whyWrong": {
+      "If it rained, we'd cancel the tour.": "Rained dan we'd (we would) menandai pengandaian. Yang terdengar rains, lalu we'll dengan bunyi \"l\".",
+      "If it rains, we'll change the tour.": "Change berarti mengubah turnya. Kata yang terdengar adalah cancel, artinya membatalkan."
+    },
+    "context": "Di kelas menyimak: instruktur membacakan rencana sebuah biro wisata.",
+    "prompt": "Dengarkan, lalu pilih kalimat yang kamu dengar.",
+    "say": "If it rains, we'll cancel the tour.",
+    "part": 2,
+    "answer": "If it rains, we'll cancel the tour.",
+    "why": "Yang terdengar adalah rains dan we'll: kemungkinan nyata, dengan akibat memakai will."
+  },
+  {
+    "concept": "conditionals",
+    "format": "LISTEN",
+    "diff": 1230,
+    "options": [
+      "She would have called if she had known.",
+      "She would call if she knew.",
+      "She wouldn't have called if she had known."
+    ],
+    "whyWrong": {
+      "She would call if she knew.": "Kalimat ini mengandaikan masa kini dan lebih pendek. Di rekaman terdengar have called dan had known.",
+      "She wouldn't have called if she had known.": "Wouldn't membalik maknanya: ia tidak akan menelepon. Yang terdengar adalah would tanpa n't."
+    },
+    "context": "Di kelas menyimak: peserta mendengar kalimat tentang kabar yang terlambat.",
+    "prompt": "Dengarkan, lalu pilih kalimat yang kamu dengar.",
+    "say": "She would have called if she had known.",
+    "part": 2,
+    "answer": "She would have called if she had known.",
+    "why": "Yang terdengar adalah would have called dan had known: pengandaian tentang masa lalu, kenyataannya ia tidak menelepon."
+  }
+]

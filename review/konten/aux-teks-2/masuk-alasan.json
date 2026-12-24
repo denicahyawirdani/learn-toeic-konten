@@ -1,0 +1,700 @@
+[
+  {
+    "n": 1,
+    "h": "3e3d5e95d9b591a2",
+    "concept": "past",
+    "format": "MCQ",
+    "options": [
+      "Did",
+      "Do",
+      "Are"
+    ],
+    "whyWrong": {
+      "Do": "Do memang cocok dengan you, tetapi untuk kebiasaan atau keadaan sekarang. Yesterday menunjuk waktu yang sudah lewat.",
+      "Are": "Are tidak dipakai langsung bersama bentuk dasar (base form) seperti finish. Are cocok sebelum kata sifat (adjective), misalnya \"Are you ready?\""
+    },
+    "context": "Di ruang tim penjualan: seorang manajer menagih tugas anggotanya.",
+    "prompt": "____ you finish the sales report yesterday?",
+    "answer": "Did",
+    "why": "Bandingkan \"Do you finish early every day?\" dengan kalimat ini. Yesterday menunjuk waktu yang sudah lewat, jadi kata bantu (auxiliary verb)-nya did, dan finish tetap bentuk dasar (base form)."
+  },
+  {
+    "n": 2,
+    "h": "50265fb0c96e98f7",
+    "concept": "past",
+    "format": "MCQ",
+    "options": [
+      "doesn't",
+      "didn't",
+      "wasn't"
+    ],
+    "whyWrong": {
+      "doesn't": "Doesn't cocok dengan she untuk kebiasaan sekarang, misalnya \"She doesn't attend workshops.\" Last week menempatkan kejadiannya di masa lalu.",
+      "wasn't": "Wasn't diikuti kata sifat (adjective) atau tempat, misalnya \"She wasn't there.\" Sesudah titik kosong ada kata kerja (verb) attend dalam bentuk dasar (base form)."
+    },
+    "context": "Di bagian pelatihan: panitia mencocokkan daftar hadir.",
+    "prompt": "She ____ attend the workshop last week.",
+    "answer": "didn't",
+    "why": "Last week menunjuk waktu yang sudah lewat. Untuk membuat kata kerja (verb) attend negatif di waktu lampau, pakai did + not + bentuk dasar (base form): didn't attend."
+  },
+  {
+    "n": 3,
+    "h": "7892f2c65c6ee44d",
+    "concept": "past",
+    "format": "MCQ",
+    "options": [
+      "do",
+      "was",
+      "did"
+    ],
+    "whyWrong": {
+      "do": "\"Yes, I do\" menjawab pertanyaan tentang kebiasaan, misalnya \"Do you lock the door every night?\" Yang ditanyakan di sini last night.",
+      "was": "\"Yes, I was\" menjawab pertanyaan dengan Were, misalnya \"Were you there?\" Pertanyaan ini memakai Did dan kata kerja (verb) lock."
+    },
+    "context": "Di toko pada pagi hari: pemilik memastikan keadaan semalam.",
+    "prompt": "\"Did you lock the door last night?\" \"Yes, I ____.\"",
+    "answer": "did",
+    "why": "Jawaban singkat (short answer) mengulang kata bantu (auxiliary verb) dari pertanyaannya. Pertanyaannya dibuka dengan Did, jadi jawabannya \"Yes, I did.\""
+  },
+  {
+    "n": 4,
+    "h": "3d65c12123880f25",
+    "concept": "past",
+    "format": "MCQ",
+    "options": [
+      "didn't",
+      "doesn't",
+      "wasn't"
+    ],
+    "whyWrong": {
+      "doesn't": "\"No, he doesn't\" menjawab pertanyaan dengan Does, misalnya \"Does he reply quickly?\" Di sini pertanyaannya dibuka dengan Did.",
+      "wasn't": "\"No, he wasn't\" menjawab pertanyaan dengan Was, misalnya \"Was he late?\" Reply adalah kata kerja (verb) yang ditanyakan dengan Did."
+    },
+    "context": "Di kantor pengacara: dua asisten memantau surat yang belum terjawab.",
+    "prompt": "\"Did Mr. Novak reply to your email?\" \"No, he ____.\"",
+    "answer": "didn't",
+    "why": "Pertanyaannya memakai Did, jadi jawaban singkat (short answer) negatifnya memakai kata bantu (auxiliary verb) yang sama: did + not = didn't."
+  },
+  {
+    "n": 5,
+    "h": "a54b6ed6ec226f71",
+    "concept": "past",
+    "format": "MCQ",
+    "options": [
+      "does",
+      "did",
+      "was"
+    ],
+    "whyWrong": {
+      "does": "Does cocok untuk satu pemasok bila yang dibahas kebiasaan, misalnya \"every year\". Di sini waktunya last month.",
+      "was": "Was tidak dipakai langsung bersama bentuk dasar (base form) seperti raise. Was cocok untuk \"Why was the supplier late?\""
+    },
+    "context": "Di rapat pembelian: tim membahas biaya bahan baku.",
+    "prompt": "Why ____ the supplier raise its prices last month?",
+    "answer": "did",
+    "why": "Last month menunjuk waktu yang sudah lewat, dan raise adalah kata kerja (verb) dalam bentuk dasar (base form). Pertanyaannya: why + did + subjek (subject) + bentuk dasar (base form)."
+  },
+  {
+    "n": 6,
+    "h": "c73053db0fbd240e",
+    "concept": "past",
+    "format": "MCQ",
+    "options": [
+      "does",
+      "was",
+      "did"
+    ],
+    "whyWrong": {
+      "does": "Does akan cocok untuk hal yang biasa dikatakan direktur. Rapatnya terjadi kemarin, jadi kata bantu (auxiliary verb)-nya harus menandai waktu lampau.",
+      "was": "Was memang bentuk lampau, tetapi tidak membantu bentuk dasar (base form) seperti say. Pertanyaan dengan kata kerja (verb) biasa memakai did."
+    },
+    "context": "Di kafetaria: seorang staf yang absen meminta ringkasan dari rekannya.",
+    "prompt": "What ____ the director say about the budget at yesterday's meeting?",
+    "answer": "did",
+    "why": "Yesterday's meeting berarti rapat kemarin, jadi kejadiannya sudah lewat. kata kerja (verb) say tetap bentuk dasar (base form) karena penanda lampaunya ada pada did."
+  },
+  {
+    "n": 7,
+    "h": "426feb03ecab9366",
+    "concept": "past",
+    "format": "MCQ",
+    "options": [
+      "didn't",
+      "doesn't",
+      "wasn't"
+    ],
+    "whyWrong": {
+      "doesn't": "Doesn't sejalan dengan usually comes di awal kalimat, dan itu yang mengecoh. Namun bagian ini punya yesterday, waktu yang sudah lewat.",
+      "wasn't": "Wasn't tidak dipakai langsung bersama bentuk dasar (base form) seperti come. Bentuk itu cocok untuk kata sifat (adjective) atau tempat, misalnya \"he wasn't here\"."
+    },
+    "context": "Di meja penerima barang: dua petugas membicarakan kurir langganan.",
+    "prompt": "The courier usually comes at nine, but he ____ come until noon yesterday.",
+    "answer": "didn't",
+    "why": "Bagian pertama tentang kebiasaan (usually), sedangkan bagian sesudah but tentang yesterday. Maka negatifnya memakai did: didn't come."
+  },
+  {
+    "n": 8,
+    "h": "a449b6d51a7f69fc",
+    "concept": "past",
+    "format": "MCQ",
+    "options": [
+      "doesn't",
+      "didn't",
+      "isn't"
+    ],
+    "whyWrong": {
+      "doesn't": "Doesn't cocok untuk \"our manager\" bila bicara kebiasaan. Kata today di akhir kalimat bisa mengecoh, tetapi keputusan ini terjadi last Monday.",
+      "isn't": "Isn't menandai masa kini dan tidak mendahului bentuk dasar (base form) seperti approve. Kejadiannya last Monday."
+    },
+    "context": "Di bagian administrasi: seorang staf menjelaskan nasib sebuah permohonan.",
+    "prompt": "Our manager ____ approve the request last Monday, so we sent a new one today.",
+    "answer": "didn't",
+    "why": "Last Monday sudah lewat, dan approve adalah kata kerja (verb) dalam bentuk dasar (base form). Negatif lampau untuk kata kerja (verb) biasa adalah didn't + bentuk dasar (base form)."
+  },
+  {
+    "n": 9,
+    "h": "272d78b021a1cf4b",
+    "concept": "past",
+    "format": "MCQ",
+    "options": [
+      "was",
+      "are",
+      "were"
+    ],
+    "whyWrong": {
+      "was": "Was juga bentuk lampau, tetapi berpasangan dengan I, he, she, it. subjek (subject) we memakai were.",
+      "are": "Are cocok dengan we untuk keadaan sekarang. Last week menunjuk waktu yang sudah lewat."
+    },
+    "context": "Di toko mainan: dua pegawai mengobrol sesudah musim liburan.",
+    "prompt": "We ____ very busy last week.",
+    "answer": "were",
+    "why": "Bandingkan \"We are busy today\" dan \"We were busy last week\". Last week sudah lewat, dan bentuk lampau be untuk we adalah were."
+  },
+  {
+    "n": 10,
+    "h": "6637f6551a7693af",
+    "concept": "past",
+    "format": "MCQ",
+    "options": [
+      "was",
+      "were",
+      "is"
+    ],
+    "whyWrong": {
+      "were": "Were menandai waktu lampau juga, tetapi untuk you, we, they. The office hanya satu.",
+      "is": "Is cocok dengan the office bila keadaannya sekarang. Yesterday menempatkan keadaan itu di masa lalu."
+    },
+    "context": "Di pos keamanan: petugas menjawab pertanyaan seorang kurir.",
+    "prompt": "The office ____ empty yesterday because of the storm.",
+    "answer": "was",
+    "why": "The office satu tempat (it), dan yesterday sudah lewat. Bentuk lampau be untuk it adalah was."
+  },
+  {
+    "n": 11,
+    "h": "7f2964b01dd22895",
+    "concept": "past",
+    "format": "MCQ",
+    "options": [
+      "Was",
+      "Were",
+      "Did"
+    ],
+    "whyWrong": {
+      "Was": "Was cocok untuk satu orang, misalnya \"Was the new employee ...?\" Employees di sini berakhiran -s, artinya lebih dari satu.",
+      "Did": "Did memerlukan kata kerja (verb) sesudah subjek (subject), misalnya \"Did they come?\" Di kalimat ini hanya ada keterangan tempat."
+    },
+    "context": "Di bagian personalia: petugas memeriksa absensi kegiatan.",
+    "prompt": "____ the new employees at the orientation yesterday?",
+    "answer": "Were",
+    "why": "At the orientation menyebut tempat, jadi dipakai be. New employees jamak (plural) dan waktunya yesterday, sehingga bentuknya Were."
+  },
+  {
+    "n": 12,
+    "h": "c7202a7d0f86a310",
+    "concept": "past",
+    "format": "MCQ",
+    "options": [
+      "wasn't",
+      "didn't",
+      "weren't"
+    ],
+    "whyWrong": {
+      "wasn't": "Wasn't untuk satu orang atau benda, misalnya \"The guest wasn't happy.\" Guests di sini lebih dari satu.",
+      "didn't": "Didn't memerlukan kata kerja (verb), misalnya \"didn't like the food\". Happy adalah kata sifat (adjective), sehingga memakai be."
+    },
+    "context": "Di restoran hotel: penyelia merangkum kejadian untuk pemiliknya.",
+    "prompt": "The guests ____ happy with the food last night, so the chef apologized.",
+    "answer": "weren't",
+    "why": "Happy adalah kata sifat (adjective), jadi negatifnya memakai be. Guests jamak (plural) dan last night sudah lewat: were + not = weren't."
+  },
+  {
+    "n": 13,
+    "h": "66ac10d69ee06f76",
+    "concept": "past",
+    "format": "MCQ",
+    "options": [
+      "was",
+      "were",
+      "is"
+    ],
+    "whyWrong": {
+      "were": "There were dipakai bila bendanya jamak (plural), misalnya \"There were two problems.\" A problem menunjukkan satu masalah.",
+      "is": "There is menyatakan masalahnya ada sekarang. Last night menunjuk masa lalu, dan liftnya sudah berfungsi lagi."
+    },
+    "context": "Di grup pesan pengelola gedung: petugas malam memberi kabar.",
+    "prompt": "There ____ a problem with the elevator last night, but it works now.",
+    "answer": "was",
+    "why": "There was dipakai untuk menyatakan sesuatu \"ada\" di masa lalu. A problem satu hal, dan last night sudah lewat."
+  },
+  {
+    "n": 14,
+    "h": "026c659e2acff78c",
+    "concept": "past",
+    "format": "MCQ",
+    "options": [
+      "are",
+      "were",
+      "was"
+    ],
+    "whyWrong": {
+      "are": "Are muncul di bagian kedua (they are) dan itu mengecoh. Bagian pertama punya yesterday, jadi perlu bentuk lampau.",
+      "was": "Was memang bentuk lampau be, tetapi untuk satu benda. Files berakhiran -s dan diganti they di bagian kedua."
+    },
+    "context": "Di ruang arsip: seorang staf bingung mencari map kliennya.",
+    "prompt": "The files ____ on my desk yesterday, but now they are in the cabinet.",
+    "answer": "were",
+    "why": "Kalimat ini membandingkan dua waktu: yesterday dan now. Bagian pertama tentang yesterday, dan files jamak (plural), jadi dipakai were."
+  },
+  {
+    "n": 15,
+    "h": "5d8eb5c7c97a174f",
+    "concept": "past",
+    "format": "MCQ",
+    "options": [
+      "hires",
+      "hire",
+      "hired"
+    ],
+    "whyWrong": {
+      "hires": "Hires cocok untuk kebiasaan perusahaan itu, misalnya \"every year\". Last year menunjuk kejadian yang sudah selesai.",
+      "hire": "Hire adalah bentuk dasar (base form). Sebagai kata kerja (verb) utama dengan waktu last year, bentuknya harus berubah menjadi hired."
+    },
+    "context": "Di majalah bisnis: seorang wartawan menulis profil sebuah pabrik.",
+    "prompt": "The company ____ fifty new workers last year.",
+    "answer": "hired",
+    "why": "Last year sudah lewat, jadi kata kerja (verb) hire (merekrut) memakai bentuk lampau (simple past). Hire termasuk beraturan: tambahkan -d menjadi hired."
+  },
+  {
+    "n": 16,
+    "h": "705306356288c50c",
+    "concept": "past",
+    "format": "MCQ",
+    "options": [
+      "saw",
+      "see",
+      "seen"
+    ],
+    "whyWrong": {
+      "see": "See adalah bentuk dasar (base form), cocok untuk kebiasaan atau sesudah did. Di sini ia kata kerja (verb) utama dengan waktu last night.",
+      "seen": "Seen adalah past participle (bentuk yang dipakai bersama have, has, had). Tanpa kata bantu (auxiliary verb) have, has, atau had, seen tidak menjadi kata kerja (verb) utama dalam bahasa Inggris baku."
+    },
+    "context": "Di kantor pemasaran: seorang staf bercerita tentang perjalanan dinasnya.",
+    "prompt": "I ____ the client at the airport last night.",
+    "answer": "saw",
+    "why": "Last night sudah lewat, jadi dipakai bentuk lampau (simple past). See tidak beraturan: bentuk lampaunya saw, bukan tambahan -ed."
+  },
+  {
+    "n": 17,
+    "h": "31fa1a74e0783aba",
+    "concept": "past",
+    "format": "MCQ",
+    "options": [
+      "sign",
+      "signed",
+      "signing"
+    ],
+    "whyWrong": {
+      "sign": "Sign cocok dengan they untuk kebiasaan sekarang. Di sini penandatanganannya sudah selesai last Friday.",
+      "signing": "Bentuk -ing memerlukan be, misalnya \"They were signing\". Sendirian, signing tidak bisa menjadi kata kerja (verb) utama."
+    },
+    "context": "Di bagian hukum: seorang staf memperbarui status kerja sama.",
+    "prompt": "They finally ____ the contract last Friday after a long negotiation.",
+    "answer": "signed",
+    "why": "Last Friday menunjuk hari yang sudah lewat, jadi kata kerja (verb) sign memakai bentuk lampau (simple past): signed."
+  },
+  {
+    "n": 18,
+    "h": "8366c0d25074b0bc",
+    "concept": "past",
+    "format": "WHY",
+    "options": [
+      "Karena call tidak punya bentuk lampau",
+      "Karena kejadiannya belum tentu terjadi",
+      "Karena did sudah menandai waktu lampau, jadi kata kerjanya kembali ke bentuk dasar"
+    ],
+    "whyWrong": {
+      "Karena call tidak punya bentuk lampau": "Call punya bentuk lampau (simple past), yaitu called, misalnya \"She called yesterday.\" Bentuk itu tidak dipakai di sini karena sudah ada did.",
+      "Karena kejadiannya belum tentu terjadi": "Kepastian kejadian tidak menentukan bentuknya. Pada kalimat pasti seperti \"She did call\", sesudah did pun tetap dipakai bentuk dasar (base form)."
+    },
+    "context": "Di kelas pelatihan: seorang peserta membandingkan pertanyaan dan jawabannya.",
+    "prompt": "Kenapa \"Did she call the bank?\" memakai call, bukan called?",
+    "answer": "Karena did sudah menandai waktu lampau, jadi kata kerjanya kembali ke bentuk dasar",
+    "why": "Bandingkan \"She called the bank\" dan \"Did she call the bank?\". Penanda lampau cukup muncul sekali. Di pertanyaan ia ada pada did, jadi call memakai bentuk dasar (base form)."
+  },
+  {
+    "n": 19,
+    "h": "e21318e6378aa02d",
+    "concept": "past",
+    "format": "WHY",
+    "options": [
+      "Karena sesudah didn't dipakai bentuk dasar",
+      "Karena saw hanya dipakai untuk he dan she",
+      "Karena see di sini menunjukkan kebiasaan sekarang"
+    ],
+    "whyWrong": {
+      "Karena saw hanya dipakai untuk he dan she": "Saw dipakai untuk semua subjek (subject): \"I saw\", \"they saw\", \"she saw\". bentuk lampau (simple past) see tidak berubah menurut orangnya.",
+      "Karena see di sini menunjukkan kebiasaan sekarang": "Didn't menempatkan kalimat ini di masa lalu. See tampak seperti masa kini hanya karena ia bentuk dasar (base form)."
+    },
+    "context": "Di klinik perusahaan: seorang pasien menjelaskan kenapa ia salah masuk.",
+    "prompt": "Kenapa \"I didn't see the sign\" memakai see, bukan saw?",
+    "answer": "Karena sesudah didn't dipakai bentuk dasar",
+    "why": "Didn't sudah memuat did, penanda waktu lampaunya. Karena itu kata kerja (verb) sesudahnya tidak perlu diubah lagi dan tetap see."
+  },
+  {
+    "n": 20,
+    "h": "0729dbea419cb8d6",
+    "concept": "past",
+    "format": "WHY",
+    "options": [
+      "Karena he tidak bisa dipakai dengan doesn't",
+      "Karena yesterday menunjuk waktu yang sudah lewat, dan did yang menandai waktu lampau",
+      "Karena work di sini kata benda"
+    ],
+    "whyWrong": {
+      "Karena he tidak bisa dipakai dengan doesn't": "He justru berpasangan dengan doesn't di masa kini: \"He doesn't work here.\" Yang mengubahnya di kalimat ini adalah waktu yesterday.",
+      "Karena work di sini kata benda": "Work di sini kata kerja (verb), artinya bekerja. Didn't memang diikuti kata kerja (verb) dalam bentuk dasar (base form)."
+    },
+    "context": "Di bengkel: penyelia mencatat ketidakhadiran seorang montir.",
+    "prompt": "Kenapa \"He didn't work yesterday\" memakai didn't, bukan doesn't?",
+    "answer": "Karena yesterday menunjuk waktu yang sudah lewat, dan did yang menandai waktu lampau",
+    "why": "Bandingkan \"He doesn't work on Sundays\" (kebiasaan) dan \"He didn't work yesterday\" (satu kejadian yang sudah lewat). Perbedaannya ada pada waktunya."
+  },
+  {
+    "n": 21,
+    "h": "26f323e5ade3c3dc",
+    "concept": "past",
+    "format": "WHY",
+    "options": [
+      "Karena were lebih lampau daripada was",
+      "Karena full adalah kata kerja",
+      "Karena the rooms jamak, dan bentuk lampau be untuk they adalah were"
+    ],
+    "whyWrong": {
+      "Karena were lebih lampau daripada was": "Was dan were menunjuk waktu yang sama, yaitu masa lalu. Pilihannya mengikuti subjek (subject), bukan jauhnya waktu.",
+      "Karena full adalah kata kerja": "Full (penuh) adalah kata sifat (adjective). Kata itu menjelaskan kenapa dipakai be, tetapi tidak menentukan was atau were."
+    },
+    "context": "Di resepsi motel: seorang petugas menolak tamu tanpa reservasi semalam.",
+    "prompt": "Kenapa \"The rooms were full last night\" memakai were, bukan was?",
+    "answer": "Karena the rooms jamak, dan bentuk lampau be untuk they adalah were",
+    "why": "Was dan were sama-sama menandai masa lalu. Bedanya pada subjek (subject): was untuk I, he, she, it; were untuk you, we, they. The rooms sama dengan they."
+  },
+  {
+    "n": 22,
+    "h": "1b6ce76a87d141d7",
+    "concept": "past",
+    "format": "WHY",
+    "options": [
+      "Karena sesudahnya ada keterangan tempat, bukan kata kerja biasa",
+      "Karena didn't hanya dipakai untuk subjek jamak",
+      "Karena kejadiannya masih berlangsung sekarang"
+    ],
+    "whyWrong": {
+      "Karena didn't hanya dipakai untuk subjek jamak": "Didn't dipakai untuk semua subjek (subject), misalnya \"She didn't answer.\" Yang membedakan adalah ada tidaknya kata kerja (verb) biasa.",
+      "Karena kejadiannya masih berlangsung sekarang": "Wasn't adalah bentuk lampau be, jadi keadaannya ada di masa lalu. Untuk keadaan sekarang dipakai isn't."
+    },
+    "context": "Di meja layanan: seorang klien mengeluh kepada kepala bagian.",
+    "prompt": "Kenapa \"The clerk wasn't at her desk\" memakai wasn't, bukan didn't?",
+    "answer": "Karena sesudahnya ada keterangan tempat, bukan kata kerja biasa",
+    "why": "Bandingkan \"She didn't answer\" (ada kata kerja (verb) answer) dan \"She wasn't at her desk\" (hanya tempat). Keberadaan di suatu tempat dinyatakan dengan be."
+  },
+  {
+    "n": 23,
+    "h": "b2e42cd26a9449e6",
+    "concept": "past",
+    "format": "WHY",
+    "options": [
+      "Karena pertanyaan dengan who tidak pernah memakai did",
+      "Karena who adalah subjeknya, jadi kata kerjanya langsung memakai bentuk lampau",
+      "Karena this morning bukan waktu lampau"
+    ],
+    "whyWrong": {
+      "Karena pertanyaan dengan who tidak pernah memakai did": "Bila who bukan pelakunya, did tetap dipakai: \"Who did you call?\" Jadi yang menentukan adalah peran who di kalimat.",
+      "Karena this morning bukan waktu lampau": "Called menunjukkan bahwa teleponnya sudah terjadi. Pertanyaan lain dengan this morning tetap bisa memakai did: \"Did Anna call this morning?\""
+    },
+    "context": "Di meja telepon: seorang staf kembali dari makan siang.",
+    "prompt": "Kenapa \"Who called this morning?\" tidak memakai did?",
+    "answer": "Karena who adalah subjeknya, jadi kata kerjanya langsung memakai bentuk lampau",
+    "why": "Bandingkan \"Anna called\" dan \"Who called?\". Who menggantikan pelakunya, yaitu subjek (subject). Susunannya sama dengan kalimat biasa, jadi called menandai waktu lampaunya sendiri."
+  },
+  {
+    "n": 24,
+    "h": "62d885ce4f1d6889",
+    "concept": "past",
+    "format": "REWRITE",
+    "options": [
+      "Did you sent the package yesterday?",
+      "Do you sent the package yesterday?",
+      "Did you send the package yesterday?"
+    ],
+    "whyWrong": {
+      "Did you sent the package yesterday?": "Sent adalah bentuk lampau (simple past) dari send. Did sudah menandai masa lalu, jadi penandanya tidak diulang pada kata kerja (verb).",
+      "Do you sent the package yesterday?": "Do dipakai untuk masa kini, tidak cocok dengan yesterday. Sesudah do pun kata kerja (verb)-nya harus bentuk dasar (base form), bukan sent."
+    },
+    "context": "Di kantor pos: seorang atasan menelepon asistennya.",
+    "prompt": "Mana kalimat yang benar? Posisi: apakah kamu mengirim paketnya kemarin?",
+    "answer": "Did you send the package yesterday?",
+    "why": "Yesterday sudah lewat, jadi kata bantu (auxiliary verb)-nya did. Sesudah did dan subjek (subject) you, kata kerja (verb) send memakai bentuk dasar (base form)."
+  },
+  {
+    "n": 25,
+    "h": "4682197e6c7bde75",
+    "concept": "past",
+    "format": "REWRITE",
+    "options": [
+      "They didn't reply to our message last week.",
+      "They didn't replied to our message last week.",
+      "They don't replied to our message last week."
+    ],
+    "whyWrong": {
+      "They didn't replied to our message last week.": "Replied mengulang penanda lampau yang sudah dibawa didn't. Sesudah didn't, pakai bentuk dasar (base form) reply.",
+      "They don't replied to our message last week.": "Don't menandai masa kini, sedangkan waktunya last week. Selain itu replied bukan bentuk dasar (base form)."
+    },
+    "context": "Di layanan pelanggan: tim menunggu kabar dari mitra pengiriman.",
+    "prompt": "Mana kalimat yang benar? Posisi: mereka tidak membalas pesan kami minggu lalu.",
+    "answer": "They didn't reply to our message last week.",
+    "why": "Last week sudah lewat, jadi negatifnya did + not. kata kerja (verb) sesudah didn't memakai bentuk dasar (base form): reply."
+  },
+  {
+    "n": 26,
+    "h": "fcf4833615ad4478",
+    "concept": "past",
+    "format": "REWRITE",
+    "options": [
+      "Where did the manager went after lunch?",
+      "Where did the manager go after lunch?",
+      "Where the manager did go after lunch?"
+    ],
+    "whyWrong": {
+      "Where did the manager went after lunch?": "Went adalah bentuk lampau (simple past) dari go. Karena did sudah ada, penanda lampaunya menjadi ganda.",
+      "Where the manager did go after lunch?": "Dalam pertanyaan langsung, did diletakkan sebelum subjek (subject). Di sini did berada sesudah the manager."
+    },
+    "context": "Di ruang sekretariat: seorang tamu menunggu tanda tangan.",
+    "prompt": "Mana kalimat yang benar? Posisi: ke mana manajer itu pergi setelah makan siang tadi?",
+    "answer": "Where did the manager go after lunch?",
+    "why": "Urutannya kata tanya + did + subjek (subject) + bentuk dasar (base form). Did menandai waktu lampau, jadi go tidak berubah menjadi went."
+  },
+  {
+    "n": 27,
+    "h": "54ac695ee424488e",
+    "concept": "past",
+    "format": "REWRITE",
+    "options": [
+      "The receipts wasn't in the folder yesterday.",
+      "The receipts didn't in the folder yesterday.",
+      "The receipts weren't in the folder yesterday."
+    ],
+    "whyWrong": {
+      "The receipts wasn't in the folder yesterday.": "Wasn't untuk satu benda, misalnya \"The receipt wasn't there.\" Receipts lebih dari satu.",
+      "The receipts didn't in the folder yesterday.": "Didn't memerlukan kata kerja (verb) sesudahnya. In the folder hanya keterangan tempat, jadi negatifnya memakai be."
+    },
+    "context": "Di bagian akuntansi: seorang auditor memeriksa bukti pembayaran.",
+    "prompt": "Mana kalimat yang benar? Posisi: kuitansi-kuitansi itu tidak ada di dalam map kemarin.",
+    "answer": "The receipts weren't in the folder yesterday.",
+    "why": "In the folder adalah tempat, jadi dipakai be. Receipts jamak (plural) dan yesterday sudah lewat: weren't."
+  },
+  {
+    "n": 28,
+    "h": "42768e2cacd27823",
+    "concept": "past",
+    "format": "REWRITE",
+    "options": [
+      "Was there a taxi outside the hotel last night?",
+      "Were there a taxi outside the hotel last night?",
+      "Did there a taxi outside the hotel last night?"
+    ],
+    "whyWrong": {
+      "Were there a taxi outside the hotel last night?": "Were there dipakai untuk benda jamak (plural), misalnya \"Were there any taxis?\" A taxi menunjukkan satu taksi.",
+      "Did there a taxi outside the hotel last night?": "Pola \"ada\" dengan there memakai be. Did memerlukan kata kerja (verb) biasa, dan di kalimat ini tidak ada."
+    },
+    "context": "Di resepsi penginapan: petugas menanyai penjaga malam.",
+    "prompt": "Mana kalimat yang benar? Posisi: apakah ada taksi di luar hotel tadi malam?",
+    "answer": "Was there a taxi outside the hotel last night?",
+    "why": "Pernyataannya \"There was a taxi\". Untuk bertanya, was pindah ke depan there. A taxi hanya satu, jadi Was."
+  },
+  {
+    "n": 29,
+    "h": "85b694f13af6b847",
+    "concept": "past",
+    "format": "REWRITE",
+    "options": [
+      "How much were the repairs cost last month?",
+      "How much did the repairs cost last month?",
+      "How much did the repairs costed last month?"
+    ],
+    "whyWrong": {
+      "How much were the repairs cost last month?": "Were tidak dipakai langsung bersama bentuk dasar (base form) seperti cost. Karena cost adalah kata kerja (verb), pertanyaannya dibantu did.",
+      "How much did the repairs costed last month?": "Sesudah did dipakai bentuk dasar (base form) cost. Lagi pula untuk makna \"berharga\", bentuk lampau (simple past)-nya tetap cost, bukan costed."
+    },
+    "context": "Di rapat anggaran: kepala bagian menghitung pengeluaran gedung.",
+    "prompt": "Mana kalimat yang benar? Posisi: berapa biaya perbaikannya bulan lalu?",
+    "answer": "How much did the repairs cost last month?",
+    "why": "Cost di sini kata kerja (verb) (berharga atau menghabiskan biaya). Pertanyaan lampaunya memakai did, lalu cost dalam bentuk dasar (base form)."
+  },
+  {
+    "n": 30,
+    "h": "31628d45f0b5695a",
+    "concept": "past",
+    "format": "ERROR",
+    "options": [
+      "The courier",
+      "taked",
+      "the boxes",
+      "to the warehouse"
+    ],
+    "whyWrong": {
+      "The courier": "The courier adalah satu orang dan menjadi subjek (subject); bentuknya sudah tepat.",
+      "the boxes": "Box berakhiran -x, jadi bentuk jamak (plural)-nya memang boxes.",
+      "to the warehouse": "To menunjukkan tujuan pengantaran, jadi bagian ini tepat."
+    },
+    "context": "Di buku catatan gudang: penyelia membaca laporan sif pagi.",
+    "prompt": "Mana bagian yang salah? \"The courier taked the boxes to the warehouse.\"",
+    "answer": "taked",
+    "why": "Take tidak beraturan, jadi bentuk lampau (simple past)-nya bukan tambahan -ed. Bentuk yang benar adalah took."
+  },
+  {
+    "n": 31,
+    "h": "b42d8cbff07a34a7",
+    "concept": "past",
+    "format": "ERROR",
+    "options": [
+      "We",
+      "buyed",
+      "three new printers",
+      "last month"
+    ],
+    "whyWrong": {
+      "We": "We adalah subjek (subject) dan bisa dipakai dengan kata kerja (verb) lampau mana pun; bentuknya tepat.",
+      "three new printers": "Three diikuti kata benda (noun) jamak (plural), dan new berada sebelum kata benda (noun)-nya, jadi bagian ini tepat.",
+      "last month": "Last month langsung dipakai tanpa kata depan untuk menunjuk bulan lalu; bentuknya tepat."
+    },
+    "context": "Di laporan belanja: bagian umum mencatat peralatan kantor.",
+    "prompt": "Mana bagian yang salah? \"We buyed three new printers last month.\"",
+    "answer": "buyed",
+    "why": "Buy tidak beraturan. bentuk lampau (simple past)-nya bought, bukan buy yang diberi akhiran -ed."
+  },
+  {
+    "n": 32,
+    "h": "3106e24b4dc4a259",
+    "concept": "past",
+    "format": "ERROR",
+    "options": [
+      "The airport bus",
+      "stoped",
+      "near the hotel",
+      "last night"
+    ],
+    "whyWrong": {
+      "The airport bus": "The airport bus adalah satu bus dan menjadi subjek (subject); urutan katanya sudah tepat.",
+      "near the hotel": "Near (di dekat) langsung diikuti tempatnya, jadi bagian ini tepat.",
+      "last night": "Last night menunjuk malam yang sudah lewat dan dipakai tanpa kata depan; bentuknya tepat."
+    },
+    "context": "Di surel keluhan: seorang penumpang menceritakan perjalanannya.",
+    "prompt": "Mana bagian yang salah? \"The airport bus stoped near the hotel last night.\"",
+    "answer": "stoped",
+    "why": "Stop punya satu suku kata dan berakhiran vokal + konsonan, jadi huruf p digandakan sebelum -ed: stopped."
+  },
+  {
+    "n": 33,
+    "h": "870afb2a33c4d8a5",
+    "concept": "past",
+    "format": "ERROR",
+    "options": [
+      "The company",
+      "opened",
+      "a new branch",
+      "before two years"
+    ],
+    "whyWrong": {
+      "The company": "The company adalah satu perusahaan dan menjadi subjek (subject); bentuknya sudah tepat.",
+      "opened": "Open beraturan, jadi bentuk lampau (simple past)-nya memang opened.",
+      "a new branch": "A dipakai untuk satu cabang yang baru disebut, jadi bagian ini tepat."
+    },
+    "context": "Di brosur perusahaan: seorang editor memeriksa bagian sejarah.",
+    "prompt": "Mana bagian yang salah? \"The company opened a new branch before two years.\"",
+    "answer": "before two years",
+    "why": "Untuk \"dua tahun yang lalu\" dihitung dari sekarang, bahasa Inggris memakai ago sesudah lama waktunya: two years ago."
+  },
+  {
+    "n": 34,
+    "h": "1d1de0cc60dcd86d",
+    "concept": "past",
+    "format": "ERROR",
+    "options": [
+      "The accountant",
+      "payed",
+      "the electricity bill",
+      "on Tuesday"
+    ],
+    "whyWrong": {
+      "The accountant": "The accountant adalah satu orang dan menjadi subjek (subject); bentuknya sudah tepat.",
+      "the electricity bill": "The electricity bill (tagihan listrik) adalah objek yang dibayar; susunannya sudah tepat.",
+      "on Tuesday": "On dipakai sebelum nama hari, jadi bagian ini tepat."
+    },
+    "context": "Di jurnal keuangan: seorang akuntan senior memeriksa catatan stafnya.",
+    "prompt": "Mana bagian yang salah? \"The accountant payed the electricity bill on Tuesday.\"",
+    "answer": "payed",
+    "why": "Untuk makna \"membayar\", bentuk lampau (simple past) dari pay dieja paid, bukan payed."
+  },
+  {
+    "n": 35,
+    "h": "496f03b4c0312281",
+    "concept": "past",
+    "format": "ERROR",
+    "options": [
+      "The technician",
+      "came",
+      "ago three days",
+      "to repair the copier"
+    ],
+    "whyWrong": {
+      "The technician": "The technician adalah satu orang dan menjadi subjek (subject); bentuknya sudah tepat.",
+      "came": "Come tidak beraturan, dan bentuk lampau (simple past)-nya memang came.",
+      "to repair the copier": "To + bentuk dasar (base form) di sini menyatakan tujuan kedatangannya, jadi bagian ini tepat."
+    },
+    "context": "Di log perawatan: petugas gedung menulis kunjungan teknisi.",
+    "prompt": "Mana bagian yang salah? \"The technician came ago three days to repair the copier.\"",
+    "answer": "ago three days",
+    "why": "Ago diletakkan sesudah lama waktunya, bukan sebelumnya: three days ago (tiga hari yang lalu)."
+  },
+  {
+    "n": 36,
+    "h": "f05788164821ae8d",
+    "concept": "past",
+    "format": "ERROR",
+    "options": [
+      "My colleague",
+      "catched",
+      "the last train",
+      "arrived at midnight"
+    ],
+    "whyWrong": {
+      "My colleague": "My colleague adalah satu orang dan menjadi subjek (subject); bentuknya sudah tepat.",
+      "the last train": "The last train (kereta terakhir) adalah objek dari kata kerja (verb)-nya; susunannya sudah tepat.",
+      "arrived at midnight": "Arrive beraturan sehingga menjadi arrived, dan at memang dipakai sebelum midnight."
+    },
+    "context": "Di laporan perjalanan: seorang staf menulis perjalanan rekannya.",
+    "prompt": "Mana bagian yang salah? \"My colleague catched the last train and arrived at midnight.\"",
+    "answer": "catched",
+    "why": "Catch tidak beraturan. bentuk lampau (simple past)-nya caught, sekelompok dengan teach menjadi taught."
+  }
+]

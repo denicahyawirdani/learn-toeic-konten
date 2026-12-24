@@ -1,0 +1,914 @@
+[
+  {
+    "concept": "modals",
+    "format": "MCQ",
+    "diff": 950,
+    "options": [
+      "Would",
+      "Are",
+      "Does"
+    ],
+    "whyWrong": {
+      "Are": "Are tidak dipakai langsung bersama bentuk dasar (base form) seperti send. Are cocok untuk \"Are you busy?\"",
+      "Does": "Does untuk he, she, it, sedangkan subjek (subject) di sini you. Does juga menanyakan kebiasaan, bukan meminta tolong."
+    },
+    "context": "Di telepon antardivisi: seorang staf membutuhkan dokumen dari rekannya.",
+    "prompt": "____ you please send me the file?",
+    "answer": "Would",
+    "why": "\"Would you please + bentuk dasar (base form)\" adalah pola permintaan yang sopan. Would adalah kata kerja bantu modal (modal verb), jadi send tetap bentuk dasar (base form)."
+  },
+  {
+    "concept": "modals",
+    "format": "MCQ",
+    "diff": 950,
+    "options": [
+      "aren't",
+      "can't",
+      "cannot to"
+    ],
+    "whyWrong": {
+      "aren't": "Aren't cocok dengan you, tetapi sesudahnya perlu kata sifat (adjective), tempat, atau bentuk -ing. Park di sini kata kerja (verb) dalam bentuk dasar (base form).",
+      "cannot to": "Cannot memang bermakna \"tidak boleh\", tetapi kata kerja bantu modal (modal verb) langsung diikuti bentuk dasar (base form). To tidak dipakai di antaranya."
+    },
+    "context": "Di halaman gedung: petugas keamanan mendekati sebuah mobil.",
+    "prompt": "You ____ park here; this space is only for visitors.",
+    "answer": "can't",
+    "why": "Tempat itu khusus tamu, jadi maknanya \"tidak boleh\". Can't adalah kata kerja bantu modal (modal verb) negatif dan langsung diikuti bentuk dasar (base form) park."
+  },
+  {
+    "concept": "modals",
+    "format": "MCQ",
+    "diff": 1040,
+    "options": [
+      "leave",
+      "leaving",
+      "to leave"
+    ],
+    "whyWrong": {
+      "leave": "Bentuk dasar (base form) tanpa to dipakai langsung sesudah would, misalnya \"Would you leave?\" Di sini ada like, sehingga perlu to.",
+      "leaving": "Like bisa diikuti bentuk -ing saat bicara kegemaran, misalnya \"I like reading\". Untuk tawaran dengan would like, dipakai to + bentuk dasar (base form)."
+    },
+    "context": "Di telepon: resepsionis menerima panggilan untuk direktur yang sedang keluar.",
+    "prompt": "Would you like ____ a message?",
+    "answer": "to leave",
+    "why": "Would like berarti \"ingin\" dengan nada sopan. Bila yang diinginkan sebuah tindakan, polanya would like + to + bentuk dasar (base form): to leave."
+  },
+  {
+    "concept": "modals",
+    "format": "MCQ",
+    "diff": 1040,
+    "options": [
+      "might",
+      "are",
+      "do"
+    ],
+    "whyWrong": {
+      "are": "Are sudah merupakan bentuk be. \"Are be\" menumpuk be dua kali; pilih \"We are late\" atau \"We might be late\".",
+      "do": "Do tidak dipakai untuk membantu be di kalimat pernyataan. Selain itu do tidak membawa makna \"mungkin\"."
+    },
+    "context": "Di dalam taksi: seorang staf menelepon rekannya yang sudah di ruang rapat.",
+    "prompt": "We ____ be late because traffic is heavy, so please start without us.",
+    "answer": "might",
+    "why": "Might menyatakan kemungkinan: \"mungkin kami terlambat\". Sesudah kata kerja bantu modal (modal verb) dipakai bentuk dasar (base form), yaitu be."
+  },
+  {
+    "concept": "modals",
+    "format": "MCQ",
+    "diff": 1050,
+    "options": [
+      "Would",
+      "Could",
+      "Am"
+    ],
+    "whyWrong": {
+      "Would": "Would lazim untuk meminta orang lain bertindak: \"Would you call him?\" Untuk meminta izin bagi diri sendiri (I), dipakai could, can, atau may.",
+      "Am": "Am cocok dengan I, tetapi tidak dipakai langsung bersama bentuk dasar (base form) seperti speak."
+    },
+    "context": "Di meja layanan bank: seorang nasabah ingin menyampaikan keluhan.",
+    "prompt": "____ I speak to the manager, please?",
+    "answer": "Could",
+    "why": "\"Could I + bentuk dasar (base form)\" adalah cara sopan meminta izin untuk diri sendiri. Kata please di akhir menguatkan nada permintaannya."
+  },
+  {
+    "concept": "modals",
+    "format": "MCQ",
+    "diff": 1070,
+    "options": [
+      "must",
+      "can't",
+      "should"
+    ],
+    "whyWrong": {
+      "must": "Must menyatakan keharusan yang kuat. Itu bertentangan dengan pembukanya, yang menyebut ini hanya saran.",
+      "can't": "Can't berarti \"tidak bisa\" atau \"tidak boleh\". Artinya menjadi larangan menelepon, bukan saran untuk menelepon."
+    },
+    "context": "Di ruang kerja: seorang senior memberi masukan kepada stafnya.",
+    "prompt": "It is only a suggestion, but you ____ call the client before noon.",
+    "answer": "should",
+    "why": "Should dipakai untuk saran, \"sebaiknya\". Itu sejalan dengan kalimat pembukanya: it is only a suggestion."
+  },
+  {
+    "concept": "modals",
+    "format": "MCQ",
+    "diff": 1080,
+    "options": [
+      "must",
+      "might",
+      "would"
+    ],
+    "whyWrong": {
+      "might": "Might berarti \"mungkin\", jadi memakai helm terdengar belum pasti. Aturan keselamatan memerlukan kata yang menyatakan keharusan.",
+      "would": "Would dipakai untuk pengandaian atau permintaan sopan. Kata itu tidak menyatakan aturan yang berlaku di area ini."
+    },
+    "context": "Di pintu masuk proyek bangunan: petugas menyerahkan perlengkapan kepada tamu.",
+    "prompt": "Guests ____ wear a hard hat in this area; it is a safety rule.",
+    "answer": "must",
+    "why": "Must menyatakan keharusan. Bagian \"it is a safety rule\" menunjukkan bahwa memakai helm adalah aturan, bukan pilihan."
+  },
+  {
+    "concept": "modals",
+    "format": "MCQ",
+    "diff": 1100,
+    "options": [
+      "may",
+      "mustn't",
+      "should"
+    ],
+    "whyWrong": {
+      "may": "May di sini berarti \"boleh\". Itu bertentangan dengan bagian pertama, yang membatasi pintu untuk pegawai.",
+      "should": "Should berarti \"sebaiknya\", sehingga tamu justru disarankan memakai pintu itu. Artinya berlawanan dengan staff only."
+    },
+    "context": "Di bandara: seorang petugas memberi arahan di depan ruang kru.",
+    "prompt": "This door is for staff only, so visitors ____ use it.",
+    "answer": "mustn't",
+    "why": "For staff only berarti hanya untuk pegawai, jadi tamu dilarang memakainya. Mustn't menyatakan larangan yang tegas."
+  },
+  {
+    "concept": "modals",
+    "format": "MCQ",
+    "diff": 1120,
+    "options": [
+      "must",
+      "should",
+      "can't"
+    ],
+    "whyWrong": {
+      "must": "Must berarti \"harus\". Kata so menghubungkan sebab dan akibat, dan rapat pukul tiga bukan sebab untuk tinggal sampai pukul empat.",
+      "should": "Should berarti \"sebaiknya\". Sarannya tidak masuk akal di sini, karena pukul tiga ia sudah punya rapat lain."
+    },
+    "context": "Di meja sekretaris: seorang tamu meminta waktu lebih lama.",
+    "prompt": "The manager has another meeting at three, so she ____ stay until four.",
+    "answer": "can't",
+    "why": "Ada rapat lain pukul tiga, sehingga tinggal sampai pukul empat tidak mungkin. Can't menyatakan ketidakmungkinan itu."
+  },
+  {
+    "concept": "modals",
+    "format": "MCQ",
+    "diff": 1060,
+    "options": [
+      "would",
+      "is",
+      "does"
+    ],
+    "whyWrong": {
+      "is": "\"It is better\" benar tanpa be. Di sini be sudah tertulis sesudah titik kosong, jadi is membuat bentuk be menjadi ganda.",
+      "does": "Does cocok dengan it, tetapi membantu kata kerja (verb) biasa, bukan be, di kalimat pernyataan seperti ini."
+    },
+    "context": "Di rapat perencanaan: tim kekurangan ahli untuk proyek barunya.",
+    "prompt": "In that case, it ____ be better to hire a consultant.",
+    "answer": "would",
+    "why": "Would + be menyampaikan pendapat dengan halus: \"akan lebih baik\". Sesudah kata kerja bantu modal (modal verb), be tetap bentuk dasar (base form)."
+  },
+  {
+    "concept": "modals",
+    "format": "MCQ",
+    "diff": 1150,
+    "options": [
+      "can't",
+      "must",
+      "shouldn't"
+    ],
+    "whyWrong": {
+      "can't": "Can't be berarti \"tidak mungkin ada\". Padahal komputer yang menyala dan tas yang ada justru menunjukkan sebaliknya.",
+      "shouldn't": "Shouldn't be berarti \"seharusnya tidak ada\". Bukti sesudah titik koma mendukung bahwa ia ada, bukan sebaliknya."
+    },
+    "context": "Di koridor kantor: dua rekan mencari kepala bagian mereka.",
+    "prompt": "She ____ be in the office; her computer is on and her bag is here.",
+    "answer": "must",
+    "why": "Ada bukti kuat: komputernya menyala dan tasnya ada. Must di sini berarti \"pasti\", kesimpulan dari bukti."
+  },
+  {
+    "concept": "modals",
+    "format": "MCQ",
+    "diff": 1160,
+    "options": [
+      "Could",
+      "Are",
+      "Would"
+    ],
+    "whyWrong": {
+      "Could": "Could memang sopan, tetapi polanya \"Could you close the window?\" Kata mind dalam ungkapan ini berpasangan dengan would atau do.",
+      "Are": "Are cocok dengan you, tetapi mind di sini kata kerja (verb) dalam bentuk dasar (base form). Be tidak dipakai langsung sebelum bentuk itu."
+    },
+    "context": "Di ruang rapat yang bising: seorang peserta sulit mendengar pembicara.",
+    "prompt": "It is noisy outside. ____ you mind closing the window?",
+    "answer": "Would",
+    "why": "\"Would you mind + bentuk -ing\" adalah ungkapan tetap untuk meminta tolong dengan sopan, harfiahnya \"apakah kamu keberatan\"."
+  },
+  {
+    "concept": "modals",
+    "format": "MCQ",
+    "diff": 1200,
+    "options": [
+      "stay",
+      "to stay",
+      "staying"
+    ],
+    "whyWrong": {
+      "to stay": "To dipakai sesudah would like atau would prefer. Would rather berbeda: langsung diikuti bentuk dasar (base form).",
+      "staying": "Bentuk -ing cocok sesudah prefer, misalnya \"I prefer staying.\" Sesudah would rather dengan subjek (subject) yang sama dipakai bentuk dasar (base form)."
+    },
+    "context": "Di hotel sesudah hari konferensi yang panjang: seorang peserta menolak ajakan.",
+    "prompt": "I would rather ____ at the hotel than go out tonight.",
+    "answer": "stay",
+    "why": "Would rather berarti \"lebih suka\" dan diikuti bentuk dasar (base form) tanpa to. Bagian sesudah than pun memakai bentuk dasar (base form): go."
+  },
+  {
+    "concept": "modals",
+    "format": "WHY",
+    "diff": 960,
+    "options": [
+      "Karena it dianggap jamak di kalimat ini",
+      "Karena sesudah would dipakai bentuk dasar, dan bentuk dasar dari is adalah be",
+      "Karena helpful adalah kata kerja"
+    ],
+    "whyWrong": {
+      "Karena it dianggap jamak di kalimat ini": "It tunggal (singular), dan tanpa would pasangannya is. Bentuk be muncul karena ada would, bukan karena jumlah subjek (subject).",
+      "Karena helpful adalah kata kerja": "Helpful (bermanfaat) adalah kata sifat (adjective). Ia tidak menentukan pilihan antara be dan is."
+    },
+    "context": "Di surel resmi: seorang staf magang memeriksa tulisannya.",
+    "prompt": "Kenapa \"It would be helpful\" memakai be, bukan is?",
+    "answer": "Karena sesudah would dipakai bentuk dasar, dan bentuk dasar dari is adalah be",
+    "why": "Bandingkan \"It is helpful\" dan \"It would be helpful\". Would adalah kata kerja bantu modal (modal verb). Sesudahnya kata kerja (verb) memakai bentuk dasar (base form), jadi is kembali menjadi be."
+  },
+  {
+    "concept": "modals",
+    "format": "WHY",
+    "diff": 1030,
+    "options": [
+      "Karena \"Do you want some tea?\" salah tata bahasanya",
+      "Karena would menunjukkan bahwa tehnya sudah diminum",
+      "Karena would membuat tawarannya lebih halus dan tidak langsung"
+    ],
+    "whyWrong": {
+      "Karena \"Do you want some tea?\" salah tata bahasanya": "\"Do you want ...?\" tersusun benar: do + subjek (subject) + bentuk dasar (base form). Bedanya hanya nada, dan kalimat itu wajar di antara teman.",
+      "Karena would menunjukkan bahwa tehnya sudah diminum": "Would di sini tidak menunjuk masa lalu. Tehnya baru ditawarkan, dan would melembutkan tawaran itu."
+    },
+    "context": "Di ruang tamu kantor: seorang resepsionis menyambut klien penting.",
+    "prompt": "Kenapa \"Would you like some tea?\" biasanya terdengar lebih sopan daripada \"Do you want some tea?\"",
+    "answer": "Karena would membuat tawarannya lebih halus dan tidak langsung",
+    "why": "Keduanya menawarkan teh dan sama-sama benar. Would like terdengar lebih halus, sehingga lazim dipakai kepada tamu atau klien."
+  },
+  {
+    "concept": "modals",
+    "format": "WHY",
+    "diff": 1050,
+    "options": [
+      "Karena sesudah can dipakai bentuk dasar, juga untuk he, she, it",
+      "Karena he di sini berarti banyak orang",
+      "Karena a truck adalah benda tunggal"
+    ],
+    "whyWrong": {
+      "Karena he di sini berarti banyak orang": "He di sini menunjuk satu orang. Tanpa can, pasangannya memang drives, jadi yang mengubah bentuknya adalah can.",
+      "Karena a truck adalah benda tunggal": "A truck adalah objeknya. Bentuk kata kerja (verb) tidak mengikuti jumlah objek."
+    },
+    "context": "Di lowongan kerja: bagian personalia menyebutkan keahlian seorang pelamar.",
+    "prompt": "Kenapa \"He can drive a truck\" memakai drive, bukan drives?",
+    "answer": "Karena sesudah can dipakai bentuk dasar, juga untuk he, she, it",
+    "why": "Bandingkan \"He drives a truck\" dan \"He can drive a truck\". Can adalah kata kerja bantu modal (modal verb); sesudahnya kata kerja (verb) tidak diberi -s."
+  },
+  {
+    "concept": "modals",
+    "format": "WHY",
+    "diff": 1090,
+    "options": [
+      "Karena might not tidak bisa dipakai dengan you",
+      "Karena mustn't menyatakan larangan, sedangkan might not hanya kemungkinan",
+      "Karena smoke hanya bisa dipakai sesudah must"
+    ],
+    "whyWrong": {
+      "Karena might not tidak bisa dipakai dengan you": "Might not bisa dipakai dengan semua subjek (subject): \"You might not need it.\" Yang membuatnya tidak cocok adalah maknanya.",
+      "Karena smoke hanya bisa dipakai sesudah must": "Smoke dalam bentuk dasar (base form) bisa mengikuti kata kerja bantu modal (modal verb) mana pun, misalnya can atau may. Pilihannya bergantung pada makna."
+    },
+    "context": "Di pompa bensin: penyelia menjelaskan papan peringatan kepada pegawai baru.",
+    "prompt": "Kenapa papan bertulisan \"You mustn't smoke here\" memakai mustn't, bukan might not?",
+    "answer": "Karena mustn't menyatakan larangan, sedangkan might not hanya kemungkinan",
+    "why": "Mustn't smoke berarti \"dilarang merokok\". Might not smoke berarti \"mungkin tidak merokok\", sehingga tidak cocok untuk papan aturan."
+  },
+  {
+    "concept": "modals",
+    "format": "WHY",
+    "diff": 1130,
+    "options": [
+      "Karena liftnya sudah ditahan tadi",
+      "Karena can tidak bisa dipakai untuk bertanya",
+      "Karena could di sini membuat permintaan lebih sopan, bukan menandai waktu lampau"
+    ],
+    "whyWrong": {
+      "Karena liftnya sudah ditahan tadi": "Kata please dan bentuk permintaannya menunjukkan bahwa liftnya belum ditahan. Could tidak selalu bicara tentang masa lalu.",
+      "Karena can tidak bisa dipakai untuk bertanya": "Can juga bisa dipakai: \"Can you hold the elevator?\" Kalimat itu benar, hanya sedikit lebih langsung."
+    },
+    "context": "Di lobi gedung: seorang kurir membawa kotak besar menuju lift.",
+    "prompt": "Kenapa \"Could you hold the elevator, please?\" memakai could, padahal permintaannya untuk sekarang?",
+    "answer": "Karena could di sini membuat permintaan lebih sopan, bukan menandai waktu lampau",
+    "why": "\"Can you ...?\" dan \"Could you ...?\" sama-sama bisa meminta tolong saat ini. Could terdengar lebih halus."
+  },
+  {
+    "concept": "modals",
+    "format": "WHY",
+    "diff": 1180,
+    "options": [
+      "Karena might berarti mungkin, sedangkan must berarti hampir pasti",
+      "Karena must hanya bisa menyatakan kewajiban",
+      "Karena might dipakai untuk kejadian yang sudah lewat"
+    ],
+    "whyWrong": {
+      "Karena must hanya bisa menyatakan kewajiban": "Must juga bisa menyatakan kesimpulan yang kuat: \"She must be tired.\" Di sini must tidak dipilih karena resepsionisnya belum mengecek, jadi ia belum yakin.",
+      "Karena might dipakai untuk kejadian yang sudah lewat": "Might be di sini tentang keadaan sekarang: mungkin ia sedang makan siang. Kata itu menandai kemungkinan."
+    },
+    "context": "Di meja resepsionis: seorang tamu mencari Ms. Lin.",
+    "prompt": "Resepsionis belum mengecek jadwal Ms. Lin. Kenapa ia berkata \"She might be at lunch\", bukan \"She must be at lunch\"?",
+    "answer": "Karena might berarti mungkin, sedangkan must berarti hampir pasti",
+    "why": "Might menunjukkan pembicara hanya menduga. Must be dipakai bila ada bukti kuat sehingga pembicara merasa yakin."
+  },
+  {
+    "concept": "modals",
+    "format": "REWRITE",
+    "diff": 950,
+    "options": [
+      "I would like reserve a room for two.",
+      "I would like to reserve a room for two.",
+      "I would liking to reserve a room for two."
+    ],
+    "whyWrong": {
+      "I would like reserve a room for two.": "Reserve langsung menempel pada like, padahal would like memerlukan to sebelum kata kerja (verb) berikutnya.",
+      "I would liking to reserve a room for two.": "Would adalah kata kerja bantu modal (modal verb), jadi kata kerja (verb) sesudahnya memakai bentuk dasar (base form) like, bukan bentuk -ing liking."
+    },
+    "context": "Di telepon hotel: seorang calon tamu menghubungi bagian pemesanan.",
+    "prompt": "Mana kalimat yang benar? Posisi: saya ingin memesan kamar untuk dua orang.",
+    "answer": "I would like to reserve a room for two.",
+    "why": "Would like (ingin, sopan) diikuti to + bentuk dasar (base form) bila yang diinginkan sebuah tindakan: to reserve."
+  },
+  {
+    "concept": "modals",
+    "format": "REWRITE",
+    "diff": 980,
+    "options": [
+      "Can your assistant speaks Japanese?",
+      "Does your assistant can speak Japanese?",
+      "Can your assistant speak Japanese?"
+    ],
+    "whyWrong": {
+      "Can your assistant speaks Japanese?": "Speaks cocok tanpa can: \"She speaks Japanese.\" Sesudah can, -s tidak dipakai.",
+      "Does your assistant can speak Japanese?": "Can sudah berfungsi sebagai kata bantu (auxiliary verb) untuk bertanya. Does tidak ditambahkan lagi di depannya."
+    },
+    "context": "Di persiapan kunjungan tamu dari Tokyo: panitia mencari penerjemah.",
+    "prompt": "Mana kalimat yang benar? Posisi: bisakah asistenmu berbicara bahasa Jepang?",
+    "answer": "Can your assistant speak Japanese?",
+    "why": "Can adalah kata kerja bantu modal (modal verb) dan pindah ke depan untuk bertanya. kata kerja (verb) speak tetap bentuk dasar (base form), walaupun subjek (subject)-nya satu orang."
+  },
+  {
+    "concept": "modals",
+    "format": "REWRITE",
+    "diff": 1040,
+    "options": [
+      "Visitors must show their passes.",
+      "Visitors must to show their passes.",
+      "Visitors must showing their passes."
+    ],
+    "whyWrong": {
+      "Visitors must to show their passes.": "To dipakai pada have to, misalnya \"have to show\". Must langsung diikuti bentuk dasar (base form) tanpa to.",
+      "Visitors must showing their passes.": "Showing adalah bentuk -ing. Sesudah must dipakai bentuk dasar (base form), yaitu show."
+    },
+    "context": "Di gerbang pabrik: penjaga membacakan aturan masuk.",
+    "prompt": "Mana kalimat yang benar? Posisi: pengunjung harus menunjukkan kartu tamu mereka.",
+    "answer": "Visitors must show their passes.",
+    "why": "Must adalah kata kerja bantu modal (modal verb) yang menyatakan keharusan dan langsung diikuti bentuk dasar (base form): show."
+  },
+  {
+    "concept": "modals",
+    "format": "REWRITE",
+    "diff": 1070,
+    "options": [
+      "You don't should leave your bag here.",
+      "You shouldn't leave your bag here.",
+      "You shouldn't to leave your bag here."
+    ],
+    "whyWrong": {
+      "You don't should leave your bag here.": "Should membentuk negatifnya sendiri dengan not. Don't tidak dipakai bersama kata kerja bantu modal (modal verb) seperti should.",
+      "You shouldn't to leave your bag here.": "To tidak dipakai sesudah should atau shouldn't. kata kerja (verb)-nya langsung bentuk dasar (base form) leave."
+    },
+    "context": "Di stasiun: seorang petugas menegur penumpang di peron.",
+    "prompt": "Mana kalimat yang benar? Posisi: kamu sebaiknya tidak meninggalkan tasmu di sini.",
+    "answer": "You shouldn't leave your bag here.",
+    "why": "Should menyatakan saran. Negatifnya should + not, lalu langsung diikuti bentuk dasar (base form): leave."
+  },
+  {
+    "concept": "modals",
+    "format": "REWRITE",
+    "diff": 1100,
+    "options": [
+      "Could you telling me the price?",
+      "Do you could tell me the price?",
+      "Could you tell me the price?"
+    ],
+    "whyWrong": {
+      "Could you telling me the price?": "Telling adalah bentuk -ing. Sesudah could dan subjek (subject)-nya dipakai bentuk dasar (base form) tell.",
+      "Do you could tell me the price?": "Could adalah kata kerja bantu modal (modal verb) yang bisa pindah ke depan sendiri untuk bertanya. Do tidak diperlukan."
+    },
+    "context": "Di toko elektronik: seorang pembeli bertanya kepada pramuniaga.",
+    "prompt": "Mana kalimat yang benar? Posisi: bisakah Anda memberi tahu saya harganya?",
+    "answer": "Could you tell me the price?",
+    "why": "Could di depan subjek (subject) you membentuk permintaan sopan, lalu kata kerja (verb) tell memakai bentuk dasar (base form)."
+  },
+  {
+    "concept": "modals",
+    "format": "REWRITE",
+    "diff": 1140,
+    "options": [
+      "The shipment might not arrive today.",
+      "The shipment doesn't might arrive today.",
+      "The shipment might not arrives today."
+    ],
+    "whyWrong": {
+      "The shipment doesn't might arrive today.": "Might membentuk negatif dengan not di belakangnya. Doesn't tidak dipakai bersama kata kerja bantu modal (modal verb).",
+      "The shipment might not arrives today.": "Arrives memakai -s seperti kalimat biasa dengan it. Sesudah might not, kata kerja (verb)-nya bentuk dasar (base form) arrive."
+    },
+    "context": "Di ruang logistik: seorang koordinator melihat badai di peta cuaca.",
+    "prompt": "Mana kalimat yang benar? Posisi: kiriman itu mungkin tidak tiba hari ini.",
+    "answer": "The shipment might not arrive today.",
+    "why": "Might menyatakan \"mungkin\". Not diletakkan sesudah might, lalu diikuti bentuk dasar (base form) arrive."
+  },
+  {
+    "concept": "modals",
+    "format": "REWRITE",
+    "diff": 1200,
+    "options": [
+      "Where you would like to sit?",
+      "Where would you like to sit?",
+      "Where would you like sit?"
+    ],
+    "whyWrong": {
+      "Where you would like to sit?": "Urutan ini cocok di dalam kalimat lain, misalnya \"Tell me where you would like to sit.\" Dalam pertanyaan langsung, would mendahului you.",
+      "Where would you like sit?": "Would like memerlukan to sebelum tindakan yang diinginkan. Yang hilang di sini adalah to sebelum sit."
+    },
+    "context": "Di restoran: seorang pelayan menyambut tamu yang baru masuk.",
+    "prompt": "Mana kalimat yang benar? Posisi: di mana Anda ingin duduk?",
+    "answer": "Where would you like to sit?",
+    "why": "Sesudah where, would diletakkan sebelum subjek (subject) you. Lalu would like diikuti to + bentuk dasar (base form): to sit."
+  },
+  {
+    "concept": "modals",
+    "format": "ERROR",
+    "diff": 960,
+    "options": [
+      "Would",
+      "you",
+      "to close",
+      "the window"
+    ],
+    "whyWrong": {
+      "Would": "Would di depan subjek (subject) membuka permintaan sopan; bagian ini tepat.",
+      "you": "You adalah orang yang dimintai tolong, dan letaknya sesudah would sudah tepat.",
+      "the window": "The window adalah objek dari tindakan menutup; the menunjuk jendela yang sudah jelas."
+    },
+    "context": "Di ruang rapat: seorang staf memeriksa tulisan untuk poster kantor.",
+    "prompt": "Mana bagian yang salah? \"Would you to close the window, please?\"",
+    "answer": "to close",
+    "why": "Sesudah would dan subjek (subject) you, kata kerja (verb) langsung memakai bentuk dasar (base form) tanpa to: close."
+  },
+  {
+    "concept": "modals",
+    "format": "ERROR",
+    "diff": 1040,
+    "options": [
+      "I",
+      "would",
+      "like order",
+      "two coffees"
+    ],
+    "whyWrong": {
+      "I": "I adalah subjek (subject) dan letaknya di awal kalimat sudah tepat.",
+      "would": "Would bersama like membentuk keinginan yang sopan; bagian ini tepat.",
+      "two coffees": "Coffees lazim dipakai untuk \"dua cangkir kopi\" saat memesan, jadi bagian ini tepat."
+    },
+    "context": "Di konter kafe: seorang barista membaca pesanan lewat aplikasi.",
+    "prompt": "Mana bagian yang salah? \"I would like order two coffees.\"",
+    "answer": "like order",
+    "why": "Would like memerlukan to sebelum kata kerja (verb) berikutnya: like to order. Di sini to hilang."
+  },
+  {
+    "concept": "modals",
+    "format": "ERROR",
+    "diff": 1110,
+    "options": [
+      "Our technician",
+      "will can",
+      "help you",
+      "after lunch"
+    ],
+    "whyWrong": {
+      "Our technician": "Our technician adalah satu orang dan menjadi subjek (subject); bentuknya sudah tepat.",
+      "help you": "Help dalam bentuk dasar (base form) memang bentuk yang dipakai sesudah kata kerja bantu modal (modal verb), dan you adalah objeknya.",
+      "after lunch": "After lunch menyebut waktu dan tidak memerlukan the, jadi bagian ini tepat."
+    },
+    "context": "Di pusat bantuan: seorang petugas mengetik balasan untuk pengguna.",
+    "prompt": "Mana bagian yang salah? \"Our technician will can help you after lunch.\"",
+    "answer": "will can",
+    "why": "Dua kata kerja bantu modal (modal verb) tidak dipakai berurutan dalam bahasa Inggris baku. Untuk \"akan bisa\" pakai will be able to, atau cukup can."
+  },
+  {
+    "concept": "modals",
+    "format": "ERROR",
+    "diff": 1140,
+    "options": [
+      "All visitors",
+      "must signs",
+      "the guest book",
+      "at the front desk"
+    ],
+    "whyWrong": {
+      "All visitors": "All diikuti kata benda (noun) jamak (plural), dan visitors memang memakai -s, jadi bagian ini tepat.",
+      "the guest book": "The guest book (buku tamu) adalah objek yang ditandatangani; susunannya tepat.",
+      "at the front desk": "At dipakai untuk titik lokasi seperti the front desk, jadi bagian ini tepat."
+    },
+    "context": "Di lobi kantor pusat: petugas menyusun papan petunjuk baru.",
+    "prompt": "Mana bagian yang salah? \"All visitors must signs the guest book at the front desk.\"",
+    "answer": "must signs",
+    "why": "Sesudah kata kerja bantu modal (modal verb) must, kata kerja (verb) memakai bentuk dasar (base form) tanpa -s: must sign."
+  },
+  {
+    "concept": "conditionals",
+    "format": "MCQ",
+    "diff": 960,
+    "options": [
+      "will cancel",
+      "would cancel",
+      "canceled"
+    ],
+    "whyWrong": {
+      "would cancel": "Would dipakai bila syaratnya pengandaian, misalnya \"If it snowed ...\" Di sini klausa if memakai snows, kemungkinan nyata.",
+      "canceled": "Canceled adalah bentuk lampau (simple past), untuk kejadian yang sudah terjadi. Akibat di kalimat ini baru terjadi besok, jika turun salju."
+    },
+    "context": "Di kantor biro wisata: pemandu membaca prakiraan cuaca.",
+    "prompt": "If it snows tomorrow, we ____ the tour.",
+    "answer": "will cancel",
+    "why": "Salju besok mungkin saja terjadi. Untuk kemungkinan nyata, klausa if memakai bentuk kini (snows), dan akibatnya will + bentuk dasar (base form)."
+  },
+  {
+    "concept": "conditionals",
+    "format": "MCQ",
+    "diff": 1000,
+    "options": [
+      "submits",
+      "submit",
+      "will submit"
+    ],
+    "whyWrong": {
+      "submits": "Submits memakai -s untuk he, she, it. subjek (subject) klausa ini you, jadi kata kerja (verb)-nya tidak diberi -s.",
+      "will submit": "Artinya memang ke masa depan, tetapi klausa syarat umumnya memakai bentuk kini. Will diletakkan di bagian akibat."
+    },
+    "context": "Di loket imigrasi: petugas menjelaskan prosedur kepada pemohon.",
+    "prompt": "Unless you ____ the form, we cannot process your visa.",
+    "answer": "submit",
+    "why": "Unless berarti \"kecuali jika\". Seperti sesudah if, klausa ini memakai bentuk kini untuk kemungkinan nyata: submit."
+  },
+  {
+    "concept": "conditionals",
+    "format": "MCQ",
+    "diff": 1060,
+    "options": [
+      "will check",
+      "check",
+      "would check"
+    ],
+    "whyWrong": {
+      "will check": "Will berpasangan dengan kemungkinan nyata: \"If we have more time, we will check ...\" Di sini klausa if memakai had.",
+      "check": "Check adalah bentuk dasar (base form), cocok untuk kebiasaan: \"If we have time, we check ...\" Pengandaian dengan had memerlukan would."
+    },
+    "context": "Di kantor penerbit: dua editor mengeluhkan tenggat yang mepet.",
+    "prompt": "If we had more time, we ____ every page again.",
+    "answer": "would check",
+    "why": "Had di sini bukan masa lalu, melainkan pengandaian: waktunya tidak ada. Akibat dari pengandaian memakai would + bentuk dasar (base form)."
+  },
+  {
+    "concept": "conditionals",
+    "format": "MCQ",
+    "diff": 1080,
+    "options": [
+      "were",
+      "is",
+      "will be"
+    ],
+    "whyWrong": {
+      "is": "Is menyatakan kemungkinan nyata dan biasanya berpasangan dengan will. Bagian akibatnya memakai would, tanda pengandaian.",
+      "will be": "Kata now menunjuk saat ini, bukan nanti. Will juga umumnya tidak dipakai di dalam klausa if yang menyatakan syarat."
+    },
+    "context": "Di ruang server: teknisi muda menghadapi gangguan saat atasannya cuti.",
+    "prompt": "If the manager ____ here now, he would know what to do.",
+    "answer": "were",
+    "why": "Kenyataannya manajer tidak ada. Untuk pengandaian tentang sekarang, klausa if memakai bentuk lampau, dan be menjadi were (dalam gaya santai juga was)."
+  },
+  {
+    "concept": "conditionals",
+    "format": "MCQ",
+    "diff": 1100,
+    "options": [
+      "will",
+      "would",
+      "are"
+    ],
+    "whyWrong": {
+      "will": "Will cocok bila klausanya \"if you lose\", kemungkinan nyata. Bentuk lost menandai pengandaian, sehingga pasangannya would.",
+      "are": "Are tidak dipakai langsung bersama bentuk dasar (base form) seperti do. Pertanyaan ini memerlukan kata kerja bantu modal (modal verb)."
+    },
+    "context": "Di pelatihan perjalanan dinas: instruktur mengajukan kasus khayalan.",
+    "prompt": "What ____ you do if you lost your passport abroad?",
+    "answer": "would",
+    "why": "Lost di klausa if menandai pengandaian, bukan kejadian sungguhan. Pertanyaan tentang akibatnya memakai would + subjek (subject) + bentuk dasar (base form)."
+  },
+  {
+    "concept": "conditionals",
+    "format": "MCQ",
+    "diff": 1130,
+    "options": [
+      "have read",
+      "would read",
+      "had read"
+    ],
+    "whyWrong": {
+      "have read": "Have read terhubung ke masa kini. Bagian akibat wouldn't have made mengandaikan masa lalu, dan pasangannya had.",
+      "would read": "Would diletakkan di bagian akibat, bukan di klausa if yang menyatakan syarat seperti ini."
+    },
+    "context": "Di ruang perakitan: penyelia membahas mesin yang terpasang terbalik.",
+    "prompt": "If you ____ the instructions, you wouldn't have made that mistake.",
+    "answer": "had read",
+    "why": "Kesalahannya sudah terjadi, jadi ini mengandaikan masa lalu yang berbeda. Klausa if memakai had + past participle (bentuk yang dipakai bersama have, has, had): had read."
+  },
+  {
+    "concept": "conditionals",
+    "format": "MCQ",
+    "diff": 1160,
+    "options": [
+      "would have caught",
+      "will catch",
+      "caught"
+    ],
+    "whyWrong": {
+      "will catch": "Will catch bicara tentang nanti. Klausa had left mengandaikan sesuatu yang sudah lewat, jadi keretanya pun sudah berangkat.",
+      "caught": "Caught sendirian menyatakan mereka benar-benar mendapat kereta itu. Akibat dari pengandaian masa lalu memerlukan would have."
+    },
+    "context": "Di peron stasiun: dua rekan melihat jadwal keberangkatan yang sudah lewat.",
+    "prompt": "If they had left earlier, they ____ the train.",
+    "answer": "would have caught",
+    "why": "Had left mengandaikan masa lalu: kenyataannya mereka tidak berangkat lebih awal. Akibat yang tidak terjadi memakai would have + past participle (bentuk yang dipakai bersama have, has, had)."
+  },
+  {
+    "concept": "conditionals",
+    "format": "MCQ",
+    "diff": 1220,
+    "options": [
+      "will fix",
+      "would have fixed",
+      "had fixed"
+    ],
+    "whyWrong": {
+      "will fix": "Will fix menunjuk masa depan. Had we known mengandaikan masa lalu yang tidak terjadi.",
+      "had fixed": "Had fixed adalah bentuk untuk klausa syaratnya. Bagian akibat memerlukan would have sebelum fixed."
+    },
+    "context": "Di ruang bawah tanah gedung: pengelola melihat kerusakan akibat air.",
+    "prompt": "Had we known about the leak, we ____ it sooner.",
+    "answer": "would have fixed",
+    "why": "Had we known sama artinya dengan \"If we had known\"; if dihilangkan dan had pindah ke depan. Akibatnya would have + past participle (bentuk yang dipakai bersama have, has, had)."
+  },
+  {
+    "concept": "conditionals",
+    "format": "WHY",
+    "diff": 1000,
+    "options": [
+      "Karena hujannya sudah pasti turun",
+      "Karena rain tidak bisa dipakai dengan will",
+      "Karena klausa if untuk kemungkinan nyata umumnya memakai bentuk kini, walaupun artinya nanti"
+    ],
+    "whyWrong": {
+      "Karena hujannya sudah pasti turun": "If justru menunjukkan bahwa hujannya belum pasti. Bentuk rains di sini bukan tanda kepastian.",
+      "Karena rain tidak bisa dipakai dengan will": "\"It will rain tomorrow\" adalah kalimat yang benar. Will hanya umumnya tidak dipakai di klausa if yang menyatakan syarat."
+    },
+    "context": "Di rapat panitia pameran luar ruang: anggota tim menulis rencana cadangan.",
+    "prompt": "Kenapa \"If it rains, we will stay inside\" memakai rains, bukan will rain?",
+    "answer": "Karena klausa if untuk kemungkinan nyata umumnya memakai bentuk kini, walaupun artinya nanti",
+    "why": "Bagian syarat memakai bentuk kini (rains), dan bagian akibat memakai will (will stay). Makna \"nanti\" sudah jelas dari will di bagian akibat."
+  },
+  {
+    "concept": "conditionals",
+    "format": "WHY",
+    "diff": 1060,
+    "options": [
+      "Karena kalimatnya pengandaian: saya tidak mungkin benar-benar menjadi kamu",
+      "Karena kejadiannya berlangsung kemarin",
+      "Karena I diperlakukan sebagai subjek jamak"
+    ],
+    "whyWrong": {
+      "Karena kejadiannya berlangsung kemarin": "Were di sini tidak menunjuk masa lalu. Nasihatnya untuk sekarang; bentuk lampau dipakai sebagai tanda pengandaian.",
+      "Karena I diperlakukan sebagai subjek jamak": "I menunjuk satu orang, yaitu pembicara. Were muncul karena pengandaian, bukan karena jumlah orangnya."
+    },
+    "context": "Di kantin: seorang rekan memberi nasihat kepada temannya yang ragu.",
+    "prompt": "Kenapa \"If I were you, I would wait\" memakai were, bukan am?",
+    "answer": "Karena kalimatnya pengandaian: saya tidak mungkin benar-benar menjadi kamu",
+    "why": "Untuk hal yang tidak nyata sekarang, bahasa Inggris memakai bentuk lampau di klausa if. Untuk be, bentuk bakunya were bagi semua subjek (subject)."
+  },
+  {
+    "concept": "conditionals",
+    "format": "WHY",
+    "diff": 1090,
+    "options": [
+      "Karena mereka punya mobil tahun lalu",
+      "Karena had menandai keadaan yang tidak nyata: sekarang mereka tidak punya mobil",
+      "Karena we berpasangan dengan had, bukan have"
+    ],
+    "whyWrong": {
+      "Karena mereka punya mobil tahun lalu": "Kalimat ini tidak bercerita tentang tahun lalu. Would drive menunjukkan akibat yang dibayangkan untuk sekarang.",
+      "Karena we berpasangan dengan had, bukan have": "Untuk kenyataan sekarang, we memakai have: \"We have a car.\" Had dipilih karena kalimatnya pengandaian."
+    },
+    "context": "Di kantor cabang kecil: dua staf menunggu bus yang belum datang.",
+    "prompt": "Kenapa \"If we had a car, we would drive to work\" memakai had, padahal bicara tentang sekarang?",
+    "answer": "Karena had menandai keadaan yang tidak nyata: sekarang mereka tidak punya mobil",
+    "why": "Dalam pengandaian tentang masa kini, bentuk lampau (simple past) di klausa if menandai jarak dari kenyataan, bukan jarak waktu. Karena itu akibatnya memakai would."
+  },
+  {
+    "concept": "conditionals",
+    "format": "WHY",
+    "diff": 1110,
+    "options": [
+      "Karena pay tidak punya bentuk negatif",
+      "Karena today hanya dipakai di kalimat positif",
+      "Karena unless sudah berarti \"jika tidak\""
+    ],
+    "whyWrong": {
+      "Karena pay tidak punya bentuk negatif": "Pay bisa dibuat negatif, misalnya \"If you don't pay today, ...\" Kalimat itu bahkan semakna dengan versi unless.",
+      "Karena today hanya dipakai di kalimat positif": "Today bisa muncul di kalimat positif maupun negatif, misalnya \"We don't work today.\" Yang berperan di sini adalah unless."
+    },
+    "context": "Di surat penawaran: seorang pembeli menanyakan maksud sebuah kalimat.",
+    "prompt": "Kenapa \"Unless you pay today, the price will go up\" tidak memakai \"don't pay\"?",
+    "answer": "Karena unless sudah berarti \"jika tidak\"",
+    "why": "Unless you pay kira-kira sama dengan \"If you don't pay\". Makna negatifnya sudah ada pada unless, jadi don't tidak diperlukan."
+  },
+  {
+    "concept": "conditionals",
+    "format": "WHY",
+    "diff": 1180,
+    "options": [
+      "Karena kesempatannya sudah lewat: ia tidak menelepon dan saya tidak membantu",
+      "Karena bantuannya sungguh terjadi",
+      "Karena would help hanya untuk subjek she"
+    ],
+    "whyWrong": {
+      "Karena bantuannya sungguh terjadi": "Pengandaian dengan had called menyatakan hal yang tidak terjadi. Kenyataannya ia tidak menelepon, jadi bantuannya pun tidak terjadi.",
+      "Karena would help hanya untuk subjek she": "Would dipakai untuk semua subjek (subject) tanpa berubah: I would, she would. Bedanya di sini adalah waktu yang diandaikan."
+    },
+    "context": "Di ruang tim dukungan: seorang teknisi menyesali kejadian minggu lalu.",
+    "prompt": "Kenapa \"If she had called, I would have helped her\" memakai would have helped, bukan would help?",
+    "answer": "Karena kesempatannya sudah lewat: ia tidak menelepon dan saya tidak membantu",
+    "why": "Would help mengandaikan sekarang atau nanti. Untuk akibat yang tidak terjadi di masa lalu, dipakai would have + past participle (bentuk yang dipakai bersama have, has, had): would have helped."
+  },
+  {
+    "concept": "conditionals",
+    "format": "WHY",
+    "diff": 1050,
+    "options": [
+      "Karena Mr. Ford yang akan menelepon",
+      "Karena bagian akibatnya berupa perintah",
+      "Karena klausa if tidak pernah bisa berpasangan dengan will"
+    ],
+    "whyWrong": {
+      "Karena Mr. Ford yang akan menelepon": "Mr. Ford berada sesudah call, jadi ia orang yang ditelepon. Yang diminta menelepon adalah pembaca instruksi.",
+      "Karena klausa if tidak pernah bisa berpasangan dengan will": "Will justru sering menjadi pasangannya: \"If it breaks, we will call him.\" Di sini will tidak muncul karena kalimatnya perintah."
+    },
+    "context": "Di ruang fotokopi: penyelia menempelkan instruksi di dekat mesin.",
+    "prompt": "Kenapa \"If the printer breaks, call Mr. Ford\" memakai call tanpa subjek dan tanpa will?",
+    "answer": "Karena bagian akibatnya berupa perintah",
+    "why": "Kalimat perintah (imperative) memakai bentuk dasar (base form) tanpa menyebut subjek (subject): \"Call Mr. Ford.\" Kalimat seperti itu bisa menjadi pasangan klausa if."
+  },
+  {
+    "concept": "conditionals",
+    "format": "REWRITE",
+    "diff": 1000,
+    "options": [
+      "If you arrives late, the guard will open the gate.",
+      "If you arrive late, the guard will opens the gate.",
+      "If you arrive late, the guard will open the gate."
+    ],
+    "whyWrong": {
+      "If you arrives late, the guard will open the gate.": "Arrives memakai -s untuk he, she, it. subjek (subject) klausa ini you, jadi bentuknya arrive.",
+      "If you arrive late, the guard will opens the gate.": "Will adalah kata kerja bantu modal (modal verb), dan sesudahnya dipakai bentuk dasar (base form). Opens seharusnya open, walaupun guard satu orang."
+    },
+    "context": "Di surat undangan konferensi: panitia memberi petunjuk kepada peserta.",
+    "prompt": "Mana kalimat yang benar? Posisi: kalau Anda datang terlambat, penjaga akan membukakan gerbang.",
+    "answer": "If you arrive late, the guard will open the gate.",
+    "why": "Kemungkinan nyata: klausa if memakai bentuk kini (arrive), dan akibatnya will + bentuk dasar (base form) (open)."
+  },
+  {
+    "concept": "conditionals",
+    "format": "REWRITE",
+    "diff": 1070,
+    "options": [
+      "If I had more time, I would help you.",
+      "If I had more time, I will help you.",
+      "If I has more time, I would help you."
+    ],
+    "whyWrong": {
+      "If I had more time, I will help you.": "Had menandai pengandaian, sedangkan will untuk kemungkinan nyata. Pasangan yang sejalan dengan had adalah would.",
+      "If I has more time, I would help you.": "Has untuk he, she, it, bukan I. Untuk pengandaian pun yang dipakai adalah bentuk lampau had."
+    },
+    "context": "Di ruang kerja: seorang staf yang sibuk menolak permintaan rekannya.",
+    "prompt": "Mana kalimat yang benar? Posisi: seandainya saya punya waktu lebih banyak, saya akan membantumu.",
+    "answer": "If I had more time, I would help you.",
+    "why": "\"Seandainya\" menandai pengandaian: waktunya tidak ada. Klausa if memakai bentuk lampau (simple past) had, dan akibatnya would + bentuk dasar (base form)."
+  },
+  {
+    "concept": "conditionals",
+    "format": "REWRITE",
+    "diff": 1130,
+    "options": [
+      "If this hotel were cheaper, we will stay longer.",
+      "If this hotel were cheaper, we would stay longer.",
+      "If this hotel be cheaper, we would stay longer."
+    ],
+    "whyWrong": {
+      "If this hotel were cheaper, we will stay longer.": "Were di klausa if menandai pengandaian. Will menandai kemungkinan nyata, jadi keduanya tidak sejalan.",
+      "If this hotel be cheaper, we would stay longer.": "Be adalah bentuk dasar (base form). Dalam pengandaian tentang masa kini, be di klausa if berubah menjadi were."
+    },
+    "context": "Di situs pemesanan: dua rekan membandingkan harga penginapan.",
+    "prompt": "Mana kalimat yang benar? Posisi: seandainya hotel ini lebih murah, kami akan tinggal lebih lama.",
+    "answer": "If this hotel were cheaper, we would stay longer.",
+    "why": "Kenyataannya hotelnya mahal, jadi ini pengandaian tentang sekarang. Klausa if memakai were, dan akibatnya would + bentuk dasar (base form)."
+  },
+  {
+    "concept": "conditionals",
+    "format": "REWRITE",
+    "diff": 1220,
+    "options": [
+      "If he had check the date, he wouldn't have missed the flight.",
+      "If he had checked the date, he won't have missed the flight.",
+      "If he had checked the date, he wouldn't have missed the flight."
+    ],
+    "whyWrong": {
+      "If he had check the date, he wouldn't have missed the flight.": "Sesudah had dalam pola ini diperlukan past participle (bentuk yang dipakai bersama have, has, had), yaitu checked. Check masih bentuk dasar (base form).",
+      "If he had checked the date, he won't have missed the flight.": "Won't have berasal dari will. Akibat dari pengandaian had checked memakai would, bentuk negatifnya wouldn't have."
+    },
+    "context": "Di kantor sesudah perjalanan yang gagal: seorang staf membicarakan rekannya.",
+    "prompt": "Mana kalimat yang benar? Posisi: seandainya ia memeriksa tanggalnya, ia tidak akan ketinggalan penerbangan itu.",
+    "answer": "If he had checked the date, he wouldn't have missed the flight.",
+    "why": "Penerbangannya sudah terlewat, jadi ini pengandaian masa lalu: had + past participle (bentuk yang dipakai bersama have, has, had) di klausa if, lalu would not have + past participle (bentuk yang dipakai bersama have, has, had)."
+  },
+  {
+    "concept": "conditionals",
+    "format": "ERROR",
+    "diff": 1130,
+    "options": [
+      "If the driver",
+      "had took",
+      "the highway",
+      "would have arrived"
+    ],
+    "whyWrong": {
+      "If the driver": "If membuka klausa syarat, dan the driver adalah subjek (subject)-nya; bagian ini tepat.",
+      "the highway": "The highway (jalan tol atau jalan raya) adalah jalan yang dipilih; bentuknya tepat.",
+      "would have arrived": "Akibat dari pengandaian masa lalu memang memakai would have + past participle (bentuk yang dipakai bersama have, has, had), dan arrived sudah tepat."
+    },
+    "context": "Di grup pesan tim: seorang rekan menjelaskan keterlambatan kemarin.",
+    "prompt": "Mana bagian yang salah? \"If the driver had took the highway, we would have arrived on time.\"",
+    "answer": "had took",
+    "why": "Sesudah had diperlukan past participle (bentuk yang dipakai bersama have, has, had). Took adalah bentuk lampau (simple past); past participle dari take adalah taken: had taken."
+  },
+  {
+    "concept": "conditionals",
+    "format": "ERROR",
+    "diff": 1090,
+    "options": [
+      "the meeting",
+      "ends early",
+      "will going",
+      "to the airport"
+    ],
+    "whyWrong": {
+      "the meeting": "The meeting adalah subjek (subject) klausa syaratnya, satu rapat; bentuknya sudah tepat.",
+      "ends early": "Klausa if untuk kemungkinan nyata memakai bentuk kini, dan the meeting (it) memang memakai -s: ends.",
+      "to the airport": "To menunjukkan arah tujuan, jadi bagian ini tepat."
+    },
+    "context": "Di surel rencana perjalanan: seorang asisten memeriksa draf untuk atasannya.",
+    "prompt": "Mana bagian yang salah? \"If the meeting ends early, we will going to the airport together.\"",
+    "answer": "will going",
+    "why": "Sesudah kata kerja bantu modal (modal verb) will dipakai bentuk dasar (base form), bukan bentuk -ing. Bentuk yang benar adalah will go."
+  }
+]
