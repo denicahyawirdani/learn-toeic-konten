@@ -16,7 +16,7 @@
     },
     "say": "They don't like the new schedule.",
     "part": 2,
-    "context": "Di ruang kerja: seorang karyawan menyampaikan keluhan tim tentang jadwal baru.",
+    "context": "Di ruang kerja: dua rekan berbincang tentang jadwal baru.",
     "answer": "They don't like the new schedule."
   },
   {
@@ -136,7 +136,7 @@
       "bordered": "Bordered adalah bentuk lampau dari kata kerja (verb) border yang berarti dibatasi atau diberi tepi. Bordered crossing terbaca penyeberangan yang diberi tepi, bukan nama pos lintas batas.",
       "borders'": "Borders' adalah bentuk kepemilikan jamak (plural possessive, milik beberapa perbatasan). Borders' crossing berarti penyeberangan milik beberapa perbatasan, bukan nama pos lintas batas, yaitu border crossing."
     },
-    "context": "Peringatan perjalanan: sebuah perusahaan ekspedisi memberi tahu sopir tentang antrean di pos lintas batas.",
+    "context": "Di jalan raya: seorang sopir truk membaca peringatan lalu lintas akhir pekan.",
     "answer": "border"
   },
   {
@@ -212,7 +212,7 @@
       "don't": "Don't adalah bentuk kini (do + not); yesterday menunjukkan kejadian sudah lewat, jadi dibutuhkan bentuk lampau didn't. Jumlah subjek tidak menentukan; didn't dipakai untuk semua subjek.",
       "did": "Did attend berarti ia hadir, padahal ia sakit; maknanya harus negatif."
     },
-    "context": "Di sekretariat: notulis menjelaskan kenapa seorang manajer tidak tercatat hadir.",
+    "context": "Di kantor: seorang staf HR menjelaskan catatan kehadiran kemarin.",
     "answer": "didn't"
   },
   {
@@ -239,20 +239,20 @@
     "concept": "past",
     "format": "MCQ",
     "diff": 1100,
-    "prompt": "The warehouse ____ receive the shipment on Monday, so the clerk phoned the supplier.",
+    "prompt": "The warehouse ____ receive the shipment on Monday, so the clerk phoned the supplier to ask where it was.",
     "options": [
       "does",
       "doesn't",
       "did",
       "didn't"
     ],
-    "why": "Petugas menelepon pemasok (phoned, bentuk lampau), jadi kejadiannya sudah lewat, dan maknanya negatif karena kiriman tidak datang. Maka didn't (did + not) + bentuk dasar receive.",
+    "why": "Petugas menelepon pemasok untuk menanyakan di mana kiriman itu, jadi kiriman tidak diterima (negatif), dan phoned menandai kejadian lampau. Maka didn't (did + not) + bentuk dasar receive.",
     "whyWrong": {
       "doesn't": "Doesn't adalah bentuk kini (does + not); kalimatnya membicarakan kejadian yang sudah lewat, ditandai clerk phoned.",
       "does": "Does bentuk kini dan bermakna positif; kejadiannya sudah lewat dan maknanya negatif.",
-      "did": "Did receive berarti kiriman diterima, padahal petugas menelepon pemasok karena kiriman tidak datang."
+      "did": "Did receive berarti kiriman diterima, padahal petugas menelepon untuk menanyakan di mana kiriman itu; maknanya jadi bertentangan."
     },
-    "context": "Di gudang: supervisor menceritakan kronologi keterlambatan barang.",
+    "context": "Di gudang: supervisor menceritakan kejadian hari Senin.",
     "answer": "didn't"
   },
   {
