@@ -1,0 +1,300 @@
+{
+ "vocab": {
+  "explain": [
+   {
+    "kind": "kelas",
+    "id": "noun",
+    "en": "noun",
+    "idn": "kata benda",
+    "def": "Nama orang, benda, tempat, atau ide. Biasanya bisa diberi artikel (a, the) dan punya bentuk jamak.",
+    "ex": [
+     "The manager signed the contract.",
+     "Manajer itu menandatangani kontrak."
+    ],
+    "hl": "manager"
+   },
+   {
+    "kind": "kelas",
+    "id": "verb",
+    "en": "verb",
+    "idn": "kata kerja",
+    "def": "Menyatakan tindakan atau keadaan, dan menjadi inti kalimat. Bentuknya berubah menurut waktu.",
+    "ex": [
+     "She sends the report every Monday.",
+     "Dia mengirim laporan setiap Senin."
+    ],
+    "hl": "sends"
+   },
+   {
+    "kind": "kelas",
+    "id": "adjective",
+    "en": "adjective",
+    "idn": "kata sifat",
+    "def": "Menjelaskan kata benda: seperti apa orang atau bendanya. Posisinya sebelum kata benda atau sesudah be.",
+    "ex": [
+     "The train is late.",
+     "Keretanya terlambat."
+    ],
+    "hl": "late"
+   },
+   {
+    "kind": "kelas",
+    "id": "adverb",
+    "en": "adverb",
+    "idn": "kata keterangan",
+    "def": "Menjelaskan kata kerja, kata sifat, atau seluruh kalimat: bagaimana, kapan, atau di mana sesuatu terjadi.",
+    "ex": [
+     "He works carefully.",
+     "Dia bekerja dengan teliti."
+    ],
+    "hl": "carefully"
+   },
+   {
+    "kind": "kelas",
+    "id": "conjunction",
+    "en": "conjunction",
+    "idn": "kata sambung",
+    "def": "Menyambung kata, frasa, atau dua klausa menjadi satu kalimat.",
+    "ex": [
+     "We stayed inside because it rained.",
+     "Kami tetap di dalam karena hujan."
+    ],
+    "hl": "because"
+   },
+   {
+    "kind": "peran",
+    "id": "subject",
+    "en": "subject",
+    "idn": "pelaku",
+    "def": "Yang melakukan atau yang dibicarakan dalam kalimat; muncul sebelum kata kerja.",
+    "ex": [
+     "The manager signed it.",
+     "Manajer itu menandatanganinya."
+    ],
+    "hl": "manager"
+   },
+   {
+    "kind": "peran",
+    "id": "object",
+    "en": "object",
+    "idn": "objek",
+    "def": "Yang dikenai tindakan kata kerja; muncul sesudah kata kerja.",
+    "ex": [
+     "She signed the contract.",
+     "Dia menandatangani kontrak itu."
+    ],
+    "hl": "contract"
+   },
+   {
+    "kind": "peran",
+    "id": "complement",
+    "en": "complement",
+    "idn": "pelengkap",
+    "def": "Bagian yang melengkapi makna kata kerja. Tanpanya kalimat terasa belum selesai.",
+    "ex": [
+     "The train is late.",
+     "Keretanya terlambat."
+    ],
+    "hl": "late"
+   },
+   {
+    "kind": "peran",
+    "id": "modifier",
+    "en": "modifier",
+    "idn": "penjelas",
+    "def": "Bagian yang menambah keterangan pada kata lain. Kalau dibuang, kalimatnya tetap utuh.",
+    "ex": [
+     "The late train arrived.",
+     "Kereta yang terlambat itu tiba."
+    ],
+    "hl": "late"
+   },
+   {
+    "kind": "peran",
+    "id": "verb",
+    "en": "verb",
+    "idn": "predikat",
+    "def": "Inti kalimat: tindakan atau keadaan.",
+    "ex": [
+     "She signed it.",
+     "Dia menandatanganinya."
+    ],
+    "hl": "signed"
+   },
+   {
+    "kind": "peran",
+    "id": "connector",
+    "en": "connector",
+    "idn": "penghubung",
+    "def": "Menghubungkan dua bagian kalimat.",
+    "ex": [
+     "We left because it rained.",
+     "Kami pergi karena hujan."
+    ],
+    "hl": "because"
+   },
+   {
+    "kind": "bentuk",
+    "id": "base",
+    "en": "base form",
+    "idn": "bentuk dasar",
+    "def": "Bentuk kata kerja seperti di kamus. Dipakai untuk present (I work), setelah to (to work), dan setelah kata bantu (can work).",
+    "ex": [
+     "They work on Fridays.",
+     "Mereka bekerja pada hari Jumat."
+    ],
+    "hl": "work"
+   },
+   {
+    "kind": "bentuk",
+    "id": "third",
+    "en": "third-person singular",
+    "idn": "orang ketiga tunggal",
+    "def": "Di present simple, kata kerja diberi -s atau -es bila pelakunya he, she, it, atau satu orang atau benda.",
+    "ex": [
+     "She works here.",
+     "Dia bekerja di sini."
+    ],
+    "hl": "works"
+   },
+   {
+    "kind": "bentuk",
+    "id": "past",
+    "en": "past form",
+    "idn": "bentuk lampau",
+    "def": "Menyatakan kejadian yang sudah selesai. Kata kerja beraturan memakai -ed, yang tak beraturan berubah bentuk (go, went).",
+    "ex": [
+     "They worked all night.",
+     "Mereka bekerja semalaman."
+    ],
+    "hl": "worked"
+   },
+   {
+    "kind": "bentuk",
+    "id": "pastpart",
+    "en": "past participle",
+    "idn": "partisip lampau",
+    "def": "Dipakai setelah have/has/had (perfect) dan dalam kalimat pasif setelah be.",
+    "ex": [
+     "They have worked here for years.",
+     "Mereka sudah bekerja di sini bertahun-tahun."
+    ],
+    "hl": "worked"
+   },
+   {
+    "kind": "bentuk",
+    "id": "ing",
+    "en": "present participle",
+    "idn": "bentuk -ing",
+    "def": "Dipakai setelah be (sedang melakukan), sebagai kata sifat, dan sebagai kata benda (gerund).",
+    "ex": [
+     "They are working now.",
+     "Mereka sedang bekerja sekarang."
+    ],
+    "hl": "working"
+   },
+   {
+    "kind": "bentuk",
+    "id": "singular",
+    "en": "singular",
+    "idn": "tunggal",
+    "def": "Bentuk tunggal: satu orang atau benda. Memakai a/an, dan kata kerja tunggal di present (is, has, works).",
+    "ex": [
+     "The assistant works here.",
+     "Asisten itu bekerja di sini."
+    ],
+    "hl": "assistant"
+   },
+   {
+    "kind": "bentuk",
+    "id": "plural",
+    "en": "plural",
+    "idn": "jamak",
+    "def": "Bentuk jamak: lebih dari satu. Umumnya ditambah -s atau -es, ada yang tak beraturan (child, children). Kata kerjanya bentuk jamak (are, have, work).",
+    "ex": [
+     "The assistants work here.",
+     "Para asisten itu bekerja di sini."
+    ],
+    "hl": "assistants"
+   },
+   {
+    "kind": "bentuk",
+    "id": "positive",
+    "en": "positive",
+    "idn": "dasar",
+    "def": "Bentuk kata sifat apa adanya, tanpa membandingkan.",
+    "ex": [
+     "This report is neat.",
+     "Laporan ini rapi."
+    ],
+    "hl": "neat"
+   },
+   {
+    "kind": "bentuk",
+    "id": "comparative",
+    "en": "comparative",
+    "idn": "bentuk lebih",
+    "def": "Membandingkan dua hal: -er atau more + kata sifat, biasanya diikuti than.",
+    "ex": [
+     "This report is neater than the last one.",
+     "Laporan ini lebih rapi daripada yang sebelumnya."
+    ],
+    "hl": "neater"
+   },
+   {
+    "kind": "bentuk",
+    "id": "superlative",
+    "en": "superlative",
+    "idn": "bentuk paling",
+    "def": "Menyatakan yang tertinggi di antara tiga hal atau lebih: -est atau most + kata sifat, memakai the.",
+    "ex": [
+     "She wrote the neatest report.",
+     "Dia menulis laporan paling rapi."
+    ],
+    "hl": "neatest"
+   }
+  ],
+  "roles": [
+   {
+    "cls": "noun",
+    "role": "subject",
+    "pola": "{w} + kata kerja"
+   },
+   {
+    "cls": "noun",
+    "role": "object",
+    "pola": "kata kerja + {w}"
+   },
+   {
+    "cls": "noun",
+    "role": "complement",
+    "pola": "be + {w}"
+   },
+   {
+    "cls": "verb",
+    "role": "verb",
+    "pola": "subject + {w}"
+   },
+   {
+    "cls": "adjective",
+    "role": "complement",
+    "pola": "be + {w}"
+   },
+   {
+    "cls": "adjective",
+    "role": "modifier",
+    "pola": "{w} + kata benda"
+   },
+   {
+    "cls": "adverb",
+    "role": "modifier",
+    "pola": "{w} + kata kerja / kata sifat, atau di akhir kalimat"
+   },
+   {
+    "cls": "conjunction",
+    "role": "connector",
+    "pola": "klausa + {w} + klausa"
+   }
+  ]
+ }
+}
