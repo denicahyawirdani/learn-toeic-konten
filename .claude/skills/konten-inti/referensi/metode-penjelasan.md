@@ -10,7 +10,7 @@ Urutan:
 
 Aturan tetap:
 - Penjelasan berbahasa Indonesia, nada "kamu" yang ngobrol; contoh kalimat dan istilah dalam bahasa Inggris.
-- Setiap kali V1, V2, atau V3 disebut, jelaskan artinya: V1 bentuk dasar, V2 bentuk lampau, V3 bentuk yang dipakai bersama be/have (past participle). Jangan menganggap V3 "bentuk lampau ketiga".
+- Setiap kali V1 sampai V5 disebut, jelaskan artinya sesuai [bentuk-kata-kerja.md](bentuk-kata-kerja.md): V1 bentuk dasar (base form), V2 bentuk lampau (simple past, bukan present tense), V3 bentuk ketiga (past participle, dipakai bersama have dan be), V4 bentuk -ing, V5 bentuk -s/-es. Pertama kali muncul di sebuah teks, tulis nomor beserta namanya dalam kurung. Jangan menganggap V3 "bentuk lampau ketiga".
 - Jangan memakai istilah tanpa penjelasan (noun, adjective, predicate, participle, gerund).
 - Jangan menulis "hafalkan" sebagai alasan; carilah pola yang bisa dipahami, dan bila memang harus dikenali per kata, katakan polanya dalam kelompok.
 - Panjang tidak dibatasi; ukurannya apakah Pelajar paham. Tapi jangan mengulang penjelasan yang sama dengan kata lain.

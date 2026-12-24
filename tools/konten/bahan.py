@@ -22,6 +22,16 @@ import json, re, sys
 PACK = "packs/core.json"
 WHO = {"Man", "Woman", "Speaker", "Narrator"}
 
+
+VKATA = {1: "dasar", 2: "lampau", 3: "ketiga|participle", 4: "ing", 5: "s|es|orang ketiga"}
+def cek_v(teks_tujuan, semua_teks):
+    """Nomor V1..V5 yang dipakai harus dijelaskan di tujuan: V<n> (... kata penjelas ...)."""
+    pesan = []
+    for n in sorted({int(x) for x in re.findall(r"\bV([1-5])\b", semua_teks)}):
+        if not re.search(rf"V{n}\s*\([^)]*({VKATA[n]})", teks_tujuan, re.I):
+            pesan.append(f"V{n} dipakai tanpa penjelasan berbentuk 'V{n} (nama bentuknya ...)' di tujuan (lihat referensi/bentuk-kata-kerja.md)")
+    return pesan
+
 def main():
     args = [a for a in sys.argv[1:] if not a.startswith("--")]
     if len(args) != 1: print(__doc__); return 2
@@ -81,6 +91,7 @@ def main():
         for k in ("name", "bab", "tujuan", "ringkas"):
             if not c.get(k): err(f"Konsep {i}: {k} kosong")
         if len(c.get("tujuan", "")) < 400: err(f"Konsep {i}: tujuan terlalu pendek (<400); mulai dari contoh yang dibandingkan lalu jelaskan kenapa")
+        for m in cek_v(c.get("tujuan", ""), " ".join([c.get("tujuan", ""), c.get("ringkas", "")] + [e.get("note", "") for e in c.get("contoh", [])])): err(f"Konsep {i}: {m}")
         pre = c.get("prereq", [])
         if not pre and i != "plural": err(f"Konsep {i}: prereq kosong; Konsep baru harus punya Prasyarat")
         for p in pre:
@@ -100,6 +111,9 @@ def main():
         if extra: err(f"ubah_konsep {i}: bidang tidak boleh diubah: {sorted(extra)} (id, prereq, kunci, nama, bab, dan soal tidak disentuh)")
         if "istilah" in u and (not u["istilah"] or any(not (x.get("id") and x.get("en") and x.get("arti")) for x in u["istilah"])): err(f"ubah_konsep {i}: istilah butuh id, en, arti (dua bahasa)")
         if "tujuan" in u and len(u["tujuan"]) < 400: err(f"ubah_konsep {i}: tujuan terlalu pendek (<400)")
+        if "tujuan" in u or "ringkas" in u or "contoh" in u:
+            tj = u.get("tujuan", cons[i]["tujuan"])
+            for m in cek_v(tj, " ".join([tj, u.get("ringkas", ""), " ".join(e.get("note", "") for e in u.get("contoh", []))])): err(f"ubah_konsep {i}: {m}")
         if "contoh" in u and any(not e.get("text") or not e.get("note") for e in u["contoh"]): err(f"ubah_konsep {i}: contoh butuh text dan note")
         if "ringkas" in u:
             miss = [k for k in cons[i].get("kunci", []) if k.lower() not in (cons[i]["name"] + " " + u["ringkas"]).lower()]
