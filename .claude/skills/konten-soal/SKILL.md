@@ -7,7 +7,9 @@ description: Dipakai bersama konten-inti saat AI membuat Soal teks baru (pilihan
 
 Ikuti alur di `konten-inti`; skill ini mengisi langkah 1 dan 3 (acuan dan draf). Satu tiket ≤ 60 Soal untuk satu Konsep.
 
-Di luar cakupan skill ini (berhenti dan laporkan): Soal LISTEN (butuh audio, skill `konten-dengar` belum ada), Soal yang bergantung Bacaan, Templat (`templates` di paket), dan Konsep baru (butuh penjelasan dan Prasyarat; skill `konten-penjelasan` belum ada).
+Di luar cakupan skill ini: Soal LISTEN (pakai `konten-dengar`), Soal yang bergantung Bacaan (`konten-bacaan`), Templat (`templates` di paket; berhenti dan laporkan), dan Konsep baru (`konten-penjelasan`).
+
+Sebelum menulis, ikuti langkah 0 `konten-inti` ([peta-dan-posisi.md](../konten-inti/referensi/peta-dan-posisi.md)): `peta.py` menentukan Konsep, subtopik, kontras kata (do/does/did, doesn't, dst.), Format, dan pita `diff`. Soal "kenapa memakai A bukan B" memakai Format WHY.
 
 ## Langkah 1: acuan
 

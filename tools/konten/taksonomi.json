@@ -1,0 +1,567 @@
+{
+ "_catatan": "Subtopik dihitung dari teks prompt + pilihan + kunci Soal (bukan penjelasan). 'cocok' = regex tanpa huruf besar/kecil. 'target' = jumlah Soal minimal per subtopik. Konsep tanpa entri hanya dinilai lewat jumlah, format, dan kesulitan.",
+ "profil": {
+  "grammar": {
+   "MCQ": [
+    0.3,
+    0.6
+   ],
+   "WHY": [
+    0.1,
+    0.3
+   ],
+   "ERROR": [
+    0.08,
+    0.25
+   ],
+   "REWRITE": [
+    0.05,
+    0.2
+   ],
+   "TYPE": [
+    0.0,
+    0.1
+   ],
+   "LISTEN": [
+    0.08,
+    0.25
+   ]
+  },
+  "kosakata": {
+   "MCQ": [
+    0.35,
+    0.7
+   ],
+   "WHY": [
+    0.08,
+    0.3
+   ],
+   "ERROR": [
+    0.0,
+    0.15
+   ],
+   "REWRITE": [
+    0.0,
+    0.2
+   ],
+   "TYPE": [
+    0.0,
+    0.1
+   ],
+   "LISTEN": [
+    0.08,
+    0.3
+   ]
+  }
+ },
+ "profil_konsep": {
+  "paraphrase": "kosakata",
+  "collocations": "kosakata",
+  "vocab_travel": "kosakata",
+  "vocab_workplace": "kosakata",
+  "vocab_business": "kosakata",
+  "wordfamily": "kosakata",
+  "phrasalverbs": "kosakata"
+ },
+ "kontras": {
+  "_catatan": "Kata yang sering dipertukarkan. Soal dianggap membahas pasangan A/B bila A dan B sama-sama muncul di pilihan jawaban atau di prompt WHY. Target per pasangan; dihitung dua arah. 'pasangan' = hanya pasangan yang bermakna dipertukarkan (tak ada pasangan tak bermakna seperti do vs doesn't); matriks penuh tetap ditampilkan untuk dilihat.",
+  "grup": [
+   {
+    "id": "bantu-do",
+    "nama": "do / does / did dan bentuk negatifnya",
+    "kata": [
+     "do",
+     "does",
+     "did",
+     "don't",
+     "doesn't",
+     "didn't"
+    ],
+    "target": 12,
+    "pasangan": [
+     [
+      "do",
+      "does"
+     ],
+     [
+      "do",
+      "did"
+     ],
+     [
+      "does",
+      "did"
+     ],
+     [
+      "don't",
+      "doesn't"
+     ],
+     [
+      "don't",
+      "didn't"
+     ],
+     [
+      "doesn't",
+      "didn't"
+     ],
+     [
+      "do",
+      "don't"
+     ],
+     [
+      "does",
+      "doesn't"
+     ],
+     [
+      "did",
+      "didn't"
+     ]
+    ]
+   },
+   {
+    "id": "bantu-be",
+    "nama": "bentuk be",
+    "kata": [
+     "am",
+     "is",
+     "are",
+     "was",
+     "were",
+     "isn't",
+     "aren't",
+     "wasn't",
+     "weren't"
+    ],
+    "target": 8,
+    "pasangan": [
+     [
+      "am",
+      "is"
+     ],
+     [
+      "is",
+      "are"
+     ],
+     [
+      "am",
+      "are"
+     ],
+     [
+      "was",
+      "were"
+     ],
+     [
+      "is",
+      "was"
+     ],
+     [
+      "are",
+      "were"
+     ],
+     [
+      "is",
+      "isn't"
+     ],
+     [
+      "are",
+      "aren't"
+     ],
+     [
+      "was",
+      "wasn't"
+     ],
+     [
+      "were",
+      "weren't"
+     ]
+    ]
+   },
+   {
+    "id": "bantu-have",
+    "nama": "have / has / had",
+    "kata": [
+     "have",
+     "has",
+     "had",
+     "haven't",
+     "hasn't",
+     "hadn't"
+    ],
+    "target": 8,
+    "pasangan": [
+     [
+      "have",
+      "has"
+     ],
+     [
+      "has",
+      "had"
+     ],
+     [
+      "have",
+      "had"
+     ],
+     [
+      "have",
+      "haven't"
+     ],
+     [
+      "has",
+      "hasn't"
+     ]
+    ]
+   },
+   {
+    "id": "bantu-modal",
+    "nama": "will / would / can / could / should / must",
+    "kata": [
+     "will",
+     "would",
+     "can",
+     "could",
+     "should",
+     "must",
+     "may",
+     "might",
+     "won't"
+    ],
+    "target": 6,
+    "pasangan": [
+     [
+      "will",
+      "would"
+     ],
+     [
+      "can",
+      "could"
+     ],
+     [
+      "will",
+      "won't"
+     ],
+     [
+      "should",
+      "must"
+     ],
+     [
+      "may",
+      "might"
+     ],
+     [
+      "would",
+      "could"
+     ],
+     [
+      "can",
+      "should"
+     ]
+    ]
+   }
+  ]
+ },
+ "subtopik": {
+  "simplepresent": [
+   {
+    "id": "do-tanya",
+    "nama": "pertanyaan do/does + V1",
+    "cocok": "\\b(do|does)\\b[^.?]*\\?|\\b(do|does)\\s+(he|she|it|they|we|you|i|the|\\w+)\\b",
+    "target": 10
+   },
+   {
+    "id": "dont-doesnt",
+    "nama": "negatif don't/doesn't + V1",
+    "cocok": "\\b(don't|doesn't|do not|does not)\\b",
+    "target": 12
+   },
+   {
+    "id": "s-ketiga",
+    "nama": "-s untuk he/she/it",
+    "cocok": "\\b(he|she|it)\\s+\\w+(s|es)\\b|\\bthe (manager|company|team|client)\\s+\\w+s\\b",
+    "target": 10
+   },
+   {
+    "id": "frekuensi",
+    "nama": "adverb frekuensi (always, usually, never)",
+    "cocok": "\\b(always|usually|often|sometimes|never|rarely)\\b",
+    "target": 6
+   }
+  ],
+  "past": [
+   {
+    "id": "did-tanya",
+    "nama": "pertanyaan did + V1",
+    "cocok": "\\bdid\\b",
+    "target": 10
+   },
+   {
+    "id": "didnt",
+    "nama": "negatif didn't + V1",
+    "cocok": "\\b(didn't|did not)\\b",
+    "target": 10
+   },
+   {
+    "id": "v2-beraturan",
+    "nama": "V2 beraturan (-ed)",
+    "cocok": "\\b\\w+ed\\b",
+    "target": 12
+   },
+   {
+    "id": "v2-takberaturan",
+    "nama": "V2 tak beraturan",
+    "cocok": "\\b(went|took|made|saw|bought|sent|came|gave|got|had|ran|wrote|met|paid|left|told|built|held)\\b",
+    "target": 15
+   },
+   {
+    "id": "was-were",
+    "nama": "was / were",
+    "cocok": "\\b(was|were)\\b",
+    "target": 10
+   },
+   {
+    "id": "penanda-lampau",
+    "nama": "penanda waktu lampau (yesterday, ago, last)",
+    "cocok": "\\b(yesterday|ago|last (week|month|year|night))\\b",
+    "target": 8
+   }
+  ],
+  "tobe": [
+   {
+    "id": "am-is-are",
+    "nama": "am/is/are sesuai subjek",
+    "cocok": "\\b(am|is|are)\\b",
+    "target": 15
+   },
+   {
+    "id": "negatif",
+    "nama": "negatif isn't/aren't/not",
+    "cocok": "\\b(isn't|aren't|am not|is not|are not)\\b",
+    "target": 8
+   },
+   {
+    "id": "tanya",
+    "nama": "pertanyaan Is/Are di depan",
+    "cocok": "\\b(is|are|am|was|were)\\s+(he|she|it|they|we|you|i|the|there)\\b[^.]*\\?",
+    "target": 8
+   },
+   {
+    "id": "there-is",
+    "nama": "there is / there are",
+    "cocok": "\\bthere\\s+(is|are|was|were)\\b",
+    "target": 8
+   }
+  ],
+  "future": [
+   {
+    "id": "will-v1",
+    "nama": "will + V1",
+    "cocok": "\\bwill\\b",
+    "target": 15
+   },
+   {
+    "id": "wont",
+    "nama": "won't",
+    "cocok": "\\bwon't|will not\\b",
+    "target": 6
+   },
+   {
+    "id": "going-to",
+    "nama": "be going to",
+    "cocok": "\\bgoing to\\b",
+    "target": 10
+   },
+   {
+    "id": "klausa-waktu",
+    "nama": "when/if/after + bentuk kini",
+    "cocok": "\\b(when|if|after|before|as soon as|until)\\b",
+    "target": 10
+   }
+  ],
+  "modals": [
+   {
+    "id": "modal-v1",
+    "nama": "modal + V1 (tanpa to, tanpa -s)",
+    "cocok": "\\b(can|could|should|must|may|might|would|will)\\b",
+    "target": 20
+   },
+   {
+    "id": "modal-negatif",
+    "nama": "negatif can't/shouldn't/mustn't",
+    "cocok": "\\b(can't|cannot|couldn't|shouldn't|mustn't|wouldn't|won't)\\b",
+    "target": 8
+   },
+   {
+    "id": "modal-tanya",
+    "nama": "pertanyaan/permintaan Could/Would/Can you",
+    "cocok": "\\b(could|would|can|should|may)\\s+(you|i|we|he|she|they)\\b",
+    "target": 8
+   }
+  ],
+  "perfecttense": [
+   {
+    "id": "have-has-v3",
+    "nama": "have/has + V3",
+    "cocok": "\\b(have|has|haven't|hasn't)\\b",
+    "target": 15
+   },
+   {
+    "id": "for-since",
+    "nama": "for / since",
+    "cocok": "\\b(for|since)\\b",
+    "target": 10
+   },
+   {
+    "id": "already-yet",
+    "nama": "already / yet / just / ever / never",
+    "cocok": "\\b(already|yet|just|ever|never)\\b",
+    "target": 8
+   }
+  ],
+  "conditionals": [
+   {
+    "id": "tipe0-1",
+    "nama": "tipe 0 dan 1 (if + kini, will)",
+    "cocok": "\\bif\\b[^.]*\\b(will|are|is|do|does)\\b",
+    "target": 8
+   },
+   {
+    "id": "tipe2",
+    "nama": "tipe 2 (if + lampau, would)",
+    "cocok": "\\bwould\\b",
+    "target": 8
+   },
+   {
+    "id": "tipe3",
+    "nama": "tipe 3 (if + had V3, would have)",
+    "cocok": "\\bhad\\b|would have",
+    "target": 8
+   }
+  ],
+  "passive": [
+   {
+    "id": "be-v3",
+    "nama": "be + V3",
+    "cocok": "\\b(is|are|was|were|been|be|being)\\b",
+    "target": 20
+   },
+   {
+    "id": "by-agen",
+    "nama": "by + pelaku",
+    "cocok": "\\bby\\b",
+    "target": 8
+   }
+  ],
+  "articles": [
+   {
+    "id": "a-an",
+    "nama": "a vs an",
+    "cocok": "\\b(a|an)\\b",
+    "target": 15
+   },
+   {
+    "id": "the",
+    "nama": "the",
+    "cocok": "\\bthe\\b",
+    "target": 15
+   },
+   {
+    "id": "tanpa-artikel",
+    "nama": "tanpa artikel",
+    "cocok": "\\b(no article|zero|tanpa)\\b|\\bnone\\b",
+    "target": 5
+   }
+  ],
+  "agreement": [
+   {
+    "id": "subjek-jamak",
+    "nama": "subjek jamak vs tunggal",
+    "cocok": "\\b(is|are|was|were|has|have|does|do)\\b",
+    "target": 25
+   }
+  ],
+  "wordforms": [
+   {
+    "id": "noun",
+    "nama": "bentuk kata benda (-tion, -ment, -ness)",
+    "cocok": "\\b\\w+(tion|ment|ness|ity|ance|ence)\\b",
+    "target": 12
+   },
+   {
+    "id": "adj",
+    "nama": "bentuk kata sifat (-ful, -al, -ive, -able)",
+    "cocok": "\\b\\w+(ful|al|ive|able|ous|ent)\\b",
+    "target": 12
+   },
+   {
+    "id": "adv",
+    "nama": "bentuk kata keterangan (-ly)",
+    "cocok": "\\b\\w+ly\\b",
+    "target": 12
+   },
+   {
+    "id": "verb",
+    "nama": "bentuk kata kerja (-ize, -ify, -en)",
+    "cocok": "\\b\\w+(ize|ify|en|ise)\\b",
+    "target": 8
+   }
+  ],
+  "prepositions": [
+   {
+    "id": "waktu",
+    "nama": "in/on/at untuk waktu",
+    "cocok": "\\b(in|on|at)\\s+(the\\s+)?(morning|monday|friday|may|june|\\d|noon|night|weekend)",
+    "target": 10
+   },
+   {
+    "id": "tempat",
+    "nama": "in/on/at untuk tempat",
+    "cocok": "\\b(in|on|at)\\b",
+    "target": 15
+   },
+   {
+    "id": "gerak-arah",
+    "nama": "to/into/from/through",
+    "cocok": "\\b(to|into|from|through|toward)\\b",
+    "target": 8
+   }
+  ],
+  "pronouns": [
+   {
+    "id": "subjek-objek",
+    "nama": "I vs me, he vs him",
+    "cocok": "\\b(I|me|he|him|she|her|they|them|we|us)\\b",
+    "target": 15
+   },
+   {
+    "id": "posesif",
+    "nama": "my/mine, their/theirs",
+    "cocok": "\\b(my|mine|your|yours|his|her|hers|their|theirs|our|ours|its)\\b",
+    "target": 12
+   },
+   {
+    "id": "refleksif",
+    "nama": "-self",
+    "cocok": "\\b\\w+(self|selves)\\b",
+    "target": 6
+   }
+  ],
+  "conjunctions": [
+   {
+    "id": "kontras",
+    "nama": "but / however / although / while",
+    "cocok": "\\b(but|however|although|though|while|whereas)\\b",
+    "target": 10
+   },
+   {
+    "id": "sebab",
+    "nama": "because / since / so / therefore",
+    "cocok": "\\b(because|since|so|therefore|as a result)\\b",
+    "target": 10
+   },
+   {
+    "id": "tambah",
+    "nama": "and / both ... and / either ... or",
+    "cocok": "\\b(and|both|either|neither|nor|or)\\b",
+    "target": 8
+   }
+  ]
+ }
+}
