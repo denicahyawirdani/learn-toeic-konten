@@ -7,3 +7,5 @@ AI boleh mencari sumber di luar. Aturannya:
 3. **Pagar kemiripan wajib** untuk butir yang terinspirasi sumber luar: simpan teks sumber di berkas sementara, jalankan `python3 tools/konten/kemiripan.py draf.json sumber.txt`. Kalimat dengan kemiripan ≥ 0,75 dibuang dan ditulis ulang dari nol. Tujuannya mencegah salinan, bukan mengejar kemiripan.
 4. Jangan tulis lisensi yang tidak bisa kamu verifikasi. Bila tidak bisa dibuktikan, anggap tidak berlisensi.
 5. Data berukuran besar (kamus, korpus) dibahas di `sources/README.md`, jangan di-commit ke repo.
+
+6. Sumber luar sering memakai istilah atau nomor yang tidak baku di proyek ini (mis. V4 dan V5 untuk bentuk -ing dan -s/-es). Ubah ke istilah proyek (lihat [bentuk-kata-kerja.md](bentuk-kata-kerja.md)), jangan disalin apa adanya.
