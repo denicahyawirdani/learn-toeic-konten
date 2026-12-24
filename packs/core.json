@@ -31434,11 +31434,11 @@
       "answers": [
         "Do"
       ],
-      "why": "Subjek the accountants jamak, jadi bantu pertanyaannya do. Bandingkan dengan \"Does the accountant check...?\" untuk satu orang.",
+      "why": "Subjek the accountants jamak, jadi kata kerja bantu (auxiliary verb) pertanyaannya do. Bandingkan dengan \"Does the accountant check...?\" untuk satu orang.",
       "whyWrong": {
-        "Does": "Does dipakai untuk subjek tunggal orang ketiga; accountants jamak, jadi tidak cocok.",
-        "Is": "Is dipakai bersama kata sifat atau bentuk -ing, bukan sebelum kata kerja bentuk dasar check.",
-        "Has": "Has dipakai untuk perfect dan harus diikuti bentuk ketiga kata kerja; check di sini bentuk dasar."
+        "Does": "Does dipakai untuk subjek tunggal orang ketiga (he, she, it); accountants jamak, jadi tidak cocok.",
+        "Is": "Is adalah bentuk be, dipakai bersama kata sifat atau bentuk -ing, bukan sebelum kata kerja bentuk dasar check. Lagipula subjek jamak butuh are, bukan is.",
+        "Has": "Has dipakai pada present perfect (kejadian yang terhubung dengan sekarang), dan sesudahnya kata kerja berbentuk V3 (bentuk ketiga atau past participle), misalnya has checked. Check di sini bentuk dasar, dan pertanyaan tentang kebiasaan bulanan memakai do."
       },
       "context": "Di kantor akuntan: seorang magang bertanya tentang rutinitas bulanan tim."
     },
@@ -31551,7 +31551,9 @@
         "print": "Setelah doesn't kata kerja memang bentuk dasar print; ini benar.",
         "in color": "Keterangan in color benar; kesalahan ada di don't."
       },
-      "context": "Di ruang percetakan: staf menjelaskan batasan mesin baru kepada rekan kerja."
+      "context": "Di ruang percetakan: staf menjelaskan batasan mesin baru kepada rekan kerja.",
+      "retired": true,
+      "status": "retired"
     },
     {
       "id": "simplepresent:u122",
@@ -32139,7 +32141,9 @@
       },
       "say": "Did Ms. Wong call you yesterday?",
       "part": 2,
-      "context": "Di kantor: seorang atasan menanyakan apakah klien sudah menghubungi stafnya."
+      "context": "Di kantor: seorang atasan menanyakan apakah klien sudah menghubungi stafnya.",
+      "retired": true,
+      "status": "retired"
     },
     {
       "id": "past:u72",
@@ -33129,7 +33133,9 @@
         "Karena does dan doesn't adalah dua kata kerja yang berbeda": "Does dan doesn't bantu yang sama; doesn't hanya does ditambah not.",
         "Karena jawaban pendek selalu memakai bentuk lampau": "Pertanyaannya bentuk kini (Does), jadi jawabannya tetap bentuk kini."
       },
-      "context": "Di meja informasi: staf menjawab pertanyaan pengunjung tentang layanan."
+      "context": "Di meja informasi: staf menjawab pertanyaan pengunjung tentang layanan.",
+      "retired": true,
+      "status": "retired"
     },
     {
       "id": "simplepresent:u158",
@@ -33451,7 +33457,9 @@
         "do": "Do adalah bentuk kini dan untuk I, you, we, they; last year dan Mr. Ito menuntut did.",
         "didn't": "Didn't tidak membuat kontras dengan doesn't pada bagian pertama; kata but menuntut sebaliknya (positif)."
       },
-      "context": "Di bagian SDM: staf membandingkan jadwal kerja lama dan baru."
+      "context": "Di bagian SDM: staf membandingkan jadwal kerja lama dan baru.",
+      "retired": true,
+      "status": "retired"
     },
     {
       "id": "past:u80",
@@ -33761,7 +33769,9 @@
         "Mr. Lee": "Mr. Lee benar sebagai subjek; kesalahan ada di called.",
         "the client this morning": "Bagian ini benar sebagai objek dan waktu; kesalahan ada di called."
       },
-      "context": "Di pusat layanan: supervisor memeriksa catatan telepon pagi."
+      "context": "Di pusat layanan: supervisor memeriksa catatan telepon pagi.",
+      "retired": true,
+      "status": "retired"
     },
     {
       "id": "past:u94",
@@ -34472,6 +34482,73 @@
         "I didn't sent that email yesterday.": "Didn't sudah membawa penanda lampau; sent menandai lampau untuk kedua kalinya. Kata kerja tetap send."
       },
       "context": "Di ruang kerja bersama: karyawan menjelaskan surel yang belum terkirim."
+    },
+    {
+      "id": "simplepresent:u218",
+      "concept": "simplepresent",
+      "format": "WHY",
+      "diff": 1050,
+      "prompt": "Kenapa pertanyaan \"Does she work here?\" dijawab \"Yes, she does\" atau \"No, she doesn't\"?",
+      "options": [
+        "Karena does dan doesn't adalah dua kata kerja yang berbeda",
+        "Karena jawaban pendek mengulang kata kerja bantu (auxiliary verb) dari pertanyaan, yaitu does; untuk No dipakai doesn't (does + not)",
+        "Karena jawaban pendek selalu memakai bentuk lampau"
+      ],
+      "answers": [
+        "Karena jawaban pendek mengulang kata kerja bantu (auxiliary verb) dari pertanyaan, yaitu does; untuk No dipakai doesn't (does + not)"
+      ],
+      "why": "Jawaban pendek tidak mengulang kata kerja utama (work), hanya kata kerja bantu (auxiliary verb). Yes: does. No: doesn't (does + not).",
+      "whyWrong": {
+        "Karena does dan doesn't adalah dua kata kerja yang berbeda": "Does dan doesn't kata kerja bantu yang sama; doesn't hanya does ditambah not.",
+        "Karena jawaban pendek selalu memakai bentuk lampau": "Pertanyaannya bentuk kini (Does), jadi jawabannya tetap bentuk kini."
+      },
+      "context": "Di meja informasi: staf menjawab pertanyaan pengunjung tentang layanan."
+    },
+    {
+      "id": "past:u149",
+      "concept": "past",
+      "format": "MCQ",
+      "diff": 1000,
+      "prompt": "Did Mr. Ito work on Fridays last year? Yes, he ____.",
+      "options": [
+        "was",
+        "do",
+        "did",
+        "does"
+      ],
+      "answers": [
+        "did"
+      ],
+      "why": "Jawaban pendek mengulang kata kerja bantu (auxiliary verb) pertanyaan. Pertanyaannya memakai Did (lampau), jadi jawabannya Yes, he did.",
+      "whyWrong": {
+        "does": "Does adalah bentuk kini untuk he; pertanyaannya tentang tahun lalu (lampau), jadi bantunya harus did.",
+        "do": "Do adalah bentuk kini untuk I, you, we, they, jadi tidak cocok untuk he dan juga tidak untuk waktu lampau.",
+        "was": "Was adalah bentuk lampau dari be dan tidak mengulang bantu Did; jawaban pendek untuk pertanyaan Did memakai did."
+      },
+      "context": "Di bagian SDM: staf membandingkan jadwal kerja lama dan baru."
+    },
+    {
+      "id": "past:u150",
+      "concept": "past",
+      "format": "LISTEN",
+      "diff": 960,
+      "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+      "options": [
+        "Yes, she did, around noon.",
+        "Yes, they did, around noon.",
+        "Yes, she does, every day."
+      ],
+      "answers": [
+        "Yes, she did, around noon."
+      ],
+      "why": "Pertanyaan diawali Did dan ada penanda lampau yesterday, jadi jawaban singkatnya mengulang kata kerja bantu (auxiliary verb) did. Yang ditanyakan Ms. Wong, satu orang, jadi pelaku (subject) dalam jawaban adalah she: Yes, she did.",
+      "whyWrong": {
+        "Yes, they did, around noon.": "They dipakai untuk banyak orang (plural), padahal yang ditanyakan Ms. Wong, satu orang, jadi she.",
+        "Yes, she does, every day.": "Does dan every day menyatakan kebiasaan sekarang. Pertanyaan menanyakan kejadian kemarin, jadi harus did."
+      },
+      "say": "Did Ms. Wong call you yesterday?",
+      "part": 2,
+      "context": "Di kantor: seorang atasan menanyakan apakah klien sudah menghubungi stafnya."
     },
     {
       "id": "simplepresent:u166",

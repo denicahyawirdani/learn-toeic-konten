@@ -87,6 +87,40 @@ class Kembar:
         for lain, nama in self.kalimat if k else ():
             if mirip(k, lain): return f"kalimat kembar lintas format dengan {nama} ({lain.format}): \"{lain.teks}\"; ganti kalimatnya, bukan hanya formatnya"
 
+def salah_ww(ww, opts, ans):
+    """Pesan bila whyWrong bukan tepat satu alasan bermakna per pilihan salah, atau None."""
+    if not isinstance(ww, dict) or set(ww) != set(opts) - {ans}: return "whyWrong harus tepat satu per pilihan salah"
+    if any(not isi(v) or len(v.strip()) < 15 for v in ww.values()): return "alasan whyWrong terlalu pendek"
+    return "; ".join(f"whyWrong[{k[:25]}] {m}" for k, v in ww.items() for m in [alasan_hampa(v)] if m) or None
+
+def salah_why(why):
+    if not isi(why) or len(why.strip()) < 15: return "why kosong atau terlalu pendek"
+    m = alasan_hampa(why)
+    return f"why: {m}" if m else None
+
+def teks_alasan(it):
+    """[(label, teks)] yang boleh diganti ubah_soal."""
+    return [("context", it.get("context") or ""), ("why", it["why"])] + [(f"whyWrong[{k[:25]}]", v) for k, v in (it.get("whyWrong") or {}).items()]
+
+def salah_klaim(it):
+    return "; ".join(f"{label} {m}" for label, t in teks_alasan(it) for m in cek_klaim(t)) or None
+
+def salah_v(teks):
+    bad = [f"{label} {m}" for label, t in teks for m in cek_v(t)]
+    return "; ".join(bad) + " (tiap teks harus berdiri sendiri; lihat konten-inti/referensi/bentuk-kata-kerja.md)" if bad else None
+
+def periksa_alasan(q):
+    """Pesan masalah pertama di why, whyWrong, dan context sebuah Soal BANK, atau None. Aturannya sama dengan periksa_butir;
+    bidang yang tidak bisa diubah lewat ubah_soal (prompt, options, diff, ...) tidak dinilai."""
+    ww, ctx = q.get("whyWrong") or {}, q.get("context")
+    if q["format"] == "TYPE": m = "TYPE tidak memakai whyWrong" if ww else None
+    else: m = salah_ww(ww, q["options"], q["answers"][0])
+    m = m or salah_why(q.get("why"))
+    if m: return m
+    if ctx is not None and not isinstance(ctx, str): return "context harus teks"
+    if not (q.get("reading") or q.get("listen")) and not isi(ctx): return "context wajib untuk Soal mandiri; sertakan `context`"
+    return salah_klaim(q) or salah_v(teks_alasan(q))
+
 def periksa_butir(it, concepts, readings, listens):
     """Pesan masalah pertama dari satu butir, atau None bila lolos (di luar pemeriksaan kembar)."""
     if not isinstance(it, dict): return "butir harus objek JSON"
@@ -112,10 +146,8 @@ def periksa_butir(it, concepts, readings, listens):
         if not all(isi(o) for o in opts): return "tiap pilihan harus teks yang tidak kosong"
         if len({" ".join(o.lower().split()) for o in opts}) != len(opts): return "ada pilihan kembar (huruf besar dan spasi diabaikan)"
         if ans not in opts: return "answer tidak ada di options"
-        if not isinstance(ww, dict) or set(ww) != set(opts) - {ans}: return "whyWrong harus tepat satu per pilihan salah"
-        if any(not isi(v) or len(v.strip()) < 15 for v in ww.values()): return "alasan whyWrong terlalu pendek"
-        hampa = [f"whyWrong[{k[:25]}] {m}" for k, v in ww.items() for m in [alasan_hampa(v)] if m]
-        if hampa: return "; ".join(hampa)
+        m = salah_ww(ww, opts, ans)
+        if m: return m
     if f == "ERROR":
         m = re.search(r'["“](.+)["”]', it["prompt"], re.S)
         if not m: return "prompt ERROR harus memuat kalimat dalam tanda kutip"
@@ -125,18 +157,14 @@ def periksa_butir(it, concepts, readings, listens):
         ganda = interaksi_bantu(kal, ans)
         if ganda: return (f"ERROR dengan kesalahan dua bagian yang saling bergantung ('{ganda[0]}' + '{ganda[1]}'): menghapus kata bantu dan mengubah kata kerja sama-sama memperbaikinya; "
                           "pakai REWRITE atau MCQ (konten-inti/referensi/jebakan-ambigu.md)")
-    if not isi(it.get("why")) or len(it["why"].strip()) < 15: return "why kosong atau terlalu pendek"
-    if alasan_hampa(it["why"]): return f"why: {alasan_hampa(it['why'])}"
-    klaim = [f"{label} {m}" for label, t in [("why", it["why"]), *((f"whyWrong[{k[:25]}]", v) for k, v in ww.items())] for m in cek_klaim(t)]
-    if klaim: return "; ".join(klaim)
+    m = salah_why(it.get("why")) or salah_klaim(it)
+    if m: return m
     rd, ls = it.get("reading"), it.get("listen")
     if not (rd or ls) and not isi(it.get("context")): return "context wajib untuk Soal mandiri (Soal yang merujuk Bacaan atau Set Dengar tidak memakainya)"
     if type(it.get("diff")) is not int: return "diff harus bilangan bulat"
     if not DIFF_MIN <= it["diff"] <= DIFF_MAX: return f"diff {it['diff']} di luar {DIFF_MIN}-{DIFF_MAX}"
-    teks = [("prompt", it["prompt"]), ("context", it.get("context") or ""), ("say", it.get("say") or ""), ("answer", ans if f == "TYPE" else ""), ("why", it["why"])]
-    teks += [(f"options[{o[:25]}]", o) for o in (opts or [])] + [(f"whyWrong[{k[:25]}]", v) for k, v in ww.items()]
-    bad_v = [f"{label} {m}" for label, t in teks for m in cek_v(t)]
-    if bad_v: return "; ".join(bad_v) + " (tiap teks harus berdiri sendiri; lihat konten-inti/referensi/bentuk-kata-kerja.md)"
+    m = salah_v([("prompt", it["prompt"]), ("say", it.get("say") or ""), ("answer", ans if f == "TYPE" else "")] + [(f"options[{o[:25]}]", o) for o in (opts or [])] + teks_alasan(it))
+    if m: return m
     if rd and ls: return "pilih reading atau listen, bukan keduanya"
     if rd and rd not in readings: return f"Bacaan '{rd}' tidak ada di paket"
     if ls and ls not in listens: return f"Set Dengar '{ls}' tidak ada di paket"
@@ -157,6 +185,7 @@ def nomor_tertinggi(base, sfx, ids):
     return max([int(m.group(1)) for i in ids for m in [re.fullmatch(re.escape(base) + ":" + sfx + r"(\d+)", i)] if m] or [0])
 
 def main():
+    import bukti   # di sini, karena bukti.py mengimpor modul ini
     argv = sys.argv[1:]
     bahan = None
     if "--bahan" in argv:
@@ -229,6 +258,8 @@ def main():
         if rd: q["reading"] = rd; q["part"] = readings[rd]["part"]
         if ls: q["listen"] = ls; q["part"] = listens[ls]["part"]
         if it.get("context") and not pref: q["context"] = it["context"]
+        m = bukti.salah_bentuk(it, q)
+        if m: errs.append(f"{tag}: {m}"); continue
         out.append(q)
     if tulis and not errs:  # Tinjauan buta: isi tiap butir dan bahan yang dirujuknya harus persis sama dengan yang disetujui peninjau
         stempel, alasan, idx = muat_stempel(args[0], "sejalan"), muat_stempel(args[0], "akurat", "alasan"), indeks_bahan(d)   # hash dihitung ulang dari bahan yang ada di paket

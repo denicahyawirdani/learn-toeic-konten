@@ -12,7 +12,8 @@
          Mencetak butir yang jawabannya beda dari kunci, yang punya jawaban lain yang masuk akal, atau yang `h`-nya
          tidak cocok (butir atau bahannya berubah sesudah ditinjau), lalu menulis stempel draf.json.tinjau.json berisi
          hash butir yang sejalan BESERTA bahan yang dirujuknya. tambah.py --tulis menolak butir tanpa stempel.
-         Untuk tinjauan ulang, hasil.json cukup berisi butir yang berubah; butir lain memakai stempel lama.
+         Untuk tinjauan ulang, hasil.json cukup berisi butir yang berubah; butir lain memakai stempel lama. Beri nama baru
+         (hasil-2.json, alasan-2.json, ...) dan simpan semua putaran: periksa_baru.py dan CI mencari `h` di hasil*.json dan alasan*.json.
          Dengan --bahan: Bacaan, Set Dengar, dan Adegan yang semua Soalnya sejalan dicatat di bahan.json.tinjau.json,
          yang diminta bahan.py --tulis.
   python3 tools/konten/tinjau.py siapkan-alasan draf.json masuk-alasan.json [--bahan bahan.json]
@@ -23,6 +24,9 @@
          Butir yang akurat dan `h`-nya cocok distempel di draf.json.alasan.json. Mengubah answer, why, atau whyWrong
          membatalkannya. tambah.py --tulis meminta stempel ini di samping stempel tinjauan buta.
          alasan.json tinjauan ulang cukup berisi butir yang berubah.
+         siapkan-alasan dan alasan juga menerima bahan.json yang berisi ubah_soal sebagai ganti draf.json: butirnya adalah
+         Soal lengkap dari paket SESUDAH perubahan (n = urutan di ubah_soal), stempelnya bahan.json.alasan.json, yang
+         diminta bahan.py --tulis.
   python3 tools/konten/tinjau.py siapkan-penjelasan bahan.json masuk-penjelasan.json
       -> menulis tiap Konsep baru, ubah_konsep, dan Entri Kata beserta `h`-nya untuk peninjau penjelasan.
   python3 tools/konten/tinjau.py penjelasan bahan.json temuan.json
@@ -39,7 +43,7 @@ from collections import Counter
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import akar
 if __name__ == "__main__": akar.masuk_akar()
-from aturan import (JENIS_BAHAN, JENIS_PENJELASAN, bahan_terkait, berkas_stempel, indeks_bahan, isi, muat_json, muat_stempel,
+from aturan import (JENIS_BAHAN, JENIS_PENJELASAN, bahan_terkait, berkas_stempel, butir_ubah, indeks_bahan, isi, muat_json, muat_stempel,
                     sidik, sidik_alasan, sidik_bahan, sidik_buta, sidik_entri)
 
 PACK = "packs/core.json"
@@ -91,9 +95,20 @@ def nilai(it, h, tanda, part1):
 def muat_draf(path):
     draf = muat_json(path)
     if not isinstance(draf, list):
-        print("MASALAH berkas ini bukan daftar Soal (mungkin bahan.json); untuk Konsep, ubah_konsep, dan Entri Kata pakai: tinjau.py penjelasan bahan.json temuan.json"); sys.exit(2)
+        print("MASALAH berkas ini bukan daftar Soal (mungkin bahan.json); untuk Konsep, ubah_konsep, dan Entri Kata pakai: tinjau.py penjelasan bahan.json temuan.json; untuk ubah_soal: tinjau.py siapkan-alasan dan alasan"); sys.exit(2)
     if not draf: print("MASALAH draf kosong: tidak ada butir yang bisa ditinjau"); sys.exit(1)
     return draf
+
+def muat_ubah_soal(path, d):
+    """Butir hasil ubah_soal bila berkas ini bahan.json yang memuatnya, atau None. Perubahan yang melanggar aturan tidak dikirim ke peninjau."""
+    b = muat_json(path)
+    if not isinstance(b, dict) or not b.get("ubah_soal"): return None
+    import bahan
+    errs = bahan.periksa({"ubah_soal": b["ubah_soal"]}, d)
+    for e in errs: print("MASALAH", e)
+    if errs: sys.exit(1)
+    bank = {q["id"]: q for q in d["bank"]}
+    return [butir_ubah(u, bank) for u in b["ubah_soal"]]
 
 def muat_bahan(path):
     b = muat_json(path)
@@ -205,7 +220,7 @@ def alasan(draf, draf_path, alasan_path, idx):
         elif h.get("h") != tanda: m = f"tinjau ulang alasan butir ini: h {h.get('h')!r} tidak cocok dengan butir saat ini ({tanda}); answer, why, whyWrong, atau bagian lain berubah sesudah ditinjau"
         elif type(h.get("akurat")) is not bool: m = f"BELUM DITINJAU, akurat wajib true atau false (bukan {h.get('akurat')!r})"
         else: m = None if h["akurat"] else f"ALASAN BERMASALAH. {h.get('catatan') or '(tanpa catatan)'}"
-        if m: print(f"butir {n}: {m}"); bad += 1
+        if m: print(f"butir {n}{' (' + it['id'] + ')' if it.get('id') else ''}: {m}"); bad += 1
         else: akurat.append(s)
     p = tulis_stempel(draf_path, "alasan", akurat=akurat)
     print(f"{len(draf) - bad} butir beralasan akurat, {bad} perlu diperbaiki atau ditinjau ulang; stempel: {p}")
@@ -263,8 +278,10 @@ def main():
     if len(argv) != 3 or argv[0] not in boleh or set(op) - boleh[argv[0]]: print(__doc__); return 2
     if argv[0] == "siapkan-penjelasan": return siapkan_penjelasan(argv[1], argv[2])
     if argv[0] == "penjelasan": return penjelasan(argv[1], argv[2])
-    draf, bahan = muat_draf(argv[1]), muat_bahan(op["--bahan"]) if "--bahan" in op else {}
-    try: idx = indeks_bahan(muat_json(PACK), bahan)
+    d = muat_json(PACK)
+    draf = (muat_ubah_soal(argv[1], d) if argv[0] in ("siapkan-alasan", "alasan") else None) or muat_draf(argv[1])
+    bahan = muat_bahan(op["--bahan"]) if "--bahan" in op else {}
+    try: idx = indeks_bahan(d, bahan)
     except (AttributeError, KeyError, TypeError): print("MASALAH bahan tidak terbaca; periksa dulu dengan bahan.py"); return 1
     errs = masalah_bahan(draf, idx)
     for e in errs: print("MASALAH", e)
