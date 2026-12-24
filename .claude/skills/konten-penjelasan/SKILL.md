@@ -37,8 +37,10 @@ Penjelasan berbahasa Indonesia ("kamu", ngobrol, tanpa slang); contoh dan istila
 
 Kunci `dict` di `bahan.py`. `group` harus sudah ada di Kelompok Pembeda (`groups`); kelompok baru tidak dibuat oleh skill ini (berhenti dan laporkan). Isi `use` dan `diff` menjelaskan beda dengan kata kelompoknya, memakai metode yang sama.
 
+Sebelum langkah 5, periksa tulisanmu dengan [daftar periksa](referensi/daftar-periksa.md). Daftar itu berisi pola kesalahan yang ditemukan peninjau pada uji pertama skill ini.
+
 ## Peninjau AI (langkah 5)
 
 `tinjau.py` hanya untuk draf Soal dan menolak `bahan.json` penjelasan. Untuk penjelasan: tempelkan teks `tujuan`, `contoh`, `ringkas`, dan `hint` (tanpa kunci apa pun; memang tidak ada) langsung ke prompt sub-agent. Bila kamu tidak punya alat Agent, commit draf di `review/konten/<slug>/` dengan `STATUS.md` "menunggu tinjauan AI buta" dan berhenti (aturan `konten-inti` langkah 5); jangan menulis ke paket.
 
-Peninjau tidak menjawab soal; ia **menilai penjelasan**. Gunakan prompt "penjelasan" di [peninjau-ai.md](../konten-inti/referensi/peninjau-ai.md). Setiap pernyataan yang ditandai tidak akurat, terlalu mutlak, atau berisi istilah tanpa penjelasan diperbaiki. Pernyataan yang ditandai ragu dan tidak bisa kamu pastikan dikeluarkan dari teks dan dilaporkan di PR.
+Peninjau tidak menjawab soal; ia **menilai penjelasan**. Gunakan prompt "penjelasan" di [peninjau-ai.md](../konten-inti/referensi/peninjau-ai.md). Minta peninjau memberi tingkat keparahan tiap temuan (`berat` = menyesatkan atau salah, `ringan` = kurang lengkap). Ulangi tinjauan (dengan peninjau baru) sampai tidak ada temuan `berat`. Dalam uji skill ini putaran pertama menghasilkan puluhan temuan dan putaran kedua jauh lebih sedikit; satu putaran tidak cukup. Setiap pernyataan yang ditandai tidak akurat, terlalu mutlak, atau berisi istilah tanpa penjelasan diperbaiki. Pernyataan yang ditandai ragu dan tidak bisa kamu pastikan dikeluarkan dari teks dan dilaporkan di PR.
