@@ -1,5 +1,5 @@
-"""Aturan bersama untuk tambah.py, bahan.py, dan tinjau.py (satu tempat, supaya semua alat menilai sama)."""
-import hashlib, json, os, re, sys
+"""Aturan bersama untuk tambah.py, bahan.py, tinjau.py, dan periksa_baru.py (satu tempat, supaya semua alat menilai sama)."""
+import hashlib, json, os, re, sys, unicodedata
 
 VKATA = {1: "pertama", 2: "kedua", 3: "ketiga"}
 RX_URUT = re.compile(r"\bbentuk\s+(?:kata\s+kerja\s+|verb\s+)?(pertama|kedua|ketiga)\b", re.I)
@@ -26,6 +26,23 @@ def norm(s):
 def pensiun_kah(q):
     """Soal bank yang sudah pensiun (app membaca status; retired ikut dihormati)."""
     return bool(q.get("retired")) or q.get("status") == "retired"
+
+RX_KLAIM = re.compile(r"ditinjau\s+(?:oleh\s+)?manusia", re.I)
+def cek_klaim(teks):
+    """Penanda tinjauan tidak pernah ditulis di teks yang dibaca Pelajar, dan 'ditinjau manusia' hanya dari pengguna."""
+    return ["memuat 'ditinjau manusia' (penanda tinjauan hanya di PR, bukan di Konten)"] if RX_KLAIM.search(teks or "") else []
+
+# Kata yang tidak menerangkan apa pun sendirian; alasan yang isinya hanya ini bukan alasan.
+_KATA_HAMPA = set("""salah benar betul keliru tepat cocok sesuai bukan tidak tak bisa dapat boleh jawaban jawabannya pilihan pilihannya opsi kunci alasan alasannya
+ini itu tersebut karena sebab jadi maka sehingga yang di ke dari pada dalam untuk dengan adalah ialah sini situ sana saja sekali sangat memang jelas pasti kurang lebih
+juga dan atau tapi tetapi kalimat kalimatnya konteks konteksnya teks teksnya soal soalnya dipakai digunakan digunakannya dipilih bagian bentuk kata sama hal nya wrong incorrect correct right answer option not the is this""".split())
+
+def alasan_hampa(teks):
+    """Pesan bila why/whyWrong berupa pengulangan kata atau tidak menyebut satu pun hal konkret, atau None. Kebenaran alasannya dinilai peninjau alasan."""
+    kata = re.findall(r"[^\W\d_]+(?:['’-][^\W\d_]+)*", teks.lower())
+    if len(set(kata)) < 3: return "alasan terlalu pendek atau hanya mengulang kata (minimal 3 kata berbeda)"
+    if re.search(r"\b(\w+)(?:\W+\1\b){2,}", teks.lower()) or len(set(kata)) < len(kata) * 0.4: return "alasan mengulang kata yang sama"
+    if not set(kata) - _KATA_HAMPA: return "alasan tidak menyebut hal konkret (hanya 'salah', 'tidak cocok', dan sejenisnya); sebut aturan, arti, atau bagian kalimatnya"
 
 # ---- Stempel tinjauan
 KUNCI_JAWABAN = ("answer", "why", "whyWrong")   # tidak pernah diperlihatkan ke peninjau buta
@@ -67,28 +84,48 @@ def sidik_buta(it, idx):
     """Seperti sidik, tanpa kunci dan dipendekkan: tanda `h` yang disalin peninjau ke hasilnya."""
     return sidik({k: v for k, v in it.items() if k not in KUNCI_JAWABAN}, idx)[:16]
 
-def berkas_stempel(path):
-    return path + ".tinjau.json"
+def sidik_alasan(it, idx):
+    """Tanda `h` untuk tinjauan alasan: isi LENGKAP (dengan answer, why, whyWrong) beserta bahannya, dipendekkan."""
+    return sidik(it, idx)[:16]
 
-def muat_stempel(path, kunci):
+def sidik_entri(jenis, x):
+    """Tanda `h` satu entri penjelasan (Konsep baru, ubah_konsep, Entri Kata) untuk peninjau penjelasan."""
+    return sidik_bahan(jenis, x)[:16]
+
+def berkas_stempel(path, akhiran="tinjau"):
+    """<berkas>.tinjau.json (tinjauan buta, bahan, penjelasan) atau <berkas>.alasan.json (tinjauan alasan)."""
+    return f"{path}.{akhiran}.json"
+
+def muat_stempel(path, kunci, akhiran="tinjau"):
     """Himpunan hash di bawah `kunci` pada stempel milik berkas `path`; kosong bila stempel belum ada."""
-    p = berkas_stempel(path)
+    p = berkas_stempel(path, akhiran)
     s = muat_json(p) if os.path.exists(p) else {}
     v = s.get(kunci) if isinstance(s, dict) else None
     return set(map(str, v)) if isinstance(v, list) else set()
 
 # ---- Nomor V
-_ANGKA_KECIL = str.maketrans("₀₁₂₃₄₅₆₇₈₉⁰¹²³⁴⁵⁶⁷⁸⁹", "01234567890123456789")
+_ROMAWI = {"i": 1, "ii": 2, "iii": 3, "iv": 4}
+_ANGKA = r"[1-9]\d*"
 # "phrasal verb 2 kata" adalah jumlah, bukan nomor bentuk
-_RX_V = re.compile(r"\b(?:v|verb(?![ \t]+\d+[ \t]+(?:kata|huruf|kali|buah|pilihan|contoh)\b))[ \t_-]*([1-9]\d*)", re.I)
+_BUKAN_JUMLAH = r"(?![ \t]+\d+[ \t]+(?:kata|huruf|kali|buah|pilihan|contoh)\b)"
+# V3, V 3, V-3, V_3, V.3, V(3), Verb 3, Verb form 3, V-III, verb IV. Angka I sendirian hanya sesudah '-' atau di dalam kurung ("the verb I use" dan "v.i." bukan nomor).
+_RX_V = re.compile(rf"\b(?:v|verb(?:[ \t]+forms?)?{_BUKAN_JUMLAH})(?:"
+                   rf"[ \t_-]*({_ANGKA})|\.({_ANGKA})|(?<=\bv)\.[ \t]+({_ANGKA})"
+                   rf"|[ \t]*\([ \t]*({_ANGKA}|(?:iii|ii|iv)\b|(?-i:I)\b)[ \t]*\)"
+                   rf"|(?:[ \t_-]+|\.)(iii|ii|iv)\b"
+                   rf"|-((?-i:I))\b)", re.I)
+
+def _nomor(m):
+    x = next(g for g in m.groups() if g).lower()
+    return _ROMAWI.get(x) or int(x)
 
 def v_baku(teks):
-    """Menyeragamkan V 3, V-3, V_3, V₃, dan Verb 3 menjadi V3."""
-    return _RX_V.sub(r"V\1", teks.translate(_ANGKA_KECIL))
+    """Menyeragamkan semua penulisan nomor V (V 3, V.3, V(3), V-III, V₃, V３, Verb 3, Verb form 3) menjadi V3."""
+    return _RX_V.sub(lambda m: f"V{_nomor(m)}", unicodedata.normalize("NFKC", teks))
 
 def v_dipakai(teks):
     """Nomor V yang muncul di teks, dalam penulisan apa pun."""
-    return {int(m.group(1)) for m in _RX_V.finditer(v_baku(teks))}
+    return {_nomor(m) for m in _RX_V.finditer(v_baku(teks))}
 
 def v_dijelaskan(n, teks):
     """'V<n> (', 'V<n>,' atau 'V<n>:' yang 'bentuk <urutan>' PERTAMA sesudahnya (dalam 60 karakter) cocok dengan n.

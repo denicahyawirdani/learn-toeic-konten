@@ -3,7 +3,7 @@
 
 Pemakaian (dari akar Repo Konten):
   python3 tools/konten/tambah.py draf.json            # periksa saja, tidak menulis
-  python3 tools/konten/tambah.py draf.json --tulis    # periksa lalu tulis; butuh stempel tinjauan buta (tinjau.py bandingkan)
+  python3 tools/konten/tambah.py draf.json --tulis    # periksa lalu tulis; butuh stempel tinjauan buta (tinjau.py bandingkan) DAN stempel tinjauan alasan (tinjau.py alasan)
   python3 tools/konten/tambah.py draf.json --bahan bahan.json   # Soal untuk Bacaan/Set Dengar yang belum ditulis ke paket (hanya periksa; tidak bersama --tulis)
 
 draf.json adalah daftar butir, tiap butir:
@@ -15,11 +15,11 @@ draf.json adalah daftar butir, tiap butir:
 Soal yang merujuk Bacaan atau Set Dengar: tambahkan "reading": "<id Bacaan>" atau "listen": "<id Set Dengar>"
 (Bacaan dan Set Dengar harus sudah ada di paket; tulis dulu dengan tools/konten/bahan.py --tulis).
 ID-nya <id Bacaan>:<n> atau <id Set Dengar>:<n>.
-Format ERROR: options = bagian kalimat (kata utuh), answer = bagian yang salah.
+Format ERROR: options = bagian kalimat (kata utuh), answer = bagian yang salah. Kesalahan kata bantu do/does/did + kata kerja ditolak (dua perbaikan sama sahnya).
 Format TYPE: answer = jawaban yang diketik; tanpa options dan whyWrong.
 diff: bilangan bulat 850-1550.
 Kunci lain ditolak. Soal yang merujuk Set Dengar selalu LISTEN. Satu kosong Part 6 hanya boleh punya satu Soal aktif.
-ID tidak ditulis penulis; alat ini memberi <concept>:u<N> yang tidak bentrok.
+ID tidak ditulis penulis; alat ini memberi <concept>:u<N> sesudah nomor tertinggi di paket ini, main, dan semua branch claude/* (origin dan lokal).
 Urutan options diacak deterministik supaya posisi kunci bervariasi.
 Keluar dengan kode 1 bila ada masalah; tidak ada yang ditulis bila ada masalah.
 """
@@ -28,7 +28,9 @@ from collections import Counter
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import akar
 if __name__ == "__main__": akar.masuk_akar()
-from aturan import PESAN_LISAN, RX_LISAN, cek_v, indeks_bahan, isi, muat_json, muat_stempel, norm, pensiun_kah, sidik
+import cabang
+from aturan import PESAN_LISAN, RX_LISAN, alasan_hampa, cek_klaim, cek_v, indeks_bahan, isi, muat_json, muat_stempel, norm, pensiun_kah, sidik
+from kalimat import interaksi_bantu, kalimat_soal, mirip
 from peta import isi_templat
 
 PACK = "packs/core.json"
@@ -65,6 +67,26 @@ def potongan_ada(p, kal):
     p = re.sub(r"\s+", " ", p).strip()
     return re.search(r"(?<!\w)(?<!\w['’])" + re.escape(p) + r"(?!\w)(?!['’]\w)", kal) is not None
 
+class Kembar:
+    """Kalimat yang sudah terpakai: Soal aktif di bank, Soal dari Templat, lalu butir yang diterima."""
+    def __init__(self, soal, templates):
+        self.kunci, self.kalimat = set(), []
+        for q in soal: self.tambah(q, q["id"])
+        for t in templates:
+            for q in soal_templat(t): self.tambah(q, f"Templat {t['id']}")
+            for r in t.get("rows", []):   # kalimat di baris ikut diperiksa agar tidak kembar
+                self.kunci |= {norm(v) for v in r.values() if isinstance(v, str) and len(v) > 20}
+    def tambah(self, q, nama):
+        self.kunci |= kunci_kembar(q)
+        k = kalimat_soal(q)
+        if k: self.kalimat.append((k, nama))
+    def cek(self, q):
+        """Pesan bila q kembar, atau None."""
+        if kunci_kembar(q) & self.kunci: return "kalimat kembar dengan Soal yang sudah ada, Soal dari Templat, atau butir lain"
+        k = kalimat_soal(q)
+        for lain, nama in self.kalimat if k else ():
+            if mirip(k, lain): return f"kalimat kembar lintas format dengan {nama} ({lain.format}): \"{lain.teks}\"; ganti kalimatnya, bukan hanya formatnya"
+
 def periksa_butir(it, concepts, readings, listens):
     """Pesan masalah pertama dari satu butir, atau None bila lolos (di luar pemeriksaan kembar)."""
     if not isinstance(it, dict): return "butir harus objek JSON"
@@ -92,13 +114,21 @@ def periksa_butir(it, concepts, readings, listens):
         if ans not in opts: return "answer tidak ada di options"
         if not isinstance(ww, dict) or set(ww) != set(opts) - {ans}: return "whyWrong harus tepat satu per pilihan salah"
         if any(not isi(v) or len(v.strip()) < 15 for v in ww.values()): return "alasan whyWrong terlalu pendek"
+        hampa = [f"whyWrong[{k[:25]}] {m}" for k, v in ww.items() for m in [alasan_hampa(v)] if m]
+        if hampa: return "; ".join(hampa)
     if f == "ERROR":
         m = re.search(r'["“](.+)["”]', it["prompt"], re.S)
         if not m: return "prompt ERROR harus memuat kalimat dalam tanda kutip"
         kal = re.sub(r"\s+", " ", m.group(1))
         pot = [o for o in opts if not potongan_ada(o, kal)]
         if pot: return f"potongan ERROR bukan bagian nyata (kata utuh) dari kalimat: {pot}"
+        ganda = interaksi_bantu(kal, ans)
+        if ganda: return (f"ERROR dengan kesalahan dua bagian yang saling bergantung ('{ganda[0]}' + '{ganda[1]}'): menghapus kata bantu dan mengubah kata kerja sama-sama memperbaikinya; "
+                          "pakai REWRITE atau MCQ (konten-inti/referensi/jebakan-ambigu.md)")
     if not isi(it.get("why")) or len(it["why"].strip()) < 15: return "why kosong atau terlalu pendek"
+    if alasan_hampa(it["why"]): return f"why: {alasan_hampa(it['why'])}"
+    klaim = [f"{label} {m}" for label, t in [("why", it["why"]), *((f"whyWrong[{k[:25]}]", v) for k, v in ww.items())] for m in cek_klaim(t)]
+    if klaim: return "; ".join(klaim)
     rd, ls = it.get("reading"), it.get("listen")
     if not (rd or ls) and not isi(it.get("context")): return "context wajib untuk Soal mandiri (Soal yang merujuk Bacaan atau Set Dengar tidak memakainya)"
     if type(it.get("diff")) is not int: return "diff harus bilangan bulat"
@@ -122,6 +152,10 @@ def periksa_butir(it, concepts, readings, listens):
         if bad: return f"pilihan dibacakan TTS: {bad}; {PESAN_LISAN}"
     return None
 
+def nomor_tertinggi(base, sfx, ids):
+    """N terbesar dari ID <base>:<sfx>N, atau 0."""
+    return max([int(m.group(1)) for i in ids for m in [re.fullmatch(re.escape(base) + ":" + sfx + r"(\d+)", i)] if m] or [0])
+
 def main():
     argv = sys.argv[1:]
     bahan = None
@@ -139,6 +173,7 @@ def main():
         return 1
     draf = muat_json(args[0])
     if not isinstance(draf, list): print("MASALAH draf harus daftar butir Soal ([...]); bahan.json diperiksa dengan bahan.py"); return 1
+    if not draf: print("MASALAH draf kosong: tidak ada butir yang bisa diperiksa atau ditulis"); return 1
     d = muat_json(PACK)
     concepts = {c["id"] for c in d["concepts"]}
     readings = {r["id"]: r for r in d["readings"]}
@@ -156,14 +191,12 @@ def main():
     bank = d["bank"]
     ids = {q["id"] for q in bank}
     aktif = [q for q in bank if not pensiun_kah(q) and q["id"] not in pensiun]   # Soal pensiun boleh diganti Soal serupa; ID-nya tetap terpakai
-    seen = set().union(*(kunci_kembar(q) for q in aktif))
+    kembar = Kembar(aktif, d["templates"])
     terisi = {k for q in aktif for k in [kosong_part6(q, readings)] if k}
-    # Templat membangkitkan Soal dari baris; prompt yang sudah terisi dan kalimat di baris ikut diperiksa agar tidak kembar
-    for t in d["templates"]:
-        for q in soal_templat(t): seen |= kunci_kembar(q)
-        for r in t.get("rows", []):
-            for v in r.values():
-                if isinstance(v, str) and len(v) > 20: seen.add(norm(v))
+    lain = cabang.soal_di_cabang()   # branch yang belum digabung juga memakai ID permanen
+    id_lain = {i: r for r, soal in lain.items() for i in soal if i not in ids}
+    if not any(r.startswith(("origin/claude/", "claude/")) for r in lain):
+        print("peringatan: branch claude/* tidak terbaca, jadi ID hanya dihindarkan dari paket ini; jalankan git fetch origin dulu bila repo punya remote")
     nxt = {}
     errs, out = [], []
     for n, it in enumerate(draf, 1):
@@ -171,18 +204,20 @@ def main():
         try: m = periksa_butir(it, concepts, readings, listens)
         except (AttributeError, KeyError, TypeError, ValueError) as e: m = f"bentuk butir salah ({type(e).__name__}: {e})"
         if m: errs.append(f"{tag}: {m}"); continue
-        key = kunci_kembar(it)
-        if key & seen: errs.append(f"{tag}: kalimat kembar dengan Soal yang sudah ada, Soal dari Templat, atau butir lain"); continue
+        m = kembar.cek(it)
+        if m: errs.append(f"{tag}: {m}"); continue
         kosong = kosong_part6(it, readings)
         if kosong in terisi: errs.append(f"{tag}: kosong [{kosong[1]}] di {kosong[0]} sudah punya Soal (di paket atau di draf ini)"); continue
-        seen |= key
+        kembar.tambah(it, tag)
         if kosong: terisi.add(kosong)
         c, f, opts, ans = it["concept"], it["format"], it.get("options"), it["answer"]
         rd, ls = it.get("reading"), it.get("listen")
         pref = rd or ls
         base, sfx = (pref, "") if pref else (c, "u")
         if base not in nxt:
-            nxt[base] = 1 + max([int(m.group(1)) for i in ids for m in [re.fullmatch(re.escape(base) + r":" + sfx + r"(\d+)", i)] if m] or [0])
+            sini, sana = nomor_tertinggi(base, sfx, ids), nomor_tertinggi(base, sfx, id_lain)
+            nxt[base] = 1 + max(sini, sana)
+            if sana > sini: print(f"peringatan: {base}:{sfx}{sini + 1} sampai {base}:{sfx}{sana} sudah dipakai branch lain ({id_lain[f'{base}:{sfx}{sana}']}); nomor mulai dari {base}:{sfx}{sana + 1}")
         qid = f"{base}:{sfx}{nxt[base]}"; nxt[base] += 1
         q = {"id": qid, "concept": c, "format": f, "diff": it["diff"], "prompt": it["prompt"]}
         if opts:
@@ -196,10 +231,14 @@ def main():
         if it.get("context") and not pref: q["context"] = it["context"]
         out.append(q)
     if tulis and not errs:  # Tinjauan buta: isi tiap butir dan bahan yang dirujuknya harus persis sama dengan yang disetujui peninjau
-        stempel, idx = muat_stempel(args[0], "sejalan"), indeks_bahan(d)   # hash dihitung ulang dari bahan yang ada di paket
-        belum = [n for n, it in enumerate(draf, 1) if sidik(it, idx) not in stempel]
+        stempel, alasan, idx = muat_stempel(args[0], "sejalan"), muat_stempel(args[0], "akurat", "alasan"), indeks_bahan(d)   # hash dihitung ulang dari bahan yang ada di paket
+        tanda = [sidik(it, idx) for it in draf]
+        belum = [n for n, h in enumerate(tanda, 1) if h not in stempel]
         if belum: errs.append(f"butir {', '.join(map(str, belum))}: belum lolos tinjauan buta, atau butir atau bahannya (Bacaan, Set Dengar, Adegan) berubah sesudah ditinjau; jalankan tinjauan buta "
                               f"(tinjau.py siapkan, peninjau, tinjau.py bandingkan), lihat konten-inti/referensi/peninjau-ai.md")
+        belum = [n for n, h in enumerate(tanda, 1) if h not in alasan]
+        if belum: errs.append(f"butir {', '.join(map(str, belum))}: belum lolos tinjauan alasan (why, whyWrong), atau berubah sesudah ditinjau; jalankan langkah 5b "
+                              f"(tinjau.py siapkan-alasan, peninjau baru, tinjau.py alasan), lihat konten-inti/referensi/peninjau-ai.md")
     for e in errs: print("MASALAH", e)
     # Posisi (level): kesulitan harus masuk pita Konsep (lihat konten-inti/referensi/peta-dan-posisi.md); hanya peringatan
     try:
@@ -215,7 +254,7 @@ def main():
     print(f"{len(out)} butir lolos pemeriksaan isi, {len(errs)} masalah:", dict(Counter(q["concept"] for q in out)))
     if errs: return 1
     if tulis:
-        print("stempel tinjauan cocok (salin ke PR): Soal", len(out), dict(Counter(q["format"] for q in out)))
+        print("stempel tinjauan cocok, buta dan alasan (salin ke PR): Soal", len(out), dict(Counter(q["format"] for q in out)))
         d["bank"] = bank + out
         with open(PACK, "w") as fh: fh.write(json.dumps(d, ensure_ascii=False, indent=2) + "\n")
         print("ditulis ke", PACK)

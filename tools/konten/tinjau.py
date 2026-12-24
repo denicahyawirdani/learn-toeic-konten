@@ -15,10 +15,23 @@
          Untuk tinjauan ulang, hasil.json cukup berisi butir yang berubah; butir lain memakai stempel lama.
          Dengan --bahan: Bacaan, Set Dengar, dan Adegan yang semua Soalnya sejalan dicatat di bahan.json.tinjau.json,
          yang diminta bahan.py --tulis.
+  python3 tools/konten/tinjau.py siapkan-alasan draf.json masuk-alasan.json [--bahan bahan.json]
+      -> menulis butir LENGKAP dengan answer, why, dan whyWrong untuk peninjau kedua yang khusus menilai alasan
+         (sub-agent baru, bukan peninjau buta). `h` di sini mencakup kunci dan alasan.
+  python3 tools/konten/tinjau.py alasan draf.json alasan.json [--bahan bahan.json]
+      -> alasan.json dari peninjau alasan: [{"n": 1, "h": "<disalin>", "akurat": true, "catatan": ""}]
+         Butir yang akurat dan `h`-nya cocok distempel di draf.json.alasan.json. Mengubah answer, why, atau whyWrong
+         membatalkannya. tambah.py --tulis meminta stempel ini di samping stempel tinjauan buta.
+         alasan.json tinjauan ulang cukup berisi butir yang berubah.
+  python3 tools/konten/tinjau.py siapkan-penjelasan bahan.json masuk-penjelasan.json
+      -> menulis tiap Konsep baru, ubah_konsep, dan Entri Kata beserta `h`-nya untuk peninjau penjelasan.
   python3 tools/konten/tinjau.py penjelasan bahan.json temuan.json
-      -> temuan.json dari peninjau penjelasan: [{"jenis": "...", "kutipan": "...", "masalah": "..."}] atau [].
-         Tiap temuan harus sudah ditandai "ditangani": true dengan "tindakan" yang terisi. Bila lolos, menulis hash tiap
-         Konsep baru, ubah_konsep, dan Entri Kata ke bahan.json.tinjau.json, yang diminta bahan.py --tulis.
+      -> temuan.json dari peninjau penjelasan, minimal satu objek per entri:
+         [{"h": "<disalin>", "tingkat": "berat|ringan", "jenis": "akurasi|istilah|bingung|contoh", "kutipan": "...", "masalah": "..."}]
+         atau {"h": "<disalin>", "bersih": true} bila entri itu tanpa temuan. Tiap temuan harus ditandai "ditangani": true
+         dengan "tindakan" yang terisi. Temuan berat hanya tertutup bila teks entrinya berubah (h baru) dan ditinjau ulang.
+         Hanya entri yang `h`-nya ditinjau dan bebas temuan berat yang distempel di bahan.json.tinjau.json, yang diminta
+         bahan.py --tulis. temuan.json putaran lama boleh digabung di berkas yang sama; entri yang tidak berubah memakai stempel lama.
 Keluar dengan kode 1 bila ada yang harus dibuang, diperbaiki, atau ditinjau ulang.
 """
 import json, os, random, re, sys
@@ -26,10 +39,12 @@ from collections import Counter
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import akar
 if __name__ == "__main__": akar.masuk_akar()
-from aturan import JENIS_BAHAN, JENIS_PENJELASAN, bahan_terkait, berkas_stempel, indeks_bahan, isi, muat_json, muat_stempel, sidik, sidik_bahan, sidik_buta
+from aturan import (JENIS_BAHAN, JENIS_PENJELASAN, bahan_terkait, berkas_stempel, indeks_bahan, isi, muat_json, muat_stempel,
+                    sidik, sidik_alasan, sidik_bahan, sidik_buta, sidik_entri)
 
 PACK = "packs/core.json"
 JENIS_TEMUAN = {"akurasi", "istilah", "bingung", "contoh"}
+TINGKAT = {"berat", "ringan"}
 LIHAT_MIN = 20   # panjang minimal deskripsi gambar sesudah "LIHAT:"
 
 # Peninjau gambar yang mengaku alatnya gagal: jawabannya tebakan, jadi butirnya belum ditinjau.
@@ -77,6 +92,7 @@ def muat_draf(path):
     draf = muat_json(path)
     if not isinstance(draf, list):
         print("MASALAH berkas ini bukan daftar Soal (mungkin bahan.json); untuk Konsep, ubah_konsep, dan Entri Kata pakai: tinjau.py penjelasan bahan.json temuan.json"); sys.exit(2)
+    if not draf: print("MASALAH draf kosong: tidak ada butir yang bisa ditinjau"); sys.exit(1)
     return draf
 
 def muat_bahan(path):
@@ -84,10 +100,22 @@ def muat_bahan(path):
     if not isinstance(b, dict): print("MASALAH bahan.json harus objek {\"readings\": [...], ...}"); sys.exit(1)
     return b
 
-def tulis_stempel(path, isi_stempel):
-    p = berkas_stempel(path)
-    with open(p, "w") as fh: json.dump(isi_stempel, fh, indent=2); fh.write("\n")
+def tulis_stempel(path, akhiran="tinjau", **kunci):
+    """Mengganti kunci yang diberi; kunci lain di stempel itu dipertahankan."""
+    p = berkas_stempel(path, akhiran)
+    lama = muat_json(p) if os.path.exists(p) else {}
+    baru = {**(lama if isinstance(lama, dict) else {}), **{k: sorted(v) for k, v in kunci.items()}}
+    with open(p, "w") as fh: json.dump(baru, fh, indent=2); fh.write("\n")
     return p
+
+def muat_hasil(path, bentuk):
+    """{n: objek} dari keluaran peninjau, atau None (sesudah mencetak MASALAH) bila bentuknya salah atau ada n berulang."""
+    mentah = muat_json(path)
+    try: nomor = [int(h["n"]) for h in mentah]
+    except (KeyError, TypeError, ValueError): print(f"MASALAH {os.path.basename(path)} harus daftar objek yang punya {bentuk}"); return None
+    kembar = sorted(n for n, k in Counter(nomor).items() if k > 1)
+    if kembar: print(f"MASALAH {os.path.basename(path)} memuat butir yang sama lebih dari sekali: {kembar}"); return None
+    return dict(zip(nomor, mentah))
 
 def masalah_bahan(draf, idx):
     """Pesan untuk butir yang bentuknya rusak atau bahannya tidak ditemukan; dicek sebelum hash dihitung."""
@@ -132,12 +160,8 @@ def siapkan(draf, keluar, idx, gambar):
     print(len(masuk), "butir ditulis ke", keluar); return 0
 
 def bandingkan(draf, draf_path, hasil_path, idx, bahan, bahan_path):
-    mentah = muat_json(hasil_path)
-    try: nomor = [int(h["n"]) for h in mentah]
-    except (KeyError, TypeError, ValueError): print("MASALAH hasil.json harus daftar objek yang punya n, h, jawaban, ada_jawaban_lain, catatan"); return 1
-    kembar = sorted(n for n, k in Counter(nomor).items() if k > 1)
-    if kembar: print(f"MASALAH hasil.json memuat butir yang sama lebih dari sekali: {kembar}"); return 1
-    hasil, lama = dict(zip(nomor, mentah)), muat_stempel(draf_path, "sejalan")
+    hasil, lama = muat_hasil(hasil_path, "n, h, jawaban, ada_jawaban_lain, catatan"), muat_stempel(draf_path, "sejalan")
+    if hasil is None: return 1
     bad, sejalan, lolos, gagal = 0, [], set(), set()
     for n, it in enumerate(draf, 1):
         h, s, terkait = hasil.get(n), sidik(it, idx), bahan_terkait(it, idx)
@@ -147,33 +171,86 @@ def bandingkan(draf, draf_path, hasil_path, idx, bahan, bahan_path):
         (gagal if m else lolos).update(sidik_bahan(j, x) for j, x in terkait)
         if m: print(f"butir {n}: {m}"); bad += 1
         else: sejalan.append(s)
-    p = tulis_stempel(draf_path, {"sejalan": sejalan})
+    p = tulis_stempel(draf_path, sejalan=sejalan)
     print(f"{len(draf)-bad} butir sejalan, {bad} perlu dibuang, diperbaiki, atau ditinjau ulang; stempel: {p}")
     if bahan_path:
         milik = {sidik_bahan(j, x): f"{JENIS_BAHAN[j]} {x['id']}" for j in JENIS_BAHAN for x in bahan.get(j) or []}
         cap = (muat_stempel(bahan_path, "bahan") | lolos) - gagal
         cap &= set(milik)
-        p = tulis_stempel(bahan_path, {"bahan": sorted(cap), "penjelasan": sorted(muat_stempel(bahan_path, "penjelasan"))})
+        p = tulis_stempel(bahan_path, bahan=cap)
         belum = [v for k, v in milik.items() if k not in cap]
         print(f"bahan berstempel {len(cap)} dari {len(milik)}: {p}" + (f"; belum tercakup: {', '.join(belum)}" if belum else ""))
     return 1 if bad else 0
 
+def siapkan_alasan(draf, keluar, idx):
+    """Butir lengkap untuk peninjau alasan; `alt` Adegan ikut karena peninjau ini memang melihat kunci."""
+    masuk = []
+    for n, it in enumerate(draf, 1):
+        m = {"n": n, "h": sidik_alasan(it, idx), **{k: v for k, v in it.items() if k not in ("diff", "reading", "listen")}}
+        for jenis, x in bahan_terkait(it, idx):
+            if jenis == "readings": m["judul"], m["bacaan"] = x.get("title"), x.get("text")
+            elif jenis == "listens" and x.get("part") != 1: m["transkrip"] = [f"{b.get('who')}: {b.get('text')}" for b in x.get("lines") or []]
+            elif jenis == "scenes": m["isi_gambar"] = x.get("alt")
+        masuk.append(m)
+    with open(keluar, "w") as fh: json.dump(masuk, fh, ensure_ascii=False, indent=2)
+    print(len(masuk), "butir lengkap (dengan kunci) ditulis ke", keluar, "- hanya untuk peninjau ALASAN, jangan diberikan ke peninjau buta"); return 0
+
+def alasan(draf, draf_path, alasan_path, idx):
+    hasil, lama = muat_hasil(alasan_path, "n, h, akurat, catatan"), muat_stempel(draf_path, "akurat", "alasan")
+    if hasil is None: return 1
+    bad, akurat = 0, []
+    for n, it in enumerate(draf, 1):
+        h, s, tanda = hasil.get(n), sidik(it, idx), sidik_alasan(it, idx)
+        if h is None: m = None if s in lama else "alasannya belum ditinjau"
+        elif h.get("h") != tanda: m = f"tinjau ulang alasan butir ini: h {h.get('h')!r} tidak cocok dengan butir saat ini ({tanda}); answer, why, whyWrong, atau bagian lain berubah sesudah ditinjau"
+        elif type(h.get("akurat")) is not bool: m = f"BELUM DITINJAU, akurat wajib true atau false (bukan {h.get('akurat')!r})"
+        else: m = None if h["akurat"] else f"ALASAN BERMASALAH. {h.get('catatan') or '(tanpa catatan)'}"
+        if m: print(f"butir {n}: {m}"); bad += 1
+        else: akurat.append(s)
+    p = tulis_stempel(draf_path, "alasan", akurat=akurat)
+    print(f"{len(draf) - bad} butir beralasan akurat, {bad} perlu diperbaiki atau ditinjau ulang; stempel: {p}")
+    return 1 if bad else 0
+
+def entri_penjelasan(bahan):
+    """[(jenis, entri)] yang distempel lewat tinjauan penjelasan."""
+    return [(j, x) for j in JENIS_PENJELASAN for x in bahan.get(j) or []]
+
+TANPA_ENTRI = "MASALAH bahan.json tidak memuat concepts, ubah_konsep, atau dict; Bacaan, Set Dengar, dan Adegan distempel lewat bandingkan --bahan"
+
+def siapkan_penjelasan(bahan_path, keluar):
+    entri = entri_penjelasan(muat_bahan(bahan_path))
+    if not entri: print(TANPA_ENTRI); return 1
+    with open(keluar, "w") as fh: json.dump([{"h": sidik_entri(j, x), "jenis_entri": JENIS_PENJELASAN[j], "isi": x} for j, x in entri], fh, ensure_ascii=False, indent=2)
+    print(len(entri), "entri ditulis ke", keluar); return 0
+
+def salah_temuan(t):
+    """Pesan bila satu objek temuan.json belum lengkap atau belum ditangani, atau None."""
+    if not isinstance(t, dict) or not isi(t.get("h")): return "butuh `h` yang disalin dari masuk-penjelasan.json (tinjau.py siapkan-penjelasan)"
+    if t.get("bersih") is True: return None if not set(t) & {"tingkat", "masalah"} else "'bersih' tidak bisa bersama temuan"
+    if t.get("tingkat") not in TINGKAT: return f"tingkat wajib 'berat' atau 'ringan' (bukan {t.get('tingkat')!r})"
+    if t.get("jenis") not in JENIS_TEMUAN or not isi(t.get("kutipan")) or not isi(t.get("masalah")): return f"butuh jenis ({'|'.join(sorted(JENIS_TEMUAN))}), kutipan, dan masalah"
+    if t.get("ditangani") is not True: return f"belum ditangani ({t['jenis']}: {t['masalah']})"
+    if not isi(t.get("tindakan")): return "ditangani tanpa 'tindakan'; tulis apa yang diubah atau alasan dipertahankan"
+
 def penjelasan(bahan_path, temuan_path):
-    bahan, temuan = muat_bahan(bahan_path), muat_json(temuan_path)
-    entri = [(j, x) for j in JENIS_PENJELASAN for x in bahan.get(j) or []]
-    if not entri: print("MASALAH bahan.json tidak memuat concepts, ubah_konsep, atau dict; Bacaan, Set Dengar, dan Adegan distempel lewat bandingkan --bahan"); return 1
-    if not isinstance(temuan, list): print("MASALAH temuan.json harus daftar [{\"jenis\", \"kutipan\", \"masalah\"}] atau []"); return 1
-    errs = []
-    for n, t in enumerate(temuan, 1):
-        if not isinstance(t, dict) or t.get("jenis") not in JENIS_TEMUAN or not isi(t.get("kutipan")) or not isi(t.get("masalah")):
-            errs.append(f"temuan {n}: butuh jenis ({'|'.join(sorted(JENIS_TEMUAN))}), kutipan, dan masalah")
-        elif t.get("ditangani") is not True: errs.append(f"temuan {n}: belum ditangani ({t['jenis']}: {t['masalah']})")
-        elif not isi(t.get("tindakan")): errs.append(f"temuan {n}: ditangani tanpa 'tindakan'; tulis apa yang diubah atau alasan dipertahankan")
+    entri, temuan = entri_penjelasan(muat_bahan(bahan_path)), muat_json(temuan_path)
+    if not entri: print(TANPA_ENTRI); return 1
+    if not isinstance(temuan, list): print("MASALAH temuan.json harus daftar [{\"h\", \"tingkat\", \"jenis\", \"kutipan\", \"masalah\"}] atau [{\"h\", \"bersih\": true}]"); return 1
+    # Tanda berat diingat di stempel: menghapus temuannya dari temuan.json tidak meloloskan teks yang sama
+    berat = muat_stempel(bahan_path, "berat") | {t["h"] for t in temuan if isinstance(t, dict) and isi(t.get("h")) and t.get("tingkat") == "berat"}
+    errs = [f"temuan {n}: {m}" for n, t in enumerate(temuan, 1) for m in [salah_temuan(t)] if m]
+    beres = not errs   # selama ada temuan yang belum selesai, tidak ada entri yang mendapat stempel baru
+    ditinjau, lama, lolos = {t["h"] for t in temuan if isinstance(t, dict) and isi(t.get("h"))}, muat_stempel(bahan_path, "penjelasan"), []
+    for j, x in entri:
+        h, s, nama = sidik_entri(j, x), sidik_bahan(j, x), f"{JENIS_PENJELASAN[j]} {x.get('w') or x.get('id')}"
+        if h in berat: errs.append(f"{nama}: punya temuan berat dan teksnya belum berubah; perbaiki teksnya, lalu tinjau ulang dengan peninjau baru")
+        elif h not in ditinjau and s not in lama: errs.append(f"{nama}: belum ditinjau, atau berubah sesudah ditinjau (h saat ini {h}); tinjau ulang entri ini")
+        elif beres or s in lama: lolos.append((j, s))
+    p = tulis_stempel(bahan_path, penjelasan={s for _, s in lolos}, berat=berat)
     for e in errs: print("MASALAH", e)
-    if errs: print(f"{len(errs)} dari {len(temuan)} temuan belum selesai; stempel tidak ditulis"); return 1
-    p = tulis_stempel(bahan_path, {"bahan": sorted(muat_stempel(bahan_path, "bahan")), "penjelasan": sorted({sidik_bahan(j, x) for j, x in entri})})
-    print(f"{len(temuan)} temuan ditangani; berstempel:", ", ".join(f"{JENIS_PENJELASAN[j]} {k}" for j, k in Counter(j for j, _ in entri).items()), "->", p)
-    return 0
+    print(f"{sum(1 for t in temuan if not isinstance(t, dict) or t.get('bersih') is not True)} temuan; berstempel {len(lolos)} dari {len(entri)} entri:",
+          ", ".join(f"{JENIS_PENJELASAN[j]} {k}" for j, k in Counter(j for j, _ in lolos).items()) or "tidak ada", "->", p)
+    return 1 if errs else 0
 
 def main():
     argv, op = sys.argv[1:], {}
@@ -182,8 +259,9 @@ def main():
             i = argv.index(n)
             if i + 1 >= len(argv): print(__doc__); return 2
             op[n] = argv[i + 1]; del argv[i:i + 2]
-    boleh = {"siapkan": {"--bahan", "--gambar"}, "bandingkan": {"--bahan"}, "penjelasan": set()}
+    boleh = {"siapkan": {"--bahan", "--gambar"}, "bandingkan": {"--bahan"}, "siapkan-alasan": {"--bahan"}, "alasan": {"--bahan"}, "siapkan-penjelasan": set(), "penjelasan": set()}
     if len(argv) != 3 or argv[0] not in boleh or set(op) - boleh[argv[0]]: print(__doc__); return 2
+    if argv[0] == "siapkan-penjelasan": return siapkan_penjelasan(argv[1], argv[2])
     if argv[0] == "penjelasan": return penjelasan(argv[1], argv[2])
     draf, bahan = muat_draf(argv[1]), muat_bahan(op["--bahan"]) if "--bahan" in op else {}
     try: idx = indeks_bahan(muat_json(PACK), bahan)
@@ -192,6 +270,8 @@ def main():
     for e in errs: print("MASALAH", e)
     if errs: return 1
     if argv[0] == "siapkan": return siapkan(draf, argv[2], idx, op.get("--gambar"))
+    if argv[0] == "siapkan-alasan": return siapkan_alasan(draf, argv[2], idx)
+    if argv[0] == "alasan": return alasan(draf, argv[1], argv[2], idx)
     return bandingkan(draf, argv[1], argv[2], idx, bahan, op.get("--bahan"))
 
 if __name__ == "__main__":

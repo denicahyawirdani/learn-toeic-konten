@@ -20,7 +20,7 @@ bahan.json adalah objek yang berisi salah satu atau beberapa kunci (kunci lain d
                 gram_ex mengganti contoh Entri Grammar; mengubah `contoh` saja tidak menyentuh Entri Grammar
   "dict":     [{"w","ipa","id","group","use","ex":[["en","id"]],"diff","concept","cls"}]
                 concept: id Konsep atau null; cls: Kelas Kata (Inggris, mis. "noun"), wajib, satu dari KELAS_KATA di bawah
-  "credits":  [{"name","license","url"}]              # sumber luar yang dipakai; name tidak boleh kembar; lisensi NC/ND ditolak
+  "credits":  [{"name","license","url"}]              # sumber luar yang dipakai; name tidak boleh kembar; lisensi hanya CC0, domain publik, CC BY, CC BY-SA (tulis versinya)
   "pensiun":  [{"id","alasan"}]                       # Soal bank yang dipensiunkan, tidak dihapus; alasan disalin ke PR
 Soal untuk Bacaan, Set Dengar, dan Konsep baru ditulis SESUDAH ini lewat tools/konten/tambah.py.
 Tidak ada yang ditulis bila ada masalah.
@@ -29,7 +29,7 @@ import json, os, re, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import akar
 if __name__ == "__main__": akar.masuk_akar()
-from aturan import (JENIS_BAHAN, JENIS_PENJELASAN, PESAN_LISAN, RX_LISAN, berkas_stempel, cek_v, isi, muat_json, muat_stempel,
+from aturan import (JENIS_BAHAN, JENIS_PENJELASAN, PESAN_LISAN, RX_LISAN, berkas_stempel, cek_klaim, cek_v, isi, muat_json, muat_stempel,
                     pensiun_kah, sidik_bahan, v_dipakai)
 
 PACK = "packs/core.json"
@@ -42,9 +42,11 @@ KATA = {"w", "ipa", "id", "group", "use", "ex", "diff", "concept", "cls"}
 # Kelas Kata yang diterima validator content-tool (sama dengan nilai cls di packs/kamus.json)
 KELAS_KATA = ("noun", "verb", "adjective", "adverb", "pronoun", "preposition", "conjunction", "interjection", "number", "article", "determiner", "auxiliary verb")
 
-# NC (nonkomersial) dan ND (tanpa turunan) tidak cocok dengan CC BY-SA 4.0: konten-inti/referensi/lisensi.md
-RX_NC_ND = re.compile(r"\b(by-?)?(nc|nd)\b|non[\s-]*(commercial|komersial)|no[\s-]*deriv|tanpa turunan", re.I)
-RX_URL_NC_ND = re.compile(r"creativecommons\.org/licenses/[a-z-]*\b(nc|nd)\b", re.I)
+# Daftar izin lisensi yang cocok dengan CC BY-SA 4.0 (konten-inti/referensi/lisensi.md); BY-SA 1.0 tidak bisa dinaikkan ke versi baru
+RX_IZIN = re.compile(r"cc[\s-]*0([\s-]*1\.0)?( universal)?|(cc[\s-]*)?public[\s-]+domain([\s-]+mark)?([\s-]*1\.0)?|domain publik"
+                     r"|(cc[\s-]*by|(creative commons )?attribution)[\s-]*(1\.0|2\.0|2\.5|3\.0|4\.0)( international| unported| generic)?"
+                     r"|(cc[\s-]*by[\s-]*sa|(creative commons )?attribution[\s-]*share[\s-]*alike)[\s-]*(2\.0|2\.5|3\.0|4\.0)( international| unported| generic)?", re.I)
+RX_URL_CC = re.compile(r"creativecommons\.org/licenses/([a-z-]+)", re.I)
 
 def cek_v_konsep(tujuan, teks):
     """Nomor V di tujuan, contoh, ringkas, Entri Grammar, dan istilah harus dijelaskan di tujuan Konsep itu."""
@@ -125,6 +127,7 @@ def cek_konsep(c, k, err):
     for b in ("name", "bab", "tujuan", "ringkas"):
         if not isi(c.get(b)): err(f"Konsep {i}: {b} kosong")
     tj = c.get("tujuan") or ""
+    for m in cek_klaim(tj): err(f"Konsep {i}: tujuan {m}")
     if len(tj) < 400: err(f"Konsep {i}: tujuan terlalu pendek (<400); mulai dari contoh yang dibandingkan lalu jelaskan kenapa")
     pre = c.get("prereq") or []
     if not pre: err(f"Konsep {i}: prereq kosong; Konsep baru harus punya Prasyarat")
@@ -158,6 +161,7 @@ def cek_ubah(u, k, err):
     if not set(u) & set(UBAH): err(f"ubah_konsep {i}: tidak ada bidang yang diubah")
     for b in ("tujuan", "ringkas", "hint"):
         if b in u and not isi(u[b]): err(f"ubah_konsep {i}: {b} kosong")
+    for m in cek_klaim(u.get("tujuan")): err(f"ubah_konsep {i}: tujuan {m}")
     if "tujuan" in u and len(u["tujuan"]) < 400: err(f"ubah_konsep {i}: tujuan terlalu pendek (<400)")
     if "gram_ex" in u and i not in k["gram"]: err(f"ubah_konsep {i}: Konsep ini tidak punya Entri Grammar, gram_ex tidak bisa dipakai")
     for m in (salah_contoh(u["contoh"]) if "contoh" in u else None, salah_istilah(u["istilah"]) if "istilah" in u else None, salah_ex(u["gram_ex"], "gram_ex") if "gram_ex" in u else None):
@@ -166,7 +170,11 @@ def cek_ubah(u, k, err):
     tj = u.get("tujuan", lama["tujuan"])
     teks = gabung([u.get(b) for b in ("contoh", "ringkas", "gram_ex", "istilah")])
     if set(u) & {"tujuan", "ringkas", "contoh"}: teks += "\n" + tj
-    for m in cek_v_konsep(tj, teks): err(f"ubah_konsep {i}: {m}")
+    langgar = cek_v_konsep(tj, teks)
+    for m in langgar: err(f"ubah_konsep {i}: {m}")
+    if langgar and "tujuan" not in u:
+        sebab = "tujuan lama Konsep ini melanggar aturan V" if cek_v_konsep(tj, tj) else "tujuan lama Konsep ini tidak menjelaskan nomor V yang kamu pakai"
+        err(f"ubah_konsep {i}: {sebab}, jadi `tujuan` harus ikut ditulis ulang di entri ini walaupun kamu hanya mengubah {', '.join(sorted(set(u) & set(UBAH)))}; pelanggaran di atas bisa berasal dari tujuan lama")
     if "ringkas" in u:
         miss = [x for x in lama.get("kunci", []) if x.lower() not in (lama["name"] + " " + u["ringkas"]).lower()]
         if miss: err(f"ubah_konsep {i}: ringkas harus memuat kata kunci {miss} (aturan validator)")
@@ -191,7 +199,9 @@ def cek_credit(c, k, err):
     n = c.get("name", "?")
     if set(c) != {"name", "license", "url"} or not all(isi(v) for v in c.values()): err(f"credits {n}: butuh tepat name, license, url (semua terisi)"); return
     if not re.match(r"https?://\S+$", c["url"]): err(f"credits {n}: url harus http(s)://...")
-    if RX_NC_ND.search(c["license"]) or RX_URL_NC_ND.search(c["url"]): err(f"credits {n}: lisensi NC atau ND tidak cocok dengan CC BY-SA 4.0; perlakukan sebagai tidak berlisensi dan jangan dipakai (lisensi.md)")
+    if not RX_IZIN.fullmatch(" ".join(c["license"].split())): err(f"credits {n}: lisensi '{c['license']}' di luar daftar izin (CC0, domain publik, CC BY, CC BY-SA, dua terakhir dengan versinya, mis. 'CC BY 4.0'); perlakukan sebagai tidak berlisensi dan jangan dipakai (lisensi.md)")
+    u = RX_URL_CC.search(c["url"])
+    if u and u.group(1).lower() not in ("by", "by-sa"): err(f"credits {n}: url menunjuk lisensi {u.group(1)}, di luar daftar izin (lisensi.md)")
     if n.strip().lower() in k["credits"]: err(f"credits {n}: sudah tercatat (di paket atau kembar di berkas ini)")
     k["credits"].add(n.strip().lower())
 
@@ -212,7 +222,7 @@ def periksa(new, d):
     errs = []; err = errs.append
     if not isinstance(new, dict): return ["bahan.json harus objek {\"readings\": [...], ...}, bukan daftar; draf Soal diperiksa dengan tambah.py"]
     asing = sorted(set(new) - set(KUNCI))
-    if asing: err(f"kunci tidak dikenal: {asing}; yang dikenal: {', '.join(KUNCI)}")
+    if asing: err(f"kunci tidak dikenal: {asing}; yang dikenal: {', '.join(KUNCI)}" + ("; paket vocab (penjelasan istilah, Peran Kata) di luar skill: berhenti dan laporkan" if set(asing) & {"vocab", "explain", "roles"} else ""))
     if not any(new.get(x) for x in KUNCI): err("tidak ada isi yang bisa ditambah")
     k = {"readings": {x["id"] for x in d["readings"]}, "scenes": {x["id"] for x in d["scenes"]}, "listens": {x["id"] for x in d["listens"]},
          "concepts": {x["id"]: x for x in d["concepts"]}, "dict": {(x["w"].lower(), x.get("group")) for x in d["dict"]}, "groups": d["groups"],
