@@ -1,0 +1,21 @@
+[
+  {
+    "concept": "past",
+    "format": "LISTEN",
+    "diff": 960,
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "options": [
+      "Yes, they did, around noon.",
+      "Yes, she does, every day.",
+      "Yes, she did, around noon."
+    ],
+    "why": "Pertanyaan diawali Did dan ada penanda lampau yesterday, jadi jawaban singkatnya mengulang kata kerja bantu (auxiliary verb) did. Yang ditanyakan Ms. Wong, satu orang, jadi pelaku (subject) dalam jawaban adalah she: Yes, she did.",
+    "whyWrong": {
+      "Yes, they did, around noon.": "They dipakai untuk banyak orang (plural), padahal yang ditanyakan Ms. Wong, satu orang, jadi she.",
+      "Yes, she does, every day.": "Does dan every day menyatakan kebiasaan sekarang. Pertanyaan menanyakan kejadian kemarin, jadi harus did."
+    },
+    "say": "Did Ms. Wong call you yesterday?",
+    "context": "Di kantor: seorang atasan menanyakan apakah klien sudah menghubungi stafnya.",
+    "answer": "Yes, she did, around noon."
+  }
+]
