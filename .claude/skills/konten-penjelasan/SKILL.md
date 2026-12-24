@@ -16,6 +16,7 @@ Alat: `tools/konten/bahan.py` dengan kunci `concepts`. Konsep baru dirilis hanya
 1. **Acuan**: baca tiga Konsep lama di `packs/core.json` yang paling dekat (bab sama, atau prasyarat yang sama) dan salah satu hasil tulis ulang yang baik (mis. `gerundinf`, `modals`). Cek graf: Konsep baru berdiri di atas Prasyarat yang benar-benar dibutuhkan (ADR-0001: graf, bukan urutan linear). Selesai bila kamu bisa menyebut Prasyarat dan alasannya dalam satu kalimat.
 2. **Bab**: pakai nama `bab` yang sudah ada kecuali ada alasan kuat; Pelajar melihat Bab.
 3. **Tulis** `name` (Indonesia + Inggris dalam kurung), `tujuan`, `contoh` (3 sampai 6, `note` menjelaskan apa yang terjadi), `cek` (satu pertanyaan 3 pilihan dengan `hint`), `ringkas`, `kunci` (3 sampai 5 kata yang **muncul** di `name` atau `ringkas`; validator mengecek), `istilah` (tiap istilah `id` Indonesia, `en`, `arti`), dan `gram` (`title`, `alias` berisi kata pencarian, `ex` pasangan [kalimat, catatan]).
+   Sumber luar yang dipakai dicatat lewat kunci `credits` di `bahan.json` yang sama (lihat [lisensi](../konten-inti/referensi/lisensi.md)); jalankan `kemiripan.py bahan.json sumber.txt`.
 4. **Periksa**: `bahan.py bahan.json` (tanpa `--tulis`) sampai tidak ada MASALAH.
 
 ## Menulis ulang Konsep lama
@@ -35,7 +36,7 @@ Penjelasan berbahasa Indonesia ("kamu", ngobrol, tanpa slang); contoh dan istila
 
 ## Entri Kata dan Kelompok Pembeda
 
-Kunci `dict` di `bahan.py`. `group` harus sudah ada di Kelompok Pembeda (`groups`); kelompok baru tidak dibuat oleh skill ini (berhenti dan laporkan). Isi `use` dan `diff` menjelaskan beda dengan kata kelompoknya, memakai metode yang sama.
+Kunci `dict` di `bahan.py`. `group` harus sudah ada di Kelompok Pembeda (`groups`); kelompok baru tidak dibuat oleh skill ini (berhenti dan laporkan). `concept` diisi id Konsep yang ada atau null. Isi `use` dan `diff` menjelaskan beda dengan kata kelompoknya, memakai metode yang sama.
 
 Sebelum langkah 5, periksa tulisanmu dengan [daftar periksa](referensi/daftar-periksa.md). Daftar itu berisi pola kesalahan yang ditemukan peninjau pada uji pertama skill ini.
 

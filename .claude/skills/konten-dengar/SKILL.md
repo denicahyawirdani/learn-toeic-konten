@@ -8,7 +8,7 @@ description: Dipakai bersama konten-inti saat AI membuat Soal dengar baru dan au
 Ikuti alur `konten-inti`. Satu tiket ≤ 25 Soal dengar. Alat: `tambah.py` (Part 2 dan Soal Part 3/4), `bahan.py` (Set Dengar Part 3/4), `audio.sh` (audio), `periksa.sh --audio`.
 
 ## Aturan teks yang dibacakan (TTS)
-Semua `say` dan `lines[].text` dibacakan mesin. Karena itu: tulis angka, jam, dan uang dengan kata (`eleven forty-five`, `ten dollars`); tanpa simbol `$ % & / @ #` (alat menolaknya); kalimat pendek dan lisan; hindari singkatan yang ambigu dan nama yang sulit dilafalkan. Pakai `Man`/`Woman`/`Speaker`.
+Semua `say`, `lines[].text`, serta pilihan jawaban Part 1 dan Part 2 dibacakan mesin (pilihan Part 3 dan 4 hanya tampil sebagai teks, jadi boleh memakai angka). Karena itu: tulis angka, jam, dan uang dengan kata (`eleven forty-five`, `ten dollars`); tanpa simbol `$ % & / @ #` (alat menolaknya); kalimat pendek dan lisan; hindari singkatan yang ambigu dan nama yang sulit dilafalkan. Pakai `Man`/`Woman`/`Speaker`.
 
 ## Part 2: tanya-jawab (Soal `LISTEN` dengan `say`)
 - `concept` = Konsep yang diuji (mis. `simplepresent` untuk Does/Do, `past` untuk Did, `modals` untuk Would); bila tidak menguji tata bahasa tertentu pakai `paraphrase`. `context` wajib untuk Part 2.
@@ -20,7 +20,7 @@ Semua `say` dan `lines[].text` dibacakan mesin. Karena itu: tulis angka, jam, da
 ## Part 3 dan 4: Set Dengar
 - Part 3: `lines` 4 sampai 8 baris bergantian `Man`/`Woman`, id `l3:<slug>`. Part 4: satu baris `Speaker` (monolog 50 sampai 90 kata: pengumuman, pesan suara, iklan), id `l4:<slug>`. `scene` null.
 - Tiap Set Dengar punya 3 Soal (minimal 2): `listen` = id, tanpa `context`, jawabannya **bisa dibuktikan dari transkrip**, `whyWrong` mengutip bagian yang menyingkirkan pilihan. Soal berbahasa Inggris dengan 4 pilihan. Variasi: tujuan, detail, inferensi, tindakan berikutnya.
-- Tulis Set Dengar lewat `bahan.py` (kunci `listens`) sebelum Soalnya.
+- Tulis Set Dengar lewat `bahan.py --tulis` (kunci `listens`) sebelum Soalnya; `tambah.py --tulis` lalu jalan tanpa `--bahan`. Sumber luar dicatat lewat kunci `credits` di `bahan.json`.
 
 ## Audio (langkah 7 tambahan)
 Setelah `--tulis`: `tools/konten/audio.sh` (mengekstrak klip lama, hanya membuat klip baru; butuh unduh model dari github.com, pip, dan ffmpeg). Lalu `tools/konten/periksa.sh --audio`. Bila unduhan atau pip diblokir jaringan, berhenti dan laporkan. Jangan melewati audio dan jangan mengedit `audio.bin` dengan tangan. `packs/audio.bin` ikut di-commit; sebutkan di ringkasan PR bahwa berkas itu dibangun ulang.
