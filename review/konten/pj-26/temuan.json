@@ -1,29 +1,60 @@
 [
-  {
-    "h": "d4218bf297abb95e",
-    "tingkat": "ringan",
-    "jenis": "contoh",
-    "kutipan": "Raise berarti menaikkan dan butuh objek (\"raise salaries\"), rise berarti naik tanpa objek (\"salaries rise\"). Lend berarti memberi pinjaman, borrow menerima pinjaman.",
-    "masalah": "Contoh tidak memperagakan employee/employer, agenda/minutes, raise/rise, atau lend/borrow. Hanya vacancy, retire, reimburse, overtime yang punya contoh. Raise juga kata benda (kenaikan gaji: \"a raise\"), tidak disebut.",
-    "ditangani": true,
-    "tindakan": "Ditambah contoh employer/employee, agenda/minutes, dan raise/rise, serta raise sebagai kata benda. Lend/borrow diberi contoh singkat di tujuan saja supaya daftar contoh tidak terlalu panjang."
-  },
-  {
-    "h": "d4218bf297abb95e",
-    "tingkat": "ringan",
-    "jenis": "bingung",
-    "kutipan": "Konsep ini berbeda dari Jenis kata: di sini arti ikut menentukan jawaban.",
-    "masalah": "Kalimat penutup menunjuk Konsep lain tanpa menjelaskan bedanya; pemula belum tentu tahu apa itu 'Jenis kata' atau apa maksud 'arti ikut menentukan'. Sebaiknya diberi satu kalimat penjelas atau dihapus.",
-    "ditangani": true,
-    "tindakan": "Kalimat diganti penjelasan konkret: pasangan seperti employee/employer sama-sama kata benda, jadi artinya yang menentukan."
-  },
-  {
-    "h": "d4218bf297abb95e",
-    "tingkat": "ringan",
-    "jenis": "istilah",
-    "kutipan": "Retire (pensiun) adalah kata kerja (verb) yang umumnya tidak diikuti objek",
-    "masalah": "Konsep 'objek' dijelaskan dengan baik, tetapi pengecualian tidak disebut (retire juga transitif: retire a bond/an old model). Karena 'umumnya', ini ringan saja.",
-    "ditangani": true,
-    "tindakan": "Dipertahankan: \"umumnya\" sudah menjaga ketepatannya, dan retire dengan objek (retire a bond) terlalu jarang untuk level ini."
-  }
+ {
+  "h": "d4218bf297abb95e",
+  "tingkat": "ringan",
+  "jenis": "contoh",
+  "kutipan": "Raise berarti menaikkan dan butuh objek (\"raise salaries\"), rise berarti naik tanpa objek (\"salaries rise\"). Lend berarti memberi pinjaman, borrow menerima pinjaman.",
+  "masalah": "Contoh tidak memperagakan employee/employer, agenda/minutes, raise/rise, atau lend/borrow. Hanya vacancy, retire, reimburse, overtime yang punya contoh. Raise juga kata benda (kenaikan gaji: \"a raise\"), tidak disebut.",
+  "ditangani": true,
+  "tindakan": "Ditambah contoh employer/employee, agenda/minutes, dan raise/rise, serta raise sebagai kata benda. Lend/borrow diberi contoh singkat di tujuan saja supaya daftar contoh tidak terlalu panjang."
+ },
+ {
+  "h": "d4218bf297abb95e",
+  "tingkat": "ringan",
+  "jenis": "bingung",
+  "kutipan": "Konsep ini berbeda dari Jenis kata: di sini arti ikut menentukan jawaban.",
+  "masalah": "Kalimat penutup menunjuk Konsep lain tanpa menjelaskan bedanya; pemula belum tentu tahu apa itu 'Jenis kata' atau apa maksud 'arti ikut menentukan'. Sebaiknya diberi satu kalimat penjelas atau dihapus.",
+  "ditangani": true,
+  "tindakan": "Kalimat diganti penjelasan konkret: pasangan seperti employee/employer sama-sama kata benda, jadi artinya yang menentukan."
+ },
+ {
+  "h": "d4218bf297abb95e",
+  "tingkat": "ringan",
+  "jenis": "istilah",
+  "kutipan": "Retire (pensiun) adalah kata kerja (verb) yang umumnya tidak diikuti objek",
+  "masalah": "Konsep 'objek' dijelaskan dengan baik, tetapi pengecualian tidak disebut (retire juga transitif: retire a bond/an old model). Karena 'umumnya', ini ringan saja.",
+  "ditangani": true,
+  "tindakan": "Dipertahankan: \"umumnya\" sudah menjaga ketepatannya, dan retire dengan objek (retire a bond) terlalu jarang untuk level ini."
+ },
+ {
+  "h": "83eb654a4279eeae",
+  "tingkat": "ringan",
+  "jenis": "bingung",
+  "kutipan": "Jadi melihat bentuk katanya saja tidak cukup; di sini artinya yang menentukan jawaban.",
+  "masalah": "Kesimpulan ini bertentangan dengan paragraf sebelumnya, yang menyuruh memperhatikan 'cara pakainya'. Pembeda retire dan raise/rise justru tata bahasa (butuh objek atau tidak), bukan arti. Dengan kalimat ini pelajar tidak tahu kapan harus memeriksa arti dan kapan memeriksa pola kalimat. Paragraf pasangan juga mencampur pasangan arti (employee/employer, agenda/minutes) dengan pasangan tata bahasa (raise/rise) tanpa pembeda.",
+  "ditangani": true,
+  "tindakan": "Penutup dipisah: employee/employer dan agenda/minutes ditentukan arti, raise/rise diperiksa dari ada tidaknya objek."
+ },
+ {
+  "h": "83eb654a4279eeae",
+  "tingkat": "ringan",
+  "jenis": "contoh",
+  "kutipan": "Lend berarti meminjamkan (\"lend me a pen\"), borrow berarti meminjam (\"borrow a pen\").",
+  "masalah": "Lend/borrow ada di tujuan dan ringkas, tetapi tidak punya kalimat di bagian contoh. Tujuan juga menjanjikan perekrutan dan jabatan, tetapi contoh hanya memuat vacancy. Kontras vacancy dan vacation di kalimat pembuka juga tidak muncul sebagai contoh.",
+  "ditangani": true,
+  "tindakan": "Dipertahankan: lend/borrow sudah punya frasa contoh di tujuan; daftar contoh sudah tujuh."
+ },
+ {
+  "h": "83eb654a4279eeae",
+  "tingkat": "ringan",
+  "jenis": "bingung",
+  "kutipan": "raise butuh objek (salaries); rise (lampaunya rose) tanpa objek",
+  "masalah": "Catatan hanya memberi bentuk lampau rise (rose) dan tidak menyebut raise yang beraturan (raised), padahal kalimat contoh memakai keduanya (raised/rose). Pemula yang baru belajar kata kerja tak beraturan bisa mengira rose adalah bentuk 'raise'. Kata 'objek' juga hanya dijelaskan sekali di paragraf retire.",
+  "ditangani": true,
+  "tindakan": "Catatan memuat kedua bentuk lampau: raised dan rose."
+ },
+ {
+  "h": "c5919312109eec89",
+  "bersih": true
+ }
 ]

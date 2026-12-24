@@ -1,47 +1,110 @@
 [
-  {
-    "h": "1c3e1eea7d21ffa1",
-    "tingkat": "ringan",
-    "jenis": "bingung",
-    "kutipan": "Dalam bahasa Indonesia kita bilang \"tiba di\", dan \"arrive to\" bukan pasangan yang benar untuk tempat tujuan.",
-    "masalah": "Bahasa Indonesia hanya punya satu kata 'di' untuk in dan at, jadi rujukan ini tidak membantu memilih antara in dan at, dan kalimatnya terasa melompat. Pemula bisa bingung apa hubungan 'tiba di' dengan larangan arrive to.",
-    "ditangani": true,
-    "tindakan": "Kalimat diganti: keduanya \"tiba di\", jadi lihat jenis tempatnya; larangan arrive to dijadikan kalimat sendiri."
-  },
-  {
-    "h": "1c3e1eea7d21ffa1",
-    "tingkat": "ringan",
-    "jenis": "istilah",
-    "kutipan": "Luggage dan baggage tidak dijamakkan",
-    "masalah": "'baggage' tidak pernah diperkenalkan di tujuan atau contoh; muncul tiba-tiba di ringkasan.",
-    "ditangani": true,
-    "tindakan": "Baggage diperkenalkan di tujuan bersama luggage."
-  },
-  {
-    "h": "1c3e1eea7d21ffa1",
-    "tingkat": "ringan",
-    "jenis": "bingung",
-    "kutipan": "Vacant adalah kata sifat yang berarti kosong; vacation berarti liburan, dan venue berarti tempat acara.",
-    "masalah": "Petunjuk ini memakai kata (vacant, venue) yang tidak ada di isi konsep dan tidak berkaitan dengan fare/fee, luggage, complimentary, atau arrive in/at. Pelajar tidak bisa menghubungkannya dengan apa yang baru dipelajari.",
-    "ditangani": true,
-    "tindakan": "Hint dipertahankan karena menjawab pertanyaan cek Konsep ini (vacant/vacation/venue), yang tidak terlihat oleh peninjau; ketiga kata itu kini diajarkan di tujuan."
-  },
-  {
-    "h": "1c3e1eea7d21ffa1",
-    "tingkat": "ringan",
-    "jenis": "istilah",
-    "kutipan": "The delegation will arrive in Seoul on Thursday.",
-    "masalah": "'delegation' (rombongan perwakilan) tidak dijelaskan; pemula yang tidak tahu kata itu kehilangan fokus dari arrive in. Kalimat dengan subjek yang lebih sederhana (mis. The guests) lebih aman.",
-    "ditangani": true,
-    "tindakan": "Subjek diganti \"The guests\"."
-  },
-  {
-    "h": "1c3e1eea7d21ffa1",
-    "tingkat": "ringan",
-    "jenis": "contoh",
-    "kutipan": "Luggage tidak dihitung satu per satu ... \"two pieces of luggage\"; Fare = ongkos angkutan, fee = biaya jasa",
-    "masalah": "Contoh tidak mengandung luggage, fare, fee, maupun trip/travel, padahal inilah klaim utama tujuan dan ringkasan. Hanya itinerary, boarding pass, complimentary, dan arrive in yang diperagakan.",
-    "ditangani": true,
-    "tindakan": "Ditambah contoh fare/fee, luggage, dan trip/travel."
-  }
+ {
+  "h": "1c3e1eea7d21ffa1",
+  "tingkat": "ringan",
+  "jenis": "bingung",
+  "kutipan": "Dalam bahasa Indonesia kita bilang \"tiba di\", dan \"arrive to\" bukan pasangan yang benar untuk tempat tujuan.",
+  "masalah": "Bahasa Indonesia hanya punya satu kata 'di' untuk in dan at, jadi rujukan ini tidak membantu memilih antara in dan at, dan kalimatnya terasa melompat. Pemula bisa bingung apa hubungan 'tiba di' dengan larangan arrive to.",
+  "ditangani": true,
+  "tindakan": "Kalimat diganti: keduanya \"tiba di\", jadi lihat jenis tempatnya; larangan arrive to dijadikan kalimat sendiri."
+ },
+ {
+  "h": "1c3e1eea7d21ffa1",
+  "tingkat": "ringan",
+  "jenis": "istilah",
+  "kutipan": "Luggage dan baggage tidak dijamakkan",
+  "masalah": "'baggage' tidak pernah diperkenalkan di tujuan atau contoh; muncul tiba-tiba di ringkasan.",
+  "ditangani": true,
+  "tindakan": "Baggage diperkenalkan di tujuan bersama luggage."
+ },
+ {
+  "h": "1c3e1eea7d21ffa1",
+  "tingkat": "ringan",
+  "jenis": "bingung",
+  "kutipan": "Vacant adalah kata sifat yang berarti kosong; vacation berarti liburan, dan venue berarti tempat acara.",
+  "masalah": "Petunjuk ini memakai kata (vacant, venue) yang tidak ada di isi konsep dan tidak berkaitan dengan fare/fee, luggage, complimentary, atau arrive in/at. Pelajar tidak bisa menghubungkannya dengan apa yang baru dipelajari.",
+  "ditangani": true,
+  "tindakan": "Hint dipertahankan karena menjawab pertanyaan cek Konsep ini (vacant/vacation/venue), yang tidak terlihat oleh peninjau; ketiga kata itu kini diajarkan di tujuan."
+ },
+ {
+  "h": "1c3e1eea7d21ffa1",
+  "tingkat": "ringan",
+  "jenis": "istilah",
+  "kutipan": "The delegation will arrive in Seoul on Thursday.",
+  "masalah": "'delegation' (rombongan perwakilan) tidak dijelaskan; pemula yang tidak tahu kata itu kehilangan fokus dari arrive in. Kalimat dengan subjek yang lebih sederhana (mis. The guests) lebih aman.",
+  "ditangani": true,
+  "tindakan": "Subjek diganti \"The guests\"."
+ },
+ {
+  "h": "1c3e1eea7d21ffa1",
+  "tingkat": "ringan",
+  "jenis": "contoh",
+  "kutipan": "Luggage tidak dihitung satu per satu ... \"two pieces of luggage\"; Fare = ongkos angkutan, fee = biaya jasa",
+  "masalah": "Contoh tidak mengandung luggage, fare, fee, maupun trip/travel, padahal inilah klaim utama tujuan dan ringkasan. Hanya itinerary, boarding pass, complimentary, dan arrive in yang diperagakan.",
+  "ditangani": true,
+  "tindakan": "Ditambah contoh fare/fee, luggage, dan trip/travel."
+ },
+ {
+  "h": "cfe05fcdf3786147",
+  "tingkat": "ringan",
+  "jenis": "akurasi",
+  "kutipan": "arrive in dipakai untuk kota atau negara ... arrive at untuk titik tertentu ... Jangan memakai \"arrive to\"",
+  "masalah": "Aturan disajikan mutlak, padahal ada pengecualian. 'Arrive home', 'arrive here' dan 'arrive there' tidak memakai preposisi sama sekali. 'Arrive at' juga dipakai untuk tempat yang dilihat sebagai titik singgah di rute, dan 'arrive in' kadang untuk gedung atau wilayah. Perlu kata 'umumnya' dan catatan tanpa preposisi.",
+  "ditangani": true,
+  "tindakan": "Ditambah \"umumnya\" di tujuan, ringkas, dan contoh, serta pengecualian home, here, there tanpa kata depan."
+ },
+ {
+  "h": "cfe05fcdf3786147",
+  "tingkat": "ringan",
+  "jenis": "akurasi",
+  "kutipan": "luggage atau baggage (bagasi atau koper)",
+  "masalah": "'Koper' adalah suitcase, benda yang bisa dihitung ('two suitcases'). Padanan ini bertentangan dengan klaim bahwa luggage tak terhitung. Lebih tepat 'barang bawaan' atau 'bagasi'. Dengan 'koper', pelajar akan bingung kenapa tidak boleh 'two luggages'.",
+  "ditangani": true,
+  "tindakan": "Luggage/baggage menjadi barang bawaan atau bagasi; koper = suitcase yang bisa dihitung."
+ },
+ {
+  "h": "cfe05fcdf3786147",
+  "tingkat": "ringan",
+  "jenis": "bingung",
+  "kutipan": "Pasangan yang mirip tetapi artinya lain ... Vacant berarti kosong (\"a vacant room\"), vacation berarti liburan, dan venue berarti tempat acara.",
+  "masalah": "Vacant, vacation, dan venue ditaruh di paragraf 'pasangan yang mirip', padahal venue tidak mirip dengan dua lainnya. Tidak dijelaskan bahwa yang tertukar adalah vacant/vacancy/vacation. Ketiganya juga tidak punya kalimat contoh di bagian contoh, dan hint hanya mengulang artinya.",
+  "ditangani": true,
+  "tindakan": "Pembuka diubah menjadi kata yang bentuk atau artinya berdekatan. Hint dipertahankan karena mendampingi soal cek vacant, vacation, venue."
+ },
+ {
+  "h": "cfe05fcdf3786147",
+  "tingkat": "ringan",
+  "jenis": "bingung",
+  "kutipan": "Dua hal membantu kamu memilih.",
+  "masalah": "Setelah itu muncul 'Pertama', 'Kedua', lalu 'Satu lagi', jadi sebenarnya tiga hal. Hal pertama (luggage tak terhitung) juga soal bentuk kata, bukan soal memilih kata. Penanda yang tidak cocok ini membuat struktur penjelasan sulit diikuti pemula.",
+  "ditangani": true,
+  "tindakan": "Menjadi tiga hal: Pertama, Kedua, Ketiga."
+ },
+ {
+  "h": "cfe05fcdf3786147",
+  "tingkat": "ringan",
+  "jenis": "contoh",
+  "kutipan": "itinerary ..., reservation (pemesanan), boarding pass ..., luggage atau baggage ..., check-in ..., amenities (fasilitas)",
+  "masalah": "Reservation, check-in, amenities, dan baggage disebut sebagai inti konsep, tetapi tidak muncul di satu pun kalimat contoh. Contoh lebih banyak membahas pasangan yang membingungkan daripada kosakata inti yang dijanjikan.",
+  "ditangani": true,
+  "tindakan": "Dipertahankan: artinya sudah diberikan di tujuan; daftar contoh sudah tujuh dan kosakatanya dilatih lewat Soal."
+ },
+ {
+  "h": "cea6fbcc2732612a",
+  "tingkat": "ringan",
+  "jenis": "bingung",
+  "kutipan": "Kedua, kata yang bentuk atau artinya berdekatan tetapi dipakai berbeda. ... Vacant berarti kosong (\"a vacant room\"), vacation berarti liburan, dan venue berarti tempat acara.",
+  "masalah": "Vacant, vacation, dan venue tidak benar-benar berdekatan bentuk atau artinya, dan tidak ada contoh kalimat yang memakainya. Pemula bisa bingung kenapa ketiganya dikelompokkan dan apa yang harus dibedakan. Jelaskan alasannya (mirip bunyi atau huruf awal, jadi sering jadi pengecoh) atau beri satu contoh.",
+  "ditangani": true,
+  "tindakan": "Alasan pengelompokan ditulis (sama-sama diawali v-, ejaan vacant mirip vacation, arti berbeda) dan tiap kata diberi satu contoh kalimat. Hint tidak diubah karena hanya memuat arti."
+ },
+ {
+  "h": "652ffc3bbeb6724a",
+  "tingkat": "ringan",
+  "jenis": "contoh",
+  "kutipan": "Vacant berarti kosong (\"The room is vacant\"), vacation berarti liburan (\"She is on vacation\"), dan venue berarti tempat acara (\"The venue is near the hotel\").",
+  "masalah": "Satu paragraf penuh membahas vacant/vacation/venue, tetapi tidak ada satu pun dari ketiganya di contoh/gram_ex dan tidak di ringkas (hanya di hint). Demikian pula arrive at dan arrive home: catatan contoh arrive menyebut 'arrive at', tetapi kalimatnya hanya memperlihatkan arrive in. Tambahkan contoh yang mendukung klaim itu.",
+  "ditangani": true,
+  "tindakan": "Dipertahankan: vacant/vacation/venue dibahas di tujuan dengan alasan pengelompokan dan contoh kalimat; hint hanya memuat arti, sesuai fungsi hint."
+ }
 ]

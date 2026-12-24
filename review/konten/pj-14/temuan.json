@@ -1,47 +1,87 @@
 [
-  {
-    "h": "5ca92a041288f31f",
-    "tingkat": "ringan",
-    "jenis": "akurasi",
-    "kutipan": "Setelah kata depan (preposition) seperti before, for, atau about, dipakai -ing",
-    "masalah": "Dinyatakan tanpa pengecualian: \"be about to leave\" memakai to + kata kerja dasar, dan pola except/but + base form. Kalimat itu memuat about sebagai contoh, padahal about to adalah pengecualian terkenal.",
-    "ditangani": true,
-    "tindakan": "About dihapus dari daftar contoh (diganti without) dan aturan diberi \"umumnya\"; be about to tidak dibahas supaya tidak menambah topik."
-  },
-  {
-    "h": "5ca92a041288f31f",
-    "tingkat": "ringan",
-    "jenis": "bingung",
-    "kutipan": "Setelah kata depan ... for ... dipakai -ing ... Bila kamu menjelaskan TUJUAN sebuah tindakan, dipakai to",
-    "masalah": "Dua aturan bertabrakan bagi pemula: for + -ing sementara tujuan pakai to (\"called the hotel for booking a room\" salah). Tidak ada penjelasan bahwa tujuan setelah kata kerja biasa pakai to, dan for + -ing hanya untuk fungsi/penggunaan sesuatu.",
-    "ditangani": true,
-    "tindakan": "Ditambah: tujuan tindakan memakai to, bukan for + -ing; for + -ing untuk kegunaan benda atau alasan berterima kasih."
-  },
-  {
-    "h": "5ca92a041288f31f",
-    "tingkat": "ringan",
-    "jenis": "bingung",
-    "kutipan": "lihat dulu kata yang berdiri tepat sebelum titik kosong",
-    "masalah": "Bertentangan dengan 'pilihannya ditentukan kata kerja pertama': bila ada kata lain di antaranya (\"He asked me ___ help\", \"decided to avoid ___\", \"look forward to ___\"), kata tepat sebelum kosong bukan penentunya. Saran ini menyesatkan untuk kasus look forward to, di mana kata sebelumnya to.",
-    "ditangani": true,
-    "tindakan": "Saran diganti: cari kata penentu (kata kerja pertama atau kata depan), yang tidak selalu menempel pada kosong, dengan contoh asked me to help dan look forward to."
-  },
-  {
-    "h": "5ca92a041288f31f",
-    "tingkat": "ringan",
-    "jenis": "contoh",
-    "kutipan": "Hati-hati, to pada \"look forward to\" juga kata depan, jadi \"look forward to meeting you\".",
-    "masalah": "Jebakan terpenting ini tidak punya kalimat di daftar contoh. Contoh enjoy/decide sudah ada; look forward to hanya muncul di teks dan ringkasan.",
-    "ditangani": true,
-    "tindakan": "Ditambah contoh \"We look forward to meeting you.\"; dua contoh driving digabung supaya daftar tidak memanjang."
-  },
-  {
-    "h": "5ca92a041288f31f",
-    "tingkat": "ringan",
-    "jenis": "bingung",
-    "kutipan": "Yang paling sering diuji ada dua: -ing (gerund) atau to + kata kerja dasar",
-    "masalah": "Pemula bisa menyimpulkan dua kata kerja berurutan selalu -ing atau to; setelah modal (can speak) dan let/make dipakai kata kerja dasar tanpa to. Tidak disebut. Juga untuk stop, hanya satu dari beberapa kata kerja yang artinya berubah (remember, forget, try) yang disebut.",
-    "ditangani": true,
-    "tindakan": "Ditambah catatan pola tanpa to (modal, make/let) serta remember/forget."
-  }
+ {
+  "h": "5ca92a041288f31f",
+  "tingkat": "ringan",
+  "jenis": "akurasi",
+  "kutipan": "Setelah kata depan (preposition) seperti before, for, atau about, dipakai -ing",
+  "masalah": "Dinyatakan tanpa pengecualian: \"be about to leave\" memakai to + kata kerja dasar, dan pola except/but + base form. Kalimat itu memuat about sebagai contoh, padahal about to adalah pengecualian terkenal.",
+  "ditangani": true,
+  "tindakan": "About dihapus dari daftar contoh (diganti without) dan aturan diberi \"umumnya\"; be about to tidak dibahas supaya tidak menambah topik."
+ },
+ {
+  "h": "5ca92a041288f31f",
+  "tingkat": "ringan",
+  "jenis": "bingung",
+  "kutipan": "Setelah kata depan ... for ... dipakai -ing ... Bila kamu menjelaskan TUJUAN sebuah tindakan, dipakai to",
+  "masalah": "Dua aturan bertabrakan bagi pemula: for + -ing sementara tujuan pakai to (\"called the hotel for booking a room\" salah). Tidak ada penjelasan bahwa tujuan setelah kata kerja biasa pakai to, dan for + -ing hanya untuk fungsi/penggunaan sesuatu.",
+  "ditangani": true,
+  "tindakan": "Ditambah: tujuan tindakan memakai to, bukan for + -ing; for + -ing untuk kegunaan benda atau alasan berterima kasih."
+ },
+ {
+  "h": "5ca92a041288f31f",
+  "tingkat": "ringan",
+  "jenis": "bingung",
+  "kutipan": "lihat dulu kata yang berdiri tepat sebelum titik kosong",
+  "masalah": "Bertentangan dengan 'pilihannya ditentukan kata kerja pertama': bila ada kata lain di antaranya (\"He asked me ___ help\", \"decided to avoid ___\", \"look forward to ___\"), kata tepat sebelum kosong bukan penentunya. Saran ini menyesatkan untuk kasus look forward to, di mana kata sebelumnya to.",
+  "ditangani": true,
+  "tindakan": "Saran diganti: cari kata penentu (kata kerja pertama atau kata depan), yang tidak selalu menempel pada kosong, dengan contoh asked me to help dan look forward to."
+ },
+ {
+  "h": "5ca92a041288f31f",
+  "tingkat": "ringan",
+  "jenis": "contoh",
+  "kutipan": "Hati-hati, to pada \"look forward to\" juga kata depan, jadi \"look forward to meeting you\".",
+  "masalah": "Jebakan terpenting ini tidak punya kalimat di daftar contoh. Contoh enjoy/decide sudah ada; look forward to hanya muncul di teks dan ringkasan.",
+  "ditangani": true,
+  "tindakan": "Ditambah contoh \"We look forward to meeting you.\"; dua contoh driving digabung supaya daftar tidak memanjang."
+ },
+ {
+  "h": "5ca92a041288f31f",
+  "tingkat": "ringan",
+  "jenis": "bingung",
+  "kutipan": "Yang paling sering diuji ada dua: -ing (gerund) atau to + kata kerja dasar",
+  "masalah": "Pemula bisa menyimpulkan dua kata kerja berurutan selalu -ing atau to; setelah modal (can speak) dan let/make dipakai kata kerja dasar tanpa to. Tidak disebut. Juga untuk stop, hanya satu dari beberapa kata kerja yang artinya berubah (remember, forget, try) yang disebut.",
+  "ditangani": true,
+  "tindakan": "Ditambah catatan pola tanpa to (modal, make/let) serta remember/forget."
+ },
+ {
+  "h": "af0bb67c4d1a9e97",
+  "tingkat": "ringan",
+  "jenis": "bingung",
+  "kutipan": "Setelah kata depan (before, for, without, look forward to) umumnya dipakai gerund. Tujuan sebuah tindakan = to + kata kerja dasar, bukan for + -ing.",
+  "masalah": "Di ringkas for muncul sebagai kata depan yang diikuti gerund, lalu kalimat berikutnya bilang bukan for + -ing. Pemula bisa melihat kontradiksi (tujuan menjelaskan: for + -ing untuk kegunaan benda atau terima kasih). Look forward to juga ditulis sebagai kata depan padahal hanya to-nya yang kata depan. Tidak ada contoh for + -ing.",
+  "ditangani": true,
+  "tindakan": "Ringkas membedakan for + -ing (kegunaan benda) dari tujuan tindakan, dan menulis \"to pada look forward to\"."
+ },
+ {
+  "h": "af0bb67c4d1a9e97",
+  "tingkat": "ringan",
+  "jenis": "bingung",
+  "kutipan": "pada \"He asked me to help\", penentunya asked, bukan me.",
+  "masalah": "Pola kata kerja + objek + to (ask/tell/want someone to) baru muncul di paragraf terakhir tanpa dimasukkan ke kelompok kata kerja atau contoh. Pemula juga belum diberi tahu bahwa pola itu mengikuti 'to'. Modal dan make/let juga disebut di kurung tanpa penjelasan istilah modal.",
+  "ditangani": true,
+  "tindakan": "Pola ask + orang + to ditulis di tempatnya, dan modal diberi nama lengkapnya."
+ },
+ {
+  "h": "af0bb67c4d1a9e97",
+  "tingkat": "ringan",
+  "jenis": "contoh",
+  "kutipan": "hint: Lihat kata kerja pertama: avoid termasuk kelompok yang diikuti kata kerja -ing (gerund).",
+  "masalah": "Hint terikat pada satu kata (avoid) dan hanya menutup satu dari tiga situasi (kata kerja pertama, kata depan, perubahan arti). Contoh 'I'm driving to the office. / I like driving.' dan 'He stopped calling. / He stopped to call.' menggabungkan dua kalimat dalam satu entri, menyulitkan pemula membedakan catatannya.",
+  "ditangani": true,
+  "tindakan": "Dipertahankan: hint mendampingi soal cek tentang avoid; pasangan kalimat sengaja dijajarkan karena bedanya yang diajarkan."
+ },
+ {
+  "h": "bd7c56c7a6e4678b",
+  "tingkat": "ringan",
+  "jenis": "contoh",
+  "kutipan": "Ada kecenderungan yang membantu: kelompok to banyak membicarakan hal yang belum terjadi, seperti keinginan, keputusan, dan rencana.",
+  "masalah": "Kecenderungan ini tidak didukung oleh kelompok -ing yang didaftar di paragraf berikutnya. Consider dan suggest juga membicarakan hal yang belum terjadi, dan avoid membicarakan tindakan yang belum dilakukan, tetapi semuanya diikuti -ing. Pemula yang memakai aturan ini pada consider/suggest akan salah memilih to. Kalimat \"ini hanya kecenderungan\" membantu, tetapi heuristik ini lebih baik dibuang atau diberi pengecualian yang disebut (consider, suggest).",
+  "ditangani": true,
+  "tindakan": "Kecenderungan dilunakkan dan dinyatakan bukan pegangan memilih; consider, suggest, avoid disebut sebagai yang mematahkannya."
+ },
+ {
+  "h": "288bf03bfaf19f55",
+  "bersih": true
+ }
 ]

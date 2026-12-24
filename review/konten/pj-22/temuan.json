@@ -1,29 +1,69 @@
 [
-  {
-    "h": "65961b8fdf03f0c6",
-    "tingkat": "ringan",
-    "jenis": "akurasi",
-    "kutipan": "reach untuk hasil yang dicapai bersama (reach an agreement)",
-    "masalah": "'Bersama' terlalu sempit. Reach juga dipakai untuk hasil yang dicapai sendiri: reach a goal, reach a conclusion, reach a decision. Yang khas bagi reach adalah 'sampai pada hasil akhir', bukan 'oleh banyak pihak'.",
-    "ditangani": true,
-    "tindakan": "Diganti \"hasil akhir yang dicapai\", ditambah reach a goal."
-  },
-  {
-    "h": "65961b8fdf03f0c6",
-    "tingkat": "ringan",
-    "jenis": "istilah",
-    "kutipan": "Ingat pasangan kata sebagai paket: make a decision, reach an agreement, hold a meeting, meet a deadline, ...",
-    "masalah": "'meet a deadline' hanya muncul di ringkasan: tidak ada artinya, tidak ada contoh, dan tidak dibahas di tujuan. Pemula tidak tahu 'meet' di sini berarti memenuhi (tenggat) dan itu pasangan tetap yang berbeda dari arti 'bertemu'.",
-    "ditangani": true,
-    "tindakan": "Meet a deadline dijelaskan di tujuan (memenuhi tenggat) dan diberi contoh."
-  },
-  {
-    "h": "65961b8fdf03f0c6",
-    "tingkat": "ringan",
-    "jenis": "contoh",
-    "kutipan": "have untuk pengalaman (have a good time)",
-    "masalah": "Tidak ada contoh yang memperlihatkan have, padahal have a meeting juga lazim dan bisa membingungkan dengan hold a meeting (hold lebih formal). Klaim have masuk ke ringkasan tanpa didukung contoh.",
-    "ditangani": true,
-    "tindakan": "Ditambah contoh have a good time, dan have a meeting dibandingkan dengan hold a meeting."
-  }
+ {
+  "h": "65961b8fdf03f0c6",
+  "tingkat": "ringan",
+  "jenis": "akurasi",
+  "kutipan": "reach untuk hasil yang dicapai bersama (reach an agreement)",
+  "masalah": "'Bersama' terlalu sempit. Reach juga dipakai untuk hasil yang dicapai sendiri: reach a goal, reach a conclusion, reach a decision. Yang khas bagi reach adalah 'sampai pada hasil akhir', bukan 'oleh banyak pihak'.",
+  "ditangani": true,
+  "tindakan": "Diganti \"hasil akhir yang dicapai\", ditambah reach a goal."
+ },
+ {
+  "h": "65961b8fdf03f0c6",
+  "tingkat": "ringan",
+  "jenis": "istilah",
+  "kutipan": "Ingat pasangan kata sebagai paket: make a decision, reach an agreement, hold a meeting, meet a deadline, ...",
+  "masalah": "'meet a deadline' hanya muncul di ringkasan: tidak ada artinya, tidak ada contoh, dan tidak dibahas di tujuan. Pemula tidak tahu 'meet' di sini berarti memenuhi (tenggat) dan itu pasangan tetap yang berbeda dari arti 'bertemu'.",
+  "ditangani": true,
+  "tindakan": "Meet a deadline dijelaskan di tujuan (memenuhi tenggat) dan diberi contoh."
+ },
+ {
+  "h": "65961b8fdf03f0c6",
+  "tingkat": "ringan",
+  "jenis": "contoh",
+  "kutipan": "have untuk pengalaman (have a good time)",
+  "masalah": "Tidak ada contoh yang memperlihatkan have, padahal have a meeting juga lazim dan bisa membingungkan dengan hold a meeting (hold lebih formal). Klaim have masuk ke ringkasan tanpa didukung contoh.",
+  "ditangani": true,
+  "tindakan": "Ditambah contoh have a good time, dan have a meeting dibandingkan dengan hold a meeting."
+ },
+ {
+  "h": "8642bb8aa95bbe45",
+  "tingkat": "ringan",
+  "jenis": "akurasi",
+  "kutipan": "have a meeting juga lazim, lebih santai",
+  "masalah": "'Have a meeting' adalah bentuk yang netral dan sangat umum, bukan 'santai'. Yang benar hanya 'hold a meeting' terasa lebih formal. Label 'santai' bisa membuat pelajar mengira 'have a meeting' kurang sopan dipakai di kantor atau di soal TOEIC.",
+  "ditangani": true,
+  "tindakan": "Label \"santai\" dihapus; have a meeting disebut netral, hold a meeting lebih formal."
+ },
+ {
+  "h": "8642bb8aa95bbe45",
+  "tingkat": "ringan",
+  "jenis": "bingung",
+  "kutipan": "Make sering dipakai untuk hasil yang diciptakan ... reach untuk hasil akhir yang dicapai",
+  "masalah": "Kategori 'hasil yang diciptakan' (make) dan 'hasil akhir yang dicapai' (reach) tumpang tindih, jadi pemula tidak bisa memakainya untuk memilih. Contoh pertama juga menyiratkan 'make an agreement' salah, padahal 'make an agreement' dan 'make a deal' ada. Yang tepat: 'reach an agreement' lebih lazim, bukan satu-satunya.",
+  "ditangani": true,
+  "tindakan": "Kategori make dan reach dibedakan, dan make an agreement diakui ada walau reach an agreement lebih lazim."
+ },
+ {
+  "h": "8642bb8aa95bbe45",
+  "tingkat": "ringan",
+  "jenis": "contoh",
+  "kutipan": "hold a meeting / give a presentation",
+  "masalah": "'Give' tidak ada di daftar kecenderungan di tujuan dan tidak ada di ringkas, jadi contoh ini memuat pasangan yang tidak didukung penjelasan. Ringkas juga tidak menyebut hold, reach, dan meet, padahal ketiganya dijelaskan di tujuan dan dipakai di contoh.",
+  "ditangani": true,
+  "tindakan": "Give masuk daftar kecenderungan. Ringkas tidak ditambah karena hold, reach, dan meet sudah ada di daftar pasangannya."
+ },
+ {
+  "h": "8642bb8aa95bbe45",
+  "tingkat": "ringan",
+  "jenis": "contoh",
+  "kutipan": "heavy traffic / tight schedule",
+  "masalah": "Tujuan membandingkan 'heavy traffic' dengan 'strong traffic' (kata sifat + kata benda), tetapi contoh hanya menunjukkan pasangan yang benar tanpa kontras 'strong'. Pola kata sifat + kata benda juga tidak masuk daftar kecenderungan verba. Pemula bisa mengira kolokasi hanya soal kata kerja.",
+  "ditangani": true,
+  "tindakan": "Dipertahankan: kontras strong traffic sudah menjadi pembuka tujuan, dan catatan contoh menyebut heavy dan tight sebagai kata sifat."
+ },
+ {
+  "h": "3e698914343edf87",
+  "bersih": true
+ }
 ]

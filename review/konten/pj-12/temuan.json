@@ -1,29 +1,69 @@
 [
-  {
-    "h": "8023bfa1091ed0ee",
-    "tingkat": "berat",
-    "jenis": "akurasi",
-    "kutipan": "Lihat kata sesudah titik kosong: ada kata benda (report), berarti dibutuhkan bentuk kepemilikan.",
-    "masalah": "Aturan mutlak yang salah pada pola umum: kata ganti objek bisa langsung diikuti kata benda (\"We sent them invoices\", \"Ms. Lee gave him feedback\"), jawabannya them/him, bukan their/his. Murid yang mengikuti hint ini akan salah.",
-    "ditangani": true,
-    "tindakan": "Hint tidak lagi memakai aturan \"ada kata benda berarti kepemilikan\"; kini bertanya milik siapa dan bentuk pemilik mana yang berdiri di depan benda. Ditambah paragraf dan contoh \"We sent them invoices\" (objek diikuti kata benda)."
-  },
-  {
-    "h": "8023bfa1091ed0ee",
-    "tingkat": "ringan",
-    "jenis": "akurasi",
-    "kutipan": "Sebagai pelaku, umumnya sebelum kata kerja ... bentuknya I, she, he, we, they",
-    "masalah": "'Pelaku' tidak tepat untuk subjek kalimat pasif atau subjek tanpa aksi (\"She was promoted\", \"He is tired\"); istilah yang tepat 'subjek'. Daftar tidak memuat you dan it (padahal it dibahas lewat its/it's); objek juga tanpa you/it.",
-    "ditangani": true,
-    "tindakan": "\"Pelaku\" diganti \"subjek\" yang dijelaskan; daftar subjek dan objek dilengkapi you dan it."
-  },
-  {
-    "h": "8023bfa1091ed0ee",
-    "tingkat": "ringan",
-    "jenis": "bingung",
-    "kutipan": "Sebelum kata benda (noun) ia menunjukkan pemilik (her report, our office)",
-    "masalah": "'Ia' tidak jelas merujuk ke apa, dan daftar possessive adjective lengkap (my, your, his, their, its) hanya di ringkasan. 'Cocokkan dengan orang atau benda yang diacu' tidak menjelaskan yang dicocokkan (jumlah, jenis kelamin, they untuk satu orang).",
-    "ditangani": true,
-    "tindakan": "\"Ia\" dihapus, daftar possessive adjective lengkap dipindah ke tujuan, dan cara mencocokkan (jumlah, he/she/it, they untuk satu orang) dijelaskan."
-  }
+ {
+  "h": "8023bfa1091ed0ee",
+  "tingkat": "berat",
+  "jenis": "akurasi",
+  "kutipan": "Lihat kata sesudah titik kosong: ada kata benda (report), berarti dibutuhkan bentuk kepemilikan.",
+  "masalah": "Aturan mutlak yang salah pada pola umum: kata ganti objek bisa langsung diikuti kata benda (\"We sent them invoices\", \"Ms. Lee gave him feedback\"), jawabannya them/him, bukan their/his. Murid yang mengikuti hint ini akan salah.",
+  "ditangani": true,
+  "tindakan": "Hint tidak lagi memakai aturan \"ada kata benda berarti kepemilikan\"; kini bertanya milik siapa dan bentuk pemilik mana yang berdiri di depan benda. Ditambah paragraf dan contoh \"We sent them invoices\" (objek diikuti kata benda)."
+ },
+ {
+  "h": "8023bfa1091ed0ee",
+  "tingkat": "ringan",
+  "jenis": "akurasi",
+  "kutipan": "Sebagai pelaku, umumnya sebelum kata kerja ... bentuknya I, she, he, we, they",
+  "masalah": "'Pelaku' tidak tepat untuk subjek kalimat pasif atau subjek tanpa aksi (\"She was promoted\", \"He is tired\"); istilah yang tepat 'subjek'. Daftar tidak memuat you dan it (padahal it dibahas lewat its/it's); objek juga tanpa you/it.",
+  "ditangani": true,
+  "tindakan": "\"Pelaku\" diganti \"subjek\" yang dijelaskan; daftar subjek dan objek dilengkapi you dan it."
+ },
+ {
+  "h": "8023bfa1091ed0ee",
+  "tingkat": "ringan",
+  "jenis": "bingung",
+  "kutipan": "Sebelum kata benda (noun) ia menunjukkan pemilik (her report, our office)",
+  "masalah": "'Ia' tidak jelas merujuk ke apa, dan daftar possessive adjective lengkap (my, your, his, their, its) hanya di ringkasan. 'Cocokkan dengan orang atau benda yang diacu' tidak menjelaskan yang dicocokkan (jumlah, jenis kelamin, they untuk satu orang).",
+  "ditangani": true,
+  "tindakan": "\"Ia\" dihapus, daftar possessive adjective lengkap dipindah ke tujuan, dan cara mencocokkan (jumlah, he/she/it, they untuk satu orang) dijelaskan."
+ },
+ {
+  "h": "86aedfda4c601174",
+  "tingkat": "ringan",
+  "jenis": "bingung",
+  "kutipan": "hint: Tanyakan: laporan itu milik siapa? Yang dibutuhkan bentuk pemilik yang berdiri di depan bendanya (report)",
+  "masalah": "Hint terikat pada satu soal (report) dan bocor jawaban. Bila dipakai sebagai kiat umum, 'tanyakan milik siapa' bisa menyesatkan pada kalimat seperti 'We sent ___ invoices', yang justru diperingatkan di tujuan (jawabannya them). Hint sebaiknya mengajak mengecek: kata benda itu milik siapa, atau siapa penerimanya.",
+  "ditangani": true,
+  "tindakan": "Hint dibuat umum: pemilik atau penerima, dengan contoh bentuk my dan their; tidak lagi menyebut report."
+ },
+ {
+  "h": "86aedfda4c601174",
+  "tingkat": "ringan",
+  "jenis": "contoh",
+  "kutipan": "We sent them invoices. | them = penerima (objek) ... bukan their",
+  "masalah": "Tanpa konteks, 'We sent their invoices' juga kalimat sah. Klaim 'bukan their' hanya benar bila maknanya 'faktur dikirim kepada mereka'. Beri terjemahan atau konteks agar contoh benar-benar mendukung klaim.",
+  "ditangani": true,
+  "tindakan": "Catatan memuat arti kalimatnya dan mengakui We sent their invoices juga benar dengan arti lain."
+ },
+ {
+  "h": "86aedfda4c601174",
+  "tingkat": "ringan",
+  "jenis": "akurasi",
+  "kutipan": "they untuk lebih dari satu. They juga dipakai untuk satu orang ... (ringkas: they untuk lebih dari satu)",
+  "masalah": "Ringkas hanya menyebut they untuk jamak, bertentangan dengan tujuan yang menyebut they bisa tunggal. Daftar kata ganti kepemilikan juga tidak lengkap: his dan yours tidak disebut (his bisa berdiri sendiri: 'The report is his'), dan its tidak punya bentuk berdiri sendiri.",
+  "ditangani": true,
+  "tindakan": "Ringkas menyebut they tunggal; daftar kepemilikan dilengkapi yours dan his di tujuan dan ringkas."
+ },
+ {
+  "h": "86aedfda4c601174",
+  "tingkat": "ringan",
+  "jenis": "istilah",
+  "kutipan": "kata sifat kepemilikan (possessive adjective)",
+  "masalah": "Tidak dijelaskan mengapa disebut 'kata sifat' (ia menerangkan kata benda sesudahnya). Pemula yang baru belajar adjective bisa bingung kenapa my/her masuk adjective padahal judul konsepnya kata ganti.",
+  "ditangani": true,
+  "tindakan": "Ditambah alasan namanya: menerangkan benda sesudahnya seperti kata sifat."
+ },
+ {
+  "h": "1e09e2d9e80947e1",
+  "bersih": true
+ }
 ]

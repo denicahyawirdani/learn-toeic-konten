@@ -1,47 +1,87 @@
 [
-  {
-    "h": "5d6139e0d34acc52",
-    "tingkat": "berat",
-    "jenis": "akurasi",
-    "kutipan": "Kalau bunyinya vokal (a, i, u, e, o), pakai an",
-    "masalah": "Kalimat sebelumnya menegaskan yang menentukan adalah BUNYI, bukan huruf, tetapi tanda kurung justru mendaftar HURUF a, i, u, e, o. Daftar itu persis yang menyesatkan pada university (huruf u tetapi bunyi /j/) dan hour (huruf h tetapi bunyi vokal). Pemula akan membaca kurung itu sebagai aturan huruf. Ganti dengan bunyi (mis. /æ/, /ɪ/, /ʌ/, /e/, /ɒ/) atau hapus kurung dan jelaskan bunyi vokal lewat contoh.",
-    "ditangani": true,
-    "tindakan": "Daftar huruf (a, i, u, e, o) dihapus. Bunyi vokal dijelaskan lewat bunyi awal apple, engineer, office; hour (h tidak dibunyikan) dan university (bunyi /j/ walau ditulis u) dijelaskan sebagai akibat aturan bunyi."
-  },
-  {
-    "h": "5d6139e0d34acc52",
-    "tingkat": "ringan",
-    "jenis": "akurasi",
-    "kutipan": "A dan an hanya untuk satu benda yang bisa dihitung ... Kata yang tidak dihitung satu per satu, seperti information, juga tidak memakai a/an.",
-    "masalah": "Terlalu mutlak. \"A lot of information\" dan \"a little water\" memakai a pada kata tak terhitung, \"a few boxes\" memakai a sebelum benda jamak, dan a juga berarti \"per\" (twice a week). Tanpa catatan bahwa a di sini bagian dari ungkapan lain, pemula yang melihat \"a lot of information\" di soal TOEIC akan bingung.",
-    "ditangani": true,
-    "tindakan": "Ditambah penjelasan a pada a lot of, a few (bagian ungkapan) dan twice a week (per); \"tidak memakai\" menjadi \"tidak langsung diberi\"."
-  },
-  {
-    "h": "5d6139e0d34acc52",
-    "tingkat": "ringan",
-    "jenis": "akurasi",
-    "kutipan": "the untuk benda spesifik yang sudah diketahui kedua pihak, tunggal maupun jamak",
-    "masalah": "Definisi terlalu sempit: the juga dipakai untuk benda yang hanya ada satu (the sun, the Internet), superlatif dan urutan (the best, the first), serta benda yang baru disebut sekali lalu diulang (I saw a man. The man...). Pemula bisa mengira the hanya boleh bila lawan bicara sudah tahu persis bendanya.",
-    "ditangani": true,
-    "tindakan": "Ditambah paragraf kapan benda bisa dikenali: baru disebut, hanya satu (the sun), urutan dan superlatif (the first page, the best hotel); ringkas ikut disesuaikan."
-  },
-  {
-    "h": "5d6139e0d34acc52",
-    "tingkat": "ringan",
-    "jenis": "bingung",
-    "kutipan": "The lebih bebas: \"the box\" dan \"the boxes\" sama-sama benar.",
-    "masalah": "\"Lebih bebas\" dan \"sama-sama benar\" menyiratkan the bebas dipakai di mana saja. Padahal benar tidaknya tetap bergantung pada konteks (tertentu atau tidak). Yang dimaksud hanya bahwa the tidak peduli tunggal atau jamak; kalimatnya perlu lebih eksplisit.",
-    "ditangani": true,
-    "tindakan": "\"Lebih bebas\" diganti: the tidak membedakan tunggal dan jamak, asalkan yang dimaksud benda tertentu."
-  },
-  {
-    "h": "5d6139e0d34acc52",
-    "tingkat": "ringan",
-    "jenis": "contoh",
-    "kutipan": "the door | pintu yang sama-sama kita tahu, jadi the",
-    "masalah": "Frasa tanpa konteks tidak memperlihatkan bahwa pintunya sudah sama-sama diketahui, jadi contoh ini tidak membuktikan klaimnya dan tidak menambah apa pun dibanding contoh pen. Lebih baik kalimat pendek dengan konteks, mis. \"Please close the door.\"",
-    "ditangani": true,
-    "tindakan": "Contoh diganti kalimat berkonteks \"Please close the door.\" dengan catatan kenapa pintunya diketahui."
-  }
+ {
+  "h": "5d6139e0d34acc52",
+  "tingkat": "berat",
+  "jenis": "akurasi",
+  "kutipan": "Kalau bunyinya vokal (a, i, u, e, o), pakai an",
+  "masalah": "Kalimat sebelumnya menegaskan yang menentukan adalah BUNYI, bukan huruf, tetapi tanda kurung justru mendaftar HURUF a, i, u, e, o. Daftar itu persis yang menyesatkan pada university (huruf u tetapi bunyi /j/) dan hour (huruf h tetapi bunyi vokal). Pemula akan membaca kurung itu sebagai aturan huruf. Ganti dengan bunyi (mis. /æ/, /ɪ/, /ʌ/, /e/, /ɒ/) atau hapus kurung dan jelaskan bunyi vokal lewat contoh.",
+  "ditangani": true,
+  "tindakan": "Daftar huruf (a, i, u, e, o) dihapus. Bunyi vokal dijelaskan lewat bunyi awal apple, engineer, office; hour (h tidak dibunyikan) dan university (bunyi /j/ walau ditulis u) dijelaskan sebagai akibat aturan bunyi."
+ },
+ {
+  "h": "5d6139e0d34acc52",
+  "tingkat": "ringan",
+  "jenis": "akurasi",
+  "kutipan": "A dan an hanya untuk satu benda yang bisa dihitung ... Kata yang tidak dihitung satu per satu, seperti information, juga tidak memakai a/an.",
+  "masalah": "Terlalu mutlak. \"A lot of information\" dan \"a little water\" memakai a pada kata tak terhitung, \"a few boxes\" memakai a sebelum benda jamak, dan a juga berarti \"per\" (twice a week). Tanpa catatan bahwa a di sini bagian dari ungkapan lain, pemula yang melihat \"a lot of information\" di soal TOEIC akan bingung.",
+  "ditangani": true,
+  "tindakan": "Ditambah penjelasan a pada a lot of, a few (bagian ungkapan) dan twice a week (per); \"tidak memakai\" menjadi \"tidak langsung diberi\"."
+ },
+ {
+  "h": "5d6139e0d34acc52",
+  "tingkat": "ringan",
+  "jenis": "akurasi",
+  "kutipan": "the untuk benda spesifik yang sudah diketahui kedua pihak, tunggal maupun jamak",
+  "masalah": "Definisi terlalu sempit: the juga dipakai untuk benda yang hanya ada satu (the sun, the Internet), superlatif dan urutan (the best, the first), serta benda yang baru disebut sekali lalu diulang (I saw a man. The man...). Pemula bisa mengira the hanya boleh bila lawan bicara sudah tahu persis bendanya.",
+  "ditangani": true,
+  "tindakan": "Ditambah paragraf kapan benda bisa dikenali: baru disebut, hanya satu (the sun), urutan dan superlatif (the first page, the best hotel); ringkas ikut disesuaikan."
+ },
+ {
+  "h": "5d6139e0d34acc52",
+  "tingkat": "ringan",
+  "jenis": "bingung",
+  "kutipan": "The lebih bebas: \"the box\" dan \"the boxes\" sama-sama benar.",
+  "masalah": "\"Lebih bebas\" dan \"sama-sama benar\" menyiratkan the bebas dipakai di mana saja. Padahal benar tidaknya tetap bergantung pada konteks (tertentu atau tidak). Yang dimaksud hanya bahwa the tidak peduli tunggal atau jamak; kalimatnya perlu lebih eksplisit.",
+  "ditangani": true,
+  "tindakan": "\"Lebih bebas\" diganti: the tidak membedakan tunggal dan jamak, asalkan yang dimaksud benda tertentu."
+ },
+ {
+  "h": "5d6139e0d34acc52",
+  "tingkat": "ringan",
+  "jenis": "contoh",
+  "kutipan": "the door | pintu yang sama-sama kita tahu, jadi the",
+  "masalah": "Frasa tanpa konteks tidak memperlihatkan bahwa pintunya sudah sama-sama diketahui, jadi contoh ini tidak membuktikan klaimnya dan tidak menambah apa pun dibanding contoh pen. Lebih baik kalimat pendek dengan konteks, mis. \"Please close the door.\"",
+  "ditangani": true,
+  "tindakan": "Contoh diganti kalimat berkonteks \"Please close the door.\" dengan catatan kenapa pintunya diketahui."
+ },
+ {
+  "h": "ff0a1b2a99b79623",
+  "tingkat": "ringan",
+  "jenis": "bingung",
+  "kutipan": "bunyi awalnya /j/, seperti y pada kata \"yang\" (contoh: a university, ipa kosong)",
+  "masalah": "Simbol /j/ dibaca pemula Indonesia sebagai huruf j (/dʒ/), padahal bunyinya y. Penjelasan \"seperti y pada yang\" membantu, tetapi bidang ipa untuk university kosong sehingga tidak ada transkripsi /juːnɪˈvɜːsəti/ yang bisa dicocokkan. Sebaiknya IPA diisi dan simbol /j/ diperingatkan.",
+  "ditangani": true,
+  "tindakan": "IPA a university diisi; penjelasan /j/ = y pada \"yang\" tetap."
+ },
+ {
+  "h": "ff0a1b2a99b79623",
+  "tingkat": "ringan",
+  "jenis": "bingung",
+  "kutipan": "Mungkin baru saja disebut ..., hanya ada satu (the sun), atau kalimatnya sendiri sudah menunjuk yang mana",
+  "masalah": "Tujuan menyebut tiga alasan memakai the. Contoh \"Please close the door\" (dan ringkas \"jelas dari ... situasinya\") memakai alasan keempat, yaitu situasi yang sama-sama dilihat, yang tidak diperkenalkan di tujuan. Pemula tidak tahu pintu itu masuk alasan yang mana.",
+  "ditangani": true,
+  "tindakan": "Alasan keempat (situasinya sudah jelas) ditambahkan di tujuan dengan contoh Please close the door."
+ },
+ {
+  "h": "ff0a1b2a99b79623",
+  "tingkat": "ringan",
+  "jenis": "akurasi",
+  "kutipan": "A/an ... tidak dipasang langsung di depan benda jamak.",
+  "masalah": "Ringkas terdengar mutlak, padahal tujuan sendiri memberi pengecualian (a few boxes, a lot of, twice a week). Pemula yang hanya membaca ringkas akan menganggap \"a few boxes\" salah. Tambahkan \"kecuali dalam ungkapan seperti a few\". Kata some juga dipakai (\"some boxes\") tanpa dijelaskan.",
+  "ditangani": true,
+  "tindakan": "Ringkas ditambah pengecualian ungkapan seperti a few."
+ },
+ {
+  "h": "e058a01551337d6e",
+  "tingkat": "ringan",
+  "jenis": "bingung",
+  "kutipan": "tidak dipasang langsung di depan benda jamak, kecuali dalam ungkapan seperti a few (a few boxes)",
+  "masalah": "Ringkas menyebut a few boxes sebagai pengecualian untuk 'a di depan benda jamak', padahal a di situ menempel pada few, bukan pada boxes. Tujuan sudah menjelaskan dengan benar bahwa a adalah bagian ungkapan a few. Rumusan ringkas bisa membuat pemula mengira a boleh dipasang di depan jamak dalam kasus tertentu.",
+  "ditangani": true,
+  "tindakan": "Ringkas dirumuskan ulang: a tidak dipasang langsung di depan benda jamak; pada a few boxes, a menempel pada few."
+ },
+ {
+  "h": "91395436c6135e48",
+  "bersih": true
+ }
 ]
