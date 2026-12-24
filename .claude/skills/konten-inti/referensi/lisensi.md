@@ -1,0 +1,9 @@
+# Sumber luar dan lisensi
+
+AI boleh mencari sumber di luar. Aturannya:
+
+1. **Lisensi cocok** dengan CC BY-SA 4.0 (CC0, domain publik, CC BY, CC BY-SA, dan sumber terbuka lain yang mengizinkan penggunaan ulang dengan atribusi): boleh dipakai langsung. Catat nama sumber, lisensi, dan tautan di `credits` paket. Bila sumber mewajibkan lisensi lain yang tidak kompatibel (mis. NC atau ND), perlakukan sebagai tidak berlisensi.
+2. **Lisensi tidak jelas, tidak cocok, atau hak cipta penuh** (termasuk soal TOEIC resmi ETS dan buku latihan komersial): jangan salin kalimatnya, bahkan diparafrasekan tipis. Yang boleh diambil hanya aturan tata bahasa dan pola (itu bukan karya berhak cipta). Tulis kalimat sendiri dari nol.
+3. **Pagar kemiripan wajib** untuk butir yang terinspirasi sumber luar: simpan teks sumber di berkas sementara, jalankan `python3 tools/konten/kemiripan.py draf.json sumber.txt`. Kalimat dengan kemiripan ≥ 0,75 dibuang dan ditulis ulang dari nol. Tujuannya mencegah salinan, bukan mengejar kemiripan.
+4. Jangan tulis lisensi yang tidak bisa kamu verifikasi. Bila tidak bisa dibuktikan, anggap tidak berlisensi.
+5. Data berukuran besar (kamus, korpus) dibahas di `sources/README.md`, jangan di-commit ke repo.

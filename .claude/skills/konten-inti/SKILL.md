@@ -1,0 +1,43 @@
+---
+name: konten-inti
+description: Wajib dipakai setiap kali AI menambah atau mengubah Konten di Repo Konten (Konsep, Soal, Templat, Bacaan, Set Dengar, Adegan, entri Kamus). Berisi alur kerja, aturan mutu, lisensi, dan batas otomatis. Pakai bersama skill jenis Konten yang cocok.
+---
+
+# Konten inti
+
+Semua perubahan pada `packs/` oleh AI mengikuti skill ini. Jangan melewatinya, jangan mengarang alur lain. Istilah mengikuti `GLOSSARY.md` repo app: Konten, Konsep, Soal, Templat, Bacaan, Set Dengar, Adegan, Format Tugas, Paket Konten.
+
+Pakai skill jenis Konten yang cocok di samping ini: `konten-soal` (Soal teks dan Templat). Skill untuk Set Dengar, Bacaan, Adegan, dan penjelasan Konsep belum ada; bila tugasnya jenis itu, berhenti dan laporkan ke pengguna, jangan improvisasi.
+
+## Tujuan yang dijaga
+
+App ini membuat Pelajar paham, bukan hafal. Karena itu: (1) Penguasaan hanya dihitung dari Soal yang belum pernah dilihat, jadi bank harus besar dan tiap Soal ber-ID permanen (ADR-0002); (2) penjelasan mengikuti metode di [referensi/metode-penjelasan.md](referensi/metode-penjelasan.md); (3) kunci jawaban selalu tunggal dan benar.
+
+## Alur (satu tiket, tanpa berhenti di tengah)
+
+Satu tiket hanya satu batas: ≤ 60 Soal teks, atau ≤ 25 Soal dengar, atau ≤ 3 Bacaan lengkap, atau satu Konsep penjelasan penuh. Sisa dikerjakan di tiket berikutnya, bukan dipaksakan masuk.
+
+1. **Baca konteks.** Baca `GLOSSARY.md` dan `docs/adr/` di repo app bila repo itu ada di sesi; bila tidak, andalkan aturan di skill ini. Lihat Konsep sasaran di `packs/core.json`: nama, prasyarat, contoh Soal lama yang sudah ada untuk meniru Format Tugas dan skala `diff`. Selesai bila kamu bisa menyebut tiga Soal lama yang jadi acuan.
+2. **Cari sumber (opsional).** Aturan di [referensi/lisensi.md](referensi/lisensi.md). Sumber yang dipakai wajib tercatat di `credits`.
+3. **Tulis draf** ke berkas JSON di luar `packs/` (mis. folder scratch). Format dan aturan butir ada di skill jenis Konten. Selesai bila jumlah butir sesuai batas tiket.
+4. **Periksa sendiri** dengan `python3 tools/konten/tambah.py draf.json` (tanpa `--tulis`). Perbaiki semua MASALAH. Bila ada sumber luar: jalankan juga `tools/konten/kemiripan.py`. Selesai bila keluarannya "0 masalah" dan tidak ada kalimat yang terlalu mirip.
+5. **Tinjau AI buta.** Wajib sub-agent baru yang tidak melihat kunci jawaban. Cara persisnya di [referensi/peninjau-ai.md](referensi/peninjau-ai.md). Butir yang ditandai dibuang atau ditulis ulang, lalu ulangi langkah 4 dan 5 untuk butir itu. Selesai bila `tinjau.py bandingkan` melapor semua butir sejalan.
+6. **Tulis ke paket**: `python3 tools/konten/tambah.py draf.json --tulis`.
+7. **Validasi**: `tools/konten/periksa.sh` (tambah `--audio` bila menyentuh Set Dengar). Selesai bila semua baris OK. Jangan mengedit `packs/core.json` dengan tangan atau cara lain; format file ditulis `json.dumps(..., ensure_ascii=False, indent=2) + "\n"`.
+8. **Commit** di branch `claude/<topik>-<angka>` dengan pesan yang menyebut jumlah, Konsep, dan: *"Dibuat dan ditinjau AI, BELUM ditinjau manusia"*. Akhiri dengan baris atribusi dari sistem. Push.
+9. **Buka PR** dengan ringkasan standar dari [referensi/ringkasan-pr.md](referensi/ringkasan-pr.md), akhiri komentar GitHub dengan "— Claude Code". Berhenti di sini.
+
+Jangan berhenti di antara langkah 3 sampai 9 untuk meminta izin. Berhenti hanya bila ada hal yang benar-benar di luar skill (jenis Konten tanpa skill, sumber berlisensi tidak jelas, validator gagal dua kali tanpa sebab yang bisa kamu perbaiki): laporkan, jangan menebak.
+
+## Batas yang tidak boleh dilewati
+
+- Merge ke `main` dan rilis tag (`vN` lewat tab Actions) hanya manusia. Jangan dispatch workflow.
+- Jangan menutup atau mengubah issue yang butuh tinjauan manusia (mis. #50), dan jangan menyebut Konten sebagai "sudah ditinjau manusia". Penanda yang boleh dipakai: **ditinjau AI**. Penanda **ditinjau manusia** hanya dari pengguna.
+- ID lama tidak pernah diubah atau dipakai ulang. Soal buruk diberi `"retired": true`, tidak dihapus.
+- Jangan mengubah validator, skema, atau `tools/content-tool`. Validator harus sama dengan app (ADR-0003).
+- Bila ragu soal akurasi tata bahasa, buang butirnya. Jangan menyederhanakan sampai salah.
+- Jangan menyalin soal ujian berhak cipta (mis. ETS) dalam bentuk apa pun.
+
+## Belajar dari temuan
+
+Setiap kali peninjau AI atau validator menemukan pola kesalahan baru, tambahkan satu baris ke [referensi/jebakan-ambigu.md](referensi/jebakan-ambigu.md) di PR yang sama.
