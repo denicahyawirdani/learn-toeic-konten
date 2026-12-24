@@ -1,6 +1,6 @@
 ---
 name: konten-soal
-description: Dipakai bersama konten-inti saat AI membuat Soal teks baru (pilihan ganda, cari kesalahan, "kenapa?", susun kalimat, ketik jawaban) untuk Konsep mana pun, termasuk kosakata dan jenis kata. Tidak untuk Soal dengar, Bacaan, Adegan, atau Templat.
+description: Dipakai bersama konten-inti saat AI membuat Soal teks baru (pilihan ganda, cari kesalahan, "kenapa?", susun kalimat, ketik jawaban) untuk Konsep mana pun, termasuk kosakata dan jenis kata, atau memperbaiki penjelasan (why, whyWrong, context) Soal lama. Tidak untuk Soal dengar, Bacaan, Adegan, atau Templat.
 ---
 
 # Konten soal (Soal teks)
@@ -49,6 +49,9 @@ Satu butir = satu objek di berkas JSON (format lengkap di kepala `tools/konten/t
 
 Jalankan `tambah.py` tanpa `--tulis`. Alat memeriksa: Konsep ada, jawaban ada di pilihan, `whyWrong` tepat satu per pilihan salah, `why` dan `context` ada, `diff` 850–1550, aturan nomor V, tidak ada kunci asing, tidak ada kalimat kembar dengan bank, Templat, atau butir lain (REWRITE: pilihan yang sama dengan posisi berbeda juga kembar; kalimat yang sama atau hampir sama di format lain, mis. MCQ yang dijadikan REWRITE atau ERROR, juga kembar). `--tulis` juga butuh stempel tinjauan buta dan stempel tinjauan alasan (langkah 5 dan 5b).
 
-Soal lama yang terbukti salah dipensiunkan lewat kunci `pensiun` di `bahan.json`, bukan dihapus atau diedit (lihat "Batas" di `konten-inti`).
+## Soal lama
+
+- Penjelasannya kurang atau keliru, soalnya benar: ganti `why`, `whyWrong`, atau `context` lewat kunci `ubah_soal` di `bahan.json` (langkahnya di "Mengubah penjelasan Soal lama" di `konten-inti`). Aturan "Isi wajib" di atas berlaku.
+- Soalnya sendiri salah (`prompt`, pilihan, kunci): pensiunkan lewat kunci `pensiun` di `bahan.json`, bukan dihapus atau diedit (lihat "Batas" di `konten-inti`).
 
 Alat tidak bisa memeriksa kebenaran bahasanya; itu tugas langkah 5 di `konten-inti`.

@@ -1,5 +1,5 @@
 """Membaca packs/core.json di branch lain lewat git, supaya ID permanen tidak bentrok antar-branch yang belum digabung (ADR-0002)."""
-import functools, json, subprocess
+import functools, json, os, subprocess
 
 PACK = "packs/core.json"
 
@@ -19,8 +19,9 @@ def paket_di(ref):
     return _blob(sha.strip()) if sha else None
 
 def ref_utama():
-    """origin/main, atau main bila tidak ada remote, atau None."""
-    return next((r for r in ("origin/main", "main") if git("rev-parse", "--verify", "--quiet", r + "^{commit}")), None)
+    """KONTEN_PEMBANDING bila diisi (CI: branch tujuan pull request), selain itu origin/main, atau main bila tidak ada remote, atau None."""
+    pilih = os.environ.get("KONTEN_PEMBANDING")
+    return next((r for r in ((pilih,) if pilih else ("origin/main", "main")) if git("rev-parse", "--verify", "--quiet", r + "^{commit}")), None)
 
 def ref_claude():
     """Semua branch claude/* di origin dan lokal."""

@@ -32,12 +32,13 @@ Isi (isi semua bagian, tulis "tidak ada" bila kosong):
 - Audio: <audio-check, bila ada Set Dengar>
 
 ## Stempel tinjauan
-CI hanya menjalankan validator. Stempel, `periksa_baru.py`, dan `lengkap.py` tidak diperiksa CI, jadi periksa di sini.
+CI menjalankan `periksa.sh --audio` dan menolak Konten tanpa stempel dan hasil peninjau di `review/konten/**`. CI tidak bisa menilai apakah hasil itu benar dari peninjau, jadi baca contohnya sebelum menyetujui. Merge hanya terhalang bila CI diwajibkan di branch protection (diatur manusia).
 
 | Jenis | Berstempel / ditulis |
 |---|---|
 | Soal, buta dan alasan (sebut per Format Tugas) | <dari baris "stempel tinjauan cocok, buta dan alasan" tambah.py --tulis> |
 | Bacaan, Set Dengar, Adegan | <dari baris "stempel tinjauan cocok" bahan.py --tulis> |
+| ubah_soal (alasan) | <dari baris "stempel tinjauan cocok" bahan.py --tulis> |
 | Konsep baru, ubah_konsep, Entri Kata | <sama; sebut juga jumlah temuan yang ditangani> |
 
 Hasil `tools/konten/periksa.sh`:
@@ -48,6 +49,9 @@ Hasil `tools/konten/periksa.sh`:
 
 ## ID yang dinomori ulang
 <pasangan ID lama -> baru dari `nomor_ulang.py`, atau peringatan nomor dari `tambah.py`>
+
+## Soal lama yang penjelasannya diubah
+<id, bidang yang diganti, dan sebabnya; salin juga peringatan "Soal lama" dari periksa_baru.py>
 
 ## Soal yang dipensiunkan
 <id dan alasan>
