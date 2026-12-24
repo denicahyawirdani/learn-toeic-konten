@@ -18,6 +18,10 @@ Soal untuk Bacaan, Set Dengar, dan Konsep baru ditulis SESUDAH ini lewat tools/k
 Tidak ada yang ditulis bila ada masalah.
 """
 import json, re, sys
+import os as _os, sys as _sys
+_sys.path.insert(0, _os.path.dirname(_os.path.abspath(__file__)))
+import akar
+if __name__ == "__main__": akar.masuk_akar()
 
 PACK = "packs/core.json"
 WHO = {"Man", "Woman", "Speaker", "Narrator"}

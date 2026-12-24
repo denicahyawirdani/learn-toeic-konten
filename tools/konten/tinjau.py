@@ -12,6 +12,10 @@
 Keluar dengan kode 1 bila ada butir yang harus dibuang atau diperbaiki.
 """
 import json, os, sys
+import os as _os, sys as _sys
+_sys.path.insert(0, _os.path.dirname(_os.path.abspath(__file__)))
+import akar
+if __name__ == "__main__": akar.masuk_akar()
 
 def main():
     argv = list(sys.argv)
@@ -35,7 +39,10 @@ def main():
         masuk = []
         for n, it in enumerate(draf, 1):
             m = {"n": n, "format": it["format"], "prompt": it["prompt"]}
-            if it.get("options"): m["options"] = it["options"]
+            if it.get("options"):
+                o = list(it["options"])
+                if it["format"] != "ERROR": __import__("random").Random(n * 7919).shuffle(o)  # kunci tidak boleh selalu di urutan pertama
+                m["options"] = o
             if it.get("say"): m["say"] = it["say"]
             if it.get("reading"): m["bacaan"] = R[it["reading"]]["text"]
             if it.get("listen"):

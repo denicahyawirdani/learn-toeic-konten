@@ -8,6 +8,10 @@ sumber. Kalimat yang kemiripannya >= ambang dicetak; butir itu harus ditulis ula
 Keluar dengan kode 1 bila ada yang mirip.
 """
 import difflib, json, re, sys
+import os as _os, sys as _sys
+_sys.path.insert(0, _os.path.dirname(_os.path.abspath(__file__)))
+import akar
+if __name__ == "__main__": akar.masuk_akar()
 
 def kalimat(t):
     return [s.strip() for s in re.split(r"(?<=[.!?])\s+|\n+", t) if len(s.strip()) > 12]

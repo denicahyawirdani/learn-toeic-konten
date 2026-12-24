@@ -14,6 +14,10 @@ sampai +300 (maks 1550); sebaran sasaran 30% mudah, 45% sedang, 25% sulit di dal
 Konsep tidak boleh lebih mudah (median) daripada prasyaratnya.
 """
 import argparse, itertools, json, os, re, signal, sys
+import os as _os, sys as _sys
+_sys.path.insert(0, _os.path.dirname(_os.path.abspath(__file__)))
+import akar
+if __name__ == "__main__": akar.masuk_akar()
 signal.signal(signal.SIGPIPE, signal.SIG_DFL)
 from collections import Counter, defaultdict
 
@@ -51,7 +55,7 @@ def ambil_item(d):
         opts = q.get("options") or []
         teks = " ".join([q.get("prompt", ""), q.get("say", "")] + [str(o) for o in opts] + [str(a) for a in q.get("answers", [])])
         items.append({"c": q["concept"], "f": q["format"], "diff": q["diff"], "t": teks, "opt": " ".join(str(o) for o in opts),
-                      "pr": q.get("prompt", ""), "bank": True})
+                      "pr": q.get("prompt", "") + " " + q.get("say", ""), "bank": True})
     for t in d["templates"]:
         for r in t.get("rows", []):
             if t.get("diff") == "d": df = r.get("d", 1000) + t.get("diffAdd", 0)
