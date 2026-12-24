@@ -5,15 +5,15 @@ description: Dipakai bersama konten-inti saat AI membuat Konsep baru (termasuk k
 
 # Konten penjelasan (Konsep, Entri Grammar, Entri Kata)
 
-Ikuti alur `konten-inti`; skill ini mengisi langkah 1 dan 3. Satu tiket = satu Konsep baru atau satu Konsep yang ditulis ulang.
+Ikuti alur `konten-inti`; skill ini mengisi langkah 1 dan 3. Satu tiket = satu Konsep baru, satu Konsep yang ditulis ulang, atau ≤ 10 Entri Kata dari satu Kelompok Pembeda.
 
-Di luar cakupan (berhenti dan laporkan): `kamus.json` besar dan `review/` (pipeline Kamus di repo app), `periksa` (latihan tulis berbasis regex), dan mengubah `id`, `prereq`, `kunci`, `name`, atau `bab` Konsep lama.
+Di luar cakupan (berhenti dan laporkan): `vocab.json` (penjelasan istilah Kelas Kata, Peran Kata, dan bentuk kata), `kamus.json` besar dan `review/` (pipeline Kamus di repo app), `periksa` (latihan tulis berbasis regex), dan mengubah `id`, `prereq`, `kunci`, `name`, atau `bab` Konsep lama.
 
 ## Konsep baru
 
 Alat: `tools/konten/bahan.py` dengan kunci `concepts`. Konsep baru dirilis hanya bila Soalnya cukup. Jadi tiket Konsep baru selalu diikuti tiket `konten-soal` sampai 100 Soal (lihat peringatan `lengkap.py`); jangan menyebut Konsep "siap rilis" sebelum itu.
 
-1. **Acuan**: baca tiga Konsep lama di `packs/core.json` yang paling dekat (bab sama, atau prasyarat yang sama) dan salah satu hasil tulis ulang yang baik (mis. `gerundinf`, `modals`). Cek graf: Konsep baru berdiri di atas Prasyarat yang benar-benar dibutuhkan (ADR-0001: graf, bukan urutan linear). Selesai bila kamu bisa menyebut Prasyarat dan alasannya dalam satu kalimat.
+1. **Acuan**: baca tiga Konsep lama di `packs/core.json` yang paling dekat (bab sama, atau prasyarat yang sama) untuk melihat bidang, panjang, dan skalanya. Jangan meniru pembuka `tujuan`-nya: Konsep lama umumnya dibuka dengan definisi ("Dipakai untuk ..."), sedangkan yang diminta di sini contoh dulu, baru istilah (polanya di "Menulis `tujuan`"). Cek graf: Konsep baru berdiri di atas Prasyarat yang benar-benar dibutuhkan (ADR-0001: graf, bukan urutan linear). Selesai bila kamu bisa menyebut Prasyarat dan alasannya dalam satu kalimat.
 2. **Bab**: pakai nama `bab` yang sudah ada kecuali ada alasan kuat; Pelajar melihat Bab.
 3. **Tulis** `name` (Indonesia + Inggris dalam kurung), `tujuan`, `contoh` (3 sampai 6, `note` menjelaskan apa yang terjadi), `cek` (satu pertanyaan 3 pilihan dengan `hint`), `ringkas`, `kunci` (3 sampai 5 kata yang **muncul** di `name` atau `ringkas`; validator mengecek), `istilah` (tiap istilah `id` Indonesia, `en`, `arti`), dan `gram` (`title`, `alias` berisi kata pencarian, `ex` pasangan [kalimat, catatan]).
    Sumber luar yang dipakai dicatat lewat kunci `credits` di `bahan.json` yang sama (lihat [lisensi](../konten-inti/referensi/lisensi.md)); jalankan `kemiripan.py bahan.json sumber.txt`.
@@ -25,7 +25,15 @@ Gunakan kunci `ubah_konsep` di `bahan.py`: hanya `tujuan`, `contoh`, `ringkas`, 
 
 ## Menulis `tujuan` (inti pekerjaan)
 
-Ikuti [metode penjelasan](../konten-inti/referensi/metode-penjelasan.md) tanpa pengecualian. Bentuk yang terbukti (lihat Konsep `gerundinf`):
+Ikuti [metode penjelasan](../konten-inti/referensi/metode-penjelasan.md) tanpa pengecualian. Paket belum punya Konsep yang bisa dijadikan contoh pola ini, jadi ikuti contoh pendek berikut:
+
+> "I enjoy working here." dan "I want to work here." Dua-duanya punya dua kata kerja (verb) berurutan, tetapi kata kerja keduanya beda bentuk: working dan to work.
+>
+> Yang menentukan adalah kata kerja pertama. Enjoy membicarakan kegiatan yang memang kamu alami, jadi kegiatannya diperlakukan seperti benda: working. Want membicarakan hal yang belum terjadi: to work.
+>
+> Bentuk -ing yang berperan seperti kata benda (noun) ini disebut gerund, dan to + bentuk dasar disebut to-infinitive.
+
+Urutannya:
 1. Dua kalimat atau situasi yang mirip tetapi beda fungsi, disusun berdampingan.
 2. Apa yang sebenarnya terjadi dan kenapa, dengan bahasa sehari-hari. Satu ide per paragraf.
 3. Baru istilah, dua bahasa, dijelaskan artinya. V1, V2, V3 selalu dijelaskan.
@@ -36,12 +44,17 @@ Penjelasan berbahasa Indonesia ("kamu", ngobrol, tanpa slang); contoh dan istila
 
 ## Entri Kata dan Kelompok Pembeda
 
-Kunci `dict` di `bahan.py`. `group` harus sudah ada di Kelompok Pembeda (`groups`); kelompok baru tidak dibuat oleh skill ini (berhenti dan laporkan). `concept` diisi id Konsep yang ada atau null. Isi `use` dan `diff` menjelaskan beda dengan kata kelompoknya, memakai metode yang sama.
+Kunci `dict` di `bahan.py`. `group` harus sudah ada di Kelompok Pembeda (`groups`); kelompok baru tidak dibuat oleh skill ini (berhenti dan laporkan). `concept` diisi id Konsep yang ada atau null. `cls` wajib: Kelas Kata dalam bahasa Inggris (noun, verb, adjective, adverb, pronoun, preposition, conjunction, interjection, number, article, determiner, auxiliary verb), sesuai makna yang dijelaskan entri itu; kelas tidak perlu ditulis lagi sebagai awalan `use`. Isi `use` dan `diff` menjelaskan beda dengan kata kelompoknya, memakai metode yang sama.
 
 Sebelum langkah 5, periksa tulisanmu dengan [daftar periksa](referensi/daftar-periksa.md). Daftar itu berisi pola kesalahan yang ditemukan peninjau pada uji pertama skill ini.
 
 ## Peninjau AI (langkah 5)
 
-Tempelkan semua teks yang akan ditulis (`tujuan`, `contoh`, `ringkas`, `cek` atau `hint`, `istilah`, contoh Entri Grammar, dan isi Entri Kata) langsung ke prompt sub-agent. Simpan temuannya ke `temuan.json`, tangani, lalu jalankan `tinjau.py penjelasan bahan.json temuan.json`; tanpa stempelnya `bahan.py --tulis` menolak (langkahnya di "Stempel penjelasan", [peninjau-ai.md](../konten-inti/referensi/peninjau-ai.md)). Bila kamu tidak punya alat Agent, commit draf di `review/konten/<slug>/` dengan `STATUS.md` "menunggu tinjauan AI buta" dan berhenti (aturan `konten-inti` langkah 5); jangan menulis ke paket.
+Jalankan `tinjau.py siapkan-penjelasan bahan.json masuk-penjelasan.json` dan beri isinya ke sub-agent baru dengan prompt "Peninjau penjelasan" di [peninjau-ai.md](../konten-inti/referensi/peninjau-ai.md). Simpan keluarannya ke `temuan.json`, tangani, lalu jalankan `tinjau.py penjelasan bahan.json temuan.json`; tanpa stempelnya `bahan.py --tulis` menolak. Bila kamu tidak punya alat Agent, commit draf di `review/konten/<slug>/` dengan `STATUS.md` "menunggu tinjauan AI" dan berhenti (aturan `konten-inti` langkah 5); jangan menulis ke paket.
 
-Peninjau tidak menjawab soal; ia **menilai penjelasan**. Gunakan prompt "penjelasan" di [peninjau-ai.md](../konten-inti/referensi/peninjau-ai.md). Minta peninjau memberi tingkat keparahan tiap temuan (`berat` = menyesatkan atau salah, `ringan` = kurang lengkap). Ulangi tinjauan (dengan peninjau baru) sampai tidak ada temuan `berat`. Dalam uji skill ini putaran pertama menghasilkan puluhan temuan dan putaran kedua jauh lebih sedikit; satu putaran tidak cukup. Setiap pernyataan yang ditandai tidak akurat, terlalu mutlak, atau berisi istilah tanpa penjelasan diperbaiki. Pernyataan yang ditandai ragu dan tidak bisa kamu pastikan dikeluarkan dari teks dan dilaporkan di PR.
+Peninjau tidak menjawab soal; ia **menilai penjelasan**. Tiap temuan membawa `h` (tanda isi entri) dan `tingkat`: `berat` = menyesatkan atau salah, `ringan` = kurang lengkap. Aturannya:
+- `berat` hanya tertutup bila teks entrinya berubah dan ditinjau ulang oleh peninjau baru. Menandainya `ditangani` tanpa mengubah teks ditolak alat.
+- `ringan` boleh dipertahankan dengan alasan di `tindakan`; bila teksnya diubah, entri itu ditinjau ulang juga.
+- Stempel berlaku per entri dan hanya untuk teks yang `h`-nya ditinjau.
+
+Dalam uji skill ini putaran pertama menghasilkan puluhan temuan dan putaran kedua jauh lebih sedikit; satu putaran tidak cukup. Pernyataan yang ditandai ragu dan tidak bisa kamu pastikan dikeluarkan dari teks dan dilaporkan di PR.

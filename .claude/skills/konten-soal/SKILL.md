@@ -34,7 +34,7 @@ Satu butir = satu objek di berkas JSON (format lengkap di kepala `tools/konten/t
 **Isi wajib**:
 - Satu jawaban benar. Setelah menulis, baca ulang tiap pilihan salah memakai kalimat penuh dan cari alasan ia benar. Cek [jebakan ambigu](../konten-inti/referensi/jebakan-ambigu.md). Ragu, buang.
 - `why`: kenapa kunci benar, memakai [metode penjelasan](../konten-inti/referensi/metode-penjelasan.md) (bandingkan dulu, baru istilah dua bahasa). Panjang cukup sampai paham.
-- `whyWrong`: tepat satu alasan per pilihan salah, spesifik pada kalimat itu. Bukan "salah" atau "tidak tepat".
+- `whyWrong`: tepat satu alasan per pilihan salah, spesifik pada kalimat itu. Bukan "salah" atau "tidak tepat"; alat menolak alasan yang hanya mengulang kata atau tidak menyebut hal konkret, dan peninjau alasan (langkah 5b) menilai isinya.
 - Nomor V (V1 sampai V3; V4 dan V5 dilarang) di teks mana pun (`prompt`, `context`, pilihan, `why`, `whyWrong`): tiap teks harus menjelaskannya sendiri dalam bentuk `V3 (bentuk ketiga atau past participle, ...)`, karena Pelajar membaca satu alasan saja. `tambah.py` menolak butir yang melanggar. Daftar V1 sampai V3 di [bentuk-kata-kerja.md](../konten-inti/referensi/bentuk-kata-kerja.md).
 - `context`: satu kalimat adegan Indonesia ("Di ruang rapat: ..."), tidak membocorkan jawaban. Variasikan tempat dan pelakunya.
 - Tidak ada kalimat kembar dengan Soal lama atau Templat; alat memeriksanya. Tulis konteks dunia kerja TOEIC (kantor, hotel, bandara, pabrik, bank), bukan topik pribadi.
@@ -47,7 +47,7 @@ Satu butir = satu objek di berkas JSON (format lengkap di kepala `tools/konten/t
 
 ## Langkah 4: pemeriksaan sendiri
 
-Jalankan `tambah.py` tanpa `--tulis`. Alat memeriksa: Konsep ada, jawaban ada di pilihan, `whyWrong` tepat satu per pilihan salah, `why` dan `context` ada, `diff` 850–1550, aturan nomor V, tidak ada kunci asing, tidak ada kalimat kembar dengan bank, Templat, atau butir lain (REWRITE: pilihan yang sama dengan posisi berbeda juga kembar). `--tulis` juga butuh stempel tinjauan buta (langkah 5).
+Jalankan `tambah.py` tanpa `--tulis`. Alat memeriksa: Konsep ada, jawaban ada di pilihan, `whyWrong` tepat satu per pilihan salah, `why` dan `context` ada, `diff` 850–1550, aturan nomor V, tidak ada kunci asing, tidak ada kalimat kembar dengan bank, Templat, atau butir lain (REWRITE: pilihan yang sama dengan posisi berbeda juga kembar; kalimat yang sama atau hampir sama di format lain, mis. MCQ yang dijadikan REWRITE atau ERROR, juga kembar). `--tulis` juga butuh stempel tinjauan buta dan stempel tinjauan alasan (langkah 5 dan 5b).
 
 Soal lama yang terbukti salah dipensiunkan lewat kunci `pensiun` di `bahan.json`, bukan dihapus atau diedit (lihat "Batas" di `konten-inti`).
 
