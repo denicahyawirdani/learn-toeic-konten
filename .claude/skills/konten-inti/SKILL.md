@@ -64,3 +64,6 @@ ID permanen sejak masuk `main` (ADR-0002), jadi yang dinomori ulang selalu branc
 ## Belajar dari temuan
 
 Setiap kali peninjau AI atau validator menemukan pola kesalahan baru, tambahkan satu baris ke [referensi/jebakan-ambigu.md](referensi/jebakan-ambigu.md) di PR yang sama.
+
+## Menggabung beberapa branch Soal (tugas manusia)
+Sesudah `nomor_ulang.py`, `git merge` antar-branch Soal tetap bisa konflik di `packs/core.json` (potongan memotong di tengah Soal). Selesaikan per ID Soal, bukan per potongan teks: ambil semua Soal dari kedua sisi, jangan edit isinya. ID Bacaan, Set Dengar, Adegan, dan Konsep tidak dicek lintas branch oleh alat; pakai slug unik dan kerjakan tiket Bacaan berurutan. Selalu jalankan `tools/konten/periksa.sh` setelah menggabung, dan pastikan `hasil.json` dan `alasan.json` ada di `review/konten/<slug>/` untuk setiap draf.

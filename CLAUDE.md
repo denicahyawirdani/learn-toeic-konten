@@ -4,6 +4,6 @@ Semua penambahan atau perubahan Konten oleh AI wajib lewat skill di `.claude/ski
 
 Sebelum membuat Konten, jalankan `tools/konten/peta.py` (celah, keseimbangan, posisi); aturannya ada di `konten-inti`.
 
-Jenis yang tidak punya skill (Templat, `kamus.json`, `periksa`): berhenti dan laporkan.
+Jenis yang tidak punya skill (Templat, `kamus.json`, `vocab.json` dan Kelompok Pembeda, `periksa`): berhenti dan laporkan.
 
 Istilah mengikuti `GLOSSARY.md` di repo `learn-toeic`.

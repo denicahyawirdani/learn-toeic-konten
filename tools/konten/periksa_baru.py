@@ -1,6 +1,8 @@
 #!/usr/bin/env python3
 """Menerapkan aturan tambah.py dan bahan.py ke Konten yang baru atau berubah di branch ini, supaya suntingan
-yang tidak lewat alat (atau stempel yang dilewati) tetap ketahuan. Dijalankan oleh periksa.sh; hanya membaca.
+yang tidak lewat alat tetap ketahuan PELANGGARAN ATURANNYA (diff, V-number, ID, lisensi, kembar, ERROR dua bagian).
+BATAS: alat ini tidak memeriksa stempel tinjauan; Soal yang ditulis langsung tanpa stempel tetapi memenuhi aturan
+lolos. Penjaganya manusia (cek `review/konten/**` di PR) dan CI/branch protection. Dijalankan oleh periksa.sh; hanya membaca.
 
   python3 tools/konten/periksa_baru.py
 
