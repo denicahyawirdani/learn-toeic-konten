@@ -14,7 +14,7 @@ Catatan penting:
 
 ## Jangan memakai V4 dan V5
 
-Bentuk -ing dan bentuk -s/-es **tidak diberi nomor** di proyek ini. Buku pelajaran memberi nomor yang tidak seragam: sebagian menyebut V4 = bentuk -ing dan V5 = bentuk -s, sebagian lain membalik keduanya. Tata bahasa acuan (mis. Huddleston dan Pullum) memakai nama bentuk, bukan nomor V. Tulis "bentuk -ing (gerund-participle)" dan "bentuk -s/-es (untuk he, she, it)". `tambah.py` dan `bahan.py` menolak V4 dan V5.
+Bentuk -ing dan bentuk -s/-es **tidak diberi nomor** di proyek ini. Buku pelajaran memberi nomor yang tidak seragam: sebagian menyebut V4 = bentuk -ing dan V5 = bentuk -s, sebagian lain membalik keduanya. Tata bahasa acuan (mis. Huddleston dan Pullum) memakai nama bentuk, bukan nomor V. Tulis "bentuk -ing (gerund-participle)" dan "bentuk -s/-es (untuk he, she, it)". `tambah.py` dan `bahan.py` menolak V4 dan V5 di semua bidang teks, huruf besar maupun kecil.
 
 ## Alasan keputusan (jangan dibalik tanpa persetujuan pemilik proyek)
 
@@ -29,8 +29,8 @@ Bentuk -ing dan bentuk -s/-es **tidak diberi nomor** di proyek ini. Buku pelajar
 1. Pertama kali V1, V2, atau V3 muncul di sebuah teks, tulis dengan urutan dan nama: `V1 (bentuk pertama atau bentuk dasar, base form)`, `V2 (bentuk kedua atau bentuk lampau, simple past)`, `V3 (bentuk ketiga atau past participle, bentuk yang dipakai bersama have dan be)`. Setelah itu boleh `V3` saja.
 1a. Di `tujuan` Konsep, sebelum nomor pertama, tulis satu kalimat: "V adalah singkatan verb (kata kerja), dan angkanya urutan bentuk: V1 bentuk pertama, V2 kedua, V3 ketiga." Alat `bahan.py` menolak `tujuan` tanpa kalimat itu.
 2. Berikan contoh kalimat yang menunjukkan kenapa bentuk itu dipakai, bukan tabel untuk dihafal.
-3. Konsep: nomor V di `tujuan` dijelaskan di `tujuan`; `ringkas` dan `contoh` tampil di layar yang sama, jadi cukup mengikuti `tujuan`. `hint` (layar latihan) harus berdiri sendiri. Soal: tiap `why` dan tiap `whyWrong` wajib menjelaskan sendiri. Alat menolak yang melanggar.
-4. Bentuk yang diterima alat: `V2 (bentuk kedua ...)`, `V2, bentuk kedua ...`, atau `V2: bentuk kedua ...` (kata urutan pertama/kedua/ketiga dalam 60 karakter sesudah nomor).
+3. Konsep: nomor V di `tujuan` dijelaskan di `tujuan`; `ringkas` dan `contoh` tampil di layar yang sama, jadi cukup mengikuti `tujuan`. Begitu juga `istilah` dan Entri Grammar (`gram`, `gram_ex`). `cek` dan `hint` (layar latihan) harus berdiri sendiri. Soal: tiap teks (`prompt`, `context`, tiap pilihan, `why`, tiap `whyWrong`) wajib menjelaskan sendiri; di `prompt` dan pilihan lebih baik sebut nama bentuknya saja ("bentuk dasar"). Entri Kata: tiap entri berdiri sendiri. Alat menolak yang melanggar.
+4. Bentuk yang diterima alat: `V2 (bentuk kedua ...)`, `V2, bentuk kedua ...`, atau `V2: bentuk kedua ...` (tanda kurung, koma, atau titik dua tepat sesudah nomor, lalu kata urutan dalam 60 karakter). Contoh boleh disisipkan: `V2 (mis. went; bentuk kedua)`. Yang dinilai adalah kata urutan **pertama** sesudah nomor, jadi `V2 (bentuk ketiga ...)` dan `V1, V2, V3 (bentuk ketiga ...)` tidak menjelaskan V1 atau V2. `v2` diperlakukan sama dengan `V2`.
 
 ## Tambahan dari uji peninjau buta (Konsep past/future)
 - Setelah kalimat "V adalah singkatan verb", beri satu baris per kata kerja yang menjajarkan ketiganya, mis. `go - went - gone` (V1 - V2 - V3), jangan menyebar V1, V2, V3 di kalimat terpisah saja.

@@ -6,16 +6,18 @@ Hanya membaca; tidak mengubah apa pun.
   peta.py --rekomendasi N      N rekomendasi teratas (tambah Soal apa, format, kesulitan, ukuran tiket)
   peta.py --konsep ID          rincian satu Konsep: format, kesulitan, subtopik, kontras
   peta.py --kontras            matriks pasangan kata (do/does/did, am/is/are, ...)
-  peta.py --kamus [--kelas noun|verb|adj|adv|...] [--n 40]   kata Kamus yang belum terjangkau
+  peta.py --kamus [--kelas noun|verb|adjective|adverb|... atau n|v|adj|adv] [--n 40]   kata Kamus yang belum terjangkau
 Opsi: --pack packs/core.json  --kamus-file packs/kamus.json  --taksonomi tools/konten/taksonomi.json
 
 Posisi (level): kedalaman = rantai prasyarat terpanjang. Pita kesulitan Konsep = 850 + 25*kedalaman
 sampai +300 (maks 1550); sebaran sasaran 30% mudah, 45% sedang, 25% sulit di dalam pita itu.
 Konsep tidak boleh lebih mudah (median) daripada prasyaratnya.
+
+Urutan rekomendasi = kelas (Konsep <100 Soal, subtopik, kontras, format, kesulitan), lalu Konsep yang lebih dasar,
+lalu kekurangan terbanyak. Teks yang dihitung sudah terisi: ____ diganti kunci, {placeholder} Templat diganti nilai baris.
 """
 import argparse, itertools, json, os, re, signal, sys
-import os as _os, sys as _sys
-_sys.path.insert(0, _os.path.dirname(_os.path.abspath(__file__)))
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import akar
 if __name__ == "__main__": akar.masuk_akar()
 signal.signal(signal.SIGPIPE, signal.SIG_DFL)
@@ -24,6 +26,13 @@ from collections import Counter, defaultdict
 HERE = os.path.dirname(os.path.abspath(__file__))
 UKURAN_TIKET = {"teks": 60, "LISTEN": 25}
 TARGET_MIN = 100
+KELAS_REKOM = {"konsep": 5, "subtopik": 4, "kontras": 3, "format": 2, "kesulitan": 1}
+ALIAS_KELAS = {"adj": "adjective", "adv": "adverb", "n": "noun", "v": "verb", "prep": "preposition", "conj": "conjunction", "pron": "pronoun", "num": "number"}
+PEMISAH = " | "  # antarbagian teks (prompt, say, pilihan, kunci), supaya pola tidak cocok melintasi dua bagian
+
+def skor(kelas, dalam, kurang):
+    """Kelas selalu menang, lalu kedalaman kecil (dasar) dulu, lalu kekurangan terbanyak."""
+    return KELAS_REKOM[kelas] * 10000 - dalam * 100 + min(kurang, 99)
 
 def muat(a):
     d = json.load(open(a.pack))
@@ -48,22 +57,54 @@ def tier(diff, lo, hi):
     t = (hi - lo) / 3
     return "mudah" if diff < lo + t else ("sedang" if diff < lo + 2 * t else "sulit")
 
+# Fungsi placeholder Templat, sama dengan Inflect di engine app
+_U_LUNAK = {"university", "unit", "uniform", "union", "unique", "user", "useful", "usual", "european", "one", "united", "utility"}
+_H_BISU = {"hour", "honest", "honor", "honour", "heir"}
+def _third(b): return b + "es" if re.search(r"(s|sh|ch|x|z|o)$", b) else (b[:-1] + "ies" if re.search(r"[^aeiou]y$", b) else b + "s")
+def _art(w):
+    k = w.lower()
+    return "an" if k in _H_BISU or (k[:1] in set("aeiou") and k not in _U_LUNAK) else "a"
+FUNGSI = {"third": _third, "ing": lambda b: (b[:-1] if b.endswith("e") and not b.endswith("ee") else b) + "ing",
+          "yies": lambda b: re.sub(r"y$", "ies", b), "art": _art, "artOther": lambda w: "a" if _art(w) == "an" else "an",
+          "lc1": lambda b: b if b == "I" else b[:1].lower() + b[1:]}
+
+def isi_templat(teks, baris):
+    """Mengganti {kunci} dan {fungsi(kunci)} dengan nilai baris; placeholder tak dikenal dikosongkan."""
+    def ganti(m):
+        f, k = m.group(1), m.group(2)
+        v = "" if baris.get(k) is None else str(baris[k])
+        return FUNGSI.get(f, str)(v) if f else v
+    return re.sub(r"\{(?:(\w+)\()?(\w+)\)?\}", ganti, str(teks or ""))
+
+RX_KOSONG = re.compile(r"_{2,}|-{4,}")
+def isi_kosong(prompt, jawaban):
+    """Mengisi titik kosong (____ atau -------) dengan kunci. Dua kosong: kunci 'an / a'. '(tidak ada artikel)' = kosong."""
+    n = len(RX_KOSONG.findall(prompt))
+    if not n or not jawaban: return prompt
+    bagian = [b.strip() for b in jawaban.split(" / ")] if n > 1 else [jawaban]
+    if len(bagian) != n: bagian = [jawaban] * n
+    it = iter("" if b.startswith("(") else b for b in bagian)
+    return re.sub(r"\s{2,}", " ", RX_KOSONG.sub(lambda m: next(it), prompt)).strip()
+
+def item(c, f, diff, prompt, say, opts, ans, why, bank):
+    """t = teks subtopik dan kontras (prompt terisi, say, pilihan, kunci); cov = teks jangkauan Kamus (tanpa pengecoh)."""
+    pr = isi_kosong(prompt, ans[0] if ans else "")
+    return {"c": c, "f": f, "diff": diff, "t": PEMISAH.join(x for x in [pr, say, *opts, *ans] if x),
+            "cov": PEMISAH.join(x for x in [pr, say, *ans, why] if x), "bank": bank}
+
 def ambil_item(d):
     items = []
     for q in d["bank"]:
         if q.get("retired") or q.get("status") == "retired": continue
-        opts = q.get("options") or []
-        teks = " ".join([q.get("prompt", ""), q.get("say", "")] + [str(o) for o in opts] + [str(a) for a in q.get("answers", [])])
-        cov = " ".join([q.get("prompt", ""), q.get("say", "")] + [str(a) for a in q.get("answers", [])] + [str(q.get("why", ""))])
-        items.append({"c": q["concept"], "f": q["format"], "diff": q["diff"], "t": teks, "cov": cov, "opt": " ".join(str(o) for o in opts),
-                      "pr": q.get("prompt", "") + " " + q.get("say", ""), "bank": True})
+        items.append(item(q["concept"], q["format"], q["diff"], q.get("prompt") or "", q.get("say") or "", [str(o) for o in q.get("options") or []],
+                          [str(a) for a in q.get("answers") or []], str(q.get("why") or ""), True))
     for t in d["templates"]:
         for r in t.get("rows", []):
             if t.get("diff") == "d": df = r.get("d", 1000) + t.get("diffAdd", 0)
             else: df = t["diff"] if isinstance(t.get("diff"), int) else 1000
-            teks = " ".join([t.get("prompt", ""), str(t.get("answer", ""))] + [str(o) for o in (t.get("options") or [])] + [str(v) for v in r.values()])
-            items.append({"c": t["concept"], "f": t["format"], "diff": df, "t": teks, "cov": teks, "opt": " ".join(str(o) for o in (t.get("options") or [])),
-                          "pr": t.get("prompt", ""), "bank": False})
+            isi = lambda x: isi_templat(x, r)
+            items.append(item(t["concept"], t["format"], df, isi(t.get("prompt")), isi(t.get("say")), [isi(o) for o in t.get("options") or []],
+                              [isi(t.get("answer"))], "", False))
     return items
 
 def toks(s):
@@ -82,39 +123,53 @@ def rekom_konsep(c, dp, per, tak, bykons):
     """Daftar (skor, teks) untuk satu Konsep."""
     cid = c["id"]; its = per.get(cid, []); n = len(its); out = []
     lo, hi = pita(dp[cid])
-    rt = {"teks": UKURAN_TIKET["teks"]}
     cat = []
     prereq_kurang = [p for p in c.get("prereq", []) if len(per.get(p, [])) < 60 and p in bykons]
     if prereq_kurang: cat.append("prasyarat belum cukup: " + ", ".join(f"{p} ({len(per.get(p, []))})" for p in prereq_kurang))
     ket = (" [" + "; ".join(cat) + "]") if cat else ""
     if n < TARGET_MIN:
-        out.append((1000 + (TARGET_MIN - n) - 60 * dp[cid], f"{cid}: baru {n} Soal, butuh {TARGET_MIN - n} lagi sebelum bisa dirilis" + ket,
+        out.append((skor("konsep", dp[cid], TARGET_MIN - n), f"{cid}: baru {n} Soal, butuh {TARGET_MIN - n} lagi sebelum bisa dirilis" + ket,
                     TARGET_MIN - n, cid, "campuran sesuai profil format"))
     total = max(n, TARGET_MIN); fm = Counter(i["f"] for i in its)
     for f, (smin, smax) in profil_untuk(cid, tak).items():
         butuh = int(smin * total + 0.999) - fm.get(f, 0)
-        if butuh > 0: out.append((600 + butuh - 5 * dp[cid], f"{cid}: format {f} kurang {butuh} (ada {fm.get(f, 0)}, minimal {int(smin * 100)}%)" + ket, butuh, cid, f))
+        if butuh > 0: out.append((skor("format", dp[cid], butuh), f"{cid}: format {f} kurang {butuh} (ada {fm.get(f, 0)}, minimal {int(smin * 100)}%)" + ket, butuh, cid, f))
     if n >= 10:
         tr = Counter(tier(i["diff"], lo, hi) for i in its)
         for nm, sh in (("mudah", .30), ("sedang", .45), ("sulit", .25)):
             butuh = int(sh * total * 0.6) - tr.get(nm, 0)
-            if butuh > 0: out.append((500 + butuh - 5 * dp[cid], f"{cid}: kesulitan {nm} kurang {butuh} (pita {lo}-{hi}, ada {tr.get(nm, 0)})" + ket, butuh, cid, f"diff {nm}"))
+            if butuh > 0: out.append((skor("kesulitan", dp[cid], butuh), f"{cid}: kesulitan {nm} kurang {butuh} (pita {lo}-{hi}, ada {tr.get(nm, 0)})" + ket, butuh, cid, f"diff {nm}"))
     for st in tak["subtopik"].get(cid, []):
         rx = re.compile(st["cocok"], re.I)
         ada = sum(1 for i in its if rx.search(i["t"]))
         if ada < st["target"]:
-            out.append((800 + (st["target"] - ada) - 5 * dp[cid], f"{cid}: subtopik '{st['nama']}' kurang {st['target'] - ada} (ada {ada}, target {st['target']})" + ket, st["target"] - ada, cid, st["id"]))
+            out.append((skor("subtopik", dp[cid], st["target"] - ada), f"{cid}: subtopik '{st['nama']}' kurang {st['target'] - ada} (ada {ada}, target {st['target']})" + ket, st["target"] - ada, cid, st["id"]))
     return out
 
+def format_lebih(cid, its, tak):
+    """Format yang persentasenya melebihi maksimum profil (hanya dinilai bila Soalnya sudah >= 10)."""
+    n = len(its); fm = Counter(i["f"] for i in its)
+    if n < 10: return []
+    return [f"format {f} {fm[f]}/{n} = {100 * fm[f] / n:.0f}%, melebihi maksimum {round(smax * 100)}%"
+            for f, (_, smax) in profil_untuk(cid, tak).items() if fm.get(f, 0) > smax * n]
+
+def prasyarat_transitif(cid, concepts, dp):
+    """Semua prasyarat langsung dan tak langsung, dari yang paling dasar."""
+    by = {c["id"]: c for c in concepts}; hasil, antre = set(), list(by[cid].get("prereq", []))
+    while antre:
+        p = antre.pop()
+        if p in by and p not in hasil and p != cid: hasil.add(p); antre += by[p].get("prereq", [])
+    return sorted(hasil, key=lambda p: (dp[p], p))
+
 def pasangan_kontras(items, grup):
-    tok = [(i, toks(i["pr"] + " " + i["opt"])) for i in items]
+    tok = [(i, toks(i["t"])) for i in items]
     hasil = {}
     for a, b in itertools.combinations(grup["kata"], 2):
         cnt = [i for i, t in tok if a in t and b in t]
         hasil[(a, b)] = (len(cnt), sum(1 for i in cnt if i["f"] == "WHY"), Counter(i["c"] for i in cnt))
     return hasil
 
-def rekom_kontras(items, tak):
+def rekom_kontras(items, tak, dp):
     out = []
     for g in tak["kontras"]["grup"]:
         pil = {tuple(p) for p in g.get("pasangan", [])}
@@ -124,7 +179,7 @@ def rekom_kontras(items, tak):
                 lt = g.get("letak", {}); kons = lt.get("default", "?")
                 for w_ in (a, b):
                     if w_ in lt.get("jika_kata", {}): kons = lt["jika_kata"][w_]
-                out.append((750 + (g["target"] - n), f"kontras {g['nama']}: {a} vs {b} kurang {g['target'] - n} (ada {n}, WHY {why}) -> letakkan di Konsep {kons}", g["target"] - n, "kontras", f"{a}|{b}"))
+                out.append((skor("kontras", dp.get(kons, 0), g["target"] - n), f"kontras {g['nama']}: {a} vs {b} kurang {g['target'] - n} (ada {n}, WHY {why}) -> letakkan di Konsep {kons}", g["target"] - n, "kontras", f"{a}|{b}"))
     return out
 
 def cmd_ringkas(d, tak, n_rek):
@@ -141,6 +196,10 @@ def cmd_ringkas(d, tak, n_rek):
             pd = sorted(i["diff"] for i in per.get(p, []))
             if ds and pd and ds[len(ds)//2] < pd[len(pd)//2] - 50:
                 masalah.append(f"{c['id']}: median {ds[len(ds)//2]} lebih mudah daripada prasyarat {p} ({pd[len(pd)//2]}); cek posisinya")
+    lebih = [f"{c['id']}: {m}" for c in cs for m in format_lebih(c["id"], per.get(c["id"], []), tak)]
+    if lebih:
+        print("\nPERINGATAN format di atas maksimum profil (jangan menambah format ini di Konsep itu; tambah format lain):")
+        for m in lebih: print(" -", m)
     if masalah:
         print("\nPERINGATAN posisi (periksa, bukan salah otomatis):")
         for m in masalah: print(" -", m)
@@ -150,7 +209,7 @@ def semua_rekom(d, tak):
     cs, dp, per = analisis(d, tak); by = {c["id"]: c for c in cs}
     out = []
     for c in cs: out += rekom_konsep(c, dp, per, tak, by)
-    out += rekom_kontras(ambil_item(d), tak)
+    out += rekom_kontras(ambil_item(d), tak, dp)
     out.sort(key=lambda x: -x[0])
     return out
 
@@ -171,8 +230,11 @@ def cmd_konsep(d, tak, cid):
     if not c: sys.exit(f"Konsep {cid} tidak ada")
     its = per.get(cid, []); lo, hi = pita(dp[cid])
     print(f"{cid} ({c['name']}) bab '{c['bab']}', kedalaman {dp[cid]}, prasyarat {c.get('prereq')}, {len(its)} Soal; pita kesulitan {lo}-{hi}")
+    pt = prasyarat_transitif(cid, cs, dp)
+    print("Prasyarat transitif (dari yang paling dasar; Soal hanya boleh menuntut ini dan Konsepnya sendiri):", ", ".join(f"{p} ({dp[p]})" for p in pt) or "tidak ada")
     fm = Counter(i["f"] for i in its)
     print("Format:", ", ".join(f"{k} {v}" for k, v in sorted(fm.items())), "| profil minimum:", {k: f"{int(v[0]*100)}%" for k, v in profil_untuk(cid, tak).items() if v[0]})
+    for m in format_lebih(cid, its, tak): print("PERINGATAN", m)
     tr = Counter(tier(i["diff"], lo, hi) for i in its); print("Kesulitan:", dict(tr), f"(sasaran 30/45/25 persen)")
     hist = Counter((i["diff"] // 50) * 50 for i in its)
     for k in sorted(hist): print(f"  {k:>5} {'#' * min(hist[k], 60)} {hist[k]}")
@@ -188,7 +250,7 @@ def cmd_konsep(d, tak, cid):
 def cmd_kontras(d, tak):
     items = ambil_item(d)
     for g in tak["kontras"]["grup"]:
-        print(f"\n{g['nama']} (target {g['target']} per pasangan; angka = Soal yang menaruh kedua kata di prompt/pilihan, WHY dalam kurung)")
+        print(f"\n{g['nama']} (target {g['target']} per pasangan; angka = Soal yang menaruh kedua kata di prompt terisi/pilihan/kunci, WHY dalam kurung)")
         h = pasangan_kontras(items, g); ks = g["kata"]
         print(" " * 10 + "".join(f"{k:>9}" for k in ks))
         for a in ks:
@@ -229,11 +291,14 @@ def cmd_kamus(a, d, tak):
         else: belum.append((e, c))
     print(f"Kamus: {len(k)} kata; terjangkau (muncul di Soal/Bacaan/Dengar/contoh): {sum(cov.values())} ({100*sum(cov.values())//len(k)}%)")
     for c, n in tot.most_common(8): print(f"  {c:<12}{cov[c]:>5}/{n:<5} ({100*cov[c]//n}%)")
+    if a.kelas:
+        a.kelas = ALIAS_KELAS.get(a.kelas.lower(), a.kelas.lower())
+        if a.kelas not in tot: sys.exit(f"kelas '{a.kelas}' tidak ada di Kamus; pilihan: {', '.join(sorted(tot))} (alias: {', '.join(ALIAS_KELAS)})")
     pil = [x for x in belum if not a.kelas or x[1] == a.kelas]
-    def skor(x):
+    def urut(x):
         e, c = x; w = e["w"].lower()
         return (0 if w in pem else 1, 0 if e.get("group") else 1, len(w), w)
-    pil.sort(key=skor)
+    pil.sort(key=urut)
     print(f"\nBELUM TERJANGKAU{' (kelas ' + a.kelas + ')' if a.kelas else ''}: {len(pil)} kata. Urutan saran = kata dalam paket kurasi (keluarga/kolokasi/pembeda/bentuk) dulu, lalu ber-Kelompok Pembeda, lalu yang lebih pendek.")
     print("PERHATIAN: Kamus tidak punya data frekuensi atau tingkat TOEIC, jadi urutan ini hanya heuristik; jangan menyebutnya 'paling sering'.")
     cs, dp, per = analisis(d, tak)

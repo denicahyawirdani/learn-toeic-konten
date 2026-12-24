@@ -5,10 +5,10 @@ description: Dipakai bersama konten-inti saat AI membuat Bacaan baru (teks surel
 
 # Konten bacaan
 
-Ikuti alur `konten-inti`. Satu tiket ≤ 3 Bacaan lengkap (teks dan semua Soalnya). Alat: `tools/konten/bahan.py` (Bacaan) lalu `tools/konten/tambah.py` (Soal, dengan `--bahan`).
+Ikuti alur `konten-inti`. Satu tiket ≤ 3 Bacaan lengkap (teks dan semua Soalnya). Alat: `tools/konten/bahan.py` (Bacaan) lalu `tools/konten/tambah.py` (Soal; `--bahan` hanya untuk memeriksa sebelum Bacaan ditulis).
 
 ## Langkah 1: acuan
-Baca dua Bacaan lama dengan `part` dan `kind` yang sama di `packs/core.json` beserta Soalnya (`reading` = id Bacaan). Tiru bentuk dan kedalaman, bukan kalimatnya.
+Baca tiga Bacaan lama dengan `part` yang sama di `packs/core.json` (utamakan `kind` yang sama; bila kurang dari tiga, ambil `kind` terdekat) beserta Soalnya (`reading` = id Bacaan). Tiru bentuk dan kedalaman, bukan kalimatnya.
 
 ## Langkah 3: draf
 
@@ -28,4 +28,4 @@ Baca dua Bacaan lama dengan `part` dan `kind` yang sama di `packs/core.json` bes
 - Peninjau: `tinjau.py siapkan draf.json masuk.json --bahan bahan.json`. Peninjau menerima teks Bacaan bersama Soal (tanpa kunci); lihat catatan Bacaan di [peninjau-ai.md](../konten-inti/referensi/peninjau-ai.md).
 
 ## Langkah 6 dan 7
-Tulis dulu `bahan.py --tulis`, lalu `tambah.py --tulis`. `periksa.sh` (lewat `lengkap.py`) menolak Part 6 yang kosongnya tidak semua punya Soal.
+Tulis dulu `bahan.py bahan.json --tulis`, lalu `tambah.py draf.json --tulis` tanpa `--bahan`. Sumber luar dicatat lewat kunci `credits` di `bahan.json`. `periksa.sh` (lewat `lengkap.py`) menolak Part 6 yang kosongnya tidak semua punya Soal.

@@ -21,13 +21,13 @@ Satu butir = satu objek di berkas JSON (format lengkap di kepala `tools/konten/t
 
 **Format Tugas dan sebaran** (acuan bank sekarang; sesuaikan bila Konsepnya menuntut):
 - `MCQ` ± 55%: kalimat dengan titik kosong `____`, 3 sampai 4 pilihan.
-- `ERROR` ± 10%: `prompt` berbentuk `Mana bagian yang salah? "kalimat"`. `options` adalah potongan nyata dari kalimat itu (bukan placeholder), `answer` satu potongan yang salah. Pastikan hanya satu potongan salah.
+- `ERROR` ± 10%: `prompt` berbentuk `Mana bagian yang salah? "kalimat"`. `options` adalah potongan nyata dari kalimat itu, kata utuh (bukan placeholder, bukan `does` dari `doesn't`), `answer` satu potongan yang salah. Pastikan hanya satu potongan salah.
 - `WHY` ± 10%: pertanyaan "Kenapa ...?" dengan 3 pilihan alasan; satu alasan benar.
 - `REWRITE` ± 5%: `Mana kalimat yang benar? Posisi: <konteks Indonesia>`, 3 kalimat lengkap.
-- `TYPE`: jarang, hanya bila jawabannya satu kata yang jelas; `options` dikosongkan, `whyWrong` tidak dipakai.
+- `TYPE`: jarang, hanya bila jawabannya satu kata yang jelas; `answer` wajib diisi; `options` dan `whyWrong` tidak dipakai (alat menolaknya bila terisi).
 - Soal LISTEN tidak dibuat di sini.
 
-**Kesulitan (`diff`)**: 850–950 dasar, 1000–1100 menengah, 1150–1300 sulit. Jangan di bawah 850 atau di atas 1550. Sebar merata; jangan mengisi semuanya satu angka.
+**Kesulitan (`diff`)**: ikuti pita Konsep dari `peta.py --konsep ID`, bukan skala tetap; sepertiga bawah pita = mudah, tengah = sedang, atas = sulit, dengan sasaran 30/45/25 persen (lihat [peta-dan-posisi.md](../konten-inti/referensi/peta-dan-posisi.md)). Alat menolak `diff` di luar 850–1550, tetapi 850 hanya wajar bila pita Konsep itu mulai dari 850 (kedalaman 0). Jangan mengisi semuanya satu angka.
 
 **Posisi kunci**: alat mengacak `options`, jadi tulis kunci di mana saja; tetapi pengecoh harus masuk akal, bukan kata asal.
 
@@ -35,7 +35,7 @@ Satu butir = satu objek di berkas JSON (format lengkap di kepala `tools/konten/t
 - Satu jawaban benar. Setelah menulis, baca ulang tiap pilihan salah memakai kalimat penuh dan cari alasan ia benar. Cek [jebakan ambigu](../konten-inti/referensi/jebakan-ambigu.md). Ragu, buang.
 - `why`: kenapa kunci benar, memakai [metode penjelasan](../konten-inti/referensi/metode-penjelasan.md) (bandingkan dulu, baru istilah dua bahasa). Panjang cukup sampai paham.
 - `whyWrong`: tepat satu alasan per pilihan salah, spesifik pada kalimat itu. Bukan "salah" atau "tidak tepat".
-- Nomor V (V1 sampai V3; V4 dan V5 dilarang) di `why` atau `whyWrong`: tiap teks harus menjelaskannya sendiri dalam bentuk `V3 (bentuk ketiga atau past participle, ...)`, karena Pelajar membaca satu alasan saja. `tambah.py` menolak butir yang melanggar. Daftar V1 sampai V3 di [bentuk-kata-kerja.md](../konten-inti/referensi/bentuk-kata-kerja.md).
+- Nomor V (V1 sampai V3; V4 dan V5 dilarang) di teks mana pun (`prompt`, `context`, pilihan, `why`, `whyWrong`): tiap teks harus menjelaskannya sendiri dalam bentuk `V3 (bentuk ketiga atau past participle, ...)`, karena Pelajar membaca satu alasan saja. `tambah.py` menolak butir yang melanggar. Daftar V1 sampai V3 di [bentuk-kata-kerja.md](../konten-inti/referensi/bentuk-kata-kerja.md).
 - `context`: satu kalimat adegan Indonesia ("Di ruang rapat: ..."), tidak membocorkan jawaban. Variasikan tempat dan pelakunya.
 - Tidak ada kalimat kembar dengan Soal lama atau Templat; alat memeriksanya. Tulis konteks dunia kerja TOEIC (kantor, hotel, bandara, pabrik, bank), bukan topik pribadi.
 
@@ -47,4 +47,8 @@ Satu butir = satu objek di berkas JSON (format lengkap di kepala `tools/konten/t
 
 ## Langkah 4: pemeriksaan sendiri
 
-Jalankan `tambah.py` tanpa `--tulis`. Alat memeriksa: Konsep ada, jawaban ada di pilihan, `whyWrong` tepat satu per pilihan salah, `why` dan `context` ada, tidak ada kalimat kembar. Alat tidak bisa memeriksa kebenaran bahasanya; itu tugas langkah 5 di `konten-inti`.
+Jalankan `tambah.py` tanpa `--tulis`. Alat memeriksa: Konsep ada, jawaban ada di pilihan, `whyWrong` tepat satu per pilihan salah, `why` dan `context` ada, `diff` 850–1550, aturan nomor V, tidak ada kalimat kembar. `--tulis` juga butuh stempel tinjauan buta (langkah 5).
+
+Soal lama yang terbukti salah dipensiunkan lewat kunci `pensiun` di `bahan.json`, bukan dihapus atau diedit (lihat "Batas" di `konten-inti`).
+
+Alat tidak bisa memeriksa kebenaran bahasanya; itu tugas langkah 5 di `konten-inti`.

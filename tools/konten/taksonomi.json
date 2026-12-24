@@ -1,5 +1,5 @@
 {
- "_catatan": "Subtopik dihitung dari teks prompt + pilihan + kunci Soal (bukan penjelasan). 'cocok' = regex tanpa huruf besar/kecil. 'target' = jumlah Soal minimal per subtopik. Konsep tanpa entri hanya dinilai lewat jumlah, format, dan kesulitan.",
+ "_catatan": "Subtopik dihitung dari teks prompt + say + pilihan + kunci Soal (bukan penjelasan why/whyWrong), dipisah ' | '. Titik kosong ____ di prompt sudah diisi kunci dan {placeholder} Templat sudah diisi nilai baris, jadi pola ditulis untuk kalimat utuh. 'cocok' = regex tanpa huruf besar/kecil. 'target' = jumlah Soal minimal per subtopik. Konsep tanpa entri hanya dinilai lewat jumlah, format, dan kesulitan.",
  "profil": {
   "grammar": {
    "MCQ": [
@@ -64,7 +64,7 @@
   "phrasalverbs": "kosakata"
  },
  "kontras": {
-  "_catatan": "Kata yang sering dipertukarkan. Soal dianggap membahas pasangan A/B bila A dan B sama-sama muncul di pilihan jawaban atau di prompt WHY. Target per pasangan; dihitung dua arah. 'pasangan' = hanya pasangan yang bermakna dipertukarkan (tak ada pasangan tak bermakna seperti do vs doesn't); matriks penuh tetap ditampilkan untuk dilihat.",
+  "_catatan": "Kata yang sering dipertukarkan. Soal dihitung membahas pasangan A/B bila A dan B sama-sama muncul di teksnya: prompt yang titik kosongnya sudah diisi kunci, say, pilihan, atau kunci (Format apa pun, bukan hanya WHY; jumlah WHY ditampilkan terpisah). Penjelasan why/whyWrong tidak dihitung. Target per pasangan, tanpa arah (A/B = B/A). 'pasangan' = hanya pasangan yang bermakna dipertukarkan yang masuk rekomendasi (mis. do vs doesn't tidak); matriks penuh tetap ditampilkan untuk dilihat.",
   "grup": [
    {
     "id": "bantu-do",
@@ -370,13 +370,13 @@
    {
     "id": "tanya",
     "nama": "pertanyaan Is/Are di depan",
-    "cocok": "(^|[.?!\"]\\s*)(is|are|am|was|were)\\s+(he|she|it|they|we|you|i|the|there|this|that)\\b",
+    "cocok": "(^|[.?!:|\"“]\\s*)(is|are|am|was|were)\\s+(he|she|it|they|we|you|i|the|there|this|that|these|those|my|your|our|his|her|their|mr|ms|mrs|dr)\\b",
     "target": 8
    },
    {
     "id": "there-is",
     "nama": "there is / there are",
-    "cocok": "\\bthere\\s+(is|are|was|were)\\b",
+    "cocok": "\\bthere\\s+(is|are|was|were|isn't|aren't|wasn't|weren't)\\b|\\b(is|are|was|were)\\s+there\\b",
     "target": 8
    }
   ],
@@ -496,7 +496,7 @@
    {
     "id": "tanpa-artikel",
     "nama": "tanpa artikel",
-    "cocok": "\\b(no article|zero|tanpa)\\b|\\bnone\\b",
+    "cocok": "\\b(tanpa|tidak ada|zero|no) (artikel|article)\\b",
     "target": 5
    }
   ],
