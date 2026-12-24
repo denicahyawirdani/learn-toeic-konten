@@ -12,7 +12,8 @@
          Mencetak butir yang jawabannya beda dari kunci, yang punya jawaban lain yang masuk akal, atau yang `h`-nya
          tidak cocok (butir atau bahannya berubah sesudah ditinjau), lalu menulis stempel draf.json.tinjau.json berisi
          hash butir yang sejalan BESERTA bahan yang dirujuknya. tambah.py --tulis menolak butir tanpa stempel.
-         Untuk tinjauan ulang, hasil.json cukup berisi butir yang berubah; butir lain memakai stempel lama.
+         Untuk tinjauan ulang, hasil.json cukup berisi butir yang berubah; butir lain memakai stempel lama. Beri nama baru
+         (hasil-2.json, alasan-2.json, ...) dan simpan semua putaran: periksa_baru.py dan CI mencari `h` di hasil*.json dan alasan*.json.
          Dengan --bahan: Bacaan, Set Dengar, dan Adegan yang semua Soalnya sejalan dicatat di bahan.json.tinjau.json,
          yang diminta bahan.py --tulis.
   python3 tools/konten/tinjau.py siapkan-alasan draf.json masuk-alasan.json [--bahan bahan.json]

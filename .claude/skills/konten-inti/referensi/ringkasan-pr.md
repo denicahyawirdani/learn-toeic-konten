@@ -32,7 +32,7 @@ Isi (isi semua bagian, tulis "tidak ada" bila kosong):
 - Audio: <audio-check, bila ada Set Dengar>
 
 ## Stempel tinjauan
-CI hanya menjalankan validator. Stempel, `periksa_baru.py`, dan `lengkap.py` tidak diperiksa CI, jadi periksa di sini.
+CI menjalankan `periksa.sh --audio` dan menolak Konten tanpa stempel dan hasil peninjau di `review/konten/**`. CI tidak bisa menilai apakah hasil itu benar dari peninjau, jadi baca contohnya sebelum menyetujui. Merge hanya terhalang bila CI diwajibkan di branch protection (diatur manusia).
 
 | Jenis | Berstempel / ditulis |
 |---|---|

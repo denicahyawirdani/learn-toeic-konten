@@ -1,35 +1,30 @@
 #!/usr/bin/env python3
-"""Menerapkan aturan tambah.py dan bahan.py ke Konten yang baru atau berubah di branch ini, supaya suntingan
-yang tidak lewat alat tetap ketahuan PELANGGARAN ATURANNYA (diff, V-number, ID, lisensi, kembar, ERROR dua bagian).
-BATAS: alat ini tidak memeriksa stempel tinjauan; Soal yang ditulis langsung tanpa stempel tetapi memenuhi aturan
-lolos. Penjaganya manusia (cek `review/konten/**` di PR) dan CI/branch protection. Dijalankan oleh periksa.sh; hanya membaca.
+"""Menerapkan aturan tambah.py dan bahan.py ke Konten yang baru atau berubah di branch ini, DAN meminta bukti tinjauannya,
+supaya suntingan langsung ke packs/core.json yang tidak lewat alat ketahuan. Dijalankan oleh periksa.sh dan CI; hanya membaca.
 
   python3 tools/konten/periksa_baru.py
 
-Pembandingnya packs/core.json di titik branch ini berpisah dari origin/main (atau main). Konten lama yang tidak
-disentuh tidak dinilai. Yang diperiksa: isi butir Soal (diff 850-1550, nomor V, whyWrong, ERROR, "ditinjau manusia"),
-kembar, bentuk dan keberadaan ID, bidang Konsep yang tidak boleh diubah, dan semua aturan bahan.py.
+Pembandingnya packs/core.json di titik branch ini berpisah dari origin/main (atau main; CI pull request mengisi KONTEN_PEMBANDING
+dengan branch tujuannya). Konten lama yang tidak disentuh tidak dinilai.
+Aturan isi: butir Soal (diff 850-1550, nomor V, whyWrong, ERROR, "ditinjau manusia"), kembar, bentuk dan keberadaan ID,
+bidang Konsep yang tidak boleh diubah, dan semua aturan bahan.py.
 Soal lama yang hanya berubah di why, whyWrong, atau context (ubah_soal) dinilai pada bidang itu saja. Bila bidang lain
 berubah, dicetak peringatan: soalnya sendiri tidak boleh diedit, hanya dipensiunkan (status dan retired dikecualikan).
-Tidak diperiksa: stempel tinjauan (dicek saat --tulis), kebenaran bahasa.
+Bukti tinjauan (bukti.py): isi yang sekarang harus cocok dengan stempel di review/konten/** dan tiap stempel harus punya hasil
+peninjau yang lolos di folder yang sama. Pensiun dan credits dikecualikan.
+BATAS: alat tidak bisa membuktikan bahwa hasil tinjauan benar-benar ditulis peninjau. Orang yang berniat bisa memalsukan stempel
+beserta hasilnya, tetapi tidak lagi tanpa jejak: berkasnya ada di PR dan bisa dibaca manusia. Kebenaran bahasa, Templat, Kelompok
+Pembeda, dan paket selain core.json juga tidak dinilai di sini.
 Keluar dengan kode 1 bila ada pelanggaran atau pembandingnya tidak terbaca.
 """
 import os, re, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import akar
 if __name__ == "__main__": akar.masuk_akar()
-import bahan, cabang
+import bahan, bukti, cabang
+from bukti import jadi_draf
 from aturan import UBAH_SOAL, muat_json, pensiun_kah
-from tambah import BIDANG, PACK, Kembar, periksa_alasan, periksa_butir
-
-OLEH_ALAT = {"id", "answers", "retired", "status"}   # ditulis alat, bukan bidang draf
-
-def jadi_draf(q, lama):
-    """Soal bank dikembalikan ke bentuk draf, supaya dinilai periksa_butir yang sama. Bidang warisan (clue, suspect, ...) yang tidak berubah dilewati."""
-    it = {k: v for k, v in q.items() if k not in OLEH_ALAT and v is not None and (k in BIDANG or lama.get(k) != v)}
-    if q.get("reading") or q.get("listen"): it.pop("part", None)
-    it["answer"] = (q.get("answers") or [None])[0]
-    return it
+from tambah import PACK, Kembar, periksa_alasan, periksa_butir
 
 def id_benar(q):
     dasar = q.get("reading") or q.get("listen")
@@ -95,16 +90,17 @@ def main():
     if len(sys.argv) > 1: print(__doc__); return 2
     d = muat_json(PACK)
     nama, dasar = cabang.paket_dasar()
-    if not dasar: print("MASALAH pembanding origin/main tidak terbaca; jalankan: git fetch origin main"); return 1
+    if not dasar: print("MASALAH pembanding (origin/main, atau KONTEN_PEMBANDING) tidak terbaca; jalankan: git fetch origin"); return 1
     nb, nu, errs = periksa_soal(d, dasar)
     new, k = selisih_bahan(d, dasar)
     if new: errs += bahan.periksa(new, k)
+    tanpa_bukti = bukti.periksa(d, dasar, new); errs += tanpa_bukti
     for n in ("concepts", "readings", "scenes", "listens"):
         errs += [f"{n} {i}: hilang dari paket; ID permanen" for i in sorted({x["id"] for x in dasar[n]} - {x["id"] for x in d[n]})]
     for n in ("templates", "groups", "pairs"):
         if d.get(n) != dasar.get(n): print(f"peringatan: {n} berubah; di luar skill, hanya manusia yang mengubahnya (sebut di PR)")
     for e in errs: print("MASALAH", e)
-    print(f"Konten baru atau berubah sejak {nama}: Soal {nb} baru, {nu} berubah;", ", ".join(f"{a} {len(b)}" for a, b in new.items()) or "bahan tidak berubah", "->", f"{len(errs)} pelanggaran" if errs else "OK")
+    print(f"Konten baru atau berubah sejak {nama}: Soal {nb} baru, {nu} berubah;", ", ".join(f"{a} {len(b)}" for a, b in new.items()) or "bahan tidak berubah", "->", f"{len(errs)} pelanggaran ({len(tanpa_bukti)} tanpa bukti tinjauan)" if errs else "OK")
     return 1 if errs else 0
 
 if __name__ == "__main__":
