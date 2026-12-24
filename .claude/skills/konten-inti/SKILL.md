@@ -18,7 +18,7 @@ Jenis lain (Templat, `kamus.json`, `periksa`): berhenti dan laporkan ke pengguna
 
 ## Tujuan yang dijaga
 
-App ini membuat Pelajar paham, bukan hafal. Karena itu: (1) Penguasaan hanya dihitung dari Soal yang belum pernah dilihat, jadi bank harus besar dan tiap Soal ber-ID permanen (ADR-0002); (2) penjelasan mengikuti metode di [referensi/metode-penjelasan.md](referensi/metode-penjelasan.md), termasuk aturan V1 sampai V5 di [referensi/bentuk-kata-kerja.md](referensi/bentuk-kata-kerja.md); (3) kunci jawaban selalu tunggal dan benar.
+App ini membuat Pelajar paham, bukan hafal. Karena itu: (1) Penguasaan hanya dihitung dari Soal yang belum pernah dilihat, jadi bank harus besar dan tiap Soal ber-ID permanen (ADR-0002); (2) penjelasan mengikuti metode di [referensi/metode-penjelasan.md](referensi/metode-penjelasan.md), termasuk aturan V1 sampai V3 di [referensi/bentuk-kata-kerja.md](referensi/bentuk-kata-kerja.md); (3) kunci jawaban selalu tunggal dan benar.
 
 ## Alur (satu tiket, tanpa berhenti di tengah)
 

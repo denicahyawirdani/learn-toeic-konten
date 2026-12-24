@@ -23,11 +23,12 @@ PACK = "packs/core.json"
 WHO = {"Man", "Woman", "Speaker", "Narrator"}
 
 
-VKATA = {1: "dasar", 2: "lampau", 3: "ketiga|participle", 4: "ing", 5: "s|es|orang ketiga"}
+VKATA = {1: "dasar", 2: "lampau", 3: "ketiga|participle"}
 def cek_v(teks_tujuan, semua_teks):
-    """Nomor V1..V5 yang dipakai harus dijelaskan di tujuan: V<n> (... kata penjelas ...)."""
+    """Nomor V1..V3 yang dipakai harus dijelaskan di tujuan: V<n> (... kata penjelas ...)."""
     pesan = []
-    for n in sorted({int(x) for x in re.findall(r"\bV([1-5])\b", semua_teks)}):
+    if re.search(r"\bV[45]\b", semua_teks): pesan.append("V4 dan V5 dilarang (nomornya tidak seragam antar sumber); sebut 'bentuk -ing' atau 'bentuk -s/-es'")
+    for n in sorted({int(x) for x in re.findall(r"\bV([1-3])\b", semua_teks)}):
         if not re.search(rf"V{n}\s*\([^)]*({VKATA[n]})", teks_tujuan, re.I):
             pesan.append(f"V{n} dipakai tanpa penjelasan berbentuk 'V{n} (nama bentuknya ...)' di tujuan (lihat referensi/bentuk-kata-kerja.md)")
     return pesan

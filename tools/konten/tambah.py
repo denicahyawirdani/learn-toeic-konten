@@ -29,11 +29,12 @@ def norm(s):
     return re.sub(r"[^a-z0-9 ]", "", re.sub(r"\s+", " ", s.lower())).strip()
 
 
-VKATA = {1: "dasar", 2: "lampau", 3: "ketiga|participle", 4: "ing", 5: "s|es|orang ketiga"}
+VKATA = {1: "dasar", 2: "lampau", 3: "ketiga|participle"}
 def cek_v(teks):
-    """Teks penjelasan yang menyebut V1..V5 harus memuat sendiri 'V<n> (nama bentuknya ...)'."""
+    """Teks penjelasan yang menyebut V1..V3 harus memuat sendiri 'V<n> (nama bentuknya ...)'."""
     out = []
-    for n in sorted({int(x) for x in re.findall(r"\bV([1-5])\b", teks)}):
+    if re.search(r"\bV[45]\b", teks): out.append(4)  # V4 dan V5 dilarang
+    for n in sorted({int(x) for x in re.findall(r"\bV([1-3])\b", teks)}):
         if not re.search(rf"V{n}\s*\([^)]*({VKATA[n]})", teks, re.I):
             out.append(n)
     return out
@@ -93,7 +94,7 @@ def main():
         if not isinstance(it.get("diff"), int): errs.append(f"{tag}: diff harus bilangan bulat"); continue
         bad_v = []
         for label, txt in [("why", it.get("why", ""))] + [(f"whyWrong[{k[:25]}]", v) for k, v in (it.get("whyWrong") or {}).items()]:
-            for n in cek_v(txt): bad_v.append(f"{label} menyebut V{n} tanpa 'V{n} (nama bentuknya ...)'")
+            for n in cek_v(txt): bad_v.append(f"{label} memakai V4/V5 (dilarang; sebut 'bentuk -ing' atau 'bentuk -s/-es')" if n == 4 else f"{label} menyebut V{n} tanpa 'V{n} (nama bentuknya ...)'")
         if bad_v: errs.append(f"{tag}: " + "; ".join(bad_v) + " (tiap teks penjelasan harus berdiri sendiri; lihat konten-inti/referensi/bentuk-kata-kerja.md)"); continue
         rd, ls = it.get("reading"), it.get("listen")
         if rd and ls: errs.append(f"{tag}: pilih reading atau listen, bukan keduanya"); continue
