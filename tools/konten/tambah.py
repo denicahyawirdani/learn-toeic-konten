@@ -28,6 +28,16 @@ FORMATS = {"MCQ", "ERROR", "WHY", "REWRITE", "TYPE", "LISTEN"}
 def norm(s):
     return re.sub(r"[^a-z0-9 ]", "", re.sub(r"\s+", " ", s.lower())).strip()
 
+
+VKATA = {1: "dasar", 2: "lampau", 3: "ketiga|participle", 4: "ing", 5: "s|es|orang ketiga"}
+def cek_v(teks):
+    """Teks penjelasan yang menyebut V1..V5 harus memuat sendiri 'V<n> (nama bentuknya ...)'."""
+    out = []
+    for n in sorted({int(x) for x in re.findall(r"\bV([1-5])\b", teks)}):
+        if not re.search(rf"V{n}\s*\([^)]*({VKATA[n]})", teks, re.I):
+            out.append(n)
+    return out
+
 def main():
     argv = sys.argv[1:]
     bahan = None
@@ -81,6 +91,10 @@ def main():
         if not it.get("why") or len(it["why"].strip()) < 15: errs.append(f"{tag}: why kosong atau terlalu pendek"); continue
         if not (it.get("reading") or it.get("listen")) and not it.get("context"): errs.append(f"{tag}: context wajib untuk Soal mandiri (Soal yang merujuk Bacaan atau Set Dengar tidak memakainya)"); continue
         if not isinstance(it.get("diff"), int): errs.append(f"{tag}: diff harus bilangan bulat"); continue
+        bad_v = []
+        for label, txt in [("why", it.get("why", ""))] + [(f"whyWrong[{k[:25]}]", v) for k, v in (it.get("whyWrong") or {}).items()]:
+            for n in cek_v(txt): bad_v.append(f"{label} menyebut V{n} tanpa 'V{n} (nama bentuknya ...)'")
+        if bad_v: errs.append(f"{tag}: " + "; ".join(bad_v) + " (tiap teks penjelasan harus berdiri sendiri; lihat konten-inti/referensi/bentuk-kata-kerja.md)"); continue
         rd, ls = it.get("reading"), it.get("listen")
         if rd and ls: errs.append(f"{tag}: pilih reading atau listen, bukan keduanya"); continue
         if rd and rd not in readings: errs.append(f"{tag}: Bacaan '{rd}' tidak ada di paket"); continue

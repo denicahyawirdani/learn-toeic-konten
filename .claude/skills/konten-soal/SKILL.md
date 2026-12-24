@@ -33,6 +33,7 @@ Satu butir = satu objek di berkas JSON (format lengkap di kepala `tools/konten/t
 - Satu jawaban benar. Setelah menulis, baca ulang tiap pilihan salah memakai kalimat penuh dan cari alasan ia benar. Cek [jebakan ambigu](../konten-inti/referensi/jebakan-ambigu.md). Ragu, buang.
 - `why`: kenapa kunci benar, memakai [metode penjelasan](../konten-inti/referensi/metode-penjelasan.md) (bandingkan dulu, baru istilah dua bahasa). Panjang cukup sampai paham.
 - `whyWrong`: tepat satu alasan per pilihan salah, spesifik pada kalimat itu. Bukan "salah" atau "tidak tepat".
+- Nomor V (V1 sampai V5) di `why` atau `whyWrong`: tiap teks harus menjelaskannya sendiri dalam bentuk `V3 (bentuk ketiga atau past participle, ...)`, karena Pelajar membaca satu alasan saja. `tambah.py` menolak butir yang melanggar. Daftar V1 sampai V5 di [bentuk-kata-kerja.md](../konten-inti/referensi/bentuk-kata-kerja.md).
 - `context`: satu kalimat adegan Indonesia ("Di ruang rapat: ..."), tidak membocorkan jawaban. Variasikan tempat dan pelakunya.
 - Tidak ada kalimat kembar dengan Soal lama atau Templat; alat memeriksanya. Tulis konteks dunia kerja TOEIC (kantor, hotel, bandara, pabrik, bank), bukan topik pribadi.
 
