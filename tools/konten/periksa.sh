@@ -1,6 +1,7 @@
 #!/usr/bin/env bash
 # Pemeriksaan wajib sebelum commit. Pemakaian: tools/konten/periksa.sh [--audio]
-# Validator dijalankan ke semua paket JSON, sama dengan CI. Sisanya (kelengkapan, aturan untuk Konten baru, format) tidak ada di CI.
+# Isinya: validator semua paket, kelengkapan, aturan dan bukti tinjauan Konten baru (periksa_baru.py), format.
+# CI menjalankan skrip yang sama dengan --audio dan menolak Konten tanpa bukti. CI baru mencegah merge bila diwajibkan di branch protection (hanya manusia).
 set -euo pipefail
 cd "$(dirname "$0")/../.."
 export PYTHONDONTWRITEBYTECODE=1
