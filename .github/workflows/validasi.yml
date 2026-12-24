@@ -3,9 +3,21 @@ on: [push, pull_request]
 jobs:
   validate:
     runs-on: ubuntu-latest
+    env:
+      # Pembanding "Konten baru": branch tujuan PR. Di push nilainya kosong, jadi alat memakai origin/main;
+      # push ke main dibandingkan dengan dirinya sendiri (tidak ada yang baru, jadi lolos).
+      KONTEN_PEMBANDING: ${{ github.base_ref && format('origin/{0}', github.base_ref) || '' }}
     steps:
       - uses: actions/checkout@v4
+        with: { fetch-depth: 0 }   # riwayat penuh: periksa_baru.py butuh origin/main dan titik pisahnya
       - uses: actions/setup-java@v4
         with: { distribution: temurin, java-version: 17 }
       - name: Validasi semua paket
         run: tools/content-tool/bin/content-tool validate packs/*.json
+      # python3 bawaan runner cukup; hanya pustaka standar (Pillow cuma untuk merender Adegan)
+      - name: Kelengkapan, aturan, format, dan audio
+        run: tools/konten/periksa.sh --audio
+      # Sudah termasuk di periksa.sh; diulang sebagai langkah sendiri supaya konten tanpa bukti tinjauan langsung terlihat
+      - name: Bukti tinjauan Konten baru
+        if: ${{ !cancelled() }}
+        run: python3 tools/konten/periksa_baru.py

@@ -185,6 +185,7 @@ def nomor_tertinggi(base, sfx, ids):
     return max([int(m.group(1)) for i in ids for m in [re.fullmatch(re.escape(base) + ":" + sfx + r"(\d+)", i)] if m] or [0])
 
 def main():
+    import bukti   # di sini, karena bukti.py mengimpor modul ini
     argv = sys.argv[1:]
     bahan = None
     if "--bahan" in argv:
@@ -257,6 +258,8 @@ def main():
         if rd: q["reading"] = rd; q["part"] = readings[rd]["part"]
         if ls: q["listen"] = ls; q["part"] = listens[ls]["part"]
         if it.get("context") and not pref: q["context"] = it["context"]
+        m = bukti.salah_bentuk(it, q)
+        if m: errs.append(f"{tag}: {m}"); continue
         out.append(q)
     if tulis and not errs:  # Tinjauan buta: isi tiap butir dan bahan yang dirujuknya harus persis sama dengan yang disetujui peninjau
         stempel, alasan, idx = muat_stempel(args[0], "sejalan"), muat_stempel(args[0], "akurat", "alasan"), indeks_bahan(d)   # hash dihitung ulang dari bahan yang ada di paket
