@@ -4,8 +4,9 @@
   python3 tools/konten/kemiripan.py draf.json sumber.txt [--ambang 0.75]
   python3 tools/konten/kemiripan.py bahan.json sumber.txt [--ambang 0.75]
 
-Yang dibandingkan dengan tiap kalimat sumber: untuk draf Soal, prompt, say, dan pilihan yang berupa kalimat;
-untuk bahan.json, teks Bacaan, baris Set Dengar, tujuan/contoh/ringkas Konsep (juga ubah_konsep), dan contoh Entri Kata.
+Yang dibandingkan dengan tiap kalimat sumber: untuk draf Soal, prompt, say, context, pilihan, why, dan whyWrong;
+untuk bahan.json, teks Bacaan, baris Set Dengar, semua teks Konsep dan ubah_konsep (tujuan, contoh, ringkas, cek, hint,
+istilah, contoh Entri Grammar), dan Entri Kata (id, use, diff, contoh). Teks 12 karakter atau kurang dilewati.
  Kalimat yang kemiripannya >= ambang dicetak; butir itu harus ditulis ulang dari nol.
 Keluar dengan kode 1 bila ada yang mirip.
 """
@@ -22,17 +23,20 @@ def kumpulkan(x):
     """Daftar (label, teks) dari draf Soal (daftar) atau bahan.json (objek)."""
     out = []
     def tambah(label, *teks): out.extend((label, t) for t in teks if isinstance(t, str) and t.strip())
+    def datar(v):
+        if isinstance(v, str): return [v]
+        return [t for e in (v.values() if isinstance(v, dict) else v if isinstance(v, list) else []) for t in datar(e)]
     def objek(v): return [e for e in v if isinstance(e, dict)] if isinstance(v, list) else []
     if isinstance(x, list):
         for n, it in enumerate(x, 1):
-            if isinstance(it, dict): tambah(f"butir {n}", it.get("prompt"), it.get("say"), *(it.get("options") or []))
+            if isinstance(it, dict): tambah(f"butir {n}", *datar([it.get(b) for b in ("prompt", "say", "context", "options", "why", "whyWrong")]))
         return out
     if not isinstance(x, dict): return out
     for r in objek(x.get("readings")): tambah(f"Bacaan {r.get('id')}", r.get("text"))
     for l in objek(x.get("listens")): tambah(f"Set Dengar {l.get('id')}", *[b.get("text") for b in objek(l.get("lines"))])
     for k in ("concepts", "ubah_konsep"):
-        for c in objek(x.get(k)): tambah(f"Konsep {c.get('id')}", c.get("tujuan"), c.get("ringkas"), *[t for e in objek(c.get("contoh")) for t in (e.get("text"), e.get("note"))])
-    for e in objek(x.get("dict")): tambah(f"Entri Kata {e.get('w')}", *[t for p in (e.get("ex") or []) if isinstance(p, list) for t in p])
+        for c in objek(x.get(k)): tambah(f"Konsep {c.get('id')}", *datar([c.get(b) for b in ("tujuan", "ringkas", "contoh", "cek", "hint", "istilah", "gram", "gram_ex")]))
+    for e in objek(x.get("dict")): tambah(f"Entri Kata {e.get('w')}", *datar([e.get(b) for b in ("id", "use", "diff", "ex")]))
     return out
 
 def main():

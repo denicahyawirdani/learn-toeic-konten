@@ -16,7 +16,7 @@ Lisensi konten: **CC BY-SA 4.0** (lihat `LICENSE`). Sumber data pihak ketiga dan
 1. Ubah atau tambah paket di `packs/`, lalu jalankan validator (lihat di bawah). Pull request yang tidak lolos validator ditolak CI.
 2. Setiap Soal pilihan ganda wajib punya alasan untuk tiap pilihan salah (`whyWrong`); setiap Soal punya satu jawaban benar dan id unik.
 3. Setiap istilah grammar dua bahasa, mis. "kata benda (noun)". Nama tingkat selalu "Level". IPA memakai karakter yang ada di font sistem.
-4. Soal yang buruk tidak dihapus: beri `"retired": true` dan jangan pakai ulang id-nya.
+4. Soal yang buruk tidak dihapus dan id-nya tidak dipakai ulang. Pensiunkan lewat alat: `{"pensiun": [{"id": "<id Soal>", "alasan": "..."}]}` di `bahan.json`, lalu `python3 tools/konten/bahan.py bahan.json --tulis`. Alat mengisi `"status": "retired"` (yang dibaca aplikasi) dan `"retired": true`; `"retired": true` saja tidak menyembunyikan Soal.
 
 ## Perintah
 

@@ -26,4 +26,4 @@ Semua `say`, `lines[].text`, serta pilihan jawaban Part 1 dan Part 2 dibacakan m
 Setelah `--tulis`: `tools/konten/audio.sh` (mengekstrak klip lama, hanya membuat klip baru; butuh unduh model dari github.com, pip, dan ffmpeg). Lalu `tools/konten/periksa.sh --audio`. Bila unduhan atau pip diblokir jaringan, berhenti dan laporkan. Jangan melewati audio dan jangan mengedit `audio.bin` dengan tangan. `packs/audio.bin` ikut di-commit; sebutkan di ringkasan PR bahwa berkas itu dibangun ulang.
 
 ## Peninjau (langkah 5)
-Peninjau menerima transkrip dan pertanyaan (tanpa kunci). Untuk Part 2, ia memilih tanggapan terbaik dan menandai bila dua tanggapan sama-sama masuk akal. Lihat [peninjau-ai.md](../konten-inti/referensi/peninjau-ai.md).
+Peninjau menerima transkrip dan pertanyaan (tanpa kunci). Untuk Part 2, ia memilih tanggapan terbaik dan menandai bila dua tanggapan sama-sama masuk akal. Lihat [peninjau-ai.md](../konten-inti/referensi/peninjau-ai.md). Jalankan `bandingkan draf.json hasil.json --bahan bahan.json` supaya bahannya ikut distempel; tanpa itu `bahan.py --tulis` menolak.

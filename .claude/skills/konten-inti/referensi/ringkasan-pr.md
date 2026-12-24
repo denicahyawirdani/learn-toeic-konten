@@ -1,8 +1,8 @@
 # Ringkasan PR standar
 
 Judul, pilih menurut keadaan langkah 5:
-- Tinjauan buta selesai (`tinjau.py bandingkan`: semua butir sejalan; untuk penjelasan: tidak ada temuan `berat`): `Konten: <apa dan jumlahnya> (ditinjau AI, belum ditinjau manusia)`
-- Belum selesai: `Konten: <apa dan jumlahnya> (BELUM ditinjau AI, belum ditinjau manusia)`. Jangan memakai kata "ditinjau AI" di judul atau isi.
+- **Kedua** tinjauan Soal selesai (`tinjau.py bandingkan`: semua butir sejalan, **dan** `tinjau.py alasan`: semua butir beralasan akurat; untuk penjelasan: `tinjau.py penjelasan` menstempel semua entri): `Konten: <apa dan jumlahnya> (ditinjau AI, belum ditinjau manusia)`
+- Salah satu belum selesai: `Konten: <apa dan jumlahnya> (BELUM ditinjau AI, belum ditinjau manusia)`. Jangan memakai kata "ditinjau AI" di judul atau isi.
 
 Isi (isi semua bagian, tulis "tidak ada" bila kosong):
 
@@ -22,14 +22,32 @@ Isi (isi semua bagian, tulis "tidak ada" bila kosong):
 <jumlah, dan satu baris alasan per pola, mis. "staff is/are ambigu">
 
 ## Peninjauan
-- Peninjau AI buta: <jumlah butir sejalan / jumlah butir>
+- Peninjau AI buta: <jumlah butir sejalan / jumlah butir>, <jumlah putaran>
+- Peninjau AI alasan: <jumlah butir beralasan akurat / jumlah butir>, <jumlah putaran dan pola yang diperbaiki>
+- Peninjau AI penjelasan: <jumlah entri berstempel / jumlah entri>, <temuan berat dan ringan>, <temuan ringan yang dipertahankan dan alasannya>
+- Bukti: `review/konten/<slug>/` (`hasil.json`, `alasan.json`, `temuan.json`, stempel)
 - Validator: <hasil content-tool validate>
 - Peringatan `lengkap.py`: <salin barisnya, mis. "Konsep past: 87 Soal (< 100)">
 - Peringatan `tambah.py` dan `peta.py` (posisi, format): <salin dan jelaskan>
 - Audio: <audio-check, bila ada Set Dengar>
 
+## Stempel tinjauan
+CI hanya menjalankan validator. Stempel, `periksa_baru.py`, dan `lengkap.py` tidak diperiksa CI, jadi periksa di sini.
+
+| Jenis | Berstempel / ditulis |
+|---|---|
+| Soal, buta dan alasan (sebut per Format Tugas) | <dari baris "stempel tinjauan cocok, buta dan alasan" tambah.py --tulis> |
+| Bacaan, Set Dengar, Adegan | <dari baris "stempel tinjauan cocok" bahan.py --tulis> |
+| Konsep baru, ubah_konsep, Entri Kata | <sama; sebut juga jumlah temuan yang ditangani> |
+
+Hasil `tools/konten/periksa.sh`:
+<salin keluarannya apa adanya>
+
 ## Keraguan akurasi
 <pernyataan atau butir yang dikeluarkan karena tidak bisa dipastikan, temuan di Konten lama, entri Kamus yang perlu diperbaiki manusia>
+
+## ID yang dinomori ulang
+<pasangan ID lama -> baru dari `nomor_ulang.py`, atau peringatan nomor dari `tambah.py`>
 
 ## Soal yang dipensiunkan
 <id dan alasan>
@@ -38,7 +56,7 @@ Isi (isi semua bagian, tulis "tidak ada" bila kosong):
 <nama, lisensi, tautan, atau "tidak ada">
 
 ## Belum ditinjau manusia
-<"Isi ini dibuat dan ditinjau AI." bila tinjauan buta selesai; bila belum, "Isi ini dibuat AI dan belum ditinjau buta."> Belum ada tinjauan manusia (issue #50 tetap terbuka).
+<"Isi ini dibuat dan ditinjau AI." bila tinjauan buta dan alasan (atau penjelasan) selesai; bila belum, sebutkan mana yang belum, mis. "Isi ini dibuat AI; alasan (why, whyWrong) belum diperiksa."> Belum ada tinjauan manusia (issue #50 tetap terbuka).
 
 — Claude Code
 ```

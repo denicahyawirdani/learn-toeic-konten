@@ -23,7 +23,7 @@ Buang butir yang mengandung pola ini kecuali pilihan lainnya dibuat jelas salah.
 - Klausa when/if sesudah kata kerja tahu atau tanya (`Do you know when the shipment will arrive?`) memakai will; jangan menjadikan "when/if + will" jawaban salah mutlak.
 - `on May 3`, `in 2019` tanpa konteks bukan penanda lampau pasti; bisa masa depan.
 
-- ERROR kesesuaian subjek-kata kerja: subjek yang bisa dijamakkan (`the receptionist`) membuat dua bagian sama-sama bisa dianggap salah (`Do the receptionist greet`: `Do` atau `receptionist`?). Pakai subjek yang tak bisa dijamakkan (nama orang, `Ms. Lee`) atau subjek jamak yang tegas. Terdeteksi peninjau buta pada uji peta (butir 14 dari 24).
+- ERROR untuk kesalahan yang melibatkan DUA bagian yang saling bergantung (`didn't delivered`, `Does she greets`, `My colleagues doesn't`): peninjau buta selalu menemukan perbaikan kedua yang sama sahnya (hapus `didn't`, ubah subjek jadi tunggal), walau konteks sudah memaksa. Jangan pakai ERROR untuk interaksi kata bantu + kata kerja atau subjek + kata kerja. Pakai REWRITE (`Mana kalimat yang benar?` dengan satu benar dan dua salah) atau MCQ. ERROR hanya untuk satu bagian yang salah berdiri sendiri (ejaan bentuk kata, artikel, preposisi, bentuk jamak). Terdeteksi pada 3 dari 60 butir uji peta dan 1 dari 24 sebelumnya. `tambah.py` menolak ERROR yang memuat do/does/did (atau bentuk negatifnya) + kata kerja berbentuk -s, -ed, atau lampau, tanpa pengecualian; interaksi subjek + kata kerja tidak dideteksi alat, jadi tetap tugas penulis.
 
 ## Kunci terlalu halus
 - Pilihan salah hanya salah karena register (formal vs santai), bukan karena tata bahasa.

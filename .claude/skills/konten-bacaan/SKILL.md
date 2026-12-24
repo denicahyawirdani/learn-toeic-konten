@@ -25,7 +25,7 @@ Baca tiga Bacaan lama dengan `part` yang sama di `packs/core.json` (utamakan `ki
 
 ## Langkah 4 dan 5
 - `python3 tools/konten/bahan.py bahan.json` lalu `python3 tools/konten/tambah.py draf.json --bahan bahan.json`.
-- Peninjau: `tinjau.py siapkan draf.json masuk.json --bahan bahan.json`. Peninjau menerima teks Bacaan bersama Soal (tanpa kunci); lihat catatan Bacaan di [peninjau-ai.md](../konten-inti/referensi/peninjau-ai.md).
+- Peninjau: `tinjau.py siapkan draf.json masuk.json --bahan bahan.json`. Peninjau menerima teks Bacaan bersama Soal (tanpa kunci); lihat catatan Bacaan di [peninjau-ai.md](../konten-inti/referensi/peninjau-ai.md). Jalankan `bandingkan draf.json hasil.json --bahan bahan.json` supaya bahannya ikut distempel; tanpa itu `bahan.py --tulis` menolak.
 
 ## Langkah 6 dan 7
 Tulis dulu `bahan.py bahan.json --tulis`, lalu `tambah.py draf.json --tulis` tanpa `--bahan`. Sumber luar dicatat lewat kunci `credits` di `bahan.json`. `periksa.sh` (lewat `lengkap.py`) menolak Part 6 yang kosongnya tidak semua punya Soal.

@@ -6,7 +6,7 @@ Hanya membaca; tidak mengubah apa pun.
   peta.py --rekomendasi N      N rekomendasi teratas (tambah Soal apa, format, kesulitan, ukuran tiket)
   peta.py --konsep ID          rincian satu Konsep: format, kesulitan, subtopik, kontras
   peta.py --kontras            matriks pasangan kata (do/does/did, am/is/are, ...)
-  peta.py --kamus [--kelas noun|verb|adjective|adverb|... atau n|v|adj|adv] [--n 40]   kata Kamus yang belum terjangkau
+  peta.py --kamus [--kelas noun|verb|adjective|adverb|... atau n|v|adj|adv|aux|det] [--n 40]   kata Kamus yang belum terjangkau
 Opsi: --pack packs/core.json  --kamus-file packs/kamus.json  --taksonomi tools/konten/taksonomi.json
 
 Posisi (level): kedalaman = rantai prasyarat terpanjang. Pita kesulitan Konsep = 850 + 25*kedalaman
@@ -22,12 +22,13 @@ import akar
 if __name__ == "__main__": akar.masuk_akar()
 signal.signal(signal.SIGPIPE, signal.SIG_DFL)
 from collections import Counter, defaultdict
+from aturan import pensiun_kah
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 UKURAN_TIKET = {"teks": 60, "LISTEN": 25}
 TARGET_MIN = 100
 KELAS_REKOM = {"konsep": 5, "subtopik": 4, "kontras": 3, "format": 2, "kesulitan": 1}
-ALIAS_KELAS = {"adj": "adjective", "adv": "adverb", "n": "noun", "v": "verb", "prep": "preposition", "conj": "conjunction", "pron": "pronoun", "num": "number"}
+ALIAS_KELAS = {"adj": "adjective", "adv": "adverb", "n": "noun", "v": "verb", "prep": "preposition", "conj": "conjunction", "pron": "pronoun", "num": "number", "aux": "auxiliary verb", "det": "determiner"}
 PEMISAH = " | "  # antarbagian teks (prompt, say, pilihan, kunci), supaya pola tidak cocok melintasi dua bagian
 
 def skor(kelas, dalam, kurang):
@@ -95,7 +96,7 @@ def item(c, f, diff, prompt, say, opts, ans, why, bank):
 def ambil_item(d):
     items = []
     for q in d["bank"]:
-        if q.get("retired") or q.get("status") == "retired": continue
+        if pensiun_kah(q): continue
         items.append(item(q["concept"], q["format"], q["diff"], q.get("prompt") or "", q.get("say") or "", [str(o) for o in q.get("options") or []],
                           [str(a) for a in q.get("answers") or []], str(q.get("why") or ""), True))
     for t in d["templates"]:
@@ -175,10 +176,13 @@ def rekom_kontras(items, tak, dp):
         pil = {tuple(p) for p in g.get("pasangan", [])}
         for (a, b), (n, why, bc) in pasangan_kontras(items, g).items():
             if pil and (a, b) not in pil and (b, a) not in pil: continue
+            lt = g.get("letak", {}); kons = lt.get("default", "?")
+            for w_ in (a, b):
+                if w_ in lt.get("jika_kata", {}): kons = lt["jika_kata"][w_]
+            butuh_why = -(-g["target"] // 3) - why
+            if n >= g["target"] and butuh_why > 0:
+                out.append((skor("kontras", dp.get(kons, 0), butuh_why), f"kontras {g['nama']}: {a} vs {b} cukup ({n}) tapi WHY 'kenapa A bukan B' kurang {butuh_why} (ada {why}, minimal sepertiga target) -> letakkan di Konsep {kons}", butuh_why, "kontras", f"{a}|{b}"))
             if n < g["target"]:
-                lt = g.get("letak", {}); kons = lt.get("default", "?")
-                for w_ in (a, b):
-                    if w_ in lt.get("jika_kata", {}): kons = lt["jika_kata"][w_]
                 out.append((skor("kontras", dp.get(kons, 0), g["target"] - n), f"kontras {g['nama']}: {a} vs {b} kurang {g['target'] - n} (ada {n}, WHY {why}) -> letakkan di Konsep {kons}", g["target"] - n, "kontras", f"{a}|{b}"))
     return out
 
@@ -283,10 +287,9 @@ def cmd_kamus(a, d, tak):
         p = os.path.join(os.path.dirname(a.kamus_file), n + ".json")
         if os.path.exists(p): pem |= set(re.findall(r'"w": "([a-z\' -]+)"', open(p).read().lower()))
     pem |= {e["w"].lower() for e in d.get("dict", [])}
-    kls = lambda e: e["use"].split(":")[0].split("(")[-1].rstrip(") ")
     tot, cov, belum = Counter(), Counter(), []
     for e in k:
-        w = e["w"].lower(); c = kls(e); tot[c] += 1
+        w = e["w"].lower(); c = e.get("cls") or "(tanpa Kelas Kata)"; tot[c] += 1
         if T & bentuk_kata(w): cov[c] += 1
         else: belum.append((e, c))
     print(f"Kamus: {len(k)} kata; terjangkau (muncul di Soal/Bacaan/Dengar/contoh): {sum(cov.values())} ({100*sum(cov.values())//len(k)}%)")

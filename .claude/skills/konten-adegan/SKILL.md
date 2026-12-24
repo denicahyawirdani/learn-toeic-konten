@@ -23,7 +23,7 @@ Render Adegan lama (`python3 tools/konten/adegan.py render packs/core.json <fold
 3. `tambah.py draf.json --bahan bahan.json`.
 
 ## Peninjau buta (langkah 5)
-`python3 tools/konten/tinjau.py siapkan draf.json masuk.json --bahan bahan.json --gambar png/`. Peninjau membuka PNG dengan alat baca gambar (tanpa melihat `alt` atau kunci), mendeskripsikan apa yang ia lihat, lalu memilih pernyataan terbaik. Sebuah Adegan dibuang atau digambar ulang bila peninjau tidak mengenali objek utamanya atau memilih pernyataan selain kunci. Lihat catatan Adegan di [peninjau-ai.md](../konten-inti/referensi/peninjau-ai.md).
+`python3 tools/konten/tinjau.py siapkan draf.json masuk.json --bahan bahan.json --gambar png/`. Peninjau membuka PNG dengan alat baca gambar (tanpa melihat `alt` atau kunci), mendeskripsikan apa yang ia lihat, lalu memilih pernyataan terbaik. Sebuah Adegan dibuang atau digambar ulang bila peninjau tidak mengenali objek utamanya atau memilih pernyataan selain kunci. Lihat catatan Adegan di [peninjau-ai.md](../konten-inti/referensi/peninjau-ai.md). Jalankan `bandingkan draf.json hasil.json --bahan bahan.json` supaya bahannya ikut distempel; tanpa itu `bahan.py --tulis` menolak.
 
 ## Menulis dan audio (langkah 6 dan 7)
 `bahan.py bahan.json --tulis`, `tambah.py draf.json --tulis` (tanpa `--bahan`), lalu audio (`tools/konten/audio.sh`; pernyataan pilihan dibacakan sebagai Narrator) dan `periksa.sh --audio`. Lihat aturan audio di `konten-dengar`.

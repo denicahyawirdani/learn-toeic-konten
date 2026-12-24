@@ -5,7 +5,7 @@ description: Dipakai bersama konten-inti saat AI membuat Soal teks baru (pilihan
 
 # Konten soal (Soal teks)
 
-Ikuti alur di `konten-inti`; skill ini mengisi langkah 1 dan 3 (acuan dan draf). Satu tiket ≤ 60 Soal untuk satu Konsep.
+Ikuti alur di `konten-inti`; skill ini mengisi langkah 1 dan 3 (acuan dan draf). Satu tiket ≤ 60 Soal. Tiket kontras boleh melintasi Konsep (mis. do/does di `simplepresent`, did/didn't di `past`) dalam satu `draf.json`; total tetap ≤ 60.
 
 Di luar cakupan skill ini: Soal LISTEN (pakai `konten-dengar`), Soal yang bergantung Bacaan (`konten-bacaan`), Templat (`templates` di paket; berhenti dan laporkan), dan Konsep baru (`konten-penjelasan`).
 
@@ -21,7 +21,7 @@ Satu butir = satu objek di berkas JSON (format lengkap di kepala `tools/konten/t
 
 **Format Tugas dan sebaran** (acuan bank sekarang; sesuaikan bila Konsepnya menuntut):
 - `MCQ` ± 55%: kalimat dengan titik kosong `____`, 3 sampai 4 pilihan.
-- `ERROR` ± 10%: `prompt` berbentuk `Mana bagian yang salah? "kalimat"`. `options` adalah potongan nyata dari kalimat itu, kata utuh (bukan placeholder, bukan `does` dari `doesn't`), `answer` satu potongan yang salah. Pastikan hanya satu potongan salah.
+- `ERROR` ± 10%: `prompt` berbentuk `Mana bagian yang salah? "kalimat"`. `options` adalah potongan nyata dari kalimat itu, kata utuh (bukan placeholder, bukan `does` dari `doesn't`), `answer` satu potongan yang salah. Pastikan hanya satu potongan salah. Jangan pakai ERROR untuk kesalahan dua bagian yang saling bergantung (kata bantu + kata kerja, subjek + kata kerja); pakai REWRITE atau MCQ (lihat jebakan-ambigu.md).
 - `WHY` ± 10%: pertanyaan "Kenapa ...?" dengan 3 pilihan alasan; satu alasan benar.
 - `REWRITE` ± 5%: `Mana kalimat yang benar? Posisi: <konteks Indonesia>`, 3 kalimat lengkap.
 - `TYPE`: jarang, hanya bila jawabannya satu kata yang jelas; `answer` wajib diisi; `options` dan `whyWrong` tidak dipakai (alat menolaknya bila terisi).
@@ -34,7 +34,7 @@ Satu butir = satu objek di berkas JSON (format lengkap di kepala `tools/konten/t
 **Isi wajib**:
 - Satu jawaban benar. Setelah menulis, baca ulang tiap pilihan salah memakai kalimat penuh dan cari alasan ia benar. Cek [jebakan ambigu](../konten-inti/referensi/jebakan-ambigu.md). Ragu, buang.
 - `why`: kenapa kunci benar, memakai [metode penjelasan](../konten-inti/referensi/metode-penjelasan.md) (bandingkan dulu, baru istilah dua bahasa). Panjang cukup sampai paham.
-- `whyWrong`: tepat satu alasan per pilihan salah, spesifik pada kalimat itu. Bukan "salah" atau "tidak tepat".
+- `whyWrong`: tepat satu alasan per pilihan salah, spesifik pada kalimat itu. Bukan "salah" atau "tidak tepat"; alat menolak alasan yang hanya mengulang kata atau tidak menyebut hal konkret, dan peninjau alasan (langkah 5b) menilai isinya.
 - Nomor V (V1 sampai V3; V4 dan V5 dilarang) di teks mana pun (`prompt`, `context`, pilihan, `why`, `whyWrong`): tiap teks harus menjelaskannya sendiri dalam bentuk `V3 (bentuk ketiga atau past participle, ...)`, karena Pelajar membaca satu alasan saja. `tambah.py` menolak butir yang melanggar. Daftar V1 sampai V3 di [bentuk-kata-kerja.md](../konten-inti/referensi/bentuk-kata-kerja.md).
 - `context`: satu kalimat adegan Indonesia ("Di ruang rapat: ..."), tidak membocorkan jawaban. Variasikan tempat dan pelakunya.
 - Tidak ada kalimat kembar dengan Soal lama atau Templat; alat memeriksanya. Tulis konteks dunia kerja TOEIC (kantor, hotel, bandara, pabrik, bank), bukan topik pribadi.
@@ -47,7 +47,7 @@ Satu butir = satu objek di berkas JSON (format lengkap di kepala `tools/konten/t
 
 ## Langkah 4: pemeriksaan sendiri
 
-Jalankan `tambah.py` tanpa `--tulis`. Alat memeriksa: Konsep ada, jawaban ada di pilihan, `whyWrong` tepat satu per pilihan salah, `why` dan `context` ada, `diff` 850–1550, aturan nomor V, tidak ada kalimat kembar. `--tulis` juga butuh stempel tinjauan buta (langkah 5).
+Jalankan `tambah.py` tanpa `--tulis`. Alat memeriksa: Konsep ada, jawaban ada di pilihan, `whyWrong` tepat satu per pilihan salah, `why` dan `context` ada, `diff` 850–1550, aturan nomor V, tidak ada kunci asing, tidak ada kalimat kembar dengan bank, Templat, atau butir lain (REWRITE: pilihan yang sama dengan posisi berbeda juga kembar; kalimat yang sama atau hampir sama di format lain, mis. MCQ yang dijadikan REWRITE atau ERROR, juga kembar). `--tulis` juga butuh stempel tinjauan buta dan stempel tinjauan alasan (langkah 5 dan 5b).
 
 Soal lama yang terbukti salah dipensiunkan lewat kunci `pensiun` di `bahan.json`, bukan dihapus atau diedit (lihat "Batas" di `konten-inti`).
 
