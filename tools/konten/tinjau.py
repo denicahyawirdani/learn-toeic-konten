@@ -23,6 +23,10 @@ def main():
     if len(sys.argv) != 4 or sys.argv[1] not in ("siapkan", "bandingkan"):
         print(__doc__); return 2
     draf = json.load(open(sys.argv[2]))
+    if not isinstance(draf, list):
+        print("Berkas ini bukan daftar Soal (mungkin bahan.json penjelasan Konsep). tinjau.py hanya untuk draf Soal; "
+              "untuk penjelasan, berikan teks tujuan/contoh/ringkas langsung ke peninjau memakai prompt 'Penjelasan' di peninjau-ai.md.")
+        return 2
     if sys.argv[1] == "siapkan":
         pack = json.load(open("packs/core.json"))
         R = {r["id"]: r for r in pack["readings"]}; Ls = {l["id"]: l for l in pack["listens"]}

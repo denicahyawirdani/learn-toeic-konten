@@ -39,4 +39,6 @@ Kunci `dict` di `bahan.py`. `group` harus sudah ada di Kelompok Pembeda (`groups
 
 ## Peninjau AI (langkah 5)
 
+`tinjau.py` hanya untuk draf Soal dan menolak `bahan.json` penjelasan. Untuk penjelasan: tempelkan teks `tujuan`, `contoh`, `ringkas`, dan `hint` (tanpa kunci apa pun; memang tidak ada) langsung ke prompt sub-agent. Bila kamu tidak punya alat Agent, commit draf di `review/konten/<slug>/` dengan `STATUS.md` "menunggu tinjauan AI buta" dan berhenti (aturan `konten-inti` langkah 5); jangan menulis ke paket.
+
 Peninjau tidak menjawab soal; ia **menilai penjelasan**. Gunakan prompt "penjelasan" di [peninjau-ai.md](../konten-inti/referensi/peninjau-ai.md). Setiap pernyataan yang ditandai tidak akurat, terlalu mutlak, atau berisi istilah tanpa penjelasan diperbaiki. Pernyataan yang ditandai ragu dan tidak bisa kamu pastikan dikeluarkan dari teks dan dilaporkan di PR.
