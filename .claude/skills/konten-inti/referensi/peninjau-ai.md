@@ -29,7 +29,9 @@ Peninjau yang sama tidak dipakai untuk memeriksa tulisan penulisnya sendiri. Jan
 3. Simpan keluarannya ke `alasan.json` apa adanya, lalu `python3 tools/konten/tinjau.py alasan draf.json alasan.json` (dengan `--bahan` yang sama). Butir yang akurat distempel di `draf.json.alasan.json`.
 4. Butir yang ditandai: perbaiki alasannya (atau buang butirnya), jalankan `tambah.py`, `bandingkan` lagi, lalu ulangi dari nomor 1 dengan peninjau baru. `alasan.json` tinjauan ulang cukup berisi butir yang berubah.
 
-`tambah.py` hanya menolak alasan yang jelas kosong (pengulangan kata, atau hanya "salah" dan "tidak cocok"); benar atau tidaknya tetap tugas peninjau ini. Prompt ini **belum dikalibrasi**: pada pemakaian pertama, uji dengan beberapa butir yang alasannya sengaja dibuat keliru dan catat hasilnya di bawah.
+Kalibrasi peninjau alasan (9 butir: 5 benar, 4 dengan alasan sengaja dirusak: klaim salah, alasan 'Salah.' tanpa sebab, rujukan urutan plus implikasi pilihan salah benar, alasan yang menyiratkan bentuk salah boleh): 4 dari 4 yang rusak ditandai, 5 dari 5 yang benar diterima. Pemakaian pertama pada 116 Soal yang sudah lolos tinjauan buta: 16 butir (14%) ditandai (klaim aturan keliru seperti 'I subjek jamak' dan 'yesterday menuntut didn't', alasan terlalu mutlak, istilah tanpa padanan, `prompt`/`context` yang membocorkan kunci). Jadi tinjauan buta saja tidak cukup; keduanya wajib.
+
+`tambah.py` hanya menolak alasan yang jelas kosong (pengulangan kata, atau hanya "salah" dan "tidak cocok"); benar atau tidaknya tetap tugas peninjau ini. Prompt ini sudah dikalibrasi (lihat di atas).
 
 ## Kalibrasi peninjau buta
 
