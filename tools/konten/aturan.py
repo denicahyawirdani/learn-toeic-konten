@@ -44,6 +44,19 @@ def alasan_hampa(teks):
     if re.search(r"\b(\w+)(?:\W+\1\b){2,}", teks.lower()) or len(set(kata)) < len(kata) * 0.4: return "alasan mengulang kata yang sama"
     if not set(kata) - _KATA_HAMPA: return "alasan tidak menyebut hal konkret (hanya 'salah', 'tidak cocok', dan sejenisnya); sebut aturan, arti, atau bagian kalimatnya"
 
+# ---- ubah_soal: mengganti penjelasan Soal lama tanpa menyentuh soalnya
+UBAH_SOAL = ("why", "whyWrong", "context")
+
+def terapkan_ubah(u, q):
+    """Soal bank q sesudah satu entri ubah_soal diterapkan (salinan)."""
+    return {**q, **{b: u[b] for b in UBAH_SOAL if b in u}}
+
+def butir_ubah(u, bank):
+    """Butir lengkap HASIL perubahan untuk peninjau alasan dan stempelnya: Soal bank dengan `answer` seperti di draf."""
+    q = terapkan_ubah(u, bank[u["id"]])
+    if len(q["answers"]) == 1: q["answer"] = q.pop("answers")[0]
+    return q
+
 # ---- Stempel tinjauan
 KUNCI_JAWABAN = ("answer", "why", "whyWrong")   # tidak pernah diperlihatkan ke peninjau buta
 JENIS_BAHAN = {"readings": "Bacaan", "listens": "Set Dengar", "scenes": "Adegan"}              # distempel lewat tinjauan Soalnya
