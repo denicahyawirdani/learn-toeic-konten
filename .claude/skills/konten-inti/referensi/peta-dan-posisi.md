@@ -11,6 +11,10 @@ Alat: `python3 tools/konten/peta.py` (hanya membaca). Aturan di sini dipakai di 
 2. Untuk kosakata: `peta.py --kamus [--kelas noun|verb|adjective|adverb] [--n 40]`. Ambil kata yang belum terjangkau dari urutan atas; satu tiket Konsep kosakata = satu tema (mis. perjalanan, kantor), jangan mencampur kata acak. Kamus tidak punya data frekuensi atau tingkat TOEIC: jangan mengklaim kata itu "paling sering"; sebut hanya "belum terjangkau".
 3. Peta menghitung Soal dari `bank` dan baris Templat. Subtopik dan kontras dihitung dari teks prompt, pilihan, dan kunci. `taksonomi.json` boleh ditambah (subtopik baru, pasangan baru) bila celah nyata belum terwakili; itu perubahan alat, jelaskan di PR.
 
+- Konsep di bawah 100 diurutkan dasar dulu (kedalaman kecil lebih dulu), lalu yang paling kurang.
+- Konsep yang seluruh Soalnya dari Templat (mis. `vocab_travel`, bank 0): ambil acuan dari baris Templat (`templates`), tapi tulis prompt ERROR dan REWRITE dengan format yang diminta `tambah.py`, bukan format lama Templat.
+- Templat dan Soal lama bisa melanggar aturan prasyarat (mis. memakai pasif atau will di Konsep yang tidak mengajarkannya). Jangan ditiru; laporkan di PR sebagai temuan untuk manusia, jangan diubah dari alur ini.
+
 ## Keseimbangan (apa yang dianggap seimbang)
 
 - Tiap Konsep ≥ 100 Soal sebelum rilis; Konsep di bawah itu selalu di atas rekomendasi lain.

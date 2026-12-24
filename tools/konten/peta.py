@@ -13,7 +13,8 @@ Posisi (level): kedalaman = rantai prasyarat terpanjang. Pita kesulitan Konsep =
 sampai +300 (maks 1550); sebaran sasaran 30% mudah, 45% sedang, 25% sulit di dalam pita itu.
 Konsep tidak boleh lebih mudah (median) daripada prasyaratnya.
 """
-import argparse, itertools, json, os, re, sys
+import argparse, itertools, json, os, re, signal, sys
+signal.signal(signal.SIGPIPE, signal.SIG_DFL)
 from collections import Counter, defaultdict
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -82,7 +83,7 @@ def rekom_konsep(c, dp, per, tak, bykons):
     if prereq_kurang: cat.append("prasyarat belum cukup: " + ", ".join(f"{p} ({len(per.get(p, []))})" for p in prereq_kurang))
     ket = (" [" + "; ".join(cat) + "]") if cat else ""
     if n < TARGET_MIN:
-        out.append((1000 + (TARGET_MIN - n) - 5 * dp[cid], f"{cid}: baru {n} Soal, butuh {TARGET_MIN - n} lagi sebelum bisa dirilis" + ket,
+        out.append((1000 + (TARGET_MIN - n) - 60 * dp[cid], f"{cid}: baru {n} Soal, butuh {TARGET_MIN - n} lagi sebelum bisa dirilis" + ket,
                     TARGET_MIN - n, cid, "campuran sesuai profil format"))
     total = max(n, TARGET_MIN); fm = Counter(i["f"] for i in its)
     for f, (smin, smax) in profil_untuk(cid, tak).items():
@@ -115,7 +116,10 @@ def rekom_kontras(items, tak):
         for (a, b), (n, why, bc) in pasangan_kontras(items, g).items():
             if pil and (a, b) not in pil and (b, a) not in pil: continue
             if n < g["target"]:
-                out.append((750 + (g["target"] - n), f"kontras {g['nama']}: {a} vs {b} kurang {g['target'] - n} (ada {n}, WHY {why})", g["target"] - n, "kontras", f"{a}|{b}"))
+                lt = g.get("letak", {}); kons = lt.get("default", "?")
+                for w_ in (a, b):
+                    if w_ in lt.get("jika_kata", {}): kons = lt["jika_kata"][w_]
+                out.append((750 + (g["target"] - n), f"kontras {g['nama']}: {a} vs {b} kurang {g['target'] - n} (ada {n}, WHY {why}) -> letakkan di Konsep {kons}", g["target"] - n, "kontras", f"{a}|{b}"))
     return out
 
 def cmd_ringkas(d, tak, n_rek):
@@ -147,7 +151,9 @@ def semua_rekom(d, tak):
 
 def cmd_rekom(d, tak, n, cari=None):
     r = semua_rekom(d, tak)
-    if cari: r = [x for x in r if cari.lower() in x[1].lower() or cari.lower() in x[4].lower()]
+    if cari:
+        c_ = cari.lower()
+        r = [x for x in r if (c_ in x[4].lower().split("|") if x[3] == "kontras" else (c_ in x[1].lower() or c_ in x[4].lower()))]
     print(f"\nREKOMENDASI ({min(n, len(r))} dari {len(r)} celah; urut: Konsep di bawah 100 dulu, lalu subtopik, kontras, format, kesulitan; Konsep dasar lebih dulu):")
     for k, (s, teks, jml, cid, st) in enumerate(r[:n], 1):
         tiket = "LISTEN" if st == "LISTEN" else "teks"

@@ -115,7 +115,18 @@
       "did",
       "didn't"
      ]
-    ]
+    ],
+    "letak": {
+     "default": "simplepresent",
+     "jika_kata": {
+      "did": "past",
+      "didn't": "past",
+      "was": "past",
+      "were": "past",
+      "wasn't": "past",
+      "weren't": "past"
+     }
+    }
    },
    {
     "id": "bantu-be",
@@ -173,7 +184,16 @@
       "were",
       "weren't"
      ]
-    ]
+    ],
+    "letak": {
+     "default": "tobe",
+     "jika_kata": {
+      "was": "past",
+      "were": "past",
+      "wasn't": "past",
+      "weren't": "past"
+     }
+    }
    },
    {
     "id": "bantu-have",
@@ -208,7 +228,11 @@
       "has",
       "hasn't"
      ]
-    ]
+    ],
+    "letak": {
+     "default": "perfecttense",
+     "jika_kata": {}
+    }
    },
    {
     "id": "bantu-modal",
@@ -254,7 +278,14 @@
       "can",
       "should"
      ]
-    ]
+    ],
+    "letak": {
+     "default": "modals",
+     "jika_kata": {
+      "will": "future",
+      "won't": "future"
+     }
+    }
    }
   ]
  },
@@ -339,7 +370,7 @@
    {
     "id": "tanya",
     "nama": "pertanyaan Is/Are di depan",
-    "cocok": "\\b(is|are|am|was|were)\\s+(he|she|it|they|we|you|i|the|there)\\b[^.]*\\?",
+    "cocok": "(^|[.?!\"]\\s*)(is|are|am|was|were)\\s+(he|she|it|they|we|you|i|the|there|this|that)\\b",
     "target": 8
    },
    {
