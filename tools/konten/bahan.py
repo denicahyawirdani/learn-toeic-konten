@@ -12,7 +12,7 @@ bahan.json boleh berisi salah satu atau beberapa kunci:
                 "cek":{"q","opts":[],"a":0,"hint"},"ringkas","kunci":[],
                 "istilah":[{"id","en","arti"}],
                 "gram":{"title","alias","ex":[["kalimat","catatan"]]}}]
-  "ubah_konsep": [{"id","tujuan","contoh","ringkas","hint","gram_ex"}]   # hanya bidang itu; yang lain ditolak
+  "ubah_konsep": [{"id","tujuan","contoh","ringkas","hint","gram_ex","istilah"}]   # hanya bidang itu; yang lain ditolak
   "dict":     [{"w","ipa","id","group","use","ex":[["en","id"]],"diff","concept"}]
 Soal untuk Bacaan, Set Dengar, dan Konsep baru ditulis SESUDAH ini lewat tools/konten/tambah.py.
 Tidak ada yang ditulis bila ada masalah.
@@ -96,8 +96,9 @@ def main():
     for u in new.get("ubah_konsep", []):
         i = u.get("id", "?")
         if i not in cons: err(f"ubah_konsep {i}: Konsep tidak ada"); continue
-        extra = set(u) - {"id", "tujuan", "contoh", "ringkas", "hint", "gram_ex"}
+        extra = set(u) - {"id", "tujuan", "contoh", "ringkas", "hint", "gram_ex", "istilah"}
         if extra: err(f"ubah_konsep {i}: bidang tidak boleh diubah: {sorted(extra)} (id, prereq, kunci, nama, bab, dan soal tidak disentuh)")
+        if "istilah" in u and (not u["istilah"] or any(not (x.get("id") and x.get("en") and x.get("arti")) for x in u["istilah"])): err(f"ubah_konsep {i}: istilah butuh id, en, arti (dua bahasa)")
         if "tujuan" in u and len(u["tujuan"]) < 400: err(f"ubah_konsep {i}: tujuan terlalu pendek (<400)")
         if "contoh" in u and any(not e.get("text") or not e.get("note") for e in u["contoh"]): err(f"ubah_konsep {i}: contoh butuh text dan note")
         if "ringkas" in u:
@@ -125,6 +126,7 @@ def main():
                 old = {e["text"]: e.get("ipa", "") for e in c["contoh"]}
                 c["contoh"] = [{"text": e["text"], "ipa": e.get("ipa", old.get(e["text"], "")), "note": e["note"]} for e in u["contoh"]]
             if "hint" in u: c["cek"]["hint"] = u["hint"]
+            if "istilah" in u: d["istilah"][u["id"]] = u["istilah"]
             if "gram_ex" in u or "contoh" in u:
                 g = next((x for x in d["gram"] if x["concept"] == u["id"]), None)
                 if g: g["ex"] = u.get("gram_ex") or [[e["text"], e["note"]] for e in u["contoh"]]

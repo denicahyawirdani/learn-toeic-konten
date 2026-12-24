@@ -20,7 +20,7 @@ Alat: `tools/konten/bahan.py` dengan kunci `concepts`. Konsep baru dirilis hanya
 
 ## Menulis ulang Konsep lama
 
-Gunakan kunci `ubah_konsep` di `bahan.py`: hanya `tujuan`, `contoh`, `ringkas`, `hint`, `gram_ex` yang boleh diubah. `ringkas` tetap memuat semua `kunci` lama. Jangan menambah atau menghapus Soal di tiket ini.
+Gunakan kunci `ubah_konsep` di `bahan.py`: hanya `tujuan`, `contoh`, `ringkas`, `hint`, `gram_ex`, `istilah` yang boleh diubah. `ringkas` tetap memuat semua `kunci` lama. Jangan menambah atau menghapus Soal di tiket ini.
 
 ## Menulis `tujuan` (inti pekerjaan)
 
