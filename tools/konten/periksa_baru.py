@@ -9,6 +9,8 @@ lolos. Penjaganya manusia (cek `review/konten/**` di PR) dan CI/branch protectio
 Pembandingnya packs/core.json di titik branch ini berpisah dari origin/main (atau main). Konten lama yang tidak
 disentuh tidak dinilai. Yang diperiksa: isi butir Soal (diff 850-1550, nomor V, whyWrong, ERROR, "ditinjau manusia"),
 kembar, bentuk dan keberadaan ID, bidang Konsep yang tidak boleh diubah, dan semua aturan bahan.py.
+Soal lama yang hanya berubah di why, whyWrong, atau context (ubah_soal) dinilai pada bidang itu saja. Bila bidang lain
+berubah, dicetak peringatan: soalnya sendiri tidak boleh diedit, hanya dipensiunkan (status dan retired dikecualikan).
 Tidak diperiksa: stempel tinjauan (dicek saat --tulis), kebenaran bahasa.
 Keluar dengan kode 1 bila ada pelanggaran atau pembandingnya tidak terbaca.
 """
@@ -17,8 +19,8 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import akar
 if __name__ == "__main__": akar.masuk_akar()
 import bahan, cabang
-from aturan import muat_json, pensiun_kah
-from tambah import BIDANG, PACK, Kembar, periksa_butir
+from aturan import UBAH_SOAL, muat_json, pensiun_kah
+from tambah import BIDANG, PACK, Kembar, periksa_alasan, periksa_butir
 
 OLEH_ALAT = {"id", "answers", "retired", "status"}   # ditulis alat, bukan bidang draf
 
@@ -36,6 +38,10 @@ def id_benar(q):
 
 def tanpa_pensiun(q): return {k: v for k, v in q.items() if k not in ("retired", "status")}
 
+def bidang_beda(q, lama):
+    a, b = tanpa_pensiun(q), tanpa_pensiun(lama)
+    return {k for k in set(a) | set(b) if a.get(k) != b.get(k)}
+
 def periksa_soal(d, dasar):
     """(jumlah baru, jumlah berubah, masalah)"""
     errs, lama = [], {q["id"]: q for q in dasar["bank"]}
@@ -48,10 +54,13 @@ def periksa_soal(d, dasar):
     concepts, readings, listens = {c["id"] for c in d["concepts"]}, {r["id"]: r for r in d["readings"]}, {l["id"]: l for l in d["listens"]}
     dinilai = {q["id"] for q in baru + ubah}
     kembar = Kembar([q for q in d["bank"] if q["id"] not in dinilai and not pensiun_kah(q)], d["templates"])
-    for q in baru + ubah:
+    for q in ubah + baru:
+        beda = bidang_beda(q, lama[q["id"]]) if q["id"] in lama else set()
+        inti = sorted(beda - set(UBAH_SOAL))
+        if inti: print(f"peringatan: Soal lama {q['id']}: {', '.join(inti)} berubah dibanding main; hanya {', '.join(UBAH_SOAL)} yang boleh diubah (ubah_soal). Kembalikan, atau pensiunkan dan buat Soal baru")
         if pensiun_kah(q): continue
         if q["id"] not in lama and not id_benar(q): errs.append(f"Soal {q['id']}: bentuk ID bukan <Konsep>:u<N> atau <Bacaan/Set Dengar>:<N>; ID diberi oleh tambah.py")
-        try: m = periksa_butir(jadi_draf(q, lama.get(q["id"], {})), concepts, readings, listens) or kembar.cek(q)
+        try: m = periksa_alasan(q) if q["id"] in lama and not inti else periksa_butir(jadi_draf(q, lama.get(q["id"], {})), concepts, readings, listens) or kembar.cek(q)
         except (AttributeError, IndexError, KeyError, TypeError, ValueError) as e: m = f"bentuk butir salah ({type(e).__name__}: {e})"
         if m: errs.append(f"Soal {q['id']}{'' if q['id'] in lama else ' (baru)'}: {m}")
         else: kembar.tambah(q, q["id"])

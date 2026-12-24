@@ -6,7 +6,7 @@
 
 Yang dibandingkan dengan tiap kalimat sumber: untuk draf Soal, prompt, say, context, pilihan, why, dan whyWrong;
 untuk bahan.json, teks Bacaan, baris Set Dengar, semua teks Konsep dan ubah_konsep (tujuan, contoh, ringkas, cek, hint,
-istilah, contoh Entri Grammar), dan Entri Kata (id, use, diff, contoh). Teks 12 karakter atau kurang dilewati.
+istilah, contoh Entri Grammar), ubah_soal (why, whyWrong, context), dan Entri Kata (id, use, diff, contoh). Teks 12 karakter atau kurang dilewati.
  Kalimat yang kemiripannya >= ambang dicetak; butir itu harus ditulis ulang dari nol.
 Keluar dengan kode 1 bila ada yang mirip.
 """
@@ -36,6 +36,7 @@ def kumpulkan(x):
     for l in objek(x.get("listens")): tambah(f"Set Dengar {l.get('id')}", *[b.get("text") for b in objek(l.get("lines"))])
     for k in ("concepts", "ubah_konsep"):
         for c in objek(x.get(k)): tambah(f"Konsep {c.get('id')}", *datar([c.get(b) for b in ("tujuan", "ringkas", "contoh", "cek", "hint", "istilah", "gram", "gram_ex")]))
+    for u in objek(x.get("ubah_soal")): tambah(f"ubah_soal {u.get('id')}", *datar([u.get(b) for b in ("why", "whyWrong", "context")]))
     for e in objek(x.get("dict")): tambah(f"Entri Kata {e.get('w')}", *datar([e.get(b) for b in ("id", "use", "diff", "ex")]))
     return out
 

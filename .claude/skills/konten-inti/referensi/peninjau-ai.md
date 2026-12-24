@@ -1,6 +1,6 @@
 # Peninjau AI
 
-Tiga tinjauan, masing-masing sub-agent baru: **buta** (Soal tanpa kunci), **alasan** (Soal lengkap dengan kunci, sesudah buta selesai), dan **penjelasan** (Konsep dan Entri Kata).
+Tiga tinjauan, masing-masing sub-agent baru: **buta** (Soal tanpa kunci), **alasan** (Soal lengkap dengan kunci, sesudah buta selesai), dan **penjelasan** (Konsep dan Entri Kata). `ubah_soal` hanya butuh tinjauan alasan.
 
 ## Peninjau buta
 
@@ -28,6 +28,8 @@ Peninjau yang sama tidak dipakai untuk memeriksa tulisan penulisnya sendiri. Jan
 
 3. Simpan keluarannya ke `alasan.json` apa adanya, lalu `python3 tools/konten/tinjau.py alasan draf.json alasan.json` (dengan `--bahan` yang sama). Butir yang akurat distempel di `draf.json.alasan.json`.
 4. Butir yang ditandai: perbaiki alasannya (atau buang butirnya), jalankan `tambah.py`, `bandingkan` lagi, lalu ulangi dari nomor 1 dengan peninjau baru. `alasan.json` tinjauan ulang cukup berisi butir yang berubah.
+
+**Untuk `ubah_soal`** (penjelasan Soal lama): pakai prompt yang sama, dengan `bahan.json` di tempat `draf.json`: `tinjau.py siapkan-alasan bahan.json masuk-alasan.json`, lalu `tinjau.py alasan bahan.json alasan.json`. Alat menyusun tiap butir lengkap dari paket sesudah perubahan diterapkan (`n` = urutan di `ubah_soal`), dan menolak perubahan yang melanggar aturan sebelum dikirim. `h` mencakup kunci, `why`, `whyWrong`, `context`, dan bahan yang dirujuk; mengubah salah satunya membatalkan stempel `bahan.json.alasan.json`, yang diminta `bahan.py --tulis`. Butir yang ditandai: perbaiki `bahan.json`, lalu ulangi (tanpa `tambah.py` dan `bandingkan`). Bila `context` berubah, tegaskan poin (f) ke peninjau.
 
 Kalibrasi peninjau alasan (9 butir: 5 benar, 4 dengan alasan sengaja dirusak: klaim salah, alasan 'Salah.' tanpa sebab, rujukan urutan plus implikasi pilihan salah benar, alasan yang menyiratkan bentuk salah boleh): 4 dari 4 yang rusak ditandai, 5 dari 5 yang benar diterima. Pemakaian pertama pada 116 Soal yang sudah lolos tinjauan buta: 16 butir (14%) ditandai (klaim aturan keliru seperti 'I subjek jamak' dan 'yesterday menuntut didn't', alasan terlalu mutlak, istilah tanpa padanan, `prompt`/`context` yang membocorkan kunci). Jadi tinjauan buta saja tidak cukup; keduanya wajib.
 
