@@ -17,6 +17,11 @@ Penulis cenderung membenarkan tulisannya sendiri. Karena itu peninjau adalah sub
 
 Peninjau yang sama tidak dipakai untuk memeriksa tulisan penulisnya sendiri. Jangan pernah membocorkan `answer`, `why`, atau `whyWrong` ke peninjau buta.
 
+## Tanda bahaya hasil tinjauan
+- Peninjau yang menulis `hasil.json`/`alasan.json` lewat skrip yang menandai semua butir sama ("semua akurat") tidak sah: ulangi dengan peninjau baru dan larang skrip penanda massal. Pada pemakaian nyata, peninjau ulang menemukan butir yang luput dari peninjau pertama.
+- Peninjau penjelasan tidak pernah berhenti menemukan temuan ringan kelengkapan. Hentikan putaran bila tidak ada temuan `berat` dan semua temuan `akurasi` sudah diperbaiki; temuan ringan kelengkapan boleh dipertahankan dengan alasan tertulis di `tindakan`.
+- Bila ERROR interaksi dua bagian atau `context` bocor ditandai, jangan mengakali dengan tambahan kecil di kalimat; ganti format (REWRITE/MCQ) atau netralkan `context`.
+
 ## Peninjau alasan (langkah 5b)
 
 `why` dan `whyWrong` adalah teks yang dibaca Pelajar saat ia salah, dan peninjau buta tidak melihatnya. Jalankan ini sesudah semua butir sejalan.
