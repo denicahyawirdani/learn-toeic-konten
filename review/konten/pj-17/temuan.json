@@ -1,0 +1,29 @@
+[
+  {
+    "h": "c67da7214cfd086c",
+    "tingkat": "ringan",
+    "jenis": "bingung",
+    "kutipan": "Pilih kata sambungnya dengan dua pertanyaan. ... Terakhir, kalau klausa hanya tambahan informasi ...",
+    "masalah": "Dijanjikan dua pertanyaan, tetapi isinya tiga langkah (siapa/apa yang dijelaskan, peran dalam klausa, ada koma atau tidak). Pemula mengira sudah selesai setelah pertanyaan kedua dan melewatkan aturan koma.",
+    "ditangani": true,
+    "tindakan": "Menjadi tiga pertanyaan; aturan koma kini pertanyaan ketiga."
+  },
+  {
+    "h": "c67da7214cfd086c",
+    "tingkat": "ringan",
+    "jenis": "akurasi",
+    "kutipan": "Kata yang berperan sebagai penerima boleh dibuang: \"The report (that) you wrote was clear\".",
+    "masalah": "Terlalu mutlak. Tidak boleh dibuang bila didahului kata depan (the colleague to whom I spoke), dan whose serta where tidak bisa dibuang. Ringkasan hanya menyebut pengecualian pelaku dan klausa berkoma.",
+    "ditangani": true,
+    "tindakan": "Ditambah pengecualian: sesudah kata depan (to whom), whose, dan umumnya where tidak dibuang; ringkas ikut dibatasi."
+  },
+  {
+    "h": "c67da7214cfd086c",
+    "tingkat": "ringan",
+    "jenis": "contoh",
+    "kutipan": "who = orang (pelaku); whom = orang (penerima, formal); which = benda; ... where = tempat",
+    "masalah": "Daftar di ringkas memuat whom, which, dan where, tetapi contoh dan gram_ex hanya memuat who, that, whose. Tidak ada kalimat contoh untuk which (pilihan yang paling sering diuji bersama who dan that), whom, maupun where.",
+    "ditangani": true,
+    "tindakan": "Ditambah contoh which, whom, dan where."
+  }
+]
