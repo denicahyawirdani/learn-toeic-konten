@@ -17,6 +17,8 @@ Peninjau yang sama tidak dipakai untuk memeriksa tulisan penulisnya sendiri. Jan
 
 Bila prompt peninjau diubah, uji dulu dengan campuran butir yang dikenal bermasalah (mis. dari [jebakan-ambigu.md](jebakan-ambigu.md)) dan butir yang jelas benar. Peninjau yang layak menandai jebakan dan tidak menandai butir benar. Kalibrasi pertama (8 butir): 3 jebakan ambigu terdeteksi semua, satu ambiguitas yang tidak direncanakan juga terdeteksi, 2 butir benar tidak ditandai.
 
+Kalibrasi kedua (prompt dengan `h` dan `context`, 8 butir: 5 bersih, 3 ERROR interaksi dua bagian yang sengaja ambigu): 5 butir bersih tidak ditandai (tidak ada alarm palsu dari `context`); 2 dari 3 ambigu ditandai, 1 (`didn't delivered`) lolos. Jadi peninjau tidak boleh dijadikan satu-satunya penjaga untuk ERROR interaksi dua bagian; penulis wajib menghindarinya (lihat jebakan-ambigu.md), peninjau hanya jaring kedua.
+
 ## Varian per jenis Konten
 
 Prompt dasar di atas dipakai untuk Soal teks. Untuk jenis lain, tambahkan ini ke prompt (dan tetap tanpa kunci):
