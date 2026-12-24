@@ -4,13 +4,17 @@
 Pemakaian (dari akar Repo Konten):
   python3 tools/konten/tambah.py draf.json            # periksa saja, tidak menulis
   python3 tools/konten/tambah.py draf.json --tulis    # periksa lalu tulis ke packs/core.json
+  python3 tools/konten/tambah.py draf.json --bahan bahan.json   # Soal untuk Bacaan/Set Dengar yang belum ditulis ke paket
 
 draf.json adalah daftar butir, tiap butir:
   {"concept": "comparison", "format": "MCQ", "diff": 1000,
    "prompt": "...", "options": ["...", "..."], "answer": "...",
    "why": "...", "whyWrong": {"<pilihan salah>": "<alasan>"},
    "context": "...",                       # wajib untuk Soal mode belajar
-   "say": "...", "part": 2}                # hanya untuk LISTEN
+   "say": "...", "part": 2}                # hanya untuk LISTEN Part 2 (tanya-jawab)
+Soal yang merujuk Bacaan atau Set Dengar: tambahkan "reading": "<id Bacaan>" atau "listen": "<id Set Dengar>"
+(Bacaan dan Set Dengar harus sudah ada di paket; tulis dulu dengan tools/konten/bahan.py).
+ID-nya <id Bacaan>:<n> atau <id Set Dengar>:<n>.
 Format ERROR: options = bagian kalimat, answer = bagian yang salah.
 ID tidak ditulis penulis; alat ini memberi <concept>:u<N> yang tidak bentrok.
 Urutan options diacak deterministik supaya posisi kunci bervariasi.
@@ -25,12 +29,23 @@ def norm(s):
     return re.sub(r"[^a-z0-9 ]", "", re.sub(r"\s+", " ", s.lower())).strip()
 
 def main():
-    args = [a for a in sys.argv[1:] if not a.startswith("--")]
+    argv = sys.argv[1:]
+    bahan = None
+    if "--bahan" in argv:
+        bahan = argv[argv.index("--bahan") + 1]; argv = [a for a in argv if a != bahan]
+    args = [a for a in argv if not a.startswith("--")]
     if len(args) != 1:
         print(__doc__); return 2
     draf = json.load(open(args[0]))
     d = json.load(open(PACK))
     concepts = {c["id"] for c in d["concepts"]}
+    readings = {r["id"]: r for r in d["readings"]}
+    listens = {l["id"]: l for l in d["listens"]}
+    if bahan:  # Bacaan dan Set Dengar yang belum ditulis ke paket
+        nb = json.load(open(bahan))
+        readings.update({r["id"]: r for r in nb.get("readings", [])})
+        listens.update({l["id"]: l for l in nb.get("listens", [])})
+        concepts |= {c["id"] for c in nb.get("concepts", [])}
     bank = d["bank"]
     ids = {q["id"] for q in bank}
     seen = set()
@@ -66,13 +81,25 @@ def main():
         if not it.get("why") or len(it["why"].strip()) < 15: errs.append(f"{tag}: why kosong atau terlalu pendek"); continue
         if not it.get("context"): errs.append(f"{tag}: context wajib"); continue
         if not isinstance(it.get("diff"), int): errs.append(f"{tag}: diff harus bilangan bulat"); continue
-        key = norm(it["say"]) if f == "LISTEN" else norm(it["prompt"])
-        if f == "LISTEN" and not it.get("say"): errs.append(f"{tag}: LISTEN butuh say"); continue
+        rd, ls = it.get("reading"), it.get("listen")
+        if rd and ls: errs.append(f"{tag}: pilih reading atau listen, bukan keduanya"); continue
+        if rd and rd not in readings: errs.append(f"{tag}: Bacaan '{rd}' tidak ada di paket"); continue
+        if ls and ls not in listens: errs.append(f"{tag}: Set Dengar '{ls}' tidak ada di paket"); continue
+        if rd and readings[rd]["part"] == 6:
+            m6 = re.search(r"\[(\d+)\]", it["prompt"])
+            if not m6 or f"[{m6.group(1)}]" not in readings[rd]["text"]:
+                errs.append(f"{tag}: prompt Part 6 harus menyebut nomor kosong yang ada di teks, mis. [1]"); continue
+        if it.get("say") and re.search(r"[0-9$%&/@#]", it["say"]): errs.append(f"{tag}: say dibacakan TTS; tulis angka dan simbol dengan kata (mis. eleven forty-five, ten dollars)"); continue
+        if f == "LISTEN" and not (it.get("say") or ls): errs.append(f"{tag}: LISTEN butuh say atau listen"); continue
+        key = norm(it["say"]) if (f == "LISTEN" and not ls) else norm(it["prompt"]) + ("|" + (rd or ls) + "|" + "|".join(sorted(norm(o) for o in (opts or []))) if (rd or ls) else "")
         if key in seen: errs.append(f"{tag}: kalimat kembar dengan Soal yang sudah ada atau dengan butir lain"); continue
         seen.add(key)
-        if c not in nxt:
-            nxt[c] = 1 + max([int(m.group(1)) for i in ids for m in [re.fullmatch(re.escape(c) + r":u(\d+)", i)] if m] or [0])
-        qid = f"{c}:u{nxt[c]}"; nxt[c] += 1
+        pref = (rd or ls) or None
+        base = pref if pref else c
+        sfx = "" if pref else "u"
+        if base not in nxt:
+            nxt[base] = 1 + max([int(m.group(1)) for i in ids for m in [re.fullmatch(re.escape(base) + r":" + sfx + r"(\d+)", i)] if m] or [0])
+        qid = f"{base}:{sfx}{nxt[base]}"; nxt[base] += 1
         sh = list(opts) if opts else None
         if sh: random.Random(qid).shuffle(sh)
         q = {"id": qid, "concept": c, "format": f, "diff": it["diff"], "prompt": it["prompt"]}
@@ -80,7 +107,9 @@ def main():
         else: q["answers"] = [ans]
         q["why"] = it["why"]
         if it.get("whyWrong"): q["whyWrong"] = it["whyWrong"]
-        if f == "LISTEN": q["say"] = it["say"]; q["part"] = it.get("part", 2)
+        if f == "LISTEN" and not ls: q["say"] = it["say"]; q["part"] = it.get("part", 2)
+        if rd: q["reading"] = rd; q["part"] = readings[rd]["part"]
+        if ls: q["listen"] = ls; q["part"] = listens[ls]["part"]
         q["context"] = it["context"]
         out.append(q)
     for e in errs: print("MASALAH", e)

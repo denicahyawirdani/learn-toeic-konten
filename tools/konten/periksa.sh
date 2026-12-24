@@ -6,6 +6,7 @@ tools/content-tool/bin/content-tool validate --kamus packs/kamus.json packs/core
 if [ "${1:-}" = "--audio" ]; then
   tools/content-tool/bin/content-tool audio-check packs/audio.bin packs/core.json 2>&1 | grep -v -e JAVA_TOOL -e _JAVA
 fi
+python3 tools/konten/lengkap.py
 python3 -c "
 import json
 s=open('packs/core.json').read()

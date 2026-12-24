@@ -16,3 +16,12 @@ Peninjau yang sama tidak dipakai untuk memeriksa tulisan penulisnya sendiri. Jan
 ## Kalibrasi
 
 Bila prompt peninjau diubah, uji dulu dengan campuran butir yang dikenal bermasalah (mis. dari [jebakan-ambigu.md](jebakan-ambigu.md)) dan butir yang jelas benar. Peninjau yang layak menandai jebakan dan tidak menandai butir benar. Kalibrasi pertama (8 butir): 3 jebakan ambigu terdeteksi semua, satu ambiguitas yang tidak direncanakan juga terdeteksi, 2 butir benar tidak ditandai.
+
+## Varian per jenis Konten
+
+Prompt dasar di atas dipakai untuk Soal teks. Untuk jenis lain, tambahkan ini ke prompt (dan tetap tanpa kunci):
+
+- **Bacaan**: butir `masuk.json` memuat `bacaan` (teks). Tambahkan: "Jawab hanya dari teks. Untuk Part 6, nyatakan jika teks dengan jawabanmu tidak koheren, atau jika dua pilihan sama-sama membuat teks wajar. Untuk Part 7, nyatakan jika jawaban tidak bisa dibuktikan dari teks."
+- **Dengar (Part 3/4)**: butir memuat `transkrip`. Tambahkan: "Jawab hanya dari transkrip." Untuk Part 2 (hanya `say`): "Pilih tanggapan terbaik; tandai bila dua tanggapan sama-sama bisa menjawab (termasuk menghindar yang sopan)."
+- **Adegan (Part 1)**: butir memuat `gambar` (jalur PNG). Tambahkan: "Buka gambar dengan alat baca gambar. Pertama deskripsikan apa yang kamu lihat dalam satu kalimat (di kolom `catatan`, awali dengan `LIHAT:`), lalu pilih pernyataan terbaik. Tandai bila dua pernyataan sama-sama cocok dengan gambar atau objek utama tidak bisa dikenali." Peninjau yang tidak bisa membuka gambar tidak boleh menebak; butirnya dianggap belum ditinjau.
+- **Penjelasan (tujuan, ringkas, contoh)**: tidak ada kunci. Beri teks penjelasan dan prompt: "Kamu guru bahasa Inggris untuk Pelajar Indonesia level pemula-menengah. Baca penjelasan ini. Daftarkan (a) setiap pernyataan yang tidak akurat atau terlalu mutlak (sebutkan pengecualian yang kamu tahu), (b) istilah yang dipakai tanpa dijelaskan, (c) bagian yang akan membingungkan pemula dan kenapa, (d) contoh yang tidak mendukung klaimnya. Keluarkan JSON: `[{"jenis":"akurasi|istilah|bingung|contoh","kutipan":"...","masalah":"..."}]`, atau `[]` bila tidak ada." Semua temuan ditangani; temuan akurasi yang tidak bisa dipastikan dikeluarkan dari teks dan dilaporkan di PR.

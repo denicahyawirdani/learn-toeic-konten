@@ -7,7 +7,14 @@ description: Wajib dipakai setiap kali AI menambah atau mengubah Konten di Repo 
 
 Semua perubahan pada `packs/` oleh AI mengikuti skill ini. Jangan melewatinya, jangan mengarang alur lain. Istilah mengikuti `GLOSSARY.md` repo app: Konten, Konsep, Soal, Templat, Bacaan, Set Dengar, Adegan, Format Tugas, Paket Konten.
 
-Pakai skill jenis Konten yang cocok di samping ini: `konten-soal` (Soal teks dan Templat). Skill untuk Set Dengar, Bacaan, Adegan, dan penjelasan Konsep belum ada; bila tugasnya jenis itu, berhenti dan laporkan ke pengguna, jangan improvisasi.
+Pakai skill jenis Konten yang cocok di samping ini:
+- `konten-soal`: Soal teks (termasuk kosakata dan jenis kata).
+- `konten-penjelasan`: Konsep baru, penjelasan Konsep, Entri Grammar, Entri Kata.
+- `konten-bacaan`: Bacaan (Part 6 dan 7) beserta Soalnya.
+- `konten-dengar`: Soal dengar (Part 2, 3, 4) dan audionya.
+- `konten-adegan`: Adegan (gambar) dan Soal Part 1.
+
+Jenis lain (Templat, `kamus.json`, `periksa`): berhenti dan laporkan ke pengguna, jangan improvisasi.
 
 ## Tujuan yang dijaga
 
@@ -24,7 +31,7 @@ Satu tiket hanya satu batas: ≤ 60 Soal teks, atau ≤ 25 Soal dengar, atau ≤
 5. **Tinjau AI buta.** Wajib sub-agent baru yang tidak melihat kunci jawaban. Cara persisnya di [referensi/peninjau-ai.md](referensi/peninjau-ai.md). Butir yang ditandai dibuang atau ditulis ulang, lalu ulangi langkah 4 dan 5 untuk butir itu. Selesai bila `tinjau.py bandingkan` melapor semua butir sejalan.
    **Bila kamu tidak punya alat Agent** (mis. kamu sendiri sub-agent yang dijalankan per tiket): jangan melewati langkah ini dan jangan menilai tulisanmu sendiri. Jalankan `tinjau.py siapkan`, commit draf dan `masuk.json` di branch dengan status "menunggu tinjauan AI buta", lalu berhenti dan laporkan ke sesi yang memanggilmu. Sesi tingkat atas (yang punya alat Agent) menjalankan langkah 5, lalu lanjut ke langkah 6.
 6. **Tulis ke paket**: `python3 tools/konten/tambah.py draf.json --tulis`.
-7. **Validasi**: `tools/konten/periksa.sh` (tambah `--audio` bila menyentuh Set Dengar). Selesai bila semua baris OK. Jangan mengedit `packs/core.json` dengan tangan atau cara lain; format file ditulis `json.dumps(..., ensure_ascii=False, indent=2) + "\n"`.
+7. **Validasi**: `tools/konten/periksa.sh` (tambah `--audio` bila menyentuh Set Dengar atau Adegan). Ia menjalankan validator, `lengkap.py` (kelengkapan Bacaan, Set Dengar, Adegan, dan jumlah Soal per Konsep), dan pemeriksaan format. Selesai bila semua baris OK; peringatan `lengkap.py` (< 100 Soal) dilaporkan di PR, bukan diabaikan. Jangan mengedit `packs/core.json` dengan tangan atau cara lain; format file ditulis `json.dumps(..., ensure_ascii=False, indent=2) + "\n"`.
 8. **Commit** di branch `claude/<topik>-<angka>` dengan pesan yang menyebut jumlah, Konsep, dan penanda: *"Dibuat dan ditinjau AI, BELUM ditinjau manusia"* bila langkah 5 selesai; bila belum, tulis *"Dibuat AI, BELUM ditinjau buta dan BELUM ditinjau manusia"*. Jangan menulis "ditinjau AI" tanpa langkah 5. Akhiri dengan baris atribusi dari sistem. Push.
 9. **Buka PR** dengan ringkasan standar dari [referensi/ringkasan-pr.md](referensi/ringkasan-pr.md), akhiri komentar GitHub dengan "— Claude Code". Berhenti di sini.
 
