@@ -17,6 +17,7 @@ Buang butir yang mengandung pola ini kecuali pilihan lainnya dibuat jelas salah.
 - `Did you already finish` vs `Have you already finished`: AmE menerima keduanya.
 - `look at/ look over` dan sinonim phrasal lain: periksa bahwa tiap pilihan salah benar-benar tidak punya arti yang pas.
 - `We fly to Tokyo next Tuesday` (jadwal) vs `are flying`: keduanya diterima.
+- `by the end of the week` vs `at the end of the week`: dua-duanya benar dengan makna sedikit beda (paling lambat vs pada akhir). Ditemukan peninjau buta pada kalibrasi, lolos dari penulis.
 - Partisipel `besides` untuk `except`: tidak selalu berarti sama.
 
 ## Kunci terlalu halus

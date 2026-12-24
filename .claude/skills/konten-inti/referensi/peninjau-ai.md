@@ -12,3 +12,7 @@ Penulis cenderung membenarkan tulisannya sendiri. Karena itu peninjau adalah sub
 5. Setelah perbaikan, ulangi tinjauan untuk butir yang berubah.
 
 Peninjau yang sama tidak dipakai untuk memeriksa tulisan penulisnya sendiri. Jangan pernah membocorkan `answer`, `why`, atau `whyWrong` ke peninjau.
+
+## Kalibrasi
+
+Bila prompt peninjau diubah, uji dulu dengan campuran butir yang dikenal bermasalah (mis. dari [jebakan-ambigu.md](jebakan-ambigu.md)) dan butir yang jelas benar. Peninjau yang layak menandai jebakan dan tidak menandai butir benar. Kalibrasi pertama (8 butir): 3 jebakan ambigu terdeteksi semua, satu ambiguitas yang tidak direncanakan juga terdeteksi, 2 butir benar tidak ditandai.
