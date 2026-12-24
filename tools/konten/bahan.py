@@ -18,7 +18,8 @@ bahan.json adalah objek yang berisi salah satu atau beberapa kunci (kunci lain d
                 "gram":{"title","alias","ex":[["kalimat","catatan"]]}}]
   "ubah_konsep": [{"id","tujuan","contoh","ringkas","hint","gram_ex","istilah"}]   # hanya bidang itu; yang lain ditolak
                 gram_ex mengganti contoh Entri Grammar; mengubah `contoh` saja tidak menyentuh Entri Grammar
-  "dict":     [{"w","ipa","id","group","use","ex":[["en","id"]],"diff","concept"}]   # concept: id Konsep atau null
+  "dict":     [{"w","ipa","id","group","use","ex":[["en","id"]],"diff","concept","cls"}]
+                concept: id Konsep atau null; cls: Kelas Kata (Inggris, mis. "noun"), wajib, satu dari KELAS_KATA di bawah
   "credits":  [{"name","license","url"}]              # sumber luar yang dipakai; name tidak boleh kembar; lisensi NC/ND ditolak
   "pensiun":  [{"id","alasan"}]                       # Soal bank yang dipensiunkan, tidak dihapus; alasan disalin ke PR
 Soal untuk Bacaan, Set Dengar, dan Konsep baru ditulis SESUDAH ini lewat tools/konten/tambah.py.
@@ -36,6 +37,10 @@ WHO = {"Man", "Woman", "Speaker", "Narrator"}
 KUNCI = ("readings", "listens", "scenes", "concepts", "ubah_konsep", "dict", "credits", "pensiun")
 UBAH = ("tujuan", "contoh", "ringkas", "hint", "gram_ex", "istilah")
 KOSONG_PART6 = 4   # konten-bacaan/SKILL.md: tepat [1]..[4]
+
+KATA = {"w", "ipa", "id", "group", "use", "ex", "diff", "concept", "cls"}
+# Kelas Kata yang diterima validator content-tool (sama dengan nilai cls di packs/kamus.json)
+KELAS_KATA = ("noun", "verb", "adjective", "adverb", "pronoun", "preposition", "conjunction", "interjection", "number", "article", "determiner", "auxiliary verb")
 
 # NC (nonkomersial) dan ND (tanpa turunan) tidak cocok dengan CC BY-SA 4.0: konten-inti/referensi/lisensi.md
 RX_NC_ND = re.compile(r"\b(by-?)?(nc|nd)\b|non[\s-]*(commercial|komersial)|no[\s-]*deriv|tanpa turunan", re.I)
@@ -168,8 +173,11 @@ def cek_ubah(u, k, err):
 
 def cek_dict(e, k, err):
     w = e.get("w", "?")
+    asing = sorted(set(e) - KATA)
+    if asing: err(f"Entri Kata {w}: kunci tidak dikenal: {asing}; yang dikenal: {', '.join(sorted(KATA))}")
     for b in ("w", "ipa", "id", "group", "use", "diff"):
         if not isi(e.get(b)): err(f"Entri Kata {w}: {b} kosong")
+    if e.get("cls") not in KELAS_KATA: err(f"Entri Kata {w}: cls {e.get('cls')!r} bukan Kelas Kata; isi salah satu: {', '.join(KELAS_KATA)}")
     m = salah_ex(e.get("ex"), "ex")
     if m: err(f"Entri Kata {w}: {m}")
     kc = (str(w).lower(), e.get("group"))

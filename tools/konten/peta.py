@@ -6,7 +6,7 @@ Hanya membaca; tidak mengubah apa pun.
   peta.py --rekomendasi N      N rekomendasi teratas (tambah Soal apa, format, kesulitan, ukuran tiket)
   peta.py --konsep ID          rincian satu Konsep: format, kesulitan, subtopik, kontras
   peta.py --kontras            matriks pasangan kata (do/does/did, am/is/are, ...)
-  peta.py --kamus [--kelas noun|verb|adjective|adverb|... atau n|v|adj|adv] [--n 40]   kata Kamus yang belum terjangkau
+  peta.py --kamus [--kelas noun|verb|adjective|adverb|... atau n|v|adj|adv|aux|det] [--n 40]   kata Kamus yang belum terjangkau
 Opsi: --pack packs/core.json  --kamus-file packs/kamus.json  --taksonomi tools/konten/taksonomi.json
 
 Posisi (level): kedalaman = rantai prasyarat terpanjang. Pita kesulitan Konsep = 850 + 25*kedalaman
@@ -28,7 +28,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 UKURAN_TIKET = {"teks": 60, "LISTEN": 25}
 TARGET_MIN = 100
 KELAS_REKOM = {"konsep": 5, "subtopik": 4, "kontras": 3, "format": 2, "kesulitan": 1}
-ALIAS_KELAS = {"adj": "adjective", "adv": "adverb", "n": "noun", "v": "verb", "prep": "preposition", "conj": "conjunction", "pron": "pronoun", "num": "number"}
+ALIAS_KELAS = {"adj": "adjective", "adv": "adverb", "n": "noun", "v": "verb", "prep": "preposition", "conj": "conjunction", "pron": "pronoun", "num": "number", "aux": "auxiliary verb", "det": "determiner"}
 PEMISAH = " | "  # antarbagian teks (prompt, say, pilihan, kunci), supaya pola tidak cocok melintasi dua bagian
 
 def skor(kelas, dalam, kurang):
@@ -287,10 +287,9 @@ def cmd_kamus(a, d, tak):
         p = os.path.join(os.path.dirname(a.kamus_file), n + ".json")
         if os.path.exists(p): pem |= set(re.findall(r'"w": "([a-z\' -]+)"', open(p).read().lower()))
     pem |= {e["w"].lower() for e in d.get("dict", [])}
-    kls = lambda e: e["use"].split(":")[0].split("(")[-1].rstrip(") ")
     tot, cov, belum = Counter(), Counter(), []
     for e in k:
-        w = e["w"].lower(); c = kls(e); tot[c] += 1
+        w = e["w"].lower(); c = e.get("cls") or "(tanpa Kelas Kata)"; tot[c] += 1
         if T & bentuk_kata(w): cov[c] += 1
         else: belum.append((e, c))
     print(f"Kamus: {len(k)} kata; terjangkau (muncul di Soal/Bacaan/Dengar/contoh): {sum(cov.values())} ({100*sum(cov.values())//len(k)}%)")
