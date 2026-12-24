@@ -170,7 +170,7 @@
     ],
     "whyWrong": {
       "A blue car.": "A blue car menyebut sebuah mobil. Yang ditanyakan adalah boleh tidaknya tamu parkir di sana.",
-      "Yes, it is.": "\"It is\" menjawab pertanyaan dengan Is. Pertanyaan ini memakai Can dan subjek (subject) visitors: \"Yes, they can.\""
+      "Yes, it is.": "Pertanyaannya dibuka Can dengan subjek (subject) visitors, jadi jawaban pendeknya memakai can atau can't, bukan \"it is\". \"It\" juga tidak merujuk ke tamu. Lagi pula Yes berarti boleh, padahal tempat itu khusus pegawai dan tamu tidak boleh parkir di sana."
     },
     "context": "Di gerbang kantor: seorang tamu masih duduk di mobilnya.",
     "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
@@ -252,7 +252,7 @@
       "A larger table.": "A larger table menyebut perabot. Usul untuk memulai rapat tidak ditanggapi.",
       "Yes, he does.": "He does menunjuk kebiasaan satu orang. Usulnya memakai we, misalnya dijawab \"Yes, let's.\""
     },
-    "context": "Di ruang direksi: hampir semua peserta sudah duduk.",
+    "context": "Di ruang direksi: para peserta rapat berkumpul di pagi hari.",
     "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
     "say": "Shall we begin the meeting now?",
     "part": 2,
@@ -272,7 +272,7 @@
       "About twenty minutes.": "About twenty minutes menyebut lama waktu, cocok untuk \"How long\". Usul untuk menunggu tidak ditanggapi.",
       "Yes, she waits there.": "Kata waits mengecoh karena mirip wait. Namun kalimat ini tentang kebiasaan seorang perempuan, bukan tanggapan atas usul."
     },
-    "context": "Di rapat riset: tim melihat hasil survei yang belum lengkap.",
+    "context": "Di ruang rapat: tim sedang membahas jadwal tinjauan laporan.",
     "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
     "say": "Wouldn't it be better to wait until next week?",
     "part": 2,
