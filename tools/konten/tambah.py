@@ -57,6 +57,12 @@ def main():
             ww = it.get("whyWrong") or {}
             if set(ww) != set(opts) - {ans}: errs.append(f"{tag}: whyWrong harus tepat satu per pilihan salah"); continue
             if any(len(v.strip()) < 15 for v in ww.values()): errs.append(f"{tag}: alasan whyWrong terlalu pendek"); continue
+        if f == "ERROR":
+            m = re.search(r'["“](.+)["”]', it["prompt"], re.S)
+            if not m: errs.append(f"{tag}: prompt ERROR harus memuat kalimat dalam tanda kutip"); continue
+            kal = re.sub(r"\s+", " ", m.group(1))
+            pot = [o for o in opts if re.sub(r"\s+", " ", o) not in kal]
+            if pot: errs.append(f"{tag}: potongan ERROR bukan bagian nyata dari kalimat: {pot}"); continue
         if not it.get("why") or len(it["why"].strip()) < 15: errs.append(f"{tag}: why kosong atau terlalu pendek"); continue
         if not it.get("context"): errs.append(f"{tag}: context wajib"); continue
         if not isinstance(it.get("diff"), int): errs.append(f"{tag}: diff harus bilangan bulat"); continue

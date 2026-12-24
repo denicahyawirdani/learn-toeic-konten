@@ -22,12 +22,17 @@ Satu tiket hanya satu batas: ≤ 60 Soal teks, atau ≤ 25 Soal dengar, atau ≤
 3. **Tulis draf** ke berkas JSON di luar `packs/` (mis. folder scratch). Format dan aturan butir ada di skill jenis Konten. Selesai bila jumlah butir sesuai batas tiket.
 4. **Periksa sendiri** dengan `python3 tools/konten/tambah.py draf.json` (tanpa `--tulis`). Perbaiki semua MASALAH. Bila ada sumber luar: jalankan juga `tools/konten/kemiripan.py`. Selesai bila keluarannya "0 masalah" dan tidak ada kalimat yang terlalu mirip.
 5. **Tinjau AI buta.** Wajib sub-agent baru yang tidak melihat kunci jawaban. Cara persisnya di [referensi/peninjau-ai.md](referensi/peninjau-ai.md). Butir yang ditandai dibuang atau ditulis ulang, lalu ulangi langkah 4 dan 5 untuk butir itu. Selesai bila `tinjau.py bandingkan` melapor semua butir sejalan.
+   **Bila kamu tidak punya alat Agent** (mis. kamu sendiri sub-agent yang dijalankan per tiket): jangan melewati langkah ini dan jangan menilai tulisanmu sendiri. Jalankan `tinjau.py siapkan`, commit draf dan `masuk.json` di branch dengan status "menunggu tinjauan AI buta", lalu berhenti dan laporkan ke sesi yang memanggilmu. Sesi tingkat atas (yang punya alat Agent) menjalankan langkah 5, lalu lanjut ke langkah 6.
 6. **Tulis ke paket**: `python3 tools/konten/tambah.py draf.json --tulis`.
 7. **Validasi**: `tools/konten/periksa.sh` (tambah `--audio` bila menyentuh Set Dengar). Selesai bila semua baris OK. Jangan mengedit `packs/core.json` dengan tangan atau cara lain; format file ditulis `json.dumps(..., ensure_ascii=False, indent=2) + "\n"`.
-8. **Commit** di branch `claude/<topik>-<angka>` dengan pesan yang menyebut jumlah, Konsep, dan: *"Dibuat dan ditinjau AI, BELUM ditinjau manusia"*. Akhiri dengan baris atribusi dari sistem. Push.
+8. **Commit** di branch `claude/<topik>-<angka>` dengan pesan yang menyebut jumlah, Konsep, dan penanda: *"Dibuat dan ditinjau AI, BELUM ditinjau manusia"* bila langkah 5 selesai; bila belum, tulis *"Dibuat AI, BELUM ditinjau buta dan BELUM ditinjau manusia"*. Jangan menulis "ditinjau AI" tanpa langkah 5. Akhiri dengan baris atribusi dari sistem. Push.
 9. **Buka PR** dengan ringkasan standar dari [referensi/ringkasan-pr.md](referensi/ringkasan-pr.md), akhiri komentar GitHub dengan "— Claude Code". Berhenti di sini.
 
 Jangan berhenti di antara langkah 3 sampai 9 untuk meminta izin. Berhenti hanya bila ada hal yang benar-benar di luar skill (jenis Konten tanpa skill, sumber berlisensi tidak jelas, validator gagal dua kali tanpa sebab yang bisa kamu perbaiki): laporkan, jangan menebak.
+
+## Menjalankan tiket lewat sub-agent
+
+Sesi tingkat atas yang membagi pekerjaan ke sub-agent harus membuat folder kerja dari branch kerja, bukan dari `main`: `git worktree add -b <branch> <folder> <branch-kerja>`, lalu memberi sub-agent folder itu. Opsi isolasi bawaan bisa membuat worktree dari `main`, sehingga `CLAUDE.md` dan skill ini tidak ada di sana (ini terbukti pada uji pertama skill). Salin isi `CLAUDE.md` ke prompt sub-agent bila sesinya tidak memuatnya otomatis.
 
 ## Batas yang tidak boleh dilewati
 
