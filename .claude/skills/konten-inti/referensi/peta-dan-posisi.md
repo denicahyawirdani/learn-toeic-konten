@@ -34,7 +34,7 @@ Alat: `python3 tools/konten/peta.py` (hanya membaca). Aturan di sini dipakai di 
 ## Soal "kenapa" untuk pasangan kontras
 
 - WHY memuat alasan tunggal yang bisa diuji: "Kenapa does, bukan do?" → subjek he/she/it. "Kenapa didn't, bukan doesn't?" → penanda lampau (yesterday). "Kenapa verb tetap bentuk dasar setelah doesn't?" → bantu sudah membawa -s dan tanda waktu.
-- Tiap pasangan di `--kontras`: bidik minimal sepertiga WHY, sisanya MCQ, ERROR (kesalahan khas: *She doesn't likes*, *Did he went*), dan LISTEN (Part 2 "Does/Did/Do ... ?").
+- Tiap pasangan di `--kontras`: bidik minimal sepertiga WHY, sisanya MCQ, REWRITE (kesalahan khas seperti *She doesn't likes* dan *Did he went* jadi pilihan salah di `Mana kalimat yang benar?`), dan LISTEN (Part 2 "Does/Did/Do ... ?"). Jangan memakai ERROR untuk pasangan kata bantu + kata kerja: selalu ada dua perbaikan yang sah (lihat [jebakan-ambigu.md](jebakan-ambigu.md)).
 - Pasangan lintas Konsep (do/does di `simplepresent`, did/didn't di `past`): letakkan Soal di Konsep tempat aturan itu diajarkan, bukan di Konsep tempat Soal itu mudah ditulis.
 
 ## Setelah menambah

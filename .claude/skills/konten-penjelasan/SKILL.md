@@ -21,7 +21,7 @@ Alat: `tools/konten/bahan.py` dengan kunci `concepts`. Konsep baru dirilis hanya
 
 ## Menulis ulang Konsep lama
 
-Gunakan kunci `ubah_konsep` di `bahan.py`: hanya `tujuan`, `contoh`, `ringkas`, `hint`, `gram_ex`, `istilah` yang boleh diubah. `ringkas` tetap memuat semua `kunci` lama. Jangan menambah atau menghapus Soal di tiket ini.
+Gunakan kunci `ubah_konsep` di `bahan.py`: hanya `tujuan`, `contoh`, `ringkas`, `hint`, `gram_ex`, `istilah` yang boleh diubah. `ringkas` tetap memuat semua `kunci` lama. `gram_ex` mengganti contoh Entri Grammar; mengubah `contoh` saja tidak menyentuh Entri Grammar, jadi isi `gram_ex` bila keduanya harus berubah. Jangan menambah atau menghapus Soal di tiket ini.
 
 ## Menulis `tujuan` (inti pekerjaan)
 
@@ -42,6 +42,6 @@ Sebelum langkah 5, periksa tulisanmu dengan [daftar periksa](referensi/daftar-pe
 
 ## Peninjau AI (langkah 5)
 
-`tinjau.py` hanya untuk draf Soal dan menolak `bahan.json` penjelasan. Untuk penjelasan: tempelkan teks `tujuan`, `contoh`, `ringkas`, dan `hint` (tanpa kunci apa pun; memang tidak ada) langsung ke prompt sub-agent. Bila kamu tidak punya alat Agent, commit draf di `review/konten/<slug>/` dengan `STATUS.md` "menunggu tinjauan AI buta" dan berhenti (aturan `konten-inti` langkah 5); jangan menulis ke paket.
+Tempelkan semua teks yang akan ditulis (`tujuan`, `contoh`, `ringkas`, `cek` atau `hint`, `istilah`, contoh Entri Grammar, dan isi Entri Kata) langsung ke prompt sub-agent. Simpan temuannya ke `temuan.json`, tangani, lalu jalankan `tinjau.py penjelasan bahan.json temuan.json`; tanpa stempelnya `bahan.py --tulis` menolak (langkahnya di "Stempel penjelasan", [peninjau-ai.md](../konten-inti/referensi/peninjau-ai.md)). Bila kamu tidak punya alat Agent, commit draf di `review/konten/<slug>/` dengan `STATUS.md` "menunggu tinjauan AI buta" dan berhenti (aturan `konten-inti` langkah 5); jangan menulis ke paket.
 
 Peninjau tidak menjawab soal; ia **menilai penjelasan**. Gunakan prompt "penjelasan" di [peninjau-ai.md](../konten-inti/referensi/peninjau-ai.md). Minta peninjau memberi tingkat keparahan tiap temuan (`berat` = menyesatkan atau salah, `ringan` = kurang lengkap). Ulangi tinjauan (dengan peninjau baru) sampai tidak ada temuan `berat`. Dalam uji skill ini putaran pertama menghasilkan puluhan temuan dan putaran kedua jauh lebih sedikit; satu putaran tidak cukup. Setiap pernyataan yang ditandai tidak akurat, terlalu mutlak, atau berisi istilah tanpa penjelasan diperbaiki. Pernyataan yang ditandai ragu dan tidak bisa kamu pastikan dikeluarkan dari teks dan dilaporkan di PR.

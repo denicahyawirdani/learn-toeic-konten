@@ -28,6 +28,18 @@ Isi (isi semua bagian, tulis "tidak ada" bila kosong):
 - Peringatan `tambah.py` dan `peta.py` (posisi, format): <salin dan jelaskan>
 - Audio: <audio-check, bila ada Set Dengar>
 
+## Stempel tinjauan
+CI tidak memeriksa stempel, jadi periksa di sini.
+
+| Jenis | Berstempel / ditulis |
+|---|---|
+| Soal (sebut per Format Tugas) | <dari baris "stempel tinjauan cocok" tambah.py --tulis> |
+| Bacaan, Set Dengar, Adegan | <dari baris "stempel tinjauan cocok" bahan.py --tulis> |
+| Konsep baru, ubah_konsep, Entri Kata | <sama; sebut juga jumlah temuan yang ditangani> |
+
+Hasil `tools/konten/periksa.sh`:
+<salin keluarannya apa adanya>
+
 ## Keraguan akurasi
 <pernyataan atau butir yang dikeluarkan karena tidak bisa dipastikan, temuan di Konten lama, entri Kamus yang perlu diperbaiki manusia>
 

@@ -3,7 +3,10 @@
 ke packs/core.json, serta memensiunkan Soal lama.
 
   python3 tools/konten/bahan.py bahan.json            # periksa saja
-  python3 tools/konten/bahan.py bahan.json --tulis    # periksa lalu tulis
+  python3 tools/konten/bahan.py bahan.json --tulis    # periksa lalu tulis; butuh stempel bahan.json.tinjau.json
+
+Stempel: Bacaan, Set Dengar, dan Adegan dari `tinjau.py bandingkan draf.json hasil.json --bahan bahan.json`;
+Konsep baru, ubah_konsep, dan Entri Kata dari `tinjau.py penjelasan bahan.json temuan.json`. credits dan pensiun tidak distempel.
 
 bahan.json adalah objek yang berisi salah satu atau beberapa kunci (kunci lain ditolak):
   "readings": [{"id","part","kind","title","text"}]
@@ -14,8 +17,9 @@ bahan.json adalah objek yang berisi salah satu atau beberapa kunci (kunci lain d
                 "istilah":[{"id","en","arti"}],
                 "gram":{"title","alias","ex":[["kalimat","catatan"]]}}]
   "ubah_konsep": [{"id","tujuan","contoh","ringkas","hint","gram_ex","istilah"}]   # hanya bidang itu; yang lain ditolak
+                gram_ex mengganti contoh Entri Grammar; mengubah `contoh` saja tidak menyentuh Entri Grammar
   "dict":     [{"w","ipa","id","group","use","ex":[["en","id"]],"diff","concept"}]   # concept: id Konsep atau null
-  "credits":  [{"name","license","url"}]              # sumber luar yang dipakai; name tidak boleh kembar
+  "credits":  [{"name","license","url"}]              # sumber luar yang dipakai; name tidak boleh kembar; lisensi NC/ND ditolak
   "pensiun":  [{"id","alasan"}]                       # Soal bank yang dipensiunkan, tidak dihapus; alasan disalin ke PR
 Soal untuk Bacaan, Set Dengar, dan Konsep baru ditulis SESUDAH ini lewat tools/konten/tambah.py.
 Tidak ada yang ditulis bila ada masalah.
@@ -24,7 +28,8 @@ import json, os, re, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import akar
 if __name__ == "__main__": akar.masuk_akar()
-from aturan import PESAN_LISAN, RX_LISAN, cek_v, isi, muat_json, v_dipakai
+from aturan import (JENIS_BAHAN, JENIS_PENJELASAN, PESAN_LISAN, RX_LISAN, berkas_stempel, cek_v, isi, muat_json, muat_stempel,
+                    pensiun_kah, sidik_bahan, v_dipakai)
 
 PACK = "packs/core.json"
 WHO = {"Man", "Woman", "Speaker", "Narrator"}
@@ -32,8 +37,9 @@ KUNCI = ("readings", "listens", "scenes", "concepts", "ubah_konsep", "dict", "cr
 UBAH = ("tujuan", "contoh", "ringkas", "hint", "gram_ex", "istilah")
 KOSONG_PART6 = 4   # konten-bacaan/SKILL.md: tepat [1]..[4]
 
-def pensiun_kah(q):
-    return bool(q.get("retired")) or q.get("status") == "retired"
+# NC (nonkomersial) dan ND (tanpa turunan) tidak cocok dengan CC BY-SA 4.0: konten-inti/referensi/lisensi.md
+RX_NC_ND = re.compile(r"\b(by-?)?(nc|nd)\b|non[\s-]*(commercial|komersial)|no[\s-]*deriv|tanpa turunan", re.I)
+RX_URL_NC_ND = re.compile(r"creativecommons\.org/licenses/[a-z-]*\b(nc|nd)\b", re.I)
 
 def cek_v_konsep(tujuan, teks):
     """Nomor V di tujuan, contoh, ringkas, Entri Grammar, dan istilah harus dijelaskan di tujuan Konsep itu."""
@@ -148,6 +154,7 @@ def cek_ubah(u, k, err):
     for b in ("tujuan", "ringkas", "hint"):
         if b in u and not isi(u[b]): err(f"ubah_konsep {i}: {b} kosong")
     if "tujuan" in u and len(u["tujuan"]) < 400: err(f"ubah_konsep {i}: tujuan terlalu pendek (<400)")
+    if "gram_ex" in u and i not in k["gram"]: err(f"ubah_konsep {i}: Konsep ini tidak punya Entri Grammar, gram_ex tidak bisa dipakai")
     for m in (salah_contoh(u["contoh"]) if "contoh" in u else None, salah_istilah(u["istilah"]) if "istilah" in u else None, salah_ex(u["gram_ex"], "gram_ex") if "gram_ex" in u else None):
         if m: err(f"ubah_konsep {i}: {m}")
     for m in cek_v(u.get("hint") or ""): err(f"ubah_konsep {i}: hint {m} (hint tampil di layar latihan; harus berdiri sendiri)")
@@ -176,6 +183,7 @@ def cek_credit(c, k, err):
     n = c.get("name", "?")
     if set(c) != {"name", "license", "url"} or not all(isi(v) for v in c.values()): err(f"credits {n}: butuh tepat name, license, url (semua terisi)"); return
     if not re.match(r"https?://\S+$", c["url"]): err(f"credits {n}: url harus http(s)://...")
+    if RX_NC_ND.search(c["license"]) or RX_URL_NC_ND.search(c["url"]): err(f"credits {n}: lisensi NC atau ND tidak cocok dengan CC BY-SA 4.0; perlakukan sebagai tidak berlisensi dan jangan dipakai (lisensi.md)")
     if n.strip().lower() in k["credits"]: err(f"credits {n}: sudah tercatat (di paket atau kembar di berkas ini)")
     k["credits"].add(n.strip().lower())
 
@@ -200,7 +208,8 @@ def periksa(new, d):
     if not any(new.get(x) for x in KUNCI): err("tidak ada isi yang bisa ditambah")
     k = {"readings": {x["id"] for x in d["readings"]}, "scenes": {x["id"] for x in d["scenes"]}, "listens": {x["id"] for x in d["listens"]},
          "concepts": {x["id"]: x for x in d["concepts"]}, "dict": {(x["w"].lower(), x.get("group")) for x in d["dict"]}, "groups": d["groups"],
-         "credits": {x["name"].strip().lower() for x in d["credits"]}, "bank": {x["id"]: x for x in d["bank"]}, "ubah": set(), "pensiun": set()}
+         "credits": {x["name"].strip().lower() for x in d["credits"]}, "bank": {x["id"]: x for x in d["bank"]}, "ubah": set(), "pensiun": set(),
+         "gram": {x["concept"] for x in d["gram"]} | {x.get("id") for x in new.get("concepts") or [] if isinstance(x, dict)}}
     for nama, fn in PEMERIKSA:
         v = new.get(nama, [])
         if not isinstance(v, list): err(f"{nama} harus daftar"); continue
@@ -210,6 +219,18 @@ def periksa(new, d):
             try: fn(x, k, err)
             except (AttributeError, KeyError, TypeError, ValueError) as e: err(f"{nama} butir {n}: bentuk butir salah ({type(e).__name__}: {e})")
     return errs
+
+def periksa_stempel(new, path):
+    """(masalah, jumlah entri berstempel per jenis): tiap entri harus persis sama dengan yang ditinjau."""
+    errs, hitung = [], {}
+    for kunci, jenis, cara in (("bahan", JENIS_BAHAN, "tinjau.py bandingkan draf.json hasil.json --bahan bahan.json (semua Soal yang merujuknya harus sejalan)"),
+                               ("penjelasan", JENIS_PENJELASAN, "tinjau.py penjelasan bahan.json temuan.json")):
+        ada = muat_stempel(path, kunci)
+        for j, nama in jenis.items():
+            for x in new.get(j) or []:
+                if sidik_bahan(j, x) in ada: hitung[nama] = hitung.get(nama, 0) + 1
+                else: errs.append(f"{nama} {x.get('w') or x.get('id')}: belum tercakup stempel {os.path.basename(berkas_stempel(path))} atau berubah sesudah ditinjau; jalankan {cara}")
+    return errs, hitung
 
 def terapkan(new, d):
     d["readings"] += new.get("readings", [])
@@ -228,9 +249,8 @@ def terapkan(new, d):
             c["contoh"] = [{"text": e["text"], "ipa": e.get("ipa", old.get(e["text"], "")), "note": e["note"]} for e in u["contoh"]]
         if "hint" in u: c["cek"]["hint"] = u["hint"]
         if "istilah" in u: d["istilah"][u["id"]] = u["istilah"]
-        if "gram_ex" in u or "contoh" in u:
-            g = next((x for x in d["gram"] if x["concept"] == u["id"]), None)
-            if g: g["ex"] = u.get("gram_ex") or [[e["text"], e["note"]] for e in u["contoh"]]
+        if "gram_ex" in u:   # `contoh` tidak menyentuh Entri Grammar: catatannya ditulis untuk layar yang berbeda
+            next(x for x in d["gram"] if x["concept"] == u["id"])["ex"] = u["gram_ex"]
     bank = {q["id"]: q for q in d["bank"]}
     for p in new.get("pensiun", []):
         # Engine app hanya membaca status "retired" (PackLoader); retired true saja tidak menyembunyikan Soal.
@@ -242,12 +262,14 @@ def main():
     args = [a for a in argv if not a.startswith("--")]
     if len(args) != 1 or any(a.startswith("--") and a != "--tulis" for a in argv): print(__doc__); return 2
     new, d = muat_json(args[0]), muat_json(PACK)
-    errs = periksa(new, d)
+    errs, stempel = periksa(new, d), {}
+    if "--tulis" in argv and not errs: errs, stempel = periksa_stempel(new, args[0])
     for e in errs: print("MASALAH", e)
     ringkas = {x: len(new[x]) for x in KUNCI if isinstance(new.get(x), list) and new[x]} if isinstance(new, dict) else {}
     print("lolos" if not errs else "GAGAL", ringkas, f"{len(errs)} masalah")
     if errs: return 1
     if "--tulis" in argv:
+        print("stempel tinjauan cocok (salin ke PR):", ", ".join(f"{k} {v}" for k, v in stempel.items()) or "tidak ada entri yang perlu distempel")
         terapkan(new, d)
         with open(PACK, "w") as fh: fh.write(json.dumps(d, ensure_ascii=False, indent=2) + "\n")
         print("ditulis ke", PACK)

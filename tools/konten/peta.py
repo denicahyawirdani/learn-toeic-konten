@@ -22,6 +22,7 @@ import akar
 if __name__ == "__main__": akar.masuk_akar()
 signal.signal(signal.SIGPIPE, signal.SIG_DFL)
 from collections import Counter, defaultdict
+from aturan import pensiun_kah
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 UKURAN_TIKET = {"teks": 60, "LISTEN": 25}
@@ -95,7 +96,7 @@ def item(c, f, diff, prompt, say, opts, ans, why, bank):
 def ambil_item(d):
     items = []
     for q in d["bank"]:
-        if q.get("retired") or q.get("status") == "retired": continue
+        if pensiun_kah(q): continue
         items.append(item(q["concept"], q["format"], q["diff"], q.get("prompt") or "", q.get("say") or "", [str(o) for o in q.get("options") or []],
                           [str(a) for a in q.get("answers") or []], str(q.get("why") or ""), True))
     for t in d["templates"]:

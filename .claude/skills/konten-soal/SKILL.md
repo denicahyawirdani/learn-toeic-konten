@@ -47,7 +47,7 @@ Satu butir = satu objek di berkas JSON (format lengkap di kepala `tools/konten/t
 
 ## Langkah 4: pemeriksaan sendiri
 
-Jalankan `tambah.py` tanpa `--tulis`. Alat memeriksa: Konsep ada, jawaban ada di pilihan, `whyWrong` tepat satu per pilihan salah, `why` dan `context` ada, `diff` 850–1550, aturan nomor V, tidak ada kalimat kembar. `--tulis` juga butuh stempel tinjauan buta (langkah 5).
+Jalankan `tambah.py` tanpa `--tulis`. Alat memeriksa: Konsep ada, jawaban ada di pilihan, `whyWrong` tepat satu per pilihan salah, `why` dan `context` ada, `diff` 850–1550, aturan nomor V, tidak ada kunci asing, tidak ada kalimat kembar dengan bank, Templat, atau butir lain (REWRITE: pilihan yang sama dengan posisi berbeda juga kembar). `--tulis` juga butuh stempel tinjauan buta (langkah 5).
 
 Soal lama yang terbukti salah dipensiunkan lewat kunci `pensiun` di `bahan.json`, bukan dihapus atau diedit (lihat "Batas" di `konten-inti`).
 

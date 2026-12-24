@@ -4,6 +4,7 @@
 - Set Dengar Part 3 dan 4: minimal 2 Soal; Part 1: minimal 1 Soal.
 - Adegan dipakai oleh satu Set Dengar Part 1.
 - Konsep: jumlah Soal (bank + baris Templat) dilaporkan; peringatan bila < 100.
+Soal yang sudah pensiun tidak dihitung di mana pun.
 Keluar kode 1 bila ada MASALAH. Peringatan tidak menggagalkan.
 """
 import json, re, sys
@@ -11,8 +12,9 @@ import os as _os, sys as _sys
 _sys.path.insert(0, _os.path.dirname(_os.path.abspath(__file__)))
 import akar
 if __name__ == "__main__": akar.masuk_akar()
+from aturan import pensiun_kah
 d = json.load(open("packs/core.json"))
-bank = [q for q in d["bank"] if not q.get("retired") and q.get("status") != "retired"]
+bank = [q for q in d["bank"] if not pensiun_kah(q)]
 errs, warn = [], []
 by = {}
 for q in bank:
