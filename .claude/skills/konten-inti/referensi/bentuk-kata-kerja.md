@@ -31,3 +31,9 @@ Bentuk -ing dan bentuk -s/-es **tidak diberi nomor** di proyek ini. Buku pelajar
 2. Berikan contoh kalimat yang menunjukkan kenapa bentuk itu dipakai, bukan tabel untuk dihafal.
 3. Konsep: nomor V di `tujuan` dijelaskan di `tujuan`; `ringkas` dan `contoh` tampil di layar yang sama, jadi cukup mengikuti `tujuan`. `hint` (layar latihan) harus berdiri sendiri. Soal: tiap `why` dan tiap `whyWrong` wajib menjelaskan sendiri. Alat menolak yang melanggar.
 4. Bentuk yang diterima alat: `V2 (bentuk kedua ...)`, `V2, bentuk kedua ...`, atau `V2: bentuk kedua ...` (kata urutan pertama/kedua/ketiga dalam 60 karakter sesudah nomor).
+
+## Tambahan dari uji peninjau buta (Konsep past/future)
+- Setelah kalimat "V adalah singkatan verb", beri satu baris per kata kerja yang menjajarkan ketiganya, mis. `go - went - gone` (V1 - V2 - V3), jangan menyebar V1, V2, V3 di kalimat terpisah saja.
+- Tulis satu kalimat bahwa bentuk -s dan -ing tidak diberi nomor di sini (disebut dengan namanya), supaya pelajar yang pernah melihat "V4/V5" di buku lain tidak bingung.
+- Jangan menjelaskan V dengan menyangkal ("V2 bukan present tense") saja; sebut dulu apa V2 itu, sangkalan hanya tambahan dan hanya di tempat ia relevan (Konsep past, bukan future).
+- `will + V3` salah hanya bila will langsung diikuti V3 (will sent); `will be sent` (pasif) benar, bahas di Konsep lain.
