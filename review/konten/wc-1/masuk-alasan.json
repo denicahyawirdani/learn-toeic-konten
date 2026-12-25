@@ -1,0 +1,301 @@
+[
+  {
+    "n": 1,
+    "h": "0fd25f8d7077a6cf",
+    "concept": "wordclass",
+    "format": "MCQ",
+    "prompt": "Di kalimat \"The new manager is busy.\", kata mana yang merupakan kata benda (noun)?",
+    "options": [
+      "manager",
+      "new",
+      "is",
+      "busy"
+    ],
+    "answer": "manager",
+    "why": "Manager menamai orang yang dibicarakan, yaitu manajer. Kata yang menamai orang, benda, tempat, atau gagasan disebut kata benda (noun).",
+    "whyWrong": {
+      "new": "New ada tepat di depan manager, tetapi tugasnya menjelaskan seperti apa manajernya (baru). Itu kata sifat (adjective), bukan nama orangnya.",
+      "is": "Is menghubungkan manajer dengan keadaannya. Is termasuk kata kerja (verb), bukan nama orang atau benda.",
+      "busy": "Busy menjelaskan keadaan manajer (sibuk). Kata yang menjelaskan orang atau benda adalah kata sifat (adjective)."
+    },
+    "context": "Di lobi kantor: seorang tamu menanyakan atasan yang baru."
+  },
+  {
+    "n": 2,
+    "h": "8faa6c2dc2bbde47",
+    "concept": "wordclass",
+    "format": "WHY",
+    "prompt": "Kenapa warehouse di kalimat \"The warehouse is large.\" disebut kata benda (noun)?",
+    "options": [
+      "Karena warehouse menamai sebuah tempat",
+      "Karena warehouse menjelaskan ukuran sesuatu",
+      "Karena warehouse ada di dekat awal kalimat"
+    ],
+    "answer": "Karena warehouse menamai sebuah tempat",
+    "why": "Warehouse (gudang) adalah nama tempat yang dibicarakan. Kata yang menamai orang, benda, tempat, atau gagasan disebut kata benda (noun).",
+    "whyWrong": {
+      "Karena warehouse menjelaskan ukuran sesuatu": "Yang menjelaskan ukuran di kalimat ini adalah large (besar), dan large kata sifat (adjective). Warehouse adalah gudangnya sendiri.",
+      "Karena warehouse ada di dekat awal kalimat": "Letak di dekat awal kalimat tidak menentukan kelas kata. Di \"Our large warehouse is new.\", large juga dekat awal kalimat, tetapi large kata sifat (adjective)."
+    },
+    "context": "Di perusahaan pengiriman: seorang pegawai menunjukkan bangunan kepada rekan barunya."
+  },
+  {
+    "n": 3,
+    "h": "c087e095d20591f8",
+    "concept": "wordclass",
+    "format": "MCQ",
+    "prompt": "Di kalimat \"The clients read the long contract.\", kata mana yang merupakan kata kerja (verb)?",
+    "options": [
+      "read",
+      "clients",
+      "long",
+      "contract"
+    ],
+    "answer": "read",
+    "why": "Tanyakan apa yang dilakukan para klien: mereka membaca. Read menyatakan tindakan itu, jadi read adalah kata kerja (verb).",
+    "whyWrong": {
+      "clients": "Clients menamai orang yang membaca, bukan tindakannya. Kata yang menamai orang adalah kata benda (noun).",
+      "long": "Long menjelaskan seperti apa kontraknya (panjang), jadi long kata sifat (adjective), bukan tindakan.",
+      "contract": "Contract menamai benda yang dibaca. Itu kata benda (noun), bukan tindakan membacanya."
+    },
+    "context": "Di kantor hukum: dua orang duduk di ruang tunggu dengan setumpuk kertas."
+  },
+  {
+    "n": 4,
+    "h": "a11b3d57f022ce71",
+    "concept": "wordclass",
+    "format": "MCQ",
+    "prompt": "Di kalimat \"The rooms are clean.\", kata mana yang merupakan kata kerja (verb)?",
+    "options": [
+      "are",
+      "rooms",
+      "clean"
+    ],
+    "answer": "are",
+    "why": "Tidak ada gerakan di kalimat ini, yang ada keadaan: kamarnya bersih. Are menyatakan keadaan itu dengan menghubungkan rooms dan clean. Kata yang menyatakan tindakan atau keadaan seperti ini disebut kata kerja (verb), jadi am, is, dan are juga termasuk.",
+    "whyWrong": {
+      "rooms": "Rooms menamai tempat yang dibicarakan (kamar-kamar), jadi rooms kata benda (noun), bukan kata kerja.",
+      "clean": "Clean memang bisa berarti membersihkan di kalimat lain. Di sini tidak ada yang membersihkan apa pun; clean menjelaskan seperti apa kamarnya (bersih), jadi ia kata sifat (adjective)."
+    },
+    "context": "Di hotel: seorang penyelia berjalan di lorong lantai dua sebelum tamu datang."
+  },
+  {
+    "n": 5,
+    "h": "5932b67243664df2",
+    "concept": "wordclass",
+    "format": "MCQ",
+    "prompt": "Di kalimat \"The workers carry heavy boxes safely.\", kata mana yang merupakan kata sifat (adjective)?",
+    "options": [
+      "heavy",
+      "carry",
+      "boxes",
+      "safely"
+    ],
+    "answer": "heavy",
+    "why": "Heavy menjawab pertanyaan \"kotak seperti apa?\": kotak yang berat. Kata yang menjelaskan kata benda (noun), di sini boxes, disebut kata sifat (adjective).",
+    "whyWrong": {
+      "carry": "Carry adalah tindakan yang dilakukan para pekerja (membawa), jadi carry kata kerja (verb).",
+      "boxes": "Boxes adalah benda yang dijelaskan, bukan kata yang menjelaskan. Karena menamai benda, boxes kata benda (noun).",
+      "safely": "Safely juga menjelaskan sesuatu, tetapi yang dijelaskan adalah cara membawanya (dengan aman), bukan bendanya. Itu kata keterangan (adverb)."
+    },
+    "context": "Di area bongkar muat: sebuah truk baru saja berhenti di depan pintu."
+  },
+  {
+    "n": 6,
+    "h": "932cf94eaa3a4f34",
+    "concept": "wordclass",
+    "format": "WHY",
+    "prompt": "Di kalimat \"The machines are old.\", tidak ada kata benda sesudah old. Kenapa old tetap kata sifat (adjective)?",
+    "options": [
+      "Karena old menjelaskan seperti apa machines, walau letaknya sesudah are",
+      "Karena old menyatakan tindakan yang dilakukan machines",
+      "Karena old menjelaskan bagaimana sebuah tindakan dilakukan"
+    ],
+    "answer": "Karena old menjelaskan seperti apa machines, walau letaknya sesudah are",
+    "why": "Bandingkan \"the old machines\" dan \"The machines are old.\" Letak old berbeda, tetapi di keduanya old menjelaskan machines. Karena tugasnya menjelaskan kata benda (noun), old tetap kata sifat (adjective), baik sebelum kata benda maupun sesudah are.",
+    "whyWrong": {
+      "Karena old menyatakan tindakan yang dilakukan machines": "Old tidak menyebut hal yang dilakukan mesin; ia memberi tahu keadaannya (tua). Kata yang menyatakan tindakan disebut kata kerja (verb), bukan kata sifat (adjective).",
+      "Karena old menjelaskan bagaimana sebuah tindakan dilakukan": "Tidak ada tindakan di kalimat ini, hanya are yang menyatakan keadaan. Lagi pula, menjelaskan cara sebuah tindakan adalah tugas kata keterangan (adverb), bukan kata sifat (adjective)."
+    },
+    "context": "Di pabrik: seorang teknisi menulis catatan tentang peralatan di lantai produksi."
+  },
+  {
+    "n": 7,
+    "h": "66eb5ed23d634e13",
+    "concept": "wordclass",
+    "format": "MCQ",
+    "prompt": "Di kalimat \"The new guests speak loudly.\", kata mana yang merupakan kata keterangan (adverb)?",
+    "options": [
+      "loudly",
+      "new",
+      "guests",
+      "speak"
+    ],
+    "answer": "loudly",
+    "why": "Loudly menjawab pertanyaan \"bagaimana mereka berbicara?\": dengan keras. Kata yang menjelaskan cara sebuah tindakan dilakukan disebut kata keterangan (adverb).",
+    "whyWrong": {
+      "new": "New menjelaskan orangnya (tamu baru), bukan cara mereka berbicara. Kata yang menjelaskan orang atau benda adalah kata sifat (adjective).",
+      "guests": "Guests menamai orang yang berbicara, jadi guests kata benda (noun).",
+      "speak": "Speak adalah tindakannya sendiri (berbicara), jadi speak kata kerja (verb). Yang dicari adalah kata yang menjelaskan tindakan itu."
+    },
+    "context": "Di restoran hotel: dua pelayan membicarakan meja di dekat jendela."
+  },
+  {
+    "n": 8,
+    "h": "e69e324bc2e888e5",
+    "concept": "wordclass",
+    "format": "MCQ",
+    "prompt": "Di kalimat \"The friendly visitors arrive together.\", kata mana yang merupakan kata keterangan (adverb)?",
+    "options": [
+      "together",
+      "friendly",
+      "visitors",
+      "arrive"
+    ],
+    "answer": "together",
+    "why": "Together menjawab pertanyaan \"bagaimana mereka datang?\": bersama-sama. Karena menjelaskan arrive, together adalah kata keterangan (adverb). Akhiran -ly memang sering menandai kata keterangan, tetapi yang menentukan tetap tugas katanya di kalimat.",
+    "whyWrong": {
+      "friendly": "Friendly menggoda karena berakhir -ly, tetapi yang dijelaskan adalah visitors: tamu yang ramah. Karena menjelaskan kata benda (noun), friendly kata sifat (adjective).",
+      "visitors": "Visitors menamai orang yang datang, jadi visitors kata benda (noun).",
+      "arrive": "Arrive adalah tindakannya (datang), jadi arrive kata kerja (verb), bukan kata yang menjelaskan tindakan itu."
+    },
+    "context": "Di meja penerima tamu: seorang petugas menyiapkan kartu pengunjung."
+  },
+  {
+    "n": 9,
+    "h": "66a46b6fcb004afb",
+    "concept": "wordclass",
+    "format": "MCQ",
+    "prompt": "Di kalimat mana report menjadi kata kerja (verb)?",
+    "options": [
+      "We report problems to the manager.",
+      "The report is on the desk.",
+      "The managers read every report."
+    ],
+    "answer": "We report problems to the manager.",
+    "why": "Di kalimat ini report adalah hal yang kami lakukan: melaporkan masalah. Karena menyatakan tindakan, report di sini kata kerja (verb), walau ejaannya sama dengan report yang berarti laporan.",
+    "whyWrong": {
+      "The report is on the desk.": "Di sini report adalah benda yang ada di atas meja (laporan), jadi report kata benda (noun). Kata kerja (verb) di kalimat ini adalah is.",
+      "The managers read every report.": "Tindakan di kalimat ini adalah read (membaca). Report adalah benda yang dibaca, jadi report kata benda (noun)."
+    },
+    "context": "Di pelatihan pegawai baru: pengajar menulis tiga kalimat di papan tulis."
+  },
+  {
+    "n": 10,
+    "h": "04d9afb69af3cb5b",
+    "concept": "wordclass",
+    "format": "WHY",
+    "prompt": "Kenapa plan adalah kata benda (noun) di \"The plan is new.\", tetapi kata kerja (verb) di \"The managers plan the tour.\"?",
+    "options": [
+      "Karena plan pertama menamai sesuatu, sedangkan plan kedua menyatakan tindakan para manajer",
+      "Karena plan pertama hanya satu, sedangkan plan kedua lebih dari satu",
+      "Karena plan pertama menjelaskan new, sedangkan plan kedua menjelaskan managers"
+    ],
+    "answer": "Karena plan pertama menamai sesuatu, sedangkan plan kedua menyatakan tindakan para manajer",
+    "why": "Di \"The plan is new.\", plan adalah hal yang dibicarakan: sebuah rencana. Di \"The managers plan the tour.\", plan adalah hal yang dilakukan para manajer: merencanakan. Ejaannya sama, tugasnya beda, jadi kelas katanya juga beda: kata benda (noun) lalu kata kerja (verb).",
+    "whyWrong": {
+      "Karena plan pertama hanya satu, sedangkan plan kedua lebih dari satu": "Yang lebih dari satu di kalimat kedua adalah managers. Plan di sana tidak dihitung sebagai benda sama sekali; ia tindakan merencanakan.",
+      "Karena plan pertama menjelaskan new, sedangkan plan kedua menjelaskan managers": "Arahnya terbalik di kalimat pertama: new yang menjelaskan plan. Di kalimat kedua, plan menyebut apa yang dilakukan managers, bukan seperti apa orangnya."
+    },
+    "context": "Di agen perjalanan: dua pegawai membandingkan dua kalimat di sebuah surel."
+  },
+  {
+    "n": 11,
+    "h": "fa6292c9a15a28cc",
+    "concept": "wordclass",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: kami menjadwalkan wawancara setiap minggu.",
+    "options": [
+      "We schedule interviews every week.",
+      "We are schedule interviews every week.",
+      "We the schedule interviews every week."
+    ],
+    "answer": "We schedule interviews every week.",
+    "why": "Bandingkan \"the schedule\" (jadwalnya, sebuah benda) dan \"we schedule\" (kami menjadwalkan, sebuah tindakan). Kalimat ini butuh tindakan, jadi schedule dipakai sebagai kata kerja (verb) langsung sesudah we.",
+    "whyWrong": {
+      "We are schedule interviews every week.": "Are sudah menjadi kata kerja (verb), lalu schedule sebagai tindakan ditaruh begitu saja sesudahnya, sehingga dua kata kerja bertabrakan. Untuk \"kami menjadwalkan\", schedule sendiri sudah menjadi kata kerjanya, tanpa are.",
+      "We the schedule interviews every week.": "The membuat schedule terbaca sebagai benda (jadwal itu), yaitu kata benda (noun). Akibatnya tidak ada kata kerja (verb) yang menyebut apa yang kami lakukan."
+    },
+    "context": "Di bagian personalia: seorang staf menjelaskan pekerjaan rutin timnya."
+  },
+  {
+    "n": 12,
+    "h": "588f5e9b2bd063d4",
+    "concept": "wordclass",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"The technicians inspect the machines careful.\"",
+    "options": [
+      "careful",
+      "The technicians",
+      "inspect",
+      "the machines"
+    ],
+    "answer": "careful",
+    "why": "Yang ingin dijelaskan adalah cara para teknisi memeriksa, yaitu dengan hati-hati. Untuk menjelaskan tindakan dipakai kata keterangan (adverb): carefully. Careful adalah kata sifat (adjective), yang menjelaskan orang atau benda, misalnya \"The technicians are careful.\"",
+    "whyWrong": {
+      "The technicians": "The technicians menamai orang yang memeriksa, dan bentuk jamaknya cocok dengan inspect, jadi bagian ini benar.",
+      "inspect": "Inspect menyatakan tindakan para teknisi (memeriksa). Kalimat ini memang butuh kata kerja (verb) di situ, jadi bagian ini benar.",
+      "the machines": "The machines menamai benda yang diperiksa, dan letaknya sesudah inspect sudah tepat, jadi bagian ini benar."
+    },
+    "context": "Di pabrik: seorang penyelia membaca ulang catatan kerja regunya."
+  },
+  {
+    "n": 13,
+    "h": "1c4fa7a15e36e3da",
+    "concept": "wordclass",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"The guests want a quickly reply from the hotel.\"",
+    "options": [
+      "quickly",
+      "The guests",
+      "want",
+      "from the hotel"
+    ],
+    "answer": "quickly",
+    "why": "Reply di sini berarti balasan, sebuah kata benda (noun). Yang menjelaskan kata benda adalah kata sifat (adjective), jadi seharusnya quick: \"a quick reply\". Quickly adalah kata keterangan (adverb), yang menjelaskan bagaimana sebuah tindakan dilakukan.",
+    "whyWrong": {
+      "The guests": "The guests menamai orang yang menginginkan sesuatu, dan bentuk jamaknya cocok dengan want, jadi bagian ini benar.",
+      "want": "Want menyatakan keinginan para tamu. Itu kata kerja (verb) yang dibutuhkan kalimat ini, jadi bagian ini benar.",
+      "from the hotel": "From the hotel memberi tahu balasan itu datang dari mana, dan susunannya sudah benar."
+    },
+    "context": "Di bagian reservasi: seorang pegawai memeriksa draf pesan untuk rekannya."
+  },
+  {
+    "n": 14,
+    "h": "0f1d22708c0a660e",
+    "concept": "wordclass",
+    "format": "WHY",
+    "prompt": "Kenapa \"The rules are clear.\" memakai clear, tetapi \"The managers explain the rules clearly.\" memakai clearly?",
+    "options": [
+      "Karena clear menjelaskan rules, sedangkan clearly menjelaskan cara tindakan explain dilakukan",
+      "Karena clear dipakai untuk benda, sedangkan clearly dipakai untuk orang",
+      "Karena clear dipakai di kalimat pendek, sedangkan clearly dipakai di kalimat panjang"
+    ],
+    "answer": "Karena clear menjelaskan rules, sedangkan clearly menjelaskan cara tindakan explain dilakukan",
+    "why": "Kalimat pertama memberi tahu seperti apa aturannya: jelas. Clear menjelaskan kata benda (noun) rules, jadi ia kata sifat (adjective). Kalimat kedua memberi tahu bagaimana para manajer menjelaskannya: dengan jelas. Clearly menjelaskan tindakan explain, jadi ia kata keterangan (adverb).",
+    "whyWrong": {
+      "Karena clear dipakai untuk benda, sedangkan clearly dipakai untuk orang": "Benda atau orang tidak berpengaruh. Clearly di kalimat kedua tidak menjelaskan managers sebagai orang, melainkan tindakan explain (menjelaskan).",
+      "Karena clear dipakai di kalimat pendek, sedangkan clearly dipakai di kalimat panjang": "Panjang kalimat tidak menentukan. \"They explain clearly.\" juga pendek, tetapi tetap memakai clearly karena yang dijelaskan adalah tindakan."
+    },
+    "context": "Di ruang pelatihan: seorang peserta membandingkan dua kalimat di buku catatannya."
+  },
+  {
+    "n": 15,
+    "h": "c44b964d68cd5dc1",
+    "concept": "wordclass",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: para petugas itu cepat, dan mereka bekerja dengan hati-hati.",
+    "options": [
+      "The clerks are quick, and they work carefully.",
+      "The clerks are quickly, and they work carefully.",
+      "The clerks are quick, and they work careful."
+    ],
+    "answer": "The clerks are quick, and they work carefully.",
+    "why": "Bagian pertama menjelaskan orangnya (para petugas cepat), jadi sesudah are dipakai kata sifat (adjective): quick. Bagian kedua menjelaskan cara mereka bekerja, jadi dipakai kata keterangan (adverb): carefully.",
+    "whyWrong": {
+      "The clerks are quickly, and they work carefully.": "Carefully sudah tepat, tetapi quickly tidak. Sesudah are, kalimat ini memberi tahu seperti apa petugasnya, jadi butuh kata sifat (adjective) quick, bukan kata keterangan (adverb) quickly.",
+      "The clerks are quick, and they work careful.": "Quick sudah tepat, tetapi careful tidak. Di bagian kedua yang dijelaskan adalah cara bekerja, yaitu sebuah tindakan, jadi butuh kata keterangan (adverb) carefully, bukan kata sifat (adjective) careful."
+    },
+    "context": "Di bank: seorang kepala cabang menulis penilaian tentang timnya."
+  }
+]

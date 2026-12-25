@@ -593,6 +593,44 @@
     "cocok": "\\b(and|both|either|neither|nor|or)\\b",
     "target": 8
    }
+  ],
+  "wordclass": [
+   {
+    "id": "kenal-noun",
+    "nama": "mengenali kata benda (noun)",
+    "cocok": "\\b(kata benda|noun)\\b",
+    "target": 12
+   },
+   {
+    "id": "kenal-verb",
+    "nama": "mengenali kata kerja (verb)",
+    "cocok": "\\b(kata kerja|verb)\\b",
+    "target": 12
+   },
+   {
+    "id": "kenal-adjective",
+    "nama": "mengenali kata sifat (adjective)",
+    "cocok": "\\b(kata sifat|adjective)\\b",
+    "target": 12
+   },
+   {
+    "id": "kenal-adverb",
+    "nama": "mengenali kata keterangan (adverb)",
+    "cocok": "\\b(kata keterangan|adverb)\\b",
+    "target": 12
+   },
+   {
+    "id": "dua-kelas",
+    "nama": "kata yang sama, kelas berbeda (a report / to report)",
+    "cocok": "\\b((a|the|to|will) (report|order|work|plan|offer|schedule|call|copy))\\b",
+    "target": 10
+   },
+   {
+    "id": "sifat-vs-keterangan",
+    "nama": "quick vs quickly",
+    "cocok": "\\b(quick|quickly|careful|carefully|slow|slowly|clear|clearly)\\b",
+    "target": 12
+   }
   ]
  }
 }
