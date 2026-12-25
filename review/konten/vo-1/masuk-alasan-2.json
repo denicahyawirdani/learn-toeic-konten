@@ -1,0 +1,42 @@
+[
+ {
+  "n": 1,
+  "h": "bcf21de099134b73",
+  "concept": "vocab_office",
+  "format": "MCQ",
+  "prompt": "The two letters are on my computer, but I need them on paper. Is the ____ ready?",
+  "options": [
+   "printer",
+   "stapler",
+   "cabinet",
+   "projector"
+  ],
+  "answer": "printer",
+  "why": "Suratnya masih di komputer dan perlu dipindahkan ke kertas. Printer adalah mesin yang mencetak teks atau gambar ke kertas.",
+  "whyWrong": {
+   "stapler": "Stapler menyatukan beberapa lembar kertas dengan jepitan logam kecil. Alat ini tidak bisa mengubah surat di komputer menjadi surat di kertas.",
+   "cabinet": "Cabinet adalah lemari untuk menyimpan barang, misalnya dokumen. Surat bisa disimpan di sana, tetapi tidak dicetak dengan lemari.",
+   "projector": "Projector menampilkan gambar di layar. Suratnya bisa terlihat di layar, tetapi tetap tidak ada di kertas."
+  },
+  "context": "Di kantor cabang: seorang pegawai baru meminta bantuan rekannya."
+ },
+ {
+  "n": 15,
+  "h": "02f408be50c81902",
+  "concept": "vocab_office",
+  "format": "WHY",
+  "prompt": "Kenapa surat kertas memakai \"Please enclose your receipt with the letter\", sedangkan surel memakai \"Please attach your receipt to the email\"?",
+  "options": [
+   "Karena di surat kuitansinya masuk ke amplop, sedangkan di surel berkasnya disambungkan ke pesan",
+   "Karena enclose dipakai untuk dokumen asli, sedangkan attach dipakai untuk salinan",
+   "Karena enclose berarti meminta kuitansi, sedangkan attach berarti mengirimkannya"
+  ],
+  "answer": "Karena di surat kuitansinya masuk ke amplop, sedangkan di surel berkasnya disambungkan ke pesan",
+  "why": "Cara kuitansinya (receipt) ikut terkirim berbeda. Enclose berarti memasukkan sesuatu ke amplop atau paket bersama surat. Attach berarti menyambungkan, dan di surel yang disambungkan ke pesan adalah berkasnya.",
+  "whyWrong": {
+   "Karena enclose dipakai untuk dokumen asli, sedangkan attach dipakai untuk salinan": "Salinan juga bisa dimasukkan ke amplop bersama surat, misalnya \"Please enclose a copy of the receipt\". Yang membedakan adalah cara dokumennya ikut, bukan asli atau salinannya.",
+   "Karena enclose berarti meminta kuitansi, sedangkan attach berarti mengirimkannya": "Kedua kalimat sama-sama meminta, karena keduanya berbentuk kalimat perintah; please hanya membuatnya lebih sopan. Arti enclose sendiri adalah memasukkan ke amplop atau paket, bukan meminta."
+  },
+  "context": "Di bagian keuangan: dua petugas membandingkan petunjuk penggantian biaya."
+ }
+]

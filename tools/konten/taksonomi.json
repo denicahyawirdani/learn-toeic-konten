@@ -52,6 +52,32 @@
     0.08,
     0.3
    ]
+  },
+  "urutan": {
+   "MCQ": [
+    0.3,
+    0.6
+   ],
+   "WHY": [
+    0.1,
+    0.3
+   ],
+   "ERROR": [
+    0.05,
+    0.2
+   ],
+   "REWRITE": [
+    0.2,
+    0.4
+   ],
+   "TYPE": [
+    0.0,
+    0.1
+   ],
+   "LISTEN": [
+    0.08,
+    0.25
+   ]
   }
  },
  "profil_konsep": {
@@ -61,7 +87,10 @@
   "vocab_workplace": "kosakata",
   "vocab_business": "kosakata",
   "wordfamily": "kosakata",
-  "phrasalverbs": "kosakata"
+  "phrasalverbs": "kosakata",
+  "wordorder": "urutan",
+  "vocab_office": "kosakata",
+  "vocab_shopping": "kosakata"
  },
  "kontras": {
   "_catatan": "Kata yang sering dipertukarkan. Soal dihitung membahas pasangan A/B bila A dan B sama-sama muncul di teksnya: prompt yang titik kosongnya sudah diisi kunci, say, pilihan, atau kunci (Format apa pun, bukan hanya WHY; jumlah WHY ditampilkan terpisah). Penjelasan why/whyWrong tidak dihitung. Target per pasangan, tanpa arah (A/B = B/A). 'pasangan' = hanya pasangan yang bermakna dipertukarkan yang masuk rekomendasi (mis. do vs doesn't tidak); matriks penuh tetap ditampilkan untuk dilihat.",
@@ -629,6 +658,196 @@
     "id": "sifat-vs-keterangan",
     "nama": "quick vs quickly",
     "cocok": "\\b(quick|quickly|careful|carefully|slow|slowly|clear|clearly)\\b",
+    "target": 12
+   }
+  ],
+  "wordorder": [
+   {
+    "id": "svo",
+    "nama": "subjek + kata kerja + objek",
+    "cocok": "\\b(subjek|subject|objek|object)\\b",
+    "target": 12
+   },
+   {
+    "id": "sifat-benda",
+    "nama": "kata sifat sebelum kata benda (a new report)",
+    "cocok": "\\b((a|an|the) (new|large|small|old|long|short|important|busy|modern|clean) \\w+)\\b",
+    "target": 15
+   },
+   {
+    "id": "frekuensi-posisi",
+    "nama": "posisi always/usually/never",
+    "cocok": "\\b(always|usually|often|never|sometimes)\\b",
+    "target": 12
+   },
+   {
+    "id": "tempat-waktu",
+    "nama": "tempat lalu waktu di akhir kalimat",
+    "cocok": "\\b(at|in|on) (the )?\\w+ (every|on|at|in) \\w+",
+    "target": 10
+   },
+   {
+    "id": "dua-objek",
+    "nama": "send the client a report / send a report to the client",
+    "cocok": "\\b((send|sends|give|gives|show|shows|offer|offers) (the|a|an|him|her|them|us|me))\\b",
+    "target": 10
+   }
+  ],
+  "whquestions": [
+   {
+    "id": "who-whose",
+    "nama": "who / whose: orang dan pemilik",
+    "cocok": "\\b(who|whose)\\b",
+    "target": 12
+   },
+   {
+    "id": "when-where",
+    "nama": "when / where: waktu dan tempat",
+    "cocok": "\\b(when|where)\\b",
+    "target": 15
+   },
+   {
+    "id": "why",
+    "nama": "why: alasan",
+    "cocok": "\\b(why)\\b",
+    "target": 10
+   },
+   {
+    "id": "how",
+    "nama": "how / how much / how long / how often",
+    "cocok": "\\bhow( much| many| long| often| far| soon)?\\b",
+    "target": 15
+   },
+   {
+    "id": "what-which",
+    "nama": "what / which: benda dan pilihan",
+    "cocok": "\\b(what|which)\\b",
+    "target": 12
+   },
+   {
+    "id": "bantu-sesudah-wh",
+    "nama": "kata tanya + do/does/did/is + subjek",
+    "cocok": "\\b(who|what|when|where|why|how)( \\w+)? (do|does|did|is|are|was|were|will|can) ",
+    "target": 15
+   },
+   {
+    "id": "tidak-langsung",
+    "nama": "pertanyaan tidak langsung (Do you know where ...)",
+    "cocok": "\\b(do you know|could you tell me|can you tell me) (who|what|when|where|why|how|if)\\b",
+    "target": 8
+   }
+  ],
+  "countability": [
+   {
+    "id": "tak-terhitung-kantor",
+    "nama": "equipment, furniture, information, advice",
+    "cocok": "\\b(equipment|furniture|information|advice|software|machinery|merchandise|stationery)\\b",
+    "target": 20
+   },
+   {
+    "id": "tanpa-s-tanpa-a",
+    "nama": "tidak memakai -s atau a/an",
+    "cocok": "\\b(equipments|furnitures|informations|advices|softwares|luggages|baggages|merchandises|an? (equipment|furniture|information|advice|luggage|baggage|merchandise|software))\\b(?! (store|desk|company|shop))",
+    "target": 15
+   },
+   {
+    "id": "satuan",
+    "nama": "a piece of / an item of / a sheet of",
+    "cocok": "\\b(pieces?|items?|sheets?|bottles?|cups?) of\\b",
+    "target": 12
+   },
+   {
+    "id": "some-any",
+    "nama": "some / any untuk keduanya",
+    "cocok": "\\b(some|any)\\b",
+    "target": 12
+   },
+   {
+    "id": "kerja-tunggal",
+    "nama": "The equipment is ... (kata kerja tunggal)",
+    "cocok": "\\b((equipment|furniture|information|advice|luggage|baggage|software|machinery|merchandise|stationery|news)( in the \\w+)? (is|was|has|needs|arrives))\\b",
+    "target": 10
+   },
+   {
+    "id": "pasangan-makna",
+    "nama": "job/work, suggestion/advice, machine/machinery",
+    "cocok": "\\b(jobs?|suggestions?|machines?|machinery)\\b",
+    "target": 10
+   }
+  ],
+  "vocab_office": [
+   {
+    "id": "bagian-surel",
+    "nama": "subject, recipient, attachment, sender",
+    "cocok": "\\b(recipients?|senders?|attachments?|subject line|signature)\\b",
+    "target": 15
+   },
+   {
+    "id": "mengirim",
+    "nama": "attach / enclose / forward / reply",
+    "cocok": "\\b(attach(ed|es)?|enclose[ds]?|forward(ed|s)?|repl(y|ied|ies))\\b",
+    "target": 20
+   },
+   {
+    "id": "dokumen",
+    "nama": "memo, document, folder, form, draft, correspondence",
+    "cocok": "\\b(memos?|documents?|folders?|forms?|drafts?|files?|correspondence)\\b",
+    "target": 15
+   },
+   {
+    "id": "alat-kantor",
+    "nama": "printer, photocopier, cabinet, stapler",
+    "cocok": "\\b(printers?|photocopiers?|copiers?|cabinets?|staplers?|projectors?)\\b",
+    "target": 15
+   },
+   {
+    "id": "perlengkapan",
+    "nama": "stationery, supplies, envelope, paper, letterhead",
+    "cocok": "\\b(stationery|supplies|envelopes?|paper|letterheads?|postage)\\b",
+    "target": 12
+   },
+   {
+    "id": "ungkapan-surel",
+    "nama": "I am writing to ... / Please find attached",
+    "cocok": "\\b(i am writing to|please find|look forward to|as requested|regarding)\\b",
+    "target": 12
+   }
+  ],
+  "vocab_shopping": [
+   {
+    "id": "retur",
+    "nama": "refund / exchange / return / replace",
+    "cocok": "\\b(refund(s|ed)?|exchange[ds]?|return(s|ed)?|replace(s|d|ments?)?)\\b",
+    "target": 20
+   },
+   {
+    "id": "harga-promo",
+    "nama": "discount, coupon, voucher",
+    "cocok": "\\b(discounts?|coupons?|vouchers?)\\b",
+    "target": 15
+   },
+   {
+    "id": "pesanan",
+    "nama": "in stock, out of stock, available",
+    "cocok": "\\b(in stock|out of stock|available)\\b",
+    "target": 15
+   },
+   {
+    "id": "masalah-barang",
+    "nama": "defective, faulty, damage, missing",
+    "cocok": "\\b(defective|faulty|damaged?|missing)\\b",
+    "target": 12
+   },
+   {
+    "id": "orang-tempat",
+    "nama": "cashier, clerk, aisle, checkout",
+    "cocok": "\\b(cashiers?|clerks?|aisles?|checkouts?)\\b",
+    "target": 12
+   },
+   {
+    "id": "layanan",
+    "nama": "complaint, satisfaction, delivery, assistance",
+    "cocok": "\\b(complaints?|satisf(ied|action)|deliver(y|ies|ed|s)?|assistance)\\b",
     "target": 12
    }
   ]

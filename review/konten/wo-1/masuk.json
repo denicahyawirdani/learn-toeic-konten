@@ -1,0 +1,185 @@
+[
+  {
+    "n": 1,
+    "h": "3da57905710fa983",
+    "format": "MCQ",
+    "prompt": "The clerks want a ____ for the office.",
+    "context": "Di bagian administrasi: dua petugas menulis daftar belanja kantor.",
+    "options": [
+      "new printer",
+      "printer new",
+      "printer is new"
+    ]
+  },
+  {
+    "n": 2,
+    "h": "085853545e081c48",
+    "format": "WHY",
+    "prompt": "Kenapa arti \"The technician assists the engineer.\" berbeda dari \"The engineer assists the technician.\", padahal katanya sama?",
+    "context": "Di bengkel perusahaan: seorang pegawai baru membandingkan dua kalimat di papan tulis.",
+    "options": [
+      "Karena assists berarti hal lain di kalimat kedua",
+      "Karena kalimat kedua adalah kalimat tanya (question)",
+      "Karena subjek (subject) dan objek (object) kedua kalimat itu bertukar tempat"
+    ]
+  },
+  {
+    "n": 3,
+    "h": "5348c860059c790c",
+    "format": "MCQ",
+    "prompt": "Di kalimat \"The technician repairs the old machines every week.\", bagian mana yang merupakan objek (object)?",
+    "context": "Di kelas pelatihan: pengajar menggarisbawahi beberapa bagian sebuah kalimat.",
+    "options": [
+      "The technician",
+      "repairs",
+      "the old machines",
+      "every week"
+    ]
+  },
+  {
+    "n": 4,
+    "h": "65c8d91985740ee3",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: para sopir mengantar paket setiap hari.",
+    "context": "Di perusahaan pengiriman: seorang pengawas menjelaskan pekerjaan timnya kepada tamu.",
+    "options": [
+      "The drivers deliver the parcels every day.",
+      "The parcels deliver the drivers every day.",
+      "The drivers the parcels deliver every day."
+    ]
+  },
+  {
+    "n": 5,
+    "h": "ec223080f9d0b40a",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"The new director has an office large on this floor.\"",
+    "context": "Di meja penerima tamu: seorang petugas membaca ulang catatan untuk tamu.",
+    "options": [
+      "an office large",
+      "The new director",
+      "has",
+      "on this floor"
+    ]
+  },
+  {
+    "n": 6,
+    "h": "558b1f6558826517",
+    "format": "WHY",
+    "prompt": "Kenapa \"a long contract\" benar, tetapi \"a contract long\" salah?",
+    "context": "Di kantor hukum: seorang asisten memeriksa terjemahan rekannya.",
+    "options": [
+      "Karena long lebih pendek daripada contract, jadi disebut dulu",
+      "Karena long adalah benda utamanya, jadi disebut dulu",
+      "Karena long menjelaskan contract, jadi tempatnya di depan contract"
+    ]
+  },
+  {
+    "n": 7,
+    "h": "5573ecaa0305b3dc",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: ruangan besar itu bersih, dan ada meja baru di dalamnya.",
+    "context": "Di hotel: seorang penyelia menulis catatan sesudah berkeliling.",
+    "options": [
+      "The large room is clean, and it has a table new.",
+      "The room large is clean, and it has a new table.",
+      "The large room is clean, and it has a new table."
+    ]
+  },
+  {
+    "n": 8,
+    "h": "5bfa52e6e6b2a644",
+    "format": "MCQ",
+    "prompt": "The manager ____ the rooms before lunch.",
+    "context": "Di hotel: dua pegawai membicarakan kebiasaan atasan mereka.",
+    "options": [
+      "always inspects",
+      "inspects always",
+      "is always inspects"
+    ]
+  },
+  {
+    "n": 9,
+    "h": "35d13fa49bead12a",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: pintu-pintu itu tidak pernah terbuka pada hari Minggu.",
+    "context": "Di gudang: seorang penjaga menjawab pertanyaan pengunjung.",
+    "options": [
+      "The doors are never open on Sundays.",
+      "Never the doors are open on Sundays.",
+      "The doors are open never on Sundays."
+    ]
+  },
+  {
+    "n": 10,
+    "h": "52d825605e68d094",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: para sopir selalu berhati-hati, dan mereka tidak pernah membuang waktu.",
+    "context": "Di perusahaan bus: seorang manajer menulis penilaian tentang timnya.",
+    "options": [
+      "The drivers are always careful, and they never waste time.",
+      "The drivers are always careful, and they waste never time.",
+      "The drivers always careful, and they never waste time."
+    ]
+  },
+  {
+    "n": 11,
+    "h": "7bb2e27a6bed34c8",
+    "format": "MCQ",
+    "prompt": "The engineers ____ every Monday.",
+    "context": "Di perusahaan konstruksi: seorang sekretaris mencatat kegiatan rutin timnya.",
+    "options": [
+      "the plan discuss at the office",
+      "discuss the plan at the office",
+      "discuss at the office the plan"
+    ]
+  },
+  {
+    "n": 12,
+    "h": "a9ffa45a09d204a8",
+    "format": "WHY",
+    "prompt": "Kenapa \"We inspect the boxes in the warehouse every morning.\" benar, tetapi \"We inspect in the warehouse the boxes every morning.\" salah?",
+    "context": "Di gudang: seorang penyelia memeriksa dua versi laporan pegawainya.",
+    "options": [
+      "Karena tempat tidak boleh disebut bersama waktu",
+      "Karena every morning tidak boleh ada di akhir kalimat",
+      "Karena in the warehouse memisahkan inspect dari objeknya (object), the boxes"
+    ]
+  },
+  {
+    "n": 13,
+    "h": "7ae2eb535309f211",
+    "format": "MCQ",
+    "prompt": "The hotel sends ____ every month.",
+    "context": "Di bagian pemasaran: seorang pegawai menyusun jadwal kerja tahunan.",
+    "options": [
+      "the guests a letter",
+      "a letter the guests",
+      "the guests a letter to"
+    ]
+  },
+  {
+    "n": 14,
+    "h": "e4836df647d2a51e",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"The guide gives the guests to a map at the station.\"",
+    "context": "Di agen perjalanan: seorang pegawai memeriksa teks untuk brosur.",
+    "options": [
+      "to a map",
+      "The guide",
+      "gives",
+      "at the station"
+    ]
+  },
+  {
+    "n": 15,
+    "h": "55234b8342bf22f1",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: perusahaan itu mengirim kontrak baru kepada pemasok.",
+    "context": "Di bagian pembelian: seorang staf menulis langkah kerja untuk rekannya.",
+    "options": [
+      "The company sends a new contract the supplier.",
+      "The company sends the supplier to a new contract.",
+      "The company sends a new contract to the supplier."
+    ]
+  }
+]
