@@ -209,10 +209,28 @@ def cmd_ringkas(d, tak, n_rek):
         for m in masalah: print(" -", m)
     cmd_rekom(d, tak, n_rek, None)
 
+MIN_LATIHAN = 5   # Content.MIN_ITEMS di app: Konsep dengan Soal latihan di bawah ini tampil "Segera hadir"
+
+def latihan_tulis(d):
+    """Soal latihan tulisan tangan per Konsep (bank, bukan Templat, bukan LISTEN, bukan Soal Bacaan/Set Dengar).
+    Apakah baris Templat ikut dihitung app belum terverifikasi (kode app tidak ada di repo ini); handoff dari sesi app melaporkan
+    reported, wordfamily, dan vocab_travel 'kosong' padahal punya Templat, jadi ini batas aman."""
+    c = Counter()
+    for q in d["bank"]:
+        if pensiun_kah(q) or q["format"] == "LISTEN" or q.get("reading") or q.get("listen"): continue
+        c[q["concept"]] += 1
+    return c
+
 def semua_rekom(d, tak):
     cs, dp, per = analisis(d, tak); by = {c["id"]: c for c in cs}
     out = []
     for c in cs: out += rekom_konsep(c, dp, per, tak, by)
+    lt = latihan_tulis(d)
+    for c in cs:
+        if lt[c["id"]] < MIN_LATIHAN:
+            keb = MIN_LATIHAN - lt[c["id"]]
+            out.append((skor("konsep", dp[c["id"]], keb), f"{c['id']}: hanya {lt[c['id']]} Soal latihan tulisan tangan; app butuh {MIN_LATIHAN} agar Konsep tampil di Belajar (baris Templat belum tentu dihitung app) -> tulis {keb}+ Soal MCQ/WHY/REWRITE tulisan tangan",
+                        keb, c["id"], "tulisan tangan"))
     out += rekom_kontras(ambil_item(d), tak, dp)
     out.sort(key=lambda x: -x[0])
     return out
