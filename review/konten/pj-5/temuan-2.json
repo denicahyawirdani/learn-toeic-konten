@@ -1,0 +1,11 @@
+[
+  {
+    "h": "60d16a5790a8c39f",
+    "tingkat": "ringan",
+    "jenis": "akurasi",
+    "kutipan": "pada kata pendek seperti stop dan plan huruf terakhirnya digandakan (stopped, planned)",
+    "masalah": "\"Kata pendek\" tidak tepat. Aturannya berlaku untuk kata satu suku kata berpola konsonan-vokal-konsonan, dan tidak berlaku untuk akhiran w, x, y. Fix, play, dan snow juga pendek tetapi tidak digandakan (fixed, played). Pemula bisa menulis \"fixxed\". Perlu syarat yang lebih jelas atau kata \"umumnya\" beserta contoh tidak digandakan.",
+    "ditangani": true,
+    "tindakan": "Syarat dibuat tepat: satu suku kata, satu vokal + satu huruf mati; w, x, y dikecualikan dengan contoh fixed dan played."
+  }
+]

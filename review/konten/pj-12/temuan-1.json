@@ -1,0 +1,29 @@
+[
+  {
+    "h": "8023bfa1091ed0ee",
+    "tingkat": "berat",
+    "jenis": "akurasi",
+    "kutipan": "Lihat kata sesudah titik kosong: ada kata benda (report), berarti dibutuhkan bentuk kepemilikan.",
+    "masalah": "Aturan mutlak yang salah pada pola umum: kata ganti objek bisa langsung diikuti kata benda (\"We sent them invoices\", \"Ms. Lee gave him feedback\"), jawabannya them/him, bukan their/his. Murid yang mengikuti hint ini akan salah.",
+    "ditangani": true,
+    "tindakan": "Hint tidak lagi memakai aturan \"ada kata benda berarti kepemilikan\"; kini bertanya milik siapa dan bentuk pemilik mana yang berdiri di depan benda. Ditambah paragraf dan contoh \"We sent them invoices\" (objek diikuti kata benda)."
+  },
+  {
+    "h": "8023bfa1091ed0ee",
+    "tingkat": "ringan",
+    "jenis": "akurasi",
+    "kutipan": "Sebagai pelaku, umumnya sebelum kata kerja ... bentuknya I, she, he, we, they",
+    "masalah": "'Pelaku' tidak tepat untuk subjek kalimat pasif atau subjek tanpa aksi (\"She was promoted\", \"He is tired\"); istilah yang tepat 'subjek'. Daftar tidak memuat you dan it (padahal it dibahas lewat its/it's); objek juga tanpa you/it.",
+    "ditangani": true,
+    "tindakan": "\"Pelaku\" diganti \"subjek\" yang dijelaskan; daftar subjek dan objek dilengkapi you dan it."
+  },
+  {
+    "h": "8023bfa1091ed0ee",
+    "tingkat": "ringan",
+    "jenis": "bingung",
+    "kutipan": "Sebelum kata benda (noun) ia menunjukkan pemilik (her report, our office)",
+    "masalah": "'Ia' tidak jelas merujuk ke apa, dan daftar possessive adjective lengkap (my, your, his, their, its) hanya di ringkasan. 'Cocokkan dengan orang atau benda yang diacu' tidak menjelaskan yang dicocokkan (jumlah, jenis kelamin, they untuk satu orang).",
+    "ditangani": true,
+    "tindakan": "\"Ia\" dihapus, daftar possessive adjective lengkap dipindah ke tujuan, dan cara mencocokkan (jumlah, he/she/it, they untuk satu orang) dijelaskan."
+  }
+]
