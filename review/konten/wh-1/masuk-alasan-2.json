@@ -1,0 +1,303 @@
+[
+  {
+    "n": 1,
+    "h": "7db52f3751b5b27e",
+    "concept": "whquestions",
+    "format": "MCQ",
+    "prompt": "\"____ did the new clerk arrive?\" \"Last Monday.\"",
+    "options": [
+      "When",
+      "Where",
+      "Why",
+      "Who"
+    ],
+    "answer": "When",
+    "why": "Lihat jawabannya: \"Last Monday\" (Senin lalu) adalah waktu. Kata tanya (question word) yang meminta waktu adalah when, jadi pertanyaannya \"When did the new clerk arrive?\"",
+    "whyWrong": {
+      "Where": "Where meminta tempat, jadi jawabannya seharusnya berupa lokasi, misalnya \"At the main office.\" Last Monday bukan tempat.",
+      "Why": "Why meminta alasan, jadi jawabannya seharusnya menjelaskan sebab, misalnya diawali because. Last Monday tidak menjelaskan sebab apa pun.",
+      "Who": "Who meminta orang, sedangkan orangnya sudah disebut di pertanyaan, yaitu the new clerk. Last Monday juga bukan nama orang."
+    },
+    "context": "Di ruang istirahat kantor: dua rekan kerja membicarakan seorang pegawai."
+  },
+  {
+    "n": 2,
+    "h": "b6149854465bf491",
+    "concept": "whquestions",
+    "format": "MCQ",
+    "prompt": "\"____ does the company keep the old files?\" \"In the basement.\"",
+    "options": [
+      "Where",
+      "When",
+      "Why",
+      "Who"
+    ],
+    "answer": "Where",
+    "why": "\"In the basement\" (di ruang bawah tanah) menyebut tempat. Kata tanya (question word) yang meminta tempat adalah where, jadi pertanyaannya \"Where does the company keep the old files?\"",
+    "whyWrong": {
+      "When": "When meminta waktu. Jawaban yang cocok misalnya \"Every Friday\", sedangkan In the basement adalah tempat. Kata in memang bisa dipakai untuk waktu (in the morning), tetapi basement bukan waktu.",
+      "Why": "Why meminta alasan perusahaan menyimpan berkas itu. In the basement hanya menyebut letaknya, tanpa alasan.",
+      "Who": "Who meminta orang. Yang menyimpan sudah disebut, yaitu the company, dan basement bukan orang."
+    },
+    "context": "Di bagian arsip: seorang pegawai baru bertanya kepada rekannya."
+  },
+  {
+    "n": 3,
+    "h": "631c48aa4da2646a",
+    "concept": "whquestions",
+    "format": "MCQ",
+    "prompt": "\"____ did the guests leave the room?\" \"Because it was too cold.\"",
+    "options": [
+      "Why",
+      "When",
+      "Where",
+      "Who"
+    ],
+    "answer": "Why",
+    "why": "Jawabannya diawali because (karena) dan menyebut sebab: ruangannya terlalu dingin. Kata tanya (question word) yang meminta alasan adalah why, jadi pertanyaannya \"Why did the guests leave the room?\"",
+    "whyWrong": {
+      "When": "When meminta waktu, jadi jawabannya seharusnya misalnya \"Last night.\" Jawaban di sini tidak menyebut waktu, melainkan sebab: it was too cold.",
+      "Where": "Where menggoda karena ada kata room, yaitu tempat. Namun tempat itu sudah disebut di pertanyaan, dan jawabannya menjelaskan sebab para tamu pergi, bukan lokasi.",
+      "Who": "Who meminta orang, sedangkan yang pergi sudah disebut, yaitu the guests. Jawabannya pun tidak menyebut orang lain."
+    },
+    "context": "Di meja resepsionis hotel: manajer berbicara dengan petugas yang bekerja semalam."
+  },
+  {
+    "n": 4,
+    "h": "654a7b7fea1a6d67",
+    "concept": "whquestions",
+    "format": "WHY",
+    "prompt": "Kenapa \"Yes, she did.\" tidak menjawab pertanyaan \"What did the client choose?\"",
+    "options": [
+      "Karena what meminta hal yang dipilih, bukan jawaban ya atau tidak",
+      "Karena did seharusnya dijawab dengan does",
+      "Karena jawabannya harus menyebut nama klien"
+    ],
+    "answer": "Karena what meminta hal yang dipilih, bukan jawaban ya atau tidak",
+    "why": "Bandingkan \"Did the client choose the desk?\" dan \"What did the client choose?\" Yang pertama bisa dijawab ya atau tidak. Yang kedua diawali kata tanya (question word) what, jadi yang diminta adalah hal yang dipilih, misalnya \"The large desk.\"",
+    "whyWrong": {
+      "Karena did seharusnya dijawab dengan does": "Did dan does tidak saling menjawab. Did menunjukkan waktu lampau, dan jawabannya pun tetap tentang waktu lampau. Yang kurang di jawaban itu adalah hal yang dipilih klien.",
+      "Karena jawabannya harus menyebut nama klien": "Nama klien diminta dengan who, misalnya \"Who is the client?\" Di sini kliennya sudah disebut di pertanyaan, dan yang belum diketahui adalah pilihannya."
+    },
+    "context": "Di toko mebel: seorang penyelia mendengar percakapan dua stafnya."
+  },
+  {
+    "n": 5,
+    "h": "476162467a9543c0",
+    "concept": "whquestions",
+    "format": "MCQ",
+    "prompt": "____ room did you choose, the east room or the west room?",
+    "options": [
+      "Which",
+      "Who",
+      "Where",
+      "When"
+    ],
+    "answer": "Which",
+    "why": "Penanya menyebut dua pilihan: the east room atau the west room. Untuk meminta orang memilih dari pilihan yang terbatas dipakai which (yang mana), dan which bisa langsung diikuti kata bendanya: which room.",
+    "whyWrong": {
+      "Who": "Who menanyakan orang dan tidak bisa langsung diikuti room. Yang harus dipilih di sini adalah ruangan, bukan orang.",
+      "Where": "Where menggoda karena room adalah tempat, tetapi where berdiri sendiri: \"Where is the room?\" Susunan where room tidak dipakai. Untuk memilih satu dari dua ruangan, kata yang diikuti room adalah which.",
+      "When": "When meminta waktu, misalnya hari pemakaian ruangan, dan tidak bisa langsung diikuti room. Kedua pilihan di akhir kalimat adalah ruangan, bukan waktu."
+    },
+    "context": "Di kantor pusat: seorang asisten menyiapkan rapat bersama rekannya."
+  },
+  {
+    "n": 6,
+    "h": "c902e92c30e1372e",
+    "concept": "whquestions",
+    "format": "MCQ",
+    "prompt": "\"____ laptop is this?\" \"It belongs to Ms. Tanaka.\"",
+    "options": [
+      "Whose",
+      "Who",
+      "Who's"
+    ],
+    "answer": "Whose",
+    "why": "\"It belongs to Ms. Tanaka\" berarti laptop itu milik Ms. Tanaka, jadi yang ditanyakan adalah pemiliknya. Kata tanya (question word) untuk pemilik adalah whose, dan bendanya langsung mengikutinya: whose laptop.",
+    "whyWrong": {
+      "Who": "Who menanyakan orangnya, misalnya \"Who is this?\" Who tidak menyatakan kepemilikan, jadi tidak bisa langsung diikuti laptop untuk arti \"laptop milik siapa\".",
+      "Who's": "Who's menggoda karena bunyinya sama dengan whose. Namun who's di sini singkatan dari who is, sehingga kalimatnya menjadi \"Who is laptop is this?\", yang tidak punya arti."
+    },
+    "context": "Di ruang rapat yang sudah kosong: seorang petugas kebersihan menemukan sesuatu di meja."
+  },
+  {
+    "n": 7,
+    "h": "0b02bceeb1d8a295",
+    "concept": "whquestions",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: menanyakan waktu mulai rapat.",
+    "options": [
+      "When does the meeting begin?",
+      "When the meeting begins?",
+      "When does the meeting begins?"
+    ],
+    "answer": "When does the meeting begin?",
+    "why": "Pertanyaan ya atau tidaknya adalah \"Does the meeting begin?\" Letakkan when di depannya: \"When does the meeting begin?\" Does ada sebelum the meeting, dan begin memakai bentuk dasar (base form), yaitu tanpa -s, karena tanda untuk subjek tunggal sudah ada di does.",
+    "whyWrong": {
+      "When the meeting begins?": "Susunan ini mengikuti bahasa Indonesia (\"Kapan rapatnya mulai?\"), yang tidak punya kata seperti does. Dalam bahasa Inggris, pertanyaan langsung ini butuh does sebelum the meeting.",
+      "When does the meeting begins?": "Does sudah ada di tempat yang tepat, tetapi begins masih memakai -s. Tanda untuk subjek tunggal cukup sekali, yaitu di does, jadi kata kerjanya kembali ke begin."
+    },
+    "context": "Di telepon: seorang klien berbicara dengan petugas kantor."
+  },
+  {
+    "n": 8,
+    "h": "eeb6c7ee2d2312c2",
+    "concept": "whquestions",
+    "format": "MCQ",
+    "prompt": "\"____ does the technician inspect the machines?\" \"Twice a month.\"",
+    "options": [
+      "How often",
+      "How long",
+      "How far",
+      "How many"
+    ],
+    "answer": "How often",
+    "why": "\"Twice a month\" berarti dua kali sebulan, jadi yang ditanyakan adalah seberapa sering pemeriksaan itu dilakukan. Untuk itu dipakai how often (seberapa sering).",
+    "whyWrong": {
+      "How long": "How long menanyakan lamanya, misalnya dijawab \"Two hours.\" Twice a month menyebut berapa kali, bukan berapa lama satu pemeriksaan berlangsung.",
+      "How far": "How far menanyakan jarak, misalnya dijawab \"Two kilometers.\" Tidak ada jarak di jawaban Twice a month.",
+      "How many": "How many menggoda karena twice berarti dua kali. Namun how many biasanya diikuti benda yang dihitung, misalnya \"How many machines\", dan di sini tidak ada benda sesudah titik kosong."
+    },
+    "context": "Di pabrik: seorang tamu berkeliling lantai produksi bersama penyelia."
+  },
+  {
+    "n": 9,
+    "h": "0a76e62f2a9eb3b1",
+    "concept": "whquestions",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"Who laptop did the technician repair yesterday?\"",
+    "options": [
+      "Who",
+      "did",
+      "repair",
+      "yesterday"
+    ],
+    "answer": "Who",
+    "why": "Yang diperbaiki teknisi adalah sebuah laptop, dan penanya ingin tahu pemiliknya. Kata tanya (question word) untuk pemilik yang bisa langsung diikuti bendanya adalah whose: \"Whose laptop did the technician repair yesterday?\" Who hanya menanyakan orangnya.",
+    "whyWrong": {
+      "did": "Did menunjukkan waktu lampau, cocok dengan yesterday, dan letaknya sebelum the technician sudah tepat. Bagian ini benar.",
+      "repair": "Repair memakai bentuk dasar (base form), yaitu bentuk tanpa tambahan apa pun. Itu memang yang dibutuhkan sesudah did, jadi bagian ini benar.",
+      "yesterday": "Yesterday (kemarin) menyebut waktu lampau dan cocok dengan did. Letaknya di akhir kalimat juga wajar, jadi bagian ini benar."
+    },
+    "context": "Di bagian teknologi informasi: seorang staf menulis pesan kepada rekannya."
+  },
+  {
+    "n": 10,
+    "h": "9af09eb785723c66",
+    "concept": "whquestions",
+    "format": "WHY",
+    "prompt": "Kenapa \"Where does the bus go?\" memakai does, tetapi \"Where is the bus?\" tidak?",
+    "options": [
+      "Karena go butuh does untuk membentuk pertanyaan, sedangkan is bisa pindah sendiri ke depan the bus",
+      "Karena does dipakai untuk tempat yang jauh, sedangkan is untuk tempat yang dekat",
+      "Karena the bus di kalimat pertama lebih dari satu, sedangkan di kalimat kedua hanya satu"
+    ],
+    "answer": "Karena go butuh does untuk membentuk pertanyaan, sedangkan is bisa pindah sendiri ke depan the bus",
+    "why": "Mulai dari kalimat biasanya. Dari \"The bus is at the airport.\", is cukup dipindah ke depan the bus: \"Where is the bus?\" Dari \"The bus goes to the airport.\", goes tidak bisa dipindah begitu saja, jadi dipakai kata kerja bantu (auxiliary verb) does, yaitu kata yang membantu membentuk pertanyaan: \"Where does the bus go?\"",
+    "whyWrong": {
+      "Karena does dipakai untuk tempat yang jauh, sedangkan is untuk tempat yang dekat": "Jarak tidak berpengaruh. \"Where is the airport?\" memakai is walau bandaranya jauh. Yang menentukan adalah kata kerjanya: go atau is.",
+      "Karena the bus di kalimat pertama lebih dari satu, sedangkan di kalimat kedua hanya satu": "The bus tunggal di kedua kalimat. Bentuk does dan is justru dua-duanya cocok untuk satu bus. Untuk lebih dari satu bus, yang dipakai do dan are."
+    },
+    "context": "Di lobi hotel: seorang tamu membaca buku percakapan sambil menunggu kendaraan."
+  },
+  {
+    "n": 11,
+    "h": "11beca887ead6482",
+    "concept": "whquestions",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"How often is the warehouse from the main office?\"",
+    "options": [
+      "How often",
+      "is",
+      "the warehouse",
+      "from the main office"
+    ],
+    "answer": "How often",
+    "why": "Susunan is the warehouse from the main office menanyakan jarak dari kantor pusat ke gudang. Untuk jarak dipakai how far (seberapa jauh): \"How far is the warehouse from the main office?\" How often menanyakan seberapa sering sesuatu terjadi, sedangkan letak gudang bukan kejadian yang berulang.",
+    "whyWrong": {
+      "is": "Is cocok dengan the warehouse yang tunggal, dan letaknya sebelum the warehouse sudah tepat untuk pertanyaan. Bagian ini benar.",
+      "the warehouse": "The warehouse (gudang) adalah tempat yang ditanyakan, dan letaknya sesudah is sudah tepat. Bagian ini benar.",
+      "from the main office": "From the main office memberi tahu titik awalnya, yaitu kantor pusat. Susunannya sudah benar."
+    },
+    "context": "Di perusahaan pengiriman: seorang pegawai baru menulis pertanyaan untuk atasannya."
+  },
+  {
+    "n": 12,
+    "h": "b984cd60d13c2a82",
+    "concept": "whquestions",
+    "format": "MCQ",
+    "prompt": "\"____ was the training session?\" \"Three hours.\"",
+    "options": [
+      "How long",
+      "When",
+      "How often",
+      "How many"
+    ],
+    "answer": "How long",
+    "why": "\"Three hours\" berarti tiga jam, yaitu lamanya pelatihan. Untuk menanyakan lamanya sesuatu dipakai how long (berapa lama): \"How long was the training session?\"",
+    "whyWrong": {
+      "When": "When menggoda karena hours berhubungan dengan waktu. Namun when menanyakan kapan pelatihannya, misalnya dijawab \"At three o'clock.\" atau \"Last Friday.\" Three hours menyebut lamanya, bukan kapan.",
+      "How often": "How often menanyakan seberapa sering, misalnya dijawab \"Every week.\" Three hours tidak menyebut berapa kali pelatihan diadakan.",
+      "How many": "How many menanyakan jumlah benda yang bisa dihitung, misalnya \"How many hours?\" atau \"How many people came?\" Pertanyaan ini bukan menanyakan jumlah, melainkan berapa lama pelatihan berlangsung, dan untuk itu dipakai how long."
+    },
+    "context": "Di kantin perusahaan: dua pegawai mengobrol sesudah makan siang."
+  },
+  {
+    "n": 13,
+    "h": "8e9e8746a9f386ad",
+    "concept": "whquestions",
+    "format": "WHY",
+    "prompt": "Kenapa urutannya \"Do you know where the manager is?\", bukan \"Do you know where is the manager?\"",
+    "options": [
+      "Karena yang berbentuk pertanyaan sudah Do you know, jadi sesudah where urutannya seperti kalimat biasa",
+      "Karena kata is harus menjadi kata terakhir di semua pertanyaan",
+      "Karena where di kalimat ini tidak menanyakan tempat"
+    ],
+    "answer": "Karena yang berbentuk pertanyaan sudah Do you know, jadi sesudah where urutannya seperti kalimat biasa",
+    "why": "Bandingkan \"Where is the manager?\" dan \"Do you know where the manager is?\" Di pertanyaan pertama, is pindah ke depan the manager untuk membentuk pertanyaan. Di yang kedua, tugas itu sudah dilakukan Do you know, jadi sesudah where urutannya kembali seperti kalimat biasa: the manager dulu, baru is. Bentuk ini disebut pertanyaan tidak langsung (indirect question).",
+    "whyWrong": {
+      "Karena kata is harus menjadi kata terakhir di semua pertanyaan": "Is tidak harus di akhir. Di \"Where is the manager?\", is ada di tengah dan kalimatnya benar. Di pertanyaan tidak langsung pun masih bisa ada kata sesudahnya, misalnya \"Do you know where the manager is today?\"",
+      "Karena where di kalimat ini tidak menanyakan tempat": "Where tetap menanyakan tempat di kalimat ini, yaitu keberadaan manajer. Yang berubah hanya urutan the manager dan is."
+    },
+    "context": "Di meja penerima tamu: seorang petugas berlatih menyapa pengunjung dengan sopan."
+  },
+  {
+    "n": 14,
+    "h": "7d5d93758f231b95",
+    "concept": "whquestions",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: bertanya dengan sopan kapan pesawatnya tiba tadi malam.",
+    "options": [
+      "Do you know when the plane arrived last night?",
+      "Do you know when did the plane arrive last night?",
+      "Do you know when the plane arrive last night?"
+    ],
+    "answer": "Do you know when the plane arrived last night?",
+    "why": "Pertanyaan langsungnya \"When did the plane arrive last night?\" Sesudah Do you know, urutannya kembali seperti kalimat biasa, \"The plane arrived last night.\", jadi did tidak dipakai lagi dan waktu lampaunya terlihat di arrived. Bentuk ini disebut pertanyaan tidak langsung (indirect question).",
+    "whyWrong": {
+      "Do you know when did the plane arrive last night?": "When did the plane arrive memang benar sebagai pertanyaan yang berdiri sendiri. Di sini pertanyaannya sudah dibentuk oleh Do you know, jadi did tidak dipakai lagi sesudah when.",
+      "Do you know when the plane arrive last night?": "Did sudah tepat dihilangkan, tetapi tanda lampaunya ikut hilang. Karena kejadiannya last night (tadi malam) dan tidak ada did, kata kerjanya harus memakai bentuk lampau (simple past): arrived."
+    },
+    "context": "Di bandara: seorang penjemput mendekati meja informasi pagi ini."
+  },
+  {
+    "n": 15,
+    "h": "b8e4c698426f6b2d",
+    "concept": "whquestions",
+    "format": "WHY",
+    "prompt": "Kenapa \"Who helped the client?\" tanpa did, tetapi \"Who did the client help?\" memakai did?",
+    "options": [
+      "Karena di kalimat pertama who adalah orang yang membantu, sedangkan di kalimat kedua the client yang membantu",
+      "Karena kalimat pertama tentang waktu sekarang, sedangkan kalimat kedua tentang waktu lampau",
+      "Karena di kalimat pertama who menanyakan orang, sedangkan di kalimat kedua who menanyakan benda"
+    ],
+    "answer": "Karena di kalimat pertama who adalah orang yang membantu, sedangkan di kalimat kedua the client yang membantu",
+    "why": "Tanyakan siapa yang membantu. Di \"Who helped the client?\", orang yang membantu adalah who, jadi who menjadi subjek (subject), yaitu pelaku di kalimat ini. Susunannya seperti \"Anna helped the client.\", tanpa did. Di \"Who did the client help?\", yang membantu adalah the client, dan who adalah orang yang dibantu. Karena ada subjek lain sesudah kata tanya, did diletakkan sebelum subjek itu.",
+    "whyWrong": {
+      "Karena kalimat pertama tentang waktu sekarang, sedangkan kalimat kedua tentang waktu lampau": "Dua-duanya tentang waktu lampau. Di kalimat pertama tandanya ada di helped, dan di kalimat kedua ada di did.",
+      "Karena di kalimat pertama who menanyakan orang, sedangkan di kalimat kedua who menanyakan benda": "Who menanyakan orang di kedua kalimat: orang yang membantu, lalu orang yang dibantu. Untuk benda biasanya dipakai what."
+    },
+    "context": "Di bagian penjualan: seorang staf memeriksa dua catatan yang mirip."
+  }
+]
