@@ -1,0 +1,312 @@
+[
+  {
+    "concept": "simplepresent",
+    "format": "LISTEN",
+    "diff": 1000,
+    "prompt": "Dengarkan, lalu pilih kalimat yang kamu dengar.",
+    "options": [
+      "Does he like the new schedule?",
+      "He doesn't like the new schedule.",
+      "They don't like the new schedule."
+    ],
+    "why": "Kalimat yang diucapkan memakai they dan don't. Don't (do + not) dipakai untuk I, you, we, they dan subjek jamak lain, sedangkan doesn't (does + not) dipakai untuk he, she, it dan subjek tunggal lain.",
+    "whyWrong": {
+      "He doesn't like the new schedule.": "Kalimat ini memakai he doesn't. Yang kamu dengar they don't: subjeknya they, bukan he, jadi kata bantunya bukan doesn't.",
+      "Does he like the new schedule?": "Ini kalimat tanya (dimulai Does he ...?). Yang kamu dengar kalimat pernyataan negatif (they don't ...), bukan pertanyaan."
+    },
+    "say": "They don't like the new schedule.",
+    "part": 2,
+    "context": "Di ruang kerja: dua rekan berbincang tentang jadwal baru.",
+    "answer": "They don't like the new schedule."
+  },
+  {
+    "concept": "vocab_travel",
+    "format": "WHY",
+    "diff": 1100,
+    "prompt": "Mengapa tamu hotel yang baru tiba di kota asing sering menemui \"concierge\" di meja layanan tamu?",
+    "options": [
+      "Karena concierge adalah tamu yang paling lama menginap di hotel",
+      "Karena concierge adalah petugas yang bertugas memarkir mobil tamu",
+      "Karena concierge adalah nama jenis kamar hotel yang paling mahal",
+      "Karena concierge adalah petugas hotel yang membantu tamu dengan pemesanan, tur, dan permintaan lain"
+    ],
+    "why": "Concierge (kata benda, noun) adalah petugas layanan tamu di hotel. Ia membantu memesankan tiket, restoran, tur, dan transportasi, jadi tamu yang butuh bantuan semacam itu menemuinya.",
+    "whyWrong": {
+      "Karena concierge adalah petugas yang bertugas memarkir mobil tamu": "Memarkirkan mobil tamu adalah tugas valet (petugas parkir). Concierge bekerja di meja layanan tamu dan mengurus pemesanan serta informasi.",
+      "Karena concierge adalah tamu yang paling lama menginap di hotel": "Concierge adalah pekerja hotel, bukan tamu, dan tidak ada hubungannya dengan lama menginap.",
+      "Karena concierge adalah nama jenis kamar hotel yang paling mahal": "Concierge adalah orang (petugas), bukan nama kamar. Nama jenis kamar contohnya suite, yaitu kamar besar dengan ruang tamu terpisah."
+    },
+    "context": "Meja depan hotel: seorang tamu bisnis baru tiba di kota yang belum ia kenal.",
+    "answer": "Karena concierge adalah petugas hotel yang membantu tamu dengan pemesanan, tur, dan permintaan lain"
+  },
+  {
+    "concept": "vocab_travel",
+    "format": "MCQ",
+    "diff": 950,
+    "prompt": "Students on a tight budget often stay in a ____, sharing a room with other travelers to save money.",
+    "options": [
+      "cruise",
+      "resort",
+      "hostel",
+      "landmark"
+    ],
+    "why": "Hostel (kata benda, noun) adalah losmen atau asrama murah tempat pelancong menginap, sering berbagi kamar. Petunjuknya: anggaran ketat, berbagi kamar, dan hemat uang.",
+    "whyWrong": {
+      "resort": "Resort adalah tempat liburan yang lengkap dan biasanya mahal; ini tidak cocok dengan anggaran ketat dan kamar bersama.",
+      "cruise": "Cruise adalah pelayaran wisata dengan kapal besar, umumnya paket yang mahal. Ini bukan tempat menginap hemat untuk berbagi kamar dengan pelancong lain, sedangkan kalimat ini membicarakan penginapan murah.",
+      "landmark": "Landmark adalah bangunan atau tempat terkenal untuk dilihat, bukan tempat menginap."
+    },
+    "context": "Biro perjalanan kampus: seorang mahasiswa bertanya soal penginapan murah untuk liburan semester.",
+    "answer": "hostel"
+  },
+  {
+    "concept": "vocab_travel",
+    "format": "MCQ",
+    "diff": 1200,
+    "prompt": "We chose the longer, ____ route along the coast so the clients could enjoy the views on the way to the factory.",
+    "options": [
+      "scene",
+      "scenically",
+      "scenery",
+      "scenic"
+    ],
+    "why": "Titik kosong berada sebelum kata benda route dan setelah longer, jadi dibutuhkan kata sifat (adjective) yang menerangkan rute. Scenic berarti berpemandangan indah, sesuai dengan rute pantai yang dipilih supaya klien menikmati pemandangan.",
+    "whyWrong": {
+      "scene": "Scene adalah kata benda (noun) yang berarti adegan atau tempat kejadian. Scene route tidak berarti rute berpemandangan indah; sifat itu butuh kata sifat (adjective).",
+      "scenery": "Scenery adalah kata benda (noun) yang berarti pemandangan alam itu sendiri. Scenery route tidak berarti rute yang berpemandangan indah; untuk menerangkan sifat rute dipakai kata sifat scenic.",
+      "scenically": "Scenically adalah kata keterangan (adverb) yang menerangkan kata kerja atau kata sifat, bukan kata benda. Di depan route yang menerangkan rute dibutuhkan kata sifat (adjective), bukan adverb."
+    },
+    "context": "Perjalanan dinas: koordinator acara menyusun rute kunjungan klien ke pabrik.",
+    "answer": "scenic"
+  },
+  {
+    "concept": "vocab_travel",
+    "format": "MCQ",
+    "diff": 1100,
+    "prompt": "The cargo ship's ____ from Jakarta to Rotterdam takes about four weeks.",
+    "options": [
+      "hostel",
+      "voyage",
+      "postcard",
+      "runway"
+    ],
+    "why": "Voyage (kata benda, noun) adalah pelayaran atau perjalanan panjang lewat laut. Kalimat ini membicarakan kapal kargo yang menempuh jarak jauh dalam empat minggu.",
+    "whyWrong": {
+      "runway": "Runway adalah landasan pacu pesawat; kapal tidak berlayar dari Jakarta ke Rotterdam lewat landasan pacu.",
+      "postcard": "Postcard adalah kartu pos yang dikirim lewat pos. Ia bukan perjalanan atau pelayaran, jadi tidak cocok sebagai hal yang ditempuh kapal kargo dari Jakarta ke Rotterdam.",
+      "hostel": "Hostel adalah tempat menginap, bukan perjalanan yang ditempuh kapal dari satu pelabuhan ke pelabuhan lain."
+    },
+    "context": "Kantor logistik: seorang staf memperkirakan jadwal tiba barang impor dari Asia ke Eropa.",
+    "answer": "voyage"
+  },
+  {
+    "concept": "vocab_travel",
+    "format": "WHY",
+    "diff": 1000,
+    "prompt": "Mengapa pelancong yang menyetir antarkota semalaman sering memilih \"motel\" untuk bermalam?",
+    "options": [
+      "Karena motel adalah kata kerja (verb) yang berarti memarkir mobil",
+      "Karena motel adalah kapal kecil untuk berlayar di sungai",
+      "Karena motel adalah bandara kecil di tepi jalan",
+      "Karena motel adalah penginapan untuk pelancong berkendara yang menyediakan tempat parkir mobil"
+    ],
+    "why": "Motel (kata benda, noun) adalah penginapan untuk pelancong berkendara; kata ini lahir dari gabungan motor dan hotel. Umumnya tamu bisa memarkir mobil dekat kamarnya, jadi cocok untuk perjalanan darat.",
+    "whyWrong": {
+      "Karena motel adalah kapal kecil untuk berlayar di sungai": "Kapal kecil bukan arti motel; motel adalah tempat menginap di darat.",
+      "Karena motel adalah bandara kecil di tepi jalan": "Bandara adalah airport; motel adalah penginapan dan tidak dipakai untuk pesawat.",
+      "Karena motel adalah kata kerja (verb) yang berarti memarkir mobil": "Motel adalah kata benda (noun), bukan kata kerja (verb); arti memarkir tidak ada pada kata ini."
+    },
+    "context": "Perjalanan darat antarkota: dua rekan kerja kelelahan setelah seharian di jalan raya dan mencari tempat bermalam.",
+    "answer": "Karena motel adalah penginapan untuk pelancong berkendara yang menyediakan tempat parkir mobil"
+  },
+  {
+    "concept": "vocab_travel",
+    "format": "MCQ",
+    "diff": 1200,
+    "prompt": "Heavy traffic is expected at the ____ crossing this weekend, so please allow extra time.",
+    "options": [
+      "border",
+      "bordering",
+      "bordered",
+      "borders'"
+    ],
+    "why": "Border (kata benda, noun) adalah perbatasan antarnegara, dan border crossing adalah pos lintas batas. Di sini kata benda border menerangkan kata benda crossing dan berbentuk tunggal; ini frasa tetap yang harus dikenali sebagai satu kesatuan.",
+    "whyWrong": {
+      "bordering": "Bordering adalah bentuk -ing dari kata kerja (verb) border yang berarti berbatasan dengan. Bordering crossing terbaca penyeberangan yang berbatasan dengan sesuatu, bukan nama pos lintas batas.",
+      "bordered": "Bordered adalah bentuk lampau dari kata kerja (verb) border yang berarti dibatasi atau diberi tepi. Bordered crossing terbaca penyeberangan yang diberi tepi, bukan nama pos lintas batas.",
+      "borders'": "Borders' adalah bentuk kepemilikan jamak (plural possessive, milik beberapa perbatasan). Borders' crossing berarti penyeberangan milik beberapa perbatasan, bukan nama pos lintas batas, yaitu border crossing."
+    },
+    "context": "Di jalan raya: seorang sopir truk membaca peringatan lalu lintas akhir pekan.",
+    "answer": "border"
+  },
+  {
+    "concept": "simplepresent",
+    "format": "MCQ",
+    "diff": 1050,
+    "prompt": "My manager ____ usually work late, so the office is quiet after six.",
+    "options": [
+      "do",
+      "does",
+      "doesn't",
+      "don't"
+    ],
+    "why": "Kantor sepi setelah pukul enam, jadi manajer biasanya tidak lembur. My manager tunggal: doesn't (does + not). Usually adalah kata keterangan (adverb) yang berarti biasanya, dan diletakkan sebelum kata kerja work.",
+    "whyWrong": {
+      "does": "Does usually work berarti ia biasanya lembur, padahal kantor sepi setelah pukul enam.",
+      "don't": "Don't dipakai untuk I, you, we, they dan subjek jamak; my manager satu orang, jadi doesn't.",
+      "do": "Do dipakai untuk I, you, we, they dan subjek jamak, dan tanpa not bermakna positif; my manager tunggal dan maknanya negatif."
+    },
+    "context": "Di kantor akuntan: staf baru menanyakan kenapa lantai kosong sore hari.",
+    "answer": "doesn't"
+  },
+  {
+    "concept": "simplepresent",
+    "format": "REWRITE",
+    "diff": 1050,
+    "prompt": "Mana kalimat yang benar? Posisi: kamu memberi tahu panitia bahwa dua rekanmu tidak hadir di rapat mingguan.",
+    "options": [
+      "My two colleagues don't attends the weekly meeting.",
+      "My two colleagues doesn't attend the weekly meeting.",
+      "My two colleagues don't attend the weekly meeting."
+    ],
+    "why": "Subjek jamak (two colleagues) memakai don't (do + not), dan kata kerja utama tetap bentuk dasar attend.",
+    "whyWrong": {
+      "My two colleagues doesn't attend the weekly meeting.": "My two colleagues jamak (dua orang), jadi don't. Doesn't dipakai untuk he, she, it dan subjek tunggal.",
+      "My two colleagues don't attends the weekly meeting.": "Setelah kata bantu (auxiliary) don't, kata kerja utama memakai bentuk dasar (base form), jadi don't attend. Bentuk -s pada attends tidak dipakai di sini."
+    },
+    "context": "Di ruang rapat: notulis memeriksa daftar hadir mingguan.",
+    "answer": "My two colleagues don't attend the weekly meeting."
+  },
+  {
+    "concept": "simplepresent",
+    "format": "REWRITE",
+    "diff": 1100,
+    "prompt": "Mana kalimat yang benar? Posisi: kamu menulis bahwa para sopir tidak bekerja pada hari libur nasional.",
+    "options": [
+      "The drivers doesn't work on public holidays.",
+      "The drivers don't work on public holidays.",
+      "The drivers don't works on public holidays."
+    ],
+    "why": "Subjek jamak (the drivers) memakai don't (do + not), dan kata kerja utama tetap bentuk dasar work.",
+    "whyWrong": {
+      "The drivers doesn't work on public holidays.": "The drivers lebih dari satu orang (jamak), jadi don't. Doesn't dipakai untuk he, she, it dan subjek tunggal.",
+      "The drivers don't works on public holidays.": "Setelah kata bantu (auxiliary) don't, kata kerja utama memakai bentuk dasar (base form), jadi don't work. Bentuk -s pada works tidak dipakai di sini."
+    },
+    "context": "Di bagian transportasi: staf menulis pengumuman jadwal operasional.",
+    "answer": "The drivers don't work on public holidays."
+  },
+  {
+    "concept": "past",
+    "format": "MCQ",
+    "diff": 950,
+    "prompt": "Yesterday our manager ____ attend the meeting because she was sick.",
+    "options": [
+      "doesn't",
+      "didn't",
+      "don't",
+      "did"
+    ],
+    "why": "Yesterday menandai masa lalu, jadi dibutuhkan bentuk lampau did. Karena ia sakit, maknanya negatif: didn't (did + not) + bentuk dasar attend. Didn't dipakai untuk semua subjek.",
+    "whyWrong": {
+      "doesn't": "Doesn't adalah bentuk kini (does + not); yesterday menunjukkan kejadian sudah lewat.",
+      "don't": "Don't adalah bentuk kini (do + not); yesterday menunjukkan kejadian sudah lewat, jadi dibutuhkan bentuk lampau didn't. Jumlah subjek tidak menentukan; didn't dipakai untuk semua subjek.",
+      "did": "Did attend berarti ia hadir, padahal ia sakit; maknanya harus negatif."
+    },
+    "context": "Di kantor: seorang staf HR menjelaskan catatan kehadiran kemarin.",
+    "answer": "didn't"
+  },
+  {
+    "concept": "past",
+    "format": "MCQ",
+    "diff": 1000,
+    "prompt": "____ the technician fix the elevator yesterday?",
+    "options": [
+      "Does",
+      "Do",
+      "Did",
+      "Was"
+    ],
+    "why": "Yesterday menandai masa lalu, jadi pertanyaan memakai Did di depan, dan fix tetap bentuk dasar. Did dipakai untuk semua subjek.",
+    "whyWrong": {
+      "Does": "Does adalah bentuk kini untuk he, she, it; yesterday menunjukkan kejadian yang sudah lewat.",
+      "Do": "Do adalah bentuk kini; yesterday menunjukkan kejadian yang sudah lewat, jadi dibutuhkan bentuk lampau Did. Jumlah subjek tidak menentukan; Did dipakai untuk semua subjek.",
+      "Was": "Was adalah bentuk lampau dari be dan tidak dipakai di depan kata kerja bentuk dasar fix; Was the technician fix tidak gramatikal."
+    },
+    "context": "Di gedung perkantoran: petugas keamanan menanyakan perbaikan lift.",
+    "answer": "Did"
+  },
+  {
+    "concept": "past",
+    "format": "MCQ",
+    "diff": 1100,
+    "prompt": "The warehouse ____ receive the shipment on Monday, so the clerk phoned the supplier to ask where it was.",
+    "options": [
+      "does",
+      "doesn't",
+      "did",
+      "didn't"
+    ],
+    "why": "Petugas menelepon pemasok untuk menanyakan di mana kiriman itu, jadi kiriman tidak diterima (negatif), dan phoned menandai kejadian lampau. Maka didn't (did + not) + bentuk dasar receive.",
+    "whyWrong": {
+      "doesn't": "Doesn't adalah bentuk kini (does + not); kalimatnya membicarakan kejadian yang sudah lewat, ditandai clerk phoned.",
+      "does": "Does bentuk kini dan bermakna positif; kejadiannya sudah lewat dan maknanya negatif.",
+      "did": "Did receive berarti kiriman diterima, padahal petugas menelepon untuk menanyakan di mana kiriman itu; maknanya jadi bertentangan."
+    },
+    "context": "Di gudang: supervisor menceritakan kejadian hari Senin.",
+    "answer": "didn't"
+  },
+  {
+    "concept": "past",
+    "format": "WHY",
+    "diff": 1000,
+    "prompt": "Kenapa \"The clerk doesn't ship parcels on Sundays\" memakai doesn't, sedangkan \"The clerk didn't ship the parcel yesterday\" memakai didn't?",
+    "options": [
+      "Karena didn't dipakai untuk kata kerja tak beraturan",
+      "Karena kalimat pertama kebiasaan kini (doesn't), sedangkan kalimat kedua kejadian yang sudah lewat (didn't)",
+      "Karena parcels jamak dan parcel tunggal"
+    ],
+    "why": "Bandingkan: Sundays (kebiasaan berulang, kini) dan yesterday (satu kejadian lampau). Subjek sama, kata kerja ship tetap bentuk dasar; yang berubah hanya bantunya: doesn't atau didn't.",
+    "whyWrong": {
+      "Karena parcels jamak dan parcel tunggal": "Jumlah benda tidak memilih kata bantu; subjek kedua kalimat sama (the clerk), yang beda hanya waktunya.",
+      "Karena didn't dipakai untuk kata kerja tak beraturan": "Jenis kata kerja tidak memilih didn't. Kata kerja beraturan maupun tak beraturan memakai didn't untuk kejadian lampau, dan ship di kedua kalimat sama-sama tetap bentuk dasar; yang berbeda hanya waktunya."
+    },
+    "context": "Di bagian pengiriman: staf menjelaskan aturan dan insiden kepada atasan.",
+    "answer": "Karena kalimat pertama kebiasaan kini (doesn't), sedangkan kalimat kedua kejadian yang sudah lewat (didn't)"
+  },
+  {
+    "concept": "past",
+    "format": "REWRITE",
+    "diff": 1000,
+    "prompt": "Mana kalimat yang benar? Posisi: kamu menulis bahwa pemasok tidak mengirim barang kemarin.",
+    "options": [
+      "The supplier doesn't ship the goods yesterday.",
+      "The supplier didn't ship the goods yesterday.",
+      "The supplier didn't shipped the goods yesterday."
+    ],
+    "why": "Yesterday menandai masa lalu, jadi dibutuhkan bentuk lampau did. Pemasok tidak mengirim, maknanya negatif: didn't (did + not), dan kata kerja utama tetap bentuk dasar ship.",
+    "whyWrong": {
+      "The supplier doesn't ship the goods yesterday.": "Doesn't adalah bentuk kini (does + not) dan tidak cocok dengan yesterday; dibutuhkan didn't.",
+      "The supplier didn't shipped the goods yesterday.": "Didn't sudah membawa penanda lampau; shipped menandai lampau untuk kedua kalinya. Kata kerja tetap ship."
+    },
+    "context": "Di bagian pembelian: staf menulis catatan keterlambatan barang.",
+    "answer": "The supplier didn't ship the goods yesterday."
+  },
+  {
+    "concept": "past",
+    "format": "REWRITE",
+    "diff": 950,
+    "prompt": "Mana kalimat yang benar? Posisi: kamu menulis bahwa kamu tidak mengirim surel itu kemarin.",
+    "options": [
+      "I didn't send that email yesterday.",
+      "I didn't sent that email yesterday.",
+      "I don't sent that email yesterday."
+    ],
+    "why": "Yesterday menandai masa lalu, jadi dibutuhkan bentuk lampau did. Kamu tidak mengirim, maknanya negatif: didn't (did + not), dan kata kerja utama tetap bentuk dasar send.",
+    "whyWrong": {
+      "I don't sent that email yesterday.": "Don't adalah bentuk kini (do + not) dan tidak cocok dengan yesterday; sent juga bentuk lampau, padahal setelah don't dibutuhkan bentuk dasar. Yang benar didn't send.",
+      "I didn't sent that email yesterday.": "Didn't sudah membawa penanda lampau; sent menandai lampau untuk kedua kalinya. Kata kerja tetap send."
+    },
+    "context": "Di ruang kerja bersama: karyawan menjelaskan surel yang belum terkirim.",
+    "answer": "I didn't send that email yesterday."
+  }
+]

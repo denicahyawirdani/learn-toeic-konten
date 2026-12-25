@@ -1,0 +1,800 @@
+[
+  {
+    "concept": "simplepresent",
+    "format": "REWRITE",
+    "diff": 1000,
+    "prompt": "Mana kalimat yang benar? Posisi: kamu memberi tahu HRD bahwa seorang karyawan tidak butuh tanda pengenal baru.",
+    "options": [
+      "She doesn't needs a new badge.",
+      "She don't need a new badge.",
+      "She doesn't need a new badge."
+    ],
+    "why": "She tunggal, jadi doesn't, dan kata kerja need tetap bentuk dasar tanpa -s.",
+    "whyWrong": {
+      "She doesn't needs a new badge.": "Bantu doesn't sudah benar, tetapi needs masih memakai -s; setelah doesn't kata kerja bentuk dasar need.",
+      "She don't need a new badge.": "Kata kerja sudah benar, tetapi don't tidak cocok untuk she; dibutuhkan doesn't."
+    },
+    "context": "Di bagian SDM: staf mengisi formulir permintaan tanda pengenal.",
+    "answer": "She doesn't need a new badge."
+  },
+  {
+    "concept": "simplepresent",
+    "format": "MCQ",
+    "diff": 950,
+    "prompt": "____ Ms. Park still handle the travel bookings these days?",
+    "options": [
+      "Has",
+      "Does",
+      "Do",
+      "Is"
+    ],
+    "why": "Ms. Park tunggal (setara she), jadi Does; handle tetap bentuk dasar. Penanda these days menegaskan waktu kini.",
+    "whyWrong": {
+      "Do": "Do untuk I, you, we, they dan subjek jamak; Ms. Park tunggal.",
+      "Is": "Is tidak bisa langsung diikuti kata kerja bentuk dasar handle.",
+      "Has": "Has butuh bentuk ketiga kata kerja (handled), bukan handle."
+    },
+    "context": "Di agen perjalanan: staf baru bertanya siapa yang mengurus pemesanan tiket.",
+    "answer": "Does"
+  },
+  {
+    "concept": "simplepresent",
+    "format": "ERROR",
+    "diff": 950,
+    "prompt": "Mana bagian yang salah? \"Does Ms. Lee greets every visitor?\"",
+    "options": [
+      "Does",
+      "greets",
+      "Ms. Lee",
+      "every visitor"
+    ],
+    "why": "Does sudah membawa tanda tunggal untuk Ms. Lee (setara she), jadi kata kerjanya kembali ke bentuk dasar: greet, bukan greets.",
+    "whyWrong": {
+      "Does": "Does benar untuk subjek tunggal Ms. Lee dalam pertanyaan.",
+      "Ms. Lee": "Nama satu orang ini benar sebagai subjek setelah Does.",
+      "every visitor": "Every visitor benar sebagai objek; kesalahan ada di kata kerja."
+    },
+    "context": "Di lobi gedung perkantoran: manajer gedung memeriksa prosedur penyambutan tamu.",
+    "answer": "greets"
+  },
+  {
+    "concept": "simplepresent",
+    "format": "MCQ",
+    "diff": 900,
+    "prompt": "Our office is closed on weekends, so we ____ answer calls on Saturday.",
+    "options": [
+      "does",
+      "don't",
+      "doesn't",
+      "do"
+    ],
+    "why": "Kantor tutup, jadi kita tidak menjawab telepon: maknanya negatif. Subjek we jamak, jadi bantu negatifnya don't (do + not), lalu kata kerja answer tetap bentuk dasar (base form).",
+    "whyWrong": {
+      "do": "Do answer berarti kantor menjawab telepon, padahal kalimat sebelumnya bilang kantor tutup; maknanya harus negatif.",
+      "doesn't": "Doesn't dipakai untuk he, she, it atau satu orang/benda; we jamak, jadi negatifnya don't.",
+      "does": "Does dipakai untuk he, she, it dan bermakna positif; di sini subjek we jamak dan maknanya harus negatif."
+    },
+    "context": "Di meja resepsionis: staf menjelaskan jam layanan kepada penelepon.",
+    "answer": "don't"
+  },
+  {
+    "concept": "simplepresent",
+    "format": "MCQ",
+    "diff": 900,
+    "prompt": "The new interns ____ know the password yet, so please give it to them.",
+    "options": [
+      "do",
+      "doesn't",
+      "does",
+      "don't"
+    ],
+    "why": "Kita diminta memberi kata sandi karena mereka belum tahu: maknanya negatif. Interns jamak, jadi don't, dan know tetap bentuk dasar (base form).",
+    "whyWrong": {
+      "doesn't": "Interns jamak (banyak orang), jadi doesn't tidak cocok; doesn't hanya untuk satu orang atau benda.",
+      "do": "Do know berarti mereka sudah tahu, padahal kalimat meminta kita memberikan kata sandi; artinya harus 'belum tahu'.",
+      "does": "Does dipakai untuk subjek tunggal dan bermakna positif; interns jamak dan maknanya negatif."
+    },
+    "context": "Di ruang IT: seorang teknisi mengingatkan rekannya soal akun pegawai baru.",
+    "answer": "don't"
+  },
+  {
+    "concept": "simplepresent",
+    "format": "MCQ",
+    "diff": 950,
+    "prompt": "Ms. Alvarez ____ work in the Jakarta branch; she works in Bandung.",
+    "options": [
+      "does",
+      "don't",
+      "do",
+      "doesn't"
+    ],
+    "why": "Bagian kedua menyebut ia bekerja di Bandung, jadi bagian pertama negatif. Ms. Alvarez satu orang (orang ketiga tunggal), jadi doesn't + bentuk dasar work.",
+    "whyWrong": {
+      "don't": "Don't dipakai untuk I, you, we, they; Ms. Alvarez satu orang, jadi doesn't.",
+      "does": "Does work berarti ia bekerja di Jakarta, padahal bagian kedua kalimat bilang ia bekerja di Bandung.",
+      "do": "Do untuk I, you, we, they dan bermakna positif; Ms. Alvarez tunggal dan maknanya harus negatif."
+    },
+    "context": "Di lobi kantor pusat: seorang tamu menanyakan tempat kerja seorang manajer.",
+    "answer": "doesn't"
+  },
+  {
+    "concept": "simplepresent",
+    "format": "MCQ",
+    "diff": 1000,
+    "prompt": "Does Mr. Ito handle the invoices? No, he ____.",
+    "options": [
+      "do",
+      "don't",
+      "does",
+      "doesn't"
+    ],
+    "why": "Jawaban pendek mengulang bantu pertanyaan: Does ... ? dijawab dengan does atau doesn't. Karena jawabannya No, dipakai doesn't (does + not).",
+    "whyWrong": {
+      "don't": "Don't untuk I, you, we, they; jawaban pendek harus mengulang bantu dari pertanyaan (does), jadi doesn't.",
+      "does": "Does tanpa not berarti 'ya'; jawabannya diawali No, jadi harus negatif.",
+      "do": "Do bukan bantu yang dipakai pertanyaan (Does) dan tidak cocok dengan he; selain itu No menuntut negatif."
+    },
+    "context": "Di bagian keuangan: dua staf mengecek siapa yang menangani tagihan.",
+    "answer": "doesn't"
+  },
+  {
+    "concept": "simplepresent",
+    "format": "MCQ",
+    "diff": 1000,
+    "prompt": "Do the drivers work on Sundays? Yes, they ____.",
+    "options": [
+      "does",
+      "don't",
+      "do",
+      "doesn't"
+    ],
+    "why": "Pertanyaan memakai Do, jadi jawaban pendeknya mengulang bantu yang sama. Yes berarti positif: Yes, they do.",
+    "whyWrong": {
+      "does": "Does untuk he, she, it; they jamak, dan pertanyaannya memakai Do.",
+      "don't": "Don't berarti 'tidak', sedangkan jawabannya diawali Yes; artinya harus positif.",
+      "doesn't": "Doesn't untuk subjek tunggal dan bermakna negatif; they jamak dan jawabannya Yes."
+    },
+    "context": "Di pusat distribusi: supervisor memeriksa jadwal sopir.",
+    "answer": "do"
+  },
+  {
+    "concept": "simplepresent",
+    "format": "MCQ",
+    "diff": 1050,
+    "prompt": "____ the manager of the two warehouses approve every order?",
+    "options": [
+      "Do",
+      "Does",
+      "Is",
+      "Are"
+    ],
+    "why": "Subjek intinya the manager, satu orang, walaupun ada kata warehouses (jamak) di belakangnya. Orang ketiga tunggal memakai Does, lalu approve tetap bentuk dasar (base form).",
+    "whyWrong": {
+      "Do": "Do dipakai untuk subjek jamak; subjek inti adalah the manager (satu orang), bukan warehouses.",
+      "Are": "Are tidak bisa langsung diikuti kata kerja bentuk dasar approve dalam kalimat tanya kebiasaan.",
+      "Is": "Is tidak bisa langsung diikuti kata kerja bentuk dasar approve; pertanyaan kebiasaan memakai Does."
+    },
+    "context": "Di kantor pusat logistik: karyawan baru menanyakan alur persetujuan pesanan.",
+    "answer": "Does"
+  },
+  {
+    "concept": "simplepresent",
+    "format": "MCQ",
+    "diff": 1100,
+    "prompt": "The list of approved vendors ____ include our old supplier, so please contact another company.",
+    "options": [
+      "don't",
+      "doesn't",
+      "does",
+      "do"
+    ],
+    "why": "Subjek inti adalah the list (tunggal), bukan vendors. Karena kalimat menyuruh mencari perusahaan lain, maknanya negatif: doesn't + bentuk dasar include.",
+    "whyWrong": {
+      "don't": "Don't mengikuti subjek jamak, tetapi subjek inti adalah the list (satu daftar), bukan vendors.",
+      "does": "Does include berarti pemasok lama ada di daftar, padahal kalimat meminta menghubungi perusahaan lain.",
+      "do": "Do dipakai untuk subjek jamak dan bermakna positif; subjek inti the list tunggal dan maknanya negatif."
+    },
+    "context": "Di bagian pengadaan: staf menjelaskan kepada rekan baru kenapa pemasok lama dilewati.",
+    "answer": "doesn't"
+  },
+  {
+    "concept": "simplepresent",
+    "format": "MCQ",
+    "diff": 1100,
+    "prompt": "Mr. Chen and Ms. Ruiz ____ share an office because the company gave each of them a private room.",
+    "options": [
+      "don't",
+      "doesn't",
+      "do",
+      "does"
+    ],
+    "why": "Mr. Chen and Ms. Ruiz dua orang, jadi subjek jamak (they): don't. Karena masing-masing punya ruang pribadi, maknanya negatif, dan share tetap bentuk dasar.",
+    "whyWrong": {
+      "doesn't": "Dua orang yang disebut dengan and adalah subjek jamak, jadi doesn't tidak cocok.",
+      "do": "Do share berarti mereka sekantor, padahal tiap orang mendapat ruangan pribadi.",
+      "does": "Does untuk satu orang; Mr. Chen and Ms. Ruiz dua orang, dan maknanya juga harus negatif."
+    },
+    "context": "Di lantai tiga: staf HR menunjukkan denah ruangan kepada pegawai baru.",
+    "answer": "don't"
+  },
+  {
+    "concept": "simplepresent",
+    "format": "MCQ",
+    "diff": 1150,
+    "prompt": "Mr. Soto: \"Why ____ the printer on the third floor print in color?\" Ms. Lee: \"Its color cartridge is empty.\"",
+    "options": [
+      "does",
+      "doesn't",
+      "don't",
+      "do"
+    ],
+    "why": "Jawaban 'cartridge kosong' menjelaskan kenapa printer tidak mencetak berwarna, jadi pertanyaannya negatif. The printer tunggal: Why doesn't the printer print ...?",
+    "whyWrong": {
+      "don't": "Don't untuk subjek jamak; the printer satu mesin, jadi tidak cocok.",
+      "does": "Does print menanyakan kenapa printer mencetak berwarna, padahal jawaban Ms. Lee menjelaskan kenapa tidak bisa.",
+      "do": "Do untuk subjek jamak dan menanyakan hal positif; the printer tunggal dan jawabannya menjelaskan sebuah kegagalan."
+    },
+    "context": "Di lantai tiga: dua rekan mengeluhkan mesin cetak yang bermasalah.",
+    "answer": "doesn't"
+  },
+  {
+    "concept": "simplepresent",
+    "format": "MCQ",
+    "diff": 950,
+    "prompt": "I ____ take the bus to work; I walk because the office is near my apartment.",
+    "options": [
+      "do",
+      "don't",
+      "does",
+      "doesn't"
+    ],
+    "why": "Aku berjalan kaki, jadi bagian pertama negatif. Subjek I memakai don't (do + not) dan take tetap bentuk dasar.",
+    "whyWrong": {
+      "doesn't": "Doesn't untuk he, she, it; subjeknya I, jadi bantu negatifnya don't.",
+      "do": "Do take berarti aku naik bus, padahal bagian kedua bilang aku berjalan kaki karena kantor dekat.",
+      "does": "Does untuk he, she, it dan bermakna positif; subjeknya I dan maknanya negatif."
+    },
+    "context": "Di ruang istirahat: dua karyawan mengobrol soal perjalanan ke kantor.",
+    "answer": "don't"
+  },
+  {
+    "concept": "simplepresent",
+    "format": "MCQ",
+    "diff": 900,
+    "prompt": "____ you need a visa to visit Singapore for a business meeting?",
+    "options": [
+      "Do",
+      "Is",
+      "Does",
+      "Are"
+    ],
+    "why": "Subjek you (dan I, we, they) memakai Do di awal pertanyaan simple present; need tetap bentuk dasar.",
+    "whyWrong": {
+      "Does": "Does untuk he, she, it; subjeknya you, jadi pertanyaan memakai Do.",
+      "Are": "Are tidak bisa langsung diikuti kata kerja bentuk dasar need dalam pertanyaan kebiasaan.",
+      "Is": "Is tidak cocok dengan you dan tidak bisa langsung diikuti kata kerja bentuk dasar need."
+    },
+    "context": "Di agen perjalanan dinas: karyawan menanyakan syarat perjalanan ke luar negeri.",
+    "answer": "Do"
+  },
+  {
+    "concept": "simplepresent",
+    "format": "MCQ",
+    "diff": 1000,
+    "prompt": "The conference room ____ have a projector, so we will use the one in Room 4.",
+    "options": [
+      "doesn't",
+      "don't",
+      "do",
+      "does"
+    ],
+    "why": "Kita memakai proyektor di ruangan lain, jadi ruangan ini tidak punya: negatif. Satu ruangan, jadi doesn't + have.",
+    "whyWrong": {
+      "don't": "Don't untuk I, you, we, they; the conference room satu ruangan, jadi doesn't.",
+      "does": "Does have berarti ruangan itu punya proyektor, padahal kita akan memakai proyektor di Room 4.",
+      "do": "Do untuk subjek jamak dan bermakna positif; the conference room tunggal dan maknanya negatif."
+    },
+    "context": "Di ruang rapat lantai dua: panitia menyiapkan presentasi pagi hari.",
+    "answer": "doesn't"
+  },
+  {
+    "concept": "simplepresent",
+    "format": "MCQ",
+    "diff": 1000,
+    "prompt": "Does Ms. Ng speak Korean? Yes, she ____.",
+    "options": [
+      "doesn't",
+      "does",
+      "do",
+      "don't"
+    ],
+    "why": "Pertanyaan memakai Does, jadi jawaban pendeknya mengulang does. Yes berarti positif: Yes, she does.",
+    "whyWrong": {
+      "do": "Do untuk I, you, we, they; jawaban mengulang bantu pertanyaan (Does), dan Ms. Ng satu orang.",
+      "doesn't": "Doesn't berarti 'tidak', sedangkan jawabannya diawali Yes.",
+      "don't": "Don't berarti 'tidak' dan tidak cocok dengan she; jawabannya Yes harus positif."
+    },
+    "context": "Di bagian layanan pelanggan: supervisor mencari staf yang bisa melayani klien asing.",
+    "answer": "does"
+  },
+  {
+    "concept": "simplepresent",
+    "format": "MCQ",
+    "diff": 1000,
+    "prompt": "The cafeteria ____ serve dinner, so night-shift workers bring their own food.",
+    "options": [
+      "doesn't",
+      "do",
+      "does",
+      "don't"
+    ],
+    "why": "Pekerja shift malam membawa makanan sendiri, jadi kafetaria tidak menyajikan makan malam. Subjek tunggal: doesn't + bentuk dasar serve.",
+    "whyWrong": {
+      "does": "Does serve berarti kafetaria menyajikan makan malam, padahal pekerja shift malam membawa makanan sendiri.",
+      "don't": "Don't untuk subjek jamak; the cafeteria satu tempat, jadi doesn't.",
+      "do": "Do untuk subjek jamak dan bermakna positif; the cafeteria tunggal dan maknanya negatif."
+    },
+    "context": "Di pabrik: supervisor shift malam menjelaskan fasilitas kepada pegawai baru.",
+    "answer": "doesn't"
+  },
+  {
+    "concept": "simplepresent",
+    "format": "WHY",
+    "diff": 900,
+    "prompt": "Kenapa \"Ms. Tan doesn't eat meat\" memakai doesn't, bukan don't?",
+    "options": [
+      "Karena doesn't lebih sopan daripada don't",
+      "Karena meat berakhiran huruf t sehingga memakai doesn't",
+      "Karena Ms. Tan satu orang (orang ketiga tunggal), jadi bantu negatifnya doesn't (does + not)"
+    ],
+    "why": "Bandingkan: \"I don't eat meat\" dan \"Ms. Tan doesn't eat meat\". I memakai don't, sedangkan satu orang ketiga (he, she, Ms. Tan) memakai doesn't. Kata kerja eat tetap bentuk dasar.",
+    "whyWrong": {
+      "Karena meat berakhiran huruf t sehingga memakai doesn't": "Huruf akhir kata benda tidak menentukan bantu; yang menentukan adalah subjek (Ms. Tan).",
+      "Karena doesn't lebih sopan daripada don't": "Kesopanan tidak memengaruhi bantu; don't dipakai untuk I, you, we, they, bukan untuk satu orang."
+    },
+    "context": "Di kantin kantor: panitia acara mendata menu untuk peserta rapat.",
+    "answer": "Karena Ms. Tan satu orang (orang ketiga tunggal), jadi bantu negatifnya doesn't (does + not)"
+  },
+  {
+    "concept": "simplepresent",
+    "format": "WHY",
+    "diff": 950,
+    "prompt": "Kenapa \"They don't work on Sundays\" memakai don't, bukan doesn't?",
+    "options": [
+      "Karena they jamak, jadi bantu negatifnya don't (do + not)",
+      "Karena don't dipakai untuk kejadian masa lalu",
+      "Karena Sundays berbentuk jamak sehingga bantunya don't"
+    ],
+    "why": "Bandingkan: \"She doesn't work on Sundays\" dan \"They don't work on Sundays\". She satu orang memakai doesn't; they banyak orang memakai don't.",
+    "whyWrong": {
+      "Karena Sundays berbentuk jamak sehingga bantunya don't": "Yang menentukan bantu adalah subjek they; Sundays hanya keterangan waktu.",
+      "Karena don't dipakai untuk kejadian masa lalu": "Don't tetap bentuk kini; masa lalu memakai didn't."
+    },
+    "context": "Di pabrik: supervisor menjelaskan jadwal tim kepada tamu.",
+    "answer": "Karena they jamak, jadi bantu negatifnya don't (do + not)"
+  },
+  {
+    "concept": "simplepresent",
+    "format": "WHY",
+    "diff": 1000,
+    "prompt": "Kenapa \"We don't accept cash\" bermakna tidak menerima tunai, sedangkan \"We do accept cash\" bermakna menerima?",
+    "options": [
+      "Karena accept berubah artinya setelah do",
+      "Karena subjek we berubah arti ketika memakai don't",
+      "Karena n't (not) membuat kalimat negatif, sedangkan do tanpa not menjaga kalimat tetap positif"
+    ],
+    "why": "Do hanya penegas pada kalimat positif; don't = do + not membalik maknanya jadi negatif. Subjek we sama, kata kerja accept tetap bentuk dasar di kedua kalimat.",
+    "whyWrong": {
+      "Karena subjek we berubah arti ketika memakai don't": "Subjek we sama di kedua kalimat; yang membedakan makna adalah not pada don't.",
+      "Karena accept berubah artinya setelah do": "Arti accept tidak berubah; hanya ada atau tidaknya not yang membalik maknanya."
+    },
+    "context": "Di kasir toko: kasir menjelaskan metode pembayaran kepada pelanggan.",
+    "answer": "Karena n't (not) membuat kalimat negatif, sedangkan do tanpa not menjaga kalimat tetap positif"
+  },
+  {
+    "concept": "simplepresent",
+    "format": "WHY",
+    "diff": 1100,
+    "prompt": "Kenapa \"Ms. Lee doesn't sign the forms\" dan \"Does Ms. Lee sign the forms?\" sama-sama memakai sign tanpa -s?",
+    "options": [
+      "Karena does dan doesn't sudah membawa tanda -s untuk orang ketiga tunggal, jadi kata kerja utama kembali ke bentuk dasar (base form)",
+      "Karena Ms. Lee berubah menjadi jamak setelah does",
+      "Karena sign adalah kata kerja yang tidak pernah memakai -s"
+    ],
+    "why": "Bandingkan: \"Ms. Lee signs the forms\" (tanpa bantu, -s ada di sign) dan \"Ms. Lee doesn't sign\" atau \"Does Ms. Lee sign?\" (bantu membawa -s, sign kembali ke bentuk dasar).",
+    "whyWrong": {
+      "Karena sign adalah kata kerja yang tidak pernah memakai -s": "Sign bisa memakai -s, misalnya \"Ms. Lee signs the forms\"; di sini -s sudah dibawa does/doesn't.",
+      "Karena Ms. Lee berubah menjadi jamak setelah does": "Ms. Lee tetap satu orang; justru karena tunggal, bantunya does/doesn't."
+    },
+    "context": "Di bagian legal: staf memeriksa kelengkapan dokumen kontrak.",
+    "answer": "Karena does dan doesn't sudah membawa tanda -s untuk orang ketiga tunggal, jadi kata kerja utama kembali ke bentuk dasar (base form)"
+  },
+  {
+    "concept": "simplepresent",
+    "format": "WHY",
+    "diff": 1100,
+    "prompt": "Kenapa pertanyaan \"Do they ship overseas?\" memakai Do, bukan Does, dan jawaban negatifnya \"No, they don't\"?",
+    "options": [
+      "Karena overseas membuat kalimat harus memakai Do",
+      "Karena they jamak, jadi bantu pertanyaan Do dan negatif jawabannya don't (do + not)",
+      "Karena does dan doesn't hanya dipakai untuk pertanyaan negatif"
+    ],
+    "why": "Bandingkan: \"Does she ship overseas?\" (satu orang, Does) dan \"Do they ship overseas?\" (jamak, Do). Jawaban pendek mengulang bantu itu, dan negatifnya don't.",
+    "whyWrong": {
+      "Karena overseas membuat kalimat harus memakai Do": "Overseas hanya keterangan tempat dan tidak memilih bantu; subjek they yang menentukan.",
+      "Karena does dan doesn't hanya dipakai untuk pertanyaan negatif": "Does dan doesn't dipakai untuk he, she, it dalam pertanyaan maupun pernyataan; they tidak memakainya."
+    },
+    "context": "Di bagian ekspor: staf menjawab pertanyaan calon pelanggan.",
+    "answer": "Karena they jamak, jadi bantu pertanyaan Do dan negatif jawabannya don't (do + not)"
+  },
+  {
+    "concept": "simplepresent",
+    "format": "WHY",
+    "diff": 1050,
+    "prompt": "Kenapa jawaban \"Yes, she does\" dan \"No, she doesn't\" sama-sama memakai does, padahal pertanyaannya \"Does she ...?\"",
+    "options": [
+      "Karena jawaban pendek mengulang bantu pertanyaan: Yes memakai does, No memakai doesn't (does + not)",
+      "Karena jawaban pendek selalu memakai bentuk lampau",
+      "Karena does dan doesn't adalah dua kata kerja yang berbeda"
+    ],
+    "why": "Jawaban pendek tidak mengulang kata kerja utama, hanya bantunya. Yes: does. No: doesn't (does + not).",
+    "whyWrong": {
+      "Karena does dan doesn't adalah dua kata kerja yang berbeda": "Does dan doesn't bantu yang sama; doesn't hanya does ditambah not.",
+      "Karena jawaban pendek selalu memakai bentuk lampau": "Pertanyaannya bentuk kini (Does), jadi jawabannya tetap bentuk kini."
+    },
+    "context": "Di meja informasi: staf menjawab pertanyaan pengunjung tentang layanan.",
+    "answer": "Karena jawaban pendek mengulang bantu pertanyaan: Yes memakai does, No memakai doesn't (does + not)"
+  },
+  {
+    "concept": "simplepresent",
+    "format": "ERROR",
+    "diff": 950,
+    "prompt": "Mana bagian yang salah? \"Ms. Lee don't work on Fridays.\"",
+    "options": [
+      "don't",
+      "on Fridays",
+      "Ms. Lee",
+      "work"
+    ],
+    "why": "Ms. Lee satu orang (orang ketiga tunggal), jadi doesn't, bukan don't.",
+    "whyWrong": {
+      "Ms. Lee": "Ms. Lee benar sebagai subjek; kesalahan ada di bantu don't, yang seharusnya doesn't.",
+      "work": "Work benar sebagai bentuk dasar setelah bantu negatif; kesalahan ada di don't.",
+      "on Fridays": "On Fridays benar sebagai keterangan waktu; kesalahan ada di don't."
+    },
+    "context": "Di kantor cabang: staf menyalin jadwal kerja ke papan pengumuman.",
+    "answer": "don't"
+  },
+  {
+    "concept": "simplepresent",
+    "format": "ERROR",
+    "diff": 1000,
+    "prompt": "Mana bagian yang salah? \"Does Mr. Kim works in the accounting department?\"",
+    "options": [
+      "in the accounting department",
+      "works",
+      "Mr. Kim",
+      "Does"
+    ],
+    "why": "Does sudah membawa -s, jadi kata kerja utama kembali ke bentuk dasar: work.",
+    "whyWrong": {
+      "Does": "Does benar untuk Mr. Kim satu orang; kesalahan ada di works.",
+      "Mr. Kim": "Mr. Kim benar sebagai subjek; kesalahan ada di kata kerja works.",
+      "in the accounting department": "Bagian ini benar sebagai keterangan tempat; kesalahan ada di works."
+    },
+    "context": "Di lobi gedung: seorang tamu bertanya kepada resepsionis.",
+    "answer": "works"
+  },
+  {
+    "concept": "simplepresent",
+    "format": "ERROR",
+    "diff": 1150,
+    "prompt": "Mana bagian yang salah? \"Ms. Ortiz do not speak Spanish, but she does speak French.\"",
+    "options": [
+      "Ms. Ortiz",
+      "speak Spanish",
+      "but she does speak French",
+      "do not"
+    ],
+    "why": "Ms. Ortiz satu orang, jadi does not (doesn't), sama seperti she does di bagian kedua.",
+    "whyWrong": {
+      "Ms. Ortiz": "Ms. Ortiz benar sebagai subjek satu orang; kesalahan ada di do not.",
+      "speak Spanish": "Speak Spanish benar sebagai bentuk dasar plus objek; kesalahan ada di do not.",
+      "but she does speak French": "Bagian ini benar: she tunggal memakai does; kesalahan ada di do not."
+    },
+    "context": "Di bagian penerjemah: koordinator mencari staf untuk klien asing.",
+    "answer": "do not"
+  },
+  {
+    "concept": "simplepresent",
+    "format": "REWRITE",
+    "diff": 950,
+    "prompt": "Mana kalimat yang benar? Posisi: kamu memberi tahu tamu bahwa hotel tidak menerima hewan peliharaan.",
+    "options": [
+      "The hotel doesn't accepts pets.",
+      "The hotel doesn't accept pets.",
+      "The hotel don't accept pets."
+    ],
+    "why": "Subjek tunggal memakai doesn't dan kata kerja tetap bentuk dasar accept.",
+    "whyWrong": {
+      "The hotel don't accept pets.": "The hotel satu tempat (tunggal), jadi doesn't, bukan don't.",
+      "The hotel doesn't accepts pets.": "Doesn't sudah membawa -s, jadi accepts salah; harus accept."
+    },
+    "context": "Di meja resepsionis hotel: staf menulis jawaban untuk surel calon tamu.",
+    "answer": "The hotel doesn't accept pets."
+  },
+  {
+    "concept": "simplepresent",
+    "format": "REWRITE",
+    "diff": 1050,
+    "prompt": "Mana kalimat yang benar? Posisi: kamu bertanya apakah Pak Rudi bekerja di kantor cabang.",
+    "options": [
+      "Do Mr. Rudi work at the branch office?",
+      "Does Mr. Rudi works at the branch office?",
+      "Does Mr. Rudi work at the branch office?"
+    ],
+    "why": "Satu orang memakai Does di awal pertanyaan, dan kata kerja kembali ke bentuk dasar.",
+    "whyWrong": {
+      "Do Mr. Rudi work at the branch office?": "Do untuk I, you, we, they; Mr. Rudi satu orang, jadi Does.",
+      "Does Mr. Rudi works at the branch office?": "Does sudah membawa -s, jadi works salah; harus work."
+    },
+    "context": "Di ruang sekretaris: staf mengecek lokasi kerja rekan sebelum menelepon.",
+    "answer": "Does Mr. Rudi work at the branch office?"
+  },
+  {
+    "concept": "vocab_travel",
+    "format": "MCQ",
+    "diff": 900,
+    "prompt": "After landing, Ms. Reyes took a ____ from the airport to her hotel and paid the driver at the door.",
+    "options": [
+      "cab",
+      "runway",
+      "lobby",
+      "passport"
+    ],
+    "why": "Cab (kata benda, noun) adalah taksi, kendaraan yang disewa bersama sopirnya. Kalimat ini menyebut sopir dan pembayaran di pintu hotel, jadi yang dimaksud adalah taksi.",
+    "whyWrong": {
+      "runway": "Runway adalah landasan pacu pesawat; orang tidak naik runway dari bandara ke hotel dan membayar sopirnya.",
+      "lobby": "Lobby adalah ruang tunggu di dalam gedung; kita tidak membayar sopir lobby.",
+      "passport": "Passport adalah dokumen perjalanan, bukan kendaraan yang punya sopir."
+    },
+    "context": "Bandara kota tujuan: seorang manajer penjualan baru tiba dan mencari transportasi menuju hotel.",
+    "answer": "cab"
+  },
+  {
+    "concept": "vocab_travel",
+    "format": "MCQ",
+    "diff": 950,
+    "prompt": "Before leaving Kyoto, Mr. Lim bought a small ____ for each member of his team to remember the trip.",
+    "options": [
+      "souvenir",
+      "landmark",
+      "tourism",
+      "toll"
+    ],
+    "why": "Souvenir (kata benda, noun) adalah benda kecil yang dibeli sebagai kenang-kenangan dari sebuah tempat atau perjalanan. Kalimat ini menyebut membeli satu benda untuk tiap anggota tim agar ingat perjalanan.",
+    "whyWrong": {
+      "landmark": "Landmark adalah bangunan terkenal; bangunan tidak dibeli untuk dibagikan kepada tim.",
+      "tourism": "Tourism adalah bisnis pariwisata sebagai bidang usaha; tidak bisa dibeli satu per orang.",
+      "toll": "Toll adalah biaya tol; biaya jalan tidak dibeli sebagai kenang-kenangan."
+    },
+    "context": "Toko oleh-oleh di Kyoto: seorang manajer membeli sesuatu untuk rekan kerjanya sebelum pulang.",
+    "answer": "souvenir"
+  },
+  {
+    "concept": "vocab_travel",
+    "format": "MCQ",
+    "diff": 1050,
+    "prompt": "Hotel guests who arrive by car can leave their keys with the ____, who will park the vehicle in the garage.",
+    "options": [
+      "valet",
+      "guidebook",
+      "passenger",
+      "souvenir"
+    ],
+    "why": "Valet (kata benda, noun) adalah petugas yang memarkirkan mobil tamu di hotel atau restoran. Petunjuknya: tamu menitipkan kunci dan orang itu memarkir kendaraan di garasi.",
+    "whyWrong": {
+      "guidebook": "Guidebook adalah buku panduan; buku tidak bisa memarkir mobil.",
+      "passenger": "Passenger adalah penumpang; penumpang menumpang di kendaraan, bukan petugas hotel yang memarkirnya.",
+      "souvenir": "Souvenir adalah oleh-oleh; benda tidak bisa memarkir mobil."
+    },
+    "context": "Pintu masuk hotel: seorang tamu rapat datang dengan mobil sewaan dan bertanya soal parkir.",
+    "answer": "valet"
+  },
+  {
+    "concept": "vocab_travel",
+    "format": "MCQ",
+    "diff": 1000,
+    "prompt": "The new ____ line will connect the airport with the city center in twenty minutes.",
+    "options": [
+      "railway",
+      "runway",
+      "voyage",
+      "detour"
+    ],
+    "why": "Railway (kata benda, noun) adalah jalur atau sistem kereta api. Kata line setelah titik kosong menunjuk pada jalur, dan jalur yang menghubungkan bandara dengan pusat kota adalah jalur kereta api.",
+    "whyWrong": {
+      "runway": "Runway adalah landasan pacu pesawat; pesawat memakainya, bukan jalur yang menghubungkan bandara dan pusat kota dalam dua puluh menit.",
+      "voyage": "Voyage adalah pelayaran; bukan jenis jalur yang menghubungkan bandara dan pusat kota.",
+      "detour": "Detour adalah jalan memutar sementara, bukan jalur baru yang tetap."
+    },
+    "context": "Berita transportasi kota: dinas perhubungan mengumumkan jalur baru dari bandara ke pusat kota.",
+    "answer": "railway"
+  },
+  {
+    "concept": "vocab_travel",
+    "format": "TYPE",
+    "diff": 950,
+    "prompt": "Type the missing word: A holiday trip on a large ship, stopping at several ports, is a ____. (c_____)",
+    "why": "Cruise adalah pelayaran wisata dengan kapal besar yang singgah di beberapa pelabuhan.",
+    "context": "Agen wisata: seorang staf menjelaskan paket liburan laut kepada pelanggan.",
+    "answer": "cruise"
+  },
+  {
+    "concept": "vocab_travel",
+    "format": "TYPE",
+    "diff": 1100,
+    "prompt": "Type the missing word: The business of providing travel, hotels, and tours for visitors is called ____. (t______)",
+    "why": "Tourism adalah pariwisata, usaha yang menyediakan perjalanan, penginapan, dan tur bagi pengunjung.",
+    "context": "Pertemuan dinas pariwisata: pejabat daerah menjelaskan sumber pendapatan kota.",
+    "answer": "tourism"
+  },
+  {
+    "concept": "vocab_travel",
+    "format": "ERROR",
+    "diff": 1150,
+    "prompt": "Mana bagian yang salah? \"The old clock tower is a famous landmarks in the city center that tourists photograph.\"",
+    "options": [
+      "is a famous landmarks",
+      "The old clock tower",
+      "in the city center",
+      "that tourists photograph"
+    ],
+    "why": "Landmark (kata benda, noun) di sini terhitung dan tunggal karena yang dibicarakan satu menara. Setelah a harus ada bentuk tunggal: a famous landmark, bukan landmarks.",
+    "whyWrong": {
+      "The old clock tower": "Bagian ini benar: subjek tunggal dan jelas (menara jam tua).",
+      "in the city center": "Bagian ini benar: frasa tempat yang wajar untuk menyebut lokasi.",
+      "that tourists photograph": "Bagian ini benar: klausa penjelas yang wajar untuk menerangkan landmark."
+    },
+    "context": "Brosur wisata kota: penulis menyunting kalimat untuk pengunjung asing.",
+    "answer": "is a famous landmarks"
+  },
+  {
+    "concept": "vocab_travel",
+    "format": "MCQ",
+    "diff": 1000,
+    "prompt": "The highway charges a ____ of two dollars at the bridge, so drivers should carry some cash.",
+    "options": [
+      "toll",
+      "itinerary",
+      "deposit",
+      "souvenir"
+    ],
+    "why": "Toll (kata benda, noun) adalah biaya tol, uang yang dibayar untuk memakai jalan atau jembatan tertentu. Kalimat ini menyebut jembatan dan uang tunai, jadi biaya tol yang dimaksud.",
+    "whyWrong": {
+      "itinerary": "Itinerary adalah rencana perjalanan, bukan biaya yang dibayar di jembatan.",
+      "deposit": "Deposit adalah uang muka atau uang jaminan; jalan raya tidak menarik deposit dari pengemudi yang lewat.",
+      "souvenir": "Souvenir adalah oleh-oleh; itu benda yang dibeli, bukan biaya lewat jalan."
+    },
+    "context": "Jalan menuju kota pelabuhan: pengemudi truk membaca papan pengumuman sebelum masuk jalan berbayar.",
+    "answer": "toll"
+  },
+  {
+    "concept": "vocab_travel",
+    "format": "REWRITE",
+    "diff": 1050,
+    "prompt": "Mana kalimat yang benar? Posisi: kamu menulis surel kepada rekan tentang persiapan perjalanan ke Bali.",
+    "options": [
+      "Before the trip, I bought a guidebook about Bali.",
+      "Before the trip, I bought guidebook about Bali.",
+      "Before the trip, I bought a guidebooks about Bali."
+    ],
+    "why": "Guidebook (kata benda, noun) adalah buku panduan untuk pengunjung. Karena terhitung dan tunggal, kalimat yang benar memakai a guidebook.",
+    "whyWrong": {
+      "Before the trip, I bought guidebook about Bali.": "Guidebook adalah kata benda terhitung tunggal, sehingga butuh a di depannya.",
+      "Before the trip, I bought a guidebooks about Bali.": "A dipakai untuk tunggal; guidebooks sudah jamak sehingga tidak boleh didahului a."
+    },
+    "context": "Surel antarrekan: seorang staf menceritakan persiapannya sebelum berangkat dinas ke Bali.",
+    "answer": "Before the trip, I bought a guidebook about Bali."
+  },
+  {
+    "concept": "vocab_travel",
+    "format": "MCQ",
+    "diff": 950,
+    "prompt": "The team rented a wooden ____ near the lake, where the staff could sleep during the weekend retreat.",
+    "options": [
+      "cabin",
+      "cabinet",
+      "cable",
+      "cab"
+    ],
+    "why": "Cabin (kata benda, noun) di sini berarti pondok kayu kecil, sering di dekat danau atau hutan, yang bisa dipakai menginap. Pilihan lain mirip bentuknya tetapi artinya lemari, kabel, atau taksi.",
+    "whyWrong": {
+      "cabinet": "Cabinet adalah lemari atau kabinet; staf tidak bisa tidur di dalam lemari kayu di tepi danau.",
+      "cable": "Cable adalah kabel; kabel tidak bisa disewa sebagai tempat menginap.",
+      "cab": "Cab adalah taksi; taksi tidak berdiri di tepi danau sebagai tempat tidur staf."
+    },
+    "context": "Acara luar kantor: panitia mencari tempat menginap sederhana untuk retret tim di dekat danau.",
+    "answer": "cabin"
+  },
+  {
+    "concept": "vocab_travel",
+    "format": "MCQ",
+    "diff": 1050,
+    "prompt": "Employees who reach the sales target will win a seven-day ____ to the Caribbean, with all meals served on board.",
+    "options": [
+      "cruise",
+      "detour",
+      "border",
+      "toll"
+    ],
+    "why": "Cruise (kata benda, noun) adalah pelayaran wisata di kapal besar. Petunjuknya: tujuh hari, ke Karibia, dan makanan disajikan on board (di atas kapal).",
+    "whyWrong": {
+      "detour": "Detour adalah jalan memutar di darat; tidak ada makanan yang disajikan di atas detour.",
+      "border": "Border adalah perbatasan antarnegara; itu garis wilayah, bukan perjalanan tujuh hari.",
+      "toll": "Toll adalah biaya tol; hadiah perjalanan tujuh hari bukanlah biaya jalan."
+    },
+    "context": "Pengumuman internal: bagian SDM menjelaskan hadiah untuk karyawan berprestasi akhir tahun.",
+    "answer": "cruise"
+  },
+  {
+    "concept": "vocab_travel",
+    "format": "MCQ",
+    "diff": 1100,
+    "prompt": "A water-main break closed Elm Street, so drivers must take a ____ through the industrial district.",
+    "options": [
+      "detour",
+      "voyage",
+      "postcard",
+      "hostel"
+    ],
+    "why": "Detour (kata benda, noun) adalah jalan memutar yang dipakai karena jalan utama tertutup. Kalimat ini menyebut jalan yang ditutup dan pengemudi harus lewat rute lain.",
+    "whyWrong": {
+      "voyage": "Voyage adalah pelayaran jauh lewat laut atau luar angkasa; tidak dipakai untuk jalan raya di kawasan industri.",
+      "postcard": "Postcard adalah kartu pos; kartu pos tidak bisa diambil lewat sebuah kawasan.",
+      "hostel": "Hostel adalah penginapan murah; kita tidak mengambil losmen lewat sebuah kawasan."
+    },
+    "context": "Pengumuman lalu lintas: sebuah jalan utama ditutup untuk perbaikan pipa dan pengemudi diarahkan ke rute lain.",
+    "answer": "detour"
+  },
+  {
+    "concept": "vocab_travel",
+    "format": "MCQ",
+    "diff": 1000,
+    "prompt": "The company will hold its annual retreat at a beach ____ with a spa, a golf course, and conference rooms.",
+    "options": [
+      "resort",
+      "border",
+      "runway",
+      "toll"
+    ],
+    "why": "Resort (kata benda, noun) adalah tempat liburan lengkap dengan fasilitas seperti kolam, spa, atau lapangan golf. Kalimat ini menyebut pantai, spa, golf, dan ruang konferensi.",
+    "whyWrong": {
+      "border": "Border adalah perbatasan antarnegara; tidak ada spa atau lapangan golf di dalamnya.",
+      "runway": "Runway adalah landasan pacu pesawat; tidak ada spa dan lapangan golf di landasan pacu.",
+      "toll": "Toll adalah biaya tol; biaya tidak punya spa atau ruang konferensi."
+    },
+    "context": "Rapat perencanaan acara: bagian umum membahas lokasi untuk pertemuan tahunan perusahaan.",
+    "answer": "resort"
+  },
+  {
+    "concept": "vocab_travel",
+    "format": "MCQ",
+    "diff": 1150,
+    "prompt": "Flights were delayed because ice had to be cleared from the ____ before any plane could take off.",
+    "options": [
+      "runway",
+      "railway",
+      "cabin",
+      "voyage"
+    ],
+    "why": "Runway (kata benda, noun) adalah landasan pacu, jalur panjang tempat pesawat lepas landas dan mendarat. Es di landasan menghalangi pesawat berangkat, jadi penerbangan tertunda.",
+    "whyWrong": {
+      "railway": "Railway adalah jalur kereta api; pesawat lepas landas dari landasan pacu, bukan dari rel.",
+      "cabin": "Cabin di pesawat adalah ruang penumpang di dalam badan pesawat; es tidak perlu dibersihkan dari sana sebelum lepas landas.",
+      "voyage": "Voyage adalah pelayaran jauh; itu perjalanan, bukan tempat yang bisa dibersihkan dari es."
+    },
+    "context": "Papan jadwal bandara: penumpang membaca alasan keterlambatan di musim dingin.",
+    "answer": "runway"
+  }
+]
