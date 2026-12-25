@@ -1,0 +1,502 @@
+[
+  {
+    "concept": "simplepresent",
+    "format": "LISTEN",
+    "diff": 900,
+    "options": [
+      "No, she works in marketing.",
+      "At nine o'clock.",
+      "Yes, they do."
+    ],
+    "whyWrong": {
+      "At nine o'clock.": "At nine o'clock menyebut jam, cocok untuk pertanyaan \"What time\". Yang ditanyakan adalah bagian tempat Ms. Lee bekerja.",
+      "Yes, they do.": "They menunjuk beberapa orang, sedangkan yang ditanyakan hanya Ms. Lee. Jawaban singkatnya seharusnya \"Yes, she does.\""
+    },
+    "context": "Di lobi gedung: dua tamu membicarakan seorang kenalan.",
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "say": "Does Ms. Lee work in the accounting department?",
+    "part": 2,
+    "answer": "No, she works in marketing.",
+    "why": "Pertanyaannya memakai Does tentang satu orang (she). Jawaban ini memakai she dan masa kini, lalu memberi tahu bagian yang benar."
+  },
+  {
+    "concept": "simplepresent",
+    "format": "LISTEN",
+    "diff": 910,
+    "options": [
+      "Yes, he does.",
+      "No, thanks. They aren't heavy.",
+      "It starts at noon."
+    ],
+    "whyWrong": {
+      "Yes, he does.": "He menunjuk orang lain, padahal yang ditanya you. Jawaban singkatnya seharusnya \"Yes, I do.\"",
+      "It starts at noon.": "Kalimat ini menyebut jam mulai suatu acara. Pertanyaannya menawarkan bantuan mengangkat kotak."
+    },
+    "context": "Di tempat parkir kantor: seorang rekan melihat temannya menurunkan barang.",
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "say": "Do you need a hand with these boxes?",
+    "part": 2,
+    "answer": "No, thanks. They aren't heavy.",
+    "why": "\"Need a hand\" berarti perlu bantuan. \"No, thanks\" menolak dengan sopan, lalu diberi alasannya: kotaknya tidak berat."
+  },
+  {
+    "concept": "simplepresent",
+    "format": "LISTEN",
+    "diff": 930,
+    "options": [
+      "On Main Street.",
+      "Yes, they are.",
+      "Only on Fridays."
+    ],
+    "whyWrong": {
+      "On Main Street.": "On Main Street menyebut lokasi, cocok untuk pertanyaan \"Where is the bookshop?\" Yang ditanyakan jam bukanya.",
+      "Yes, they are.": "\"They are\" menjawab pertanyaan dengan Are. Pertanyaan ini memakai Does, jadi jawaban singkatnya \"Yes, it does.\""
+    },
+    "context": "Di trotoar pusat kota: seorang pejalan kaki bertanya kepada warga setempat.",
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "say": "Does the bookshop stay open late?",
+    "part": 2,
+    "answer": "Only on Fridays.",
+    "why": "Artinya toko buku itu buka sampai malam, tetapi hanya pada hari Jumat. Jawaban tanpa yes atau no seperti ini lazim dalam percakapan."
+  },
+  {
+    "concept": "simplepresent",
+    "format": "LISTEN",
+    "diff": 950,
+    "options": [
+      "Yes, at ten in the conference room.",
+      "No, he doesn't.",
+      "Two new computers."
+    ],
+    "whyWrong": {
+      "No, he doesn't.": "He menunjuk satu orang, sedangkan the managers jamak (plural). Jawaban singkatnya seharusnya \"No, they don't.\"",
+      "Two new computers.": "Two new computers menyebut barang. Pertanyaannya tentang kebiasaan para manajer bertemu."
+    },
+    "context": "Di meja sekretaris: seorang pegawai baru mempelajari jadwal kantor.",
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "say": "Do the managers meet every Monday?",
+    "part": 2,
+    "answer": "Yes, at ten in the conference room.",
+    "why": "Yes membenarkan pertemuan setiap Senin, lalu ditambah jam dan tempatnya. Semua itu sesuai dengan yang ditanyakan."
+  },
+  {
+    "concept": "simplepresent",
+    "format": "LISTEN",
+    "diff": 980,
+    "options": [
+      "Next to the post office.",
+      "At five thirty on weekdays.",
+      "Yes, it does."
+    ],
+    "whyWrong": {
+      "Next to the post office.": "Next to the post office menyebut lokasi, cocok untuk pertanyaan dengan Where, bukan What time.",
+      "Yes, it does.": "Yes, it does menjawab ya atau tidak, sedangkan What time tidak menanyakan benar-tidaknya sesuatu; ia meminta jam. Jawaban ya atau tidak cocok untuk pertanyaan yang meminta pembenaran, misalnya \"Does your shift end early?\"."
+    },
+    "context": "Di ruang ganti pabrik: dua pekerja ingin pulang bersama.",
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "say": "What time does your shift end?",
+    "part": 2,
+    "answer": "At five thirty on weekdays.",
+    "why": "What time menanyakan jam. Jawaban ini menyebut jam selesai kerja dan menjelaskan bahwa itu berlaku pada hari kerja."
+  },
+  {
+    "concept": "simplepresent",
+    "format": "LISTEN",
+    "diff": 1000,
+    "options": [
+      "At twelve thirty.",
+      "Yes, I usually do.",
+      "In the cafeteria on the third floor."
+    ],
+    "whyWrong": {
+      "At twelve thirty.": "At twelve thirty menyebut jam. Itu cocok untuk \"When\" atau \"What time\", bukan Where.",
+      "Yes, I usually do.": "Jawaban ini mengulang kata usually, tetapi tidak menyebut tempat. Pertanyaan dengan Where tidak dijawab dengan yes."
+    },
+    "context": "Di hari pertama kerja: pegawai baru mengobrol dengan rekan satu tim.",
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "say": "Where do you usually have lunch?",
+    "part": 2,
+    "answer": "In the cafeteria on the third floor.",
+    "why": "Where menanyakan tempat, dan jawaban ini menyebut kafetaria beserta lantainya."
+  },
+  {
+    "concept": "simplepresent",
+    "format": "LISTEN",
+    "diff": 1030,
+    "options": [
+      "The finance team does.",
+      "Yes, every quarter.",
+      "It's fifty pages long."
+    ],
+    "whyWrong": {
+      "Yes, every quarter.": "Jawaban ini mengulang every quarter dari pertanyaan, tetapi tidak menyebut siapa pun. Who tidak dijawab dengan yes.",
+      "It's fifty pages long.": "Kalimat ini menyebut tebal laporannya. Yang ditanyakan adalah siapa yang menyiapkannya."
+    },
+    "context": "Di rapat keuangan: seorang direktur baru mempelajari alur kerja.",
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "say": "Who prepares the budget report every quarter?",
+    "part": 2,
+    "answer": "The finance team does.",
+    "why": "Who menanyakan pelakunya, dan jawaban ini menyebut tim keuangan. Does menggantikan \"prepares the budget report\"."
+  },
+  {
+    "concept": "simplepresent",
+    "format": "LISTEN",
+    "diff": 1050,
+    "options": [
+      "On the second floor.",
+      "It's out of paper.",
+      "Yes, it does."
+    ],
+    "whyWrong": {
+      "On the second floor.": "On the second floor menyebut lokasi, cocok untuk pertanyaan Where, bukan sebab kerusakan.",
+      "Yes, it does.": "Why meminta alasan, jadi yes tidak menjawabnya. Isinya pun hanya menyatakan bahwa mesin itu berfungsi."
+    },
+    "context": "Di ruang fotokopi: seorang staf berdiri di depan sebuah mesin.",
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "say": "Why doesn't this printer work?",
+    "part": 2,
+    "answer": "It's out of paper.",
+    "why": "Why menanyakan sebab. Kertas yang habis (out of paper) adalah sebab yang masuk akal untuk printer."
+  },
+  {
+    "concept": "simplepresent",
+    "format": "LISTEN",
+    "diff": 1080,
+    "options": [
+      "Two copies, please.",
+      "On the tenth floor.",
+      "No, we open at nine."
+    ],
+    "whyWrong": {
+      "Two copies, please.": "Two copies adalah pesanan jumlah salinan. Pertanyaannya tentang jam buka kantor.",
+      "On the tenth floor.": "On the tenth floor menyebut lokasi. Yang ditanyakan adalah jam buka, bukan letak kantor."
+    },
+    "context": "Di telepon: seorang klien ingin datang pagi-pagi.",
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "say": "Doesn't your office open at eight?",
+    "part": 2,
+    "answer": "No, we open at nine.",
+    "why": "Pertanyaan negatif ini mengecek dugaan penanya. Jawabannya meluruskan: bukan pukul delapan, tetapi pukul sembilan."
+  },
+  {
+    "concept": "simplepresent",
+    "format": "LISTEN",
+    "diff": 1130,
+    "options": [
+      "I'd love to, but I have a deadline.",
+      "Yes, she does.",
+      "The soup is very hot."
+    ],
+    "whyWrong": {
+      "Yes, she does.": "She menunjuk orang lain, padahal yang diajak adalah you. Jawabannya seharusnya memakai I.",
+      "The soup is very hot.": "Kalimat ini hanya berhubungan dengan makanan. Ajakan makan malamnya tidak diterima maupun ditolak."
+    },
+    "context": "Di kantor sore hari: beberapa rekan bersiap pulang.",
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "say": "Don't you want to join us for dinner?",
+    "part": 2,
+    "answer": "I'd love to, but I have a deadline.",
+    "why": "\"I'd love to, but ...\" menolak ajakan dengan sopan, lalu memberi alasan: ada tenggat pekerjaan."
+  },
+  {
+    "concept": "simplepresent",
+    "format": "LISTEN",
+    "diff": 1120,
+    "options": [
+      "About two hours.",
+      "Mr. Park does.",
+      "Yes, it is."
+    ],
+    "whyWrong": {
+      "About two hours.": "About two hours menyebut lama waktu, cocok untuk \"How long\". Pertanyaannya mencari seseorang.",
+      "Yes, it is.": "\"It is\" menjawab pertanyaan yang dibuka dengan Is. Pertanyaan ini memakai Does dan bertanya tentang orang, bukan benda."
+    },
+    "context": "Di meja informasi pameran: petugas menghadapi tamu dari Seoul.",
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "say": "Does anyone here speak Korean?",
+    "part": 2,
+    "answer": "Mr. Park does.",
+    "why": "Penanya mencari orang yang bisa berbahasa Korea, dan jawaban ini menyebut orangnya. Does menggantikan \"speaks Korean\"."
+  },
+  {
+    "concept": "simplepresent",
+    "format": "LISTEN",
+    "diff": 1050,
+    "options": [
+      "At nine o'clock.",
+      "No, he doesn't.",
+      "It's down the hall on the left."
+    ],
+    "whyWrong": {
+      "At nine o'clock.": "At nine o'clock menyebut jam, sedangkan yang dicari adalah letak ruangan.",
+      "No, he doesn't.": "He menunjuk orang lain. Yang ditanya adalah you, jadi jawaban singkatnya \"No, I don't.\""
+    },
+    "context": "Di koridor kantor: pegawai baru membawa kotak kertas kosong.",
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "say": "Do you know where the supply room is?",
+    "part": 2,
+    "answer": "It's down the hall on the left.",
+    "why": "Penanya sebenarnya ingin tahu letak ruangan itu. Jawaban ini langsung memberi arahnya."
+  },
+  {
+    "concept": "simplepresent",
+    "format": "LISTEN",
+    "diff": 1100,
+    "options": [
+      "No, you need number twelve.",
+      "About thirty dollars.",
+      "Yes, they do."
+    ],
+    "whyWrong": {
+      "About thirty dollars.": "About thirty dollars menyebut harga, cocok untuk \"How much\". Yang ditanyakan adalah tujuan bus.",
+      "Yes, they do.": "They menunjuk beberapa hal, sedangkan this bus hanya satu. Jawaban singkatnya \"Yes, it does.\""
+    },
+    "context": "Di halte: seorang pelancong membawa koper besar.",
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "say": "Does this bus go to the airport?",
+    "part": 2,
+    "answer": "No, you need number twelve.",
+    "why": "Jawaban ini menyatakan busnya bukan ke bandara, lalu menyebut nomor bus yang benar."
+  },
+  {
+    "concept": "simplepresent",
+    "format": "LISTEN",
+    "diff": 1160,
+    "options": [
+      "By taxi.",
+      "Once or twice a year.",
+      "Yes, they do."
+    ],
+    "whyWrong": {
+      "By taxi.": "By taxi menyebut cara datang, cocok untuk \"How do they get there?\" Yang ditanyakan adalah frekuensi.",
+      "Yes, they do.": "How often meminta frekuensi, jadi yes tidak menjawabnya. Jawaban singkat ini cocok untuk \"Do your clients visit?\""
+    },
+    "context": "Di acara jamuan bisnis: dua pengusaha saling mengenal.",
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "say": "How often do your clients visit the factory?",
+    "part": 2,
+    "answer": "Once or twice a year.",
+    "why": "How often menanyakan seberapa sering. Once or twice a year (sekali atau dua kali setahun) menyebut frekuensinya."
+  },
+  {
+    "concept": "simplepresent",
+    "format": "LISTEN",
+    "diff": 970,
+    "options": [
+      "She does work on weekends.",
+      "They don't work on weekends.",
+      "She doesn't work on weekends."
+    ],
+    "whyWrong": {
+      "She does work on weekends.": "Does tanpa n't berarti ia memang bekerja di akhir pekan. Di rekaman terdengar doesn't, dengan bunyi \"-nt\" di ujungnya.",
+      "They don't work on weekends.": "Kalimat ini dibuka dengan they dan memakai don't. Yang terdengar adalah she dan doesn't."
+    },
+    "context": "Di kelas menyimak: peserta mendengar kalimat tentang jadwal kerja.",
+    "prompt": "Dengarkan, lalu pilih kalimat yang kamu dengar.",
+    "say": "She doesn't work on weekends.",
+    "part": 2,
+    "answer": "She doesn't work on weekends.",
+    "why": "Yang terdengar adalah she doesn't. Akhiran n't membuat maknanya negatif: ia tidak bekerja di akhir pekan."
+  },
+  {
+    "concept": "simplepresent",
+    "format": "LISTEN",
+    "diff": 1040,
+    "options": [
+      "Do they repair laptops here?",
+      "Did they repair laptops here?",
+      "Does he repair laptops here?"
+    ],
+    "whyWrong": {
+      "Did they repair laptops here?": "Did they menanyakan waktu lampau. Vokal pada did seperti \"i\" pendek, sedangkan yang terdengar do.",
+      "Does he repair laptops here?": "Does he bertanya tentang satu orang laki-laki. Yang terdengar adalah do they, tanpa bunyi \"z\" sebelum subjek (subject)-nya."
+    },
+    "context": "Di kelas menyimak: instruktur membacakan pertanyaan tentang sebuah toko.",
+    "prompt": "Dengarkan, lalu pilih kalimat yang kamu dengar.",
+    "say": "Do they repair laptops here?",
+    "part": 2,
+    "answer": "Do they repair laptops here?",
+    "why": "Yang terdengar adalah do they, pertanyaan tentang layanan yang biasa diberikan sekarang."
+  },
+  {
+    "concept": "simplepresent",
+    "format": "LISTEN",
+    "diff": 1140,
+    "options": [
+      "He didn't need a visa.",
+      "He doesn't need a visa.",
+      "He does need a visa."
+    ],
+    "whyWrong": {
+      "He didn't need a visa.": "Didn't menandai waktu lampau. Bunyi awalnya \"did\", sedangkan di rekaman terdengar \"daz\" pada doesn't.",
+      "He does need a visa.": "Does need justru menegaskan bahwa ia memerlukan visa. Di rekaman ada bunyi \"-nt\" yang membuatnya negatif."
+    },
+    "context": "Di kelas menyimak: peserta mendengar kalimat tentang perjalanan dinas.",
+    "prompt": "Dengarkan, lalu pilih kalimat yang kamu dengar.",
+    "say": "He doesn't need a visa.",
+    "part": 2,
+    "answer": "He doesn't need a visa.",
+    "why": "Yang terdengar adalah doesn't, negatif masa kini untuk he: ia tidak memerlukan visa."
+  },
+  {
+    "concept": "tobe",
+    "format": "LISTEN",
+    "diff": 890,
+    "options": [
+      "In a small box.",
+      "Yes, they are.",
+      "No, she is out until Friday."
+    ],
+    "whyWrong": {
+      "In a small box.": "In a small box menyebut tempat menyimpan barang. Pertanyaannya tentang waktu luang seorang manajer.",
+      "Yes, they are.": "They are menunjuk beberapa orang. The manager satu orang, jadi jawaban singkatnya \"Yes, she is\" atau \"Yes, he is.\""
+    },
+    "context": "Di telepon kantor: seorang klien ingin membuat janji.",
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "say": "Is the manager available this afternoon?",
+    "part": 2,
+    "answer": "No, she is out until Friday.",
+    "why": "Pertanyaannya tentang ada tidaknya waktu manajer. Jawaban ini menolak dan memberi alasan: ia baru kembali hari Jumat."
+  },
+  {
+    "concept": "tobe",
+    "format": "LISTEN",
+    "diff": 920,
+    "options": [
+      "Not yet. Please wait ten minutes.",
+      "Yes, he is.",
+      "By train."
+    ],
+    "whyWrong": {
+      "Yes, he is.": "He menunjuk satu orang, sedangkan reports adalah beberapa benda. Jawaban singkatnya \"Yes, they are.\"",
+      "By train.": "By train menyebut cara bepergian. Itu tidak ada hubungannya dengan kesiapan laporan."
+    },
+    "context": "Di ruang cetak: seorang staf menunggu dokumen untuk rapat.",
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "say": "Are the reports ready yet?",
+    "part": 2,
+    "answer": "Not yet. Please wait ten minutes.",
+    "why": "Not yet berarti \"belum\", tepat untuk pertanyaan apakah laporannya sudah siap. Lalu disebut berapa lama harus menunggu."
+  },
+  {
+    "concept": "tobe",
+    "format": "LISTEN",
+    "diff": 980,
+    "options": [
+      "Yes, they are.",
+      "They're in the training room.",
+      "At ten o'clock."
+    ],
+    "whyWrong": {
+      "Yes, they are.": "Where meminta tempat, jadi yes tidak menjawabnya. Jawaban singkat ini cocok untuk \"Are they new?\"",
+      "At ten o'clock.": "At ten o'clock menyebut jam, cocok untuk When. Yang ditanyakan adalah letak orangnya."
+    },
+    "context": "Di hari orientasi: seorang kepala bagian baru saja tiba.",
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "say": "Where are the new employees?",
+    "part": 2,
+    "answer": "They're in the training room.",
+    "why": "Where menanyakan tempat. Jawabannya memakai they untuk new employees dan menyebut ruangannya."
+  },
+  {
+    "concept": "tobe",
+    "format": "LISTEN",
+    "diff": 1000,
+    "options": [
+      "At half past six.",
+      "Yes, he is.",
+      "Yes, just across the street."
+    ],
+    "whyWrong": {
+      "At half past six.": "At half past six menyebut jam. Pertanyaannya tentang ada tidaknya apotek di dekat situ.",
+      "Yes, he is.": "He menunjuk orang, sedangkan a pharmacy adalah tempat. Jawaban singkatnya \"Yes, there is.\""
+    },
+    "context": "Di lobi hotel: seorang tamu merasa kurang sehat.",
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "say": "Is there a pharmacy near here?",
+    "part": 2,
+    "answer": "Yes, just across the street.",
+    "why": "Yes membenarkan bahwa ada apotek (pharmacy), lalu disebut letaknya: tepat di seberang jalan."
+  },
+  {
+    "concept": "tobe",
+    "format": "LISTEN",
+    "diff": 1060,
+    "options": [
+      "No, I'm on the morning shift.",
+      "Yes, it is.",
+      "The shirt is too small."
+    ],
+    "whyWrong": {
+      "Yes, it is.": "It menunjuk benda atau hal. Yang ditanya adalah you, jadi jawaban singkatnya memakai I am.",
+      "The shirt is too small.": "Shirt bunyinya mirip shift, dan itu jebakannya. Kalimat ini tentang ukuran kemeja, bukan jadwal kerja."
+    },
+    "context": "Di rumah sakit: dua perawat bertemu di ruang ganti.",
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "say": "Aren't you on the night shift this week?",
+    "part": 2,
+    "answer": "No, I'm on the morning shift.",
+    "why": "Penanya mengira temannya bekerja malam. Jawabannya meluruskan dengan I'm dan menyebut sif yang benar."
+  },
+  {
+    "concept": "tobe",
+    "format": "LISTEN",
+    "diff": 1120,
+    "options": [
+      "Yes, it is.",
+      "The technician is here to fix the lock.",
+      "Next to the elevator."
+    ],
+    "whyWrong": {
+      "Yes, it is.": "Yes, it is cocok untuk \"Is the front door open?\" Pertanyaan dengan Why meminta alasan.",
+      "Next to the elevator.": "Next to the elevator menyebut lokasi, cocok untuk Where. Yang diminta adalah sebabnya."
+    },
+    "context": "Di pintu masuk kantor pada malam hari: seorang pegawai menghampiri satpam.",
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "say": "Why is the front door open?",
+    "part": 2,
+    "answer": "The technician is here to fix the lock.",
+    "why": "Why menanyakan sebab. Teknisi yang sedang memperbaiki kunci menjelaskan kenapa pintunya terbuka."
+  },
+  {
+    "concept": "tobe",
+    "format": "LISTEN",
+    "diff": 980,
+    "options": [
+      "The brochure is in the lobby.",
+      "The brochures aren't in the lobby.",
+      "The brochures are in the lobby."
+    ],
+    "whyWrong": {
+      "The brochure is in the lobby.": "Kalimat ini tentang satu brosur dan memakai is. Yang terdengar brochures dan are.",
+      "The brochures aren't in the lobby.": "Aren't berarti brosurnya tidak ada di lobi. Di rekaman hanya terdengar are, tanpa n't."
+    },
+    "context": "Di kelas menyimak: peserta membedakan jumlah benda.",
+    "prompt": "Dengarkan, lalu pilih kalimat yang kamu dengar.",
+    "say": "The brochures are in the lobby.",
+    "part": 2,
+    "answer": "The brochures are in the lobby.",
+    "why": "Yang terdengar adalah brochures dengan -s, lalu are. Artinya ada lebih dari satu brosur di lobi."
+  },
+  {
+    "concept": "tobe",
+    "format": "LISTEN",
+    "diff": 1100,
+    "options": [
+      "There isn't a seat by the window.",
+      "There is a seat by the window.",
+      "There aren't seats by the window."
+    ],
+    "whyWrong": {
+      "There is a seat by the window.": "There is berarti kursinya ada. Di rekaman terdengar isn't, jadi maknanya justru sebaliknya.",
+      "There aren't seats by the window.": "Kalimat ini memakai aren't dan seats dengan -s. Yang terdengar isn't dan a seat."
+    },
+    "context": "Di kelas menyimak: instruktur membacakan kalimat tentang ruang tunggu.",
+    "prompt": "Dengarkan, lalu pilih kalimat yang kamu dengar.",
+    "say": "There isn't a seat by the window.",
+    "part": 2,
+    "answer": "There isn't a seat by the window.",
+    "why": "Yang terdengar adalah there isn't a seat: tidak ada satu kursi pun di dekat jendela."
+  }
+]
