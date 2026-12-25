@@ -29,6 +29,15 @@
          siapkan-alasan dan alasan juga menerima bahan.json yang berisi ubah_soal sebagai ganti draf.json: butirnya adalah
          Soal lengkap dari paket SESUDAH perubahan (n = urutan di ubah_soal), stempelnya bahan.json.alasan.json, yang
          diminta bahan.py --tulis.
+         Bila bahan.json juga memuat ubah_tag untuk Soal itu, butirnya sudah memakai Konsep tujuan.
+  python3 tools/konten/tinjau.py siapkan-tag bahan.json masuk-tag.json
+      -> untuk ubah_tag: {"konsep": [{"id", "nama", "bab", "inti"}], "butir": [{"n", "h", "format", "prompt", ...}]}, tanpa kunci, tanpa id Soal
+         (memuat nama Konsep asal), dan tanpa Konsep asal atau tujuan. Berikan HANYA berkas ini ke sub-agent peninjau tag.
+  python3 tools/konten/tinjau.py tag bahan.json hasil-tag.json
+      -> hasil-tag.json dari peninjau tag: [{"n": 1, "h": "<disalin>", "konsep": "<id Konsep>", "yakin": true, "alasan": "..."}]
+         Butir distempel di bahan.json.tag.json hanya bila Konsep pilihan peninjau sama dengan Konsep tujuan dan ia yakin; bahan.py --tulis
+         memintanya. Pasangan Soal dan Konsep tujuan yang pernah ditolak diingat di stempel dan tidak lolos lagi lewat peninjau lain:
+         hapus entrinya, atau ganti Konsep tujuannya (h baru) lalu tinjau ulang. Putaran berikutnya disimpan sebagai hasil-tag-2.json, dan seterusnya.
   python3 tools/konten/tinjau.py siapkan-penjelasan bahan.json masuk-penjelasan.json
       -> menulis tiap Konsep baru, ubah_konsep, dan Entri Kata beserta `h`-nya untuk peninjau penjelasan.
   python3 tools/konten/tinjau.py penjelasan bahan.json temuan.json
@@ -45,8 +54,8 @@ from collections import Counter
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import akar
 if __name__ == "__main__": akar.masuk_akar()
-from aturan import (JENIS_BAHAN, JENIS_PENJELASAN, bahan_terkait, berkas_stempel, butir_ubah, indeks_bahan, isi, muat_json, muat_stempel,
-                    sidik, sidik_alasan, sidik_bahan, sidik_buta, sidik_entri)
+from aturan import (JENIS_BAHAN, JENIS_PENJELASAN, bahan_terkait, berkas_stempel, butir_ubah, indeks_bahan, isi, isi_tag, muat_json, muat_stempel,
+                    sidik, sidik_alasan, sidik_bahan, sidik_buta, sidik_entri, sidik_tag, terapkan_tag)
 
 PACK = "packs/core.json"
 JENIS_TEMUAN = {"akurasi", "istilah", "bingung", "contoh"}
@@ -97,19 +106,23 @@ def nilai(it, h, tanda, part1):
 def muat_draf(path):
     draf = muat_json(path)
     if not isinstance(draf, list):
-        print("MASALAH berkas ini bukan daftar Soal (mungkin bahan.json); untuk Konsep, ubah_konsep, dan Entri Kata pakai: tinjau.py penjelasan bahan.json temuan.json; untuk ubah_soal: tinjau.py siapkan-alasan dan alasan"); sys.exit(2)
+        print("MASALAH berkas ini bukan daftar Soal (mungkin bahan.json); untuk Konsep, ubah_konsep, dan Entri Kata pakai: tinjau.py penjelasan bahan.json temuan.json; untuk ubah_soal: tinjau.py siapkan-alasan dan alasan; untuk ubah_tag: tinjau.py siapkan-tag dan tag"); sys.exit(2)
     if not draf: print("MASALAH draf kosong: tidak ada butir yang bisa ditinjau"); sys.exit(1)
     return draf
+
+def periksa_ubah(b, d, *kunci):
+    """Berhenti bila entri `kunci` di bahan.json melanggar aturan bahan.py. Konsep baru ikut karena bisa jadi Konsep tujuan ubah_tag."""
+    import bahan
+    errs = bahan.periksa({k: b[k] for k in (*kunci, "concepts") if b.get(k)}, d)
+    for e in errs: print("MASALAH", e)
+    if errs: sys.exit(1)
 
 def muat_ubah_soal(path, d):
     """Butir hasil ubah_soal bila berkas ini bahan.json yang memuatnya, atau None. Perubahan yang melanggar aturan tidak dikirim ke peninjau."""
     b = muat_json(path)
     if not isinstance(b, dict) or not b.get("ubah_soal"): return None
-    import bahan
-    errs = bahan.periksa({"ubah_soal": b["ubah_soal"]}, d)
-    for e in errs: print("MASALAH", e)
-    if errs: sys.exit(1)
-    bank = {q["id"]: q for q in d["bank"]}
+    periksa_ubah(b, d, "ubah_soal", "ubah_tag")
+    bank = terapkan_tag(b, {q["id"]: q for q in d["bank"]})
     return [butir_ubah(u, bank) for u in b["ubah_soal"]]
 
 def muat_bahan(path):
@@ -241,6 +254,56 @@ def alasan(draf, draf_path, alasan_path, idx):
     print(f"{len(draf) - bad} butir beralasan akurat, {bad} perlu diperbaiki atau ditinjau ulang; stempel: {p}")
     return 1 if bad else 0
 
+def muat_ubah_tag(path, d):
+    """(bahan, [(Soal bank, Konsep tujuan, hash)]) dari ubah_tag di bahan.json."""
+    b = muat_bahan(path)
+    if not b.get("ubah_tag"): print("MASALAH bahan.json tidak memuat ubah_tag"); sys.exit(1)
+    periksa_ubah(b, d, "ubah_tag")
+    bank, idx = {q["id"]: q for q in d["bank"]}, indeks_bahan(d)
+    return b, [(bank[u["id"]], u["konsep"], sidik_tag(bank[u["id"]], u["konsep"], idx)) for u in b["ubah_tag"]]
+
+def siapkan_tag(path, keluar, d):
+    b, entri = muat_ubah_tag(path, d)
+    idx = indeks_bahan(d)
+    konsep = [{"id": c["id"], "nama": c["name"], "bab": c["bab"], "inti": c["ringkas"]} for c in d["concepts"] + (b.get("concepts") or [])]
+    with open(keluar, "w") as fh: json.dump({"konsep": konsep, "butir": [{"n": n, "h": s[:16], **isi_tag(q, idx)} for n, (q, _, s) in enumerate(entri, 1)]}, fh, ensure_ascii=False, indent=2)
+    print(len(entri), "butir tanpa tag dan kunci, beserta", len(konsep), "Konsep, ditulis ke", keluar); return 0
+
+def tolakan_tag(h, tujuan):
+    """Pesan bila peninjau tag tidak setuju dengan Konsep tujuan, atau None."""
+    if h.get("konsep") != tujuan: return f"DITOLAK, peninjau memilih Konsep {h.get('konsep')!r}, bukan {tujuan!r}. {h.get('alasan') or ''}"
+    if h.get("yakin") is False: return f"DITOLAK, peninjau ragu Soal ini milik {tujuan!r}. {h.get('alasan') or ''}"
+
+def nilai_tag(h, tujuan):
+    """Alasan satu baris hasil peninjau tag tidak membuktikan Konsep tujuan, atau None. Yang belum lengkap bukan penolakan."""
+    if type(h.get("yakin")) is not bool: return f"BELUM DITINJAU, yakin wajib true atau false (bukan {h.get('yakin')!r})"
+    if not isi(h.get("alasan")): return "BELUM DITINJAU, alasan peninjau kosong"
+    return tolakan_tag(h, tujuan)
+
+def tag(path, hasil_path, d):
+    b, entri = muat_ubah_tag(path, d)
+    hasil, lama, ditolak = muat_hasil(hasil_path, "n, h, konsep, yakin, alasan"), muat_stempel(path, "tag", "tag"), muat_stempel(path, "ditolak", "tag")
+    if hasil is None: return 1
+    ada = {c["id"] for c in d["concepts"] + (b.get("concepts") or [])}
+    bad, lolos, semua = 0, [], [s[:16] for _, _, s in entri]
+    for n, (q, tujuan, s) in enumerate(entri, 1):
+        m = None
+        baris = baris_untuk(hasil, n, s[:16], semua)
+        for h in baris:
+            if h.get("h") != s[:16]: x = f"tinjau ulang butir ini: h {h.get('h')!r} tidak cocok dengan butir saat ini ({s[:16]}); Konsep tujuan atau isi Soalnya berubah sesudah ditinjau, atau peninjau tidak menyalin h"
+            elif h.get("konsep") not in ada: x = f"BELUM DITINJAU, konsep {h.get('konsep')!r} bukan id Konsep di masuk-tag.json"
+            else:
+                x = nilai_tag(h, tujuan)
+                if x and x == tolakan_tag(h, tujuan): ditolak.add(s)
+            m = m or x
+        if not baris and s not in lama: m = "tag-nya belum ditinjau"
+        if not m and s in ditolak: m = "pernah ditolak peninjau tag untuk Konsep tujuan yang sama; hapus entri ini, atau ganti Konsep tujuannya lalu tinjau ulang"
+        if m: print(f"butir {n} ({q['id']} -> {tujuan}): {m}"); bad += 1
+        else: lolos.append(s)
+    p = tulis_stempel(path, "tag", tag=lolos, ditolak=ditolak)
+    print(f"{len(entri) - bad} tag disetujui, {bad} ditolak atau perlu ditinjau ulang; stempel: {p}")
+    return 1 if bad else 0
+
 def entri_penjelasan(bahan):
     """[(jenis, entri)] yang distempel lewat tinjauan penjelasan."""
     return [(j, x) for j in JENIS_PENJELASAN for x in bahan.get(j) or []]
@@ -289,11 +352,13 @@ def main():
             i = argv.index(n)
             if i + 1 >= len(argv): print(__doc__); return 2
             op[n] = argv[i + 1]; del argv[i:i + 2]
-    boleh = {"siapkan": {"--bahan", "--gambar"}, "bandingkan": {"--bahan"}, "siapkan-alasan": {"--bahan"}, "alasan": {"--bahan"}, "siapkan-penjelasan": set(), "penjelasan": set()}
+    boleh = {"siapkan": {"--bahan", "--gambar"}, "bandingkan": {"--bahan"}, "siapkan-alasan": {"--bahan"}, "alasan": {"--bahan"}, "siapkan-tag": set(), "tag": set(), "siapkan-penjelasan": set(), "penjelasan": set()}
     if len(argv) != 3 or argv[0] not in boleh or set(op) - boleh[argv[0]]: print(__doc__); return 2
     if argv[0] == "siapkan-penjelasan": return siapkan_penjelasan(argv[1], argv[2])
     if argv[0] == "penjelasan": return penjelasan(argv[1], argv[2])
     d = muat_json(PACK)
+    if argv[0] == "siapkan-tag": return siapkan_tag(argv[1], argv[2], d)
+    if argv[0] == "tag": return tag(argv[1], argv[2], d)
     draf = (muat_ubah_soal(argv[1], d) if argv[0] in ("siapkan-alasan", "alasan") else None) or muat_draf(argv[1])
     bahan = muat_bahan(op["--bahan"]) if "--bahan" in op else {}
     try: idx = indeks_bahan(d, bahan)

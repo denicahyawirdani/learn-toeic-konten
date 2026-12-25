@@ -8,7 +8,8 @@ Pembandingnya packs/core.json di titik branch ini berpisah dari origin/main (ata
 dengan branch tujuannya). Konten lama yang tidak disentuh tidak dinilai.
 Aturan isi: butir Soal (diff 850-1550, nomor V, whyWrong, ERROR, "ditinjau manusia"), kembar, bentuk dan keberadaan ID,
 bidang Konsep yang tidak boleh diubah, dan semua aturan bahan.py.
-Soal lama yang hanya berubah di why, whyWrong, atau context (ubah_soal) dinilai pada bidang itu saja. Bila bidang lain
+Soal lama yang hanya berubah di why, whyWrong, atau context (ubah_soal) dinilai pada bidang itu saja. `concept` yang berubah (ubah_tag)
+hanya sah dengan bukti tinjauan tag; tanpa itu pelanggaran. Bila bidang lain
 berubah, dicetak peringatan: soalnya sendiri tidak boleh diedit, hanya dipensiunkan (status dan retired dikecualikan).
 Bukti tinjauan (bukti.py): isi yang sekarang harus cocok dengan stempel di review/konten/** dan tiap stempel harus punya hasil
 peninjau yang lolos di folder yang sama. Pensiun dan credits dikecualikan.
@@ -23,7 +24,7 @@ import akar
 if __name__ == "__main__": akar.masuk_akar()
 import bahan, bukti, cabang
 from bukti import jadi_draf
-from aturan import UBAH_SOAL, muat_json, pensiun_kah
+from aturan import UBAH_SOAL, indeks_bahan, muat_json, pensiun_kah
 from tambah import PACK, Kembar, periksa_alasan, periksa_butir
 
 def id_benar(q):
@@ -36,6 +37,12 @@ def tanpa_pensiun(q): return {k: v for k, v in q.items() if k not in ("retired",
 def bidang_beda(q, lama):
     a, b = tanpa_pensiun(q), tanpa_pensiun(lama)
     return {k for k in set(a) | set(b) if a.get(k) != b.get(k)}
+
+def pindah_sah(q, d):
+    """Soal baru di branch ini yang lalu dipindah Konsepnya lewat ubah_tag: ID-nya sah menyebut Konsep asal."""
+    asal = str(q.get("id")).rpartition(":u")[0]
+    try: return id_benar({**q, "concept": asal}) and asal in {c["id"] for c in d["concepts"]} and bukti.Bukti(bukti.muat_folder(), indeks_bahan(d)).tag(q)[0]
+    except (KeyError, ValueError): return False
 
 def periksa_soal(d, dasar):
     """(jumlah baru, jumlah berubah, masalah)"""
@@ -51,10 +58,12 @@ def periksa_soal(d, dasar):
     kembar = Kembar([q for q in d["bank"] if q["id"] not in dinilai and not pensiun_kah(q)], d["templates"])
     for q in ubah + baru:
         beda = bidang_beda(q, lama[q["id"]]) if q["id"] in lama else set()
-        inti = sorted(beda - set(UBAH_SOAL))
-        if inti: print(f"peringatan: Soal lama {q['id']}: {', '.join(inti)} berubah dibanding main; hanya {', '.join(UBAH_SOAL)} yang boleh diubah (ubah_soal). Kembalikan, atau pensiunkan dan buat Soal baru")
+        inti = sorted(beda - {"concept", *UBAH_SOAL})   # concept dinilai lewat bukti tinjauan tag (bukti.py)
+        if inti: print(f"peringatan: Soal lama {q['id']}: {', '.join(inti)} berubah dibanding main; hanya {', '.join(UBAH_SOAL)} yang boleh diubah (ubah_soal), dan concept (ubah_tag). Kembalikan, atau pensiunkan dan buat Soal baru")
         if pensiun_kah(q): continue
-        if q["id"] not in lama and not id_benar(q): errs.append(f"Soal {q['id']}: bentuk ID bukan <Konsep>:u<N> atau <Bacaan/Set Dengar>:<N>; ID diberi oleh tambah.py")
+        if q["id"] not in lama and not id_benar(q) and not pindah_sah(q, d): errs.append(f"Soal {q['id']}: bentuk ID bukan <Konsep>:u<N> atau <Bacaan/Set Dengar>:<N>; ID diberi oleh tambah.py")
+        if "concept" in beda and q["concept"] not in concepts: errs.append(f"Soal {q['id']}: Konsep '{q['concept']}' tidak ada"); continue
+        if beda == {"concept"}: kembar.tambah(q, q["id"]); continue
         try: m = periksa_alasan(q) if q["id"] in lama and not inti else periksa_butir(jadi_draf(q, lama.get(q["id"], {})), concepts, readings, listens) or kembar.cek(q)
         except (AttributeError, IndexError, KeyError, TypeError, ValueError) as e: m = f"bentuk butir salah ({type(e).__name__}: {e})"
         if m: errs.append(f"Soal {q['id']}{'' if q['id'] in lama else ' (baru)'}: {m}")

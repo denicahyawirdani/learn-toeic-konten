@@ -57,6 +57,11 @@ def butir_ubah(u, bank):
     if len(q["answers"]) == 1: q["answer"] = q.pop("answers")[0]
     return q
 
+# ---- ubah_tag: memindahkan Soal lama ke Konsep lain tanpa menyentuh isinya
+def terapkan_tag(new, bank):
+    """Salinan indeks bank {id: Soal} sesudah ubah_tag di bahan.json diterapkan; id yang tidak ada dilewati."""
+    return {**bank, **{u["id"]: {**bank[u["id"]], "concept": u["konsep"]} for u in new.get("ubah_tag") or [] if u["id"] in bank}}
+
 # ---- Stempel tinjauan
 KUNCI_JAWABAN = ("answer", "why", "whyWrong")   # tidak pernah diperlihatkan ke peninjau buta
 JENIS_BAHAN = {"readings": "Bacaan", "listens": "Set Dengar", "scenes": "Adegan"}              # distempel lewat tinjauan Soalnya
@@ -101,12 +106,25 @@ def sidik_alasan(it, idx):
     """Tanda `h` untuk tinjauan alasan: isi LENGKAP (dengan answer, why, whyWrong) beserta bahannya, dipendekkan."""
     return sidik(it, idx)[:16]
 
+def isi_tag(q, idx):
+    """Yang dilihat peninjau tag: isi Soal bank tanpa kunci, tanpa tag, dan tanpa id (id memuat nama Konsep asal).
+    Teks alt Adegan tidak ikut karena menunjuk kuncinya."""
+    out = {k: q[k] for k in ("format", "prompt", "options", "say") if q.get(k)}
+    for jenis, x in bahan_terkait(q, idx):
+        if jenis == "readings": out["judul"], out["bacaan"] = x.get("title"), x.get("text")
+        elif jenis == "listens" and x.get("lines"): out["transkrip"] = [f"{b.get('who')}: {b.get('text')}" for b in x["lines"]]
+    return out
+
+def sidik_tag(q, konsep, idx):
+    """Hash (id Soal, Konsep tujuan, isi yang dilihat peninjau tag); 16 karakter pertamanya adalah tanda `h`."""
+    return _hash(["ubah_tag", q["id"], konsep, isi_tag(q, idx)])
+
 def sidik_entri(jenis, x):
     """Tanda `h` satu entri penjelasan (Konsep baru, ubah_konsep, Entri Kata) untuk peninjau penjelasan."""
     return sidik_bahan(jenis, x)[:16]
 
 def berkas_stempel(path, akhiran="tinjau"):
-    """<berkas>.tinjau.json (tinjauan buta, bahan, penjelasan) atau <berkas>.alasan.json (tinjauan alasan)."""
+    """<berkas>.tinjau.json (tinjauan buta, bahan, penjelasan), <berkas>.alasan.json (tinjauan alasan), atau <berkas>.tag.json (tinjauan tag)."""
     return f"{path}.{akhiran}.json"
 
 def muat_stempel(path, kunci, akhiran="tinjau"):

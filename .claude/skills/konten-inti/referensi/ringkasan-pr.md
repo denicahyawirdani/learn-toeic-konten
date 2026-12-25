@@ -1,7 +1,7 @@
 # Ringkasan PR standar
 
 Judul, pilih menurut keadaan langkah 5:
-- **Kedua** tinjauan Soal selesai (`tinjau.py bandingkan`: semua butir sejalan, **dan** `tinjau.py alasan`: semua butir beralasan akurat; untuk penjelasan: `tinjau.py penjelasan` menstempel semua entri): `Konten: <apa dan jumlahnya> (ditinjau AI, belum ditinjau manusia)`
+- **Kedua** tinjauan Soal selesai (`tinjau.py bandingkan`: semua butir sejalan, **dan** `tinjau.py alasan`: semua butir beralasan akurat; untuk penjelasan: `tinjau.py penjelasan` menstempel semua entri; untuk `ubah_tag`: `tinjau.py tag` menyetujui semua tag): `Konten: <apa dan jumlahnya> (ditinjau AI, belum ditinjau manusia)`
 - Salah satu belum selesai: `Konten: <apa dan jumlahnya> (BELUM ditinjau AI, belum ditinjau manusia)`. Jangan memakai kata "ditinjau AI" di judul atau isi.
 
 Isi (isi semua bagian, tulis "tidak ada" bila kosong):
@@ -24,8 +24,9 @@ Isi (isi semua bagian, tulis "tidak ada" bila kosong):
 ## Peninjauan
 - Peninjau AI buta: <jumlah butir sejalan / jumlah butir>, <jumlah putaran>
 - Peninjau AI alasan: <jumlah butir beralasan akurat / jumlah butir>, <jumlah putaran dan pola yang diperbaiki>
+- Peninjau AI tag: <jumlah tag disetujui / jumlah ubah_tag>, <yang ditolak dan Konsep pilihan peninjau>
 - Peninjau AI penjelasan: <jumlah entri berstempel / jumlah entri>, <temuan berat dan ringan>, <temuan ringan yang dipertahankan dan alasannya>
-- Bukti: `review/konten/<slug>/` (`hasil.json`, `alasan.json`, `temuan.json`, stempel)
+- Bukti: `review/konten/<slug>/` (`hasil.json`, `alasan.json`, `hasil-tag.json`, `temuan.json`, stempel)
 - Validator: <hasil content-tool validate>
 - Peringatan `lengkap.py`: <salin barisnya, mis. "Konsep past: 87 Soal (< 100)">
 - Peringatan `tambah.py` dan `peta.py` (posisi, format): <salin dan jelaskan>
@@ -39,6 +40,7 @@ CI menjalankan `periksa.sh --audio` dan menolak Konten tanpa stempel dan hasil p
 | Soal, buta dan alasan (sebut per Format Tugas) | <dari baris "stempel tinjauan cocok, buta dan alasan" tambah.py --tulis> |
 | Bacaan, Set Dengar, Adegan | <dari baris "stempel tinjauan cocok" bahan.py --tulis> |
 | ubah_soal (alasan) | <dari baris "stempel tinjauan cocok" bahan.py --tulis> |
+| ubah_tag | <dari baris "stempel tinjauan cocok" bahan.py --tulis> |
 | Konsep baru, ubah_konsep, Entri Kata | <sama; sebut juga jumlah temuan yang ditangani> |
 
 Hasil `tools/konten/periksa.sh`:
@@ -52,6 +54,9 @@ Hasil `tools/konten/periksa.sh`:
 
 ## Soal lama yang penjelasannya diubah
 <id, bidang yang diganti, dan sebabnya; salin juga peringatan "Soal lama" dari periksa_baru.py>
+
+## Soal lama yang pindah Konsep
+<id, Konsep asal -> Konsep tujuan, alasan; jumlah Soal kedua Konsep sebelum dan sesudah; peringatan diff di luar pita>
 
 ## Soal yang dipensiunkan
 <id dan alasan>

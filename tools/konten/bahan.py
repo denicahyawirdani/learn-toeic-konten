@@ -1,13 +1,14 @@
 #!/usr/bin/env python3
 """Menambah Bacaan, Set Dengar, Adegan, Konsep (dengan istilah dan Entri Grammar), Entri Kata, dan sumber (credits)
-ke packs/core.json, mengganti penjelasan Soal lama (ubah_soal), serta memensiunkan Soal lama.
+ke packs/core.json, mengganti penjelasan Soal lama (ubah_soal), memindahkan Soal lama ke Konsep yang benar (ubah_tag), serta memensiunkan Soal lama.
 
   python3 tools/konten/bahan.py bahan.json            # periksa saja
   python3 tools/konten/bahan.py bahan.json --tulis    # periksa lalu tulis; butuh stempel bahan.json.tinjau.json
 
 Stempel: Bacaan, Set Dengar, dan Adegan dari `tinjau.py bandingkan draf.json hasil.json --bahan bahan.json`;
 Konsep baru, ubah_konsep, dan Entri Kata dari `tinjau.py penjelasan bahan.json temuan.json`;
-ubah_soal dari `tinjau.py alasan bahan.json alasan.json` (stempel bahan.json.alasan.json). credits dan pensiun tidak distempel.
+ubah_soal dari `tinjau.py alasan bahan.json alasan.json` (stempel bahan.json.alasan.json);
+ubah_tag dari `tinjau.py tag bahan.json hasil-tag.json` (stempel bahan.json.tag.json). credits dan pensiun tidak distempel.
 
 bahan.json adalah objek yang berisi salah satu atau beberapa kunci (kunci lain ditolak):
   "readings": [{"id","part","kind","title","text"}]
@@ -22,6 +23,9 @@ bahan.json adalah objek yang berisi salah satu atau beberapa kunci (kunci lain d
   "ubah_soal": [{"id","why","whyWrong":{"<pilihan salah>":"<alasan>"},"context"}]   # Soal yang sudah ada di bank; hanya bidang itu, minimal satu
                 whyWrong diganti seluruhnya: tepat satu alasan per pilihan salah. Soal hasilnya (juga alasan lama yang tidak
                 kamu ubah) harus memenuhi aturan tambah.py. Bukan untuk Soal pensiun atau Soal dari Templat
+  "ubah_tag": [{"id","konsep","alasan"}]             # Soal bank yang salah Konsep; konsep = id Konsep tujuan (di paket atau di "concepts" berkas ini),
+                alasan >= 15 karakter. Hanya `concept` yang berubah; ID, soal, kunci, diff, dan penjelasannya tetap. Bukan untuk Soal pensiun
+                atau Soal dari Templat. Boleh bersama ubah_soal untuk Soal yang sama (dua-duanya butuh stempelnya sendiri)
   "dict":     [{"w","ipa","id","group","use","ex":[["en","id"]],"diff","concept","cls"}]
                 concept: id Konsep atau null; cls: Kelas Kata (Inggris, mis. "noun"), wajib, satu dari KELAS_KATA di bawah
   "credits":  [{"name","license","url"}]              # sumber luar yang dipakai; name tidak boleh kembar; lisensi hanya CC0, domain publik, CC BY, CC BY-SA (tulis versinya)
@@ -34,14 +38,15 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import akar
 if __name__ == "__main__": akar.masuk_akar()
 from aturan import (JENIS_BAHAN, JENIS_PENJELASAN, PESAN_LISAN, RX_LISAN, berkas_stempel, cek_klaim, cek_v, UBAH_SOAL, butir_ubah, indeks_bahan, isi, muat_json,
-                    muat_stempel, pensiun_kah, sidik, sidik_bahan, terapkan_ubah, v_dipakai)
-from peta import isi_templat
+                    muat_stempel, pensiun_kah, sidik, sidik_bahan, sidik_tag, terapkan_tag, terapkan_ubah, v_dipakai)
+from peta import isi_templat, kedalaman, pesan_posisi
 from tambah import periksa_alasan
 
 PACK = "packs/core.json"
 WHO = {"Man", "Woman", "Speaker", "Narrator"}
-KUNCI = ("readings", "listens", "scenes", "concepts", "ubah_konsep", "ubah_soal", "dict", "credits", "pensiun")
+KUNCI = ("readings", "listens", "scenes", "concepts", "ubah_konsep", "ubah_soal", "ubah_tag", "dict", "credits", "pensiun")
 UBAH = ("tujuan", "contoh", "ringkas", "hint", "gram_ex", "istilah")
+UBAH_TAG = ("id", "konsep", "alasan")
 KOSONG_PART6 = 4   # konten-bacaan/SKILL.md: tepat [1]..[4]
 
 KATA = {"w", "ipa", "id", "group", "use", "ex", "diff", "concept", "cls"}
@@ -211,17 +216,23 @@ def cek_credit(c, k, err):
     if n.strip().lower() in k["credits"]: err(f"credits {n}: sudah tercatat (di paket atau kembar di berkas ini)")
     k["credits"].add(n.strip().lower())
 
-def cek_ubah_soal(u, k, err):
-    i = u["id"]
-    if i in k["ubah_soal"]: err(f"ubah_soal {i}: kembar di berkas ini; gabungkan jadi satu entri")
-    k["ubah_soal"].add(i)
+def soal_aktif(jenis, i, k, err):
+    """Soal bank yang boleh diubah lewat entri `jenis` (ubah_soal, ubah_tag), atau None sesudah melapor."""
+    if i in k[jenis]: err(f"{jenis} {i}: kembar di berkas ini; gabungkan jadi satu entri")
+    k[jenis].add(i)
     q = k["bank"].get(i)
     if q is None:
         t = next((t["id"] for t in k["templates"] for r in t.get("rows", []) if isi_templat(t.get("idPattern"), r) == i), None)
-        err(f"ubah_soal {i}: Soal ini dari Templat {t}, bukan dari bank; Templat di luar skill, berhenti dan laporkan" if t else f"ubah_soal {i}: Soal tidak ada di bank"); return
-    if pensiun_kah(q): err(f"ubah_soal {i}: Soal sudah pensiun"); return
+        err(f"{jenis} {i}: Soal ini dari Templat {t}, bukan dari bank; Templat di luar skill, berhenti dan laporkan" if t else f"{jenis} {i}: Soal tidak ada di bank"); return None
+    if pensiun_kah(q): err(f"{jenis} {i}: Soal sudah pensiun"); return None
+    return q
+
+def cek_ubah_soal(u, k, err):
+    i = u["id"]
+    q = soal_aktif("ubah_soal", i, k, err)
+    if q is None: return
     asing = sorted(set(u) - {"id", *UBAH_SOAL})
-    if asing: err(f"ubah_soal {i}: bidang tidak boleh diubah: {asing}; hanya {', '.join(UBAH_SOAL)} (bila soalnya sendiri salah, pensiunkan dan buat Soal baru)"); return
+    if asing: err(f"ubah_soal {i}: bidang tidak boleh diubah: {asing}; hanya {', '.join(UBAH_SOAL)} (bila soalnya sendiri salah, pensiunkan dan buat Soal baru; bila Konsepnya salah, pakai ubah_tag)"); return
     if not set(u) & set(UBAH_SOAL): err(f"ubah_soal {i}: tidak ada bidang yang diubah"); return
     kosong = [b for b in UBAH_SOAL if b in u and not (isinstance(u[b], dict) if b == "whyWrong" else isi(u[b]))]
     if kosong: err(f"ubah_soal {i}: {kosong} kosong atau salah bentuk (why dan context teks, whyWrong objek)"); return
@@ -231,19 +242,31 @@ def cek_ubah_soal(u, k, err):
     m = periksa_alasan(baru)
     if m: err(f"ubah_soal {i}: {m}" + ("; Soal lama ini sudah melanggar aturan sebelum diubah, jadi bidang yang melanggar harus ikut ditulis ulang di entri ini" if periksa_alasan(q) else ""))
 
+def cek_ubah_tag(u, k, err):
+    i = u["id"]
+    q = soal_aktif("ubah_tag", i, k, err)
+    if q is None: return
+    asing = sorted(set(u) - set(UBAH_TAG))
+    if asing: err(f"ubah_tag {i}: bidang tidak boleh diubah: {asing}; isinya tepat {', '.join(UBAH_TAG)} (penjelasan diubah lewat ubah_soal)")
+    t = u.get("konsep")
+    if not isi(t) or t not in k["concepts"]: err(f"ubah_tag {i}: Konsep tujuan {t!r} tidak ada (isi `konsep` dengan id Konsep)")
+    elif t == q["concept"]: err(f"ubah_tag {i}: Konsep tujuan sama dengan yang sekarang ({t})")
+    if not isi(u.get("alasan")) or len(u["alasan"].strip()) < 15: err(f"ubah_tag {i}: alasan kosong atau terlalu pendek (minimal 15 karakter)")
+
 def cek_pensiun(p, k, err):
     i = p.get("id", "?")
     q = k["bank"].get(i)
     if q is None: err(f"pensiun {i}: Soal tidak ada di bank")
     elif pensiun_kah(q): err(f"pensiun {i}: sudah pensiun")
-    if i in k["ubah_soal"]: err(f"pensiun {i}: juga ada di ubah_soal; pilih salah satu")
+    for j in ("ubah_soal", "ubah_tag"):
+        if i in k[j]: err(f"pensiun {i}: juga ada di {j}; pilih salah satu")
     if i in k["pensiun"]: err(f"pensiun {i}: kembar di berkas ini")
     k["pensiun"].add(i)
     if not isi(p.get("alasan")) or len(p["alasan"].strip()) < 15: err(f"pensiun {i}: alasan kosong atau terlalu pendek")
 
-# Urutan penting: Adegan sebelum Set Dengar, Konsep sebelum ubah_konsep dan Entri Kata
+# Urutan penting: Adegan sebelum Set Dengar, Konsep sebelum ubah_konsep, ubah_tag, dan Entri Kata; pensiun terakhir
 PEMERIKSA = (("readings", cek_reading), ("scenes", cek_scene), ("listens", cek_listen), ("concepts", cek_konsep),
-             ("ubah_konsep", cek_ubah), ("ubah_soal", cek_ubah_soal), ("dict", cek_dict), ("credits", cek_credit), ("pensiun", cek_pensiun))
+             ("ubah_konsep", cek_ubah), ("ubah_soal", cek_ubah_soal), ("ubah_tag", cek_ubah_tag), ("dict", cek_dict), ("credits", cek_credit), ("pensiun", cek_pensiun))
 
 def periksa(new, d):
     errs = []; err = errs.append
@@ -253,7 +276,7 @@ def periksa(new, d):
     if not any(new.get(x) for x in KUNCI): err("tidak ada isi yang bisa ditambah")
     k = {"readings": {x["id"] for x in d["readings"]}, "scenes": {x["id"] for x in d["scenes"]}, "listens": {x["id"] for x in d["listens"]},
          "concepts": {x["id"]: x for x in d["concepts"]}, "dict": {(x["w"].lower(), x.get("group")) for x in d["dict"]}, "groups": d["groups"],
-         "credits": {x["name"].strip().lower() for x in d["credits"]}, "bank": {x["id"]: x for x in d["bank"]}, "ubah": set(), "ubah_soal": set(), "pensiun": set(), "templates": d["templates"],
+         "credits": {x["name"].strip().lower() for x in d["credits"]}, "bank": {x["id"]: x for x in d["bank"]}, "ubah": set(), "ubah_soal": set(), "ubah_tag": set(), "pensiun": set(), "templates": d["templates"],
          "gram": {x["concept"] for x in d["gram"]} | {x.get("id") for x in new.get("concepts") or [] if isinstance(x, dict)}}
     for nama, fn in PEMERIKSA:
         v = new.get(nama, [])
@@ -265,6 +288,11 @@ def periksa(new, d):
             except (AttributeError, KeyError, TypeError, ValueError) as e: err(f"{nama} butir {n}: bentuk butir salah ({type(e).__name__}: {e})")
     return errs
 
+def peringatan_tag(new, d):
+    """diff Soal tetap, jadi bisa jatuh di luar pita Konsep tujuannya; peringatan saja. new sudah lolos periksa()."""
+    bank, dp = {q["id"]: q for q in d["bank"]}, kedalaman(d["concepts"] + (new.get("concepts") or []))
+    return [f"ubah_tag {u['id']}: {m}; diff tidak ikut diubah, jelaskan di PR" for u in new.get("ubah_tag") or [] for m in [pesan_posisi(u["konsep"], bank[u["id"]]["diff"], dp)] if m]
+
 def periksa_stempel(new, path, d):
     """(masalah, jumlah entri berstempel per jenis): tiap entri harus persis sama dengan yang ditinjau."""
     errs, hitung = [], {}
@@ -275,7 +303,15 @@ def periksa_stempel(new, path, d):
             for x in new.get(j) or []:
                 if sidik_bahan(j, x) in ada: hitung[nama] = hitung.get(nama, 0) + 1
                 else: errs.append(f"{nama} {x.get('w') or x.get('id')}: belum tercakup stempel {os.path.basename(berkas_stempel(path))} atau berubah sesudah ditinjau; jalankan {cara}")
-    ada, bank, idx = muat_stempel(path, "akurat", "alasan"), {q["id"]: q for q in d["bank"]}, indeks_bahan(d)
+    bank, idx = {q["id"]: q for q in d["bank"]}, indeks_bahan(d)
+    ada, tolak = muat_stempel(path, "tag", "tag"), muat_stempel(path, "ditolak", "tag")
+    for u in new.get("ubah_tag") or []:
+        s = sidik_tag(bank[u["id"]], u["konsep"], idx)
+        if s in ada and s not in tolak: hitung["ubah_tag"] = hitung.get("ubah_tag", 0) + 1
+        else: errs.append(f"ubah_tag {u['id']} -> {u['konsep']}: " + ("pernah ditolak peninjau tag; hapus entri ini atau ganti Konsep tujuannya" if s in tolak else
+                          f"belum lolos tinjauan tag ({os.path.basename(berkas_stempel(path, 'tag'))}), atau Konsep tujuan atau isi Soalnya berubah sesudah ditinjau; "
+                          "jalankan tinjau.py siapkan-tag bahan.json masuk-tag.json, peninjau baru, lalu tinjau.py tag bahan.json hasil-tag.json"))
+    ada, bank = muat_stempel(path, "akurat", "alasan"), terapkan_tag(new, bank)   # peninjau alasan melihat Soal dengan Konsep barunya
     for u in new.get("ubah_soal") or []:
         if sidik(butir_ubah(u, bank), idx) in ada: hitung["ubah_soal (alasan)"] = hitung.get("ubah_soal (alasan)", 0) + 1
         else: errs.append(f"ubah_soal {u['id']}: belum lolos tinjauan alasan ({os.path.basename(berkas_stempel(path, 'alasan'))}), atau Soal atau perubahannya berubah sesudah ditinjau; "
@@ -305,6 +341,9 @@ def terapkan(new, d):
     for u in new.get("ubah_soal", []):
         bank[u["id"]].update(terapkan_ubah(u, bank[u["id"]]))
         print(f"ubah_soal {u['id']}: {', '.join(b for b in UBAH_SOAL if b in u)} diganti")
+    for u in new.get("ubah_tag", []):
+        print(f"ubah_tag {u['id']}: {bank[u['id']]['concept']} -> {u['konsep']} ({u['alasan']})")
+        bank[u["id"]]["concept"] = u["konsep"]
     for p in new.get("pensiun", []):
         # Engine app hanya membaca status "retired" (PackLoader); retired true saja tidak menyembunyikan Soal.
         bank[p["id"]]["retired"] = True; bank[p["id"]]["status"] = "retired"
@@ -316,6 +355,7 @@ def main():
     if len(args) != 1 or any(a.startswith("--") and a != "--tulis" for a in argv): print(__doc__); return 2
     new, d = muat_json(args[0]), muat_json(PACK)
     errs, stempel = periksa(new, d), {}
+    for m in peringatan_tag(new, d) if not errs else []: print("peringatan:", m)
     if "--tulis" in argv and not errs: errs, stempel = periksa_stempel(new, args[0], d)
     for e in errs: print("MASALAH", e)
     ringkas = {x: len(new[x]) for x in KUNCI if isinstance(new.get(x), list) and new[x]} if isinstance(new, dict) else {}

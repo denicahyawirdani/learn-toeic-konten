@@ -1,6 +1,6 @@
 ---
 name: konten-soal
-description: Dipakai bersama konten-inti saat AI membuat Soal teks baru (pilihan ganda, cari kesalahan, "kenapa?", susun kalimat, ketik jawaban) untuk Konsep mana pun, termasuk kosakata dan jenis kata, atau memperbaiki penjelasan (why, whyWrong, context) Soal lama. Tidak untuk Soal dengar, Bacaan, Adegan, atau Templat.
+description: Dipakai bersama konten-inti saat AI membuat Soal teks baru (pilihan ganda, cari kesalahan, "kenapa?", susun kalimat, ketik jawaban) untuk Konsep mana pun, termasuk kosakata dan jenis kata, atau memperbaiki penjelasan (why, whyWrong, context) atau Konsep Soal lama. Tidak untuk Soal dengar, Bacaan, Adegan, atau Templat.
 ---
 
 # Konten soal (Soal teks)
@@ -52,6 +52,7 @@ Jalankan `tambah.py` tanpa `--tulis`. Alat memeriksa: Konsep ada, jawaban ada di
 ## Soal lama
 
 - Penjelasannya kurang atau keliru, soalnya benar: ganti `why`, `whyWrong`, atau `context` lewat kunci `ubah_soal` di `bahan.json` (langkahnya di "Mengubah penjelasan Soal lama" di `konten-inti`). Aturan "Isi wajib" di atas berlaku.
+- Soal dan kuncinya benar, tetapi menguji Konsep lain dari tag-nya: pindahkan lewat kunci `ubah_tag` di `bahan.json` (langkahnya di "Memindahkan Soal ke Konsep yang benar" di `konten-inti`). Tanya: aturan apa yang harus diketahui Pelajar untuk memilih kunci? Itulah Konsepnya, bukan kata yang kebetulan muncul di kalimat.
 - Soalnya sendiri salah (`prompt`, pilihan, kunci): pensiunkan lewat kunci `pensiun` di `bahan.json`, bukan dihapus atau diedit (lihat "Batas" di `konten-inti`).
 
 Alat tidak bisa memeriksa kebenaran bahasanya; itu tugas langkah 5 di `konten-inti`.
