@@ -14,6 +14,8 @@
          hash butir yang sejalan BESERTA bahan yang dirujuknya. tambah.py --tulis menolak butir tanpa stempel.
          Untuk tinjauan ulang, hasil.json cukup berisi butir yang berubah; butir lain memakai stempel lama. Beri nama baru
          (hasil-2.json, alasan-2.json, ...) dan simpan semua putaran: periksa_baru.py dan CI mencari `h` di hasil*.json dan alasan*.json.
+         Bila sesudahnya hanya answer, why, atau whyWrong yang berubah, stempelnya batal tetapi `h` tetap: jalankan bandingkan lagi
+         dengan tiap putaran, berurutan dari yang paling lama. Hasil dicocokkan lewat `h`, jadi nomor `n` boleh bergeser karena ada butir yang dibuang.
          Dengan --bahan: Bacaan, Set Dengar, dan Adegan yang semua Soalnya sejalan dicatat di bahan.json.tinjau.json,
          yang diminta bahan.py --tulis.
   python3 tools/konten/tinjau.py siapkan-alasan draf.json masuk-alasan.json [--bahan bahan.json]
@@ -132,6 +134,12 @@ def muat_hasil(path, bentuk):
     if kembar: print(f"MASALAH {os.path.basename(path)} memuat butir yang sama lebih dari sekali: {kembar}"); return None
     return dict(zip(nomor, mentah))
 
+def baris_untuk(hasil, n, tanda, semua):
+    """Baris hasil peninjau untuk butir n: semua yang `h`-nya cocok (nomor bergeser bila butir lain dibuang dari draf), selain itu baris bernomor n
+    asal bukan milik butir lain. Pemanggil harus meloloskan semua baris, sama seperti bukti.py."""
+    cocok = [o for o in hasil.values() if o.get("h") == tanda]
+    return cocok or [o for o in [hasil.get(n)] if o is not None and o.get("h") not in semua]
+
 def masalah_bahan(draf, idx):
     """Pesan untuk butir yang bentuknya rusak atau bahannya tidak ditemukan; dicek sebelum hash dihitung."""
     out = []
@@ -177,12 +185,14 @@ def siapkan(draf, keluar, idx, gambar):
 def bandingkan(draf, draf_path, hasil_path, idx, bahan, bahan_path):
     hasil, lama = muat_hasil(hasil_path, "n, h, jawaban, ada_jawaban_lain, catatan"), muat_stempel(draf_path, "sejalan")
     if hasil is None: return 1
-    bad, sejalan, lolos, gagal = 0, [], set(), set()
+    bad, sejalan, lolos, gagal, semua = 0, [], set(), set(), [sidik_buta(it, idx) for it in draf]
     for n, it in enumerate(draf, 1):
-        h, s, terkait = hasil.get(n), sidik(it, idx), bahan_terkait(it, idx)
+        tanda, s, terkait = semua[n - 1], sidik(it, idx), bahan_terkait(it, idx)
+        baris = baris_untuk(hasil, n, tanda, semua)
         part1 = any(j == "listens" and x.get("part") == 1 for j, x in terkait)
-        if h is None: m = None if s in lama else "tidak ditinjau"
-        else: m = nilai(it, h, sidik_buta(it, idx), part1)
+        if not baris: m = None if s in lama else (f"tidak ada di {os.path.basename(hasil_path)} dan tidak berstempel. Bila hanya answer, why, atau whyWrong yang berubah sejak ditinjau, jalankan bandingkan "
+                                                  "dengan tiap putaran berurutan (hasil.json, hasil-2.json, ...); selain itu butir ini belum ditinjau")
+        else: m = next((x for h in baris for x in [nilai(it, h, tanda, part1)] if x), None)
         (gagal if m else lolos).update(sidik_bahan(j, x) for j, x in terkait)
         if m: print(f"butir {n}: {m}"); bad += 1
         else: sejalan.append(s)
@@ -210,16 +220,21 @@ def siapkan_alasan(draf, keluar, idx):
     with open(keluar, "w") as fh: json.dump(masuk, fh, ensure_ascii=False, indent=2)
     print(len(masuk), "butir lengkap (dengan kunci) ditulis ke", keluar, "- hanya untuk peninjau ALASAN, jangan diberikan ke peninjau buta"); return 0
 
+def nilai_alasan(h, tanda):
+    """Alasan sebuah butir belum lolos tinjauan alasan, atau None."""
+    if h.get("h") != tanda: return f"tinjau ulang alasan butir ini: h {h.get('h')!r} tidak cocok dengan butir saat ini ({tanda}); answer, why, whyWrong, atau bagian lain berubah sesudah ditinjau"
+    if type(h.get("akurat")) is not bool: return f"BELUM DITINJAU, akurat wajib true atau false (bukan {h.get('akurat')!r})"
+    if not h["akurat"]: return f"ALASAN BERMASALAH. {h.get('catatan') or '(tanpa catatan)'}"
+
 def alasan(draf, draf_path, alasan_path, idx):
     hasil, lama = muat_hasil(alasan_path, "n, h, akurat, catatan"), muat_stempel(draf_path, "akurat", "alasan")
     if hasil is None: return 1
-    bad, akurat = 0, []
+    bad, akurat, semua = 0, [], [sidik_alasan(it, idx) for it in draf]
     for n, it in enumerate(draf, 1):
-        h, s, tanda = hasil.get(n), sidik(it, idx), sidik_alasan(it, idx)
-        if h is None: m = None if s in lama else "alasannya belum ditinjau"
-        elif h.get("h") != tanda: m = f"tinjau ulang alasan butir ini: h {h.get('h')!r} tidak cocok dengan butir saat ini ({tanda}); answer, why, whyWrong, atau bagian lain berubah sesudah ditinjau"
-        elif type(h.get("akurat")) is not bool: m = f"BELUM DITINJAU, akurat wajib true atau false (bukan {h.get('akurat')!r})"
-        else: m = None if h["akurat"] else f"ALASAN BERMASALAH. {h.get('catatan') or '(tanpa catatan)'}"
+        s, tanda = sidik(it, idx), semua[n - 1]
+        baris = baris_untuk(hasil, n, tanda, semua)
+        if not baris: m = None if s in lama else "alasannya belum ditinjau"
+        else: m = next((x for h in baris for x in [nilai_alasan(h, tanda)] if x), None)
         if m: print(f"butir {n}{' (' + it['id'] + ')' if it.get('id') else ''}: {m}"); bad += 1
         else: akurat.append(s)
     p = tulis_stempel(draf_path, "alasan", akurat=akurat)
