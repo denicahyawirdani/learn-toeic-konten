@@ -1,0 +1,163 @@
+[
+  {
+    "n": 1,
+    "h": "0071d6ef79932e4a",
+    "format": "MCQ",
+    "prompt": "I have ten large items today, and my small basket is full. I need a shopping ____.",
+    "context": "Di supermarket: seorang pembeli berbicara kepada petugas di dekat pintu masuk.",
+    "options": [
+      "receipt",
+      "shelf",
+      "cart",
+      "aisle"
+    ]
+  },
+  {
+    "n": 2,
+    "h": "71dec7619cb12e23",
+    "format": "MCQ",
+    "prompt": "The clerk puts soft paper around each glass because the glasses are ____.",
+    "context": "Di toko peralatan dapur: seorang petugas menyiapkan barang yang baru dibeli.",
+    "options": [
+      "affordable",
+      "fragile",
+      "courteous",
+      "durable"
+    ]
+  },
+  {
+    "n": 3,
+    "h": "12ee40a40fa1fdc1",
+    "format": "MCQ",
+    "prompt": "Please check the ____ on this form. We need two lamps, not twenty.",
+    "context": "Di kantor pembelian: seorang manajer mengembalikan formulir kepada stafnya.",
+    "options": [
+      "quality",
+      "brand",
+      "quantity",
+      "warranty"
+    ]
+  },
+  {
+    "n": 4,
+    "h": "1578bac5b56bef9b",
+    "format": "MCQ",
+    "prompt": "The brand name on this watch has two spelling mistakes, so the watch is not ____.",
+    "context": "Di toko jam: seorang ahli memeriksa jam yang dibawa pelanggan.",
+    "options": [
+      "genuine",
+      "faulty",
+      "fragile",
+      "expensive"
+    ]
+  },
+  {
+    "n": 5,
+    "h": "e74e03fc633ee55c",
+    "format": "MCQ",
+    "prompt": "The clerk says please and thank you to all shoppers, even to angry shoppers. She is always ____.",
+    "context": "Di ruang staf toko: seorang manajer menilai cara kerja karyawan barunya.",
+    "options": [
+      "careless",
+      "rude",
+      "courteous",
+      "unavailable"
+    ]
+  },
+  {
+    "n": 6,
+    "h": "c995f7b536eb6144",
+    "format": "MCQ",
+    "prompt": "This company has no factory. It buys shoes in large numbers, and shoppers buy them at its forty branches. It is a shoe ____.",
+    "context": "Di ruang rapat: seorang analis memperkenalkan sebuah perusahaan kepada timnya.",
+    "options": [
+      "tenant",
+      "courier",
+      "retailer",
+      "manufacturer"
+    ]
+  },
+  {
+    "n": 7,
+    "h": "8cc59fd0a2ff0c4f",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"There are three cashier at the checkout today.\"",
+    "context": "Di supermarket: seorang penyelia mengirim pesan tentang jadwal hari ini.",
+    "options": [
+      "cashier",
+      "There are",
+      "checkout",
+      "today"
+    ]
+  },
+  {
+    "n": 8,
+    "h": "a3dd6b4b1bdc051d",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"These shoes are not availability in small sizes.\"",
+    "context": "Di situs toko sepatu: seorang staf menulis keterangan produk.",
+    "options": [
+      "availability",
+      "These",
+      "small",
+      "sizes"
+    ]
+  },
+  {
+    "n": 9,
+    "h": "1f20d325d8b46699",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"Customer satisfied is important to every store.\"",
+    "context": "Di pelatihan karyawan baru: seorang pelatih menulis kalimat pembuka di papan.",
+    "options": [
+      "satisfied",
+      "important",
+      "every",
+      "store"
+    ]
+  },
+  {
+    "n": 10,
+    "h": "39548c8143ab551a",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"The technician finds a defective in every new heater.\"",
+    "context": "Di bengkel pabrik: seorang penyelia menulis catatan pemeriksaan.",
+    "options": [
+      "defective",
+      "finds",
+      "every",
+      "heater"
+    ]
+  },
+  {
+    "n": 11,
+    "h": "dbff84a269616833",
+    "format": "TYPE",
+    "prompt": "Ketik satu kata benda (noun) Inggris yang berarti \"lorong di antara rak toko\" (huruf pertama a, lima huruf): My cart is too wide for this ____.",
+    "context": "Di supermarket kecil: seorang pembeli meminta tolong kepada petugas."
+  },
+  {
+    "n": 12,
+    "h": "8277c6fd7ad22579",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: petugas toko meminta maaf karena pengirimannya terlambat.",
+    "context": "Di telepon layanan pelanggan: seorang petugas berbicara dengan pembeli sofa.",
+    "options": [
+      "The clerk apologizes for the late refund.",
+      "The clerk complains about the late delivery.",
+      "The clerk apologizes for the late delivery."
+    ]
+  },
+  {
+    "n": 13,
+    "h": "d47f37eed01e5e89",
+    "format": "WHY",
+    "prompt": "Kenapa \"The guest complains about the room.\" memakai complains, tetapi \"The guest has a complaint about the room.\" memakai complaint?",
+    "context": "Di meja depan hotel: seorang pegawai baru membandingkan dua catatan.",
+    "options": [
+      "Karena complains menyatakan tindakan tamu, sedangkan complaint menamai hal yang ia punya",
+      "Karena complains dipakai untuk masalah kecil, sedangkan complaint untuk masalah besar",
+      "Karena complains berarti memuji kamar, sedangkan complaint berarti keluhan tentang kamar"
+    ]
+  }
+]

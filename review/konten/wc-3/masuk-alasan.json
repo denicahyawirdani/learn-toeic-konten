@@ -1,0 +1,328 @@
+[
+  {
+    "n": 1,
+    "h": "716fa4d1dc252258",
+    "concept": "wordclass",
+    "format": "MCQ",
+    "prompt": "Di kalimat \"The passengers walk slowly.\", kata mana yang merupakan kata keterangan (adverb)?",
+    "options": [
+      "slowly",
+      "passengers",
+      "walk"
+    ],
+    "answer": "slowly",
+    "why": "Slowly memberi tahu bagaimana para penumpang berjalan, yaitu perlahan. Yang dijelaskan adalah tindakan walk, bukan orangnya. Kata yang menjelaskan cara sebuah tindakan disebut kata keterangan (adverb).",
+    "whyWrong": {
+      "passengers": "Passengers menamai orang yang berjalan (para penumpang). Kata yang menamai orang adalah kata benda (noun).",
+      "walk": "Walk menyatakan apa yang dilakukan para penumpang (berjalan). Kata yang menyatakan tindakan adalah kata kerja (verb)."
+    },
+    "context": "Di pelabuhan feri: seorang petugas mengamati antrean dari jauh."
+  },
+  {
+    "n": 2,
+    "h": "b0150a15ebba956e",
+    "concept": "wordclass",
+    "format": "MCQ",
+    "prompt": "Di kalimat \"The local suppliers sell vegetables.\", kata mana yang merupakan kata sifat (adjective)?",
+    "options": [
+      "local",
+      "suppliers",
+      "sell",
+      "vegetables"
+    ],
+    "answer": "local",
+    "why": "Local memberi tahu pemasok yang seperti apa, yaitu pemasok lokal. Ia menjelaskan suppliers, sebuah kata benda (noun), dan letaknya tepat sebelum kata itu. Kata dengan tugas seperti ini disebut kata sifat (adjective).",
+    "whyWrong": {
+      "suppliers": "Suppliers menamai pihak yang menjual (para pemasok), jadi ia kata benda (noun). Ia yang dijelaskan, bukan yang menjelaskan.",
+      "sell": "Sell menyatakan tindakan para pemasok (menjual), jadi ia kata kerja (verb).",
+      "vegetables": "Vegetables menamai barang yang dijual (sayuran), jadi ia kata benda (noun)."
+    },
+    "context": "Di kantor katering: dua staf membahas bahan makanan untuk minggu depan."
+  },
+  {
+    "n": 3,
+    "h": "5046728dc3076fd4",
+    "concept": "wordclass",
+    "format": "TYPE",
+    "prompt": "Ketik satu kata yang merupakan kata keterangan (adverb) di kalimat ini: \"The new clerks work accurately.\"",
+    "answer": "accurately",
+    "why": "Bandingkan new dan accurately. New memberi tahu pegawai yang mana atau seperti apa, jadi ia kata sifat (adjective) untuk clerks. Accurately memberi tahu bagaimana mereka bekerja, yaitu dengan tepat. Karena menjelaskan tindakan work, accurately adalah kata keterangan (adverb).",
+    "context": "Di bagian akuntansi: seorang kepala tim menulis penilaian bulan pertama."
+  },
+  {
+    "n": 4,
+    "h": "f03c2d39e82d0a4e",
+    "concept": "wordclass",
+    "format": "WHY",
+    "prompt": "Kenapa print di \"The clerks print the invoices.\" disebut kata kerja (verb)?",
+    "options": [
+      "Karena print menyatakan tindakan yang dilakukan clerks",
+      "Karena print menamai kertas yang dipegang clerks",
+      "Karena print menjelaskan seperti apa invoices"
+    ],
+    "answer": "Karena print menyatakan tindakan yang dilakukan clerks",
+    "why": "Coba tanyakan: apa yang dilakukan para clerks? Jawabannya print, yaitu mencetak faktur. Kata yang menyatakan tindakan seperti ini disebut kata kerja (verb).",
+    "whyWrong": {
+      "Karena print menamai kertas yang dipegang clerks": "Di kalimat ini tidak ada kertas yang dinamai oleh print. Benda yang disebut adalah invoices (faktur), dan itulah kata bendanya (noun).",
+      "Karena print menjelaskan seperti apa invoices": "Print tidak memberi tahu ciri faktur, misalnya panjang atau baru. Kata yang memberi tahu ciri benda adalah kata sifat (adjective), contohnya long di \"long invoices\"."
+    },
+    "context": "Di bagian penagihan: seorang pegawai magang mencatat kegiatan di sekitarnya."
+  },
+  {
+    "n": 5,
+    "h": "25eecffe727843ae",
+    "concept": "wordclass",
+    "format": "MCQ",
+    "prompt": "Di kalimat mana visit menjadi kata benda (noun)?",
+    "options": [
+      "The visit is short.",
+      "We visit the factories.",
+      "The engineers visit our office."
+    ],
+    "answer": "The visit is short.",
+    "why": "Di \"The visit is short.\", visit menamai hal yang dibicarakan (kunjungan), dan short menjelaskan kunjungan itu. Kata yang menamai sesuatu adalah kata benda (noun). Kata the di depannya juga menjadi petunjuk. Di dua kalimat lain, visit adalah tindakan mengunjungi.",
+    "whyWrong": {
+      "We visit the factories.": "Di sini visit memberi tahu apa yang kami lakukan (mengunjungi pabrik), jadi ia kata kerja (verb). Kata bendanya adalah factories.",
+      "The engineers visit our office.": "Di sini visit menyatakan tindakan para insinyur (mengunjungi kantor kami), jadi ia kata kerja (verb). Kata bendanya adalah engineers dan office."
+    },
+    "context": "Di kantor pusat: seorang sekretaris menyusun contoh kalimat untuk pegawai baru."
+  },
+  {
+    "n": 6,
+    "h": "ed85123e7675d68d",
+    "concept": "wordclass",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"The farmers sell freshly vegetables.\"",
+    "options": [
+      "freshly",
+      "The farmers",
+      "sell",
+      "vegetables"
+    ],
+    "answer": "freshly",
+    "why": "Yang dijelaskan adalah vegetables (sayuran), sebuah kata benda (noun). Untuk memberi tahu sayuran seperti apa, dipakai kata sifat (adjective): fresh vegetables. Freshly adalah kata keterangan (adverb), jadi tidak bisa langsung menjelaskan vegetables.",
+    "whyWrong": {
+      "The farmers": "The farmers menamai orang yang menjual (para petani). Kata benda (noun) memang dibutuhkan di posisi pelaku, jadi bagian ini benar.",
+      "sell": "Sell menyatakan tindakan para petani (menjual). Bentuk kata kerja (verb) ini cocok dengan farmers yang jamak.",
+      "vegetables": "Vegetables menamai barang yang dijual. Kata benda (noun) ini memang dibutuhkan sesudah sell, dan bentuk jamaknya wajar."
+    },
+    "context": "Di pasar grosir: seorang pembeli dari restoran menulis catatan singkat."
+  },
+  {
+    "n": 7,
+    "h": "6ac1f31f6d8787a0",
+    "concept": "wordclass",
+    "format": "MCQ",
+    "prompt": "The technicians install the machines ____.",
+    "options": [
+      "safely",
+      "safe",
+      "safety"
+    ],
+    "answer": "safely",
+    "why": "Titik kosong memberi tahu bagaimana para teknisi memasang mesin. Yang dijelaskan adalah tindakan install, jadi dibutuhkan kata keterangan (adverb): safely (dengan aman). Bandingkan dengan \"The machines are safe.\": di sana yang dijelaskan adalah mesinnya, jadi dipakai safe.",
+    "whyWrong": {
+      "safe": "Safe adalah kata sifat (adjective), yang menjelaskan orang atau benda, misalnya \"The machines are safe.\" Di kalimat ini yang perlu dijelaskan adalah cara memasangnya.",
+      "safety": "Safety adalah kata benda (noun) yang menamai hal \"keselamatan\". Sesudah the machines, kalimat ini butuh kata yang menjelaskan cara memasang, bukan nama hal lain."
+    },
+    "context": "Di pabrik minuman: seorang pengawas menulis laporan tentang tim dari luar."
+  },
+  {
+    "n": 8,
+    "h": "ae7a0ea7a3c65682",
+    "concept": "wordclass",
+    "format": "WHY",
+    "prompt": "Kenapa there di \"The clients wait there.\" disebut kata keterangan (adverb)?",
+    "options": [
+      "Karena there menjelaskan di mana tindakan wait terjadi",
+      "Karena there menamai gedung milik para clients",
+      "Karena there menjelaskan seperti apa para clients"
+    ],
+    "answer": "Karena there menjelaskan di mana tindakan wait terjadi",
+    "why": "There menjawab pertanyaan \"menunggu di mana?\". Jadi ia menjelaskan tindakan wait dari sisi tempat. Kata keterangan (adverb) tidak hanya menjelaskan cara; ia juga bisa menjelaskan tempat, waktu, atau seberapa sering.",
+    "whyWrong": {
+      "Karena there menamai gedung milik para clients": "There hanya menunjuk tempat menunggu (di sana), tanpa menamai gedung apa pun. Untuk menamai gedung dipakai kata benda (noun), misalnya office atau hotel.",
+      "Karena there menjelaskan seperti apa para clients": "There tidak memberi tahu ciri klien, misalnya ramah atau sibuk. Ciri orang dijelaskan oleh kata sifat (adjective), contohnya \"The clients are busy.\""
+    },
+    "context": "Di kantor notaris: seorang asisten menunjuk ke deretan kursi."
+  },
+  {
+    "n": 9,
+    "h": "a4d51e86492df3fd",
+    "concept": "wordclass",
+    "format": "MCQ",
+    "prompt": "Di kalimat mana display menjadi kata kerja (verb)?",
+    "options": [
+      "The shops display new products.",
+      "The display is in the lobby.",
+      "We want a large display."
+    ],
+    "answer": "The shops display new products.",
+    "why": "Di \"The shops display new products.\", display memberi tahu apa yang dilakukan toko-toko itu, yaitu memajang produk baru. Itu tindakan, jadi display adalah kata kerja (verb). Di dua kalimat lain, display menamai sebuah benda (pajangan atau layar).",
+    "whyWrong": {
+      "The display is in the lobby.": "Di sini display menamai benda yang ada di lobi, jadi ia kata benda (noun). Kata kerjanya (verb) adalah is.",
+      "We want a large display.": "Di sini display menamai benda yang kami inginkan, dan large menjelaskan benda itu. Jadi display adalah kata benda (noun), sedangkan kata kerjanya (verb) adalah want."
+    },
+    "context": "Di pelatihan pegawai toko: pengajar membagikan lembar latihan."
+  },
+  {
+    "n": 10,
+    "h": "ab6482c1f4684d24",
+    "concept": "wordclass",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: para direktur menyampaikan anggaran baru kepada semua pegawai.",
+    "options": [
+      "The directors announce the new budget.",
+      "The directors announcement the new budget.",
+      "The directors announce the newly budget."
+    ],
+    "answer": "The directors announce the new budget.",
+    "why": "Kalimat ini butuh dua hal: tindakan para direktur dan kata yang menjelaskan budget. Tindakannya adalah announce (mengumumkan), sebuah kata kerja (verb). Yang menjelaskan budget adalah new, sebuah kata sifat (adjective).",
+    "whyWrong": {
+      "The directors announcement the new budget.": "Announcement berarti \"pengumuman\", jadi ia kata benda (noun). Akibatnya kalimat ini tidak punya kata kerja (verb) yang memberi tahu apa yang dilakukan para direktur.",
+      "The directors announce the newly budget.": "Newly adalah kata keterangan (adverb), padahal yang dijelaskan adalah budget, sebuah kata benda (noun). Untuk itu dibutuhkan kata sifat (adjective) new."
+    },
+    "context": "Di kantor pusat: seorang staf komunikasi menulis berita untuk buletin."
+  },
+  {
+    "n": 11,
+    "h": "7262183be24e4a26",
+    "concept": "wordclass",
+    "format": "MCQ",
+    "prompt": "Di kalimat \"The technicians often work separately.\", pasangan mana yang dua-duanya kata keterangan (adverb)?",
+    "options": [
+      "often dan separately",
+      "work dan separately",
+      "technicians dan often",
+      "technicians dan work"
+    ],
+    "answer": "often dan separately",
+    "why": "Often memberi tahu seberapa sering mereka bekerja begitu, dan separately memberi tahu bagaimana mereka bekerja (sendiri-sendiri). Dua-duanya menjelaskan tindakan work, jadi dua-duanya kata keterangan (adverb), walau hanya satu yang berakhir -ly.",
+    "whyWrong": {
+      "work dan separately": "Separately memang kata keterangan (adverb), tetapi work menyatakan tindakan para teknisi, jadi ia kata kerja (verb).",
+      "technicians dan often": "Often memang kata keterangan (adverb), tetapi technicians menamai orang, jadi ia kata benda (noun).",
+      "technicians dan work": "Technicians menamai orang, jadi ia kata benda (noun). Work menyatakan tindakan mereka, jadi ia kata kerja (verb). Dua-duanya bukan kata keterangan (adverb)."
+    },
+    "context": "Di perusahaan lift: seorang manajer menjelaskan cara kerja timnya kepada klien."
+  },
+  {
+    "n": 12,
+    "h": "2bd8fd10fd9ccc0d",
+    "concept": "wordclass",
+    "format": "MCQ",
+    "prompt": "Di kalimat \"The engineers carefully describe the difficult problems.\", kata keterangan (adverb) carefully menjelaskan kata apa?",
+    "options": [
+      "describe",
+      "engineers",
+      "difficult",
+      "problems"
+    ],
+    "answer": "describe",
+    "why": "Tanyakan: apa yang dilakukan dengan hati-hati? Jawabannya describe (menggambarkan). Carefully menjelaskan cara tindakan itu dilakukan, walau letaknya di depan kata kerjanya (verb), bukan di akhir kalimat.",
+    "whyWrong": {
+      "engineers": "Engineers memang ada tepat sebelum carefully, tetapi carefully tidak memberi tahu insinyur yang seperti apa. Untuk itu dipakai kata sifat (adjective), misalnya \"the careful engineers\".",
+      "difficult": "Difficult menjelaskan problems (masalah yang sulit). Carefully tidak memberi tahu seberapa sulit; untuk itu dipakai kata seperti very, misalnya \"very difficult\".",
+      "problems": "Problems adalah kata benda (noun), dan yang menjelaskannya di sini adalah difficult. Carefully memberi tahu cara sesuatu dilakukan, bukan seperti apa masalahnya."
+    },
+    "context": "Di proyek jembatan: seorang wakil klien membaca laporan mingguan."
+  },
+  {
+    "n": 13,
+    "h": "54c2dd51fac25e43",
+    "concept": "wordclass",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"The deliver of the furniture is expensive.\"",
+    "options": [
+      "deliver",
+      "of the furniture",
+      "is",
+      "expensive"
+    ],
+    "answer": "deliver",
+    "why": "Sesudah the, kalimat ini butuh kata yang menamai hal yang mahal. Deliver berarti \"mengantarkan\", sebuah tindakan, jadi ia kata kerja (verb). Yang menamai hal itu adalah kata benda (noun) delivery (pengiriman): \"The delivery of the furniture is expensive.\"",
+    "whyWrong": {
+      "of the furniture": "Of the furniture memberi tahu pengiriman barang apa. Furniture sudah tepat sebagai kata benda (noun) sesudah the.",
+      "is": "Is menghubungkan hal yang dibicarakan dengan keadaannya (mahal). Yang dibicarakan hanya satu hal, jadi is sudah cocok.",
+      "expensive": "Expensive menjelaskan seperti apa hal yang dibicarakan, yaitu mahal. Kata sifat (adjective) memang bisa dipakai sesudah is."
+    },
+    "context": "Di perusahaan mebel: seorang pegawai menyunting jawaban untuk pelanggan."
+  },
+  {
+    "n": 14,
+    "h": "cb92e2133482d6e6",
+    "concept": "wordclass",
+    "format": "WHY",
+    "prompt": "Di \"The water is cool.\", water adalah kata benda (noun). Kenapa water di \"The workers water the plants every day.\" adalah kata kerja (verb)?",
+    "options": [
+      "Karena di kalimat kedua water menyatakan tindakan para workers",
+      "Karena di kalimat kedua water menamai cairan untuk plants",
+      "Karena di kalimat kedua water menjelaskan seperti apa plants"
+    ],
+    "answer": "Karena di kalimat kedua water menyatakan tindakan para workers",
+    "why": "Di kalimat pertama, water menamai sesuatu (air). Di kalimat kedua, water memberi tahu apa yang dilakukan para pekerja terhadap tanaman, yaitu menyiram. Ejaannya sama, tetapi tugasnya berubah dari menamai menjadi menyatakan tindakan, jadi kelasnya kata kerja (verb).",
+    "whyWrong": {
+      "Karena di kalimat kedua water menamai cairan untuk plants": "Menamai cairan adalah tugas kata benda (noun), seperti water di \"The water is cool.\" Di kalimat kedua, bila water hanya menamai air, tidak ada kata yang memberi tahu apa yang dilakukan para pekerja.",
+      "Karena di kalimat kedua water menjelaskan seperti apa plants": "Water di sini tidak memberi tahu ciri tanamannya. Ciri tanaman dijelaskan oleh kata sifat (adjective), misalnya green di \"the green plants\"."
+    },
+    "context": "Di taman hotel: seorang pegawai asing belajar bahasa Inggris saat istirahat."
+  },
+  {
+    "n": 15,
+    "h": "b0e85ebf662470f0",
+    "concept": "wordclass",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"The factories sell extreme cheap furniture to the hotels.\"",
+    "options": [
+      "extreme",
+      "The factories",
+      "cheap",
+      "to the hotels"
+    ],
+    "answer": "extreme",
+    "why": "Kata sebelum cheap di sini memberi tahu seberapa murah. Cheap adalah kata sifat (adjective), dan untuk menjelaskan kata sifat dipakai kata keterangan (adverb): extremely cheap (sangat murah). Extreme sendiri adalah kata sifat, yang menjelaskan kata benda (noun), misalnya \"extreme heat\".",
+    "whyWrong": {
+      "The factories": "The factories menamai pihak yang menjual (pabrik-pabrik itu). Bentuk jamaknya cocok dengan sell.",
+      "cheap": "Cheap memberi tahu furnitur seperti apa, yaitu murah. Letaknya tepat sebelum furniture, tempat yang umum untuk kata sifat (adjective).",
+      "to the hotels": "To the hotels memberi tahu siapa pembelinya. Hotels sudah tepat sebagai kata benda (noun) sesudah the."
+    },
+    "context": "Di pameran dagang: seorang pengunjung mengirim pesan kepada atasannya."
+  },
+  {
+    "n": 16,
+    "h": "8d6c705c177c3cea",
+    "concept": "wordclass",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: kamu memuji sikap para kasir dan ketelitian mereka.",
+    "options": [
+      "The very polite cashiers count the coins accurately.",
+      "The very politely cashiers count the coins accurately.",
+      "The very polite cashiers count the coins accurate."
+    ],
+    "answer": "The very polite cashiers count the coins accurately.",
+    "why": "Ada dua hal yang dijelaskan. Orangnya, cashiers, adalah kata benda (noun), jadi dijelaskan oleh kata sifat (adjective) polite. Tindakannya, count, adalah kata kerja (verb), jadi caranya dijelaskan oleh kata keterangan (adverb) accurately.",
+    "whyWrong": {
+      "The very politely cashiers count the coins accurately.": "Politely adalah kata keterangan (adverb), padahal yang dijelaskan adalah cashiers, sebuah kata benda (noun). Untuk menyebut kasir yang sopan dibutuhkan kata sifat (adjective) polite.",
+      "The very polite cashiers count the coins accurate.": "Accurate adalah kata sifat (adjective), padahal yang mau dijelaskan adalah cara menghitung (count). Untuk cara sebuah tindakan dibutuhkan kata keterangan (adverb) accurately."
+    },
+    "context": "Di supermarket: seorang manajer toko menulis penilaian akhir bulan."
+  },
+  {
+    "n": 17,
+    "h": "f6bdfde2932c367b",
+    "concept": "wordclass",
+    "format": "MCQ",
+    "prompt": "Di kalimat mana daily menjadi kata sifat (adjective)?",
+    "options": [
+      "We write daily reports.",
+      "We inspect the elevators daily.",
+      "The managers meet daily."
+    ],
+    "answer": "We write daily reports.",
+    "why": "Di \"We write daily reports.\", daily memberi tahu laporan yang seperti apa, yaitu laporan harian. Yang dijelaskan adalah reports, sebuah kata benda (noun), jadi daily di sini kata sifat (adjective). Di dua kalimat lain, daily memberi tahu seberapa sering sebuah tindakan dilakukan.",
+    "whyWrong": {
+      "We inspect the elevators daily.": "Di sini daily memberi tahu seberapa sering kami memeriksa lift, yaitu setiap hari. Yang dijelaskan adalah tindakan inspect, jadi daily adalah kata keterangan (adverb).",
+      "The managers meet daily.": "Di sini daily memberi tahu seberapa sering para manajer bertemu. Yang dijelaskan adalah tindakan meet, jadi daily adalah kata keterangan (adverb)."
+    },
+    "context": "Di kantor pengelola gedung: dua pegawai membahas isi buku panduan."
+  }
+]

@@ -1,0 +1,420 @@
+[
+  {
+    "concept": "linkingwords",
+    "format": "MCQ",
+    "diff": 965,
+    "prompt": "The shop assistant is cheerful ____ the work is hard.",
+    "options": [
+      "although",
+      "despite",
+      "in spite of"
+    ],
+    "answer": "although",
+    "why": "Sesudah tempat kosong ada \"the work is hard\": subjek (subject) the work dan kata kerja (verb) is. Itu klausa (clause), jadi yang cocok kata sambung (conjunction) although. Pekerjaannya berat, tetapi pegawai itu tetap ceria.",
+    "whyWrong": {
+      "despite": "Despite berarti \"meskipun\", tetapi diikuti frasa benda (noun phrase), misalnya \"despite the hard work\". Di sini sesudahnya ada kata kerja (verb) is.",
+      "in spite of": "In spite of berarti \"meskipun\" dan diikuti frasa benda (noun phrase), misalnya \"in spite of the hard work\". \"The work is hard\" adalah klausa (clause)."
+    },
+    "context": "Di toko pakaian: seorang pelanggan mengisi formulir pendapat."
+  },
+  {
+    "concept": "linkingwords",
+    "format": "MCQ",
+    "diff": 1090,
+    "prompt": "____ the bad reviews on the website, the film is popular.",
+    "options": [
+      "Although",
+      "Despite",
+      "Because of",
+      "Because"
+    ],
+    "answer": "Despite",
+    "why": "\"The bad reviews on the website\" adalah frasa benda (noun phrase), sebutan untuk ulasan-ulasan buruk, tanpa kata kerja (verb). Despite (meskipun) diikuti frasa benda, dan artinya cocok: ulasannya buruk, tetapi filmnya disukai.",
+    "whyWrong": {
+      "Although": "Although berarti \"meskipun\", tetapi umumnya membawa klausa (clause), misalnya \"although the reviews are bad\". Kata is di kalimat ini ada sesudah koma dan milik the film.",
+      "Because of": "Because of (karena) bisa diikuti frasa benda (noun phrase), tetapi artinya janggal: ulasan yang buruk bukan alasan yang wajar untuk film yang disukai.",
+      "Because": "Because (karena) membawa klausa (clause), padahal sebelum koma tidak ada kata kerja (verb). Ulasan yang buruk juga bukan alasan yang wajar film itu disukai."
+    },
+    "context": "Di kantor bioskop: dua pegawai membicarakan penjualan tiket."
+  },
+  {
+    "concept": "linkingwords",
+    "format": "MCQ",
+    "diff": 1240,
+    "prompt": "The bus drivers are polite ____ working long hours.",
+    "options": [
+      "because",
+      "during",
+      "despite"
+    ],
+    "answer": "despite",
+    "why": "Working di sini adalah bentuk -ing yang berperan seperti kata benda (gerund): \"bekerja berjam-jam\" dianggap sebagai satu hal. Karena itu kata depan (preposition) despite bisa membawanya. Artinya: meskipun jam kerjanya panjang, para sopir tetap sopan.",
+    "whyWrong": {
+      "because": "Because (karena) membawa klausa (clause) lengkap, misalnya \"because they work short hours\". Working tidak punya subjek (subject) di sini. Jam kerja yang panjang juga bukan alasan untuk bersikap sopan.",
+      "during": "During (selama) umumnya tidak dipakai langsung sebelum kata kerja (verb) bentuk -ing. Ia diikuti nama kejadian atau masa, misalnya \"during the long trip\"."
+    },
+    "context": "Di terminal: seorang penyelia membaca surat dari penumpang."
+  },
+  {
+    "concept": "linkingwords",
+    "format": "MCQ",
+    "diff": 1005,
+    "prompt": "The lunch menu is popular ____ the low prices.",
+    "options": [
+      "because",
+      "although",
+      "while",
+      "because of"
+    ],
+    "answer": "because of",
+    "why": "\"The low prices\" adalah frasa benda (noun phrase), sebutan untuk harga yang murah, tanpa kata kerja (verb). Because of (karena) diikuti frasa benda, dan harga murah memang alasan menu itu disukai.",
+    "whyWrong": {
+      "because": "Because berarti \"karena\", tetapi membawa klausa (clause), misalnya \"because the prices are low\". \"The low prices\" tidak punya kata kerja (verb).",
+      "although": "Although (meskipun) umumnya membawa klausa (clause), dan di sini tidak ada kata kerja (verb). Harga murah juga tidak bertentangan dengan menu yang disukai.",
+      "while": "While (selama, sedangkan) umumnya membawa klausa (clause) dengan subjek (subject) dan kata kerja (verb). \"The low prices\" hanya sebutan untuk harga."
+    },
+    "context": "Di restoran dekat kantor: pemilik tempat itu berbicara dengan juru masak."
+  },
+  {
+    "concept": "linkingwords",
+    "format": "MCQ",
+    "diff": 1110,
+    "prompt": "____ the museum is free on Sundays, the lines are long.",
+    "options": [
+      "Because",
+      "Because of",
+      "Despite",
+      "Owing to"
+    ],
+    "answer": "Because",
+    "why": "Sebelum koma ada subjek (subject) the museum dan kata kerja (verb) is, jadi itu klausa (clause). Because adalah kata sambung (conjunction) yang membawa klausa. Masuk gratis adalah alasan antreannya panjang.",
+    "whyWrong": {
+      "Because of": "Because of berarti \"karena\", tetapi diikuti frasa benda (noun phrase), misalnya \"because of the free tickets\". Di sini sebelum koma ada kata kerja (verb) is.",
+      "Despite": "Despite (meskipun) diikuti frasa benda (noun phrase), bukan klausa (clause) dengan kata kerja (verb) is. Masuk gratis juga wajar membuat antrean panjang, jadi tidak ada pertentangan.",
+      "Owing to": "Owing to berarti \"karena\" dengan nada formal, tetapi diikuti frasa benda (noun phrase), misalnya \"owing to the free entry\". \"The museum is free\" adalah klausa (clause)."
+    },
+    "context": "Di museum: seorang petugas memberi saran kepada rombongan sekolah."
+  },
+  {
+    "concept": "linkingwords",
+    "format": "MCQ",
+    "diff": 1200,
+    "prompt": "The boat service is limited ____ the small number of passengers in the winter.",
+    "options": [
+      "because",
+      "due to",
+      "although",
+      "while"
+    ],
+    "answer": "due to",
+    "why": "Bagian sesudah tempat kosong panjang, tetapi intinya satu sebutan: the small number. Tidak ada kata kerja (verb), jadi itu frasa benda (noun phrase). Due to berarti \"karena\" dan diikuti frasa benda: penumpangnya sedikit, jadi layanannya terbatas.",
+    "whyWrong": {
+      "because": "Because (karena) membawa klausa (clause), misalnya \"because the number of passengers is small\". Di sini tidak ada kata kerja (verb) sesudahnya.",
+      "although": "Although (meskipun) umumnya membawa klausa (clause), padahal sesudahnya tidak ada kata kerja (verb). Penumpang yang sedikit juga menjelaskan layanan yang terbatas, bukan bertentangan dengannya.",
+      "while": "While (selama, sedangkan) umumnya membawa klausa (clause) dengan subjek (subject) dan kata kerja (verb). \"The small number of passengers\" hanya sebutan untuk jumlah."
+    },
+    "context": "Di loket pelabuhan: seorang petugas menjelaskan jadwal kepada turis."
+  },
+  {
+    "concept": "linkingwords",
+    "format": "MCQ",
+    "diff": 1020,
+    "prompt": "The doors of the theater are closed ____ the concert.",
+    "options": [
+      "during",
+      "while",
+      "because"
+    ],
+    "answer": "during",
+    "why": "\"The concert\" adalah nama sebuah kejadian, tanpa kata kerja (verb). During (selama) diikuti frasa benda (noun phrase) yang menamai kejadian: pintunya tertutup selama konser berlangsung.",
+    "whyWrong": {
+      "while": "While bisa berarti \"selama\", tetapi umumnya membawa klausa (clause), misalnya \"while the band plays\". \"The concert\" tidak punya kata kerja (verb).",
+      "because": "Because (karena) membawa klausa (clause), misalnya \"because the concert is on\". Di sini sesudahnya hanya ada the concert."
+    },
+    "context": "Di gedung teater: seorang petugas pintu menerima petunjuk kerja."
+  },
+  {
+    "concept": "linkingwords",
+    "format": "MCQ",
+    "diff": 1160,
+    "prompt": "One team checks the orders ____ the other team packs the boxes.",
+    "options": [
+      "during",
+      "in spite of",
+      "by",
+      "while"
+    ],
+    "answer": "while",
+    "why": "Sesudah tempat kosong ada subjek (subject) the other team dan kata kerja (verb) packs, jadi itu klausa (clause). While membawa klausa dan di sini menunjukkan dua pekerjaan yang berlangsung bersamaan atau dibandingkan.",
+    "whyWrong": {
+      "during": "During (selama) diikuti frasa benda (noun phrase), misalnya \"during the morning\". Packs (mengemas) adalah kata kerja (verb), jadi yang ada di sini klausa (clause).",
+      "in spite of": "In spite of (meskipun) diikuti frasa benda (noun phrase), bukan klausa (clause) dengan kata kerja (verb) packs. Dua tugas ini juga tidak bertentangan.",
+      "by": "By untuk batas waktu diikuti sebutan waktu, misalnya \"by noon\". \"The other team packs the boxes\" bukan sebutan waktu, melainkan klausa (clause)."
+    },
+    "context": "Di gudang toko daring: seorang manajer menerangkan pembagian kerja."
+  },
+  {
+    "concept": "linkingwords",
+    "format": "MCQ",
+    "diff": 1065,
+    "prompt": "The swimming pool stays open ____ eight in the evening.",
+    "options": [
+      "until",
+      "by",
+      "while",
+      "during"
+    ],
+    "answer": "until",
+    "why": "Stays open berarti \"tetap buka\". Keadaan ini berlangsung terus dan berakhir pada pukul delapan malam. Untuk akhir dari sesuatu yang berlangsung terus dipakai until (sampai).",
+    "whyWrong": {
+      "by": "By berarti \"paling lambat\" dan cocok untuk sesuatu yang terjadi atau selesai sebelum batas waktu. Keadaan buka di sini berlangsung sepanjang hari dan berakhir pukul delapan.",
+      "while": "While umumnya membawa klausa (clause), misalnya \"while the hotel is open\". \"Eight in the evening\" hanya menyebut jam, tanpa kata kerja (verb).",
+      "during": "During (selama) diikuti nama kejadian atau masa, misalnya \"during the evening\". Eight adalah satu titik waktu, bukan masa yang berlangsung."
+    },
+    "context": "Di pusat olahraga: seorang petugas menjawab pertanyaan lewat telepon."
+  },
+  {
+    "concept": "linkingwords",
+    "format": "MCQ",
+    "diff": 1220,
+    "prompt": "____ the last train leaves at midnight, the station is almost empty.",
+    "options": [
+      "By",
+      "By the time",
+      "During",
+      "Because of"
+    ],
+    "answer": "By the time",
+    "why": "Sebelum koma ada subjek (subject) the last train dan kata kerja (verb) leaves, jadi itu klausa (clause). By the time membawa klausa dan berarti \"menjelang\" atau \"pada saat\": saat kereta terakhir berangkat, stasiun sudah hampir kosong.",
+    "whyWrong": {
+      "By": "By untuk batas waktu diikuti sebutan waktu, misalnya \"by midnight\". Midnight memang ada di kalimat ini, tetapi yang langsung mengikuti tempat kosong adalah klausa (clause) dengan kata kerja (verb) leaves.",
+      "During": "During (selama) diikuti nama kejadian atau masa, misalnya \"during the night\". Leaves di sini kata kerja (verb), jadi sesudah tempat kosong ada klausa (clause).",
+      "Because of": "Because of (karena) diikuti frasa benda (noun phrase), misalnya \"because of the late hour\". Di sini sesudahnya ada klausa (clause) dengan kata kerja (verb) leaves."
+    },
+    "context": "Di stasiun kota: seorang petugas kebersihan menceritakan jam kerjanya."
+  },
+  {
+    "concept": "linkingwords",
+    "format": "MCQ",
+    "diff": 1105,
+    "prompt": "Because of ____, the airport is closed.",
+    "options": [
+      "the snow is deep",
+      "the deep snow on the ground",
+      "there is snow on the ground"
+    ],
+    "answer": "the deep snow on the ground",
+    "why": "Because of diikuti frasa benda (noun phrase). \"The deep snow on the ground\" adalah sebutan untuk salju: deep dan on the ground menerangkannya, dan tidak ada kata kerja (verb).",
+    "whyWrong": {
+      "the snow is deep": "Kata kerja (verb) is berpasangan dengan the snow, jadi ini klausa (clause). Untuk klausa dipakai because, tanpa of.",
+      "there is snow on the ground": "\"There is\" (ada) memuat kata kerja (verb) is, jadi ini klausa (clause). Because of membutuhkan sebutan saja, misalnya \"the snow\"."
+    },
+    "context": "Di pusat informasi penerbangan: seorang petugas menjawab telepon."
+  },
+  {
+    "concept": "linkingwords",
+    "format": "MCQ",
+    "diff": 1130,
+    "prompt": "The store has no plastic bags. It gives customers paper bags ____ plastic bags.",
+    "options": [
+      "in addition to",
+      "instead",
+      "besides",
+      "instead of"
+    ],
+    "answer": "instead of",
+    "why": "Kalimat pertama mengatakan tidak ada kantong plastik, jadi hanya kantong kertas yang diberikan. Instead of berarti \"sebagai ganti\" dan membawa frasa benda (noun phrase) plastic bags.",
+    "whyWrong": {
+      "in addition to": "In addition to berarti \"selain\", sehingga kedua jenis kantong diberikan. Itu tidak cocok dengan kalimat pertama, yang mengatakan tidak ada kantong plastik.",
+      "instead": "Instead tanpa of adalah kata keterangan (adverb) dan umumnya berdiri sendiri, misalnya \"It gives paper bags instead.\" Untuk membawa plastic bags dibutuhkan of.",
+      "besides": "Besides sebagai kata depan (preposition) berarti \"selain\", jadi kantong plastik juga diberikan. Kalimat pertama mengatakan kantong plastik tidak ada."
+    },
+    "context": "Di pasar swalayan: seorang kasir menjelaskan aturan toko."
+  },
+  {
+    "concept": "linkingwords",
+    "format": "ERROR",
+    "diff": 1040,
+    "prompt": "Mana bagian yang salah? \"The roads are wet owing of the heavy rain.\"",
+    "options": [
+      "owing of",
+      "The roads",
+      "are wet",
+      "the heavy rain"
+    ],
+    "answer": "owing of",
+    "why": "Ungkapan yang berarti \"karena\" adalah owing to, bukan \"owing of\": \"owing to the heavy rain\". Of mungkin terbawa dari because of, yang artinya sama.",
+    "whyWrong": {
+      "The roads": "The roads adalah subjek (subject), yaitu hal yang dibicarakan. Bentuknya jamak dan cocok dengan are.",
+      "are wet": "Are cocok dengan the roads yang jamak, dan wet (basah) menerangkan keadaan jalan itu.",
+      "the heavy rain": "Ini frasa benda (noun phrase), dan heavy memang kata yang lazim untuk hujan lebat. Bentuk ini cocok sesudah ungkapan \"karena\" yang berupa kata depan (preposition)."
+    },
+    "context": "Di kantor dinas jalan: seorang pegawai memeriksa pemberitahuan untuk sopir."
+  },
+  {
+    "concept": "linkingwords",
+    "format": "ERROR",
+    "diff": 1075,
+    "prompt": "Mana bagian yang salah? \"Besides of the main menu, the restaurant has a menu for children.\"",
+    "options": [
+      "the main menu",
+      "Besides of",
+      "the restaurant has",
+      "for children"
+    ],
+    "answer": "Besides of",
+    "why": "Besides sebagai kata depan (preposition) sudah berarti \"selain\" dan langsung diikuti frasa benda (noun phrase): \"Besides the main menu\". Of tidak dibutuhkan.",
+    "whyWrong": {
+      "the main menu": "Ini frasa benda (noun phrase), sebutan untuk menu utama. Bentuk ini cocok sesudah kata depan (preposition) yang berarti \"selain\".",
+      "the restaurant has": "The restaurant tunggal, jadi kata kerja (verb) pasangannya has, bukan have.",
+      "for children": "For di sini berarti \"untuk\", dan children adalah bentuk jamak dari child. Jadi for children berarti \"untuk anak-anak\"."
+    },
+    "context": "Di restoran keluarga: seorang manajer membaca brosur sebelum dicetak."
+  },
+  {
+    "concept": "linkingwords",
+    "format": "ERROR",
+    "diff": 1120,
+    "prompt": "Mana bagian yang salah? \"The ferry waits at the port during fifteen minutes.\"",
+    "options": [
+      "The ferry",
+      "at the port",
+      "during",
+      "minutes"
+    ],
+    "answer": "during",
+    "why": "\"Fifteen minutes\" adalah ukuran waktu dan menjawab \"berapa lama?\", jadi dipakai for: \"for fifteen minutes\". During umumnya diikuti nama kejadian atau masa, misalnya \"during the storm\".",
+    "whyWrong": {
+      "The ferry": "The ferry adalah subjek (subject), yaitu kapal yang dibicarakan. Bentuknya tunggal dan cocok dengan waits.",
+      "at the port": "At dipakai untuk menyebut titik tempat, dan at the port berarti \"di pelabuhan\". Bagian ini benar.",
+      "minutes": "Minutes berbentuk jamak karena jumlahnya lima belas. Sesudah angka lebih dari satu, kata benda (noun) yang bisa dihitung memakai bentuk jamak."
+    },
+    "context": "Di kantor pelabuhan: seorang pegawai memeriksa selebaran untuk penumpang."
+  },
+  {
+    "concept": "linkingwords",
+    "format": "REWRITE",
+    "diff": 980,
+    "prompt": "Mana kalimat yang benar? Posisi: mesin cetak itu tua, tetapi cepat.",
+    "options": [
+      "Although the printer is old, it is fast.",
+      "Although the old printer, it is fast.",
+      "Despite the printer is old, it is fast."
+    ],
+    "answer": "Although the printer is old, it is fast.",
+    "why": "Sebelum koma ada \"the printer is old\", dengan subjek (subject) the printer dan kata kerja (verb) is. Itu klausa (clause), dan although (meskipun) adalah kata sambung (conjunction) yang membawa klausa.",
+    "whyWrong": {
+      "Although the old printer, it is fast.": "\"The old printer\" adalah frasa benda (noun phrase), tanpa kata kerja (verb). Although di sini membutuhkan klausa (clause), misalnya \"although the printer is old\".",
+      "Despite the printer is old, it is fast.": "Despite diikuti frasa benda (noun phrase), misalnya \"despite the age of the printer\". Kata kerja (verb) is menjadikan \"the printer is old\" klausa (clause)."
+    },
+    "context": "Di ruang fotokopi: seorang pegawai menjelaskan alat kantor kepada pegawai baru."
+  },
+  {
+    "concept": "linkingwords",
+    "format": "REWRITE",
+    "diff": 1145,
+    "prompt": "Mana kalimat yang benar? Posisi: petugas keamanan tetap di mejanya sampai kantor tutup.",
+    "options": [
+      "The security guard stays at the desk by the office closes.",
+      "The security guard stays at the desk until the office closes.",
+      "The security guard stays at the desk during the office closes."
+    ],
+    "answer": "The security guard stays at the desk until the office closes.",
+    "why": "Berada di meja berlangsung terus dan berakhir saat kantor tutup, jadi artinya \"sampai\". Until bisa membawa klausa (clause), dan \"the office closes\" punya subjek (subject) the office serta kata kerja (verb) closes.",
+    "whyWrong": {
+      "The security guard stays at the desk by the office closes.": "By berarti \"paling lambat\", bukan \"sampai\", dan diikuti sebutan waktu, misalnya \"by six o'clock\". \"The office closes\" adalah klausa (clause) dengan kata kerja (verb) closes.",
+      "The security guard stays at the desk during the office closes.": "During berarti \"selama\" dan diikuti frasa benda (noun phrase), misalnya \"during office hours\". Closes adalah kata kerja (verb), jadi sesudahnya ada klausa (clause)."
+    },
+    "context": "Di gedung bank: kepala keamanan menulis daftar tugas."
+  },
+  {
+    "concept": "linkingwords",
+    "format": "REWRITE",
+    "diff": 1180,
+    "prompt": "Mana kalimat yang benar? Posisi: hotel itu menawarkan tur kota dan juga perjalanan perahu.",
+    "options": [
+      "In addition the city tour, the hotel offers a boat trip.",
+      "Instead of the city tour, the hotel offers a boat trip.",
+      "In addition to the city tour, the hotel offers a boat trip."
+    ],
+    "answer": "In addition to the city tour, the hotel offers a boat trip.",
+    "why": "In addition to berarti \"selain\", dan kedua hal sama-sama berlaku. Sesudahnya ada frasa benda (noun phrase) the city tour, tanpa kata kerja (verb), jadi bentuknya cocok.",
+    "whyWrong": {
+      "In addition the city tour, the hotel offers a boat trip.": "In addition tanpa to berarti \"selain itu\" dan berdiri sendiri, misalnya \"In addition, the hotel offers a boat trip.\" Untuk membawa the city tour dibutuhkan to.",
+      "Instead of the city tour, the hotel offers a boat trip.": "Tata bahasanya benar, tetapi instead of berarti \"sebagai ganti\", jadi tur kotanya tidak ditawarkan. Itu berbeda dari posisi yang diminta."
+    },
+    "context": "Di hotel: bagian pemasaran menyusun halaman promosi."
+  },
+  {
+    "concept": "linkingwords",
+    "format": "WHY",
+    "diff": 1010,
+    "prompt": "Kenapa \"The clerk prints the tickets while the customers wait.\" memakai while, bukan during?",
+    "options": [
+      "Karena \"the customers wait\" punya subjek (subject) dan kata kerja (verb), jadi dibutuhkan kata sambung (conjunction)",
+      "Karena during hanya dipakai untuk masa lampau",
+      "Karena while dipakai untuk orang, sedangkan during untuk benda"
+    ],
+    "answer": "Karena \"the customers wait\" punya subjek (subject) dan kata kerja (verb), jadi dibutuhkan kata sambung (conjunction)",
+    "why": "While dan during sama-sama bisa berarti \"selama\", jadi lihat bentuk sesudahnya. \"The customers wait\" punya subjek (subject) dan kata kerja (verb), yaitu sebuah klausa (clause). While adalah kata sambung (conjunction) yang membawa klausa; during adalah kata depan (preposition) yang diikuti frasa benda (noun phrase).",
+    "whyWrong": {
+      "Karena during hanya dipakai untuk masa lampau": "During bisa dipakai untuk kebiasaan sekarang juga, misalnya \"The shop is busy during the holidays.\" Waktu kejadian tidak menentukan pilihan ini.",
+      "Karena while dipakai untuk orang, sedangkan during untuk benda": "While juga bisa dipakai untuk benda, misalnya \"while the machine is on\". Yang menentukan adalah bentuk sesudahnya: klausa (clause) atau sebutan saja."
+    },
+    "context": "Di loket bioskop: dua pegawai membahas kalimat di buku pelatihan."
+  },
+  {
+    "concept": "linkingwords",
+    "format": "WHY",
+    "diff": 1058,
+    "prompt": "Kenapa \"Please pay the bill by Friday.\" memakai by, bukan until?",
+    "options": [
+      "Karena until tidak bisa diikuti nama hari",
+      "Karena membayar selesai dalam satu tindakan, dan Friday adalah batas paling lambatnya",
+      "Karena by berarti pembayaran hanya boleh dilakukan pada hari Jumat"
+    ],
+    "answer": "Karena membayar selesai dalam satu tindakan, dan Friday adalah batas paling lambatnya",
+    "why": "By berarti \"paling lambat\". Membayar tagihan terjadi satu kali dan boleh dilakukan sebelum Jumat. Until menandai akhir dari sesuatu yang berlangsung terus, misalnya \"The office is open until Friday.\"",
+    "whyWrong": {
+      "Karena until tidak bisa diikuti nama hari": "Until bisa diikuti nama hari, misalnya \"The hotel is full until Friday.\" Jadi bentuk Friday tidak menjelaskan pilihan ini; jenis kegiatannya yang menentukan.",
+      "Karena by berarti pembayaran hanya boleh dilakukan pada hari Jumat": "Untuk tepat pada hari Jumat dipakai on Friday. By Friday memberi batas: Jumat boleh, hari sebelumnya juga boleh."
+    },
+    "context": "Di kantor akuntan: seorang pegawai magang bertanya tentang surat tagihan."
+  },
+  {
+    "concept": "linkingwords",
+    "format": "WHY",
+    "diff": 1135,
+    "prompt": "Kenapa in addition to, bukan instead of, dipakai di \"The hotel has two places for meals: a cafe in addition to a restaurant\"?",
+    "options": [
+      "Karena instead of tidak bisa diikuti frasa benda (noun phrase) seperti a restaurant",
+      "Karena in addition to dipakai untuk tempat, sedangkan instead of untuk makanan",
+      "Karena kafe dan restoran sama-sama ada"
+    ],
+    "answer": "Karena kafe dan restoran sama-sama ada",
+    "why": "Kalimat ini menyebut dua tempat makan, jadi keduanya berlaku. In addition to berarti \"selain\" dan menambahkan satu hal ke hal lain. Instead of berarti \"sebagai ganti\", sehingga restorannya tidak ada dan tempat makannya tinggal satu.",
+    "whyWrong": {
+      "Karena instead of tidak bisa diikuti frasa benda (noun phrase) seperti a restaurant": "Instead of justru bisa diikuti frasa benda (noun phrase), misalnya \"a cafe instead of a restaurant\". Bentuknya boleh, tetapi artinya berbeda dari kalimat ini.",
+      "Karena in addition to dipakai untuk tempat, sedangkan instead of untuk makanan": "Keduanya bisa dipakai untuk tempat, makanan, orang, dan hal lain. Yang membedakan adalah artinya: menambah atau mengganti."
+    },
+    "context": "Di kantor pemasaran hotel: seorang penerjemah bertanya kepada rekannya."
+  },
+  {
+    "concept": "linkingwords",
+    "format": "WHY",
+    "diff": 1230,
+    "prompt": "Kenapa \"while waiting for the bus\" benar, tetapi \"during waiting for the bus\" umumnya dianggap salah?",
+    "options": [
+      "Karena sesudah while bagian seperti \"I am\" bisa dihilangkan, sedangkan during membutuhkan nama kejadian atau masa",
+      "Karena bentuk -ing umumnya tidak bisa mengikuti kata depan (preposition)",
+      "Karena while berarti \"selama\", sedangkan during berarti \"sebelum\""
+    ],
+    "answer": "Karena sesudah while bagian seperti \"I am\" bisa dihilangkan, sedangkan during membutuhkan nama kejadian atau masa",
+    "why": "\"While waiting for the bus\" berasal dari \"while I am waiting for the bus\": subjek (subject) dan kata kerja (verb) be (am) dihilangkan karena sudah jelas. During adalah kata depan (preposition) yang diikuti nama kejadian atau masa, misalnya \"during the trip\", dan umumnya tidak dipakai langsung sebelum bentuk -ing seperti waiting.",
+    "whyWrong": {
+      "Karena bentuk -ing umumnya tidak bisa mengikuti kata depan (preposition)": "Banyak kata depan (preposition) bisa diikuti bentuk -ing, misalnya \"despite working late\" dan \"instead of waiting\". During adalah salah satu yang umumnya tidak dipakai begitu.",
+      "Karena while berarti \"selama\", sedangkan during berarti \"sebelum\"": "During juga berarti \"selama\", misalnya \"during the trip\" (selama perjalanan). Kata untuk \"sebelum\" adalah before, jadi arti tidak menjelaskan bedanya."
+    },
+    "context": "Di kursus bahasa untuk karyawan: seorang peserta membaca catatannya."
+  }
+]

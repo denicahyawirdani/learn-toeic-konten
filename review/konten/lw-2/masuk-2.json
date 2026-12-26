@@ -1,0 +1,745 @@
+[
+  {
+    "n": 1,
+    "h": "bd4ad07ca157b18c",
+    "format": "MCQ",
+    "prompt": "The hotel is always full ____ the rooms are expensive.",
+    "context": "Di majalah wisata: seorang penulis menilai sebuah hotel di pusat kota.",
+    "options": [
+      "although",
+      "despite",
+      "in spite of"
+    ]
+  },
+  {
+    "n": 2,
+    "h": "fb751625224a924d",
+    "format": "MCQ",
+    "prompt": "____ the small kitchen, the cafe has a large menu.",
+    "context": "Di sebuah kafe: seorang pemasok berbicara dengan pemilik tempat itu.",
+    "options": [
+      "Despite",
+      "Because",
+      "Although"
+    ]
+  },
+  {
+    "n": 3,
+    "h": "1b0ebbaef6a15c3a",
+    "format": "MCQ",
+    "prompt": "____ the airport is far from the city, the taxi fare is low.",
+    "context": "Di meja informasi: seorang petugas menjawab pertanyaan tentang transportasi.",
+    "options": [
+      "Because of",
+      "Although",
+      "Despite",
+      "During"
+    ]
+  },
+  {
+    "n": 4,
+    "h": "72f257642ae1f427",
+    "format": "MCQ",
+    "prompt": "The tour guide is patient in spite ____ the long hours.",
+    "context": "Di agen perjalanan: seorang penyelia menulis penilaian untuk pegawainya.",
+    "options": [
+      "of",
+      "with",
+      "for"
+    ]
+  },
+  {
+    "n": 5,
+    "h": "c7340c7ac55dc500",
+    "format": "MCQ",
+    "prompt": "____ the high price of the tickets for the evening show, the theater is full every night.",
+    "context": "Di surat kabar: seorang wartawan menulis tentang tempat hiburan di kota.",
+    "options": [
+      "Because of",
+      "Even though",
+      "In spite of",
+      "While"
+    ]
+  },
+  {
+    "n": 6,
+    "h": "bcdb8256de06c23a",
+    "format": "MCQ",
+    "prompt": "____ the two offices are on the same floor, the managers rarely meet.",
+    "context": "Di gedung perkantoran: dua asisten membicarakan kebiasaan di tempat kerja.",
+    "options": [
+      "In spite of",
+      "Because",
+      "Despite",
+      "Although"
+    ]
+  },
+  {
+    "n": 7,
+    "h": "39a5fdd04e40c4f9",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"The train is on time in spite the heavy snow.\"",
+    "context": "Di stasiun: seorang pegawai memeriksa teks pengumuman sebelum dipasang.",
+    "options": [
+      "The train",
+      "on time",
+      "in spite",
+      "the heavy snow"
+    ]
+  },
+  {
+    "n": 8,
+    "h": "f88d91d5b0e272f8",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"Despite of the narrow streets, the market is popular with tourists.\"",
+    "context": "Di kantor pariwisata: seorang editor membaca draf buku panduan.",
+    "options": [
+      "the narrow streets",
+      "the market is",
+      "popular with",
+      "Despite of"
+    ]
+  },
+  {
+    "n": 9,
+    "h": "5d98913cb7ab29ab",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: jumlah penerbangannya sedikit, tetapi bandara itu selalu sibuk.",
+    "context": "Di kantor bandara: seorang pegawai menyusun kalimat untuk laporan tahunan.",
+    "options": [
+      "The airport is always busy although the small number of flights.",
+      "The airport is always busy despite the small number of flights.",
+      "The airport is always busy despite the number of flights is small."
+    ]
+  },
+  {
+    "n": 10,
+    "h": "49afa2534efa59d0",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: ada suara bising dari jalan, tetapi para tamu menyukai hotel itu.",
+    "context": "Di situs pemesanan kamar: seorang pegawai merangkum pendapat para tamu.",
+    "options": [
+      "In spite of the noise from the street, the guests like the hotel.",
+      "In spite the noise from the street, the guests like the hotel.",
+      "Although the noise from the street, the guests like the hotel."
+    ]
+  },
+  {
+    "n": 11,
+    "h": "a4d900f435318430",
+    "format": "WHY",
+    "prompt": "Kenapa \"although the office is small\" benar, tetapi \"despite the office is small\" salah?",
+    "context": "Di ruang kursus: seorang pengajar menulis dua contoh di papan.",
+    "options": [
+      "Karena despite hanya dipakai untuk orang, bukan untuk tempat",
+      "Karena although berarti \"meskipun\", sedangkan despite berarti \"karena\"",
+      "Karena \"the office is small\" punya subjek (subject) dan kata kerja (verb), dan bagian seperti itu dibawa although, bukan despite"
+    ]
+  },
+  {
+    "n": 12,
+    "h": "b4393c74b27e1fca",
+    "format": "WHY",
+    "prompt": "Kenapa \"despite the rain\" dan \"in spite of the rain\" benar, tetapi \"despite of the rain\" salah?",
+    "context": "Di kantor penerbit: dua penyunting membahas catatan di sebuah naskah.",
+    "options": [
+      "Karena of adalah bagian dari ungkapan in spite of, sedangkan despite langsung diikuti frasa benda (noun phrase)",
+      "Karena despite of hanya dipakai untuk cuaca yang baik",
+      "Karena of hanya boleh dipakai bila sesudahnya ada klausa (clause)"
+    ]
+  },
+  {
+    "n": 13,
+    "h": "9c617e9a72125835",
+    "format": "MCQ",
+    "prompt": "The street is quiet ____ the shops are closed.",
+    "context": "Di pusat kota: seorang sopir melapor kepada kantornya pada pagi hari.",
+    "options": [
+      "because",
+      "because of",
+      "due to"
+    ]
+  },
+  {
+    "n": 14,
+    "h": "0eca466c4c1e9d7e",
+    "format": "MCQ",
+    "prompt": "The flight is late ____ the heavy fog.",
+    "context": "Di ruang tunggu bandara: seorang petugas berbicara dengan penumpang.",
+    "options": [
+      "although",
+      "because",
+      "because of"
+    ]
+  },
+  {
+    "n": 15,
+    "h": "322a679a27cbc9b5",
+    "format": "MCQ",
+    "prompt": "____ the strong demand for the new model, the factory is open at night.",
+    "context": "Di pabrik sepeda: seorang kepala bagian menjelaskan jadwal kerja.",
+    "options": [
+      "While",
+      "Because",
+      "Because of",
+      "Although"
+    ]
+  },
+  {
+    "n": 16,
+    "h": "a7eb928b841b6186",
+    "format": "MCQ",
+    "prompt": "The elevator is out of service due ____ a problem with the doors.",
+    "context": "Di lobi apartemen: seorang pengelola menulis pemberitahuan singkat.",
+    "options": [
+      "to",
+      "for",
+      "of"
+    ]
+  },
+  {
+    "n": 17,
+    "h": "17f4784e83d60b36",
+    "format": "MCQ",
+    "prompt": "____ the parking area is full, many visitors park on the street.",
+    "context": "Di museum: seorang petugas menjelaskan keadaan pada akhir pekan.",
+    "options": [
+      "Despite",
+      "Due to",
+      "Because of",
+      "Because"
+    ]
+  },
+  {
+    "n": 18,
+    "h": "c38f7042af2c849b",
+    "format": "MCQ",
+    "prompt": "The clinic has a second entrance ____ the large number of visitors who come in the morning.",
+    "context": "Di klinik: seorang perawat mengantar tamu berkeliling gedung.",
+    "options": [
+      "due to",
+      "although",
+      "because",
+      "while"
+    ]
+  },
+  {
+    "n": 19,
+    "h": "5be713e00c7dd3e5",
+    "format": "MCQ",
+    "prompt": "____ the road to the factory is closed for repairs, the trucks use the old bridge.",
+    "context": "Di gudang: seorang pengatur pengiriman menelepon para sopir.",
+    "options": [
+      "In spite of",
+      "Due to",
+      "Owing to",
+      "Because"
+    ]
+  },
+  {
+    "n": 20,
+    "h": "53c8e643d5013a35",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"The beach is empty due of the cold wind.\"",
+    "context": "Di hotel tepi laut: seorang pegawai menulis pesan untuk rekannya.",
+    "options": [
+      "The beach",
+      "is empty",
+      "the cold wind",
+      "due of"
+    ]
+  },
+  {
+    "n": 21,
+    "h": "7eabdbec41ae280b",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: perpustakaan ramai karena ujian sudah dekat.",
+    "context": "Di universitas: seorang pustakawan menulis surel untuk kepala bagian.",
+    "options": [
+      "The library is busy because the exams are near.",
+      "The library is busy because of the exams are near.",
+      "The library is busy due to the exams are near."
+    ]
+  },
+  {
+    "n": 22,
+    "h": "7417d1be2a6b63e2",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: kantor dingin karena alat pemanasnya rusak.",
+    "context": "Di kantor cabang: seorang pegawai melapor kepada bagian perawatan gedung.",
+    "options": [
+      "The office is cold because of the heater is broken.",
+      "The office is cold because the broken heater.",
+      "The office is cold because of the broken heater."
+    ]
+  },
+  {
+    "n": 23,
+    "h": "b4d0ea631fa1d64e",
+    "format": "WHY",
+    "prompt": "Kenapa kalimat \"The lobby is noisy because of the tour groups.\" memakai because of, bukan because?",
+    "context": "Di hotel: dua pegawai magang membahas sebuah kalimat di buku catatan tamu.",
+    "options": [
+      "Karena groups berbentuk jamak, dan because hanya untuk benda tunggal",
+      "Karena \"the tour groups\" hanya sebutan untuk rombongan, tanpa kata kerja (verb)",
+      "Karena because hanya dipakai di awal kalimat"
+    ]
+  },
+  {
+    "n": 24,
+    "h": "77707ffad5eef677",
+    "format": "WHY",
+    "prompt": "Di \"The ferry is late because of the waves that come from the open sea.\" ada kata kerja (verb) come sesudah because of. Kenapa kalimat ini tetap benar?",
+    "context": "Di pelabuhan: dua petugas memeriksa bahasa sebuah pengumuman.",
+    "options": [
+      "Karena come di kalimat ini adalah kata benda (noun), bukan kata kerja (verb)",
+      "Karena yang langsung mengikuti because of adalah the waves, dan \"that come from the open sea\" hanya menerangkan ombak yang mana",
+      "Karena because of umumnya diikuti klausa (clause) lengkap"
+    ]
+  },
+  {
+    "n": 25,
+    "h": "fa550082eff3d9c0",
+    "format": "MCQ",
+    "prompt": "Because of ____, the restaurant is full tonight.",
+    "context": "Di restoran: seorang pelayan menjawab telepon dari calon tamu.",
+    "options": [
+      "there is a football game on television",
+      "the football game is on television",
+      "the football game on television"
+    ]
+  },
+  {
+    "n": 26,
+    "h": "77d7a3f06572d365",
+    "format": "MCQ",
+    "prompt": "The lights in the hall are off ____ the film.",
+    "context": "Di gedung pertemuan: seorang petugas menjelaskan aturan ruangan.",
+    "options": [
+      "while",
+      "during",
+      "because"
+    ]
+  },
+  {
+    "n": 27,
+    "h": "3206e226834a1860",
+    "format": "MCQ",
+    "prompt": "The receptionist answers the phone ____ the manager talks to the guests.",
+    "context": "Di hotel: seorang pegawai baru mempelajari pembagian tugas.",
+    "options": [
+      "while",
+      "despite",
+      "during"
+    ]
+  },
+  {
+    "n": 28,
+    "h": "fdee4a3f48652692",
+    "format": "MCQ",
+    "prompt": "The bus stops at the gas station ____ ten minutes.",
+    "context": "Di dalam bus wisata: pemandu menerangkan rencana perjalanan.",
+    "options": [
+      "while",
+      "for",
+      "until",
+      "during"
+    ]
+  },
+  {
+    "n": 29,
+    "h": "95ee627d6e315026",
+    "format": "MCQ",
+    "prompt": "The city center is full of visitors ____ the summer months.",
+    "context": "Di balai kota: seorang pegawai menjelaskan kebutuhan petugas kebersihan.",
+    "options": [
+      "although",
+      "during",
+      "while",
+      "because"
+    ]
+  },
+  {
+    "n": 30,
+    "h": "041041532b9f26e5",
+    "format": "MCQ",
+    "prompt": "The north office is in an old building, ____ the south office is in a new tower.",
+    "context": "Di rapat perusahaan: seorang pegawai memperkenalkan dua kantor kepada tamu.",
+    "options": [
+      "during",
+      "while",
+      "despite",
+      "because of"
+    ]
+  },
+  {
+    "n": 31,
+    "h": "9c2ce898176f6d60",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"The guide stays with the group during five hours.\"",
+    "context": "Di agen wisata: seorang pegawai memeriksa brosur baru.",
+    "options": [
+      "The guide",
+      "with the group",
+      "during",
+      "hours"
+    ]
+  },
+  {
+    "n": 32,
+    "h": "dcda68faabef909e",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: para pelayan menata meja selama koki memasak.",
+    "context": "Di dapur restoran: kepala pelayan menulis urutan kerja sore hari.",
+    "options": [
+      "The waiters set the tables while the chef cooks.",
+      "The waiters set the tables despite the chef cooks.",
+      "The waiters set the tables during the chef cooks."
+    ]
+  },
+  {
+    "n": 33,
+    "h": "5c2ad3f07138690b",
+    "format": "WHY",
+    "prompt": "Kenapa \"during the flight\" wajar, tetapi \"during three hours\" umumnya tidak dipakai?",
+    "context": "Di ruang pelatihan awak kabin: seorang peserta bertanya kepada pelatih.",
+    "options": [
+      "Karena during hanya diikuti kata benda (noun) tunggal, sedangkan hours jamak",
+      "Karena during menyebut di dalam kejadian atau masa apa sesuatu berlangsung, sedangkan \"three hours\" menyebut berapa lama",
+      "Karena \"three hours\" adalah klausa (clause), bukan frasa benda (noun phrase)"
+    ]
+  },
+  {
+    "n": 34,
+    "h": "6cbbf4f3b1204043",
+    "format": "MCQ",
+    "prompt": "Passengers read the news ____ waiting at the gate.",
+    "context": "Di bandara: seorang penulis mengamati suasana untuk artikelnya.",
+    "options": [
+      "while",
+      "by the time",
+      "during"
+    ]
+  },
+  {
+    "n": 35,
+    "h": "ea1d23f4d6ad3262",
+    "format": "MCQ",
+    "prompt": "The guard stays at the gate ____ midnight.",
+    "context": "Di kawasan pabrik: seorang kepala keamanan membaca jadwal.",
+    "options": [
+      "by",
+      "while",
+      "until"
+    ]
+  },
+  {
+    "n": 36,
+    "h": "a9349765ccbc58cc",
+    "format": "MCQ",
+    "prompt": "Please return the key to the front desk ____ noon on Friday.",
+    "context": "Di penginapan: pengelola meninggalkan pesan di meja kamar.",
+    "options": [
+      "by",
+      "while",
+      "by the time",
+      "until"
+    ]
+  },
+  {
+    "n": 37,
+    "h": "dde0a00f3ff710b7",
+    "format": "MCQ",
+    "prompt": "____ the bus reaches the hotel, the tourists are in the lobby.",
+    "context": "Di kantor agen wisata: seorang pemandu menceritakan pagi yang biasa.",
+    "options": [
+      "In spite of",
+      "By the time",
+      "During",
+      "By"
+    ]
+  },
+  {
+    "n": 38,
+    "h": "796882e89d4c83ec",
+    "format": "MCQ",
+    "prompt": "The bank is not open ____ nine o'clock, so the customers wait outside.",
+    "context": "Di depan bank: seorang petugas keamanan berbicara dengan rekannya.",
+    "options": [
+      "while",
+      "by the time",
+      "until",
+      "although"
+    ]
+  },
+  {
+    "n": 39,
+    "h": "e6826da60752313c",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: menjelang toko buka, antreannya sudah sangat panjang.",
+    "context": "Di pusat belanja: seorang petugas menulis laporan tentang hari obral.",
+    "options": [
+      "By the store opens, the line is very long.",
+      "During the store opens, the line is very long.",
+      "By the time the store opens, the line is very long."
+    ]
+  },
+  {
+    "n": 40,
+    "h": "bce4c1a6efaa384d",
+    "format": "WHY",
+    "prompt": "Kenapa \"The pharmacy is open until ten.\" memakai until, bukan by?",
+    "context": "Di apotek: dua pegawai baru membahas tulisan di pintu.",
+    "options": [
+      "Karena until bisa diikuti jam, sedangkan by tidak bisa",
+      "Karena by hanya dipakai untuk orang, sedangkan the pharmacy adalah tempat",
+      "Karena keadaan buka berlangsung terus dan berakhir pada pukul sepuluh"
+    ]
+  },
+  {
+    "n": 41,
+    "h": "32331da7a6c53e59",
+    "format": "WHY",
+    "prompt": "Kenapa \"by noon\" dan \"by the time the guests arrive\" benar, tetapi \"by the guests arrive\" salah?",
+    "context": "Di kantor penyelenggara acara: seorang pegawai bertanya kepada atasannya.",
+    "options": [
+      "Karena by hanya diikuti satu kata, sedangkan \"the guests arrive\" tiga kata",
+      "Karena by diikuti sebutan waktu, sedangkan \"the guests arrive\" adalah klausa (clause) yang membutuhkan by the time",
+      "Karena arrive harus diberi akhiran -s supaya cocok dengan the guests"
+    ]
+  },
+  {
+    "n": 42,
+    "h": "7b15c321932a103c",
+    "format": "MCQ",
+    "prompt": "The night clerk works at the front desk ____ the day clerk arrives at six.",
+    "context": "Di hotel bandara: seorang penyelia menjelaskan pergantian tugas.",
+    "options": [
+      "by",
+      "despite",
+      "until",
+      "during"
+    ]
+  },
+  {
+    "n": 43,
+    "h": "831e12c19ba35dc7",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: laporan dikirim paling lambat hari Senin.",
+    "context": "Di kantor pusat: seorang asisten menulis surel untuk semua cabang.",
+    "options": [
+      "Please send the report until Monday.",
+      "Please send the report by the time Monday.",
+      "Please send the report by Monday."
+    ]
+  },
+  {
+    "n": 44,
+    "h": "8da4aa0ebc8a7dde",
+    "format": "MCQ",
+    "prompt": "Mana yang merupakan frasa benda (noun phrase)?",
+    "context": "Di toko buku: seorang pegawai belajar menulis catatan untuk pelanggan.",
+    "options": [
+      "the list is new",
+      "the new price list",
+      "the prices change"
+    ]
+  },
+  {
+    "n": 45,
+    "h": "7352138b734d1549",
+    "format": "MCQ",
+    "prompt": "Di antara pilihan ini, mana yang klausa (clause)?",
+    "context": "Di kelas bahasa untuk karyawan: peserta mengerjakan latihan pertama.",
+    "options": [
+      "the office closes at five",
+      "the office near the station",
+      "the small office with two desks"
+    ]
+  },
+  {
+    "n": 46,
+    "h": "c6ff67c12473dcaa",
+    "format": "MCQ",
+    "prompt": "Despite ____, the shop is busy.",
+    "context": "Di kantor pemasaran: dua pegawai membandingkan beberapa cabang.",
+    "options": [
+      "it is far from the station",
+      "the bad location",
+      "the location is bad"
+    ]
+  },
+  {
+    "n": 47,
+    "h": "06965ad36eb6dc2a",
+    "format": "MCQ",
+    "prompt": "Although ____, the beds are comfortable.",
+    "context": "Di situs ulasan: seorang tamu menulis pendapat tentang tempat menginap.",
+    "options": [
+      "the old hotel",
+      "the hotel is old",
+      "the age of the hotel"
+    ]
+  },
+  {
+    "n": 48,
+    "h": "f470e4558b1ca50b",
+    "format": "WHY",
+    "prompt": "Di \"____ the delay at the airport, the guests are happy.\" ada kata kerja (verb) are. Kenapa tempat kosongnya tetap membutuhkan kata depan (preposition), bukan kata sambung (conjunction)?",
+    "context": "Di kantor maskapai: dua penulis membahas kalimat yang belum selesai.",
+    "options": [
+      "Karena at the airport menyebut tempat, dan kata sambung (conjunction) tidak dipakai untuk tempat",
+      "Karena tempat kosong di awal kalimat hanya bisa diisi kata depan (preposition)",
+      "Karena sebelum koma hanya ada \"the delay at the airport\", sebuah frasa benda (noun phrase), dan are milik \"the guests\""
+    ]
+  },
+  {
+    "n": 49,
+    "h": "7bf77cd45b4f1bf5",
+    "format": "MCQ",
+    "prompt": "While ____, the assistant checks the names on the list.",
+    "context": "Di pintu masuk seminar: ketua panitia menjelaskan tugas penerima tamu.",
+    "options": [
+      "the long line of guests",
+      "the arrival of the guests",
+      "the guests come in"
+    ]
+  },
+  {
+    "n": 50,
+    "h": "4b89bdf8f455b879",
+    "format": "MCQ",
+    "prompt": "Despite ____ the beach is far from the hotel, the rooms are never empty.",
+    "context": "Di kantor pengelola hotel: seorang manajer membaca laporan tahunan.",
+    "options": [
+      "the fact that",
+      "because",
+      "although"
+    ]
+  },
+  {
+    "n": 51,
+    "h": "8d4d40c853bf2c1a",
+    "format": "WHY",
+    "prompt": "Kenapa \"the long meeting in the main office\" bukan klausa (clause), walaupun cukup panjang?",
+    "context": "Di ruang rapat: seorang karyawan bertanya tentang catatan pelajarannya.",
+    "options": [
+      "Karena klausa (clause) hanya ada di akhir kalimat",
+      "Karena klausa (clause) umumnya tidak memakai the",
+      "Karena tidak ada kata kerja (verb) di dalamnya; semuanya hanya menyebut satu rapat"
+    ]
+  },
+  {
+    "n": 52,
+    "h": "06dbfec9e051e308",
+    "format": "MCQ",
+    "prompt": "The cafe sells cakes and sandwiches. It sells sandwiches ____ cakes.",
+    "context": "Di gedung perkantoran: seorang pegawai memberi tahu rekannya tentang kafe di lantai bawah.",
+    "options": [
+      "although",
+      "in addition to",
+      "instead of"
+    ]
+  },
+  {
+    "n": 53,
+    "h": "49a5200ced614387",
+    "format": "MCQ",
+    "prompt": "The elevator is broken today. The guests use the stairs ____ the elevator.",
+    "context": "Di hotel kecil: seorang resepsionis menulis catatan untuk petugas berikutnya.",
+    "options": [
+      "in addition to",
+      "instead of",
+      "instead"
+    ]
+  },
+  {
+    "n": 54,
+    "h": "da4678dc466db6ff",
+    "format": "MCQ",
+    "prompt": "____ a free breakfast, hotel guests get a ticket to the museum.",
+    "context": "Di situs hotel: bagian pemasaran menyusun daftar layanan.",
+    "options": [
+      "In addition to",
+      "Although",
+      "Because",
+      "In addition"
+    ]
+  },
+  {
+    "n": 55,
+    "h": "360623481c9d01bb",
+    "format": "MCQ",
+    "prompt": "____ English, the tour guide speaks Japanese and French.",
+    "context": "Di agen perjalanan: seorang pegawai memperkenalkan pemandu kepada klien.",
+    "options": [
+      "Besides",
+      "While",
+      "Beside",
+      "Although"
+    ]
+  },
+  {
+    "n": 56,
+    "h": "dbfdb16992dd72dc",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"The cafe serves rice instead bread on Mondays.\"",
+    "context": "Di kantin perusahaan: seorang pegawai memeriksa papan menu.",
+    "options": [
+      "The cafe",
+      "serves rice",
+      "on Mondays",
+      "instead"
+    ]
+  },
+  {
+    "n": 57,
+    "h": "d35905d6f26f7a39",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"In addition of the main office, the company has two small branches.\"",
+    "context": "Di bagian humas: seorang penyunting membaca profil perusahaan.",
+    "options": [
+      "In addition of",
+      "the main office",
+      "the company has",
+      "two small branches"
+    ]
+  },
+  {
+    "n": 58,
+    "h": "b27a28bcb0d40e53",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: bank mengirim surel, bukan surat kertas.",
+    "context": "Di bank: bagian layanan menulis penjelasan untuk nasabah.",
+    "options": [
+      "The bank sends emails in addition to paper letters.",
+      "The bank sends emails instead paper letters.",
+      "The bank sends emails instead of paper letters."
+    ]
+  },
+  {
+    "n": 59,
+    "h": "99439d9b3c97fbab",
+    "format": "WHY",
+    "prompt": "Kenapa instead of, bukan in addition to, dipakai di \"The cook has no butter today, so the cook uses oil instead of butter\"?",
+    "context": "Di sekolah memasak: seorang peserta bertanya tentang kalimat di buku resep.",
+    "options": [
+      "Karena in addition to diikuti klausa (clause), sedangkan butter kata benda (noun)",
+      "Karena hanya minyak yang dipakai; mentega tidak ada",
+      "Karena in addition to hanya dipakai di awal kalimat"
+    ]
+  },
+  {
+    "n": 60,
+    "h": "e6d71b01927d2026",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"The company uses trains instead of trucks due the high price of fuel.\"",
+    "context": "Di perusahaan pengiriman: seorang pegawai memeriksa draf laporan.",
+    "options": [
+      "uses trains",
+      "instead of",
+      "the high price",
+      "due"
+    ]
+  }
+]
