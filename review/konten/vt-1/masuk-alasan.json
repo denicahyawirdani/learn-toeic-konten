@@ -1,0 +1,195 @@
+[
+  {
+    "n": 1,
+    "h": "4e580982eca82f6f",
+    "concept": "vocab_technology",
+    "format": "MCQ",
+    "prompt": "Keyboards, printers, and monitors are computer ____. You can touch them.",
+    "options": [
+      "hardware",
+      "software",
+      "maintenance",
+      "passwords"
+    ],
+    "answer": "hardware",
+    "why": "Keyboard, printer, dan monitor adalah alat yang bisa disentuh. Bagian fisik komputer disebut hardware (perangkat keras).",
+    "whyWrong": {
+      "software": "Software (perangkat lunak) adalah program yang berjalan di komputer. Program tidak bisa disentuh seperti keyboard atau printer.",
+      "maintenance": "Maintenance (perawatan) adalah pekerjaan menjaga sesuatu tetap baik. Keyboard dan printer adalah alat, bukan pekerjaan.",
+      "passwords": "Password (kata sandi) adalah kata rahasia untuk masuk ke komputer. Keyboard dan printer bukan kata rahasia."
+    },
+    "context": "Di toko elektronik: seorang pelatih menjelaskan barang dagangan kepada pegawai baru."
+  },
+  {
+    "n": 2,
+    "h": "4f0915648341b31b",
+    "concept": "vocab_technology",
+    "format": "MCQ",
+    "prompt": "Your ____ is secret. Do not give it to other people, because they can use it to read your files.",
+    "options": [
+      "password",
+      "printer",
+      "technician",
+      "malfunction"
+    ],
+    "answer": "password",
+    "why": "Petunjuknya secret (rahasia) dan read your files. Kata rahasia yang dipakai untuk masuk ke komputer disebut password (kata sandi).",
+    "whyWrong": {
+      "printer": "Printer adalah mesin yang mencetak teks atau gambar ke kertas. Mesin ini bukan hal rahasia yang dipakai untuk membaca berkasmu.",
+      "technician": "Technician (teknisi) adalah orang yang menangani mesin atau peralatan. Kata it di kalimat kedua merujuk ke hal, bukan orang.",
+      "malfunction": "Malfunction adalah kegagalan fungsi pada alat. Masalah seperti itu tidak bisa dipakai orang lain untuk membaca berkasmu."
+    },
+    "context": "Di bank: seorang petugas memberi penjelasan kepada pegawai magang pada hari pertama."
+  },
+  {
+    "n": 3,
+    "h": "cf977a42ace5f5d1",
+    "concept": "vocab_technology",
+    "format": "MCQ",
+    "prompt": "The ticket machine has a ____. It takes the money but gives no tickets.",
+    "options": [
+      "malfunction",
+      "password",
+      "technician",
+      "installation"
+    ],
+    "answer": "malfunction",
+    "why": "Mesinnya menerima uang tetapi tidak mengeluarkan tiket, jadi ia tidak bekerja sebagaimana mestinya. Kegagalan fungsi seperti ini disebut malfunction.",
+    "whyWrong": {
+      "password": "Password (kata sandi) adalah kata rahasia untuk masuk ke komputer atau tempat. Kalimat kedua menceritakan mesin yang tidak bekerja dengan benar, bukan cara masuk.",
+      "technician": "Technician (teknisi) adalah orang yang menangani mesin. Teknisi bisa dipanggil untuk mesin ini, tetapi kalimat kedua menjelaskan masalahnya, bukan orangnya.",
+      "installation": "Installation (pemasangan) adalah pekerjaan memasang alat atau program. Mesin ini sudah terpasang dan menerima uang; yang diceritakan adalah masalahnya."
+    },
+    "context": "Di stasiun kereta: seorang penumpang berbicara dengan petugas loket."
+  },
+  {
+    "n": 4,
+    "h": "f4fd111e4fabc846",
+    "concept": "vocab_technology",
+    "format": "MCQ",
+    "prompt": "The software is already on your laptop, but it is an old version. Please ____ it.",
+    "options": [
+      "update",
+      "install",
+      "unplug",
+      "upload"
+    ],
+    "answer": "update",
+    "why": "Software-nya sudah ada (already on your laptop), tetapi versinya lama (an old version). Tindakan membuatnya menjadi versi terbaru disebut update (memperbarui).",
+    "whyWrong": {
+      "install": "Install berarti memasang alat atau program supaya bisa dipakai. Kata already menunjukkan software ini sudah terpasang; masalahnya hanya versinya yang lama.",
+      "unplug": "Unplug berarti mencabut steker alat dari sumber listrik. Software adalah program, jadi tidak punya steker yang bisa dicabut.",
+      "upload": "Upload berarti mengirim berkas dari perangkatmu ke internet. Mengirim program lama ke internet tidak membuat versinya menjadi baru."
+    },
+    "context": "Di kantor konsultan: seorang staf komputer mengirim pesan kepada rekannya."
+  },
+  {
+    "n": 5,
+    "h": "a827c5a57106af60",
+    "concept": "vocab_technology",
+    "format": "TYPE",
+    "prompt": "Ketik kata kerja (verb) yang cocok (huruf awal i, artinya memasang alat atau program supaya bisa dipakai): Please ____ this program on the new laptops before Monday.",
+    "answer": "install",
+    "why": "Laptopnya baru, dan programnya perlu dipasang supaya bisa dipakai. Tindakan itu disebut install. Sesudah please di kalimat perintah dipakai kata kerja, jadi install, bukan installation. Installation adalah kata benda (noun), yaitu nama pekerjaannya.",
+    "context": "Di sekolah bahasa: seorang pengelola menulis pesan sebelum kelas dimulai."
+  },
+  {
+    "n": 6,
+    "h": "3dc7ca8db5d7b483",
+    "concept": "vocab_technology",
+    "format": "WHY",
+    "prompt": "Di printer lobi ada tulisan \"Out of order\". Kenapa menambah kertas umumnya tidak menyelesaikan masalahnya?",
+    "options": [
+      "Karena tulisan itu berarti mesinnya tidak berfungsi",
+      "Karena tulisan itu berarti kertasnya sedang dipesan",
+      "Karena tulisan itu berarti ukuran kertasnya salah"
+    ],
+    "answer": "Karena tulisan itu berarti mesinnya tidak berfungsi",
+    "why": "Untuk mesin, out of order adalah ungkapan utuh yang berarti rusak atau tidak bisa dipakai. Jadi yang perlu ditangani adalah mesinnya. Kalau yang habis kertasnya, tulisannya \"Out of paper\".",
+    "whyWrong": {
+      "Karena tulisan itu berarti kertasnya sedang dipesan": "Order memang bisa berarti pesanan atau memesan. Tetapi out of order adalah satu ungkapan, dan pada mesin artinya bukan soal pesanan, melainkan mesinnya rusak.",
+      "Karena tulisan itu berarti ukuran kertasnya salah": "Tidak ada kata tentang ukuran atau kertas di tulisan itu. Ungkapan out of order pada mesin membicarakan mesinnya yang rusak."
+    },
+    "context": "Di hotel: seorang tamu ingin mencetak tiket pesawatnya."
+  },
+  {
+    "n": 7,
+    "h": "790ec94a74e0a6ad",
+    "concept": "vocab_technology",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: laporannya ada di laptopmu dan harus dikirim ke situs web perusahaan.",
+    "options": [
+      "Please upload the report to the company website.",
+      "Please download the report from the company website.",
+      "Please update the report on the company website."
+    ],
+    "answer": "Please upload the report to the company website.",
+    "why": "Laporannya berpindah dari laptop ke situs web. Mengirim berkas dari perangkatmu ke internet disebut upload (mengunggah), dan tujuannya ditulis sesudah to.",
+    "whyWrong": {
+      "Please download the report from the company website.": "Download (mengunduh) berarti mengambil berkas dari internet ke perangkatmu, dan from menunjukkan asalnya. Di posisi ini laporannya justru sudah ada di laptop.",
+      "Please update the report on the company website.": "Update berarti memperbarui, misalnya menambah informasi terbaru. Kalimat ini menganggap laporannya sudah ada di situs web, padahal laporannya masih di laptop."
+    },
+    "context": "Di perusahaan pelayaran: seorang manajer memberi tugas kepada asistennya."
+  },
+  {
+    "n": 8,
+    "h": "9da0e46e279a755f",
+    "concept": "vocab_technology",
+    "format": "MCQ",
+    "prompt": "Only managers have ____ to these files. Other employees cannot read them.",
+    "options": [
+      "access",
+      "excess",
+      "software",
+      "maintenance"
+    ],
+    "answer": "access",
+    "why": "Hanya manajer yang bisa membaca berkasnya. Hak atau izin untuk masuk atau memakai sesuatu disebut access (akses), dan pasangan yang lazim adalah have access to.",
+    "whyWrong": {
+      "excess": "Excess mirip bentuknya, tetapi artinya berlebih, yaitu lebih dari yang dibutuhkan. Kalimat ini membicarakan izin membaca berkas, bukan jumlah.",
+      "software": "Software (perangkat lunak) adalah program di komputer. Pasangan have software to these files tidak menyatakan izin membaca berkas.",
+      "maintenance": "Maintenance (perawatan) adalah pekerjaan menjaga sesuatu tetap baik. Kalimat kedua membicarakan siapa yang bisa membaca berkas, bukan siapa yang merawatnya."
+    },
+    "context": "Di firma hukum: seorang pegawai baru bertanya tentang folder klien."
+  },
+  {
+    "n": 9,
+    "h": "836ede20634d141f",
+    "concept": "vocab_technology",
+    "format": "WHY",
+    "prompt": "Mesin di sebuah pabrik berjalan baik. Tiap bulan teknisi membersihkan dan memeriksanya. Kenapa kalimat \"We do maintenance every month\" lebih cocok daripada \"We repair the machine every month\"?",
+    "options": [
+      "Karena maintenance menjaga mesin tetap baik, sedangkan repair memperbaiki yang rusak",
+      "Karena maintenance dipakai untuk mesin baru, sedangkan repair untuk mesin lama",
+      "Karena maintenance berarti mengganti mesin, sedangkan repair berarti membersihkannya"
+    ],
+    "answer": "Karena maintenance menjaga mesin tetap baik, sedangkan repair memperbaiki yang rusak",
+    "why": "Mesinnya tidak rusak; teknisi membersihkan dan memeriksanya supaya tetap baik. Pekerjaan seperti itu disebut maintenance (perawatan). Repair berarti memperbaiki sesuatu yang rusak.",
+    "whyWrong": {
+      "Karena maintenance dipakai untuk mesin baru, sedangkan repair untuk mesin lama": "Umur mesin tidak membedakan keduanya. Mesin lama juga bisa dirawat, dan mesin baru juga bisa diperbaiki bila rusak.",
+      "Karena maintenance berarti mengganti mesin, sedangkan repair berarti membersihkannya": "Mengganti mesin disebut replace. Repair berarti memperbaiki yang rusak, dan membersihkan saja tidak sama dengan memperbaiki."
+    },
+    "context": "Di pabrik minuman: seorang penyelia menulis laporan untuk kantor pusat."
+  },
+  {
+    "n": 10,
+    "h": "77295c494bc32d5d",
+    "concept": "vocab_technology",
+    "format": "MCQ",
+    "prompt": "This keyboard is very old, and the technician cannot repair it. Please ____ it with a new one.",
+    "options": [
+      "replace",
+      "install",
+      "restart",
+      "update"
+    ],
+    "answer": "replace",
+    "why": "Keyboard lama tidak bisa diperbaiki, dan ada yang baru (a new one) sebagai gantinya. Tindakan itu disebut replace (mengganti), dengan pola replace ... with ...: yang lama disebut dulu, yang baru sesudah with.",
+    "whyWrong": {
+      "install": "Install berarti memasang alat atau program supaya bisa dipakai. Kata it merujuk ke keyboard lama, dan yang perlu dipasang bukan keyboard yang rusak itu.",
+      "restart": "Restart berarti menyalakan ulang, misalnya komputer. Menyalakan ulang keyboard rusak tidak menghasilkan keyboard baru, jadi tidak cocok dengan with a new one.",
+      "update": "Update berarti memperbarui, misalnya program atau daftar harga, dengan informasi terbaru. Di sini keyboard lama ditukar dengan barang lain, bukan diberi informasi baru."
+    },
+    "context": "Di pusat layanan telepon: seorang pegawai menulis permintaan ke bagian pembelian."
+  }
+]

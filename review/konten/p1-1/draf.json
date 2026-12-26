@@ -1,0 +1,230 @@
+[
+  {
+    "concept": "part1photo",
+    "format": "MCQ",
+    "diff": 985,
+    "prompt": "Foto: seorang teknisi memasang lampu di langit-langit. Kedua kakinya ada di anak tangga dari alat yang bisa dilipat dan dipindahkan. \"The technician is standing on a ____.\"",
+    "options": [
+      "ladder",
+      "shelf",
+      "counter",
+      "cart"
+    ],
+    "answer": "ladder",
+    "why": "Alat dengan anak-anak tangga yang bisa dipindahkan disebut ladder. Teknisi itu berdiri di anak tangganya supaya bisa mencapai langit-langit.",
+    "whyWrong": {
+      "shelf": "Shelf adalah rak, yaitu papan datar untuk menaruh barang. Rak tidak punya anak tangga untuk diinjak.",
+      "counter": "Counter adalah meja layanan panjang, misalnya di toko atau bank. Meja itu tidak punya anak tangga.",
+      "cart": "Cart adalah troli atau kereta dorong beroda untuk membawa barang. Yang diinjak teknisi ini anak tangga, bukan troli."
+    },
+    "context": "Di gedung kantor: petugas perawatan membuat foto untuk laporan mingguan."
+  },
+  {
+    "concept": "part1photo",
+    "format": "REWRITE",
+    "diff": 1015,
+    "prompt": "Mana kalimat yang benar? Posisi: di foto, sebuah tangga lipat dan sebuah rak buku berdiri berdampingan.",
+    "options": [
+      "The ladder is beside the bookcase.",
+      "The ladder is beside of the bookcase.",
+      "The ladder is beside to the bookcase."
+    ],
+    "answer": "The ladder is beside the bookcase.",
+    "why": "Berdampingan berarti yang satu ada di samping yang lain. Beside (di samping) adalah kata depan (preposition), yaitu kata yang antara lain menunjukkan letak, dan langsung diikuti bendanya: beside the bookcase.",
+    "whyWrong": {
+      "The ladder is beside of the bookcase.": "Kata of memang ada di ungkapan seperti in front of, tetapi beside langsung diikuti bendanya, tanpa of.",
+      "The ladder is beside to the bookcase.": "Kata to dipakai di ungkapan next to, yang artinya mirip. Sesudah beside tidak ada to."
+    },
+    "context": "Di perpustakaan perusahaan: seorang staf menulis keterangan untuk foto ruangan."
+  },
+  {
+    "concept": "part1photo",
+    "format": "MCQ",
+    "diff": 1040,
+    "prompt": "Foto: seorang koki memegang panci dengan kedua tangan. Celemeknya sudah terikat rapi di badannya. \"The chef is ____ an apron.\"",
+    "options": [
+      "wearing",
+      "putting on",
+      "folding",
+      "holding"
+    ],
+    "answer": "wearing",
+    "why": "Celemek (apron) itu sudah terpasang di badan koki. Untuk pakaian yang sudah ada di badan, dipakai is wearing.",
+    "whyWrong": {
+      "putting on": "Is putting on berarti koki itu baru memasang celemeknya, misalnya sedang mengikat talinya. Di foto celemeknya sudah terikat, dan kedua tangannya memegang panci.",
+      "folding": "Fold berarti melipat. Celemek yang sedang dilipat ada di tangan, sedangkan celemek ini terikat di badan.",
+      "holding": "Hold berarti memegang. Yang dipegang koki itu panci, sedangkan celemeknya menempel di badan."
+    },
+    "context": "Di hotel: bagian pemasaran memilih foto dapur untuk brosur baru."
+  },
+  {
+    "concept": "part1photo",
+    "format": "WHY",
+    "diff": 1060,
+    "prompt": "Di foto, seorang pekerja sedang mengangkat helm ke arah kepalanya. Kenapa \"He is wearing a helmet.\" kurang cocok untuk foto ini?",
+    "options": [
+      "Karena wearing berarti helmnya sudah terpasang",
+      "Karena wearing hanya dipakai untuk baju dan celana",
+      "Karena wearing hanya dipakai untuk kebiasaan"
+    ],
+    "answer": "Karena wearing berarti helmnya sudah terpasang",
+    "why": "Di foto helmnya masih diangkat, belum ada di kepala. Is wearing dipakai bila helmnya sudah dikenakan. Untuk tindakan memasangnya, yang cocok adalah \"He is putting on a helmet.\"",
+    "whyWrong": {
+      "Karena wearing hanya dipakai untuk baju dan celana": "Wear juga dipakai untuk helm, sepatu, dan perhiasan. Jenis bendanya tidak menjadi masalah di sini.",
+      "Karena wearing hanya dipakai untuk kebiasaan": "Is wearing justru lazim untuk keadaan saat ini, misalnya \"She is wearing a hat.\" untuk orang yang topinya ada di kepala."
+    },
+    "context": "Di proyek bangunan: petugas keselamatan menyiapkan poster untuk pekerja baru."
+  },
+  {
+    "concept": "part1photo",
+    "format": "MCQ",
+    "diff": 1085,
+    "prompt": "Foto: seorang karyawan berdiri agak jauh dari sebuah peta di dinding. Satu lengannya terangkat dan jari telunjuknya mengarah ke peta itu. \"An employee is ____ a map.\"",
+    "options": [
+      "pointing at",
+      "holding",
+      "folding",
+      "putting on"
+    ],
+    "answer": "pointing at",
+    "why": "Jari telunjuk yang mengarah ke sesuatu menunjukkan tindakan menunjuk. Dalam bahasa Inggris itu point, dan benda yang ditunjuk umumnya disebut sesudah at: pointing at a map.",
+    "whyWrong": {
+      "holding": "Hold berarti memegang. Petanya ada di dinding dan karyawan itu berdiri agak jauh darinya, jadi peta itu tidak ada di tangannya.",
+      "folding": "Fold berarti melipat. Peta di foto terpasang di dinding, dan tidak ada yang sedang melipatnya.",
+      "putting on": "Put on di sini berarti mengenakan pakaian atau perlengkapan, misalnya jaket atau helm. Peta tidak dikenakan di badan."
+    },
+    "context": "Di perusahaan pengiriman: sekretaris menulis keterangan untuk foto rapat."
+  },
+  {
+    "concept": "part1photo",
+    "format": "MCQ",
+    "diff": 1105,
+    "prompt": "Foto: di sebuah meja toko ada kemeja-kemeja yang rapi berbentuk persegi. Tidak ada orang di foto. \"The shirts on the table ____.\"",
+    "options": [
+      "are folded",
+      "are being folded",
+      "are folding"
+    ],
+    "answer": "are folded",
+    "why": "Yang terlihat hanya hasilnya: kemeja yang sudah rapi. Keadaan benda dinyatakan dengan are + past participle (bentuk ketiga kata kerja), di sini folded (terlipat).",
+    "whyWrong": {
+      "are being folded": "Being menandai bahwa kemejanya sedang dilipat saat foto diambil. Di foto tidak ada orang yang melipat, dan kemejanya sudah rapi.",
+      "are folding": "Are folding membuat kemejanya seolah-olah sedang melipat sesuatu. Kemeja adalah benda yang dilipat, bukan yang melipat."
+    },
+    "context": "Di toko pakaian: manajer memeriksa foto yang dikirim cabang lain."
+  },
+  {
+    "concept": "part1photo",
+    "format": "WHY",
+    "diff": 1125,
+    "prompt": "Foto: ruang rapat dengan kursi-kursi yang berbaris rapi, tanpa seorang pun di dalamnya. Kenapa \"The chairs are arranged in rows.\" lebih cocok daripada \"The chairs are being arranged in rows.\"?",
+    "options": [
+      "Karena fotonya menunjukkan hasil, bukan proses mengatur",
+      "Karena being tidak boleh dipakai untuk benda jamak",
+      "Karena arranged hanya dipakai untuk kejadian kemarin"
+    ],
+    "answer": "Karena fotonya menunjukkan hasil, bukan proses mengatur",
+    "why": "Are arranged menyatakan keadaan kursi: sudah teratur dalam barisan. Are being arranged berarti kursinya sedang diatur saat itu, dan di foto tidak terlihat kegiatan seperti itu.",
+    "whyWrong": {
+      "Karena being tidak boleh dipakai untuk benda jamak": "Being bisa dipakai untuk benda jamak, misalnya \"The boxes are being unloaded.\" (Kotak-kotaknya sedang diturunkan.) Jumlah kursi tidak menentukan di sini.",
+      "Karena arranged hanya dipakai untuk kejadian kemarin": "Arranged di sini adalah past participle (bentuk ketiga kata kerja) sesudah are. Pasangan itu menyatakan keadaan sekarang, yaitu saat foto diambil."
+    },
+    "context": "Di pusat konferensi: dua staf menyusun katalog foto ruangan."
+  },
+  {
+    "concept": "part1photo",
+    "format": "REWRITE",
+    "diff": 1145,
+    "prompt": "Mana kalimat yang benar? Posisi: di foto, dua pekerja sedang menurunkan peti-peti dari truk.",
+    "options": [
+      "The crates are being unloaded from the truck.",
+      "The crates are being unload from the truck.",
+      "The crates are unloading the truck."
+    ],
+    "answer": "The crates are being unloaded from the truck.",
+    "why": "Peti-peti (crates) itu sedang dikenai tindakan: diturunkan oleh pekerja. Untuk benda yang sedang dikerjakan, polanya are being + past participle (bentuk ketiga kata kerja): are being unloaded.",
+    "whyWrong": {
+      "The crates are being unload from the truck.": "Unload di sini masih bentuk dasar. Sesudah are being, untuk makna sedang diturunkan, dibutuhkan bentuk ketiga (past participle), yaitu unloaded.",
+      "The crates are unloading the truck.": "Kalimat ini berarti peti-petinya yang bekerja membongkar muatan truk. Yang melakukan pekerjaan itu adalah para pekerja, bukan petinya."
+    },
+    "context": "Di gudang pemasok: petugas membuat catatan bergambar tentang kiriman pagi."
+  },
+  {
+    "concept": "part1photo",
+    "format": "MCQ",
+    "diff": 1170,
+    "prompt": "Foto: di sebuah bank ada meja layanan panjang. Para pelanggan antre di sisi pintu masuk. Seorang karyawan bank berdiri di sisi seberangnya dan menghadap mereka. \"The bank employee is standing ____ the counter.\"",
+    "options": [
+      "behind",
+      "in front of",
+      "on top of",
+      "under"
+    ],
+    "answer": "behind",
+    "why": "Meja layanan (counter) memisahkan pelanggan dan karyawan. Sisi tempat pelanggan datang adalah sisi depan, jadi karyawan di sisi seberangnya berdiri behind the counter (di belakang meja layanan).",
+    "whyWrong": {
+      "in front of": "In front of berarti di depan. Itu letak para pelanggan yang antre, sedangkan karyawannya ada di sisi seberang mereka.",
+      "on top of": "On top of berarti di atas permukaan sesuatu. Ini tidak cocok dengan foto: karyawan itu berdiri di sisi seberang meja layanan, bukan naik ke atasnya.",
+      "under": "Under berarti di bawah. Orang yang berdiri menghadap pelanggan tidak berada di bawah meja layanan."
+    },
+    "context": "Di kantor pusat bank: tim pelatihan memilih foto untuk buku panduan."
+  },
+  {
+    "concept": "part1photo",
+    "format": "MCQ",
+    "diff": 1200,
+    "prompt": "Foto: di gudang, seorang pekerja yang rompinya sudah terpasang berdiri membaca dokumen di tangannya. Di belakangnya ada rak-rak berisi kotak. Tidak ada orang lain atau kendaraan. Pernyataan mana yang paling cocok?",
+    "options": [
+      "A worker is holding a document in front of some shelves.",
+      "A worker is putting on a vest near some shelves.",
+      "Some boxes are being arranged on the shelves.",
+      "A worker is carrying a box to a truck."
+    ],
+    "answer": "A worker is holding a document in front of some shelves.",
+    "why": "Dokumennya ada di tangan pekerja, jadi is holding a document cocok. Rak-raknya (shelves) ada di belakang pekerja, artinya pekerja itu berdiri di depan rak: in front of some shelves.",
+    "whyWrong": {
+      "A worker is putting on a vest near some shelves.": "Rompi (vest) memang ada di foto, tetapi sudah terpasang. Is putting on berarti pekerja itu masih dalam proses mengenakannya.",
+      "Some boxes are being arranged on the shelves.": "Kotak dan rak memang ada, tetapi are being arranged berarti kotaknya sedang diatur. Satu-satunya orang di foto sedang membaca dokumen.",
+      "A worker is carrying a box to a truck.": "Carry berarti membawa. Yang ada di tangan pekerja itu dokumen, sedangkan kotak-kotaknya ada di rak. Truk juga tidak ada di foto."
+    },
+    "context": "Di perusahaan logistik: seorang pegawai baru berlatih untuk tes bahasa Inggris."
+  },
+  {
+    "concept": "part1photo",
+    "format": "MCQ",
+    "diff": 1225,
+    "prompt": "Foto: tiga gambar berbingkai sudah terpasang rapi di dinding lobi. Tidak ada orang di foto. \"Three pictures ____ on the wall.\"",
+    "options": [
+      "have been hung",
+      "are being hung",
+      "has been hung",
+      "have been hang"
+    ],
+    "answer": "have been hung",
+    "why": "Gambarnya sudah terpasang, dan fotonya menunjukkan hasil itu. Have been + past participle (bentuk ketiga kata kerja) menyatakan tindakan yang sudah selesai dan hasilnya terlihat sekarang. Hung adalah bentuk ketiga dari hang (menggantung).",
+    "whyWrong": {
+      "are being hung": "Are being hung berarti gambarnya sedang digantung saat foto diambil. Di foto tidak ada orang yang memasang, dan semua gambarnya sudah rapi di dinding.",
+      "has been hung": "Has dipakai untuk subjek tunggal seperti he, she, it, atau satu benda. Three pictures berarti tiga gambar, jadi pasangannya have.",
+      "have been hang": "Sesudah have been, untuk makna sudah digantung, dibutuhkan bentuk ketiga (past participle), yaitu hung. Hang adalah bentuk dasar."
+    },
+    "context": "Di kantor arsitek: staf memeriksa foto lobi yang baru direnovasi."
+  },
+  {
+    "concept": "part1photo",
+    "format": "WHY",
+    "diff": 1255,
+    "prompt": "Foto: beberapa tas tertata di etalase toko, dan tidak ada orang. Kenapa \"Some bags are being displayed.\" tetap bisa cocok untuk foto ini?",
+    "options": [
+      "Karena display bisa berarti keadaan yang masih berlangsung",
+      "Karena being selalu berarti pekerjaannya sudah selesai",
+      "Karena tasnya sedang memajang barang lain"
+    ],
+    "answer": "Karena display bisa berarti keadaan yang masih berlangsung",
+    "why": "Display berarti memajang. Selama tasnya masih ada di etalase, tas itu sedang dipajang, walaupun tidak ada orang yang menyentuhnya. Karena itu are being displayed bisa menggambarkan foto tanpa orang.",
+    "whyWrong": {
+      "Karena being selalu berarti pekerjaannya sudah selesai": "Being justru menandai sesuatu yang sedang berlangsung. Untuk pekerjaan melipat yang sudah selesai, misalnya, kalimatnya \"The shirts are folded.\", tanpa being.",
+      "Karena tasnya sedang memajang barang lain": "Subjeknya adalah some bags, dan are being displayed berarti tas itu dipajang. Bila tas yang memajang sesuatu, kalimatnya akan memakai are displaying."
+    },
+    "context": "Di pusat perbelanjaan: dua peserta kursus membahas foto dari buku latihan."
+  }
+]

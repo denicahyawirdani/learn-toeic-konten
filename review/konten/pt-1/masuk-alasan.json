@@ -1,0 +1,202 @@
+[
+  {
+    "n": 1,
+    "h": "dec407e88c4bbdc7",
+    "concept": "pasttenses",
+    "format": "MCQ",
+    "prompt": "Di kalimat \"The bus had departed when the visitors arrived.\", apa yang terjadi lebih dulu?",
+    "options": [
+      "Bus berangkat",
+      "Para tamu tiba",
+      "Dua-duanya terjadi pada saat yang sama"
+    ],
+    "answer": "Bus berangkat",
+    "why": "Departed dan arrived sama-sama bicara soal masa lalu, tetapi hanya departed yang memakai had. Had menandai kejadian yang lebih dulu. Jadi bus sudah berangkat, baru para tamu tiba. Susunan had departed ini disebut past perfect.",
+    "whyWrong": {
+      "Para tamu tiba": "Arrived hanya memberi tahu bahwa para tamu tiba di masa lalu. Tanda \"lebih dulu\", yaitu had, ada pada departed, jadi saat para tamu tiba busnya sudah berangkat.",
+      "Dua-duanya terjadi pada saat yang sama": "When memang berarti \"ketika\", sehingga terdengar seperti bersamaan. Tetapi had departed menunjukkan bahwa bus sudah berangkat sebelum para tamu tiba."
+    },
+    "context": "Di kantor agen perjalanan: seorang pegawai membaca catatan rekannya."
+  },
+  {
+    "n": 2,
+    "h": "371e8af2228163c7",
+    "concept": "pasttenses",
+    "format": "MCQ",
+    "prompt": "The technician ____ the printer at ten o'clock yesterday. The technician finished at noon.",
+    "options": [
+      "was repairing",
+      "is repairing",
+      "repairs",
+      "has repaired"
+    ],
+    "answer": "was repairing",
+    "why": "Pada pukul sepuluh pekerjaannya sedang berjalan, karena baru selesai pada tengah hari. Kegiatan yang sedang berlangsung pada satu saat di masa lalu memakai was atau were + bentuk -ing, yang disebut past continuous. Technician di sini satu orang, jadi was.",
+    "whyWrong": {
+      "is repairing": "Is repairing berarti sedang memperbaiki sekarang. Kalimat ini membicarakan kemarin (yesterday), jadi is tidak cocok.",
+      "repairs": "Repairs umumnya dipakai untuk kebiasaan, misalnya hal yang dikerjakan setiap minggu. Di sini yang dibicarakan satu pekerjaan kemarin pada pukul sepuluh.",
+      "has repaired": "Has repaired (present perfect) dilihat dari sekarang, sehingga umumnya tidak dipakai bersama waktu lampau yang pasti seperti at ten o'clock yesterday."
+    },
+    "context": "Di kantor asuransi: seorang staf menjawab pertanyaan atasannya."
+  },
+  {
+    "n": 3,
+    "h": "f3c98cff01178b5f",
+    "concept": "pasttenses",
+    "format": "MCQ",
+    "prompt": "While the engineers ____ the machine, the manager arrived.",
+    "options": [
+      "were inspecting",
+      "was inspecting",
+      "are inspecting",
+      "inspect"
+    ],
+    "answer": "were inspecting",
+    "why": "Bayangkan memeriksa mesin sebagai kegiatan yang sedang berjalan, lalu manajer tiba di tengahnya. Kegiatan yang sedang berlangsung di masa lalu memakai was atau were + bentuk -ing (past continuous). Engineers lebih dari satu orang, jadi were inspecting.",
+    "whyWrong": {
+      "was inspecting": "Bentuk -ing dan waktu lampaunya sudah cocok, tetapi was tidak dipakai untuk lebih dari satu orang. Engineers berakhiran -s dan berarti para insinyur, sehingga butuh were.",
+      "are inspecting": "Are inspecting berarti sedang memeriksa sekarang. Arrived menunjukkan manajer tiba di masa lalu, jadi kegiatan yang berjalan saat itu juga harus memakai bentuk lampau.",
+      "inspect": "Inspect umumnya dipakai untuk kebiasaan atau hal yang umum terjadi sekarang. Kalimat ini menceritakan satu kejadian lampau, seperti terlihat dari arrived."
+    },
+    "context": "Di pabrik: seorang penyelia menulis laporan harian."
+  },
+  {
+    "n": 4,
+    "h": "3cf2248c3480f359",
+    "concept": "pasttenses",
+    "format": "WHY",
+    "prompt": "Kenapa \"The clerk was counting the money when the phone rang.\" memakai was counting, bukan counted?",
+    "options": [
+      "Karena kegiatan menghitung sedang berlangsung saat telepon berdering",
+      "Karena kegiatan menghitung sudah selesai sebelum telepon berdering",
+      "Karena kegiatan menghitung terjadi setiap hari"
+    ],
+    "answer": "Karena kegiatan menghitung sedang berlangsung saat telepon berdering",
+    "why": "Was counting menunjukkan bahwa petugas sudah mulai menghitung dan belum selesai ketika telepon berdering. Bentuk was + -ing untuk kegiatan yang sedang berlangsung di masa lalu ini disebut past continuous. Dengan counted, kalimatnya biasanya dipahami berurutan: telepon berdering, lalu petugas menghitung uang.",
+    "whyWrong": {
+      "Karena kegiatan menghitung sudah selesai sebelum telepon berdering": "Bila menghitungnya sudah selesai lebih dulu, bentuk yang menunjukkannya adalah had counted (past perfect). Was counting berarti kegiatannya belum selesai.",
+      "Karena kegiatan menghitung terjadi setiap hari": "Kebiasaan di masa lalu umumnya cukup dengan counted, misalnya \"The clerk counted the money every day.\" Kalimat ini membicarakan satu saat saja, yaitu ketika telepon berdering."
+    },
+    "context": "Di bank: seorang pegawai membaca contoh kalimat di buku pelatihannya."
+  },
+  {
+    "n": 5,
+    "h": "cdbe5e1f669ce05f",
+    "concept": "pasttenses",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: para pekerja belum selesai membawa kotak ke truk ketika hujan datang.",
+    "options": [
+      "The workers were carrying the boxes to the truck when the rain came.",
+      "The workers carrying the boxes to the truck when the rain came.",
+      "The workers was carrying the boxes to the truck when the rain came."
+    ],
+    "answer": "The workers were carrying the boxes to the truck when the rain came.",
+    "why": "Membawa kotak adalah kegiatan yang sedang berjalan, dan hujan datang di tengahnya. Karena itu dipakai were + bentuk -ing: were carrying. Susunan ini disebut past continuous. Datangnya hujan adalah kejadian pendek, jadi cukup came (simple past atau bentuk lampau biasa).",
+    "whyWrong": {
+      "The workers carrying the boxes to the truck when the rain came.": "Bentuk -ing saja belum cukup untuk menyatakan apa yang sedang dilakukan para pekerja. Carrying perlu were di depannya.",
+      "The workers was carrying the boxes to the truck when the rain came.": "Was tidak cocok untuk workers, karena akhiran -s di sini berarti lebih dari satu orang. Pasangannya were."
+    },
+    "context": "Di gudang: seorang staf mengirim pesan kepada manajernya."
+  },
+  {
+    "n": 6,
+    "h": "42f33b5f3b297088",
+    "concept": "pasttenses",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"The assistant had already wrote the letter when the manager asked for it.\"",
+    "options": [
+      "had already wrote",
+      "The assistant",
+      "when the manager",
+      "asked for it"
+    ],
+    "answer": "had already wrote",
+    "why": "Bandingkan \"She wrote the letter\" dan \"She had written the letter\". Tanpa had, dipakai wrote. Sesudah had, yang dipakai adalah V3 (bentuk ketiga atau past participle, bentuk yang dipakai sesudah have, has, dan had), yaitu written. Already boleh ada di antaranya, jadi yang benar had already written.",
+    "whyWrong": {
+      "The assistant": "The assistant menyebut orang yang menulis surat. Had bisa dipakai untuk satu orang atau lebih, jadi bagian ini tidak perlu diubah.",
+      "when the manager": "When di sini berarti \"ketika\" dan menghubungkan dua kejadian: surat ditulis dan manajer memintanya. Susunannya benar.",
+      "asked for it": "Asked adalah bentuk lampau yang cocok untuk kejadian yang datang belakangan, dan ask for memang berarti meminta sesuatu. Bagian ini benar."
+    },
+    "context": "Di kantor hukum: seorang pegawai memeriksa surel sebelum dikirim."
+  },
+  {
+    "n": 7,
+    "h": "a2123ad39ee66e41",
+    "concept": "pasttenses",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: kemarin kami selesai mencetak laporan, lalu klien datang.",
+    "options": [
+      "We had printed the report before the client arrived.",
+      "We have printed the report before the client arrived.",
+      "We had print the report before the client arrived."
+    ],
+    "answer": "We had printed the report before the client arrived.",
+    "why": "Ada dua kejadian di masa lalu, dan mencetak terjadi lebih dulu. Had + V3 (bentuk ketiga atau past participle, bentuk yang dipakai sesudah have, has, dan had), yaitu had printed, menandai kejadian yang lebih dulu itu. Susunan ini disebut past perfect.",
+    "whyWrong": {
+      "We have printed the report before the client arrived.": "Have printed (present perfect) dilihat dari sekarang. Di sini patokannya saat klien datang, yaitu arrived di masa lalu, sehingga dipakai had, bukan have.",
+      "We had print the report before the client arrived.": "Had sudah tepat sebagai tanda \"lebih dulu\", tetapi print masih bentuk dasar (base form). Sesudah had dipakai bentuk ketiga (past participle), yaitu printed."
+    },
+    "context": "Di biro iklan: dua rekan membahas pekerjaan mereka."
+  },
+  {
+    "n": 8,
+    "h": "6e1c06b20f327cb0",
+    "concept": "pasttenses",
+    "format": "MCQ",
+    "prompt": "By the time the courier ____, the receptionist had already gone home.",
+    "options": [
+      "arrived",
+      "arrives",
+      "has arrived",
+      "is arriving"
+    ],
+    "answer": "arrived",
+    "why": "By the time berarti \"pada saat ... terjadi, hal lain sudah terjadi\". Had already gone menunjukkan resepsionis pulang lebih dulu, sebelum satu saat lain di masa lalu. Saat lain itu adalah kedatangan kurir, jadi dipakai bentuk lampau biasa (simple past): arrived.",
+    "whyWrong": {
+      "arrives": "By the time memang bisa diikuti arrives bila yang dibicarakan masa depan. Di sini had already gone menunjukkan ceritanya ada di masa lalu, jadi arrives tidak cocok.",
+      "has arrived": "Has arrived dilihat dari sekarang, sedangkan had already gone dilihat dari satu saat di masa lalu. Kedatangan kurir adalah saat lampau itu, jadi has tidak cocok.",
+      "is arriving": "Is arriving berarti sedang datang sekarang atau akan datang sebentar lagi. Resepsionis sudah pulang sebelum satu saat di masa lalu, jadi kedatangan kurir juga harus di masa lalu."
+    },
+    "context": "Di perusahaan elektronik: seorang petugas menjelaskan kenapa sebuah paket kembali."
+  },
+  {
+    "n": 9,
+    "h": "1e94ad5b6d5616e8",
+    "concept": "pasttenses",
+    "format": "MCQ",
+    "prompt": "First, the visitors arrived at the factory, and then they ____ lunch with the manager.",
+    "options": [
+      "ate",
+      "had eaten",
+      "have eaten",
+      "eat"
+    ],
+    "answer": "ate",
+    "why": "First (pertama) dan then (lalu) menceritakan dua kejadian sesuai urutannya: tiba di pabrik, lalu makan siang. Bila ceritanya sudah berurutan seperti ini, bentuk lampau biasa (simple past) cukup untuk keduanya: arrived dan ate.",
+    "whyWrong": {
+      "had eaten": "Had eaten (past perfect) menandai kejadian yang lebih dulu. Di sini then menunjukkan bahwa makan siang justru terjadi belakangan, sesudah para tamu tiba.",
+      "have eaten": "Have eaten (present perfect) dilihat dari sekarang. Kalimat ini menceritakan urutan kejadian yang sudah lampau, seperti terlihat dari arrived, jadi kejadian berikutnya juga memakai bentuk lampau.",
+      "eat": "Eat umumnya dipakai untuk kebiasaan atau hal yang umum terjadi sekarang. Arrived menunjukkan bahwa kalimat ini menceritakan satu kunjungan di masa lalu."
+    },
+    "context": "Di perusahaan makanan: seorang staf menulis surel tentang sebuah kunjungan."
+  },
+  {
+    "n": 10,
+    "h": "7bac46bc110ec5c2",
+    "concept": "pasttenses",
+    "format": "WHY",
+    "prompt": "Kenapa \"After the courier arrived, we unpacked the boxes.\" tetap benar walau memakai arrived, bukan had arrived?",
+    "options": [
+      "Karena after sudah menunjukkan bahwa kurir tiba lebih dulu",
+      "Karena kurir tiba sesudah kotaknya dibongkar",
+      "Karena had tidak boleh dipakai sesudah kata after"
+    ],
+    "answer": "Karena after sudah menunjukkan bahwa kurir tiba lebih dulu",
+    "why": "Had arrived menandai bahwa kurir tiba lebih dulu. Di kalimat ini after (sesudah) sudah memberi tahu hal yang sama: kurir tiba, lalu kotak dibongkar. Karena urutannya sudah jelas, simple past (bentuk lampau biasa) cukup. \"After the courier had arrived\" juga benar.",
+    "whyWrong": {
+      "Karena kurir tiba sesudah kotaknya dibongkar": "Urutannya terbalik. Bagian yang mengikuti after adalah kejadian yang lebih dulu, yaitu the courier arrived. Kotaknya baru dibongkar sesudah itu.",
+      "Karena had tidak boleh dipakai sesudah kata after": "Had boleh dipakai di sana: \"After the courier had arrived, we unpacked the boxes\" juga benar. Had hanya tidak wajib di kalimat ini."
+    },
+    "context": "Di toko buku: dua pegawai membahas satu kalimat di laporan mereka."
+  }
+]

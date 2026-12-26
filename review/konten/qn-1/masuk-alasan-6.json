@@ -1,0 +1,202 @@
+[
+  {
+    "n": 1,
+    "h": "0797038b6c271cbd",
+    "concept": "quantifiers",
+    "format": "MCQ",
+    "prompt": "How ____ employees are in the factory today?",
+    "options": [
+      "many",
+      "much",
+      "every"
+    ],
+    "answer": "many",
+    "why": "Employees memakai -s, artinya lebih dari satu (jamak/plural), dan karyawan termasuk benda yang bisa dihitung satu per satu. Untuk menanyakan jumlah benda yang bisa dihitung dan jamak, dipakai many: how many employees.",
+    "whyWrong": {
+      "much": "How much juga berarti \"berapa banyak\", tetapi untuk kata benda tak terhitung (uncountable), misalnya how much water. Karyawan bisa dihitung satu per satu.",
+      "every": "Every berarti setiap dan diikuti kata benda tunggal (singular, bentuk untuk satu), misalnya every employee. Kata ini juga tidak dipakai sesudah how untuk menanyakan jumlah."
+    },
+    "context": "Di kawasan industri: seorang tamu berbicara dengan manajer."
+  },
+  {
+    "n": 2,
+    "h": "9fd13bf52654acfe",
+    "concept": "quantifiers",
+    "format": "WHY",
+    "prompt": "Di sebuah lobi ada empat kursi dan dua meja. Kenapa pertanyaannya \"How much furniture is in the lobby?\", bukan \"How many furniture is in the lobby?\"",
+    "options": [
+      "Karena furniture kata benda tak terhitung, walau barangnya lebih dari satu",
+      "Karena jumlah barangnya di bawah sepuluh",
+      "Karena many hanya dipakai untuk orang"
+    ],
+    "answer": "Karena furniture kata benda tak terhitung, walau barangnya lebih dari satu",
+    "why": "Yang dilihat adalah kata bendanya, bukan banyaknya barang di ruangan. Furniture (perabot) termasuk kata benda tak terhitung (uncountable): dalam bahasa Inggris kata ini tidak diberi -s atau angka, berapa pun barangnya. Karena itu dipakai much. Bila yang disebut barangnya, misalnya chairs, barulah dipakai many.",
+    "whyWrong": {
+      "Karena jumlah barangnya di bawah sepuluh": "Banyaknya barang tidak menentukan pilihan ini. Untuk dua kursi pun pertanyaannya tetap \"How many chairs\", karena chair bisa dihitung satu per satu.",
+      "Karena many hanya dipakai untuk orang": "Many juga dipakai untuk benda, misalnya many chairs dan many boxes. Syaratnya, kata bendanya jamak (plural, bentuk untuk lebih dari satu)."
+    },
+    "context": "Di hotel: dua pegawai baru membaca catatan dari bagian perlengkapan."
+  },
+  {
+    "n": 3,
+    "h": "bea91a19c624e694",
+    "concept": "quantifiers",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"The hotel buys a large number of sugar every month.\"",
+    "options": [
+      "number",
+      "buys",
+      "large",
+      "every month"
+    ],
+    "answer": "number",
+    "why": "Gula tidak dihitung satu per satu, jadi sugar di kalimat ini kata benda tak terhitung (uncountable). Pasangannya amount: \"a large amount of sugar\". A number of dipakai dengan kata benda jamak (plural, bentuk untuk lebih dari satu), misalnya \"a large number of guests\".",
+    "whyWrong": {
+      "buys": "Buys adalah tindakan hotel (membeli). Subjeknya the hotel, hanya satu, jadi kata kerjanya benar memakai -s.",
+      "large": "Large berarti besar dan menjelaskan jumlah yang dibeli. Kata ini bisa dipakai di ungkapan jumlah seperti \"a large amount of\", jadi bagian ini benar.",
+      "every month": "Every diikuti kata benda tunggal (singular, bentuk untuk satu), yaitu month. Artinya setiap bulan, jadi bagian ini benar."
+    },
+    "context": "Di bagian pembelian: seorang staf memeriksa laporan singkat."
+  },
+  {
+    "n": 4,
+    "h": "d496127f4d9ef0f4",
+    "concept": "quantifiers",
+    "format": "MCQ",
+    "prompt": "____ guest gets a map at the front desk.",
+    "options": [
+      "Every",
+      "All",
+      "Most",
+      "Several"
+    ],
+    "answer": "Every",
+    "why": "Guest di sini tanpa -s, jadi bentuknya tunggal (singular, bentuk untuk satu). Every (setiap) cocok karena ia melihat tamunya satu per satu, walau maksudnya seluruh tamu.",
+    "whyWrong": {
+      "All": "All (semua) melihat para tamu sekaligus, jadi pasangannya bentuk jamak (plural, bentuk untuk lebih dari satu): \"All guests get a map\". Di kalimat ini tertulis guest dan gets.",
+      "Most": "Most (sebagian besar) membicarakan banyak tamu, jadi pasangannya bentuk jamak (plural, bentuk untuk lebih dari satu): \"Most guests get a map\". Di kalimat ini tertulis guest tanpa -s.",
+      "Several": "Several berarti beberapa, jadi tamunya lebih dari satu dan pasangannya guests dengan -s. Di kalimat ini tertulis guest."
+    },
+    "context": "Di penginapan dekat pantai: seorang pegawai menjelaskan kebiasaan di sana kepada rekan baru."
+  },
+  {
+    "n": 5,
+    "h": "b1a24ee2a2d216c5",
+    "concept": "quantifiers",
+    "format": "MCQ",
+    "prompt": "The bus is already here, so we have ____ time.",
+    "options": [
+      "little",
+      "few",
+      "a few",
+      "many"
+    ],
+    "answer": "little",
+    "why": "Time (waktu) di sini tidak dihitung satu per satu, jadi termasuk kata benda tak terhitung (uncountable) dan memakai little. Tanpa a, little menekankan bahwa waktunya kurang. Itu cocok karena busnya sudah datang.",
+    "whyWrong": {
+      "few": "Few juga berarti sedikit, tetapi dipakai dengan kata benda jamak (plural, bentuk untuk lebih dari satu), misalnya few minutes. Time di sini tak terhitung (uncountable).",
+      "a few": "A few berarti beberapa dan butuh kata benda jamak (plural, bentuk untuk lebih dari satu), misalnya a few minutes. Time di sini tanpa -s dan tak terhitung (uncountable).",
+      "many": "Many berarti banyak dan butuh kata benda jamak (plural, bentuk untuk lebih dari satu), misalnya many buses. Lagi pula, bus yang sudah datang membuat waktunya sempit, bukan banyak."
+    },
+    "context": "Di depan kantor: sekelompok pegawai akan pergi ke bandara."
+  },
+  {
+    "n": 6,
+    "h": "3899a07f8bf2138d",
+    "concept": "quantifiers",
+    "format": "WHY",
+    "prompt": "Kenapa \"A few rooms are available.\" dan \"Few rooms are available.\" memberi kesan yang berbeda?",
+    "options": [
+      "Karena a few menekankan bahwa kamarnya ada, sedangkan few menekankan bahwa kamarnya kurang",
+      "Karena a few dipakai untuk satu kamar, sedangkan few untuk lebih dari satu kamar",
+      "Karena a few dipakai dengan kata benda terhitung, sedangkan few dengan yang tak terhitung"
+    ],
+    "answer": "Karena a few menekankan bahwa kamarnya ada, sedangkan few menekankan bahwa kamarnya kurang",
+    "why": "Jumlah kamarnya bisa sama, misalnya tiga. A few berarti \"ada beberapa\", jadi tamu mendengarnya sebagai kabar baik. Few tanpa a berarti \"hanya sedikit\", jadi terdengar seperti peringatan bahwa kamarnya hampir habis.",
+    "whyWrong": {
+      "Karena a few dipakai untuk satu kamar, sedangkan few untuk lebih dari satu kamar": "A memang sering berarti satu, tetapi a few adalah satu ungkapan yang berarti beberapa. Karena itu kata bendanya tetap jamak (plural, bentuk untuk lebih dari satu): a few rooms.",
+      "Karena a few dipakai dengan kata benda terhitung, sedangkan few dengan yang tak terhitung": "A few dan few sama-sama dipakai dengan kata benda terhitung (countable) dalam bentuk jamak (plural, bentuk untuk lebih dari satu), dan di kedua kalimat itu bendanya sama: rooms. Untuk yang tak terhitung (uncountable) dipakai a little dan little."
+    },
+    "context": "Di meja penerima tamu: dua petugas menjawab pertanyaan yang sama lewat telepon."
+  },
+  {
+    "n": 7,
+    "h": "9d81b8a250f6f2aa",
+    "concept": "quantifiers",
+    "format": "MCQ",
+    "prompt": "There is still ____ paper in the printer, so we don't need a new box.",
+    "options": [
+      "a little",
+      "little",
+      "a few",
+      "few"
+    ],
+    "answer": "a little",
+    "why": "Paper yang berarti kertas tak terhitung (uncountable), jadi pilihannya a little atau little. Kalimat ini berkata kotak baru tidak diperlukan, artinya kertasnya masih ada. A little menekankan bahwa sesuatu masih ada.",
+    "whyWrong": {
+      "little": "Little memang cocok dengan kata tak terhitung (uncountable) seperti paper, tetapi tanpa a ia menekankan bahwa kertasnya kurang. Itu bertentangan dengan \"we don't need a new box\".",
+      "a few": "A few juga menekankan bahwa sesuatu ada, tetapi dipakai dengan kata benda jamak (plural, bentuk untuk lebih dari satu), misalnya a few boxes. Paper di sini tanpa -s dan tak terhitung (uncountable).",
+      "few": "Few dipakai dengan kata benda jamak (plural, bentuk untuk lebih dari satu), misalnya few boxes. Selain itu, few menekankan bahwa jumlahnya kurang, padahal kotak baru tidak diperlukan."
+    },
+    "context": "Di ruang fotokopi: seorang pegawai menjawab pertanyaan rekannya."
+  },
+  {
+    "n": 8,
+    "h": "1684722680487506",
+    "concept": "quantifiers",
+    "format": "MCQ",
+    "prompt": "The printer is on, but there is ____ ink in it.",
+    "options": [
+      "no",
+      "none",
+      "any",
+      "few"
+    ],
+    "answer": "no",
+    "why": "No berarti tidak ada dan langsung diikuti kata bendanya: no ink. Kata but (tetapi) juga cocok: printernya menyala, tetapi tintanya tidak ada.",
+    "whyWrong": {
+      "none": "None juga berarti tidak ada, tetapi tidak bisa langsung diikuti kata benda. Ia berdiri sendiri (\"There is none.\") atau diikuti of (\"none of the ink\").",
+      "any": "Any biasanya muncul bersama kata negatif, misalnya \"there isn't any ink\". Di kalimat ini sebelum titik kosong tidak ada kata negatif (\"there is ...\"), jadi any tidak membawa arti \"tidak ada\". Untuk arti itu dipakai no.",
+      "few": "Few berarti sedikit, tetapi dipakai dengan kata benda jamak (plural, bentuk untuk lebih dari satu), misalnya few printers. Ink (tinta) tak terhitung (uncountable)."
+    },
+    "context": "Di kantor cabang: seorang asisten menelepon teknisi."
+  },
+  {
+    "n": 9,
+    "h": "e87c354a75c436bc",
+    "concept": "quantifiers",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: sebagian besar kamar di hotel itu ada di lantai dua.",
+    "options": [
+      "Most of the rooms are on the second floor.",
+      "Most of rooms are on the second floor.",
+      "Most the rooms are on the second floor."
+    ],
+    "answer": "Most of the rooms are on the second floor.",
+    "why": "Yang dibicarakan kamar-kamar tertentu, yaitu kamar di hotel itu. Untuk bagian dari kelompok tertentu, most (sebagian besar) diikuti of, lalu penunjuk kelompoknya. Di sini penunjuknya the: most of the rooms. Penunjuk lain juga bisa, misalnya most of these rooms atau most of our rooms.",
+    "whyWrong": {
+      "Most of rooms are on the second floor.": "Of sudah ada, tetapi penunjuk kelompoknya belum, misalnya the, these (ini), atau our (milik kami). Bentuk yang benar misalnya most of the rooms. Tanpa of, \"most rooms\" bisa dipakai untuk kamar pada umumnya.",
+      "Most the rooms are on the second floor.": "Penunjuk the sudah ada, tetapi of belum. Untuk arti sebagian besar dari sebuah kelompok, most tidak bisa langsung diikuti the; bentuknya most of the rooms."
+    },
+    "context": "Di agen perjalanan: seorang pegawai menulis keterangan untuk pelanggan."
+  },
+  {
+    "n": 10,
+    "h": "ac79df0d9b44393a",
+    "concept": "quantifiers",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: karyawan dan peralatan di kantor cabang lebih sedikit daripada di kantor pusat.",
+    "options": [
+      "The branch has fewer employees and less equipment.",
+      "The branch has less employees and fewer equipment.",
+      "The branch has fewer employees and fewer equipment."
+    ],
+    "answer": "The branch has fewer employees and less equipment.",
+    "why": "Fewer dan less sama-sama berarti lebih sedikit. Employees bisa dihitung satu per satu dan berbentuk jamak (plural, bentuk untuk lebih dari satu), jadi memakai fewer. Equipment (peralatan) tak terhitung (uncountable), jadi memakai less.",
+    "whyWrong": {
+      "The branch has less employees and fewer equipment.": "Pasangannya tertukar. Fewer butuh kata benda jamak (plural, bentuk untuk lebih dari satu), padahal equipment tak terhitung (uncountable). Untuk employees, less kadang terdengar dalam percakapan, tetapi di tulisan resmi umumnya dipakai fewer.",
+      "The branch has fewer employees and fewer equipment.": "Bagian \"fewer employees\" sudah benar. Namun, equipment tak terhitung (uncountable) dan tidak punya bentuk dengan -s, jadi untuk arti lebih sedikit dipakai less, bukan fewer."
+    },
+    "context": "Di ruang rapat: seorang direktur menyusun laporan tentang dua kantor."
+  }
+]
