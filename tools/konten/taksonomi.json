@@ -78,6 +78,32 @@
     0.08,
     0.25
    ]
+  },
+  "tanggapan": {
+   "MCQ": [
+    0.15,
+    0.45
+   ],
+   "WHY": [
+    0.08,
+    0.25
+   ],
+   "ERROR": [
+    0.0,
+    0.05
+   ],
+   "REWRITE": [
+    0.0,
+    0.1
+   ],
+   "TYPE": [
+    0.0,
+    0.05
+   ],
+   "LISTEN": [
+    0.4,
+    0.7
+   ]
   }
  },
  "profil_konsep": {
@@ -90,7 +116,15 @@
   "phrasalverbs": "kosakata",
   "wordorder": "urutan",
   "vocab_office": "kosakata",
-  "vocab_shopping": "kosakata"
+  "vocab_shopping": "kosakata",
+  "part2response": "tanggapan",
+  "questiontypes": "kosakata",
+  "part1photo": "kosakata",
+  "contextwords": "kosakata",
+  "vocab_technology": "kosakata",
+  "vocab_dining": "kosakata",
+  "vocab_marketing": "kosakata",
+  "vocab_health": "kosakata"
  },
  "kontras": {
   "_catatan": "Kata yang sering dipertukarkan. Soal dihitung membahas pasangan A/B bila A dan B sama-sama muncul di teksnya: prompt yang titik kosongnya sudah diisi kunci, say, pilihan, atau kunci (Format apa pun, bukan hanya WHY; jumlah WHY ditampilkan terpisah). Penjelasan why/whyWrong tidak dihitung. Target per pasangan, tanpa arah (A/B = B/A). 'pasangan' = hanya pasangan yang bermakna dipertukarkan yang masuk rekomendasi (mis. do vs doesn't tidak); matriks penuh tetap ditampilkan untuk dilihat.",
@@ -848,6 +882,420 @@
     "id": "layanan",
     "nama": "complaint, satisfaction, delivery, assistance",
     "cocok": "\\b(complaints?|satisf(ied|action)|deliver(y|ies|ed|s)?|assistance)\\b",
+    "target": 12
+   }
+  ],
+  "part2response": [
+   {
+    "id": "jawab-wh",
+    "nama": "menjawab kata tanya, bukan yes/no",
+    "cocok": "\\b(who|what|when|where|why|how)\\b[^.?]*\\?",
+    "target": 20
+   },
+   {
+    "id": "tidak-langsung",
+    "nama": "tanggapan tidak langsung (I'm not sure, Let me check)",
+    "cocok": "\\b(i'm not sure|let me check|i'll (check|ask|find out)|ask (mr|ms)|i haven't)",
+    "target": 12
+   },
+   {
+    "id": "pilihan-or",
+    "nama": "pertanyaan pilihan A or B",
+    "cocok": "\\bor\\b[^.?]*\\?",
+    "target": 10
+   },
+   {
+    "id": "permintaan-tawaran",
+    "nama": "permintaan, tawaran, ajakan",
+    "cocok": "\\b(could you|would you|can you|why don't (we|you)|shall we|would you like)\\b",
+    "target": 15
+   },
+   {
+    "id": "tag-negatif",
+    "nama": "tag question dan pertanyaan negatif",
+    "cocok": "\\b(isn't|aren't|don't|doesn't|didn't|haven't|won't|can't) (it|you|he|she|they|we)\\b[^.]*\\?",
+    "target": 10
+   },
+   {
+    "id": "pernyataan",
+    "nama": "tanggapan untuk pernyataan",
+    "cocok": "\\b(pernyataan|statement)\\b",
+    "target": 8
+   }
+  ],
+  "questiontypes": [
+   {
+    "id": "gagasan-utama",
+    "nama": "tujuan atau topik utama",
+    "cocok": "\\b(purpose|mainly|main topic|main purpose)\\b",
+    "target": 20
+   },
+   {
+    "id": "rincian",
+    "nama": "rincian (when, where, how much)",
+    "cocok": "\\b(when|where|how much|how many|by what date|what time)\\b[^.?]*\\?",
+    "target": 20
+   },
+   {
+    "id": "simpulan",
+    "nama": "most likely, implied, suggested",
+    "cocok": "\\b(most likely|probably|implied|imply|suggested|inferred)\\b",
+    "target": 20
+   },
+   {
+    "id": "tidak-disebut",
+    "nama": "yang TIDAK disebut (NOT)",
+    "cocok": "\\b(not (mentioned|stated|listed|included))\\b",
+    "target": 10
+   },
+   {
+    "id": "berikutnya",
+    "nama": "apa yang terjadi berikutnya",
+    "cocok": "\\bdo next\\b|\\bhappen next\\b",
+    "target": 10
+   },
+   {
+    "id": "maksud-ucapan",
+    "nama": "maksud pembicara (mean when ... says)",
+    "cocok": "\\bmeans? when\\b|\\bwhy does the (man|woman|speaker) say\\b",
+    "target": 10
+   }
+  ],
+  "part1photo": [
+   {
+    "id": "tindakan-orang",
+    "nama": "orang sedang melakukan (is holding)",
+    "cocok": "\\b((is|are) (holding|carrying|wearing|reaching|loading|unloading|pushing|sweeping|pointing|leaning|standing|sitting|looking|watering|climbing|folding|pouring|putting))\\b",
+    "target": 20
+   },
+   {
+    "id": "keadaan-benda",
+    "nama": "keadaan benda (are folded, have been hung)",
+    "cocok": "\\b((is|are|has been|have been) (stacked|arranged|placed|parked|displayed|hung|lined up|folded|unloaded))\\b",
+    "target": 15
+   },
+   {
+    "id": "sedang-dikerjakan",
+    "nama": "is/are being + V3",
+    "cocok": "\\b((is|are) being)\\b",
+    "target": 12
+   },
+   {
+    "id": "posisi",
+    "nama": "beside, behind, in front of, against, along",
+    "cocok": "\\b(next to|against|along|in front of|beside|behind|on top of)\\b",
+    "target": 15
+   },
+   {
+    "id": "benda-foto",
+    "nama": "shelf, cart, ladder, counter, curb",
+    "cocok": "\\b(shel(f|ves)|carts?|ladders?|counters?|railings?|curbs?|benches|podiums?)\\b",
+    "target": 15
+   },
+   {
+    "id": "wear-puton",
+    "nama": "is wearing vs is putting on",
+    "cocok": "\\b(wearing|putting on)\\b",
+    "target": 8
+   }
+  ],
+  "quantifiers": [
+   {
+    "id": "much-many",
+    "nama": "much / many",
+    "cocok": "\\b(much|many)\\b",
+    "target": 15
+   },
+   {
+    "id": "few-little",
+    "nama": "few / little / fewer / less",
+    "cocok": "(?<!\\ba )\\b(few|little)\\b|\\b(fewer|less)\\b",
+    "target": 15
+   },
+   {
+    "id": "a-few-a-little",
+    "nama": "a few vs few, a little vs little",
+    "cocok": "\\b(a few|a little)\\b",
+    "target": 12
+   },
+   {
+    "id": "each-every-all",
+    "nama": "each / every / all / most",
+    "cocok": "\\b(each|every|all|most)\\b(?! (day|week|month|year))",
+    "target": 15
+   },
+   {
+    "id": "some-any-no",
+    "nama": "some / any / no / none",
+    "cocok": "\\b(some|any|no|none)\\b",
+    "target": 12
+   },
+   {
+    "id": "amount-number",
+    "nama": "a large amount of / a number of",
+    "cocok": "\\b(amounts? of|numbers? of|plenty of|several)\\b",
+    "target": 10
+   }
+  ],
+  "linkingwords": [
+   {
+    "id": "although-despite",
+    "nama": "although / despite / in spite of",
+    "cocok": "\\b(although|though|despite|in spite of)\\b",
+    "target": 18
+   },
+   {
+    "id": "because-because-of",
+    "nama": "because / because of / due to",
+    "cocok": "\\b(because|because of|due to|owing to)\\b",
+    "target": 18
+   },
+   {
+    "id": "while-during",
+    "nama": "while / during / for",
+    "cocok": "\\b(while|during)\\b",
+    "target": 12
+   },
+   {
+    "id": "waktu-by-until",
+    "nama": "by the time / by / until",
+    "cocok": "\\b(by the time|until|by)\\b",
+    "target": 12
+   },
+   {
+    "id": "klausa-atau-frasa",
+    "nama": "melihat yang sesudah kosong: klausa atau frasa benda",
+    "cocok": "\\b(klausa|clause|frasa|phrase)\\b",
+    "target": 12
+   },
+   {
+    "id": "tambahan",
+    "nama": "besides / in addition to / instead of",
+    "cocok": "\\b(besides|in addition to|instead of|except)\\b",
+    "target": 10
+   }
+  ],
+  "compoundnouns": [
+   {
+    "id": "benda-utama-kanan",
+    "nama": "benda utama di paling kanan (bus schedule, bukan schedule bus)",
+    "cocok": "\\b((application|registration|order|evaluation) forms?|(budget|bus|company|bank) (reports?|schedules?|cars?|cards?)|car company|train schedules?|schedule (train|bus|staff)|(new|the|a) store managers?)\\b",
+    "target": 15
+   },
+   {
+    "id": "kantor",
+    "nama": "job/office/staff/safety/training + benda",
+    "cocok": "\\b(job|office|staff|safety|training) (schedules?|chairs?|managers?|desks?|rules?|regulations?|interviews?|meetings?|sessions?|inspections?|supplies|counters?|doors?|stores?|reports?|catalogs?|service|surveys?|plans?|teams?|equipment|helmets?|buildings?)\\b",
+    "target": 15
+   },
+   {
+    "id": "bisnis",
+    "nama": "sales/customer/product/market/budget + benda",
+    "cocok": "\\b(sales|customer|product|market|budget) (schedules?|chairs?|managers?|desks?|rules?|regulations?|interviews?|meetings?|sessions?|inspections?|supplies|counters?|doors?|stores?|reports?|catalogs?|service|surveys?|plans?|teams?|equipment|helmets?|buildings?)\\b",
+    "target": 15
+   },
+   {
+    "id": "jamak-kanan",
+    "nama": "jamak di kata terakhir (ticket counters)",
+    "cocok": "\\b(ticket|shoe|toy|store|office|car) (schedules|chairs|managers|desks|rules|regulations|interviews|meetings|sessions|inspections|supplies|counters|doors|stores|reports|catalogs|service|surveys|plans|teams|equipment|helmets|buildings)(?<=s)\\b",
+    "target": 12
+   },
+   {
+    "id": "sifat-atau-benda",
+    "nama": "safety rules vs safe rules, product vs productive",
+    "cocok": "\\b(safe(ty)? (rules?|regulations?|inspections?|helmets?|equipment)|productive|econom(y|ic|ical))\\b",
+    "target": 12
+   }
+  ],
+  "contextwords": [
+   {
+    "id": "padanan-konteks",
+    "nama": "closest in meaning to",
+    "cocok": "closest in meaning",
+    "target": 20
+   },
+   {
+    "id": "banyak-makna",
+    "nama": "kata bermakna ganda (address, issue, cover, meet)",
+    "cocok": "\\b(address(ed)?|issue[ds]?|cover(s|ed)?|meet|figure|term|outstanding|charge)\\b",
+    "target": 18
+   },
+   {
+    "id": "kalimat-sisipan",
+    "nama": "memilih kalimat yang cocok (Part 6)",
+    "cocok": "sentence best fits|\\[\\d\\]",
+    "target": 15
+   },
+   {
+    "id": "penghubung-teks",
+    "nama": "however / therefore / in addition antarkalimat",
+    "cocok": "\\b(however|therefore|in addition|as a result|instead|meanwhile)\\b",
+    "target": 12
+   },
+   {
+    "id": "rujukan",
+    "nama": "this / these / it merujuk ke mana",
+    "cocok": "\\brefers? to\\b|\\bmerujuk\\b",
+    "target": 10
+   }
+  ],
+  "pasttenses": [
+   {
+    "id": "past-continuous",
+    "nama": "was/were + -ing (sedang berlangsung)",
+    "cocok": "\\b((was|were) \\w+ing)\\b",
+    "target": 18
+   },
+   {
+    "id": "while-when",
+    "nama": "while/when: kejadian panjang dipotong yang pendek",
+    "cocok": "\\b(while|when)\\b",
+    "target": 15
+   },
+   {
+    "id": "past-perfect",
+    "nama": "had + V3 (lebih dulu)",
+    "cocok": "\\bhad (already |just |not |never )?\\w+",
+    "target": 20
+   },
+   {
+    "id": "before-after-bythetime",
+    "nama": "before / after / by the time",
+    "cocok": "\\b(before|after|by the time)\\b",
+    "target": 15
+   },
+   {
+    "id": "past-atau-had",
+    "nama": "simple past atau past perfect",
+    "cocok": "\\bhad \\w+(ed|en|t|ne|de)\\b.*\\b(did|was|were|\\w+ed)\\b|\\b(did|was|were|\\w+ed)\\b.*\\bhad (already )?\\w+(ed|en|t|ne|de)\\b",
+    "target": 10
+   }
+  ],
+  "vocab_technology": [
+   {
+    "id": "perangkat",
+    "nama": "device, printer, server, laptop, keyboard",
+    "cocok": "\\b(devices?|printers?|servers?|monitors?|laptops?|keyboards?|hardware)\\b",
+    "target": 15
+   },
+   {
+    "id": "tindakan",
+    "nama": "install, update, download, upload, restart",
+    "cocok": "\\b(install(s|ed)?|updat(e|es|ed)|download(s|ed)?|restart(s|ed)?|upload(s|ed)?)\\b",
+    "target": 18
+   },
+   {
+    "id": "gangguan",
+    "nama": "malfunction, out of order, not working",
+    "cocok": "\\b(malfunctions?|out of order|out of paper|not working)\\b",
+    "target": 15
+   },
+   {
+    "id": "akses",
+    "nama": "password, access, log in",
+    "cocok": "\\b(passwords?|log(s|ged)? in|access)\\b",
+    "target": 12
+   },
+   {
+    "id": "perbaikan",
+    "nama": "technician, repair, replace, maintenance",
+    "cocok": "\\b(technicians?|repair(s|ed)?|replace[ds]?|maintenance)\\b",
+    "target": 15
+   }
+  ],
+  "vocab_dining": [
+   {
+    "id": "reservasi",
+    "nama": "reservation, table, party of four",
+    "cocok": "\\b(reservations?|reserve[ds]?|party of|book a table)\\b",
+    "target": 15
+   },
+   {
+    "id": "menu",
+    "nama": "menu, appetizer, dessert, beverage",
+    "cocok": "\\b(menus?|appetizers?|desserts?|beverages?|ingredients?|main course)\\b",
+    "target": 18
+   },
+   {
+    "id": "orang",
+    "nama": "chef, waiter, server, caterer",
+    "cocok": "\\b(chefs?|waiters?|waitress(es)?|servers?|caterers?)\\b",
+    "target": 12
+   },
+   {
+    "id": "bayar",
+    "nama": "bill / check / tip",
+    "cocok": "\\b(bill|check|tips?)\\b",
+    "target": 10
+   },
+   {
+    "id": "katering",
+    "nama": "catering, banquet, refreshments",
+    "cocok": "\\b(cater(s|ed|ing)?|banquets?|refreshments|buffet)\\b",
+    "target": 15
+   }
+  ],
+  "vocab_marketing": [
+   {
+    "id": "peluncuran",
+    "nama": "launch, release, introduce",
+    "cocok": "\\b(launch(ed|es)?|release[ds]?|introduce[ds]?)\\b",
+    "target": 15
+   },
+   {
+    "id": "iklan",
+    "nama": "advertise, campaign, commercial, brochure",
+    "cocok": "\\b(advertis\\w+|campaigns?|commercials?|brochures?|flyers?)\\b",
+    "target": 18
+   },
+   {
+    "id": "pasar",
+    "nama": "market, competitor, target, demand, trend",
+    "cocok": "\\b(markets?|competitors?|competitive|target|demand|trends?)\\b",
+    "target": 15
+   },
+   {
+    "id": "riset",
+    "nama": "survey, feedback, questionnaire",
+    "cocok": "\\b(surveys?|feedback|questionnaires?)\\b",
+    "target": 12
+   },
+   {
+    "id": "merek",
+    "nama": "brand, logo, reputation, slogan",
+    "cocok": "\\b(brands?|logos?|reputation|slogans?)\\b",
+    "target": 10
+   }
+  ],
+  "vocab_health": [
+   {
+    "id": "janji-temu",
+    "nama": "appointment, checkup, reschedule",
+    "cocok": "\\b(appointments?|check-?ups?|reschedule[ds]?)\\b",
+    "target": 18
+   },
+   {
+    "id": "orang",
+    "nama": "physician, dentist, nurse, pharmacist",
+    "cocok": "\\b(physicians?|doctors?|dentists?|nurses?|pharmacists?|patients?)\\b",
+    "target": 15
+   },
+   {
+    "id": "obat",
+    "nama": "prescription, medication, dose, pharmacy",
+    "cocok": "\\b(prescriptions?|medications?|medicine|dos(e|age)|pharmac(y|ies))\\b",
+    "target": 15
+   },
+   {
+    "id": "gejala",
+    "nama": "symptom, illness, injury, recover",
+    "cocok": "\\b(symptoms?|illness(es)?|injur(y|ies|ed)|recover(ed|y)?)\\b",
+    "target": 12
+   },
+   {
+    "id": "asuransi-keselamatan",
+    "nama": "insurance, coverage, safety",
+    "cocok": "\\b(insurance|coverage|safety)\\b",
     "target": 12
    }
   ]

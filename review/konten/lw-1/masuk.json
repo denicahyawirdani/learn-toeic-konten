@@ -1,0 +1,126 @@
+[
+  {
+    "n": 1,
+    "h": "b093a488144b05ca",
+    "format": "MCQ",
+    "prompt": "Mana yang merupakan klausa (clause)?",
+    "context": "Di stasiun: seorang pegawai baru mempelajari cara menulis pengumuman.",
+    "options": [
+      "the train is full",
+      "the full train",
+      "the train to the airport"
+    ]
+  },
+  {
+    "n": 2,
+    "h": "d6b8888bceca72e9",
+    "format": "MCQ",
+    "prompt": "The bakery is popular ____ the bread is always fresh.",
+    "context": "Di majalah kota: sebuah artikel pendek membahas toko-toko di pusat kota.",
+    "options": [
+      "because of",
+      "despite",
+      "because"
+    ]
+  },
+  {
+    "n": 3,
+    "h": "614cc63ab577148a",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"The gym is full every day despite of the high prices.\"",
+    "context": "Di surat kabar: seorang penyunting memeriksa catatan rekannya.",
+    "options": [
+      "despite of",
+      "The gym",
+      "is full every day",
+      "the high prices"
+    ]
+  },
+  {
+    "n": 4,
+    "h": "40e4e1c545ca5653",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: kamarnya kecil, tetapi hotel itu penuh.",
+    "context": "Di situs perjalanan: seorang penulis menyusun ulasan singkat.",
+    "options": [
+      "Although the rooms are small, the hotel is full.",
+      "Despite the rooms are small, the hotel is full.",
+      "Although the small rooms, the hotel is full."
+    ]
+  },
+  {
+    "n": 5,
+    "h": "7ecd2baef00eefc9",
+    "format": "MCQ",
+    "prompt": "The shop does not have coffee today. It sells tea ____ coffee.",
+    "context": "Di gedung perkantoran: seorang penjaga toko menjawab pertanyaan lewat telepon.",
+    "options": [
+      "although",
+      "in addition to",
+      "instead of",
+      "instead"
+    ]
+  },
+  {
+    "n": 6,
+    "h": "a0ec3dde6e61eadb",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: petugas membaca dokumen selama para penumpang menunggu.",
+    "context": "Di pelabuhan: seorang penyelia menjelaskan tugas pagi hari.",
+    "options": [
+      "The officer reads the documents during the passengers wait.",
+      "The officer reads the documents for the passengers wait.",
+      "The officer reads the documents while the passengers wait."
+    ]
+  },
+  {
+    "n": 7,
+    "h": "93b112ae6bed6f18",
+    "format": "WHY",
+    "prompt": "Kenapa by dipakai di \"The clerk sends the list by noon\", tetapi until dipakai di \"The clerk sells tickets until noon\"?",
+    "context": "Di bank: dua pegawai magang membaca jadwal kerja.",
+    "options": [
+      "Karena by dipakai untuk kegiatan satu orang, sedangkan until untuk kegiatan banyak orang",
+      "Karena by diikuti frasa benda (noun phrase), sedangkan until hanya bisa diikuti klausa (clause)",
+      "Karena daftarnya dikirim paling lambat tengah hari, sedangkan menjual tiket berlangsung terus sampai tengah hari"
+    ]
+  },
+  {
+    "n": 8,
+    "h": "acc0e96f0bfc1cd6",
+    "format": "WHY",
+    "prompt": "Di kalimat \"Because of the storm, the shops are closed.\" ada kata kerja are. Kenapa kalimat ini tetap memakai because of, bukan because?",
+    "context": "Di kantor pengelola pusat belanja: dua pegawai membahas isi sebuah pengumuman.",
+    "options": [
+      "Karena yang dibawa because of hanya \"the storm\", sedangkan are milik bagian sesudah koma",
+      "Karena because of dipakai di awal kalimat, sedangkan because hanya di tengah kalimat",
+      "Karena kata kerja sesudah koma harus tunggal bila kalimatnya memakai because"
+    ]
+  },
+  {
+    "n": 9,
+    "h": "8205161751134075",
+    "format": "MCQ",
+    "prompt": "____ the small number of visitors in the winter months, the museum is open every day.",
+    "context": "Di situs web pariwisata: sebuah halaman menjelaskan jam buka tempat wisata.",
+    "options": [
+      "While",
+      "Despite",
+      "Although",
+      "Because"
+    ]
+  },
+  {
+    "n": 10,
+    "h": "b41ad5a2a30ae2b6",
+    "format": "MCQ",
+    "prompt": "____ the first customers come to the shop at eight, the bread is on the shelves.",
+    "context": "Di toko roti: pemilik toko menceritakan pekerjaan pagi hari kepada seorang wartawan.",
+    "options": [
+      "During",
+      "By",
+      "By the time",
+      "Despite"
+    ]
+  }
+]

@@ -1,0 +1,200 @@
+[
+  {
+    "n": 1,
+    "h": "4d53206029050395",
+    "concept": "linkingwords",
+    "format": "MCQ",
+    "prompt": "Mana yang merupakan klausa (clause)?",
+    "options": [
+      "the train is full",
+      "the full train",
+      "the train to the airport"
+    ],
+    "answer": "the train is full",
+    "why": "\"The train is full\" punya subjek (subject), yaitu the train, dan kata kerja (verb), yaitu is. Kumpulan kata yang punya keduanya disebut klausa (clause). Bagian seperti ini bisa dibawa kata sambung (conjunction), misalnya \"because the train is full\".",
+    "whyWrong": {
+      "the full train": "Katanya mirip dengan sebuah kalimat, tetapi full di sini hanya menerangkan train. Tidak ada kata kerja (verb), jadi ini frasa benda (noun phrase): sebutan untuk satu kereta.",
+      "the train to the airport": "\"To the airport\" menerangkan kereta yang mana, dan to di sini kata depan (preposition), bukan kata kerja. Tanpa kata kerja (verb), ini masih frasa benda (noun phrase)."
+    },
+    "context": "Di stasiun: seorang pegawai baru mempelajari cara menulis pengumuman."
+  },
+  {
+    "n": 2,
+    "h": "4c04290b91eae1ff",
+    "concept": "linkingwords",
+    "format": "MCQ",
+    "prompt": "The bakery is popular ____ the bread is always fresh.",
+    "options": [
+      "because",
+      "because of",
+      "despite"
+    ],
+    "answer": "because",
+    "why": "Sesudah tempat kosong ada \"the bread is always fresh\", lengkap dengan subjek (subject) the bread dan kata kerja (verb) is. Itu klausa (clause), jadi dibutuhkan kata sambung (conjunction). Because cocok karena roti yang segar adalah alasan toko roti itu populer.",
+    "whyWrong": {
+      "because of": "Artinya memang \"karena\", tetapi because of diikuti frasa benda (noun phrase), misalnya \"because of the fresh bread\". Di kalimat ini sesudahnya ada kata kerja is.",
+      "despite": "Despite (meskipun) adalah kata depan (preposition) yang diikuti frasa benda (noun phrase), bukan klausa dengan kata kerja is. Artinya juga tidak pas, karena roti segar justru alasan toko itu populer."
+    },
+    "context": "Di majalah kota: sebuah artikel pendek membahas toko-toko di pusat kota."
+  },
+  {
+    "n": 3,
+    "h": "29c1052a0cbe7981",
+    "concept": "linkingwords",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"The gym is full every day despite of the high prices.\"",
+    "options": [
+      "despite of",
+      "The gym",
+      "is full every day",
+      "the high prices"
+    ],
+    "answer": "despite of",
+    "why": "Dua ungkapan ini artinya sama, tetapi susunannya beda: \"in spite of the high prices\" memakai of, sedangkan \"despite the high prices\" tidak. Despite adalah kata depan (preposition) yang langsung diikuti frasa benda (noun phrase), jadi of harus dihapus.",
+    "whyWrong": {
+      "The gym": "The gym adalah subjek (subject) kalimat ini, yaitu hal yang dibicarakan. Bentuknya tunggal dan cocok dengan is.",
+      "is full every day": "Is cocok dengan the gym yang tunggal, dan full (penuh) menerangkan keadaan tempat itu. Bagian ini benar.",
+      "the high prices": "Ini frasa benda (noun phrase): prices beserta kata yang menerangkannya. Bentuk seperti ini memang yang dibutuhkan sesudah kata depan yang berarti \"meskipun\"."
+    },
+    "context": "Di surat kabar: seorang penyunting memeriksa catatan rekannya."
+  },
+  {
+    "n": 4,
+    "h": "97b4dc4319a553e2",
+    "concept": "linkingwords",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: kamarnya kecil, tetapi hotel itu penuh.",
+    "options": [
+      "Although the rooms are small, the hotel is full.",
+      "Although the small rooms, the hotel is full.",
+      "Despite the rooms are small, the hotel is full."
+    ],
+    "answer": "Although the rooms are small, the hotel is full.",
+    "why": "\"The rooms are small\" punya subjek (subject) the rooms dan kata kerja (verb) are, jadi itu klausa (clause). Although adalah kata sambung (conjunction) yang membawa klausa, dan artinya \"meskipun\", cocok dengan dua hal yang bertentangan ini.",
+    "whyWrong": {
+      "Although the small rooms, the hotel is full.": "Sebelum koma hanya ada \"the small rooms\", sebuah frasa benda (noun phrase) tanpa kata kerja. Although membutuhkan klausa (clause), misalnya \"although the rooms are small\".",
+      "Despite the rooms are small, the hotel is full.": "Artinya terasa pas, tetapi despite adalah kata depan (preposition) yang diikuti frasa benda (noun phrase), misalnya \"despite the small rooms\". Di sini sesudahnya ada klausa dengan kata kerja are."
+    },
+    "context": "Di situs perjalanan: seorang penulis menyusun ulasan singkat."
+  },
+  {
+    "n": 5,
+    "h": "9b67ed6912f03ddb",
+    "concept": "linkingwords",
+    "format": "MCQ",
+    "prompt": "The shop does not have coffee today. It sells tea ____ coffee.",
+    "options": [
+      "instead of",
+      "in addition to",
+      "instead",
+      "although"
+    ],
+    "answer": "instead of",
+    "why": "Tidak ada kopi, jadi yang dijual hari ini teh. Instead of berarti \"sebagai ganti\" atau \"bukan\": tea instead of coffee. Sesudahnya cukup kata benda (noun) coffee, tanpa kata kerja.",
+    "whyWrong": {
+      "in addition to": "In addition to juga bisa diikuti kata benda, tetapi artinya \"selain\": teh dan kopi sama-sama dijual. Itu bertentangan dengan kalimat pertama, yang mengatakan tidak ada kopi.",
+      "instead": "Instead tanpa of adalah kata keterangan (adverb) dan umumnya berdiri sendiri, misalnya \"It sells tea instead.\" Supaya bisa diikuti coffee, ia membutuhkan of.",
+      "although": "Although (meskipun) umumnya membawa klausa (clause), yaitu bagian dengan subjek dan kata kerja. Coffee di sini hanya satu kata benda, dan tidak ada makna \"meskipun\" antara teh dan kopi."
+    },
+    "context": "Di gedung perkantoran: seorang penjaga toko menjawab pertanyaan lewat telepon."
+  },
+  {
+    "n": 6,
+    "h": "f1ada4de85404e8b",
+    "concept": "linkingwords",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: petugas membaca dokumen selama para penumpang menunggu.",
+    "options": [
+      "The officer reads the documents while the passengers wait.",
+      "The officer reads the documents during the passengers wait.",
+      "The officer reads the documents for the passengers wait."
+    ],
+    "answer": "The officer reads the documents while the passengers wait.",
+    "why": "Sesudah while ada \"the passengers wait\": subjek (subject) the passengers dan kata kerja (verb) wait. Itu klausa (clause), dan while adalah kata sambung (conjunction) yang membawa klausa. Artinya, dua kegiatan itu berlangsung pada waktu yang sama.",
+    "whyWrong": {
+      "The officer reads the documents during the passengers wait.": "During juga berarti \"selama\", tetapi ia kata depan (preposition) yang diikuti frasa benda (noun phrase), misalnya \"during the flight\". \"The passengers wait\" punya kata kerja, jadi during tidak cocok.",
+      "The officer reads the documents for the passengers wait.": "For berarti \"selama\" bila diikuti ukuran waktu, misalnya \"for ten minutes\". \"The passengers wait\" bukan ukuran waktu, melainkan klausa (clause) dengan kata kerja wait."
+    },
+    "context": "Di pelabuhan: seorang penyelia menjelaskan tugas pagi hari."
+  },
+  {
+    "n": 7,
+    "h": "fb57aa48e390c2ad",
+    "concept": "linkingwords",
+    "format": "WHY",
+    "prompt": "Kenapa by dipakai di \"The clerk sends the list by noon\", tetapi until dipakai di \"The clerk sells tickets until noon\"?",
+    "options": [
+      "Karena daftarnya dikirim paling lambat tengah hari, sedangkan menjual tiket berlangsung terus sampai tengah hari",
+      "Karena by diikuti frasa benda (noun phrase), sedangkan until hanya bisa diikuti klausa (clause)",
+      "Karena by dipakai untuk kegiatan satu orang, sedangkan until untuk kegiatan banyak orang"
+    ],
+    "answer": "Karena daftarnya dikirim paling lambat tengah hari, sedangkan menjual tiket berlangsung terus sampai tengah hari",
+    "why": "Mengirim daftar selesai dalam satu kali tindakan, dan noon adalah batas waktunya, jadi by: paling lambat tengah hari. Menjual tiket berlangsung terus sepanjang pagi dan berakhir saat tengah hari, jadi until: sampai tengah hari.",
+    "whyWrong": {
+      "Karena by diikuti frasa benda (noun phrase), sedangkan until hanya bisa diikuti klausa (clause)": "Di kedua kalimat, yang mengikuti by dan until sama, yaitu noon, sebuah kata benda (noun). Until bisa diikuti kata benda dan bisa juga klausa, jadi bentuk tidak menjelaskan bedanya.",
+      "Karena by dipakai untuk kegiatan satu orang, sedangkan until untuk kegiatan banyak orang": "Jumlah orang tidak berpengaruh. Pelaku di kedua kalimat ini sama, yaitu the clerk, satu petugas."
+    },
+    "context": "Di bank: dua pegawai magang membaca jadwal kerja."
+  },
+  {
+    "n": 8,
+    "h": "08fd5b78f57e92d6",
+    "concept": "linkingwords",
+    "format": "WHY",
+    "prompt": "Di kalimat \"Because of the storm, the shops are closed.\" ada kata kerja are. Kenapa kalimat ini tetap memakai because of, bukan because?",
+    "options": [
+      "Karena yang dibawa because of hanya \"the storm\", sedangkan are milik bagian sesudah koma",
+      "Karena because of dipakai di awal kalimat, sedangkan because hanya di tengah kalimat",
+      "Karena kata kerja sesudah koma harus tunggal bila kalimatnya memakai because"
+    ],
+    "answer": "Karena yang dibawa because of hanya \"the storm\", sedangkan are milik bagian sesudah koma",
+    "why": "Koma memisahkan dua bagian. Sebelum koma hanya ada \"the storm\", sebuah frasa benda (noun phrase), jadi dibutuhkan kata depan (preposition) because of. Kata kerja are menerangkan the shops, yaitu subjek (subject) sesudah koma. Because baru cocok bila sebelum koma ada klausa (clause), misalnya \"because the storm is strong\".",
+    "whyWrong": {
+      "Karena because of dipakai di awal kalimat, sedangkan because hanya di tengah kalimat": "Letak tidak menentukan. Because juga bisa di awal kalimat, misalnya \"Because the storm is strong, the shops are closed.\"",
+      "Karena kata kerja sesudah koma harus tunggal bila kalimatnya memakai because": "Because tidak mengatur tunggal atau jamak. Bentuk are mengikuti the shops, yang jumlahnya lebih dari satu, dan akan tetap are bila kalimatnya memakai because."
+    },
+    "context": "Di kantor pengelola pusat belanja: dua pegawai membahas isi sebuah pengumuman."
+  },
+  {
+    "n": 9,
+    "h": "ba296b63cb8fd5db",
+    "concept": "linkingwords",
+    "format": "MCQ",
+    "prompt": "____ the small number of visitors in the winter months, the museum is open every day.",
+    "options": [
+      "Despite",
+      "Although",
+      "Because",
+      "While"
+    ],
+    "answer": "Despite",
+    "why": "Baca sampai koma: \"the small number of visitors in the winter months\". Walaupun panjang, bagian ini tidak punya kata kerja (verb), jadi ini frasa benda (noun phrase) dan membutuhkan kata depan (preposition). Despite (meskipun) cocok: pengunjungnya sedikit, tetapi museum tetap buka.",
+    "whyWrong": {
+      "Although": "Artinya sama-sama \"meskipun\", tetapi although adalah kata sambung (conjunction) yang membutuhkan klausa (clause), misalnya \"although the number of visitors is small\". Sebelum koma di sini tidak ada kata kerja.",
+      "Because": "Because (karena) membutuhkan klausa (clause) dengan kata kerja, padahal sebelum koma tidak ada. Maknanya juga janggal, karena pengunjung yang sedikit bukan alasan untuk buka setiap hari.",
+      "While": "While bisa berarti \"sedangkan\" atau \"selama\", tetapi umumnya membawa klausa (clause). \"The small number of visitors\" bukan subjek dengan kata kerja, hanya sebuah sebutan."
+    },
+    "context": "Di situs web pariwisata: sebuah halaman menjelaskan jam buka tempat wisata."
+  },
+  {
+    "n": 10,
+    "h": "bb3f9ab31411c0fc",
+    "concept": "linkingwords",
+    "format": "MCQ",
+    "prompt": "____ the first customers come to the shop at eight, the bread is on the shelves.",
+    "options": [
+      "By the time",
+      "By",
+      "During",
+      "Despite"
+    ],
+    "answer": "By the time",
+    "why": "Sebelum koma ada \"the first customers come to the shop at eight\", dengan subjek (subject) the first customers dan kata kerja (verb) come. Itu klausa (clause), jadi yang cocok adalah by the time. Artinya, saat pelanggan pertama masuk, rotinya sudah ada di rak.",
+    "whyWrong": {
+      "By": "By untuk batas waktu diikuti frasa benda (noun phrase), misalnya \"by eight o'clock\". Eight memang ada di kalimat ini, tetapi yang langsung mengikuti tempat kosong adalah klausa dengan kata kerja come.",
+      "During": "During (selama) adalah kata depan (preposition) yang diikuti nama kejadian atau masa, misalnya \"during the morning\". Di sini sesudahnya ada klausa (clause) dengan kata kerja come.",
+      "Despite": "Despite (meskipun) diikuti frasa benda (noun phrase), bukan klausa dengan kata kerja come. Kalimat ini juga membicarakan waktu, bukan dua hal yang bertentangan."
+    },
+    "context": "Di toko roti: pemilik toko menceritakan pekerjaan pagi hari kepada seorang wartawan."
+  }
+]

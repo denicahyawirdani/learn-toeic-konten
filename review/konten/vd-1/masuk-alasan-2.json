@@ -1,0 +1,195 @@
+[
+  {
+    "n": 1,
+    "h": "a6e82ff3271bc374",
+    "concept": "vocab_dining",
+    "format": "MCQ",
+    "prompt": "We are ready to choose our food. Please bring us the ____.",
+    "options": [
+      "menu",
+      "bill",
+      "receipt",
+      "napkin"
+    ],
+    "answer": "menu",
+    "why": "Tamu ingin memilih makanan (choose our food), jadi mereka perlu melihat makanan apa saja yang tersedia. Daftar makanan dan minuman di restoran disebut menu.",
+    "whyWrong": {
+      "bill": "Bill adalah tagihan yang harus dibayar. Tagihan memang diminta kepada pelayan juga, tetapi tamu di sini baru mau memilih makanan, belum membayar.",
+      "receipt": "Receipt adalah bukti bahwa sesuatu sudah dibayar. Tamu ini belum memilih makanan, jadi belum ada pembayaran yang perlu dibuktikan.",
+      "napkin": "Napkin adalah serbet makan untuk mengelap mulut atau tangan. Serbet ada di meja restoran, tetapi tidak membantu tamu memilih makanan."
+    },
+    "context": "Di restoran hotel: empat rekan kerja baru saja duduk di dekat jendela."
+  },
+  {
+    "n": 2,
+    "h": "45f9e5fca63b1d02",
+    "concept": "vocab_dining",
+    "format": "MCQ",
+    "prompt": "The ____ are in the kitchen. They cook the food for our guests.",
+    "options": [
+      "chefs",
+      "waiters",
+      "cashiers",
+      "receptionists"
+    ],
+    "answer": "chefs",
+    "why": "Petunjuknya cook the food: mereka memasak makanan untuk tamu. Orang yang pekerjaannya memasak disebut chef (koki).",
+    "whyWrong": {
+      "waiters": "Waiter adalah pelayan yang membawa makanan ke meja. Pelayan bisa masuk ke dapur, tetapi tugasnya umumnya melayani tamu, bukan memasak.",
+      "cashiers": "Cashier adalah kasir yang menerima pembayaran. Memasak makanan di dapur bukan tugas kasir.",
+      "receptionists": "Receptionist adalah resepsionis yang menyambut tamu, biasanya di meja depan. Kalimat ini menyebut orang yang memasak di dapur."
+    },
+    "context": "Di hotel: seorang manajer memperkenalkan para pegawai kepada rekan baru."
+  },
+  {
+    "n": 3,
+    "h": "7d53c5fb8204b89e",
+    "concept": "vocab_dining",
+    "format": "MCQ",
+    "prompt": "These small cakes are sweet, and the guests eat them after the main meal. They are ____.",
+    "options": [
+      "desserts",
+      "appetizers",
+      "beverages",
+      "ingredients"
+    ],
+    "answer": "desserts",
+    "why": "Petunjuknya after the main meal: kue ini dimakan sesudah hidangan utama. Hidangan di akhir makan disebut dessert (pencuci mulut). Rasa manis (sweet) juga cocok, karena pencuci mulut sering kali manis.",
+    "whyWrong": {
+      "appetizers": "Appetizer juga sering berukuran kecil, tetapi hidangan ini datang sebelum hidangan utama, bukan after the main meal (sesudahnya).",
+      "beverages": "Beverage berarti minuman, misalnya teh atau jus. Kue adalah makanan, dan di kalimat ini tamu memakannya (eat), bukan meminumnya.",
+      "ingredients": "Ingredient adalah bahan untuk membuat makanan, misalnya tepung. Kue di sini sudah jadi dan langsung dimakan tamu."
+    },
+    "context": "Di pesta kantor: seorang pegawai menunjuk piring di ujung meja."
+  },
+  {
+    "n": 4,
+    "h": "efbfa5d79ef00299",
+    "concept": "vocab_dining",
+    "format": "WHY",
+    "prompt": "Kamu sudah selesai makan dan ingin membayar. Kenapa kamu berkata \"Please bring the bill.\", bukan \"Please bring the menu.\"?",
+    "options": [
+      "Karena bill adalah tagihan, sedangkan menu adalah daftar makanan dan minuman",
+      "Karena bill adalah bukti bahwa makanannya sudah dibayar, sedangkan menu adalah tagihan",
+      "Karena bill adalah kata kerja (verb), sedangkan menu adalah kata benda (noun)"
+    ],
+    "answer": "Karena bill adalah tagihan, sedangkan menu adalah daftar makanan dan minuman",
+    "why": "Untuk membayar, kamu perlu tahu jumlah uangnya. Catatan jumlah uang yang harus dibayar disebut bill (tagihan). Menu berguna saat kamu masih memilih makanan atau minuman.",
+    "whyWrong": {
+      "Karena bill adalah bukti bahwa makanannya sudah dibayar, sedangkan menu adalah tagihan": "Bukti bahwa sesuatu sudah dibayar disebut receipt, bukan bill. Menu juga bukan tagihan, melainkan daftar makanan dan minuman.",
+      "Karena bill adalah kata kerja (verb), sedangkan menu adalah kata benda (noun)": "Di dua kalimat itu, bill dan menu sama-sama menamai benda yang dibawa pelayan. Jadi keduanya kata benda, dan yang membedakan adalah artinya."
+    },
+    "context": "Di restoran dekat kantor: kamu baru selesai makan siang bersama seorang klien."
+  },
+  {
+    "n": 5,
+    "h": "2d2094fad100e439",
+    "concept": "vocab_dining",
+    "format": "MCQ",
+    "prompt": "The restaurant is busy, but we have a ____ for seven o'clock. Our table is ready.",
+    "options": [
+      "reservation",
+      "recipe",
+      "receipt",
+      "beverage"
+    ],
+    "answer": "reservation",
+    "why": "Restorannya ramai, tetapi tetap ada meja untuk mereka karena tempatnya sudah dipesan sebelumnya. Pemesanan tempat seperti ini disebut reservation. Jam yang dipesan disebut sesudah for: a reservation for seven o'clock.",
+    "whyWrong": {
+      "recipe": "Recipe adalah resep, yaitu petunjuk untuk membuat makanan. Resep dipakai saat memasak, bukan untuk mendapat meja di restoran yang ramai.",
+      "receipt": "Receipt adalah bukti bahwa sesuatu sudah dibayar. Kalimat ini membicarakan meja yang disiapkan untuk pukul tujuh, bukan pembayaran.",
+      "beverage": "Beverage berarti minuman. Minuman bisa diminta di restoran, tetapi tidak menjelaskan kenapa restoran yang ramai menyiapkan meja untuk mereka."
+    },
+    "context": "Di pintu masuk restoran: dua rekan kerja berbicara sebelum bertemu klien."
+  },
+  {
+    "n": 6,
+    "h": "7db4e0459888c506",
+    "concept": "vocab_dining",
+    "format": "MCQ",
+    "prompt": "Flour, eggs, and sugar are the main ____ in this cake.",
+    "options": [
+      "ingredients",
+      "desserts",
+      "appetizers",
+      "beverages"
+    ],
+    "answer": "ingredients",
+    "why": "Tepung, telur, dan gula dipakai untuk membuat kue ini. Bahan untuk membuat makanan disebut ingredient. Jadi main ingredients berarti bahan-bahan utama.",
+    "whyWrong": {
+      "desserts": "Dessert berarti pencuci mulut. Kuenya bisa menjadi pencuci mulut, tetapi tepung, telur, dan gula di sini adalah bahan untuk membuat kue itu.",
+      "appetizers": "Appetizer adalah hidangan pembuka yang siap dimakan. Tepung dan gula di dalam kue bukan hidangan yang disajikan sebelum hidangan utama.",
+      "beverages": "Beverage berarti minuman, misalnya teh atau jus. Tepung, telur, dan gula di kalimat ini dipakai untuk membuat kue, bukan untuk diminum."
+    },
+    "context": "Di toko roti: seorang pembeli bertanya tentang kue yang dipajang."
+  },
+  {
+    "n": 7,
+    "h": "f008470c080eb6a8",
+    "concept": "vocab_dining",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: restoran-restoran ini menyediakan makanan dan minuman untuk pesta kantor kami.",
+    "options": [
+      "These restaurants cater our office parties.",
+      "These restaurants reserve our office parties.",
+      "These restaurants cancel our office parties."
+    ],
+    "answer": "These restaurants cater our office parties.",
+    "why": "Menyediakan makanan dan minuman untuk sebuah acara disebut cater, sebuah kata kerja (verb). Acaranya disebut sesudah cater: cater our office parties.",
+    "whyWrong": {
+      "These restaurants reserve our office parties.": "Reserve berarti memesan tempat, misalnya meja atau kursi. Kalimat ini tidak menyatakan bahwa restoran menyediakan makanan dan minuman.",
+      "These restaurants cancel our office parties.": "Cancel berarti membatalkan. Kalimat ini menyatakan bahwa restoran membatalkan pestanya, sedangkan di posisi yang diminta restoran menyediakan makanan dan minumannya."
+    },
+    "context": "Di kantor pemasaran: seorang pegawai menulis catatan untuk rekan yang mengurus acara."
+  },
+  {
+    "n": 8,
+    "h": "cf041d52413fc765",
+    "concept": "vocab_dining",
+    "format": "MCQ",
+    "prompt": "Our office has no kitchen. For big events, we pay ____ for the food and drinks.",
+    "options": [
+      "caterers",
+      "diners",
+      "guests",
+      "receptionists"
+    ],
+    "answer": "caterers",
+    "why": "Kantor ini membayar pihak lain untuk makanan dan minuman acaranya. Orang atau perusahaan yang menyediakan makanan dan minuman untuk acara disebut caterer (penyedia katering).",
+    "whyWrong": {
+      "diners": "Diner adalah pengunjung yang makan di restoran. Pengunjung menikmati makanan, bukan pihak yang dibayar untuk menyediakannya.",
+      "guests": "Guest berarti tamu. Tamu memang makan dan minum di acara, tetapi umumnya mereka diundang, bukan dibayar untuk menyediakan makanannya.",
+      "receptionists": "Receptionist adalah resepsionis yang menyambut tamu dan menjawab telepon. Mereka bisa bekerja di kantor yang sama, tetapi makanan dan minuman acara bukan tugas utama mereka."
+    },
+    "context": "Di kantor asuransi: seorang pegawai menjelaskan pengeluaran acara kepada bagian keuangan."
+  },
+  {
+    "n": 9,
+    "h": "752992d0b83df040",
+    "concept": "vocab_dining",
+    "format": "WHY",
+    "prompt": "Saat jeda rapat ada kopi dan biskuit di meja. Kenapa kopi dan biskuit itu disebut refreshments, bukan banquet?",
+    "options": [
+      "Karena refreshments adalah makanan dan minuman ringan, sedangkan banquet adalah jamuan makan besar yang resmi",
+      "Karena refreshments adalah minuman saja, sedangkan banquet adalah makanan saja",
+      "Karena refreshments adalah makanan yang dibeli tamu, sedangkan banquet adalah makanan yang gratis"
+    ],
+    "answer": "Karena refreshments adalah makanan dan minuman ringan, sedangkan banquet adalah jamuan makan besar yang resmi",
+    "why": "Kopi dan biskuit saat jeda rapat hanya sajian ringan, dan itulah arti refreshments. Banquet menamai acara makan yang besar dan resmi untuk banyak orang, misalnya makan malam tahunan perusahaan.",
+    "whyWrong": {
+      "Karena refreshments adalah minuman saja, sedangkan banquet adalah makanan saja": "Refreshments bisa berupa makanan dan minuman, jadi biskuit juga termasuk. Banquet adalah acara makan besar, dan di acara itu biasanya ada minuman juga.",
+      "Karena refreshments adalah makanan yang dibeli tamu, sedangkan banquet adalah makanan yang gratis": "Siapa yang membayar tidak menentukan arti kedua kata ini. Refreshments saat rapat sering kali justru gratis untuk peserta, dan banquet menamai acara makannya, bukan makanan gratis."
+    },
+    "context": "Di ruang rapat: seorang pegawai baru membaca jadwal pelatihan."
+  },
+  {
+    "n": 10,
+    "h": "e4d42a909c1a145e",
+    "concept": "vocab_dining",
+    "format": "TYPE",
+    "prompt": "Ketik satu kata benda (noun) Inggris berawalan b yang berarti \"jamuan makan besar dan resmi\": The company ____ is on Friday evening. Two hundred guests are on the list.",
+    "answer": "banquet",
+    "why": "Ada dua ratus tamu di daftar, dan acaranya diadakan oleh perusahaan. Jamuan makan besar yang resmi untuk banyak orang disebut banquet.",
+    "context": "Di bagian acara sebuah perusahaan: dua pegawai memeriksa daftar tamu."
+  }
+]

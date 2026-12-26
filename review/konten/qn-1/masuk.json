@@ -1,0 +1,127 @@
+[
+  {
+    "n": 1,
+    "h": "87a0d3704981d650",
+    "format": "MCQ",
+    "prompt": "How ____ employees are in the factory today?",
+    "context": "Di kawasan industri: seorang tamu berbicara dengan manajer.",
+    "options": [
+      "many",
+      "much",
+      "every"
+    ]
+  },
+  {
+    "n": 2,
+    "h": "7deabfa6bd6f8ced",
+    "format": "WHY",
+    "prompt": "Di sebuah lobi ada empat kursi dan dua meja. Kenapa pertanyaannya \"How much furniture is in the lobby?\", bukan \"How many furniture is in the lobby?\"",
+    "context": "Di hotel: dua pegawai baru membaca catatan dari bagian perlengkapan.",
+    "options": [
+      "Karena jumlah barangnya di bawah sepuluh",
+      "Karena many hanya dipakai untuk orang",
+      "Karena furniture kata benda tak terhitung, walau barangnya lebih dari satu"
+    ]
+  },
+  {
+    "n": 3,
+    "h": "50deb52431885ff1",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"The hotel buys a large number of sugar every month.\"",
+    "context": "Di bagian pembelian: seorang staf memeriksa laporan singkat.",
+    "options": [
+      "number",
+      "buys",
+      "large",
+      "every month"
+    ]
+  },
+  {
+    "n": 4,
+    "h": "5a2e7b4a5a1b6caf",
+    "format": "MCQ",
+    "prompt": "____ guest gets a map at the front desk.",
+    "context": "Di penginapan dekat pantai: seorang pegawai menjelaskan kebiasaan di sana kepada rekan baru.",
+    "options": [
+      "Every",
+      "Most",
+      "All",
+      "Several"
+    ]
+  },
+  {
+    "n": 5,
+    "h": "5e92a0f21a4d19c9",
+    "format": "MCQ",
+    "prompt": "The bus is already here, so we have ____ time.",
+    "context": "Di depan kantor: sekelompok pegawai akan pergi ke bandara.",
+    "options": [
+      "many",
+      "few",
+      "little",
+      "a few"
+    ]
+  },
+  {
+    "n": 6,
+    "h": "7b7c55ca3814fe06",
+    "format": "WHY",
+    "prompt": "Kenapa \"A few rooms are available.\" dan \"Few rooms are available.\" memberi kesan yang berbeda?",
+    "context": "Di meja penerima tamu: dua petugas menjawab pertanyaan yang sama lewat telepon.",
+    "options": [
+      "Karena a few dipakai untuk satu kamar, sedangkan few untuk lebih dari satu kamar",
+      "Karena a few dipakai dengan kata benda terhitung, sedangkan few dengan yang tak terhitung",
+      "Karena a few menekankan bahwa kamarnya ada, sedangkan few menekankan bahwa kamarnya kurang"
+    ]
+  },
+  {
+    "n": 7,
+    "h": "d3c750486d722af2",
+    "format": "MCQ",
+    "prompt": "There is still ____ paper in the printer, so we don't need a new box.",
+    "context": "Di ruang fotokopi: seorang pegawai menjawab pertanyaan rekannya.",
+    "options": [
+      "few",
+      "little",
+      "a few",
+      "a little"
+    ]
+  },
+  {
+    "n": 8,
+    "h": "f173ace2d63d2274",
+    "format": "MCQ",
+    "prompt": "The printer is on, but there is ____ ink in it.",
+    "context": "Di kantor cabang: seorang asisten menelepon teknisi.",
+    "options": [
+      "no",
+      "none",
+      "any",
+      "few"
+    ]
+  },
+  {
+    "n": 9,
+    "h": "3d7c017c6bea0818",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: sebagian besar kamar di hotel itu ada di lantai dua.",
+    "context": "Di agen perjalanan: seorang pegawai menulis keterangan untuk pelanggan.",
+    "options": [
+      "Most of the rooms are on the second floor.",
+      "Most the rooms are on the second floor.",
+      "Most of rooms are on the second floor."
+    ]
+  },
+  {
+    "n": 10,
+    "h": "6a35d2bcbac402c9",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: karyawan dan peralatan di kantor cabang lebih sedikit daripada di kantor pusat.",
+    "context": "Di ruang rapat: seorang direktur menyusun laporan tentang dua kantor.",
+    "options": [
+      "The branch has fewer employees and less equipment.",
+      "The branch has less employees and fewer equipment.",
+      "The branch has fewer employees and fewer equipment."
+    ]
+  }
+]
