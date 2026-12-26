@@ -1,0 +1,1195 @@
+[
+  {
+    "n": 1,
+    "h": "35fe5ef69eb256bd",
+    "concept": "vocab_shopping",
+    "format": "MCQ",
+    "prompt": "The customers bring the shoes back to the store. They ____ the shoes because they are too small.",
+    "options": [
+      "return",
+      "borrow",
+      "repair",
+      "display"
+    ],
+    "answer": "return",
+    "why": "Petunjuknya bring the shoes back to the store: sepatunya dibawa lagi ke toko. Mengembalikan barang seperti ini disebut return, sebuah kata kerja (verb).",
+    "whyWrong": {
+      "borrow": "Borrow berarti meminjam. Orang meminjam barang untuk dipakai, sedangkan sepatu ini justru dibawa lagi ke toko karena kekecilan.",
+      "repair": "Repair berarti memperbaiki. Sepatu yang kekecilan tidak rusak, dan kalimat ini bercerita tentang membawanya lagi ke toko.",
+      "display": "Display berarti memajang. Yang biasanya memajang sepatu adalah pihak toko, dan ukuran yang kekecilan bukan alasan pelanggan memajangnya."
+    },
+    "context": "Di toko sepatu: dua orang berdiri di depan meja layanan pada Senin pagi."
+  },
+  {
+    "n": 2,
+    "h": "9de5350d194b57dd",
+    "concept": "vocab_shopping",
+    "format": "MCQ",
+    "prompt": "This heater is cold all day. Please ____ it with a new heater.",
+    "options": [
+      "replace",
+      "repair",
+      "return",
+      "inspect"
+    ],
+    "answer": "replace",
+    "why": "Pemanas lama tidak panas, dan pembicara ingin pemanas baru di tempatnya. Mengganti disebut replace, dengan pola replace A with B: mengganti A dengan B.",
+    "whyWrong": {
+      "repair": "Repair berarti memperbaiki, dan ini memang mungkin untuk pemanas yang bermasalah. Tetapi with a new heater menunjukkan bahwa yang diminta adalah pemanas baru, bukan perbaikan pemanas lama.",
+      "return": "Return berarti mengembalikan. Return it with a new heater akan berarti mengembalikan pemanas lama bersama pemanas baru, dan itu tidak menyelesaikan masalahnya.",
+      "inspect": "Inspect berarti memeriksa. Teknisi bisa memeriksa pemanas, tetapi memeriksanya dengan sebuah pemanas baru tidak masuk akal."
+    },
+    "context": "Di kamar hotel: seorang tamu menelepon bagian pemeliharaan."
+  },
+  {
+    "n": 3,
+    "h": "df740b0883eac97a",
+    "concept": "vocab_shopping",
+    "format": "MCQ",
+    "prompt": "Customers return items at this counter. The clerk needs proof of payment, so please show your ____.",
+    "options": [
+      "receipt",
+      "coupon",
+      "catalog",
+      "complaint"
+    ],
+    "answer": "receipt",
+    "why": "Petugas meminta proof of payment, yaitu bukti pembayaran. Struk yang membuktikan bahwa kamu sudah membayar disebut receipt.",
+    "whyWrong": {
+      "coupon": "Coupon adalah kupon untuk mendapat potongan atau keuntungan lain. Kupon bisa kamu miliki sebelum membeli apa pun, jadi ia tidak membuktikan pembayaran.",
+      "catalog": "Catalog adalah daftar barang yang dijual. Siapa pun bisa membawa katalog, jadi isinya tidak menunjukkan bahwa kamu sudah membayar.",
+      "complaint": "Complaint adalah keluhan. Keluhan menjelaskan rasa tidak puas, sedangkan petugas ini meminta bukti pembayaran."
+    },
+    "context": "Di toko perabot: sebuah papan kecil berdiri di dekat pintu masuk."
+  },
+  {
+    "n": 4,
+    "h": "935c778ff664864b",
+    "concept": "vocab_shopping",
+    "format": "WHY",
+    "prompt": "Seorang pelanggan tidak mau menerima barang lain. Kenapa ia berkata \"I want a refund.\" dan bukan \"I want a replacement.\"?",
+    "options": [
+      "Karena refund adalah uang yang dikembalikan, sedangkan replacement adalah barang pengganti",
+      "Karena refund adalah perbaikan barang, sedangkan replacement adalah potongan harga",
+      "Karena refund dipakai untuk barang murah, sedangkan replacement untuk barang mahal"
+    ],
+    "answer": "Karena refund adalah uang yang dikembalikan, sedangkan replacement adalah barang pengganti",
+    "why": "Kedua kalimat dipakai saat barang bermasalah, tetapi hasilnya beda. Dengan refund, uang pelanggan kembali. Dengan replacement, pelanggan menerima barang pengganti. Orang yang tidak mau barang lain memilih refund.",
+    "whyWrong": {
+      "Karena refund adalah perbaikan barang, sedangkan replacement adalah potongan harga": "Memperbaiki adalah repair dan potongan harga adalah discount. Refund berhubungan dengan uang yang kembali, dan replacement dengan barang pengganti.",
+      "Karena refund dipakai untuk barang murah, sedangkan replacement untuk barang mahal": "Murah atau mahalnya barang tidak membedakan dua kata ini. Barang murah maupun mahal bisa mendapat refund atau replacement, tergantung aturan tokonya."
+    },
+    "context": "Di toko elektronik: seorang petugas baru belajar mencatat permintaan pelanggan."
+  },
+  {
+    "n": 5,
+    "h": "9196d0283c5d9a32",
+    "concept": "vocab_shopping",
+    "format": "WHY",
+    "prompt": "Kenapa \"The refund is forty dollars.\" wajar, tetapi \"The refund is a new lamp.\" janggal?",
+    "options": [
+      "Karena refund menyebut uang yang dikembalikan, bukan barang yang diberikan",
+      "Karena refund hanya dipakai untuk jumlah yang kecil",
+      "Karena refund berarti tagihan yang harus dibayar pelanggan"
+    ],
+    "answer": "Karena refund menyebut uang yang dikembalikan, bukan barang yang diberikan",
+    "why": "Refund adalah uang yang kembali kepada pelanggan, jadi forty dollars cocok. Lampu baru adalah barang. Bila toko memberi lampu baru untuk mengganti lampu lama, kata yang cocok adalah replacement (pengganti).",
+    "whyWrong": {
+      "Karena refund hanya dipakai untuk jumlah yang kecil": "Refund bisa kecil atau besar, misalnya empat dolar atau empat ratus dolar. Besar jumlahnya bukan penyebab kalimat tentang lampu itu janggal.",
+      "Karena refund berarti tagihan yang harus dibayar pelanggan": "Tagihan adalah bill atau invoice, dan uangnya bergerak dari pelanggan ke toko. Refund bergerak ke arah sebaliknya, dari toko ke pelanggan."
+    },
+    "context": "Di kantor pusat toko: dua pegawai memeriksa kalimat untuk formulir pelanggan."
+  },
+  {
+    "n": 6,
+    "h": "68c42762d6e1f51e",
+    "concept": "vocab_shopping",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: pelanggan menyerahkan mantel hitam dan menerima mantel cokelat.",
+    "options": [
+      "The customer exchanges the black coat for a brown coat.",
+      "The customer exchanges the brown coat for a black coat.",
+      "The customer returns the black coat for a refund."
+    ],
+    "answer": "The customer exchanges the black coat for a brown coat.",
+    "why": "Polanya exchange A for B: A diserahkan, B diterima. Mantel hitam diserahkan, jadi black coat ditulis sesudah exchanges. Mantel cokelat diterima, jadi brown coat ditulis sesudah for.",
+    "whyWrong": {
+      "The customer exchanges the brown coat for a black coat.": "Kata exchange sudah cocok, tetapi arahnya terbalik. Barang sesudah exchanges adalah yang diserahkan, jadi di kalimat ini pelanggan menyerahkan mantel cokelat.",
+      "The customer returns the black coat for a refund.": "Mantel hitamnya memang diserahkan, tetapi for a refund berarti pelanggan mendapat uangnya kembali. Posisinya menyebut mantel cokelat sebagai gantinya."
+    },
+    "context": "Di toko pakaian: seorang penyelia mencatat kejadian di meja layanan."
+  },
+  {
+    "n": 7,
+    "h": "02ddb6e1a802b10f",
+    "concept": "vocab_shopping",
+    "format": "MCQ",
+    "prompt": "My microwave makes no heat. The store takes it back and gives me the same model. The new microwave is a ____.",
+    "options": [
+      "replacement",
+      "refund",
+      "coupon",
+      "warranty"
+    ],
+    "answer": "replacement",
+    "why": "Microwave lama diambil toko, lalu microwave baru dengan model yang sama diberikan. Barang yang mengganti barang lama disebut replacement (pengganti).",
+    "whyWrong": {
+      "refund": "Refund juga sering diberikan saat barang bermasalah, tetapi artinya uang yang dikembalikan. Yang diterima pembicara adalah microwave.",
+      "coupon": "Coupon adalah kupon, berupa kertas atau kode. Microwave baru adalah barangnya sendiri, bukan kupon.",
+      "warranty": "Warranty adalah garansi, yaitu janji perusahaan untuk mengurus barang yang bermasalah. Garansi bisa menjadi alasan toko memberi barang baru, tetapi microwave itu sendiri bukan garansi."
+    },
+    "context": "Di dapur kantor: seorang karyawan bercerita kepada rekannya."
+  },
+  {
+    "n": 8,
+    "h": "f6c2a42411eb9ec1",
+    "concept": "vocab_shopping",
+    "format": "MCQ",
+    "prompt": "The store takes back the fan, and the customer gets all her money back. The ____ is sixty dollars.",
+    "options": [
+      "refund",
+      "replacement",
+      "discount",
+      "warranty"
+    ],
+    "answer": "refund",
+    "why": "Pelanggan mendapat semua uangnya kembali (gets all her money back). Uang yang dikembalikan itu disebut refund, dan jumlahnya enam puluh dolar.",
+    "whyWrong": {
+      "replacement": "Replacement adalah barang pengganti. Kipasnya diambil toko, tetapi yang diterima pelanggan adalah uang, bukan kipas lain.",
+      "discount": "Discount adalah potongan harga saat membeli. Di sini pembeliannya sudah terjadi, dan seluruh uangnya kembali.",
+      "warranty": "Warranty adalah garansi. Garansi menjelaskan janji perusahaan tentang barangnya, bukan nama untuk uang yang diterima pelanggan."
+    },
+    "context": "Di toko peralatan rumah: seorang petugas menutup catatan hari itu."
+  },
+  {
+    "n": 9,
+    "h": "f2fa863b7b2bfbde",
+    "concept": "vocab_shopping",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"The store gives customers a replace for every defective radio.\"",
+    "options": [
+      "replace",
+      "gives",
+      "every",
+      "defective"
+    ],
+    "answer": "replace",
+    "why": "Sesudah a dibutuhkan kata benda (noun) yang menamai barangnya. Replace adalah kata kerja (verb) yang berarti mengganti. Kata bendanya replacement (pengganti), jadi: gives customers a replacement.",
+    "whyWrong": {
+      "gives": "Gives cocok dengan the store, yaitu satu toko, dan artinya memberi. Bagian ini sudah benar.",
+      "every": "Every berarti setiap dan diikuti kata benda tunggal. Di sini ada radio tanpa -s, jadi every sudah tepat.",
+      "defective": "Defective adalah kata sifat (adjective) yang berarti cacat. Letaknya tepat di depan radio, benda yang diterangkannya, jadi sudah benar."
+    },
+    "context": "Di papan layanan toko: seorang pegawai membaca ulang tulisannya."
+  },
+  {
+    "n": 10,
+    "h": "8a533979c9a688f9",
+    "concept": "vocab_shopping",
+    "format": "TYPE",
+    "prompt": "Ketik satu kata benda (noun) Inggris yang berarti \"uang yang dikembalikan\" (huruf pertama r, enam huruf): The concert is off, so every customer gets a ____ of thirty dollars.",
+    "answer": "refund",
+    "why": "Konsernya batal (is off), jadi uang tiga puluh dolar dikembalikan kepada tiap pelanggan. Uang yang dikembalikan disebut refund. Kata a di depannya menunjukkan bahwa di sini refund dipakai sebagai kata benda (noun).",
+    "context": "Di loket gedung konser: sebuah pesan muncul di layar."
+  },
+  {
+    "n": 11,
+    "h": "3b48fe79e0ad9607",
+    "concept": "vocab_shopping",
+    "format": "MCQ",
+    "prompt": "This printer has a two-year ____. During that time, the company repairs or replaces it at no cost.",
+    "options": [
+      "warranty",
+      "refund",
+      "delivery",
+      "receipt"
+    ],
+    "answer": "warranty",
+    "why": "Selama dua tahun perusahaan memperbaiki atau mengganti printer tanpa biaya. Janji tertulis seperti ini disebut warranty (garansi).",
+    "whyWrong": {
+      "refund": "Refund adalah uang yang dikembalikan. Kalimat ini menyebut perbaikan dan penggantian printer selama dua tahun, bukan uang yang kembali.",
+      "delivery": "Delivery adalah pengiriman. Pengiriman printer biasanya selesai dalam hitungan hari, dan tugasnya mengantar, bukan memperbaiki.",
+      "receipt": "Receipt adalah struk atau bukti pembayaran. Struk sering diminta saat klaim, tetapi yang berlaku dua tahun dan berisi janji perbaikan adalah hal lain."
+    },
+    "context": "Di toko komputer: seorang petugas menjelaskan isi sebuah kartu."
+  },
+  {
+    "n": 12,
+    "h": "87a5bd51930a869f",
+    "concept": "vocab_shopping",
+    "format": "MCQ",
+    "prompt": "These two tickets are for Monday, but I am busy on Monday. Please ____ them for two Tuesday tickets.",
+    "options": [
+      "exchange",
+      "cancel",
+      "confirm",
+      "print"
+    ],
+    "answer": "exchange",
+    "why": "Tiket Senin diserahkan, dan tiket Selasa diterima sebagai gantinya. Menukar disebut exchange, dengan pola exchange A for B: menukar A dengan B.",
+    "whyWrong": {
+      "cancel": "Cancel berarti membatalkan. Pembicara memang tidak bisa datang pada hari Senin, tetapi for two Tuesday tickets menunjukkan bahwa ia ingin tiket lain, bukan hanya pembatalan.",
+      "confirm": "Confirm berarti mengonfirmasi. Mengonfirmasi tiket Senin justru membuat jadwalnya tetap, padahal pembicara sibuk pada hari itu.",
+      "print": "Print berarti mencetak. Mencetak tiket Senin tidak mengubahnya menjadi tiket Selasa."
+    },
+    "context": "Di loket museum: seorang pengunjung meletakkan dua lembar kertas di meja."
+  },
+  {
+    "n": 13,
+    "h": "0e9a9b83a8030cdc",
+    "concept": "vocab_shopping",
+    "format": "MCQ",
+    "prompt": "Please ____ the defective items to our warehouse in this box. Our supplier needs them back.",
+    "options": [
+      "return",
+      "replace",
+      "exchange",
+      "assist"
+    ],
+    "answer": "return",
+    "why": "Dua petunjuknya adalah to our warehouse (ke gudang kami) dan needs them back (membutuhkannya kembali). Mengembalikan barang ke suatu tempat disebut return, dengan pola return A to B.",
+    "whyWrong": {
+      "replace": "Replace berarti mengganti dan umumnya memakai with: replace A with B. Kalimat ini menyebut tujuan barang (to our warehouse), jadi barangnya dikirim balik, bukan diganti.",
+      "exchange": "Exchange berarti menukar dan sering memakai for: exchange A for B. Tidak ada barang lain yang diterima di kalimat ini, hanya barang cacat yang kembali ke gudang.",
+      "assist": "Assist berarti membantu, dan yang dibantu biasanya orang. Barang cacat tidak dibantu ke gudang."
+    },
+    "context": "Di ruang belakang toko: seorang manajer memberi petunjuk kepada timnya."
+  },
+  {
+    "n": 14,
+    "h": "be5d3223f2f8bb4d",
+    "concept": "vocab_shopping",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: toko mengembalikan uang pelanggan.",
+    "options": [
+      "The store gives the customer a refund.",
+      "The store gives the customer a replacement.",
+      "The store gives the customer a receipt."
+    ],
+    "answer": "The store gives the customer a refund.",
+    "why": "Uang yang dikembalikan disebut refund, sebuah kata benda (noun). Jadi gives the customer a refund berarti memberi pelanggan uangnya kembali.",
+    "whyWrong": {
+      "The store gives the customer a replacement.": "Replacement adalah barang pengganti. Kalimat ini berarti pelanggan menerima barang lain, padahal posisinya menyebut uang.",
+      "The store gives the customer a receipt.": "Receipt adalah struk atau bukti pembayaran. Pelanggan yang menerima struk belum tentu mendapat uangnya kembali."
+    },
+    "context": "Di toko buku: seorang pegawai mengisi laporan singkat."
+  },
+  {
+    "n": 15,
+    "h": "1f3e384775b86233",
+    "concept": "vocab_shopping",
+    "format": "WHY",
+    "prompt": "Seorang teknisi membuang baterai lama, lalu memasang baterai lain. Kenapa ia menulis \"I replace the battery.\" dan bukan \"I repair the battery.\"?",
+    "options": [
+      "Karena replace berarti mengganti dengan yang lain, sedangkan repair berarti memperbaiki yang lama",
+      "Karena replace dipakai untuk benda kecil, sedangkan repair untuk benda besar",
+      "Karena replace berarti memeriksa barang, sedangkan repair berarti membeli barang"
+    ],
+    "answer": "Karena replace berarti mengganti dengan yang lain, sedangkan repair berarti memperbaiki yang lama",
+    "why": "Hasil dua tindakan ini beda. Dengan repair, baterai yang sama diperbaiki lalu tetap dipakai. Dengan replace, baterai lama tidak dipakai lagi dan baterai lain mengambil tempatnya. Teknisi ini membuang yang lama, jadi replace yang cocok.",
+    "whyWrong": {
+      "Karena replace dipakai untuk benda kecil, sedangkan repair untuk benda besar": "Ukuran benda tidak menentukan pilihan ini. Mesin besar bisa diganti, dan jam tangan kecil bisa diperbaiki.",
+      "Karena replace berarti memeriksa barang, sedangkan repair berarti membeli barang": "Memeriksa adalah inspect dan membeli adalah buy. Replace dan repair sama-sama tindakan untuk mengatasi barang bermasalah, dengan cara yang berbeda."
+    },
+    "context": "Di pusat servis: catatan kerja hari itu sedang diperiksa."
+  },
+  {
+    "n": 16,
+    "h": "3d7994ecf6d8381b",
+    "concept": "vocab_shopping",
+    "format": "MCQ",
+    "prompt": "The shoes are eighty dollars, but members pay only sixty dollars. Members get a ____ of twenty dollars.",
+    "options": [
+      "discount",
+      "fee",
+      "receipt",
+      "delivery"
+    ],
+    "answer": "discount",
+    "why": "Anggota membayar enam puluh dolar, bukan delapan puluh. Selisih dua puluh dolar itu adalah potongan harga, yaitu discount.",
+    "whyWrong": {
+      "fee": "Fee adalah biaya yang harus dibayar, misalnya untuk sebuah jasa. Biaya membuat pengeluaran bertambah, padahal anggota di sini membayar lebih sedikit.",
+      "receipt": "Receipt adalah struk atau bukti pembayaran. Anggota mungkin menerima struk, tetapi dua puluh dolar itu selisih harganya, bukan struknya.",
+      "delivery": "Delivery adalah pengiriman. Kalimat ini membandingkan dua jumlah uang dan tidak menyebut barang yang diantar."
+    },
+    "context": "Di toko olahraga: seorang petugas menjelaskan keuntungan kartu anggota."
+  },
+  {
+    "n": 17,
+    "h": "094d66ed1a4e3d58",
+    "concept": "vocab_shopping",
+    "format": "MCQ",
+    "prompt": "Please cut this ____ out of the newspaper and show it to the waiter. Your lunch is then five dollars cheaper.",
+    "options": [
+      "coupon",
+      "receipt",
+      "discount",
+      "invoice"
+    ],
+    "answer": "coupon",
+    "why": "Benda ini digunting dari koran, ditunjukkan kepada pelayan, lalu makan siang jadi lebih murah. Kupon seperti ini disebut coupon.",
+    "whyWrong": {
+      "receipt": "Receipt juga berupa kertas, tetapi ia bukti pembayaran yang diberikan sesudah membayar. Struk tidak digunting dari koran untuk mendapat harga lebih murah.",
+      "discount": "Discount adalah potongan harganya, yaitu lima dolar itu. Potongan harga tidak bisa digunting dari koran; yang digunting adalah kertas untuk mendapatkannya.",
+      "invoice": "Invoice adalah tagihan yang meminta pembayaran. Tagihan tidak membuat makan siang lebih murah."
+    },
+    "context": "Di halaman iklan koran: sebuah restoran menyapa pembaca."
+  },
+  {
+    "n": 18,
+    "h": "ede686f857c8a265",
+    "concept": "vocab_shopping",
+    "format": "MCQ",
+    "prompt": "The prize is a travel ____ for fifty dollars. The winner uses it like cash at our agency.",
+    "options": [
+      "voucher",
+      "receipt",
+      "catalog",
+      "invoice"
+    ],
+    "answer": "voucher",
+    "why": "Hadiahnya bernilai lima puluh dolar dan dipakai seperti uang tunai (like cash). Kertas atau kode pengganti uang seperti ini disebut voucher.",
+    "whyWrong": {
+      "receipt": "Receipt adalah bukti bahwa sebuah pembayaran sudah terjadi. Pemenang membutuhkan sesuatu untuk membayar, bukan bukti pembayaran.",
+      "catalog": "Catalog adalah daftar barang atau layanan. Katalog perjalanan bisa membantu pemenang memilih, tetapi tidak bisa dipakai seperti uang tunai.",
+      "invoice": "Invoice adalah tagihan, jadi ia meminta uang dari penerimanya. Hadiah ini justru memberi pemenang nilai lima puluh dolar."
+    },
+    "context": "Di kantor agen perjalanan: seorang manajer mengumumkan hasil undian."
+  },
+  {
+    "n": 19,
+    "h": "19af0e53c5215fc3",
+    "concept": "vocab_shopping",
+    "format": "MCQ",
+    "prompt": "This coupon is not ____ after June 30, so please use it this week.",
+    "options": [
+      "valid",
+      "expensive",
+      "faulty",
+      "empty"
+    ],
+    "answer": "valid",
+    "why": "Kupon punya batas waktu. Sesudah 30 Juni kupon ini tidak bisa dipakai lagi. Keadaan masih berlaku disebut valid, jadi not valid berarti tidak berlaku.",
+    "whyWrong": {
+      "expensive": "Expensive berarti mahal. Kata ini menjelaskan harga barang, sedangkan kalimat ini bicara tentang batas waktu pemakaian kupon.",
+      "faulty": "Faulty berarti rusak atau cacat, dan biasanya menjelaskan alat atau mesin. Tanggal 30 Juni bukan sebab kupon menjadi rusak atau tidak rusak.",
+      "empty": "Empty berarti kosong, misalnya untuk rak atau kotak. Kupon tidak punya isi yang habis pada tanggal tertentu."
+    },
+    "context": "Di surel dari sebuah toko: pesan singkat untuk pelanggan."
+  },
+  {
+    "n": 20,
+    "h": "555d737b3cc16684",
+    "concept": "vocab_shopping",
+    "format": "MCQ",
+    "prompt": "These coupons ____ on Friday, so they are not valid on Saturday.",
+    "options": [
+      "expire",
+      "arrive",
+      "confirm",
+      "deliver"
+    ],
+    "answer": "expire",
+    "why": "Pada hari Sabtu kuponnya sudah tidak berlaku (not valid), jadi hari Jumat adalah hari terakhirnya. Berakhir masa berlakunya disebut expire.",
+    "whyWrong": {
+      "arrive": "Arrive berarti datang atau tiba. Kupon yang baru tiba pada hari Jumat biasanya masih bisa dipakai pada hari Sabtu, jadi sebab-akibatnya tidak cocok.",
+      "confirm": "Confirm berarti mengonfirmasi, dan pelakunya biasanya orang. Kalimat ini membutuhkan kata yang menjelaskan kenapa kupon tidak berlaku lagi.",
+      "deliver": "Deliver berarti mengantarkan barang, dan pelakunya biasanya orang atau perusahaan. Kupon tidak mengantarkan sesuatu, dan pengantaran tidak mengakhiri masa berlaku."
+    },
+    "context": "Di supermarket: seorang petugas memeriksa setumpuk kertas kecil."
+  },
+  {
+    "n": 21,
+    "h": "17d55581e04e180a",
+    "concept": "vocab_shopping",
+    "format": "WHY",
+    "prompt": "Kenapa \"The receipt shows my payment.\" wajar, tetapi \"The coupon shows my payment.\" janggal?",
+    "options": [
+      "Karena receipt adalah bukti sudah membayar, sedangkan coupon adalah kupon untuk mendapat potongan atau keuntungan lain",
+      "Karena receipt adalah daftar barang yang dijual toko, sedangkan coupon adalah uang tunai",
+      "Karena receipt dipakai oleh kasir, sedangkan coupon dipakai oleh pemasok"
+    ],
+    "answer": "Karena receipt adalah bukti sudah membayar, sedangkan coupon adalah kupon untuk mendapat potongan atau keuntungan lain",
+    "why": "Keduanya sering berupa kertas kecil dari toko, tetapi waktunya beda. Receipt kamu terima sesudah membayar, dan isinya mencatat pembayaran itu. Coupon kamu pakai saat membeli untuk mendapat potongan atau keuntungan lain.",
+    "whyWrong": {
+      "Karena receipt adalah daftar barang yang dijual toko, sedangkan coupon adalah uang tunai": "Daftar barang yang dijual adalah catalog, dan uang tunai adalah cash. Receipt mencatat apa yang sudah kamu bayar, dan coupon biasanya memberi potongan atau keuntungan lain.",
+      "Karena receipt dipakai oleh kasir, sedangkan coupon dipakai oleh pemasok": "Receipt biasanya diberikan kasir kepada pembeli, dan coupon juga dipakai pembeli. Pemasok (supplier) menyediakan barang untuk toko, bukan pemakai kuponnya."
+    },
+    "context": "Di bagian keuangan kantor: seorang karyawan menyusun berkas biaya makan."
+  },
+  {
+    "n": 22,
+    "h": "5ed14efa54508b84",
+    "concept": "vocab_shopping",
+    "format": "WHY",
+    "prompt": "Di sebuah toko buku, pelajar langsung membayar lebih sedikit di kasir. Kenapa papan di sana menulis \"Students get a discount.\" dan bukan \"Students get a refund.\"?",
+    "options": [
+      "Karena discount mengurangi jumlah yang dibayar, sedangkan refund mengembalikan uang yang sudah dibayar",
+      "Karena discount diberikan untuk buku, sedangkan refund diberikan untuk pakaian",
+      "Karena discount harus diminta dengan surat, sedangkan refund diberikan tanpa diminta"
+    ],
+    "answer": "Karena discount mengurangi jumlah yang dibayar, sedangkan refund mengembalikan uang yang sudah dibayar",
+    "why": "Keduanya membuat uang pelanggan lebih hemat, tetapi waktunya beda. Discount berlaku saat membayar: jumlahnya langsung berkurang. Refund terjadi sesudah membayar: uang yang sudah diserahkan kembali kepada pelanggan.",
+    "whyWrong": {
+      "Karena discount diberikan untuk buku, sedangkan refund diberikan untuk pakaian": "Jenis barang tidak membedakan dua kata ini. Buku dan pakaian sama-sama bisa mendapat potongan harga atau pengembalian uang.",
+      "Karena discount harus diminta dengan surat, sedangkan refund diberikan tanpa diminta": "Cara memintanya tergantung aturan toko dan bukan bagian dari arti kedua kata. Artinya sendiri berbeda pada kapan uangnya berkurang atau kembali."
+    },
+    "context": "Di toko buku dekat kampus: seorang pegawai baru membaca papan di dinding."
+  },
+  {
+    "n": 23,
+    "h": "f4955b116386ae52",
+    "concept": "vocab_shopping",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: pelanggan mendapat potongan harga sepuluh persen.",
+    "options": [
+      "Customers get a ten percent discount.",
+      "Customers get a ten percent refund.",
+      "Customers pay a ten percent tax."
+    ],
+    "answer": "Customers get a ten percent discount.",
+    "why": "Potongan harga disebut discount. A ten percent discount berarti harganya dikurangi sepuluh persen.",
+    "whyWrong": {
+      "Customers get a ten percent refund.": "Refund adalah uang yang dikembalikan sesudah pelanggan membayar. Posisinya menyebut potongan harga, bukan pengembalian uang.",
+      "Customers pay a ten percent tax.": "Tax adalah pajak, jadi pelanggan membayar lebih banyak. Potongan harga justru membuat pelanggan membayar lebih sedikit."
+    },
+    "context": "Di kantor pemasaran: seorang staf menyiapkan tulisan untuk poster."
+  },
+  {
+    "n": 24,
+    "h": "df2f00be48643342",
+    "concept": "vocab_shopping",
+    "format": "MCQ",
+    "prompt": "Only ____ get this discount. Please show your membership card to the clerk.",
+    "options": [
+      "members",
+      "suppliers",
+      "passengers",
+      "tenants"
+    ],
+    "answer": "members",
+    "why": "Petugas meminta membership card, yaitu kartu keanggotaan. Orang yang punya kartu itu adalah anggota, yaitu members.",
+    "whyWrong": {
+      "suppliers": "Suppliers adalah pemasok, yaitu pihak yang menyediakan barang untuk toko. Kartu keanggotaan toko dibuat untuk pelanggan, bukan untuk pemasok.",
+      "passengers": "Passengers adalah penumpang, misalnya di pesawat atau bus. Kalimat ini menyebut kartu keanggotaan, bukan tiket perjalanan.",
+      "tenants": "Tenants adalah penyewa, misalnya penyewa apartemen atau kantor. Menyewa tempat tidak sama dengan punya kartu keanggotaan toko."
+    },
+    "context": "Di pintu masuk toko grosir: sebuah papan berdiri di samping troli."
+  },
+  {
+    "n": 25,
+    "h": "1154aa6411709004",
+    "concept": "vocab_shopping",
+    "format": "MCQ",
+    "prompt": "The usual desks are too expensive for small offices. With this discount, the desks are ____ for them.",
+    "options": [
+      "affordable",
+      "unavailable",
+      "defective",
+      "heavy"
+    ],
+    "answer": "affordable",
+    "why": "Meja yang biasa terlalu mahal (too expensive), tetapi ada potongan harga. Dengan potongan itu, kantor kecil mampu membelinya. Harga yang terjangkau disebut affordable.",
+    "whyWrong": {
+      "unavailable": "Unavailable berarti tidak tersedia. Potongan harga membuat meja lebih mudah dibeli, bukan membuatnya tidak ada.",
+      "defective": "Defective berarti cacat. Potongan harga mengubah jumlah yang dibayar, bukan keadaan mejanya.",
+      "heavy": "Heavy berarti berat. Berat meja tetap sama walaupun harganya turun."
+    },
+    "context": "Di pameran perabot: seorang penjual berbicara dengan pemilik usaha."
+  },
+  {
+    "n": 26,
+    "h": "2512c45a7c403710",
+    "concept": "vocab_shopping",
+    "format": "MCQ",
+    "prompt": "Please ____ your voucher at the front desk. The clerk then gives you a gift bag.",
+    "options": [
+      "redeem",
+      "repair",
+      "install",
+      "hire"
+    ],
+    "answer": "redeem",
+    "why": "Voucher diserahkan di meja depan, lalu kamu menerima tas hadiah. Memakai voucher untuk mendapat isinya disebut redeem (menebus).",
+    "whyWrong": {
+      "repair": "Repair berarti memperbaiki barang yang rusak. Voucher ini tidak rusak, dan hadiahnya diberikan karena vouchernya dipakai.",
+      "install": "Install berarti memasang, misalnya alat atau program komputer. Voucher diserahkan kepada petugas, bukan dipasang.",
+      "hire": "Hire berarti mempekerjakan, jadi yang di-hire biasanya orang. Voucher tidak bisa dipekerjakan di meja depan."
+    },
+    "context": "Di hotel: selembar kertas petunjuk ada di kamar tamu."
+  },
+  {
+    "n": 27,
+    "h": "993a261d1b6be5d7",
+    "concept": "vocab_shopping",
+    "format": "TYPE",
+    "prompt": "Ketik satu kata benda (noun) Inggris yang berarti \"potongan harga\" (huruf pertama d, delapan huruf): These chairs are fifty dollars today, not seventy dollars. The ____ is twenty dollars.",
+    "answer": "discount",
+    "why": "Kursinya biasanya tujuh puluh dolar, tetapi hari ini lima puluh. Selisih dua puluh dolar itu potongan harganya, yaitu discount.",
+    "context": "Di toko perabot: seorang penjual berbicara dengan pembeli."
+  },
+  {
+    "n": 28,
+    "h": "50557d89136de524",
+    "concept": "vocab_shopping",
+    "format": "MCQ",
+    "prompt": "We have fifty office chairs in the warehouse, so the chairs are in ____.",
+    "options": [
+      "stock",
+      "cash",
+      "size",
+      "debt"
+    ],
+    "answer": "stock",
+    "why": "Ada lima puluh kursi di gudang, jadi persediaannya ada. Persediaan disebut stock, dan in stock berarti ada di persediaan.",
+    "whyWrong": {
+      "cash": "Cash berarti uang tunai. In cash dipakai untuk cara membayar, sedangkan kalimat ini menyebut jumlah kursi di gudang.",
+      "size": "Size berarti ukuran. Lima puluh adalah jumlah kursinya, bukan ukurannya, dan are in size bukan ungkapan yang lazim untuk barang yang ada di gudang.",
+      "debt": "Debt berarti utang. In debt berarti punya utang dan biasanya menjelaskan orang atau perusahaan, bukan kursi di gudang."
+    },
+    "context": "Lewat telepon: seorang penjual menjawab pertanyaan dari sebuah kantor."
+  },
+  {
+    "n": 29,
+    "h": "ff10fa3033be67f2",
+    "concept": "vocab_shopping",
+    "format": "MCQ",
+    "prompt": "The shelves are empty. The blue lamps are ____, but more lamps arrive on Thursday.",
+    "options": [
+      "out of stock",
+      "in stock",
+      "on the shelves",
+      "at the checkout"
+    ],
+    "answer": "out of stock",
+    "why": "Raknya kosong, dan lampu berikutnya baru tiba hari Kamis. Jadi persediaannya sekarang habis, yaitu out of stock.",
+    "whyWrong": {
+      "in stock": "In stock berarti persediaannya ada. Rak yang kosong dan kabar bahwa lampu baru tiba hari Kamis menunjukkan keadaan sebaliknya.",
+      "on the shelves": "On the shelves berarti di rak. Kalimat pertama sudah memberi tahu bahwa raknya kosong, jadi lampunya tidak ada di sana.",
+      "at the checkout": "At the checkout berarti di tempat pembayaran. Rak kosong tidak menunjukkan bahwa lampunya ada di sana, dan kabar tentang hari Kamis bicara soal persediaan."
+    },
+    "context": "Di toko lampu: seorang petugas menjawab pertanyaan pengunjung."
+  },
+  {
+    "n": 30,
+    "h": "296bfb2576d23924",
+    "concept": "vocab_shopping",
+    "format": "MCQ",
+    "prompt": "We have no more tents of this size, so this size is ____ at our store.",
+    "options": [
+      "unavailable",
+      "available",
+      "affordable",
+      "careful"
+    ],
+    "answer": "unavailable",
+    "why": "Tenda ukuran ini sudah tidak ada di toko (no more tents). Keadaan tidak tersedia disebut unavailable. Bagian un- di depan memberi arti tidak: available tersedia, unavailable tidak tersedia.",
+    "whyWrong": {
+      "available": "Available berarti tersedia. Kalimat ini berkata no more tents, jadi tendanya justru tidak ada.",
+      "affordable": "Affordable berarti terjangkau harganya. Tenda yang habis tidak menjadi lebih murah atau lebih mahal karena itu.",
+      "careful": "Careful berarti berhati-hati, dan biasanya menjelaskan orang. Ukuran tenda tidak bisa berhati-hati."
+    },
+    "context": "Di toko alat kemah: seorang petugas memeriksa layar komputernya."
+  },
+  {
+    "n": 31,
+    "h": "b56cd288e509e9d3",
+    "concept": "vocab_shopping",
+    "format": "MCQ",
+    "prompt": "All our clerks are with other customers now. Please wait here. A clerk is ____ in five minutes.",
+    "options": [
+      "available",
+      "in stock",
+      "defective",
+      "empty"
+    ],
+    "answer": "available",
+    "why": "Sekarang semua petugas sibuk, tetapi lima menit lagi satu petugas punya waktu. Untuk orang, available berarti ada waktu dan siap membantu.",
+    "whyWrong": {
+      "in stock": "In stock juga berarti ada, tetapi untuk barang persediaan. Petugas adalah orang, bukan barang di gudang.",
+      "defective": "Defective berarti cacat dan biasanya menjelaskan barang. Pelanggan diminta menunggu petugas yang siap membantu.",
+      "empty": "Empty berarti kosong, misalnya untuk kursi atau rak. Untuk orang yang punya waktu, kata itu tidak dipakai."
+    },
+    "context": "Di toko telepon: seorang penyelia menyapa orang yang baru masuk."
+  },
+  {
+    "n": 32,
+    "h": "e6286fb2244cf907",
+    "concept": "vocab_shopping",
+    "format": "MCQ",
+    "prompt": "Only five umbrellas are in stock, but fifty customers want one. There is a ____ of umbrellas.",
+    "options": [
+      "shortage",
+      "discount",
+      "receipt",
+      "satisfaction"
+    ],
+    "answer": "shortage",
+    "why": "Ada lima payung untuk lima puluh pelanggan, jadi jumlahnya kurang. Keadaan kekurangan disebut shortage. Polanya a shortage of umbrellas: kekurangan payung.",
+    "whyWrong": {
+      "discount": "Discount adalah potongan harga. Kalimat ini membandingkan jumlah payung dengan jumlah pelanggan, bukan harga.",
+      "receipt": "Receipt adalah struk atau bukti pembayaran. Lima puluh pelanggan itu baru ingin membeli, dan yang diceritakan adalah jumlah payungnya.",
+      "satisfaction": "Satisfaction adalah kepuasan. Empat puluh lima pelanggan yang tidak mendapat payung kemungkinan justru tidak puas."
+    },
+    "context": "Di toko dekat stasiun: hujan turun sejak pagi."
+  },
+  {
+    "n": 33,
+    "h": "5c1719936d5d9628",
+    "concept": "vocab_shopping",
+    "format": "MCQ",
+    "prompt": "The manager checks the ____ every month. It is a list of all the items in stock.",
+    "options": [
+      "inventory",
+      "receipt",
+      "warranty",
+      "coupon"
+    ],
+    "answer": "inventory",
+    "why": "Kalimat kedua menjelaskan bendanya: daftar semua barang yang ada di persediaan. Daftar atau seluruh persediaan seperti ini disebut inventory (inventaris).",
+    "whyWrong": {
+      "receipt": "Receipt juga memuat daftar barang, tetapi hanya barang yang dibayar dalam satu pembelian. Daftar di kalimat ini memuat semua barang di persediaan.",
+      "warranty": "Warranty adalah garansi, yaitu janji tentang perbaikan atau penggantian barang. Isinya bukan daftar semua persediaan toko.",
+      "coupon": "Coupon adalah kupon untuk mendapat potongan atau keuntungan lain. Kupon tidak mencatat semua barang di persediaan."
+    },
+    "context": "Di gudang toko: seorang pegawai baru mengikuti pelatihan."
+  },
+  {
+    "n": 34,
+    "h": "da83c5544845db40",
+    "concept": "vocab_shopping",
+    "format": "WHY",
+    "prompt": "Rak toko kosong, tetapi masih ada dua puluh lampu di gudang toko itu. Kenapa petugas tetap bisa berkata \"The lamps are in stock.\"?",
+    "options": [
+      "Karena stock berarti persediaan, dan barang di gudang juga termasuk persediaan",
+      "Karena in stock berarti barangnya baru saja dibeli pelanggan",
+      "Karena in stock berarti barangnya sedang dibuat di pabrik"
+    ],
+    "answer": "Karena stock berarti persediaan, dan barang di gudang juga termasuk persediaan",
+    "why": "In stock tidak berarti \"ada di rak\". Stock adalah persediaan toko, baik yang dipajang maupun yang disimpan. Selama toko masih punya lampu di gudangnya, lampu itu in stock.",
+    "whyWrong": {
+      "Karena in stock berarti barangnya baru saja dibeli pelanggan": "Barang yang sudah dibeli pelanggan keluar dari persediaan toko. In stock menjelaskan barang yang masih dimiliki toko untuk dijual.",
+      "Karena in stock berarti barangnya sedang dibuat di pabrik": "Barang yang sedang dibuat belum menjadi persediaan toko. Dua puluh lampu itu sudah ada di gudang, dan itulah yang disebut in stock."
+    },
+    "context": "Di toko lampu: seorang pengunjung menunjuk rak dan bertanya kepada petugas."
+  },
+  {
+    "n": 35,
+    "h": "49ec0244903cfc81",
+    "concept": "vocab_shopping",
+    "format": "WHY",
+    "prompt": "Kenapa pembeli lebih senang membaca \"The jackets are in stock.\" daripada \"The jackets are out of stock.\"?",
+    "options": [
+      "Karena in stock berarti persediaannya ada, sedangkan out of stock berarti persediaannya habis",
+      "Karena in stock berarti jaketnya murah, sedangkan out of stock berarti jaketnya mahal",
+      "Karena in stock berarti jaketnya baru, sedangkan out of stock berarti jaketnya cacat"
+    ],
+    "answer": "Karena in stock berarti persediaannya ada, sedangkan out of stock berarti persediaannya habis",
+    "why": "Dua kalimat ini hanya berbeda pada in dan out of, tetapi artinya berlawanan. In stock: jaketnya ada dan bisa dibeli. Out of stock: persediaannya habis, jadi pembeli perlu menunggu atau mencari di tempat lain.",
+    "whyWrong": {
+      "Karena in stock berarti jaketnya murah, sedangkan out of stock berarti jaketnya mahal": "Stock berarti persediaan, bukan harga. Jaket yang ada di persediaan bisa murah atau mahal.",
+      "Karena in stock berarti jaketnya baru, sedangkan out of stock berarti jaketnya cacat": "Barang yang cacat disebut defective atau faulty. In stock dan out of stock hanya memberi tahu apakah persediaannya ada."
+    },
+    "context": "Di situs sebuah toko: seorang karyawan memeriksa halaman pakaian."
+  },
+  {
+    "n": 36,
+    "h": "a29bd4fc7b3cba89",
+    "concept": "vocab_shopping",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: sepatu ini tersedia dalam tiga ukuran.",
+    "options": [
+      "These shoes are available in three sizes.",
+      "These shoes are unavailable in three sizes.",
+      "These shoes are affordable in three sizes."
+    ],
+    "answer": "These shoes are available in three sizes.",
+    "why": "Tersedia disebut available, sebuah kata sifat (adjective). Available in three sizes berarti ada pilihan tiga ukuran.",
+    "whyWrong": {
+      "These shoes are unavailable in three sizes.": "Bagian un- di depan memberi arti tidak, jadi unavailable berarti tidak tersedia. Kalimat ini berkata bahwa tiga ukuran justru tidak ada.",
+      "These shoes are affordable in three sizes.": "Affordable berarti terjangkau harganya. Posisinya bicara tentang ada atau tidaknya ukuran, bukan tentang harga."
+    },
+    "context": "Di kantor toko sepatu: seorang staf menulis keterangan untuk katalog."
+  },
+  {
+    "n": 37,
+    "h": "f5a03980fbb8c4bb",
+    "concept": "vocab_shopping",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: barang ini habis di toko ini, tetapi ada di cabang kami yang lain.",
+    "options": [
+      "The item is out of stock here, but it is available at our other branch.",
+      "The item is in stock here, but it is unavailable at our other branch.",
+      "The item is out of stock here, and it is unavailable at our other branch."
+    ],
+    "answer": "The item is out of stock here, but it is available at our other branch.",
+    "why": "Ada dua keadaan yang berlawanan. Di toko ini persediaannya habis (out of stock), dan di cabang lain barangnya tersedia (available). Kata but menghubungkan dua keadaan yang berlawanan itu.",
+    "whyWrong": {
+      "The item is in stock here, but it is unavailable at our other branch.": "Tempatnya terbalik. Kalimat ini berkata bahwa barangnya ada di toko ini dan tidak ada di cabang lain.",
+      "The item is out of stock here, and it is unavailable at our other branch.": "Bagian pertamanya cocok, tetapi unavailable berarti tidak tersedia. Kalimat ini berkata bahwa barangnya tidak ada di kedua tempat."
+    },
+    "context": "Di toko elektronik: seorang petugas menulis pesan untuk pelanggan."
+  },
+  {
+    "n": 38,
+    "h": "4a6b8a4e87359626",
+    "concept": "vocab_shopping",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"The red bags are out of stocks, but the blue bags are available.\"",
+    "options": [
+      "stocks",
+      "red bags",
+      "blue",
+      "available"
+    ],
+    "answer": "stocks",
+    "why": "Ungkapan untuk persediaan yang habis adalah out of stock, dengan stock tanpa -s, walaupun barangnya banyak. Bentuk jamaknya sudah terlihat pada bags, bukan pada stock.",
+    "whyWrong": {
+      "red bags": "Red adalah kata sifat (adjective) di depan bags, dan bags memakai -s karena tasnya lebih dari satu. Urutan dan bentuknya sudah benar.",
+      "blue": "Blue adalah kata sifat (adjective) yang menerangkan bags. Kata sifat bahasa Inggris tidak diberi -s, jadi blue bags sudah benar.",
+      "available": "Available adalah kata sifat (adjective) yang berarti tersedia. Sesudah are kata ini menjelaskan keadaan tas biru, jadi sudah benar."
+    },
+    "context": "Di situs toko tas: seorang penyunting memeriksa sebuah pesan."
+  },
+  {
+    "n": 39,
+    "h": "1f61b4a3775f6de3",
+    "concept": "vocab_shopping",
+    "format": "TYPE",
+    "prompt": "Ketik satu kata sifat (adjective) Inggris yang berarti \"tersedia\" (huruf pertama a, sembilan huruf): We have large shirts at both stores, so they are ____ for you today.",
+    "answer": "available",
+    "why": "Kemeja besar ada di kedua toko, jadi pelanggan bisa membelinya hari ini. Keadaan tersedia disebut available. Letaknya sesudah are karena kata sifat (adjective) ini menjelaskan keadaan kemejanya.",
+    "context": "Lewat obrolan daring: petugas toko pakaian membalas pesan pelanggan."
+  },
+  {
+    "n": 40,
+    "h": "bd6b5951f0c97aee",
+    "concept": "vocab_shopping",
+    "format": "MCQ",
+    "prompt": "This new clock is ____. It stops every hour, so I want a refund.",
+    "options": [
+      "faulty",
+      "popular",
+      "careful",
+      "affordable"
+    ],
+    "answer": "faulty",
+    "why": "Jam seharusnya terus berjalan, tetapi jam ini berhenti tiap jam. Barang yang tidak bekerja dengan baik disebut faulty, sebuah kata sifat (adjective).",
+    "whyWrong": {
+      "popular": "Popular berarti disukai banyak orang. Jam yang terus berhenti bukan alasan orang menyukainya, dan pembicara malah ingin uangnya kembali.",
+      "careful": "Careful berarti berhati-hati, dan biasanya menjelaskan orang. Jam yang berhenti tidak sedang berhati-hati.",
+      "affordable": "Affordable berarti terjangkau harganya. Jam ini mungkin murah, tetapi yang dikeluhkan adalah jamnya berhenti, bukan harganya."
+    },
+    "context": "Di toko jam: seorang pembeli datang lagi sesudah dua hari."
+  },
+  {
+    "n": 41,
+    "h": "c695544889d08099",
+    "concept": "vocab_shopping",
+    "format": "MCQ",
+    "prompt": "The box has only three desk legs, but the desk needs four. One leg is ____.",
+    "options": [
+      "missing",
+      "available",
+      "extra",
+      "heavy"
+    ],
+    "answer": "missing",
+    "why": "Meja butuh empat kaki, tetapi di kotak hanya ada tiga. Benda yang seharusnya ada tetapi tidak ada disebut missing (hilang atau kurang).",
+    "whyWrong": {
+      "available": "Available berarti tersedia. Kaki keempat justru tidak ada di kotak.",
+      "extra": "Extra berarti tambahan, jadi jumlahnya lebih dari yang dibutuhkan. Di sini jumlahnya kurang satu.",
+      "heavy": "Heavy berarti berat. Kalimat ini membandingkan jumlah kaki meja, bukan beratnya."
+    },
+    "context": "Di ruang kantor baru: dua karyawan merakit perabot."
+  },
+  {
+    "n": 42,
+    "h": "3787ab026b25e71e",
+    "concept": "vocab_shopping",
+    "format": "MCQ",
+    "prompt": "The glass tables often fall from the old truck. The ____ is serious because every table has a crack.",
+    "options": [
+      "damage",
+      "assistance",
+      "discount",
+      "inventory"
+    ],
+    "answer": "damage",
+    "why": "Meja kaca jatuh, lalu tiap meja punya retakan (crack). Kerusakan akibat kejadian seperti jatuh disebut damage, sebuah kata benda (noun).",
+    "whyWrong": {
+      "assistance": "Assistance berarti bantuan. Retakan pada tiap meja menunjukkan akibat jatuh, bukan pertolongan yang diberikan.",
+      "discount": "Discount adalah potongan harga. Barang retak kadang memang dijual lebih murah, tetapi kalimat ini menjelaskan keadaan mejanya, bukan harganya.",
+      "inventory": "Inventory adalah persediaan atau daftar barang. Persediaan tidak disebut serius karena retakan; yang serius adalah keadaan mejanya."
+    },
+    "context": "Di area bongkar muat: seorang penyelia berbicara dengan sopir."
+  },
+  {
+    "n": 43,
+    "h": "4cb75725cfa970c4",
+    "concept": "vocab_shopping",
+    "format": "MCQ",
+    "prompt": "A part inside these new phones is bad, so the screens stay black. The phones are ____.",
+    "options": [
+      "defective",
+      "affordable",
+      "courteous",
+      "valid"
+    ],
+    "answer": "defective",
+    "why": "Bagian dalam telepon baru itu bermasalah, sehingga layarnya tetap hitam. Barang yang cacat seperti ini disebut defective, sebuah kata sifat (adjective).",
+    "whyWrong": {
+      "affordable": "Affordable berarti terjangkau harganya. Kalimat ini menyebut bagian yang buruk dan layar hitam, bukan harga telepon.",
+      "courteous": "Courteous berarti sopan, dan biasanya menjelaskan orang atau sikapnya. Telepon tidak bisa bersikap sopan.",
+      "valid": "Valid berarti berlaku atau sah, misalnya untuk tiket atau kupon. Layar yang tetap hitam menunjukkan masalah pada alatnya, bukan masa berlakunya."
+    },
+    "context": "Di ruang pemeriksaan pabrik: seorang teknisi melapor kepada manajernya."
+  },
+  {
+    "n": 44,
+    "h": "c79e5f66d419e8f1",
+    "concept": "vocab_shopping",
+    "format": "WHY",
+    "prompt": "Kenapa \"There is damage to the table.\" memakai damage, bukan defective?",
+    "options": [
+      "Karena sesudah There is di kalimat ini dibutuhkan kata benda (noun), dan defective adalah kata sifat (adjective)",
+      "Karena damage adalah kata sifat (adjective), dan defective adalah kata benda (noun)",
+      "Karena defective dipakai untuk orang, sedangkan damage dipakai untuk barang"
+    ],
+    "answer": "Karena sesudah There is di kalimat ini dibutuhkan kata benda (noun), dan defective adalah kata sifat (adjective)",
+    "why": "There is to the table masih kosong: ada apa pada mejanya? Jawabannya harus nama sesuatu, yaitu kata benda (noun) damage (kerusakan). Defective (cacat) adalah kata sifat (adjective), jadi tugasnya menjelaskan benda: The table is defective.",
+    "whyWrong": {
+      "Karena damage adalah kata sifat (adjective), dan defective adalah kata benda (noun)": "Kelas katanya tertukar. Defective menjelaskan benda, seperti a defective table, jadi ia kata sifat. Damage di kalimat ini menamai kerusakannya, jadi ia kata benda.",
+      "Karena defective dipakai untuk orang, sedangkan damage dipakai untuk barang": "Defective umumnya justru dipakai untuk barang, misalnya defective radios. Yang membedakan dua kata ini di sini adalah kelas katanya."
+    },
+    "context": "Di kantor pengiriman: dua petugas memeriksa kalimat di sebuah laporan."
+  },
+  {
+    "n": 45,
+    "h": "fe36a665a1fb3958",
+    "concept": "vocab_shopping",
+    "format": "WHY",
+    "prompt": "Sebuah kotak seharusnya berisi enam gelas, tetapi isinya hanya lima gelas yang bagus. Kenapa pelanggan menulis \"One glass is missing.\" dan bukan \"One glass is defective.\"?",
+    "options": [
+      "Karena missing berarti tidak ada di tempat seharusnya, sedangkan defective berarti ada tetapi cacat",
+      "Karena missing berarti terlalu kecil, sedangkan defective berarti terlalu besar",
+      "Karena missing dipakai untuk satu barang, sedangkan defective dipakai untuk banyak barang"
+    ],
+    "answer": "Karena missing berarti tidak ada di tempat seharusnya, sedangkan defective berarti ada tetapi cacat",
+    "why": "Lima gelas yang ada semuanya bagus, jadi tidak ada gelas yang cacat. Masalahnya jumlahnya kurang satu. Untuk sesuatu yang seharusnya ada tetapi tidak ada, dipakai missing. Defective menjelaskan barang yang ada, tetapi cacat.",
+    "whyWrong": {
+      "Karena missing berarti terlalu kecil, sedangkan defective berarti terlalu besar": "Terlalu kecil adalah too small dan terlalu besar adalah too big. Missing bicara tentang barang yang tidak ada, dan defective tentang barang yang cacat.",
+      "Karena missing dipakai untuk satu barang, sedangkan defective dipakai untuk banyak barang": "Keduanya bisa dipakai untuk satu atau banyak barang, misalnya two glasses are missing dan one glass is defective. Jumlah barang bukan pembedanya."
+    },
+    "context": "Di rumah makan: seorang manajer menulis pesan kepada pemasok alat dapur."
+  },
+  {
+    "n": 46,
+    "h": "c06f9f9f6ecde76e",
+    "concept": "vocab_shopping",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: radio ini cacat, jadi kami memberi barang pengganti.",
+    "options": [
+      "This radio is defective, so we give a replacement.",
+      "This radio is defective, so we give a receipt.",
+      "This radio is available, so we give a replacement."
+    ],
+    "answer": "This radio is defective, so we give a replacement.",
+    "why": "Cacat disebut defective, dan barang pengganti disebut replacement. Kedua kata itu cocok dengan posisi yang diminta.",
+    "whyWrong": {
+      "This radio is defective, so we give a receipt.": "Defective sudah cocok, tetapi receipt adalah struk atau bukti pembayaran. Posisinya menyebut barang pengganti.",
+      "This radio is available, so we give a replacement.": "Replacement sudah cocok, tetapi available berarti tersedia. Kalimat ini tidak menyebut bahwa radionya cacat."
+    },
+    "context": "Di toko elektronik: seorang petugas mengisi kartu layanan."
+  },
+  {
+    "n": 47,
+    "h": "983e77184eab6cf5",
+    "concept": "vocab_shopping",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"There is damaged to both boxes because of the rain.\"",
+    "options": [
+      "damaged",
+      "both",
+      "boxes",
+      "because of"
+    ],
+    "answer": "damaged",
+    "why": "Sesudah There is di kalimat ini dibutuhkan nama sesuatu, yaitu kata benda (noun). Kerusakan adalah damage. Damaged menjelaskan benda yang rusak, seperti a damaged box, jadi yang benar: There is damage to both boxes.",
+    "whyWrong": {
+      "both": "Both berarti kedua dan diikuti kata benda jamak. Di sini ada boxes, jadi both sudah benar.",
+      "boxes": "Boxes memakai -es karena kotaknya dua, sesuai dengan both. Bentuknya sudah benar.",
+      "because of": "Because of diikuti kata benda untuk menyebut sebab. Di sini sebabnya the rain (hujan), jadi because of sudah tepat."
+    },
+    "context": "Di ruang penerimaan barang: seorang petugas menulis laporan sore."
+  },
+  {
+    "n": 48,
+    "h": "7b31018035ce2e03",
+    "concept": "vocab_shopping",
+    "format": "MCQ",
+    "prompt": "The ____ scans my items and takes my cash at the register.",
+    "options": [
+      "cashier",
+      "shopper",
+      "supplier",
+      "passenger"
+    ],
+    "answer": "cashier",
+    "why": "Petugas ini memindai barang dan menerima uang tunai di mesin kasir (register). Petugas yang menerima pembayaran disebut cashier (kasir).",
+    "whyWrong": {
+      "shopper": "Shopper adalah orang yang berbelanja. Orang yang berbelanja memberikan uang, sedangkan orang di kalimat ini menerima uang dari pembicara.",
+      "supplier": "Supplier adalah pemasok, yaitu pihak yang menyediakan barang untuk toko. Pemasok biasanya tidak memindai belanjaan pembeli di mesin kasir.",
+      "passenger": "Passenger adalah penumpang, misalnya di kereta atau pesawat. Memindai barang di toko bukan kegiatan yang menjadi ciri penumpang."
+    },
+    "context": "Di minimarket: seorang pembeli menceritakan kunjungannya."
+  },
+  {
+    "n": 49,
+    "h": "1c5db5c28820fe89",
+    "concept": "vocab_shopping",
+    "format": "MCQ",
+    "prompt": "A store ____ answers my questions and finds the right size for me.",
+    "options": [
+      "clerk",
+      "tenant",
+      "passenger",
+      "coupon"
+    ],
+    "answer": "clerk",
+    "why": "Orang ini bekerja di toko, menjawab pertanyaan, dan mencarikan ukuran. Petugas yang melayani pembeli di toko disebut clerk.",
+    "whyWrong": {
+      "tenant": "Tenant adalah penyewa, misalnya penyewa apartemen atau ruang usaha. Mencarikan ukuran untuk pembeli adalah pekerjaan petugas toko.",
+      "passenger": "Passenger adalah penumpang kendaraan. Kata store di depannya menunjukkan tempat kerja di toko, bukan perjalanan.",
+      "coupon": "Coupon adalah kupon, jadi ia benda. Benda tidak bisa menjawab pertanyaan atau mencarikan ukuran."
+    },
+    "context": "Di toko pakaian: seorang tamu dari luar kota mencari kemeja."
+  },
+  {
+    "n": 50,
+    "h": "0d3a98f677e91c1e",
+    "concept": "vocab_shopping",
+    "format": "MCQ",
+    "prompt": "I have all my items, but the line at the ____ is long. Only one cashier is there.",
+    "options": [
+      "checkout",
+      "entrance",
+      "warehouse",
+      "shelf"
+    ],
+    "answer": "checkout",
+    "why": "Pembicara sudah mengambil semua barangnya dan mengantre di tempat kasir bekerja. Tempat pembayaran di toko disebut checkout.",
+    "whyWrong": {
+      "entrance": "Entrance adalah pintu masuk. Pembicara sudah berada di dalam dan sudah mengambil barangnya, jadi antreannya untuk membayar.",
+      "warehouse": "Warehouse adalah gudang tempat barang disimpan. Pembeli biasanya tidak mengantre kepada kasir di gudang.",
+      "shelf": "Shelf adalah rak tempat barang dipajang. Pembicara sudah selesai mengambil barang, dan kasir biasanya tidak bekerja di rak."
+    },
+    "context": "Di supermarket: seorang pembeli menelepon rekan kerjanya."
+  },
+  {
+    "n": 51,
+    "h": "e3f8b8c647aa00fc",
+    "concept": "vocab_shopping",
+    "format": "MCQ",
+    "prompt": "Rice is in ____ four. Please walk between the tall shelves on your left.",
+    "options": [
+      "aisle",
+      "checkout",
+      "receipt",
+      "coupon"
+    ],
+    "answer": "aisle",
+    "why": "Pembeli diminta berjalan di antara rak-rak tinggi. Lorong di antara rak disebut aisle, dan di toko besar lorong sering diberi nomor: aisle four berarti lorong empat.",
+    "whyWrong": {
+      "checkout": "Checkout adalah tempat pembayaran, dan kadang juga diberi nomor. Tetapi petunjuk between the tall shelves mengarah ke jalan di antara rak, bukan ke tempat membayar.",
+      "receipt": "Receipt adalah struk. Pembeli tidak bisa berjalan di antara rak untuk menemukan beras di dalam struk.",
+      "coupon": "Coupon adalah kupon. Kupon bisa menyebut beras, tetapi bukan tempat yang dilalui pembeli."
+    },
+    "context": "Di toko bahan makanan: seorang petugas memberi arah."
+  },
+  {
+    "n": 52,
+    "h": "b782696076e436cd",
+    "concept": "vocab_shopping",
+    "format": "MCQ",
+    "prompt": "The clerk puts the books on the top ____. Short customers need a ladder.",
+    "options": [
+      "shelf",
+      "aisle",
+      "checkout",
+      "warehouse"
+    ],
+    "answer": "shelf",
+    "why": "Buku diletakkan di bagian paling atas, sehingga pelanggan yang pendek butuh tangga. Tempat meletakkan barang seperti ini disebut shelf (rak).",
+    "whyWrong": {
+      "aisle": "Aisle adalah lorong di antara rak. Orang berjalan di lorong, dan lorong tidak punya bagian atas untuk meletakkan buku.",
+      "checkout": "Checkout adalah tempat pembayaran. Pelanggan tidak membutuhkan tangga untuk mencapai tempat membayar.",
+      "warehouse": "Warehouse adalah gudang, yaitu bangunan atau ruang besar untuk menyimpan barang. Tangga dan kata top menunjuk ke bagian teratas sebuah perabot, bukan ke sebuah gudang."
+    },
+    "context": "Di toko buku: seorang manajer memperhatikan tata letak ruangan."
+  },
+  {
+    "n": 53,
+    "h": "0af7e7056b1f4e65",
+    "concept": "vocab_shopping",
+    "format": "WHY",
+    "prompt": "Kenapa \"The cashier counts the money in the register.\" lebih wajar daripada \"The shopper counts the money in the register.\"?",
+    "options": [
+      "Karena cashier adalah petugas toko yang menerima pembayaran, sedangkan shopper adalah orang yang berbelanja",
+      "Karena cashier adalah pemasok barang, sedangkan shopper adalah pemilik toko",
+      "Karena cashier bekerja di gudang, sedangkan shopper bekerja di kantor"
+    ],
+    "answer": "Karena cashier adalah petugas toko yang menerima pembayaran, sedangkan shopper adalah orang yang berbelanja",
+    "why": "Register adalah mesin kasir, dan uang di dalamnya milik toko. Yang biasanya mengurus uang itu adalah cashier (kasir). Shopper datang untuk membeli barang, jadi ia biasanya tidak menghitung uang di mesin kasir.",
+    "whyWrong": {
+      "Karena cashier adalah pemasok barang, sedangkan shopper adalah pemilik toko": "Pemasok barang adalah supplier dan pemilik toko adalah store owner. Cashier bekerja menerima pembayaran, dan shopper datang untuk berbelanja.",
+      "Karena cashier bekerja di gudang, sedangkan shopper bekerja di kantor": "Cashier umumnya bekerja di tempat pembayaran, bukan di gudang. Shopper bukan nama pekerjaan di toko itu, melainkan orang yang berbelanja di sana."
+    },
+    "context": "Di kelas pelatihan pegawai toko: dua kalimat tertulis di papan."
+  },
+  {
+    "n": 54,
+    "h": "e90b945f3570c162",
+    "concept": "vocab_shopping",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: petugas toko ada di lorong, bukan di tempat pembayaran.",
+    "options": [
+      "The clerk is in the aisle, not at the checkout.",
+      "The clerk is at the checkout, not in the aisle.",
+      "The shopper is in the aisle, not at the checkout."
+    ],
+    "answer": "The clerk is in the aisle, not at the checkout.",
+    "why": "Petugas toko adalah clerk, lorong di antara rak adalah aisle, dan tempat pembayaran adalah checkout. Tempat sesudah not adalah tempat yang disangkal, yaitu checkout.",
+    "whyWrong": {
+      "The clerk is at the checkout, not in the aisle.": "Orangnya cocok, tetapi tempatnya terbalik. Kalimat ini berkata bahwa petugas ada di tempat pembayaran, bukan di lorong.",
+      "The shopper is in the aisle, not at the checkout.": "Tempatnya cocok, tetapi shopper adalah orang yang berbelanja. Posisinya menyebut petugas toko."
+    },
+    "context": "Lewat radio kecil toko: seorang penyelia mencari anggota timnya."
+  },
+  {
+    "n": 55,
+    "h": "721eef5d7f9f73bc",
+    "concept": "vocab_shopping",
+    "format": "MCQ",
+    "prompt": "Our store buys its lamps from a ____ in Taiwan. The clerks check every shipment.",
+    "options": [
+      "supplier",
+      "shopper",
+      "cashier",
+      "tenant"
+    ],
+    "answer": "supplier",
+    "why": "Toko membeli lampu dari pihak ini, lalu kirimannya diperiksa. Pihak yang menyediakan barang untuk toko disebut supplier (pemasok).",
+    "whyWrong": {
+      "shopper": "Shopper adalah orang yang berbelanja di toko. Arah barangnya terbalik: toko menjual kepada orang yang berbelanja, bukan membeli persediaan darinya.",
+      "cashier": "Cashier adalah kasir yang menerima pembayaran dari pembeli. Kasir bekerja untuk toko dan umumnya tidak menjual persediaan kepada toko.",
+      "tenant": "Tenant adalah penyewa tempat. Penyewa membayar untuk memakai ruang, dan kata itu tidak menunjukkan pihak yang mengirim lampu."
+    },
+    "context": "Di rapat bulanan: seorang manajer menjelaskan asal barang di tokonya."
+  },
+  {
+    "n": 56,
+    "h": "06552d5bca8aea19",
+    "concept": "vocab_shopping",
+    "format": "MCQ",
+    "prompt": "Happy customers come back to our store, so customer ____ is important to us.",
+    "options": [
+      "satisfaction",
+      "damage",
+      "shortage",
+      "refund"
+    ],
+    "answer": "satisfaction",
+    "why": "Pelanggan yang senang (happy) datang lagi. Rasa puas pelanggan disebut customer satisfaction (kepuasan pelanggan).",
+    "whyWrong": {
+      "damage": "Damage adalah kerusakan. Kerusakan bukan alasan pelanggan senang dan datang lagi ke toko.",
+      "shortage": "Shortage adalah kekurangan, misalnya kekurangan barang. Kalimat ini bicara tentang pelanggan yang senang, bukan jumlah yang kurang.",
+      "refund": "Refund adalah uang yang dikembalikan. Pelanggan yang senang biasanya tidak meminta uangnya kembali, dan kalimat ini bicara tentang perasaan mereka terhadap toko."
+    },
+    "context": "Di ruang rapat toko: seorang direktur menyapa pegawai baru."
+  },
+  {
+    "n": 57,
+    "h": "22a22f20cd86a989",
+    "concept": "vocab_shopping",
+    "format": "MCQ",
+    "prompt": "The ____ is on Monday. The driver brings the sofa to your house.",
+    "options": [
+      "delivery",
+      "refund",
+      "discount",
+      "complaint"
+    ],
+    "answer": "delivery",
+    "why": "Sopir membawa sofa ke rumah pelanggan. Pengiriman barang ke suatu tempat disebut delivery.",
+    "whyWrong": {
+      "refund": "Refund adalah uang yang dikembalikan. Yang dibawa sopir ke rumah adalah sofa, bukan uang.",
+      "discount": "Discount adalah potongan harga. Toko bisa memberi potongan pada hari Senin, tetapi kalimat kedua menjelaskan sofa yang diantar.",
+      "complaint": "Complaint adalah keluhan pelanggan. Sopir yang membawa sofa menunjukkan layanan antar, bukan rasa tidak puas."
+    },
+    "context": "Di toko perabot: seorang petugas menutup percakapan dengan pembeli."
+  },
+  {
+    "n": 58,
+    "h": "23f671f5a54f5054",
+    "concept": "vocab_shopping",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"The shoppers need assistant with these heavy boxes.\"",
+    "options": [
+      "assistant",
+      "shoppers",
+      "these",
+      "heavy"
+    ],
+    "answer": "assistant",
+    "why": "Yang dibutuhkan pembeli adalah bantuan untuk kotak berat, yaitu assistance. Assistant adalah orang yang membantu, dan untuk satu orang biasanya ada an di depannya. Jadi: need assistance with these heavy boxes.",
+    "whyWrong": {
+      "shoppers": "Shoppers berarti orang-orang yang berbelanja. Bentuk jamaknya cocok dengan need tanpa -s, jadi bagian ini sudah benar.",
+      "these": "These dipakai untuk benda jamak yang dekat. Kata bendanya boxes, jadi these sudah benar.",
+      "heavy": "Heavy adalah kata sifat (adjective) yang berarti berat. Letaknya di depan boxes, benda yang diterangkannya, jadi sudah benar."
+    },
+    "context": "Di toko bahan bangunan: seorang penyelia mengirim pesan kepada timnya."
+  },
+  {
+    "n": 59,
+    "h": "f02870b2f9aa153a",
+    "concept": "vocab_shopping",
+    "format": "MCQ",
+    "prompt": "The guests are angry about the slow service. The manager listens to each ____ and says sorry.",
+    "options": [
+      "complaint",
+      "discount",
+      "coupon",
+      "receipt"
+    ],
+    "answer": "complaint",
+    "why": "Tamu marah karena layanannya lambat, lalu manajer mendengarkan dan meminta maaf. Pernyataan tidak puas dari pelanggan disebut complaint (keluhan).",
+    "whyWrong": {
+      "discount": "Discount adalah potongan harga. Manajer bisa memberi potongan kepada tamu yang marah, tetapi potongan harga bukan sesuatu yang didengarkan.",
+      "coupon": "Coupon adalah kupon. Kupon bisa diberikan sebagai permintaan maaf, tetapi yang didengarkan manajer adalah ucapan tamu.",
+      "receipt": "Receipt adalah struk atau bukti pembayaran. Struk dibaca atau disimpan, sedangkan kalimat ini memakai listens to (mendengarkan)."
+    },
+    "context": "Di restoran hotel: malam itu semua meja penuh."
+  },
+  {
+    "n": 60,
+    "h": "029464025d10267a",
+    "concept": "vocab_shopping",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"I have a complain about the slow delivery.\"",
+    "options": [
+      "complain",
+      "have",
+      "slow",
+      "delivery"
+    ],
+    "answer": "complain",
+    "why": "Sesudah a dibutuhkan kata benda (noun). Complain adalah kata kerja (verb) yang berarti mengeluh. Kata bendanya complaint, dengan huruf t di akhir, jadi: I have a complaint.",
+    "whyWrong": {
+      "have": "Have cocok dengan I, dan have a complaint berarti punya keluhan. Bagian ini sudah benar.",
+      "slow": "Slow adalah kata sifat (adjective) yang berarti lambat. Letaknya di depan delivery, benda yang diterangkannya, jadi sudah benar.",
+      "delivery": "Delivery adalah kata benda (noun) yang berarti pengiriman. Letaknya sesudah the slow, jadi kelas katanya sudah tepat."
+    },
+    "context": "Di surel kepada sebuah toko daring: seorang pelanggan menulis kalimat pertamanya."
+  }
+]

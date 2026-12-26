@@ -1,0 +1,747 @@
+[
+  {
+    "n": 1,
+    "h": "31963b5511f9ef15",
+    "format": "MCQ",
+    "prompt": "The customers bring the shoes back to the store. They ____ the shoes because they are too small.",
+    "context": "Di toko sepatu: dua orang berdiri di depan meja layanan pada Senin pagi.",
+    "options": [
+      "repair",
+      "borrow",
+      "return",
+      "display"
+    ]
+  },
+  {
+    "n": 2,
+    "h": "b96980c648095f36",
+    "format": "MCQ",
+    "prompt": "This heater is cold all day. Please ____ it with a new heater.",
+    "context": "Di kamar hotel: seorang tamu menelepon bagian pemeliharaan.",
+    "options": [
+      "inspect",
+      "replace",
+      "return",
+      "repair"
+    ]
+  },
+  {
+    "n": 3,
+    "h": "1b3d8010b8d0bd31",
+    "format": "MCQ",
+    "prompt": "Customers return items at this counter. The clerk needs proof of payment, so please show your ____.",
+    "context": "Di toko perabot: sebuah papan kecil berdiri di dekat pintu masuk.",
+    "options": [
+      "coupon",
+      "catalog",
+      "receipt",
+      "complaint"
+    ]
+  },
+  {
+    "n": 4,
+    "h": "3b389d2223a2f895",
+    "format": "WHY",
+    "prompt": "Seorang pelanggan tidak mau menerima barang lain. Kenapa ia berkata \"I want a refund.\" dan bukan \"I want a replacement.\"?",
+    "context": "Di toko elektronik: seorang petugas baru belajar mencatat permintaan pelanggan.",
+    "options": [
+      "Karena refund adalah uang yang dikembalikan, sedangkan replacement adalah barang pengganti",
+      "Karena refund dipakai untuk barang murah, sedangkan replacement untuk barang mahal",
+      "Karena refund adalah perbaikan barang, sedangkan replacement adalah potongan harga"
+    ]
+  },
+  {
+    "n": 5,
+    "h": "d8379753df422a5a",
+    "format": "WHY",
+    "prompt": "Kenapa \"The refund is forty dollars.\" wajar, tetapi \"The refund is a new lamp.\" janggal?",
+    "context": "Di kantor pusat toko: dua pegawai memeriksa kalimat untuk formulir pelanggan.",
+    "options": [
+      "Karena refund menyebut uang yang dikembalikan, bukan barang yang diberikan",
+      "Karena refund hanya dipakai untuk jumlah yang kecil",
+      "Karena refund berarti tagihan yang harus dibayar pelanggan"
+    ]
+  },
+  {
+    "n": 6,
+    "h": "7d00ce842fc8fd97",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: pelanggan menyerahkan mantel hitam dan menerima mantel cokelat.",
+    "context": "Di toko pakaian: seorang penyelia mencatat kejadian di meja layanan.",
+    "options": [
+      "The customer exchanges the brown coat for a black coat.",
+      "The customer returns the black coat for a refund.",
+      "The customer exchanges the black coat for a brown coat."
+    ]
+  },
+  {
+    "n": 7,
+    "h": "7a448ffa4efd52ff",
+    "format": "MCQ",
+    "prompt": "My microwave makes no heat. The store takes it back and gives me the same model. The new microwave is a ____.",
+    "context": "Di dapur kantor: seorang karyawan bercerita kepada rekannya.",
+    "options": [
+      "warranty",
+      "refund",
+      "coupon",
+      "replacement"
+    ]
+  },
+  {
+    "n": 8,
+    "h": "6a0588177417ebcb",
+    "format": "MCQ",
+    "prompt": "The store takes back the fan, and the customer gets all her money back. The ____ is sixty dollars.",
+    "context": "Di toko peralatan rumah: seorang petugas menutup catatan hari itu.",
+    "options": [
+      "refund",
+      "replacement",
+      "discount",
+      "warranty"
+    ]
+  },
+  {
+    "n": 9,
+    "h": "58fb13e857c03a2a",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"The store gives customers a replace for every defective radio.\"",
+    "context": "Di papan layanan toko: seorang pegawai membaca ulang tulisannya.",
+    "options": [
+      "replace",
+      "gives",
+      "every",
+      "defective"
+    ]
+  },
+  {
+    "n": 10,
+    "h": "2f393b297c059ce1",
+    "format": "TYPE",
+    "prompt": "Ketik satu kata benda (noun) Inggris yang berarti \"uang yang dikembalikan\" (huruf pertama r, enam huruf): The concert is off, so every customer gets a ____ of thirty dollars.",
+    "context": "Di loket gedung konser: sebuah pesan muncul di layar."
+  },
+  {
+    "n": 11,
+    "h": "a0dbefd5cdba2af2",
+    "format": "MCQ",
+    "prompt": "This printer has a two-year ____. During that time, the company repairs or replaces it at no cost.",
+    "context": "Di toko komputer: seorang petugas menjelaskan isi sebuah kartu.",
+    "options": [
+      "refund",
+      "delivery",
+      "warranty",
+      "receipt"
+    ]
+  },
+  {
+    "n": 12,
+    "h": "8b8a886e7b4b62b5",
+    "format": "MCQ",
+    "prompt": "These two tickets are for Monday, but I am busy on Monday. Please ____ them for two Tuesday tickets.",
+    "context": "Di loket museum: seorang pengunjung meletakkan dua lembar kertas di meja.",
+    "options": [
+      "print",
+      "cancel",
+      "confirm",
+      "exchange"
+    ]
+  },
+  {
+    "n": 13,
+    "h": "e05c94cd0edf8e8d",
+    "format": "MCQ",
+    "prompt": "Please ____ the defective items to our warehouse in this box. Our supplier needs them back.",
+    "context": "Di ruang belakang toko: seorang manajer memberi petunjuk kepada timnya.",
+    "options": [
+      "assist",
+      "return",
+      "replace",
+      "exchange"
+    ]
+  },
+  {
+    "n": 14,
+    "h": "dc88594f8eb7d3cf",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: toko mengembalikan uang pelanggan.",
+    "context": "Di toko buku: seorang pegawai mengisi laporan singkat.",
+    "options": [
+      "The store gives the customer a receipt.",
+      "The store gives the customer a refund.",
+      "The store gives the customer a replacement."
+    ]
+  },
+  {
+    "n": 15,
+    "h": "220ed689ed5c88a2",
+    "format": "WHY",
+    "prompt": "Seorang teknisi membuang baterai lama, lalu memasang baterai lain. Kenapa ia menulis \"I replace the battery.\" dan bukan \"I repair the battery.\"?",
+    "context": "Di pusat servis: catatan kerja hari itu sedang diperiksa.",
+    "options": [
+      "Karena replace dipakai untuk benda kecil, sedangkan repair untuk benda besar",
+      "Karena replace berarti memeriksa barang, sedangkan repair berarti membeli barang",
+      "Karena replace berarti mengganti dengan yang lain, sedangkan repair berarti memperbaiki yang lama"
+    ]
+  },
+  {
+    "n": 16,
+    "h": "ea1a6aa2d2da9a7a",
+    "format": "MCQ",
+    "prompt": "The shoes are eighty dollars, but members pay only sixty dollars. Members get a ____ of twenty dollars.",
+    "context": "Di toko olahraga: seorang petugas menjelaskan keuntungan kartu anggota.",
+    "options": [
+      "receipt",
+      "discount",
+      "fee",
+      "delivery"
+    ]
+  },
+  {
+    "n": 17,
+    "h": "50937ac6cdab59e4",
+    "format": "MCQ",
+    "prompt": "Please cut this ____ out of the newspaper and show it to the waiter. Your lunch is then five dollars cheaper.",
+    "context": "Di halaman iklan koran: sebuah restoran menyapa pembaca.",
+    "options": [
+      "discount",
+      "invoice",
+      "receipt",
+      "coupon"
+    ]
+  },
+  {
+    "n": 18,
+    "h": "c6f7c70db2577df6",
+    "format": "MCQ",
+    "prompt": "The prize is a travel ____ for fifty dollars. The winner uses it like cash at our agency.",
+    "context": "Di kantor agen perjalanan: seorang manajer mengumumkan hasil undian.",
+    "options": [
+      "receipt",
+      "catalog",
+      "voucher",
+      "invoice"
+    ]
+  },
+  {
+    "n": 19,
+    "h": "f76e310d1f19372b",
+    "format": "MCQ",
+    "prompt": "This coupon is not ____ after June 30, so please use it this week.",
+    "context": "Di surel dari sebuah toko: pesan singkat untuk pelanggan.",
+    "options": [
+      "expensive",
+      "empty",
+      "valid",
+      "faulty"
+    ]
+  },
+  {
+    "n": 20,
+    "h": "5fd14f80b8f9ac89",
+    "format": "MCQ",
+    "prompt": "These coupons ____ on Friday, so they are not valid on Saturday.",
+    "context": "Di supermarket: seorang petugas memeriksa setumpuk kertas kecil.",
+    "options": [
+      "expire",
+      "deliver",
+      "confirm",
+      "arrive"
+    ]
+  },
+  {
+    "n": 21,
+    "h": "102f4d28560cb901",
+    "format": "WHY",
+    "prompt": "Kenapa \"The receipt shows my payment.\" wajar, tetapi \"The coupon shows my payment.\" janggal?",
+    "context": "Di bagian keuangan kantor: seorang karyawan menyusun berkas biaya makan.",
+    "options": [
+      "Karena receipt dipakai oleh kasir, sedangkan coupon dipakai oleh pemasok",
+      "Karena receipt adalah bukti sudah membayar, sedangkan coupon adalah kupon untuk mendapat potongan atau keuntungan lain",
+      "Karena receipt adalah daftar barang yang dijual toko, sedangkan coupon adalah uang tunai"
+    ]
+  },
+  {
+    "n": 22,
+    "h": "131f8e2c7e88ad6a",
+    "format": "WHY",
+    "prompt": "Di sebuah toko buku, pelajar langsung membayar lebih sedikit di kasir. Kenapa papan di sana menulis \"Students get a discount.\" dan bukan \"Students get a refund.\"?",
+    "context": "Di toko buku dekat kampus: seorang pegawai baru membaca papan di dinding.",
+    "options": [
+      "Karena discount harus diminta dengan surat, sedangkan refund diberikan tanpa diminta",
+      "Karena discount diberikan untuk buku, sedangkan refund diberikan untuk pakaian",
+      "Karena discount mengurangi jumlah yang dibayar, sedangkan refund mengembalikan uang yang sudah dibayar"
+    ]
+  },
+  {
+    "n": 23,
+    "h": "9084c49a5fe0a27f",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: pelanggan mendapat potongan harga sepuluh persen.",
+    "context": "Di kantor pemasaran: seorang staf menyiapkan tulisan untuk poster.",
+    "options": [
+      "Customers get a ten percent discount.",
+      "Customers get a ten percent refund.",
+      "Customers pay a ten percent tax."
+    ]
+  },
+  {
+    "n": 24,
+    "h": "454ef63996516155",
+    "format": "MCQ",
+    "prompt": "Only ____ get this discount. Please show your membership card to the clerk.",
+    "context": "Di pintu masuk toko grosir: sebuah papan berdiri di samping troli.",
+    "options": [
+      "tenants",
+      "passengers",
+      "members",
+      "suppliers"
+    ]
+  },
+  {
+    "n": 25,
+    "h": "1dc705fc338882f7",
+    "format": "MCQ",
+    "prompt": "The usual desks are too expensive for small offices. With this discount, the desks are ____ for them.",
+    "context": "Di pameran perabot: seorang penjual berbicara dengan pemilik usaha.",
+    "options": [
+      "affordable",
+      "heavy",
+      "defective",
+      "unavailable"
+    ]
+  },
+  {
+    "n": 26,
+    "h": "a8b581774bf91d5b",
+    "format": "MCQ",
+    "prompt": "Please ____ your voucher at the front desk. The clerk then gives you a gift bag.",
+    "context": "Di hotel: selembar kertas petunjuk ada di kamar tamu.",
+    "options": [
+      "repair",
+      "redeem",
+      "hire",
+      "install"
+    ]
+  },
+  {
+    "n": 27,
+    "h": "e6470d412018584b",
+    "format": "TYPE",
+    "prompt": "Ketik satu kata benda (noun) Inggris yang berarti \"potongan harga\" (huruf pertama d, delapan huruf): These chairs are fifty dollars today, not seventy dollars. The ____ is twenty dollars.",
+    "context": "Di toko perabot: seorang penjual berbicara dengan pembeli."
+  },
+  {
+    "n": 28,
+    "h": "3f5780dd5e68008c",
+    "format": "MCQ",
+    "prompt": "We have fifty office chairs in the warehouse, so the chairs are in ____.",
+    "context": "Lewat telepon: seorang penjual menjawab pertanyaan dari sebuah kantor.",
+    "options": [
+      "cash",
+      "debt",
+      "size",
+      "stock"
+    ]
+  },
+  {
+    "n": 29,
+    "h": "05035f01a258e711",
+    "format": "MCQ",
+    "prompt": "The shelves are empty. The blue lamps are ____, but more lamps arrive on Thursday.",
+    "context": "Di toko lampu: seorang petugas menjawab pertanyaan pengunjung.",
+    "options": [
+      "at the checkout",
+      "out of stock",
+      "in stock",
+      "on the shelves"
+    ]
+  },
+  {
+    "n": 30,
+    "h": "709b22addbc8247a",
+    "format": "MCQ",
+    "prompt": "We have no more tents of this size, so this size is ____ at our store.",
+    "context": "Di toko alat kemah: seorang petugas memeriksa layar komputernya.",
+    "options": [
+      "unavailable",
+      "available",
+      "affordable",
+      "careful"
+    ]
+  },
+  {
+    "n": 31,
+    "h": "172d8b4c6256bdff",
+    "format": "MCQ",
+    "prompt": "All our clerks are with other customers now. Please wait here. A clerk is ____ in five minutes.",
+    "context": "Di toko telepon: seorang penyelia menyapa orang yang baru masuk.",
+    "options": [
+      "defective",
+      "in stock",
+      "available",
+      "empty"
+    ]
+  },
+  {
+    "n": 32,
+    "h": "ba1f95e281fd7d15",
+    "format": "MCQ",
+    "prompt": "Only five umbrellas are in stock, but fifty customers want one. There is a ____ of umbrellas.",
+    "context": "Di toko dekat stasiun: hujan turun sejak pagi.",
+    "options": [
+      "discount",
+      "receipt",
+      "satisfaction",
+      "shortage"
+    ]
+  },
+  {
+    "n": 33,
+    "h": "f8d32141774e36b5",
+    "format": "MCQ",
+    "prompt": "The manager checks the ____ every month. It is a list of all the items in stock.",
+    "context": "Di gudang toko: seorang pegawai baru mengikuti pelatihan.",
+    "options": [
+      "inventory",
+      "warranty",
+      "receipt",
+      "coupon"
+    ]
+  },
+  {
+    "n": 34,
+    "h": "3cc09d8b8f7f2dbe",
+    "format": "WHY",
+    "prompt": "Rak toko kosong, tetapi masih ada dua puluh lampu di gudang toko itu. Kenapa petugas tetap bisa berkata \"The lamps are in stock.\"?",
+    "context": "Di toko lampu: seorang pengunjung menunjuk rak dan bertanya kepada petugas.",
+    "options": [
+      "Karena stock berarti persediaan, dan barang di gudang juga termasuk persediaan",
+      "Karena in stock berarti barangnya sedang dibuat di pabrik",
+      "Karena in stock berarti barangnya baru saja dibeli pelanggan"
+    ]
+  },
+  {
+    "n": 35,
+    "h": "c4bac8890585cc86",
+    "format": "WHY",
+    "prompt": "Kenapa pembeli lebih senang membaca \"The jackets are in stock.\" daripada \"The jackets are out of stock.\"?",
+    "context": "Di situs sebuah toko: seorang karyawan memeriksa halaman pakaian.",
+    "options": [
+      "Karena in stock berarti persediaannya ada, sedangkan out of stock berarti persediaannya habis",
+      "Karena in stock berarti jaketnya baru, sedangkan out of stock berarti jaketnya cacat",
+      "Karena in stock berarti jaketnya murah, sedangkan out of stock berarti jaketnya mahal"
+    ]
+  },
+  {
+    "n": 36,
+    "h": "491c883f957af138",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: sepatu ini tersedia dalam tiga ukuran.",
+    "context": "Di kantor toko sepatu: seorang staf menulis keterangan untuk katalog.",
+    "options": [
+      "These shoes are affordable in three sizes.",
+      "These shoes are unavailable in three sizes.",
+      "These shoes are available in three sizes."
+    ]
+  },
+  {
+    "n": 37,
+    "h": "7fa88ec617ead860",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: barang ini habis di toko ini, tetapi ada di cabang kami yang lain.",
+    "context": "Di toko elektronik: seorang petugas menulis pesan untuk pelanggan.",
+    "options": [
+      "The item is in stock here, but it is unavailable at our other branch.",
+      "The item is out of stock here, and it is unavailable at our other branch.",
+      "The item is out of stock here, but it is available at our other branch."
+    ]
+  },
+  {
+    "n": 38,
+    "h": "e2cbfa07367a4c77",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"The red bags are out of stocks, but the blue bags are available.\"",
+    "context": "Di situs toko tas: seorang penyunting memeriksa sebuah pesan.",
+    "options": [
+      "stocks",
+      "red bags",
+      "blue",
+      "available"
+    ]
+  },
+  {
+    "n": 39,
+    "h": "2d7eb0e62dcb0cb9",
+    "format": "TYPE",
+    "prompt": "Ketik satu kata sifat (adjective) Inggris yang berarti \"tersedia\" (huruf pertama a, sembilan huruf): We have large shirts at both stores, so they are ____ for you today.",
+    "context": "Lewat obrolan daring: petugas toko pakaian membalas pesan pelanggan."
+  },
+  {
+    "n": 40,
+    "h": "be8ec5988217bf44",
+    "format": "MCQ",
+    "prompt": "This new clock is ____. It stops every hour, so I want a refund.",
+    "context": "Di toko jam: seorang pembeli datang lagi sesudah dua hari.",
+    "options": [
+      "careful",
+      "popular",
+      "affordable",
+      "faulty"
+    ]
+  },
+  {
+    "n": 41,
+    "h": "e12bd76bad895544",
+    "format": "MCQ",
+    "prompt": "The box has only three desk legs, but the desk needs four. One leg is ____.",
+    "context": "Di ruang kantor baru: dua karyawan merakit perabot.",
+    "options": [
+      "missing",
+      "available",
+      "heavy",
+      "extra"
+    ]
+  },
+  {
+    "n": 42,
+    "h": "67ef6d6c3d1803db",
+    "format": "MCQ",
+    "prompt": "The glass tables often fall from the old truck. The ____ is serious because every table has a crack.",
+    "context": "Di area bongkar muat: seorang penyelia berbicara dengan sopir.",
+    "options": [
+      "damage",
+      "inventory",
+      "assistance",
+      "discount"
+    ]
+  },
+  {
+    "n": 43,
+    "h": "546772d02c9243c7",
+    "format": "MCQ",
+    "prompt": "A part inside these new phones is bad, so the screens stay black. The phones are ____.",
+    "context": "Di ruang pemeriksaan pabrik: seorang teknisi melapor kepada manajernya.",
+    "options": [
+      "affordable",
+      "courteous",
+      "valid",
+      "defective"
+    ]
+  },
+  {
+    "n": 44,
+    "h": "f832d8fa0747406e",
+    "format": "WHY",
+    "prompt": "Kenapa \"There is damage to the table.\" memakai damage, bukan defective?",
+    "context": "Di kantor pengiriman: dua petugas memeriksa kalimat di sebuah laporan.",
+    "options": [
+      "Karena sesudah There is di kalimat ini dibutuhkan kata benda (noun), dan defective adalah kata sifat (adjective)",
+      "Karena damage adalah kata sifat (adjective), dan defective adalah kata benda (noun)",
+      "Karena defective dipakai untuk orang, sedangkan damage dipakai untuk barang"
+    ]
+  },
+  {
+    "n": 45,
+    "h": "09634ff492d78cba",
+    "format": "WHY",
+    "prompt": "Sebuah kotak seharusnya berisi enam gelas, tetapi isinya hanya lima gelas yang bagus. Kenapa pelanggan menulis \"One glass is missing.\" dan bukan \"One glass is defective.\"?",
+    "context": "Di rumah makan: seorang manajer menulis pesan kepada pemasok alat dapur.",
+    "options": [
+      "Karena missing dipakai untuk satu barang, sedangkan defective dipakai untuk banyak barang",
+      "Karena missing berarti tidak ada di tempat seharusnya, sedangkan defective berarti ada tetapi cacat",
+      "Karena missing berarti terlalu kecil, sedangkan defective berarti terlalu besar"
+    ]
+  },
+  {
+    "n": 46,
+    "h": "986e8a3196b05b4e",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: radio ini cacat, jadi kami memberi barang pengganti.",
+    "context": "Di toko elektronik: seorang petugas mengisi kartu layanan.",
+    "options": [
+      "This radio is available, so we give a replacement.",
+      "This radio is defective, so we give a replacement.",
+      "This radio is defective, so we give a receipt."
+    ]
+  },
+  {
+    "n": 47,
+    "h": "f4ea36b2772edd28",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"There is damaged to both boxes because of the rain.\"",
+    "context": "Di ruang penerimaan barang: seorang petugas menulis laporan sore.",
+    "options": [
+      "damaged",
+      "both",
+      "boxes",
+      "because of"
+    ]
+  },
+  {
+    "n": 48,
+    "h": "a1c1ef4cb523564d",
+    "format": "MCQ",
+    "prompt": "The ____ scans my items and takes my cash at the register.",
+    "context": "Di minimarket: seorang pembeli menceritakan kunjungannya.",
+    "options": [
+      "cashier",
+      "passenger",
+      "supplier",
+      "shopper"
+    ]
+  },
+  {
+    "n": 49,
+    "h": "68909d8f5e15492c",
+    "format": "MCQ",
+    "prompt": "A store ____ answers my questions and finds the right size for me.",
+    "context": "Di toko pakaian: seorang tamu dari luar kota mencari kemeja.",
+    "options": [
+      "coupon",
+      "tenant",
+      "passenger",
+      "clerk"
+    ]
+  },
+  {
+    "n": 50,
+    "h": "35347f6b242effb2",
+    "format": "MCQ",
+    "prompt": "I have all my items, but the line at the ____ is long. Only one cashier is there.",
+    "context": "Di supermarket: seorang pembeli menelepon rekan kerjanya.",
+    "options": [
+      "warehouse",
+      "entrance",
+      "shelf",
+      "checkout"
+    ]
+  },
+  {
+    "n": 51,
+    "h": "e629baa286690a65",
+    "format": "MCQ",
+    "prompt": "Rice is in ____ four. Please walk between the tall shelves on your left.",
+    "context": "Di toko bahan makanan: seorang petugas memberi arah.",
+    "options": [
+      "receipt",
+      "checkout",
+      "coupon",
+      "aisle"
+    ]
+  },
+  {
+    "n": 52,
+    "h": "50c19e2325d241ad",
+    "format": "MCQ",
+    "prompt": "The clerk puts the books on the top ____. Short customers need a ladder.",
+    "context": "Di toko buku: seorang manajer memperhatikan tata letak ruangan.",
+    "options": [
+      "aisle",
+      "checkout",
+      "shelf",
+      "warehouse"
+    ]
+  },
+  {
+    "n": 53,
+    "h": "9b443f725b2d2f5b",
+    "format": "WHY",
+    "prompt": "Kenapa \"The cashier counts the money in the register.\" lebih wajar daripada \"The shopper counts the money in the register.\"?",
+    "context": "Di kelas pelatihan pegawai toko: dua kalimat tertulis di papan.",
+    "options": [
+      "Karena cashier adalah petugas toko yang menerima pembayaran, sedangkan shopper adalah orang yang berbelanja",
+      "Karena cashier adalah pemasok barang, sedangkan shopper adalah pemilik toko",
+      "Karena cashier bekerja di gudang, sedangkan shopper bekerja di kantor"
+    ]
+  },
+  {
+    "n": 54,
+    "h": "6691f6b3605366da",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: petugas toko ada di lorong, bukan di tempat pembayaran.",
+    "context": "Lewat radio kecil toko: seorang penyelia mencari anggota timnya.",
+    "options": [
+      "The clerk is at the checkout, not in the aisle.",
+      "The shopper is in the aisle, not at the checkout.",
+      "The clerk is in the aisle, not at the checkout."
+    ]
+  },
+  {
+    "n": 55,
+    "h": "2be329ef54498980",
+    "format": "MCQ",
+    "prompt": "Our store buys its lamps from a ____ in Taiwan. The clerks check every shipment.",
+    "context": "Di rapat bulanan: seorang manajer menjelaskan asal barang di tokonya.",
+    "options": [
+      "cashier",
+      "tenant",
+      "supplier",
+      "shopper"
+    ]
+  },
+  {
+    "n": 56,
+    "h": "c8367427d4ea77a4",
+    "format": "MCQ",
+    "prompt": "Happy customers come back to our store, so customer ____ is important to us.",
+    "context": "Di ruang rapat toko: seorang direktur menyapa pegawai baru.",
+    "options": [
+      "damage",
+      "refund",
+      "shortage",
+      "satisfaction"
+    ]
+  },
+  {
+    "n": 57,
+    "h": "86f02c95058be58c",
+    "format": "MCQ",
+    "prompt": "The ____ is on Monday. The driver brings the sofa to your house.",
+    "context": "Di toko perabot: seorang petugas menutup percakapan dengan pembeli.",
+    "options": [
+      "delivery",
+      "refund",
+      "complaint",
+      "discount"
+    ]
+  },
+  {
+    "n": 58,
+    "h": "7eae2c183d33da0b",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"The shoppers need assistant with these heavy boxes.\"",
+    "context": "Di toko bahan bangunan: seorang penyelia mengirim pesan kepada timnya.",
+    "options": [
+      "assistant",
+      "shoppers",
+      "these",
+      "heavy"
+    ]
+  },
+  {
+    "n": 59,
+    "h": "47feab4ed532fea9",
+    "format": "MCQ",
+    "prompt": "The guests are angry about the slow service. The manager listens to each ____ and says sorry.",
+    "context": "Di restoran hotel: malam itu semua meja penuh.",
+    "options": [
+      "receipt",
+      "complaint",
+      "discount",
+      "coupon"
+    ]
+  },
+  {
+    "n": 60,
+    "h": "c2e1aa1c53b63317",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"I have a complain about the slow delivery.\"",
+    "context": "Di surel kepada sebuah toko daring: seorang pelanggan menulis kalimat pertamanya.",
+    "options": [
+      "complain",
+      "have",
+      "slow",
+      "delivery"
+    ]
+  }
+]

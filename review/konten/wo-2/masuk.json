@@ -1,0 +1,730 @@
+[
+  {
+    "n": 1,
+    "h": "ab31c8ad0c7e0ecc",
+    "format": "MCQ",
+    "prompt": "____ the parcels every morning.",
+    "context": "Di kantor pos: seorang pegawai baru menanyakan pembagian tugas.",
+    "options": [
+      "The clerk receives",
+      "Receives the clerk",
+      "The clerk is receives"
+    ]
+  },
+  {
+    "n": 2,
+    "h": "c86e3d051a52f45d",
+    "format": "MCQ",
+    "prompt": "Di kalimat \"The guests thank the receptionist at the front desk.\", bagian mana yang merupakan subjek (subject)?",
+    "context": "Di kelas bahasa untuk pegawai hotel: peserta menandai bagian-bagian kalimat.",
+    "options": [
+      "at the front desk",
+      "The guests",
+      "thank",
+      "the receptionist"
+    ]
+  },
+  {
+    "n": 3,
+    "h": "fad7c24aa0d9096f",
+    "format": "MCQ",
+    "prompt": "Di kalimat \"Every Friday, the accountant prepares the invoices.\", bagian mana yang merupakan subjek (subject)?",
+    "context": "Di bagian keuangan: seorang pelatih membahas kalimat dari jadwal kerja.",
+    "options": [
+      "Every Friday",
+      "the invoices",
+      "the accountant",
+      "prepares"
+    ]
+  },
+  {
+    "n": 4,
+    "h": "42603c14f8a93187",
+    "format": "MCQ",
+    "prompt": "The bus is slow, and the driver ____.",
+    "context": "Di terminal: seorang petugas menjelaskan apa yang biasa terjadi saat jalan macet.",
+    "options": [
+      "informs the office",
+      "is informs the office",
+      "the office informs"
+    ]
+  },
+  {
+    "n": 5,
+    "h": "cb69b11730559821",
+    "format": "MCQ",
+    "prompt": "Di kalimat \"The supplier with the large truck delivers the fruit to the hotel.\", apa objek (object) dari kata kerja (verb) delivers?",
+    "context": "Di dapur hotel: dua pegawai membahas kalimat di catatan penerimaan barang.",
+    "options": [
+      "the hotel",
+      "the large truck",
+      "the fruit",
+      "The supplier"
+    ]
+  },
+  {
+    "n": 6,
+    "h": "76ec0db098fc07ae",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: resepsionis itu menyapa para tamu.",
+    "context": "Di lobi hotel: seorang pengawas menceritakan awal hari kerja.",
+    "options": [
+      "The guests greet the receptionist.",
+      "Greets the receptionist the guests.",
+      "The receptionist greets the guests."
+    ]
+  },
+  {
+    "n": 7,
+    "h": "2fbfaf8bdba1e46b",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: pabrik itu menghasilkan kertas.",
+    "context": "Di pameran industri: seorang pemandu memperkenalkan sebuah perusahaan.",
+    "options": [
+      "Produces the factory paper.",
+      "The factory paper produces.",
+      "The factory produces paper."
+    ]
+  },
+  {
+    "n": 8,
+    "h": "8937526a42567b14",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: kamu bertanya apakah petugas itu memeriksa dokumen.",
+    "context": "Di bandara: seorang penumpang ingin tahu prosedur di gerbang.",
+    "options": [
+      "Does the officer inspect the documents?",
+      "Does inspect the officer the documents?",
+      "Inspects the officer the documents?"
+    ]
+  },
+  {
+    "n": 9,
+    "h": "1fda2f5a9df5ba93",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: pemasok menyapa manajer, lalu manajer membaca tagihan.",
+    "context": "Di bagian pembelian: seorang staf menerangkan kebiasaan saat barang tiba kepada rekannya.",
+    "options": [
+      "The supplier greets the manager, and the manager reads the invoice.",
+      "The supplier greets the manager, and the manager the invoice reads.",
+      "The manager greets the supplier, and the manager reads the invoice."
+    ]
+  },
+  {
+    "n": 10,
+    "h": "b25d2d5cc0dde697",
+    "format": "WHY",
+    "prompt": "Kenapa susunan \"The guide the bags carries.\" salah untuk arti \"Pemandu itu membawa tas-tas itu\"?",
+    "context": "Di stasiun: seorang peserta pelatihan memeriksa kalimat temannya.",
+    "options": [
+      "Karena objek (object) the bags ada sebelum carries",
+      "Karena subjek (subject) the guide ada di awal kalimat",
+      "Karena kalimat itu tidak punya kata kerja (verb)"
+    ]
+  },
+  {
+    "n": 11,
+    "h": "c09105831c49325b",
+    "format": "WHY",
+    "prompt": "Kenapa \"The passengers arrive.\" sudah menjadi kalimat lengkap walaupun tidak punya objek (object)?",
+    "context": "Di kantor penyelenggara acara: dua rekan membahas kalimat pendek di jadwal.",
+    "options": [
+      "Karena kalimat pernyataan umumnya tidak memakai objek (object)",
+      "Karena arrive tidak dilakukan terhadap orang atau benda lain",
+      "Karena the passengers adalah objek (object) dari arrive"
+    ]
+  },
+  {
+    "n": 12,
+    "h": "0b2001585a8c865e",
+    "format": "WHY",
+    "prompt": "Kenapa the report menjadi subjek (subject) di \"The report is on the desk.\", tetapi menjadi objek (object) di \"The manager reads the report.\"?",
+    "context": "Di ruang pelatihan: seorang pengajar menulis dua kalimat pendek di layar.",
+    "options": [
+      "Karena kalimat pertama tidak punya kata kerja (verb)",
+      "Karena arti the report berubah di kalimat kedua",
+      "Karena di kalimat kedua the report adalah benda yang dibaca"
+    ]
+  },
+  {
+    "n": 13,
+    "h": "fabf3bdcbe93143b",
+    "format": "MCQ",
+    "prompt": "The company has ____ in the city.",
+    "context": "Di pertemuan bisnis: seorang tamu memperkenalkan tempat kerjanya.",
+    "options": [
+      "a modern office",
+      "an office modern",
+      "modern an office"
+    ]
+  },
+  {
+    "n": 14,
+    "h": "1c0121b57da2663d",
+    "format": "MCQ",
+    "prompt": "The visitors wear ____ in the factory every day.",
+    "context": "Di pintu masuk pabrik: seorang petugas keselamatan memberi arahan.",
+    "options": [
+      "helmets are clean",
+      "clean helmets",
+      "helmets clean"
+    ]
+  },
+  {
+    "n": 15,
+    "h": "ba12fc4814f6624f",
+    "format": "MCQ",
+    "prompt": "The guests want two ____ to the airport.",
+    "context": "Di meja layanan tamu: seorang petugas menulis permintaan tamunya.",
+    "options": [
+      "tickets train",
+      "trains ticket",
+      "train tickets"
+    ]
+  },
+  {
+    "n": 16,
+    "h": "2de6cbd9efc3484d",
+    "format": "MCQ",
+    "prompt": "The secretary chooses ____ for the lobby.",
+    "context": "Di kantor pusat: seorang staf mengurus perabot untuk ruang tunggu.",
+    "options": [
+      "two small tables",
+      "two tables small",
+      "small two tables"
+    ]
+  },
+  {
+    "n": 17,
+    "h": "ab606f7228d10f7f",
+    "format": "MCQ",
+    "prompt": "The director has ____ for the team.",
+    "context": "Di ruang rapat: seorang asisten meminta semua orang duduk.",
+    "options": [
+      "important something",
+      "something important",
+      "something is important"
+    ]
+  },
+  {
+    "n": 18,
+    "h": "55be96ba7b84e4ab",
+    "format": "MCQ",
+    "prompt": "The ____ is on the second floor.",
+    "context": "Di gedung perkantoran: seorang petugas menunjukkan arah kepada pengunjung.",
+    "options": [
+      "large new meeting room",
+      "meeting room large new",
+      "large meeting new room"
+    ]
+  },
+  {
+    "n": 19,
+    "h": "70dd9a524f026681",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: mobil tua itu lambat.",
+    "context": "Di garasi perusahaan: dua mekanik membicarakan kendaraan kantor.",
+    "options": [
+      "The old car slow is.",
+      "The old car is slow.",
+      "The car old is slow."
+    ]
+  },
+  {
+    "n": 20,
+    "h": "87ee6a9a93416542",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: para tamu menikmati taman kecil itu.",
+    "context": "Di penginapan: seorang pemilik membaca komentar pengunjung.",
+    "options": [
+      "The guests the small garden enjoy.",
+      "The guests enjoy the garden small.",
+      "The guests enjoy the small garden."
+    ]
+  },
+  {
+    "n": 21,
+    "h": "42ae516525d9d282",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: pabrik lama itu membutuhkan mesin-mesin modern dan gudang yang besar.",
+    "context": "Di rapat anggaran: seorang insinyur menyampaikan hasil kunjungannya.",
+    "options": [
+      "The old factory requires machines modern and a large warehouse.",
+      "The old factory requires modern machines and a large warehouse.",
+      "The factory old requires modern machines and a large warehouse."
+    ]
+  },
+  {
+    "n": 22,
+    "h": "94472745f1f190c3",
+    "format": "WHY",
+    "prompt": "Kenapa \"laporan keselamatan\" menjadi \"a safety report\", bukan \"a report safety\"?",
+    "context": "Di kantor pabrik: seorang penerjemah memeriksa judul dokumen.",
+    "options": [
+      "Karena safety adalah kata kerja (verb)",
+      "Karena benda utamanya adalah safety",
+      "Karena benda utamanya, report, ada di belakang"
+    ]
+  },
+  {
+    "n": 23,
+    "h": "3fc40edfff03e651",
+    "format": "WHY",
+    "prompt": "Kenapa new ada di depan catalog di \"a new catalog\", tetapi ada di belakangnya di \"The catalog is new.\"?",
+    "context": "Di percetakan: seorang editor menjawab pertanyaan pegawai magang.",
+    "options": [
+      "Karena di contoh kedua new dihubungkan lewat is",
+      "Karena arti new berbeda di kedua contoh",
+      "Karena the membuat new pindah ke belakang"
+    ]
+  },
+  {
+    "n": 24,
+    "h": "25650454d1ec9b85",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"The engineer carries a toolbox heavy to the garage.\"",
+    "context": "Di perusahaan konstruksi: seorang mandor memeriksa catatan harian.",
+    "options": [
+      "a toolbox heavy",
+      "The engineer",
+      "carries",
+      "to the garage"
+    ]
+  },
+  {
+    "n": 25,
+    "h": "77da0357fd3dea64",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"The small shop sells maps city at the station.\"",
+    "context": "Di pusat informasi wisata: seorang petugas membaca ulang brosur.",
+    "options": [
+      "maps city",
+      "The small shop",
+      "sells",
+      "at the station"
+    ]
+  },
+  {
+    "n": 26,
+    "h": "c1c9dc4bc1db81b3",
+    "format": "MCQ",
+    "prompt": "The receptionist ____ polite.",
+    "context": "Di hotel: seorang tamu menulis ulasan.",
+    "options": [
+      "is always",
+      "always",
+      "always does"
+    ]
+  },
+  {
+    "n": 27,
+    "h": "65b03e01b88cec4c",
+    "format": "MCQ",
+    "prompt": "The guards ____ the visitors at night.",
+    "context": "Di gedung perkantoran: seorang pengawas menerangkan kebiasaan tim malam.",
+    "options": [
+      "are usually greet",
+      "greet usually",
+      "usually greet"
+    ]
+  },
+  {
+    "n": 28,
+    "h": "11bbddb8aac3c1a2",
+    "format": "MCQ",
+    "prompt": "The technician ____ the small machines.",
+    "context": "Di bengkel pabrik: seorang manajer membahas jadwal perawatan.",
+    "options": [
+      "does always not inspect",
+      "not always does inspect",
+      "does not always inspect"
+    ]
+  },
+  {
+    "n": 29,
+    "h": "3b18ec432f239f11",
+    "format": "MCQ",
+    "prompt": "____ the trains are slow.",
+    "context": "Di stasiun: seorang pegawai menjawab pertanyaan penumpang.",
+    "options": [
+      "Sometimes",
+      "Sometimes are",
+      "Never"
+    ]
+  },
+  {
+    "n": 30,
+    "h": "7a995d7f27efe34d",
+    "format": "MCQ",
+    "prompt": "____ on time?",
+    "context": "Di halte: seorang karyawan baru bertanya kepada rekannya.",
+    "options": [
+      "Are the buses usually",
+      "Usually the are buses",
+      "Are usually the buses"
+    ]
+  },
+  {
+    "n": 31,
+    "h": "d8bbd6974341f9b0",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: kasir itu sering menghitung uang.",
+    "context": "Di bank: seorang pengawas bercerita tentang timnya.",
+    "options": [
+      "The cashier is often counts the money.",
+      "The cashier often counts the money.",
+      "The cashier counts often the money."
+    ]
+  },
+  {
+    "n": 32,
+    "h": "7874d0953d649b87",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: kantor itu tidak pernah kosong.",
+    "context": "Di menara perkantoran: petugas kebersihan mengobrol dengan penjaga.",
+    "options": [
+      "The office is empty never.",
+      "The office never empty.",
+      "The office is never empty."
+    ]
+  },
+  {
+    "n": 33,
+    "h": "59479f4ee828f92b",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: para tamu selalu bisa menikmati kolam renang.",
+    "context": "Di hotel tepi pantai: seorang petugas menerangkan fasilitas.",
+    "options": [
+      "The guests can always enjoy the pool.",
+      "The guests enjoy can always the pool.",
+      "The guests can enjoy always the pool."
+    ]
+  },
+  {
+    "n": 34,
+    "h": "6de8eaeaa57bf5f0",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: kamu bertanya apakah direktur itu sering mengundang para pemasok.",
+    "context": "Di kantor cabang: seorang manajer menyiapkan acara tahunan.",
+    "options": [
+      "Does the director often invite the suppliers?",
+      "Does the director invite often the suppliers?",
+      "Does often the director invite the suppliers?"
+    ]
+  },
+  {
+    "n": 35,
+    "h": "a986149893755558",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: kantor itu biasanya sibuk, dan para pegawainya sering memerlukan bantuan.",
+    "context": "Di perusahaan jasa: seorang manajer meminta tambahan staf.",
+    "options": [
+      "The office is usually busy, and the clerks often require help.",
+      "The office usually busy, and the clerks often require help.",
+      "The office is usually busy, and the clerks require often help."
+    ]
+  },
+  {
+    "n": 36,
+    "h": "a4bb5be183b1b886",
+    "format": "WHY",
+    "prompt": "Kenapa always ada di depan reads di \"The nurse always reads the list.\", tetapi sesudah is di \"The nurse is always careful.\"?",
+    "context": "Di klinik: seorang pelatih membahas dua kalimat dari laporan.",
+    "options": [
+      "Karena the nurse bukan subjek (subject) di kalimat kedua",
+      "Karena always berarti hal lain di kalimat kedua",
+      "Karena reads menyatakan tindakan, sedangkan is tidak"
+    ]
+  },
+  {
+    "n": 37,
+    "h": "c8ea023e8b1b2dd7",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"The workers carry always the bags to the rooms.\"",
+    "context": "Di hotel: seorang penyelia memeriksa panduan kerja.",
+    "options": [
+      "carry always",
+      "The workers",
+      "the bags",
+      "to the rooms"
+    ]
+  },
+  {
+    "n": 38,
+    "h": "6c1be8cb4abf90be",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"The small office in the city is quiet never.\"",
+    "context": "Di kantor pusat: seorang staf menjawab surel tentang ruang kerja.",
+    "options": [
+      "is quiet never",
+      "The small office",
+      "in the city"
+    ]
+  },
+  {
+    "n": 39,
+    "h": "c701983f5090cd5b",
+    "format": "MCQ",
+    "prompt": "The team meets ____.",
+    "context": "Di perusahaan asuransi: seorang anggota lama memberi tahu anggota baru.",
+    "options": [
+      "in the lobby on Fridays",
+      "the lobby in Fridays on",
+      "in lobby the on Fridays"
+    ]
+  },
+  {
+    "n": 40,
+    "h": "b22039105110eb4e",
+    "format": "MCQ",
+    "prompt": "The courier puts ____ every afternoon.",
+    "context": "Di meja penerima tamu: seorang petugas menjelaskan kebiasaan sore hari.",
+    "options": [
+      "on the desk the mail",
+      "the mail the desk on",
+      "the mail on the desk"
+    ]
+  },
+  {
+    "n": 41,
+    "h": "ba28cad8997e2065",
+    "format": "MCQ",
+    "prompt": "Every evening, ____ in the garage.",
+    "context": "Di perusahaan angkutan: seorang manajer menerangkan pekerjaan rutin.",
+    "options": [
+      "the mechanics wash the trucks",
+      "wash the mechanics the trucks",
+      "the mechanics the trucks wash"
+    ]
+  },
+  {
+    "n": 42,
+    "h": "8a28d732559ab18a",
+    "format": "MCQ",
+    "prompt": "The team ____ every year.",
+    "context": "Di bagian humas: seorang pegawai menulis profil perusahaannya.",
+    "options": [
+      "attends a conference in the city",
+      "a conference attends in the city",
+      "attends in the city a conference"
+    ]
+  },
+  {
+    "n": 43,
+    "h": "ea7fd1b207581455",
+    "format": "MCQ",
+    "prompt": "The mechanic ____ at the airport every night.",
+    "context": "Di hanggar: seorang pengawas menulis pembagian tugas.",
+    "options": [
+      "the small planes inspects",
+      "inspects small the planes",
+      "inspects the small planes"
+    ]
+  },
+  {
+    "n": 44,
+    "h": "6e1492195801c9a1",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: para pekerja membongkar muatan truk-truk itu di jalan setiap pagi.",
+    "context": "Di kawasan industri: seorang petugas keamanan menulis laporan.",
+    "options": [
+      "The workers unload the trucks on the street every morning.",
+      "The workers unload on the street the trucks every morning.",
+      "The workers unload the trucks the street on every morning."
+    ]
+  },
+  {
+    "n": 45,
+    "h": "33579bf345b3dde4",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: pada hari Senin, direktur menemui para pemasok.",
+    "context": "Di kantor pusat: seorang sekretaris menerangkan jadwal mingguan.",
+    "options": [
+      "Mondays on, the director meets the suppliers.",
+      "On Mondays, the director meets the suppliers.",
+      "On Mondays, meets the director the suppliers."
+    ]
+  },
+  {
+    "n": 46,
+    "h": "7aad148cf019f9a7",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: kamu bertanya apakah toko itu menjual koran di stasiun setiap hari.",
+    "context": "Di pusat kota: seorang pelancong bisnis bertanya kepada petugas.",
+    "options": [
+      "Does sell the shop newspapers at the station every day?",
+      "Does the shop sell newspapers at the station every day?",
+      "Does the shop sell at the station newspapers every day?"
+    ]
+  },
+  {
+    "n": 47,
+    "h": "65898a53ccb1f8e3",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: petugas itu mengatur berkas-berkas lama di ruang bawah tanah setiap bulan.",
+    "context": "Di bagian arsip: seorang kepala bagian menulis uraian tugas.",
+    "options": [
+      "The clerk arranges the old files in the basement every month.",
+      "The clerk arranges in the basement the old files every month.",
+      "The clerk arranges the files old in the basement every month."
+    ]
+  },
+  {
+    "n": 48,
+    "h": "9feb84bd020cd1f0",
+    "format": "WHY",
+    "prompt": "Kenapa \"The manager inspects the factory every Tuesday.\" dan \"Every Tuesday, the manager inspects the factory.\" sama-sama benar?",
+    "context": "Di pabrik makanan: dua staf membandingkan dua versi pengumuman.",
+    "options": [
+      "Karena every Tuesday menjadi subjek (subject) di kalimat kedua",
+      "Karena keterangan waktu bisa ada di awal atau di akhir kalimat",
+      "Karena semua kata di kalimat bahasa Inggris bebas dipindah"
+    ]
+  },
+  {
+    "n": 49,
+    "h": "71a96e54bc7d8c9e",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"The waiter serves in the garden coffee every evening.\"",
+    "context": "Di restoran: seorang manajer memeriksa teks untuk situs web.",
+    "options": [
+      "in the garden coffee",
+      "The waiter",
+      "serves",
+      "every evening"
+    ]
+  },
+  {
+    "n": 50,
+    "h": "144a19dfae14a12b",
+    "format": "MCQ",
+    "prompt": "The teller gives the customer ____.",
+    "context": "Di bank: seorang pelatih memperagakan pelayanan di loket.",
+    "options": [
+      "to a receipt",
+      "a receipt to",
+      "a receipt"
+    ]
+  },
+  {
+    "n": 51,
+    "h": "194541fe7d3fc76d",
+    "format": "MCQ",
+    "prompt": "The supplier sends small samples ____.",
+    "context": "Di perusahaan makanan ringan: seorang staf menerangkan cara promosi.",
+    "options": [
+      "the shops",
+      "to the shops",
+      "the shops to"
+    ]
+  },
+  {
+    "n": 52,
+    "h": "1e2ed2427f55b5f6",
+    "format": "MCQ",
+    "prompt": "The bank gives ____.",
+    "context": "Di kantor cabang: seorang pegawai membaca lembar promosi.",
+    "options": [
+      "the new clients to a small gift",
+      "the new clients a small gift",
+      "a small gift the new clients"
+    ]
+  },
+  {
+    "n": 53,
+    "h": "e410ab30bfad79ac",
+    "format": "MCQ",
+    "prompt": "The guide explains ____.",
+    "context": "Di museum: seorang pengelola menerangkan alur kunjungan.",
+    "options": [
+      "the rules to the tourists",
+      "the tourists the rules",
+      "to the rules the tourists"
+    ]
+  },
+  {
+    "n": 54,
+    "h": "ab7183c4cb8ff0d6",
+    "format": "MCQ",
+    "prompt": "The company buys lunch ____.",
+    "context": "Di perusahaan teknologi: seorang staf personalia menyebut fasilitas.",
+    "options": [
+      "the interns",
+      "to the interns",
+      "for the interns"
+    ]
+  },
+  {
+    "n": 55,
+    "h": "8d301825556a1f3b",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: perawat itu memberi tamu sebuah dokumen.",
+    "context": "Di rumah sakit: seorang petugas menerangkan tugas di meja depan.",
+    "options": [
+      "The nurse gives a document the visitor.",
+      "The nurse gives the visitor to a document.",
+      "The nurse gives the visitor a document."
+    ]
+  },
+  {
+    "n": 56,
+    "h": "0520f57f5b5ea379",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: asisten itu mengirim jadwal kepada direktur.",
+    "context": "Di lantai eksekutif: seorang pegawai menceritakan rutinitas pagi.",
+    "options": [
+      "The assistant sends to the schedule the director.",
+      "The assistant sends the schedule the director.",
+      "The assistant sends the schedule to the director."
+    ]
+  },
+  {
+    "n": 57,
+    "h": "64742b622d4ad083",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: toko itu selalu mengirimi para pelanggannya sebuah kartu.",
+    "context": "Di butik: seorang pemilik menceritakan kebiasaan akhir tahun.",
+    "options": [
+      "The shop always sends its customers a card.",
+      "The shop always sends a card its customers.",
+      "The shop sends always its customers a card."
+    ]
+  },
+  {
+    "n": 58,
+    "h": "43f38d4ba38cf0d0",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: kamu bertanya apakah perusahaan itu membelikan para pekerja sepatu bot baru.",
+    "context": "Di proyek jembatan: seorang calon pegawai menanyakan perlengkapan kerja.",
+    "options": [
+      "Does the company buy the workers boots new?",
+      "Does the company buy new boots the workers?",
+      "Does the company buy the workers new boots?"
+    ]
+  },
+  {
+    "n": 59,
+    "h": "4d5480b7da310f1f",
+    "format": "WHY",
+    "prompt": "Kenapa ada to di \"The clerk gives the key to the guest.\", tetapi tidak ada to di \"The clerk gives the guest the key.\"?",
+    "context": "Di meja resepsionis: seorang pegawai magang mencatat dua contoh.",
+    "options": [
+      "Karena di kalimat kedua penerimanya disebut sebelum barangnya",
+      "Karena the guest menjadi subjek (subject) di kalimat kedua",
+      "Karena to hanya dipakai bila barangnya lebih dari satu"
+    ]
+  },
+  {
+    "n": 60,
+    "h": "5e5c7dc955f86fcb",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"The secretary sends the invoices the suppliers every month.\"",
+    "context": "Di bagian keuangan: seorang auditor membaca uraian kerja.",
+    "options": [
+      "the invoices the suppliers",
+      "The secretary",
+      "sends",
+      "every month"
+    ]
+  }
+]
