@@ -1,0 +1,762 @@
+[
+  {
+    "n": 1,
+    "h": "aaef3de3bf4cbb81",
+    "concept": "part2response",
+    "format": "MCQ",
+    "prompt": "Woman: \"Who has the key to the storage room?\" Man: \"____\"",
+    "options": [
+      "Mr. Adams has it.",
+      "On the first floor.",
+      "Yes, it has two windows."
+    ],
+    "answer": "Mr. Adams has it.",
+    "why": "Who (siapa) adalah kata tanya (question word) yang meminta orang. \"Mr. Adams has it.\" (Mr. Adams yang memegangnya) menyebut orangnya. Kata it menggantikan the key, jadi kuncinya tidak perlu disebut lagi.",
+    "whyWrong": {
+      "On the first floor.": "On the first floor (di lantai satu) menyebut tempat. Itu cocok untuk pertanyaan seperti \"Where is the storage room?\", sedangkan wanita ini mencari orang yang memegang kuncinya.",
+      "Yes, it has two windows.": "Has memang muncul lagi, tetapi di sini yang diterangkan adalah jendela ruangannya. Kata yes juga tidak menolong, karena wanita itu meminta nama orang, bukan kepastian ya atau tidak."
+    },
+    "context": "Di koridor kantor: seorang staf perlu mengambil barang."
+  },
+  {
+    "n": 2,
+    "h": "7fd4ad8c4939c68a",
+    "concept": "part2response",
+    "format": "MCQ",
+    "prompt": "Man: \"How much is this desk lamp?\" Woman: \"____\"",
+    "options": [
+      "It's on my desk.",
+      "Twenty-five dollars.",
+      "Yes, it's very bright."
+    ],
+    "answer": "Twenty-five dollars.",
+    "why": "How much di sini meminta harga. \"Twenty-five dollars.\" (dua puluh lima dolar) menyebut harganya. Kalimat lengkapnya \"It's twenty-five dollars.\", tetapi dalam percakapan jawaban pendek seperti ini wajar.",
+    "whyWrong": {
+      "It's on my desk.": "Kata desk diulang, tetapi kalimat ini memberi tahu letak sebuah benda (di atas meja saya). Itu cocok untuk pertanyaan dengan where, sedangkan pria ini menanyakan harga.",
+      "Yes, it's very bright.": "Bright (terang) memang bisa menerangkan lampu, sehingga terasa menyambung. Namun kalimat ini menjawab pertanyaan seperti \"Is it bright?\", dan harga lampunya tetap tidak diketahui."
+    },
+    "context": "Di toko perlengkapan kantor: seorang pelanggan menunjuk sebuah barang."
+  },
+  {
+    "n": 3,
+    "h": "085d3caa53d8fb78",
+    "concept": "part2response",
+    "format": "WHY",
+    "prompt": "Kenapa \"Yes, on Tuesday.\" kurang tepat untuk \"Who called the supplier?\"",
+    "options": [
+      "Karena kata supplier tidak diulang di balasannya",
+      "Karena pertanyaan tentang masa lampau harus dijawab dengan did",
+      "Karena who meminta orang, sedangkan balasan itu menyebut hari"
+    ],
+    "answer": "Karena who meminta orang, sedangkan balasan itu menyebut hari",
+    "why": "Bandingkan \"Ms. Hall did.\" dan \"Yes, on Tuesday.\" Yang pertama menyebut orang, yang kedua menyebut hari. Who (siapa) adalah kata tanya (question word) yang meminta orang, jadi penanya ingin tahu siapa yang menelepon pemasok (supplier). Balasan yang hanya berisi yes dan hari Selasa tidak memberi tahu orangnya.",
+    "whyWrong": {
+      "Karena kata supplier tidak diulang di balasannya": "Tanggapan tidak perlu mengulang kata dari pertanyaan. \"Ms. Hall did.\" juga tidak memuat supplier, tetapi menjawab pertanyaannya karena menyebut orang.",
+      "Karena pertanyaan tentang masa lampau harus dijawab dengan did": "Did boleh dipakai, misalnya \"Ms. Hall did.\", tetapi tidak wajib. \"Ms. Hall.\" saja sudah menjawab who. Yang kurang dari \"Yes, on Tuesday.\" adalah orangnya, bukan kata did."
+    },
+    "context": "Di bagian pembelian: seorang pegawai membaca catatan percakapan."
+  },
+  {
+    "n": 4,
+    "h": "52283e3b7d6b1e24",
+    "concept": "part2response",
+    "format": "MCQ",
+    "prompt": "Man: \"Can you carry this box to the car?\" Woman: \"____\"",
+    "options": [
+      "Of course. Is it heavy?",
+      "It's an old car.",
+      "Yes, he carried it."
+    ],
+    "answer": "Of course. Is it heavy?",
+    "why": "\"Can you ...?\" di sini adalah permintaan (request): pria itu ingin kotaknya dibawakan. \"Of course.\" (tentu saja) berarti wanita itu bersedia, lalu ia bertanya apakah kotaknya berat. Pertanyaan balik seperti itu wajar sebelum menolong.",
+    "whyWrong": {
+      "It's an old car.": "Kata car diulang, tetapi kalimat ini hanya menerangkan bahwa sebuah mobil sudah tua. Mau atau tidaknya wanita itu membawa kotak tetap tidak jelas.",
+      "Yes, he carried it.": "Carried adalah bentuk lampau (simple past) dari carry. Kalimat ini menceritakan hal yang sudah dilakukan seorang pria lain, sedangkan yang dimintai tolong adalah you, yaitu wanita itu sendiri."
+    },
+    "context": "Di depan gudang: dua rekan kerja menyiapkan kiriman."
+  },
+  {
+    "n": 5,
+    "h": "e9cd1f743b7915f9",
+    "concept": "part2response",
+    "format": "MCQ",
+    "prompt": "Woman: \"Would you like some coffee?\" Man: \"____\"",
+    "options": [
+      "I made a copy.",
+      "Yes, please.",
+      "She likes her job."
+    ],
+    "answer": "Yes, please.",
+    "why": "\"Would you like ...?\" berarti \"apakah kamu mau ...?\", jadi wanita itu memberi tawaran (offer). \"Yes, please.\" (ya, mau) adalah cara pendek dan sopan untuk menerimanya.",
+    "whyWrong": {
+      "I made a copy.": "Copy (salinan) terdengar mirip coffee (kopi), tetapi artinya berbeda. Kalimat ini membicarakan dokumen yang disalin, sehingga tawaran minuman itu tidak ditanggapi.",
+      "She likes her job.": "Likes di sini berarti menyukai, dan yang dibicarakan adalah pekerjaan seorang wanita lain. \"Would you like\" menanyakan apakah pria itu sendiri mau minum kopi."
+    },
+    "context": "Di ruang tunggu sebuah kantor: seorang tamu baru duduk."
+  },
+  {
+    "n": 6,
+    "h": "62603ee44d56bb2d",
+    "concept": "part2response",
+    "format": "MCQ",
+    "prompt": "Man: \"Is your office on the second floor or the third floor?\" Woman: \"____\"",
+    "options": [
+      "Yes, it is.",
+      "It has two doors.",
+      "The third."
+    ],
+    "answer": "The third.",
+    "why": "Kata or (atau) memberi dua pilihan: lantai dua atau lantai tiga. Pertanyaan seperti ini disebut pertanyaan pilihan (alternative question). \"The third.\" memilih salah satunya. Kata floor tidak perlu diulang karena sudah jelas dari pertanyaannya.",
+    "whyWrong": {
+      "Yes, it is.": "Jawaban ini cocok bila hanya satu lantai yang disebut, misalnya \"Is your office on the third floor?\" Di sini ada dua lantai, dan yes tidak memberi tahu lantai yang mana.",
+      "It has two doors.": "Two (dua) mengingatkan pada second (kedua), tetapi di sini two menghitung pintu. Letak kantornya tetap tidak diketahui."
+    },
+    "context": "Di lobi gedung: seorang kurir berbicara dengan penerima paket."
+  },
+  {
+    "n": 7,
+    "h": "2636dc71c5e86e33",
+    "concept": "part2response",
+    "format": "MCQ",
+    "prompt": "Woman: \"You work at the bank, don't you?\" Man: \"____\"",
+    "options": [
+      "Yes, I'm a teller there.",
+      "I walk to the park.",
+      "Yes, she does."
+    ],
+    "answer": "Yes, I'm a teller there.",
+    "why": "Potongan \"don't you?\" di ujung kalimat disebut pertanyaan ekor (tag question), artinya kira-kira \"kan?\" Wanita itu mengira pria ini bekerja di bank dan ingin memastikannya. Pria itu membenarkan dengan yes, lalu menyebut pekerjaannya: teller (kasir bank). Kata there berarti di bank itu.",
+    "whyWrong": {
+      "I walk to the park.": "Walk (berjalan kaki) terdengar mirip work (bekerja), tetapi artinya berbeda. Kalimat ini membicarakan jalan kaki ke taman, sehingga dugaan tentang tempat kerjanya tidak dipastikan.",
+      "Yes, she does.": "Does dipakai untuk she, yaitu seorang wanita lain. Yang ditanya adalah you, yaitu pria itu sendiri, jadi jawaban pendeknya seharusnya \"Yes, I do.\""
+    },
+    "context": "Di sebuah acara perusahaan: dua tamu baru berkenalan."
+  },
+  {
+    "n": 8,
+    "h": "628aa6745727a205",
+    "concept": "part2response",
+    "format": "MCQ",
+    "prompt": "Pilih tanggapan untuk pernyataan ini. Woman: \"It's very cold in this office.\" Man: \"____\"",
+    "options": [
+      "I told her yesterday.",
+      "I'll turn on the heater.",
+      "The office opens at nine."
+    ],
+    "answer": "I'll turn on the heater.",
+    "why": "Wanita itu tidak bertanya. Ia mengucapkan pernyataan (statement), yaitu kalimat yang memberi tahu sesuatu: kantornya dingin sekali. Balasan yang menyambung menanggapi rasa dingin itu. \"I'll turn on the heater.\" (saya akan menyalakan pemanas) menawarkan bantuan.",
+    "whyWrong": {
+      "I told her yesterday.": "Told (memberi tahu, bentuk lampau dari tell) terdengar mirip cold (dingin), tetapi artinya jauh berbeda. Kalimat ini bercerita tentang orang lain dan tidak menanggapi suhu ruangannya.",
+      "The office opens at nine.": "Kata office diulang, tetapi yang disebut adalah jam bukanya. Wanita itu mengeluhkan suhu, bukan menanyakan jadwal."
+    },
+    "context": "Di sebuah kantor pada pagi hari: dua rekan mulai bekerja."
+  },
+  {
+    "n": 9,
+    "h": "ff262bfdbe053e18",
+    "concept": "part2response",
+    "format": "MCQ",
+    "prompt": "Man: \"Where do you keep the printer paper?\" Woman: \"____\"",
+    "options": [
+      "Every morning.",
+      "It's a good newspaper.",
+      "On the shelf behind you."
+    ],
+    "answer": "On the shelf behind you.",
+    "why": "Where (di mana) adalah kata tanya (question word) yang meminta tempat. \"On the shelf behind you.\" (di rak di belakangmu) menyebut tempat kertasnya disimpan, jadi pria itu bisa langsung mengambilnya.",
+    "whyWrong": {
+      "Every morning.": "Every morning (setiap pagi) menyebut seberapa sering atau kapan sesuatu terjadi. Itu cocok untuk pertanyaan dengan how often atau when, sedangkan pria ini mencari tempat kertasnya.",
+      "It's a good newspaper.": "Newspaper (koran) memuat kata paper, sehingga terdengar menyambung. Namun kalimat ini menilai sebuah koran, dan tempat menyimpan kertas printer tidak disebut."
+    },
+    "context": "Di ruang administrasi: seorang staf baru menyiapkan dokumen."
+  },
+  {
+    "n": 10,
+    "h": "8346156bfe6bb612",
+    "concept": "part2response",
+    "format": "WHY",
+    "prompt": "Kenapa \"No, thanks.\" bisa menjadi tanggapan yang tepat untuk \"Would you like a receipt?\"",
+    "options": [
+      "Karena penjawab menolak tawaran itu dengan sopan",
+      "Karena would menanyakan kejadian yang sudah lewat",
+      "Karena tawaran umumnya hanya bisa dijawab dengan no"
+    ],
+    "answer": "Karena penjawab menolak tawaran itu dengan sopan",
+    "why": "\"Would you like a receipt?\" berarti \"apakah Anda mau struknya?\", jadi kasir memberi tawaran (offer). Tawaran bisa diterima dengan \"Yes, please.\" atau ditolak dengan \"No, thanks.\" (tidak, terima kasih). Kata thanks membuat penolakannya terdengar sopan.",
+    "whyWrong": {
+      "Karena would menanyakan kejadian yang sudah lewat": "\"Would you like ...?\" menanyakan apa yang diinginkan seseorang sekarang atau nanti. Untuk kejadian yang sudah lewat, pertanyaannya misalnya \"Did you get a receipt?\"",
+      "Karena tawaran umumnya hanya bisa dijawab dengan no": "Tawaran juga bisa diterima. Pelanggan yang mau struknya bisa berkata \"Yes, please.\""
+    },
+    "context": "Di depan kasir toko: seorang pelanggan selesai membayar."
+  },
+  {
+    "n": 11,
+    "h": "0c30c8aa94815a74",
+    "concept": "part2response",
+    "format": "MCQ",
+    "prompt": "Pilih tanggapan untuk pernyataan ini. Man: \"My uniform is too small.\" Woman: \"____\"",
+    "options": [
+      "It's a small town.",
+      "I'll get you a large one.",
+      "The university is far."
+    ],
+    "answer": "I'll get you a large one.",
+    "why": "Pria itu mengucapkan pernyataan (statement), yaitu kalimat yang memberi tahu sesuatu: seragamnya terlalu kecil. \"I'll get you a large one.\" (saya ambilkan yang ukuran besar) menanggapi masalah itu dengan bantuan. Kata one menggantikan uniform supaya tidak diulang.",
+    "whyWrong": {
+      "It's a small town.": "Kata small diulang, tetapi di sini yang kecil adalah sebuah kota (town). Masalah ukuran seragam pria itu tidak ditanggapi.",
+      "The university is far.": "University (universitas) dan uniform (seragam) sama-sama diawali uni-, tetapi artinya berbeda. Kalimat ini membicarakan jarak ke sebuah universitas, bukan pakaian kerja."
+    },
+    "context": "Di pabrik: seorang pegawai baru berbicara dengan staf perlengkapan."
+  },
+  {
+    "n": 12,
+    "h": "d97918aa80aa0e01",
+    "concept": "part2response",
+    "format": "WHY",
+    "prompt": "Kenapa \"Yes.\" saja kurang menolong sebagai tanggapan untuk \"Do you want the blue folder or the red folder?\"",
+    "options": [
+      "Karena yes hanya dipakai untuk pertanyaan tentang waktu",
+      "Karena pertanyaan itu sebenarnya meminta alasan",
+      "Karena yes tidak menunjukkan map mana yang diinginkan"
+    ],
+    "answer": "Karena yes tidak menunjukkan map mana yang diinginkan",
+    "why": "Bandingkan \"Do you want the folder?\" dan \"Do you want the blue folder or the red folder?\" Yang pertama wajar dijawab yes. Yang kedua memberi dua pilihan dengan or (atau), sehingga disebut pertanyaan pilihan (alternative question). Penanya menunggu pilihannya, misalnya \"The blue one, please.\"",
+    "whyWrong": {
+      "Karena yes hanya dipakai untuk pertanyaan tentang waktu": "Yes tidak terikat pada waktu. Untuk \"Do you want the folder?\", yang tidak menanyakan waktu, yes adalah jawaban yang wajar.",
+      "Karena pertanyaan itu sebenarnya meminta alasan": "Alasan biasanya diminta dengan why. Pertanyaan ini menyebut dua map, biru dan merah, jadi penanya ingin tahu mana yang dipilih."
+    },
+    "context": "Di meja resepsionis: seorang peserta seminar mengambil perlengkapan."
+  },
+  {
+    "n": 13,
+    "h": "8c52074b57d2a0e0",
+    "concept": "part2response",
+    "format": "MCQ",
+    "prompt": "Man: \"Where is the projector?\" Woman: \"____\"",
+    "options": [
+      "I'll ask the technician.",
+      "At three o'clock.",
+      "It's a useful project."
+    ],
+    "answer": "I'll ask the technician.",
+    "why": "Where meminta tempat, tetapi orang yang ditanya bisa saja tidak tahu. \"I'll ask the technician.\" (saya akan bertanya kepada teknisi) tidak menyebut tempatnya, tetapi membantu mencarikan jawabannya. Balasan seperti ini disebut tanggapan tidak langsung (indirect response).",
+    "whyWrong": {
+      "At three o'clock.": "At memang bisa diikuti tempat, tetapi three o'clock adalah jam. Balasan ini cocok untuk pertanyaan dengan when, sedangkan pria itu mencari letak sebuah alat.",
+      "It's a useful project.": "Project (proyek) terdengar mirip projector (proyektor), tetapi artinya berbeda. Kalimat ini menilai sebuah pekerjaan dan tidak membantu menemukan alatnya."
+    },
+    "context": "Di ruang rapat: dua staf menyiapkan sebuah presentasi."
+  },
+  {
+    "n": 14,
+    "h": "1214bb467dbfdebc",
+    "concept": "part2response",
+    "format": "MCQ",
+    "prompt": "Woman: \"How much was the hotel?\" Man: \"____\"",
+    "options": [
+      "It was near the beach.",
+      "Let me check the receipt.",
+      "Yes, it was."
+    ],
+    "answer": "Let me check the receipt.",
+    "why": "How much di sini meminta harga. Pria itu tidak langsung ingat angkanya, jadi ia berkata \"Let me check the receipt.\" (biar saya periksa struknya). Struk memuat harga, sehingga balasan ini tetap menolong. Balasan seperti ini disebut tanggapan tidak langsung (indirect response).",
+    "whyWrong": {
+      "It was near the beach.": "Kalimat ini menyebut letak hotelnya (di dekat pantai), jadi cocok untuk \"Where was the hotel?\" Biayanya tetap tidak diketahui.",
+      "Yes, it was.": "Was memang sama dengan kata di pertanyaannya, tetapi \"Yes, it was.\" menjawab pertanyaan ya atau tidak, misalnya \"Was the hotel expensive?\" Wanita itu meminta jumlah uang."
+    },
+    "context": "Di bagian keuangan: seorang staf mencatat biaya perjalanan dinas."
+  },
+  {
+    "n": 15,
+    "h": "d58823be66dd7f23",
+    "concept": "part2response",
+    "format": "MCQ",
+    "prompt": "Man: \"Who has the guest list?\" Woman: \"____\"",
+    "options": [
+      "The guests liked the food.",
+      "I listened to the speaker.",
+      "Ask Ms. Park at reception."
+    ],
+    "answer": "Ask Ms. Park at reception.",
+    "why": "Who meminta orang. Wanita itu tidak berkata bahwa Ms. Park pasti memegang daftarnya, tetapi \"Ask Ms. Park at reception.\" (tanya Ms. Park di resepsi) menunjuk orang yang mungkin memegang atau mengetahuinya. Balasan seperti ini termasuk tanggapan tidak langsung (indirect response).",
+    "whyWrong": {
+      "The guests liked the food.": "Guests mengulang kata guest, tetapi kalimat ini menceritakan pendapat para tamu tentang makanan. Pemegang daftarnya tidak disebut.",
+      "I listened to the speaker.": "Listened (mendengarkan) terdengar mirip list (daftar), tetapi artinya berbeda. Kalimat ini bercerita tentang seorang pembicara, bukan tentang orang yang memegang daftar tamu."
+    },
+    "context": "Di sebuah hotel: dua staf bersiap sebelum acara makan malam."
+  },
+  {
+    "n": 16,
+    "h": "b84468673d3c77f9",
+    "concept": "part2response",
+    "format": "WHY",
+    "prompt": "Kenapa \"I'll find out.\" bisa menjadi tanggapan yang tepat untuk \"When does the seminar start?\"",
+    "options": [
+      "Karena penjawab belum tahu, tetapi akan mencari tahu jamnya",
+      "Karena find out berarti acaranya sudah dimulai",
+      "Karena when dipakai bila jawabannya tidak diketahui siapa pun"
+    ],
+    "answer": "Karena penjawab belum tahu, tetapi akan mencari tahu jamnya",
+    "why": "Find out berarti mencari tahu. Bandingkan \"At ten.\" dan \"I'll find out.\" Yang pertama langsung memberi jam. Yang kedua mengakui bahwa jamnya belum diketahui, lalu berjanji mencari tahu. Penanya tetap terbantu, sehingga balasannya menyambung. Balasan seperti ini disebut tanggapan tidak langsung (indirect response).",
+    "whyWrong": {
+      "Karena find out berarti acaranya sudah dimulai": "Find out berarti mencari tahu, bukan memulai. Balasan itu tidak mengatakan bahwa seminarnya sudah berjalan.",
+      "Karena when dipakai bila jawabannya tidak diketahui siapa pun": "When meminta waktu, dan sering kali ada orang yang tahu jawabannya. Orang yang tahu jadwalnya bisa langsung berkata \"At ten.\""
+    },
+    "context": "Di lobi gedung pertemuan: seorang peserta bertanya kepada petugas."
+  },
+  {
+    "n": 17,
+    "h": "b838b7745e24e4f4",
+    "concept": "part2response",
+    "format": "WHY",
+    "prompt": "Kenapa \"Because it was late.\" kurang tepat untuk \"Why don't we invite Mr. Costa?\"",
+    "options": [
+      "Karena because tidak bisa dipakai di awal balasan",
+      "Karena why don't we di sini mengajak, bukan meminta alasan",
+      "Karena ajakan umumnya tidak boleh ditolak"
+    ],
+    "answer": "Karena why don't we di sini mengajak, bukan meminta alasan",
+    "why": "Bandingkan \"Why did you leave?\" dan \"Why don't we invite Mr. Costa?\" Yang pertama meminta alasan, jadi because wajar. Yang kedua umumnya berarti \"bagaimana kalau kita mengundang Mr. Costa?\", yaitu ajakan (suggestion). Balasan yang menyambung menerima atau menolaknya, misalnya \"Good idea.\" atau \"Sorry, he's busy.\"",
+    "whyWrong": {
+      "Karena because tidak bisa dipakai di awal balasan": "Dalam percakapan, because wajar di awal balasan bila yang diminta adalah alasan. Untuk \"Why did you leave?\", balasan \"Because it was late.\" menyambung.",
+      "Karena ajakan umumnya tidak boleh ditolak": "Ajakan boleh ditolak, misalnya dengan \"Sorry, he's busy that day.\" Yang membuat \"Because it was late.\" tidak menyambung adalah isinya, yang memberi alasan untuk kejadian lampau."
+    },
+    "context": "Di ruang rapat: sebuah tim merencanakan makan siang bersama klien."
+  },
+  {
+    "n": 18,
+    "h": "fb69a3aa63f19ef5",
+    "concept": "part2response",
+    "format": "MCQ",
+    "prompt": "Woman: \"Shall we start the meeting now?\" Man: \"____\"",
+    "options": [
+      "He started last year.",
+      "The meeting was short.",
+      "Let's wait for Mr. Ito."
+    ],
+    "answer": "Let's wait for Mr. Ito.",
+    "why": "\"Shall we ...?\" berarti \"bagaimana kalau kita ...?\", jadi wanita itu mengajak memulai rapat. \"Let's wait for Mr. Ito.\" (mari kita tunggu Mr. Ito) menanggapi ajakan (suggestion) itu: pria ini ingin rapatnya dimulai nanti, sesudah Mr. Ito datang.",
+    "whyWrong": {
+      "He started last year.": "Started adalah bentuk lampau (simple past) dari start. Kalimat ini bercerita bahwa seorang pria lain memulai sesuatu tahun lalu, sedangkan ajakan wanita itu tentang rapat sekarang.",
+      "The meeting was short.": "Was menunjukkan rapat yang sudah selesai. Rapat yang dibicarakan wanita itu belum dimulai, jadi ajakannya tidak ditanggapi."
+    },
+    "context": "Di ruang rapat: beberapa orang sudah duduk."
+  },
+  {
+    "n": 19,
+    "h": "64b86c4852c435f5",
+    "concept": "part2response",
+    "format": "MCQ",
+    "prompt": "Man: \"Could you sign this document?\" Woman: \"____\"",
+    "options": [
+      "Sure. Do you have a pen?",
+      "The sign is above the door.",
+      "Yes, I could see it."
+    ],
+    "answer": "Sure. Do you have a pen?",
+    "why": "\"Could you ...?\" di sini adalah permintaan (request) yang sopan: pria itu ingin dokumennya ditandatangani. \"Sure.\" (tentu) berarti wanita itu bersedia, lalu ia menanyakan pena yang dibutuhkan untuk menandatanganinya.",
+    "whyWrong": {
+      "The sign is above the door.": "Sign di sini adalah kata benda (noun) yang berarti tanda atau rambu. Di permintaan pria itu, sign adalah kata kerja (verb) yang berarti menandatangani. Tulisannya sama, tetapi permintaannya tidak dijawab.",
+      "Yes, I could see it.": "Could di sini menceritakan kemampuan di masa lampau: saya bisa melihatnya waktu itu. Pria itu tidak menanyakan penglihatan, melainkan meminta tanda tangan sekarang."
+    },
+    "context": "Di meja resepsionis: seorang kurir membawa berkas."
+  },
+  {
+    "n": 20,
+    "h": "8a16b8e9304f6175",
+    "concept": "part2response",
+    "format": "WHY",
+    "prompt": "Kenapa \"Here you are.\" bisa menjadi tanggapan yang tepat untuk \"Could you lend me a pen?\"",
+    "options": [
+      "Karena here menjawab pertanyaan tentang tempat",
+      "Karena penjawab langsung memberikan benda yang diminta",
+      "Karena balasan itu menolak permintaan dengan sopan"
+    ],
+    "answer": "Karena penjawab langsung memberikan benda yang diminta",
+    "why": "\"Could you lend me a pen?\" (bisa pinjami saya pena?) adalah permintaan (request). \"Here you are.\" biasa diucapkan sambil menyerahkan sesuatu, artinya kira-kira \"ini, silakan\". Jadi permintaannya dipenuhi, walaupun kata yes tidak diucapkan.",
+    "whyWrong": {
+      "Karena here menjawab pertanyaan tentang tempat": "Here memang berarti di sini, tetapi \"Here you are.\" adalah ungkapan untuk menyerahkan sesuatu. Penanya juga tidak menanyakan tempat; ia ingin meminjam pena.",
+      "Karena balasan itu menolak permintaan dengan sopan": "Penolakan sopan misalnya \"Sorry, I don't have one.\" Sebaliknya, \"Here you are.\" dipakai saat benda yang diminta diberikan."
+    },
+    "context": "Di bank: seorang nasabah duduk di depan petugas."
+  },
+  {
+    "n": 21,
+    "h": "289fb78844c48b00",
+    "concept": "part2response",
+    "format": "MCQ",
+    "prompt": "Man: \"Don't you have a meeting at two?\" Woman: \"____\"",
+    "options": [
+      "There are two rooms.",
+      "Yes, he has it.",
+      "No, it's at three."
+    ],
+    "answer": "No, it's at three.",
+    "why": "Pertanyaan yang diawali don't disebut pertanyaan negatif (negative question), artinya kira-kira \"bukankah kamu ada rapat pukul dua?\" Yes dan no mengikuti kenyataan. Rapat wanita itu bukan pukul dua, jadi ia berkata no, lalu memperbaiki jamnya: pukul tiga.",
+    "whyWrong": {
+      "There are two rooms.": "Two diulang, tetapi di sini menghitung ruangan. Pria itu memakai two sebagai jam, dan jadwal rapat wanita itu tidak dipastikan.",
+      "Yes, he has it.": "Has dipakai untuk he, yaitu seorang pria lain. Yang ditanya adalah you, yaitu wanita itu, dan kalimat ini juga tidak membicarakan jadwal rapatnya."
+    },
+    "context": "Di kantin kantor: dua rekan kerja sedang makan siang."
+  },
+  {
+    "n": 22,
+    "h": "1c7b00216e081f7b",
+    "concept": "part2response",
+    "format": "MCQ",
+    "prompt": "Woman: \"This store takes credit cards, doesn't it?\" Man: \"____\"",
+    "options": [
+      "No, only cash.",
+      "I took the stairs.",
+      "It's a birthday card."
+    ],
+    "answer": "No, only cash.",
+    "why": "Potongan \"doesn't it?\" disebut pertanyaan ekor (tag question), artinya kira-kira \"kan?\" Takes di sini berarti menerima sebagai alat pembayaran. Wanita itu mengira kartu kredit diterima, dan pria itu memperbaiki dugaannya: tidak, hanya uang tunai (cash).",
+    "whyWrong": {
+      "I took the stairs.": "Took adalah bentuk lampau (simple past) dari take, tetapi took the stairs berarti naik atau turun lewat tangga. Cara pembayaran di toko itu tidak dibicarakan.",
+      "It's a birthday card.": "Card di sini adalah kartu ucapan ulang tahun. Wanita itu menyebut credit cards (kartu kredit), yaitu alat pembayaran, sehingga dugaannya tidak dipastikan."
+    },
+    "context": "Di depan sebuah toko suvenir: seorang turis berbicara dengan penjaga."
+  },
+  {
+    "n": 23,
+    "h": "bdc4feb9d9fd6fb4",
+    "concept": "part2response",
+    "format": "WHY",
+    "prompt": "Sebuah toko buka pada hari Minggu. Kenapa pegawainya menjawab \"Yes, we are.\" untuk \"Aren't you open on Sundays?\"",
+    "options": [
+      "Karena yes di sini membenarkan kata aren't",
+      "Karena yes mengikuti kenyataan bahwa tokonya buka",
+      "Karena pertanyaan negatif harus dijawab dengan yes"
+    ],
+    "answer": "Karena yes mengikuti kenyataan bahwa tokonya buka",
+    "why": "Bandingkan \"Are you open on Sundays?\" dan \"Aren't you open on Sundays?\" Yang kedua diawali aren't dan disebut pertanyaan negatif (negative question), tetapi cara menjawabnya sama. Bila tokonya buka, jawabannya \"Yes, we are.\" Bila tutup, \"No, we aren't.\" Yes dan no mengikuti kenyataan, bukan bentuk pertanyaannya.",
+    "whyWrong": {
+      "Karena yes di sini membenarkan kata aren't": "Bila yes membenarkan aren't, artinya menjadi \"ya, kami tidak buka\", padahal tokonya buka. Dalam bahasa Inggris, \"Yes, we are.\" berarti kami buka.",
+      "Karena pertanyaan negatif harus dijawab dengan yes": "Pertanyaan negatif (negative question) juga bisa dijawab dengan no. Toko yang tutup pada hari Minggu akan menjawab \"No, we aren't.\""
+    },
+    "context": "Di telepon: seorang pelanggan menghubungi toko perlengkapan kantor."
+  },
+  {
+    "n": 24,
+    "h": "a014038bac60b2d3",
+    "concept": "part2response",
+    "format": "MCQ",
+    "prompt": "Pilih tanggapan untuk pernyataan ini. Man: \"I left my laptop on the train.\" Woman: \"____\"",
+    "options": [
+      "It rained all day.",
+      "Turn left at the corner.",
+      "Did you call the station?"
+    ],
+    "answer": "Did you call the station?",
+    "why": "Pria itu mengucapkan pernyataan (statement), yaitu kalimat yang memberi tahu sesuatu: laptopnya tertinggal di kereta. Balasannya boleh berupa pertanyaan. \"Did you call the station?\" (apakah kamu sudah menelepon stasiun?) menanggapi masalah itu dan sekaligus mengingatkan langkah yang bisa menolong.",
+    "whyWrong": {
+      "It rained all day.": "Rained (hujan, bentuk lampau dari rain) terdengar mirip train (kereta), tetapi artinya berbeda. Kalimat ini membicarakan cuaca, bukan laptop yang tertinggal.",
+      "Turn left at the corner.": "Left di sini berarti kiri. Di ucapan pria itu, left adalah bentuk lampau (simple past) dari leave dan berarti meninggalkan. Petunjuk jalan ini tidak menanggapi barangnya yang tertinggal."
+    },
+    "context": "Di kantor pada pagi hari: dua rekan kerja bertemu di lobi."
+  },
+  {
+    "n": 25,
+    "h": "ea33fb5d84a23ab9",
+    "concept": "part2response",
+    "format": "WHY",
+    "prompt": "Kenapa \"Congratulations!\" cocok sebagai tanggapan untuk pernyataan \"I got the job.\"?",
+    "options": [
+      "Karena pembicara memberi kabar baik dan balasan itu memberi selamat",
+      "Karena sebuah pernyataan harus dibalas dengan satu kata",
+      "Karena pembicara meminta bantuan untuk mencari pekerjaan"
+    ],
+    "answer": "Karena pembicara memberi kabar baik dan balasan itu memberi selamat",
+    "why": "\"I got the job.\" berarti \"saya mendapat pekerjaan itu\". Ini pernyataan (statement), yaitu kalimat yang memberi tahu sesuatu, dan isinya kabar baik. \"Congratulations!\" (selamat!) menanggapi kabar itu. Bila kabarnya buruk, misalnya \"I lost my job.\", balasan yang wajar adalah simpati seperti \"I'm sorry.\"",
+    "whyWrong": {
+      "Karena sebuah pernyataan harus dibalas dengan satu kata": "Panjang balasan tidak dibatasi. \"That's great. When do you start?\" lebih panjang, tetapi juga menyambung dengan kabar itu.",
+      "Karena pembicara meminta bantuan untuk mencari pekerjaan": "Got adalah bentuk lampau (simple past) dari get, jadi pekerjaannya sudah didapat. Tidak ada permintaan bantuan di kalimat itu."
+    },
+    "context": "Di sebuah kafe: dua teman lama bertemu sesudah jam kerja."
+  },
+  {
+    "n": 26,
+    "h": "6d7a4d1bddbf8caf",
+    "concept": "part2response",
+    "format": "MCQ",
+    "prompt": "Woman: \"Would you like tea or juice?\" Man: \"____\"",
+    "options": [
+      "The team won.",
+      "Just water, thanks.",
+      "Yes, I was."
+    ],
+    "answer": "Just water, thanks.",
+    "why": "Wanita itu memberi tawaran (offer) dengan dua pilihan: teh atau jus. Orang yang ditawari tidak wajib memilih salah satunya. \"Just water, thanks.\" (air putih saja, terima kasih) menolak keduanya dengan sopan dan menyebut minuman yang diinginkan.",
+    "whyWrong": {
+      "The team won.": "Team (tim) terdengar mirip tea (teh), tetapi artinya berbeda. Kalimat ini menceritakan sebuah kemenangan, sehingga tawaran minumannya tidak ditanggapi.",
+      "Yes, I was.": "Was cocok untuk pertanyaan seperti \"Were you busy?\" Di sini pertanyaannya memakai would dan membicarakan minuman yang diinginkan sekarang, bukan keadaan di masa lampau."
+    },
+    "context": "Di pesawat: seorang pramugari berbicara dengan penumpang."
+  },
+  {
+    "n": 27,
+    "h": "705b0b2515d1c7cc",
+    "concept": "part2response",
+    "format": "MCQ",
+    "prompt": "Man: \"Is the workshop in Room A or Room B?\" Woman: \"____\"",
+    "options": [
+      "It's an old shop.",
+      "Yes, it's a room.",
+      "Let me check the email."
+    ],
+    "answer": "Let me check the email.",
+    "why": "Pria itu memberi dua pilihan dengan or (atau): Ruang A atau Ruang B. Wanita itu belum tahu pasti, jadi ia berkata \"Let me check the email.\" (biar saya periksa surelnya), karena informasinya mungkin ada di sana. Ruangnya belum disebut, tetapi balasannya tetap menolong. Ini disebut tanggapan tidak langsung (indirect response).",
+    "whyWrong": {
+      "It's an old shop.": "Shop (toko) terdengar seperti bagian akhir workshop (lokakarya), tetapi artinya berbeda. Kalimat ini menerangkan sebuah toko dan tidak membantu menemukan ruang acaranya.",
+      "Yes, it's a room.": "Kata room diulang, tetapi pria itu sudah tahu bahwa keduanya ruangan. Ia ingin tahu ruang yang mana, dan yes tidak menunjukkannya."
+    },
+    "context": "Di koridor gedung pelatihan: dua peserta baru tiba."
+  },
+  {
+    "n": 28,
+    "h": "957cbae9bcd88950",
+    "concept": "part2response",
+    "format": "WHY",
+    "prompt": "Kenapa \"Every Monday.\" kurang tepat untuk \"How long is the workshop?\"",
+    "options": [
+      "Karena how long di situ meminta lamanya, bukan seberapa sering",
+      "Karena nama hari harus didahului kata on",
+      "Karena how long hanya menanyakan ukuran panjang benda"
+    ],
+    "answer": "Karena how long di situ meminta lamanya, bukan seberapa sering",
+    "why": "Bandingkan \"Two hours.\" dan \"Every Monday.\" Yang pertama menyebut lamanya, yang kedua menyebut seberapa sering. How long bersama nama acara seperti the workshop (lokakarya) umumnya meminta lamanya, jadi \"Two hours.\" menjawabnya. \"Every Monday.\" (setiap Senin) cocok untuk \"How often is the workshop?\"",
+    "whyWrong": {
+      "Karena nama hari harus didahului kata on": "On dipakai di \"on Monday\", tetapi tidak di depan every. \"Every Monday\" adalah bentuk yang benar. Masalahnya ada pada jenis informasi yang diberikan.",
+      "Karena how long hanya menanyakan ukuran panjang benda": "How long bisa menanyakan ukuran, misalnya untuk sebuah meja, tetapi juga lamanya waktu. Workshop (lokakarya) adalah acara, jadi yang diminta di sini adalah waktu."
+    },
+    "context": "Di bagian personalia: seorang pegawai membaca jadwal pelatihan."
+  },
+  {
+    "n": 29,
+    "h": "974f451df28c30a3",
+    "concept": "part2response",
+    "format": "MCQ",
+    "prompt": "Woman: \"When is the inspector's visit?\" Man: \"____\"",
+    "options": [
+      "In the main factory.",
+      "I'm not sure. I'll ask my supervisor.",
+      "Yes, she's an inspector."
+    ],
+    "answer": "I'm not sure. I'll ask my supervisor.",
+    "why": "When meminta waktu. Pria itu tidak tahu jadwalnya dan mengakuinya: \"I'm not sure.\" (saya tidak yakin). Lalu ia berjanji bertanya kepada penyelianya (supervisor), sehingga wanita itu tetap bisa mendapat jawabannya. Balasan seperti ini disebut tanggapan tidak langsung (indirect response).",
+    "whyWrong": {
+      "In the main factory.": "In the main factory (di pabrik utama) menyebut tempat kunjungannya. Itu cocok untuk pertanyaan dengan where, sedangkan wanita ini menanyakan waktunya.",
+      "Yes, she's an inspector.": "Kata inspector (pemeriksa) diulang, tetapi kalimat ini memastikan pekerjaan seorang wanita. When meminta waktu, jadi yes dan nama pekerjaan tidak menjawabnya."
+    },
+    "context": "Di ruang produksi: dua pegawai membicarakan jadwal bulan ini."
+  },
+  {
+    "n": 30,
+    "h": "90ca31e44df41ce6",
+    "concept": "part2response",
+    "format": "MCQ",
+    "prompt": "Man: \"Why did the store close early?\" Woman: \"____\"",
+    "options": [
+      "At four o'clock.",
+      "It's close to my house.",
+      "There was a problem with the lights."
+    ],
+    "answer": "There was a problem with the lights.",
+    "why": "Why (kenapa) adalah kata tanya (question word) yang meminta alasan. \"There was a problem with the lights.\" (ada masalah dengan lampunya) menjelaskan kenapa tokonya tutup lebih awal. Kata because tidak harus diucapkan; yang penting isinya sebuah alasan.",
+    "whyWrong": {
+      "At four o'clock.": "At four o'clock menyebut jam tutupnya, jadi cocok untuk \"When did the store close?\" Pria itu ingin tahu penyebabnya, dan penyebab itu tidak disebut.",
+      "It's close to my house.": "Close di sini adalah kata sifat (adjective) yang berarti dekat. Di pertanyaan pria itu, close adalah kata kerja (verb) yang berarti tutup. Tulisannya sama, tetapi alasannya tidak diberikan."
+    },
+    "context": "Di depan sebuah toko: dua pelanggan berbicara."
+  },
+  {
+    "n": 31,
+    "h": "85ba19fd39c65eb5",
+    "concept": "part2response",
+    "format": "MCQ",
+    "prompt": "Woman: \"Can you work on Saturday?\" Man: \"____\"",
+    "options": [
+      "I'm on vacation from Friday.",
+      "The machine works well.",
+      "Yes, I saw it on Saturday."
+    ],
+    "answer": "I'm on vacation from Friday.",
+    "why": "Wanita itu ingin tahu apakah pria ini bisa bekerja hari Sabtu. Pria itu tidak berkata no, tetapi \"I'm on vacation from Friday.\" (saya libur mulai Jumat) menyiratkan bahwa hari Sabtu ia sudah libur, jadi kemungkinan besar tidak bisa. Pendengar menyimpulkannya sendiri. Balasan seperti ini disebut tanggapan tidak langsung (indirect response).",
+    "whyWrong": {
+      "The machine works well.": "Works di sini berarti berfungsi, dan yang dibicarakan adalah mesin. Work di pertanyaan wanita itu berarti bekerja, dan yang ditanya adalah pria itu.",
+      "Yes, I saw it on Saturday.": "Yes dan Saturday membuatnya terdengar cocok. Namun saw adalah bentuk lampau (simple past) dari see, jadi kalimat ini menceritakan sesuatu yang sudah dilihat, bukan kesediaan bekerja."
+    },
+    "context": "Di sebuah restoran: seorang manajer menyusun jadwal sif."
+  },
+  {
+    "n": 32,
+    "h": "b0a9c8978d42daf1",
+    "concept": "part2response",
+    "format": "MCQ",
+    "prompt": "Pilih tanggapan untuk pernyataan ini. Man: \"The elevator is out of order.\" Woman: \"____\"",
+    "options": [
+      "She went out to lunch.",
+      "I'll take the stairs, then.",
+      "Put the names in order."
+    ],
+    "answer": "I'll take the stairs, then.",
+    "why": "Out of order adalah ungkapan yang berarti rusak atau tidak berfungsi. Pria itu mengucapkan pernyataan (statement), yaitu kalimat yang memberi tahu sesuatu: liftnya rusak. \"I'll take the stairs, then.\" (kalau begitu saya lewat tangga) menanggapi kabar itu dengan rencana lain. Kata then di sini berarti kalau begitu.",
+    "whyWrong": {
+      "She went out to lunch.": "Kata out diulang, tetapi went out berarti pergi keluar. Kalimat ini bercerita tentang seorang wanita lain dan tidak menanggapi lift yang rusak.",
+      "Put the names in order.": "In order di sini berarti berurutan, misalnya menurut abjad, sedangkan out of order berarti rusak. Kata order muncul di keduanya, tetapi menyusun nama tidak ada hubungannya dengan lift."
+    },
+    "context": "Di lobi gedung kantor: seorang petugas menyapa pengunjung."
+  },
+  {
+    "n": 33,
+    "h": "2b19fa2d025bd3d0",
+    "concept": "part2response",
+    "format": "MCQ",
+    "prompt": "Woman: \"Should I send the documents by mail or by email?\" Man: \"____\"",
+    "options": [
+      "The documents are in English.",
+      "Yes, you should.",
+      "Either is fine."
+    ],
+    "answer": "Either is fine.",
+    "why": "Wanita itu memberi dua pilihan dengan or (atau): lewat pos atau lewat surel. Pria itu tidak memilih satu, tetapi \"Either is fine.\" (yang mana saja boleh) tetap menjawab: kedua cara itu bisa diterima, jadi wanita itu bebas memilih. Either di sini berarti salah satu dari dua, yang mana pun.",
+    "whyWrong": {
+      "The documents are in English.": "Kata documents diulang, tetapi kalimat ini menyebut bahasa isinya. Wanita itu menanyakan cara mengirim, dan cara itu tidak disinggung.",
+      "Yes, you should.": "Balasan ini cocok bila hanya ada satu cara, misalnya \"Should I send the documents by mail?\" Di sini ada dua cara, dan yes tidak memberi tahu apakah keduanya boleh atau hanya salah satu."
+    },
+    "context": "Di telepon: seorang pelamar berbicara dengan staf personalia."
+  },
+  {
+    "n": 34,
+    "h": "8c2a295dfa24ff5c",
+    "concept": "part2response",
+    "format": "MCQ",
+    "prompt": "Man: \"Doesn't he usually arrive before nine?\" Woman: \"____\"",
+    "options": [
+      "Yes, but his train was late.",
+      "No, I arrived at ten.",
+      "There were nine of them."
+    ],
+    "answer": "Yes, but his train was late.",
+    "why": "Pertanyaan yang diawali doesn't disebut pertanyaan negatif (negative question), artinya kira-kira \"bukankah dia biasanya datang sebelum pukul sembilan?\" Yes dan no mengikuti kenyataan. Dia memang biasanya datang sebelum sembilan, jadi jawabannya yes. Lalu wanita itu menjelaskan kenapa hari ini berbeda: keretanya terlambat.",
+    "whyWrong": {
+      "No, I arrived at ten.": "Arrived dan jamnya terdengar cocok, tetapi kalimat ini membicarakan I, yaitu wanita itu sendiri. Pria itu menanyakan kebiasaan he, yaitu seorang pria lain.",
+      "There were nine of them.": "Nine di sini menghitung jumlah orang atau benda. Di pertanyaan pria itu, nine adalah jam. Kebiasaan datangnya orang itu tidak dipastikan."
+    },
+    "context": "Di sebuah kantor: dua staf menunggu rekan mereka."
+  },
+  {
+    "n": 35,
+    "h": "43cb1135235def77",
+    "concept": "part2response",
+    "format": "WHY",
+    "prompt": "Kenapa \"No, this is my first visit.\" bisa menjadi tanggapan yang tepat untuk \"Didn't we meet here last year?\"",
+    "options": [
+      "Karena didn't di awal pertanyaan harus dijawab dengan no",
+      "Karena no di sini berarti mereka tidak bertemu tahun lalu",
+      "Karena no di sini membenarkan bahwa mereka pernah bertemu"
+    ],
+    "answer": "Karena no di sini berarti mereka tidak bertemu tahun lalu",
+    "why": "\"Didn't we meet here last year?\" berarti \"bukankah kita bertemu di sini tahun lalu?\" Pertanyaan yang diawali didn't ini disebut pertanyaan negatif (negative question). Yes dan no mengikuti kenyataan. Ini kunjungan pertamanya, jadi pertemuan di sini tahun lalu tidak terjadi, dan jawabannya no. Dalam bahasa Indonesia orang bisa berkata \"Ya, belum pernah\", sehingga pelajar sering tertukar.",
+    "whyWrong": {
+      "Karena didn't di awal pertanyaan harus dijawab dengan no": "Didn't tidak menentukan jawabannya. Bila mereka memang bertemu tahun lalu, jawabannya \"Yes, we did.\"",
+      "Karena no di sini membenarkan bahwa mereka pernah bertemu": "Untuk membenarkan pertemuan itu, orang berkata \"Yes, we did.\" Lagi pula, this is my first visit (ini kunjungan pertama saya) menunjukkan bahwa ia tidak ada di tempat itu tahun lalu."
+    },
+    "context": "Di sebuah konferensi: dua peserta saling menyapa."
+  },
+  {
+    "n": 36,
+    "h": "886f3816a03f5233",
+    "concept": "part2response",
+    "format": "WHY",
+    "prompt": "Kenapa \"I was on vacation.\" bisa menjadi tanggapan yang tepat untuk \"What did the manager say at last week's meeting?\"",
+    "options": [
+      "Karena what di situ menanyakan kegiatan penjawab minggu lalu",
+      "Karena balasan itu mengutip ucapan manajer di rapat",
+      "Karena penjawab menyiratkan bahwa ia tidak hadir di rapat itu"
+    ],
+    "answer": "Karena penjawab menyiratkan bahwa ia tidak hadir di rapat itu",
+    "why": "What did the manager say meminta isi ucapan manajer. Penjawab tidak memberikannya, tetapi \"I was on vacation.\" (saya sedang libur) memberi petunjuk: ia kemungkinan tidak ikut rapat, jadi tidak tahu isinya. Penanya bisa menyimpulkan bahwa ia perlu bertanya kepada orang lain. Balasan seperti ini disebut tanggapan tidak langsung (indirect response).",
+    "whyWrong": {
+      "Karena what di situ menanyakan kegiatan penjawab minggu lalu": "What did the manager say menanyakan ucapan manajer. Untuk kegiatan penjawab, pertanyaannya misalnya \"What did you do last week?\"",
+      "Karena balasan itu mengutip ucapan manajer di rapat": "I di balasan itu adalah penjawab sendiri, bukan manajer. Ia menceritakan keadaannya, yaitu sedang libur, dan tidak mengutip siapa pun."
+    },
+    "context": "Di ruang istirahat kantor: seorang pegawai mendengar dua rekannya berbicara."
+  },
+  {
+    "n": 37,
+    "h": "f24a6997cdc83179",
+    "concept": "part2response",
+    "format": "WHY",
+    "prompt": "Kenapa \"Yes, I opened an account.\" kurang tepat untuk \"She's the new accountant, isn't she?\"",
+    "options": [
+      "Karena pekerjaan wanita itu tetap tidak dipastikan",
+      "Karena isn't she tidak bisa dijawab dengan yes",
+      "Karena tanggapannya harus mengulang kata accountant"
+    ],
+    "answer": "Karena pekerjaan wanita itu tetap tidak dipastikan",
+    "why": "\"Isn't she?\" adalah pertanyaan ekor (tag question), artinya kira-kira \"kan?\" Penanya ingin memastikan bahwa seorang wanita adalah akuntan (accountant) baru. Account (rekening) terdengar mirip accountant, tetapi \"I opened an account.\" berarti \"saya membuka rekening\", jadi membicarakan hal lain. Walau diawali Yes, balasan itu tidak memastikan pekerjaan wanita tersebut, sehingga pertanyaannya tetap belum terjawab. Balasan yang menyambung misalnya \"Yes, she started on Monday.\"",
+    "whyWrong": {
+      "Karena isn't she tidak bisa dijawab dengan yes": "Yes boleh dipakai untuk menjawab pertanyaan ekor, misalnya \"Yes, she is.\" Masalahnya ada pada kalimat sesudah yes, yang membicarakan rekening, bukan pada kata yes itu sendiri.",
+      "Karena tanggapannya harus mengulang kata accountant": "Tanggapan tidak harus mengulang kata itu. \"Yes, she is.\" tidak memuat accountant, tetapi dugaan penanya langsung terjawab."
+    },
+    "context": "Di kantor sebuah perusahaan: seorang penyelia melatih resepsionis."
+  },
+  {
+    "n": 38,
+    "h": "cf446489ef551d0a",
+    "concept": "part2response",
+    "format": "WHY",
+    "prompt": "Kenapa \"Yes, that's fair.\" kurang tepat untuk \"How much is the bus fare?\"",
+    "options": [
+      "Karena how much tidak bisa dipakai untuk menanyakan harga",
+      "Karena fair hanya sama bunyinya dengan fare, dan ongkosnya tidak disebut",
+      "Karena fare di pertanyaan itu berarti adil"
+    ],
+    "answer": "Karena fair hanya sama bunyinya dengan fare, dan ongkosnya tidak disebut",
+    "why": "Fare berarti ongkos atau tarif kendaraan, sedangkan fair di sini berarti adil. Bunyinya sama, sehingga mudah menggoda saat didengar. How much meminta jumlah uang, jadi balasan yang menyambung misalnya \"Two dollars.\" \"Yes, that's fair.\" (ya, itu adil) menyetujui sesuatu, tetapi penanya tetap tidak tahu ongkosnya.",
+    "whyWrong": {
+      "Karena how much tidak bisa dipakai untuk menanyakan harga": "How much justru umum dipakai untuk harga, misalnya \"How much is this lamp?\" Di pertanyaan itu ia meminta besar ongkos bus.",
+      "Karena fare di pertanyaan itu berarti adil": "Yang berarti adil adalah fair, dengan huruf i. Fare di pertanyaan itu berarti ongkos, yaitu uang yang dibayar penumpang."
+    },
+    "context": "Di halte dekat bandara: seorang turis berbicara dengan petugas."
+  },
+  {
+    "n": 39,
+    "h": "8f748406b8fb674f",
+    "concept": "part2response",
+    "format": "WHY",
+    "prompt": "Kenapa \"I don't eat meat.\" bisa menjadi tanggapan yang tepat untuk \"Do you want the chicken soup or the vegetable soup?\"",
+    "options": [
+      "Karena penjawab menolak kedua sup itu",
+      "Karena or di situ meminta jawaban yes atau no",
+      "Karena penjawab menyiratkan bahwa ia memilih sup sayur"
+    ],
+    "answer": "Karena penjawab menyiratkan bahwa ia memilih sup sayur",
+    "why": "Penanya memberi dua pilihan dengan or (atau): sup ayam atau sup sayur. \"I don't eat meat.\" (saya tidak makan daging) tidak menyebut nama supnya, tetapi ayam termasuk daging, jadi pilihan yang tersisa adalah sup sayur. Balasan yang maksudnya perlu disimpulkan seperti ini disebut tanggapan tidak langsung (indirect response).",
+    "whyWrong": {
+      "Karena penjawab menolak kedua sup itu": "Yang ditolak hanya makanan yang mengandung daging. Sup sayur umumnya masih bisa ia makan. Untuk menolak keduanya, ia bisa berkata \"Neither, thanks.\"",
+      "Karena or di situ meminta jawaban yes atau no": "Or di situ menghubungkan dua pilihan, jadi penanya menunggu salah satu sup. Yes atau no saja tidak menunjukkan sup yang diinginkan."
+    },
+    "context": "Di restoran hotel: seorang pelayan melayani tamu."
+  },
+  {
+    "n": 40,
+    "h": "dcecee6f8fce3732",
+    "concept": "part2response",
+    "format": "WHY",
+    "prompt": "Kenapa \"Did you restart it?\" bisa menjadi tanggapan yang tepat untuk pernyataan \"My computer is very slow today.\"?",
+    "options": [
+      "Karena pertanyaan balik itu menanggapi masalah komputernya",
+      "Karena sebuah pernyataan harus dibalas dengan pertanyaan",
+      "Karena it di balasan itu menggantikan kata today"
+    ],
+    "answer": "Karena pertanyaan balik itu menanggapi masalah komputernya",
+    "why": "\"My computer is very slow today.\" adalah pernyataan (statement), yaitu kalimat yang memberi tahu sesuatu, dan isinya sebuah masalah. \"Did you restart it?\" (apakah kamu sudah menyalakannya ulang?) memang berbentuk pertanyaan, tetapi menyambung: it adalah komputer itu, dan menyalakan ulang bisa menjadi jalan keluarnya. Jadi pertanyaan balik pun bisa menjadi tanggapan yang tepat.",
+    "whyWrong": {
+      "Karena sebuah pernyataan harus dibalas dengan pertanyaan": "Pernyataan (statement) juga bisa dibalas dengan kalimat biasa, misalnya \"I'll call the technician.\" atau \"That's too bad.\"",
+      "Karena it di balasan itu menggantikan kata today": "It di situ menggantikan my computer, yaitu benda yang bisa dinyalakan ulang. Today adalah waktu, jadi tidak bisa menjadi benda yang dinyalakan ulang."
+    },
+    "context": "Di ruang kerja: seorang pegawai berbicara dengan rekan di meja sebelah."
+  }
+]

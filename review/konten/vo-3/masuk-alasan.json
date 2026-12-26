@@ -1,0 +1,246 @@
+[
+  {
+    "n": 1,
+    "h": "c2261f1b52e5012f",
+    "concept": "vocab_office",
+    "format": "MCQ",
+    "prompt": "The printer paper is on the top ____ of the cabinet. I am not tall, so please help me.",
+    "options": [
+      "shelf",
+      "stapler",
+      "ruler",
+      "label"
+    ],
+    "answer": "shelf",
+    "why": "Kalimatnya menyebut bagian atas lemari (cabinet), tempat kertas diletakkan. Papan datar tempat meletakkan barang disebut shelf (rak).",
+    "whyWrong": {
+      "stapler": "Stapler adalah alat kecil untuk menyatukan kertas dengan kawat jepit. Alat itu bukan bagian lemari tempat kertas diletakkan.",
+      "ruler": "Ruler berarti penggaris, alat untuk mengukur dan membuat garis lurus. Lemari tidak punya penggaris bagian atas sebagai tempat kertas.",
+      "label": "Label adalah tulisan pendek yang memberi tahu isi atau nama suatu barang. Label bisa ada di pintu lemari, tetapi kertas printer tidak diletakkan di atasnya."
+    },
+    "context": "Di perusahaan pelayaran: seorang pegawai meminta tolong kepada rekannya."
+  },
+  {
+    "n": 2,
+    "h": "0c95c187907777ab",
+    "concept": "vocab_office",
+    "format": "MCQ",
+    "prompt": "I need a straight line under the title of this page. Where is the ____?",
+    "options": [
+      "ruler",
+      "glue",
+      "calculator",
+      "envelope"
+    ],
+    "answer": "ruler",
+    "why": "Yang dibutuhkan adalah garis lurus (straight line). Alat yang umum dipakai untuk membuat garis lurus di kertas adalah ruler (penggaris).",
+    "whyWrong": {
+      "glue": "Glue berarti lem, yaitu bahan untuk menempelkan sesuatu. Lem tidak membantu membuat garis.",
+      "calculator": "Calculator berarti kalkulator, alat untuk menghitung angka. Kalimat ini membicarakan garis di halaman, bukan hitungan.",
+      "envelope": "Envelope berarti amplop, pembungkus kertas untuk surat. Kalimat ini tidak bercerita tentang mengirim surat, tetapi tentang membuat garis."
+    },
+    "context": "Di kantor arsitek: seorang asisten menyiapkan halaman depan sebuah laporan kertas."
+  },
+  {
+    "n": 3,
+    "h": "b0e56c6f6d1ec361",
+    "concept": "vocab_office",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"Please put an stamp on this envelope.\"",
+    "options": [
+      "an",
+      "on",
+      "this",
+      "envelope"
+    ],
+    "answer": "an",
+    "why": "Bandingkan \"an envelope\" dan \"a stamp\". An dipakai bila kata sesudahnya diawali bunyi vokal, seperti envelope. Stamp (prangko) diawali bunyi s, yaitu bunyi konsonan, jadi yang dipakai a: \"Please put a stamp on this envelope.\"",
+    "whyWrong": {
+      "on": "On menunjukkan bahwa prangkonya menempel di permukaan amplop. Kata depan (preposition) ini sudah tepat.",
+      "this": "This menunjuk satu benda yang dekat dengan pembicara. Envelope di sini hanya satu, jadi this cocok.",
+      "envelope": "Envelope berarti amplop, dan di sanalah prangko ditempelkan. Bentuknya tunggal (singular), sesuai dengan this di depannya."
+    },
+    "context": "Di kantor pengacara: seorang resepsionis menyiapkan surat untuk klien."
+  },
+  {
+    "n": 4,
+    "h": "9f361de1a515705b",
+    "concept": "vocab_office",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: alamat orang yang akan menerima surat ada di bagian depan amplop.",
+    "options": [
+      "The recipient's address is on the front of the envelope.",
+      "The sender's address is on the front of the envelope.",
+      "The recipient's signature is on the front of the envelope."
+    ],
+    "answer": "The recipient's address is on the front of the envelope.",
+    "why": "Orang yang menerima surat disebut recipient (penerima), dan alamat disebut address. Jadi alamat penerima adalah the recipient's address.",
+    "whyWrong": {
+      "The sender's address is on the front of the envelope.": "Sender berarti pengirim, orang yang mengirimkan surat. Posisinya menyebut alamat orang yang akan menerima surat.",
+      "The recipient's signature is on the front of the envelope.": "Signature berarti tanda tangan. Orangnya sudah cocok, tetapi yang ada di depan amplop menurut posisinya adalah alamat."
+    },
+    "context": "Di ruang surat sebuah universitas: seorang petugas memeriksa kiriman sore."
+  },
+  {
+    "n": 5,
+    "h": "d40a7aa11d7ceb0a",
+    "concept": "vocab_office",
+    "format": "MCQ",
+    "prompt": "This ____ shows that our payment for the desks is complete. Please keep it in the folder.",
+    "options": [
+      "receipt",
+      "draft",
+      "letterhead",
+      "envelope"
+    ],
+    "answer": "receipt",
+    "why": "Dokumen ini membuktikan bahwa pembayarannya sudah selesai (payment is complete). Bukti pembayaran seperti itu disebut receipt (kuitansi atau struk).",
+    "whyWrong": {
+      "draft": "Draft berarti versi awal sebuah tulisan yang masih bisa berubah. Kalimat ini membutuhkan bukti pembayaran, bukan tulisan yang belum selesai.",
+      "letterhead": "Letterhead berarti kop surat, yaitu nama dan alamat organisasi yang dicetak di bagian atas kertas surat. Kop surat memberi tahu asal surat, bukan bahwa pembayaran sudah selesai.",
+      "envelope": "Envelope berarti amplop, pembungkus kertas untuk surat. Amplop bisa berisi bukti pembayaran, tetapi amplopnya sendiri bukan bukti itu."
+    },
+    "context": "Di bagian keuangan sebuah hotel: seorang staf merapikan dokumen pembelian."
+  },
+  {
+    "n": 6,
+    "h": "6f23223d94b1f9fb",
+    "concept": "vocab_office",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"There are two attachment in this email.\"",
+    "options": [
+      "attachment",
+      "are",
+      "in",
+      "this"
+    ],
+    "answer": "attachment",
+    "why": "Bandingkan \"one attachment\" dan \"two attachments\". Lampirannya ada dua, jadi kata benda (noun) attachment perlu -s sebagai tanda jamak (plural): \"There are two attachments in this email.\"",
+    "whyWrong": {
+      "are": "Are cocok karena yang dibicarakan ada dua, yaitu lebih dari satu. Is dipakai bila hanya ada satu.",
+      "in": "In menunjukkan bahwa lampirannya ada di dalam surel. Pemakaian kata depan (preposition) ini wajar di sini.",
+      "this": "This menunjuk satu surel, dan email di sini memang berbentuk tunggal (singular). Jumlah dua hanya menghitung lampirannya."
+    },
+    "context": "Di biro perjalanan: seorang agen menulis surel kepada klien tentang tiket dan jadwal."
+  },
+  {
+    "n": 7,
+    "h": "54f01488fd75f41c",
+    "concept": "vocab_office",
+    "format": "WHY",
+    "prompt": "Kenapa \"Please print this email.\" memakai print, bukan scan?",
+    "options": [
+      "Karena surelnya ada di komputer dan diminta dalam bentuk kertas",
+      "Karena surelnya berisi tulisan, sedangkan scan hanya untuk foto",
+      "Karena surelnya hanya satu, sedangkan scan untuk banyak dokumen"
+    ],
+    "answer": "Karena surelnya ada di komputer dan diminta dalam bentuk kertas",
+    "why": "Bandingkan arahnya. Print berarti mencetak: dari komputer ke kertas. Scan berarti memindai: dari kertas ke komputer. Email sudah ada di komputer, jadi tindakan yang masuk akal adalah print.",
+    "whyWrong": {
+      "Karena surelnya berisi tulisan, sedangkan scan hanya untuk foto": "Dokumen berisi tulisan juga bisa dipindai, misalnya \"Please scan the contract.\" Jadi tulisan atau foto bukan pembeda antara print dan scan.",
+      "Karena surelnya hanya satu, sedangkan scan untuk banyak dokumen": "Satu dokumen pun bisa dipindai, misalnya \"Please scan this page.\" Jumlah dokumen tidak menentukan pilihan antara print dan scan."
+    },
+    "context": "Di klinik gigi: seorang pegawai baru membaca pesan dari manajernya."
+  },
+  {
+    "n": 8,
+    "h": "78df8f595b14ee7e",
+    "concept": "vocab_office",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"This email is a confirm of your hotel reservation.\"",
+    "options": [
+      "confirm",
+      "of",
+      "your",
+      "reservation"
+    ],
+    "answer": "confirm",
+    "why": "Sesudah a dibutuhkan kata benda (noun), yaitu nama suatu hal. Confirm (mengonfirmasi) adalah kata kerja (verb), nama tindakannya. Kata bendanya confirmation (konfirmasi): \"This email is a confirmation of your hotel reservation.\"",
+    "whyWrong": {
+      "of": "Of menghubungkan konfirmasi dengan hal yang dikonfirmasi, yaitu reservasinya. Pola a confirmation of something memang dipakai.",
+      "your": "Your menunjukkan bahwa reservasinya milik pembaca surel. Kata ini tepat berada di depan hotel reservation.",
+      "reservation": "Reservation (pemesanan tempat) adalah kata benda (noun), dan sesudah your hotel memang dibutuhkan kata benda. Jadi bentuknya sudah cocok."
+    },
+    "context": "Di hotel tepi pantai: seorang petugas memeriksa surel sebelum dikirim kepada tamu."
+  },
+  {
+    "n": 9,
+    "h": "70867a421300725e",
+    "concept": "vocab_office",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: di akhir surel, kamu mempersilakan pembaca menghubungimu bila ingin bertanya.",
+    "options": [
+      "Please contact me with any questions.",
+      "I am writing to ask a few questions.",
+      "Please answer all my questions."
+    ],
+    "answer": "Please contact me with any questions.",
+    "why": "Contact berarti menghubungi. Contact me with any questions artinya hubungi saya bila ada pertanyaan, jadi pembacalah yang dipersilakan bertanya.",
+    "whyWrong": {
+      "I am writing to ask a few questions.": "Di kalimat ini penulislah yang bertanya, karena I am writing to ask berarti saya menulis untuk bertanya. Posisinya kebalikannya: pembaca yang mungkin bertanya.",
+      "Please answer all my questions.": "My questions adalah pertanyaan dari penulis, dan pembaca diminta menjawabnya. Posisinya mempersilakan pembaca untuk bertanya, bukan menjawab."
+    },
+    "context": "Di perusahaan asuransi: seorang agen menyelesaikan surel untuk klien baru."
+  },
+  {
+    "n": 10,
+    "h": "f3771981de66a180",
+    "concept": "vocab_office",
+    "format": "MCQ",
+    "prompt": "Our office is open every day. Please do not ____ to contact us.",
+    "options": [
+      "hesitate",
+      "enclose",
+      "notify",
+      "revise"
+    ],
+    "answer": "hesitate",
+    "why": "Hesitate berarti ragu. Please do not hesitate to contact us artinya jangan ragu menghubungi kami. Ungkapan ini sering dipakai di bagian akhir surel atau surat bisnis.",
+    "whyWrong": {
+      "enclose": "Enclose berarti memasukkan sesuatu ke amplop atau paket bersama surat. Sesudahnya dibutuhkan benda yang dimasukkan, misalnya enclose a receipt, bukan to contact us.",
+      "notify": "Notify berarti memberi tahu, dan sesudahnya biasanya disebut orang yang diberi tahu, misalnya notify the manager. Notify to contact us tidak membentuk arti yang utuh.",
+      "revise": "Revise berarti memperbaiki sebuah tulisan atau rencana, misalnya revise the draft. Kalimat ini membicarakan menghubungi kantor, dan tidak ada tulisan yang diperbaiki."
+    },
+    "context": "Di bank: seorang petugas layanan menulis bagian akhir surat untuk nasabah."
+  },
+  {
+    "n": 11,
+    "h": "a247a3dfbf275f08",
+    "concept": "vocab_office",
+    "format": "WHY",
+    "prompt": "Surel seorang asisten dimulai dengan \"I am writing on behalf of Ms. Tran.\" Kenapa Ms. Tran di kalimat ini bukan penerima surelnya?",
+    "options": [
+      "Karena on behalf of berarti atas nama seseorang",
+      "Karena on behalf of berarti tentang seseorang",
+      "Karena on behalf of berarti bersama seseorang"
+    ],
+    "answer": "Karena on behalf of berarti atas nama seseorang",
+    "why": "Bandingkan \"I am writing to Ms. Tran.\" dan \"I am writing on behalf of Ms. Tran.\" Di kalimat pertama, Ms. Tran menerima surelnya. Di kalimat kedua, asisten yang menulis, tetapi pesannya disampaikan atas nama Ms. Tran.",
+    "whyWrong": {
+      "Karena on behalf of berarti tentang seseorang": "Untuk arti tentang, yang dipakai adalah about atau regarding, misalnya \"I am writing about Ms. Tran.\" Orang yang menulis tentang Ms. Tran belum tentu mewakilinya.",
+      "Karena on behalf of berarti bersama seseorang": "Untuk arti bersama, yang dipakai adalah with, misalnya \"I am writing this memo with Ms. Tran.\" On behalf of tidak memberi tahu bahwa Ms. Tran ikut menulis; asisten menulis untuk mewakilinya."
+    },
+    "context": "Di perusahaan furnitur: seorang staf penjualan membuka surel dari kantor lain."
+  },
+  {
+    "n": 12,
+    "h": "af4beb0d1681b610",
+    "concept": "vocab_office",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"Thank you for your quickly response to our inquiry.\"",
+    "options": [
+      "quickly",
+      "for",
+      "response",
+      "inquiry"
+    ],
+    "answer": "quickly",
+    "why": "Bandingkan \"a quick response\" dan \"respond quickly\". Response (tanggapan) adalah kata benda (noun), jadi yang menerangkannya kata sifat (adjective), yaitu quick. Quickly adalah kata keterangan (adverb), yang biasanya menerangkan tindakan. Yang benar: \"Thank you for your quick response to our inquiry.\"",
+    "whyWrong": {
+      "for": "For menunjukkan hal yang membuat penulis berterima kasih. Thank you memang berpasangan dengan for.",
+      "response": "Response (tanggapan) adalah kata benda (noun), dan your di depannya memang membutuhkan kata benda. Bentuk kata kerjanya (verb) adalah respond.",
+      "inquiry": "Inquiry berarti pertanyaan atau permintaan informasi, dan itulah yang ditanggapi. Sesudah our dibutuhkan kata benda (noun), jadi kata ini cocok."
+    },
+    "context": "Di pabrik kertas: seorang manajer pembelian membalas surel dari pemasok."
+  }
+]

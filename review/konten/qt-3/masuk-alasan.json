@@ -1,0 +1,347 @@
+[
+  {
+    "n": 1,
+    "h": "c01789547875a2a7",
+    "concept": "questiontypes",
+    "format": "MCQ",
+    "prompt": "Kartu: \"Dear Paula, You worked very hard on our new website, and our customers love it. Please enjoy a free day on Friday! The management team\" What is the main purpose of the card?",
+    "options": [
+      "To thank an employee",
+      "To announce a new website",
+      "To ask for help with a website",
+      "To offer someone a job"
+    ],
+    "answer": "To thank an employee",
+    "why": "Kata thank tidak tertulis, tetapi isi kartunya memuji kerja keras Paula dan memberinya hari libur. Jadi tujuan (purpose) kartu itu adalah berterima kasih kepada seorang pegawai (employee).",
+    "whyWrong": {
+      "To announce a new website": "Announce berarti mengumumkan. Situs barunya memang disebut, tetapi hanya sebagai pekerjaan yang dipuji. Paula sendiri yang mengerjakannya, jadi ia sudah tahu.",
+      "To ask for help with a website": "Pekerjaan Paula di situs itu sudah terjadi (worked). Kartu ini memberinya hari libur, bukan tugas baru.",
+      "To offer someone a job": "Offer a job berarti menawarkan pekerjaan. Paula sudah bekerja di sana, dan kartunya datang dari tim manajemen (management team)."
+    },
+    "context": "Di meja kerja: seorang pegawai menemukan sebuah kartu."
+  },
+  {
+    "n": 2,
+    "h": "73d8748fbd7345bc",
+    "concept": "questiontypes",
+    "format": "MCQ",
+    "prompt": "Artikel: \"Many offices now have plants. A study in Oslo looked at 300 office workers. Workers with plants near their desks felt calm and took few sick days. Plants also clean the air.\" What is the article mainly about?",
+    "options": [
+      "The good effects of plants in offices",
+      "The right way to water plants",
+      "A health problem in Oslo",
+      "The price of office plants"
+    ],
+    "answer": "The good effects of plants in offices",
+    "why": "Effects berarti dampak. Tiap kalimat mendukung satu gagasan: pekerja merasa tenang, jarang sakit, dan udaranya bersih. Jadi gagasan utamanya (main idea) adalah dampak baik tanaman di kantor. Oslo dan angka 300 hanya rincian penelitiannya.",
+    "whyWrong": {
+      "The right way to water plants": "Water di sini berarti menyiram. Tanaman memang topiknya, tetapi cara merawatnya tidak dijelaskan.",
+      "A health problem in Oslo": "Oslo disebut sebagai tempat penelitian (study). Hasilnya justru baik: pekerjanya jarang sakit.",
+      "The price of office plants": "Price berarti harga. Angka 300 adalah jumlah pekerja yang diteliti, bukan harga tanaman."
+    },
+    "context": "Di ruang tunggu: seorang tamu membaca majalah kantor."
+  },
+  {
+    "n": 3,
+    "h": "33c390f1a17722c7",
+    "concept": "questiontypes",
+    "format": "MCQ",
+    "prompt": "Surel: \"Dear Mr. Nolan, Your Lake Library card ends on July 31. With the card, you borrow ten books at a time and use our computers for free. A new card takes five minutes at the front desk and costs nothing. Please bring an ID. Lake Library\" What is the main purpose of the email?",
+    "options": [
+      "To remind a member to get a new card",
+      "To ask a member to return ten books",
+      "To explain a new computer program",
+      "To announce the opening of a library"
+    ],
+    "answer": "To remind a member to get a new card",
+    "why": "Remind berarti mengingatkan. Surel ini menyebut kapan kartunya berakhir, manfaatnya, cara mendapat kartu baru, dan apa yang perlu dibawa. Semuanya mendorong Mr. Nolan untuk mengurus kartu baru (get a new card).",
+    "whyWrong": {
+      "To ask a member to return ten books": "Return berarti mengembalikan. Angka sepuluh menerangkan jumlah buku yang boleh dipinjam sekaligus, bukan buku yang harus dikembalikan.",
+      "To explain a new computer program": "Computers disebut sebagai salah satu manfaat kartu itu. Program komputer tidak dijelaskan.",
+      "To announce the opening of a library": "Mr. Nolan sudah punya kartu perpustakaan itu, jadi perpustakaannya sudah buka. Yang berakhir pada 31 Juli adalah kartunya."
+    },
+    "context": "Di rumah: seorang pelanggan membaca surel dari perpustakaan."
+  },
+  {
+    "n": 4,
+    "h": "db15b45d2aecd47d",
+    "concept": "questiontypes",
+    "format": "WHY",
+    "prompt": "Surel: \"Hi Ray, Where is the key to the storage room? I looked in my desk and in the kitchen this morning. Did you use it yesterday? Please call me. Bea\" Kenapa tujuan utama (main purpose) surel ini \"to ask about a key\", bukan \"to describe a kitchen\"?",
+    "options": [
+      "Karena dapur hanya disebut sebagai tempat Bea mencari kunci",
+      "Karena dapur tidak disebut di surel itu",
+      "Karena Bea sudah menemukan kuncinya di dapur"
+    ],
+    "answer": "Karena dapur hanya disebut sebagai tempat Bea mencari kunci",
+    "why": "Semua kalimat di surel ini berhubungan dengan kunci: di mana kuncinya, tempat Bea mencarinya, dan apakah Ray memakainya. Dapur (kitchen) hanya satu dari dua tempat yang ia periksa, jadi itu rincian (detail).",
+    "whyWrong": {
+      "Karena dapur tidak disebut di surel itu": "Dapur disebut: \"I looked in my desk and in the kitchen this morning.\" Hal yang disebut belum tentu menjadi tujuan surelnya.",
+      "Karena Bea sudah menemukan kuncinya di dapur": "Bea masih bertanya \"Where is the key?\" dan meminta Ray menelepon. Jadi kuncinya belum ditemukan."
+    },
+    "context": "Di kantor percetakan: seorang pegawai membuka surel dari rekannya."
+  },
+  {
+    "n": 5,
+    "h": "b857972999cb01a7",
+    "concept": "questiontypes",
+    "format": "MCQ",
+    "prompt": "Pesanan: \"Order for Room 9: three boxes of pens, five boxes of paper, and two lamps.\" How many boxes of paper are in the order?",
+    "options": [
+      "Five",
+      "Three",
+      "Two",
+      "Eight"
+    ],
+    "answer": "Five",
+    "why": "How many menanyakan jumlah, dan yang ditanyakan adalah boxes of paper (kotak kertas). Cari kata paper di pesanan itu: \"five boxes of paper\".",
+    "whyWrong": {
+      "Three": "Tiga adalah jumlah kotak pena (three boxes of pens). Kata boxes memang sama, tetapi isinya berbeda.",
+      "Two": "Dua adalah jumlah lampu (two lamps), bukan kotak kertas.",
+      "Eight": "Delapan adalah jumlah semua kotak, yaitu tiga kotak pena ditambah lima kotak kertas. Yang ditanyakan hanya kotak kertas."
+    },
+    "context": "Di gudang alat tulis: seorang petugas menyiapkan pesanan."
+  },
+  {
+    "n": 6,
+    "h": "67c8ad23946099d5",
+    "concept": "questiontypes",
+    "format": "MCQ",
+    "prompt": "Petunjuk untuk tamu: \"Take Bus 4 from the station to Mill Street. Our office is on the third floor, above a bank. Please sign in at the desk on the first floor, and then take the elevator.\" Where do visitors sign in?",
+    "options": [
+      "On the first floor",
+      "On the third floor",
+      "At the bank",
+      "At the station"
+    ],
+    "answer": "On the first floor",
+    "why": "Sign in di sini berarti mencatatkan nama saat datang. Kalimat yang memuatnya berkata \"at the desk on the first floor\". Lantai lain disebut untuk hal yang berbeda, jadi cocokkan tempat dengan kegiatannya.",
+    "whyWrong": {
+      "On the third floor": "Lantai tiga adalah letak kantornya (our office). Tamu mencatatkan nama dulu, baru naik lift ke sana.",
+      "At the bank": "Bank disebut hanya sebagai penanda: kantor itu ada di atasnya (above a bank).",
+      "At the station": "Stasiun adalah tempat tamu naik Bus 4, sebelum mereka sampai di gedung itu."
+    },
+    "context": "Di kereta: seorang tamu membaca petunjuk jalan ke sebuah kantor."
+  },
+  {
+    "n": 7,
+    "h": "b38184ad527354d5",
+    "concept": "questiontypes",
+    "format": "MCQ",
+    "prompt": "Iklan: \"City boat tour: $30 for each person. Groups of ten or more pay only $25 for each person.\" Surel: \"Hello, We want to join your boat tour on Sunday. There are nine office workers and two drivers, and everyone needs a ticket. Yuki Mori\" How much is each ticket for this group?",
+    "options": [
+      "$25",
+      "$30",
+      "$55",
+      "$275"
+    ],
+    "answer": "$25",
+    "why": "Hitung dulu jumlah orangnya: sembilan pegawai ditambah dua sopir, dan semuanya butuh tiket, jadi sebelas orang. Itu sepuluh orang atau lebih (ten or more), sehingga harga kelompok berlaku, yaitu $25 untuk tiap orang.",
+    "whyWrong": {
+      "$30": "$30 adalah harga biasa. Sembilan pegawai saja memang belum sepuluh orang, tetapi dua sopir juga butuh tiket, jadi kelompoknya sebelas orang.",
+      "$55": "$55 adalah jumlah dari $30 dan $25. Kedua harga itu untuk keadaan yang berbeda, jadi tidak dijumlahkan.",
+      "$275": "$275 adalah harga untuk seluruh kelompok (11 x $25). Yang ditanyakan harga tiap tiket (each ticket)."
+    },
+    "context": "Di kantor wisata: seorang petugas menjawab surel pelanggan."
+  },
+  {
+    "n": 8,
+    "h": "439ee5fde70944ee",
+    "concept": "questiontypes",
+    "format": "WHY",
+    "prompt": "Catatan toko: \"We sent the shoes to Ms. Bose on April 3. They arrived at her house on April 6. She sent them back to us on April 9.\" Pertanyaannya: \"When did Ms. Bose get the shoes?\" Kenapa jawabannya April 6?",
+    "options": [
+      "Karena sepatunya sampai di rumahnya pada tanggal itu",
+      "Karena toko mengirim sepatunya pada tanggal itu",
+      "Karena Ms. Bose mengembalikan sepatunya pada tanggal itu"
+    ],
+    "answer": "Karena sepatunya sampai di rumahnya pada tanggal itu",
+    "why": "Get di sini berarti menerima. Catatan itu memakai kata lain untuk kejadian yang sama: \"They arrived at her house on April 6.\" Untuk pertanyaan rincian (detail) dengan beberapa tanggal, cocokkan tanggal dengan kejadiannya.",
+    "whyWrong": {
+      "Karena toko mengirim sepatunya pada tanggal itu": "Toko mengirimnya pada 3 April: \"We sent the shoes to Ms. Bose on April 3.\" Dari pengiriman sampai tiba ada jeda tiga hari.",
+      "Karena Ms. Bose mengembalikan sepatunya pada tanggal itu": "Sent them back berarti mengirim kembali, dan itu terjadi pada 9 April, sesudah sepatunya ia terima."
+    },
+    "context": "Di toko sepatu: seorang petugas memeriksa catatan pengiriman."
+  },
+  {
+    "n": 9,
+    "h": "41fa45e8f21e6297",
+    "concept": "questiontypes",
+    "format": "MCQ",
+    "prompt": "Percakapan: Woman: \"Here is your passport, sir. Do you have any bags?\" Man: \"Yes, just one.\" Woman: \"Put it here, please. Your plane leaves from Gate 14.\" Where most likely are the speakers?",
+    "options": [
+      "At an airport",
+      "At a hotel",
+      "At a post office",
+      "On a train"
+    ],
+    "answer": "At an airport",
+    "why": "Nama tempatnya tidak disebut, jadi pertanyaannya meminta simpulan (inference). Petunjuknya paspor, tas, pesawat (plane), dan nomor gerbang (gate). Semuanya cocok untuk bandara (airport).",
+    "whyWrong": {
+      "At a hotel": "Hotel juga bisa meminta paspor dan membantu membawa tas. Tetapi pesawat yang berangkat dari Gate 14 menunjukkan tempat lain.",
+      "At a post office": "Post office berarti kantor pos. Tas yang ditaruh di sana memang mirip paket, tetapi paspor dan pesawat menunjukkan bahwa si laki-laki akan bepergian.",
+      "On a train": "Penumpang kereta juga membawa tas, tetapi si perempuan berkata \"Your plane\" (pesawatmu), bukan keretamu."
+    },
+    "context": "Pada pagi hari: seorang petugas melayani seorang pelancong."
+  },
+  {
+    "n": 10,
+    "h": "7a4ea1a0df677b19",
+    "concept": "questiontypes",
+    "format": "MCQ",
+    "prompt": "Surel: \"Hi everyone, This is my last week here, and I start at Nova Bank on Monday. Omar now has my files and answers my clients' calls. Thank you for five good years! Tess\" What is implied about Omar?",
+    "options": [
+      "He does Tess's work now.",
+      "He works at Nova Bank.",
+      "He is one of Tess's clients.",
+      "He leaves the company this week."
+    ],
+    "answer": "He does Tess's work now.",
+    "why": "Implied berarti tersirat. Omar sekarang memegang berkas Tess dan menjawab telepon dari kliennya. Itu tugas Tess sebelumnya, jadi bisa disimpulkan bahwa Omar sekarang mengerjakan pekerjaan Tess.",
+    "whyWrong": {
+      "He works at Nova Bank.": "Yang akan mulai bekerja di Nova Bank adalah Tess, si penulis surel. Omar menerima berkasnya di kantor yang sekarang.",
+      "He is one of Tess's clients.": "Omar menjawab telepon dari para klien (answers my clients' calls), jadi ia melayani mereka, bukan salah satu dari mereka.",
+      "He leaves the company this week.": "Minggu terakhir (last week here) adalah minggu terakhir Tess. Omar justru mengambil alih berkasnya."
+    },
+    "context": "Di sebuah kantor: para staf menerima surel dari rekan mereka."
+  },
+  {
+    "n": 11,
+    "h": "908d377eaf89af40",
+    "concept": "questiontypes",
+    "format": "MCQ",
+    "prompt": "Informasi hotel: \"The first number of your room is your floor. Rooms on floors 1 to 4 look over the street. Rooms on floors 5 to 8 look over the sea.\" Ulasan: \"I stayed in Room 612 for two nights. The bed was soft, and the staff were kind.\" What is suggested about the writer of the review?",
+    "options": [
+      "The writer had a room with a sea view.",
+      "The writer had a room over the street.",
+      "The writer stayed on the second floor.",
+      "The writer did not like the staff."
+    ],
+    "answer": "The writer had a room with a sea view.",
+    "why": "Gabungkan dua teks. Angka pertama dari 612 adalah 6, jadi kamarnya di lantai enam. Kamar di lantai 5 sampai 8 menghadap laut (the sea). Jadi penulis punya kamar dengan pemandangan laut, walaupun ulasannya tidak menyebutnya.",
+    "whyWrong": {
+      "The writer had a room over the street.": "Kamar yang menghadap jalan ada di lantai 1 sampai 4. Nomor 612 diawali angka 6, jadi kamarnya di lantai enam.",
+      "The writer stayed on the second floor.": "Angka 2 memang ada di akhir nomor 612, dan penulis menginap dua malam. Tetapi lantainya ditentukan oleh angka pertama, yaitu 6.",
+      "The writer did not like the staff.": "Ulasan itu berkata bahwa stafnya baik hati (kind), jadi petunjuknya justru sebaliknya."
+    },
+    "context": "Di sebuah situs perjalanan: seorang pembaca membandingkan kamar hotel."
+  },
+  {
+    "n": 12,
+    "h": "a027778a5b6d7d0b",
+    "concept": "questiontypes",
+    "format": "WHY",
+    "prompt": "Laporan: \"Our store sold 20 umbrellas on Monday and 300 on Tuesday. On Tuesday, all our umbrellas were half price.\" Pertanyaannya: \"What is suggested about the sales on Tuesday?\" Kenapa \"The low price helped\" tepat, tetapi \"It rained all day\" tidak?",
+    "options": [
+      "Karena laporan itu menyebut potongan harga, tetapi tidak menyebut cuaca",
+      "Karena laporan itu berkata bahwa hari Selasa cerah",
+      "Karena lebih banyak payung terjual pada hari Senin"
+    ],
+    "answer": "Karena laporan itu menyebut potongan harga, tetapi tidak menyebut cuaca",
+    "why": "Suggested (diisyaratkan) perlu petunjuk dari teks. Laporan itu menaruh dua hal berdampingan: penjualan naik jauh dan harganya setengah (half price). Hujan memang masuk akal untuk payung, tetapi tidak ada satu kata pun yang mendukungnya.",
+    "whyWrong": {
+      "Karena laporan itu berkata bahwa hari Selasa cerah": "Cuaca tidak disebut sama sekali, baik cerah maupun hujan. Justru karena itu, simpulan tentang hujan tidak punya dukungan.",
+      "Karena lebih banyak payung terjual pada hari Senin": "Angkanya terbalik: 20 payung pada hari Senin dan 300 pada hari Selasa. Kenaikan pada hari Selasa itulah yang perlu dijelaskan."
+    },
+    "context": "Di kantor sebuah toko: seorang manajer membaca laporan mingguan."
+  },
+  {
+    "n": 13,
+    "h": "aaf8ff5a43f3f6f7",
+    "concept": "questiontypes",
+    "format": "MCQ",
+    "prompt": "Iklan: \"Learn Spanish with us! Each class has only six students. Our teachers come from Spain and Mexico. Lessons are on Monday and Thursday evenings.\" What is NOT mentioned in the advertisement?",
+    "options": [
+      "The cost of the lessons",
+      "The size of the classes",
+      "The days of the lessons",
+      "The teachers' home countries"
+    ],
+    "answer": "The cost of the lessons",
+    "why": "NOT mentioned berarti tidak disebut. Jumlah siswa, hari belajar, dan asal gurunya ada di iklan. Biaya (cost) pelajarannya tidak ada, dan tidak ada tanda dolar atau kata tentang harga.",
+    "whyWrong": {
+      "The size of the classes": "Size di sini berarti banyaknya siswa. Iklan itu menyebutnya: \"Each class has only six students.\"",
+      "The days of the lessons": "Harinya disebut di kalimat terakhir, yaitu Senin dan Kamis malam.",
+      "The teachers' home countries": "Home countries berarti negara asal. Iklan itu menyebut Spanyol dan Meksiko: \"Our teachers come from Spain and Mexico.\""
+    },
+    "context": "Di kantor ekspor: seorang pegawai mencari kursus bahasa."
+  },
+  {
+    "n": 14,
+    "h": "f22b55bf59bbb3b8",
+    "concept": "questiontypes",
+    "format": "WHY",
+    "prompt": "Surel: \"Dear customer, We deliver your two desks on Friday between 1 and 3 P.M. Our driver calls you before he arrives. Please pay him in cash. Oak Office Store\" Pertanyaannya: \"What is NOT stated in the email?\" Kenapa jawabannya \"The driver's name\", bukan \"The way to pay\"?",
+    "options": [
+      "Karena cara membayar disebut lewat kata in cash",
+      "Karena surel itu tidak menyebut sopir sama sekali",
+      "Karena pembayarannya memakai kartu"
+    ],
+    "answer": "Karena cara membayar disebut lewat kata in cash",
+    "why": "In cash berarti dengan uang tunai, jadi cara membayar (the way to pay) ada di surel, hanya dengan kata lain. Sopirnya disebut sebagai our driver tanpa nama. Karena itu, nama sopirlah yang tidak dinyatakan (not stated).",
+    "whyWrong": {
+      "Karena surel itu tidak menyebut sopir sama sekali": "Sopirnya disebut: \"Our driver calls you before he arrives.\" Yang tidak ada hanya namanya.",
+      "Karena pembayarannya memakai kartu": "Surel itu meminta uang tunai: \"Please pay him in cash.\" Kartu tidak disebut."
+    },
+    "context": "Di kantor baru: seorang pegawai menunggu kiriman meja."
+  },
+  {
+    "n": 15,
+    "h": "1f46e588b0c7422a",
+    "concept": "questiontypes",
+    "format": "MCQ",
+    "prompt": "Percakapan: Woman: \"I am sorry, there is no more soup today.\" Man: \"OK. Is the fish spicy?\" Woman: \"I am not sure. Give me a minute. I can ask the cook.\" What will the woman most likely do next?",
+    "options": [
+      "Speak to the cook",
+      "Make more soup",
+      "Bring the fish to the man",
+      "Sit down with the man"
+    ],
+    "answer": "Speak to the cook",
+    "why": "Si perempuan tidak yakin apakah ikannya pedas, lalu menawarkan bertanya kepada juru masak. Speak to the cook adalah cara lain untuk berkata \"ask the cook\", jadi itulah langkah berikutnya.",
+    "whyWrong": {
+      "Make more soup": "Supnya memang habis (no more soup), tetapi si laki-laki sudah beralih ke ikan. Tidak ada tawaran untuk membuat sup lagi.",
+      "Bring the fish to the man": "Si laki-laki belum memesan ikannya. Ia masih ingin tahu apakah ikan itu pedas (spicy), dan si perempuan perlu mencari tahu dulu.",
+      "Sit down with the man": "Give me a minute berarti ia minta waktu sebentar untuk mencari jawaban. Ia tidak diajak duduk bersama."
+    },
+    "context": "Di restoran: seorang tamu berbicara dengan pelayan."
+  },
+  {
+    "n": 16,
+    "h": "2664cc1ceb6ceb02",
+    "concept": "questiontypes",
+    "format": "WHY",
+    "prompt": "Percakapan: Man: \"Here are two designs for our sign. Do you like the second one?\" Woman: \"Well, the first one is very easy to read.\" Pertanyaannya: \"What does the woman mean when she says, 'The first one is very easy to read'?\" Kenapa \"She wants to use the first design\" tepat?",
+    "options": [
+      "Karena ia memuji desain pertama saat ditanya tentang desain kedua",
+      "Karena ia berkata bahwa desain kedua belum selesai",
+      "Karena the first one menunjuk ke desain kedua"
+    ],
+    "answer": "Karena ia memuji desain pertama saat ditanya tentang desain kedua",
+    "why": "Pertanyaannya tentang desain kedua, tetapi si perempuan tidak memujinya. Ia malah menyebut kelebihan desain pertama. Dengan cara halus itu, ia menunjukkan pilihannya tanpa mengkritik desain kedua secara langsung.",
+    "whyWrong": {
+      "Karena ia berkata bahwa desain kedua belum selesai": "Ia tidak menyebut desain kedua di jawabannya. Yang ia nilai adalah desain pertama, yang mudah dibaca (easy to read).",
+      "Karena the first one menunjuk ke desain kedua": "The first one berarti yang pertama. Desain yang ditanyakan si laki-laki adalah the second one, yaitu yang kedua."
+    },
+    "context": "Di studio desain: dua rekan kerja melihat dua gambar di meja."
+  },
+  {
+    "n": 17,
+    "h": "063a7f7823918c70",
+    "concept": "questiontypes",
+    "format": "WHY",
+    "prompt": "Percakapan: Woman: \"It is 5:50. I can buy the client's gift after this long report.\" Man: \"The gift shop closes at six.\" Pertanyaannya: \"What does the man mean when he says, 'The gift shop closes at six'?\" Kenapa \"She needs to go to the shop now\" tepat?",
+    "options": [
+      "Karena tokonya tutup sepuluh menit lagi, sedangkan laporannya panjang",
+      "Karena toko itu sudah tutup saat mereka berbicara",
+      "Karena laki-laki itu ingin membaca laporannya"
+    ],
+    "answer": "Karena tokonya tutup sepuluh menit lagi, sedangkan laporannya panjang",
+    "why": "Si laki-laki hanya menyebut jam tutup, tetapi bandingkan dengan jam sekarang: 5:50. Waktunya tinggal sepuluh menit. Bila si perempuan menunggu sampai laporan yang panjang itu selesai, tokonya mungkin sudah tutup. Jadi ucapannya adalah peringatan halus supaya ia pergi sekarang.",
+    "whyWrong": {
+      "Karena toko itu sudah tutup saat mereka berbicara": "Sekarang baru pukul 5:50, dan tokonya tutup pukul enam. Jadi tokonya masih buka, dan ucapan itu masih berguna baginya.",
+      "Karena laki-laki itu ingin membaca laporannya": "Laporan itu disebut oleh si perempuan sebagai pekerjaannya. Si laki-laki hanya menanggapi rencana membeli hadiah (gift)."
+    },
+    "context": "Pada sore hari: dua rekan kerja berbicara di kantor."
+  }
+]

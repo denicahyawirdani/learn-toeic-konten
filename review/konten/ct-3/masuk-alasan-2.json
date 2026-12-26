@@ -1,0 +1,322 @@
+[
+  {
+    "n": 1,
+    "h": "b28a1e57bb20391c",
+    "concept": "countability",
+    "format": "MCQ",
+    "prompt": "The lobby has three ____ on the wall.",
+    "options": [
+      "clocks",
+      "clock",
+      "art"
+    ],
+    "answer": "clocks",
+    "why": "Jam dinding bisa kamu tunjuk satu per satu: a clock, two clocks. Kata seperti ini disebut kata benda terhitung (countable noun). Karena ada three, yang dipakai bentuk jamak (plural): three clocks.",
+    "whyWrong": {
+      "clock": "Clock memang bisa dihitung, tetapi bentuk ini tunggal (singular), untuk satu jam dinding. Angka three meminta bentuk jamak (plural), yaitu dengan -s.",
+      "art": "Art berarti seni secara umum dan di arti itu tak terhitung (uncountable), jadi umumnya tidak dipasang langsung sesudah angka seperti three."
+    },
+    "context": "Di hotel dekat bandara: seorang tamu melihat ke sekeliling ruang depan."
+  },
+  {
+    "n": 2,
+    "h": "6849b1e86bf9610a",
+    "concept": "countability",
+    "format": "MCQ",
+    "prompt": "The cleaner needs some ____ for the bathroom.",
+    "options": [
+      "soap",
+      "bucket",
+      "towel"
+    ],
+    "answer": "soap",
+    "why": "Bandingkan \"some towels\" dengan \"some soap\". Handuk dihitung satu per satu, jadi sesudah some ia memakai -s. Sabun dilihat sebagai bahan, jadi umumnya tak terhitung (uncountable) dan tetap tanpa -s.",
+    "whyWrong": {
+      "bucket": "Ember dihitung satu per satu, jadi bucket kata benda terhitung (countable noun). Sesudah some yang berarti sejumlah, kata terhitung memakai bentuk jamak (plural): some buckets.",
+      "towel": "Handuk bisa dihitung: a towel, two towels. Bentuk towel tanpa -s hanya untuk satu handuk, sedangkan some di sini berarti sejumlah, jadi seharusnya some towels."
+    },
+    "context": "Di gedung kantor: petugas kebersihan mulai bekerja pada pagi hari."
+  },
+  {
+    "n": 3,
+    "h": "029d4b645c374532",
+    "concept": "countability",
+    "format": "TYPE",
+    "prompt": "Isi dengan is atau are: The water in the pool ____ warm.",
+    "answer": "is",
+    "why": "Air di kolam jumlahnya banyak, tetapi water (air) di sini dilihat sebagai satu zat, tidak dihitung satu, dua, tiga. Kata tak terhitung (uncountable) seperti ini memakai kata kerja (verb) bentuk tunggal (singular), yaitu is.",
+    "context": "Di hotel tepi pantai: resepsionis menjawab pertanyaan seorang tamu."
+  },
+  {
+    "n": 4,
+    "h": "ecf431d2a6f8d67c",
+    "concept": "countability",
+    "format": "WHY",
+    "prompt": "\"Sebuah informasi\" terdengar wajar dalam bahasa Indonesia. Kenapa \"an information\" umumnya salah dalam bahasa Inggris?",
+    "options": [
+      "Karena bahasa Inggris memperlakukan information sebagai kata tak terhitung",
+      "Karena information seharusnya memakai a, bukan an",
+      "Karena information adalah bentuk jamak"
+    ],
+    "answer": "Karena bahasa Inggris memperlakukan information sebagai kata tak terhitung",
+    "why": "An berarti satu, jadi pasangannya kata yang bisa dihitung, misalnya an envelope. Dalam bahasa Inggris, information diperlakukan sebagai kumpulan keterangan yang tak terhitung (uncountable). Jadi terjemahan Indonesia tidak bisa dijadikan patokan; yang wajar \"some information\" atau \"a piece of information\".",
+    "whyWrong": {
+      "Karena information seharusnya memakai a, bukan an": "Pilihan a atau an ditentukan bunyi awal kata, dan information diawali bunyi vokal. Mengganti an dengan a tidak menolong, karena keduanya sama-sama berarti satu, sedangkan information tidak dihitung satu per satu.",
+      "Karena information adalah bentuk jamak": "Information bukan bentuk jamak (plural): tidak ada penanda jamaknya, dan kata kerja (verb)nya is, misalnya \"The information is new.\""
+    },
+    "context": "Di kelas bahasa Inggris untuk pegawai bank: seorang peserta bertanya kepada pengajar."
+  },
+  {
+    "n": 5,
+    "h": "c0416d050906eb92",
+    "concept": "countability",
+    "format": "MCQ",
+    "prompt": "The waiter puts a ____ of cheese on the plate.",
+    "options": [
+      "slice",
+      "slices",
+      "bottle"
+    ],
+    "answer": "slice",
+    "why": "Cheese (keju) sebagai bahan makanan umumnya tak terhitung (uncountable), jadi yang dihitung satuannya (unit). Untuk makanan yang dipotong tipis, satuannya slice (irisan). A berarti satu, jadi slice tanpa -s: a slice of cheese.",
+    "whyWrong": {
+      "slices": "Slices adalah bentuk jamak (plural), untuk dua irisan atau lebih. A di depannya berarti satu, jadi pasangannya bentuk tanpa -s.",
+      "bottle": "Bottle berarti botol, wadah untuk cairan seperti air atau susu. Keju yang ditaruh di piring umumnya tidak dihitung dengan botol."
+    },
+    "context": "Di restoran hotel: pelayan menyiapkan sarapan untuk tamu."
+  },
+  {
+    "n": 6,
+    "h": "033691a947be2f26",
+    "concept": "countability",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"The janitor puts the garbages behind the building.\"",
+    "options": [
+      "the garbages",
+      "The janitor",
+      "puts",
+      "behind the building"
+    ],
+    "answer": "the garbages",
+    "why": "Kantong sampahnya bisa banyak, tetapi garbage (sampah) menamai semuanya sebagai satu kumpulan. Kata tak terhitung (uncountable) seperti ini umumnya tidak diberi -s penanda jamak (plural), jadi bentuknya the garbage.",
+    "whyWrong": {
+      "The janitor": "The janitor menunjuk seorang petugas kebersihan. Janitor terhitung (countable) dan di sini tunggal (singular), cocok dengan puts.",
+      "puts": "Puts memakai -s karena pelakunya satu orang, yaitu the janitor. Bentuk ini sudah cocok.",
+      "behind the building": "Behind the building berarti di belakang gedung. Building terhitung (countable), dan bentuk tunggalnya wajar karena gedungnya satu."
+    },
+    "context": "Di gedung perkantoran: petugas kebersihan membereskan lantai satu pada malam hari."
+  },
+  {
+    "n": 7,
+    "h": "0104fd0a01d3e918",
+    "concept": "countability",
+    "format": "MCQ",
+    "prompt": "The agency has a new ____ to the island.",
+    "options": [
+      "trip",
+      "travel",
+      "trips"
+    ],
+    "answer": "trip",
+    "why": "Trip dan travel sama-sama bisa diterjemahkan \"perjalanan\". Bedanya, trip adalah satu perjalanan yang bisa dihitung: a trip, two trips. Travel menamai kegiatan bepergian secara umum. Karena ada a, yang dibutuhkan kata terhitung (countable) dalam bentuk tunggal (singular).",
+    "whyWrong": {
+      "travel": "Travel juga berarti perjalanan, jadi terlihat cocok. Namun travel menamai kegiatan bepergian secara umum dan tak terhitung (uncountable), jadi umumnya tidak dipasangkan dengan a.",
+      "trips": "Trips adalah bentuk jamak (plural), untuk lebih dari satu perjalanan. A berarti satu, jadi tidak cocok dengan -s."
+    },
+    "context": "Di biro perjalanan: seorang pegawai memperbarui brosur."
+  },
+  {
+    "n": 8,
+    "h": "255d31e33d026e13",
+    "concept": "countability",
+    "format": "MCQ",
+    "prompt": "The ____ are on the second shelf.",
+    "options": [
+      "goods",
+      "merchandise",
+      "jacket"
+    ],
+    "answer": "goods",
+    "why": "Lihat kata sesudah titik kosong: are, pasangan untuk bentuk jamak (plural). Goods (barang dagangan) dalam arti ini hanya berbentuk jamak, jadi cocok dengan are. Merchandise artinya mirip, tetapi pasangannya is.",
+    "whyWrong": {
+      "merchandise": "Merchandise juga berarti barang dagangan, tetapi kata ini tak terhitung (uncountable). Kata kerja (verb)nya bentuk tunggal (singular), yaitu is, sedangkan di kalimat ini ada are.",
+      "jacket": "Jacket tanpa -s berarti satu jaket, jadi pasangannya is. Kata are di kalimat ini meminta bentuk jamak (plural), misalnya jackets."
+    },
+    "context": "Di gudang toko: seorang pegawai baru bertanya letak barang."
+  },
+  {
+    "n": 9,
+    "h": "aca94935b44df1e5",
+    "concept": "countability",
+    "format": "WHY",
+    "prompt": "Team menamai sekumpulan orang. Kenapa \"three teams\" tetap benar?",
+    "options": [
+      "Karena yang dihitung kelompoknya: satu tim, dua tim, tiga tim",
+      "Karena tiap tim hanya berisi satu orang",
+      "Karena semua kata yang menamai kumpulan boleh diberi -s"
+    ],
+    "answer": "Karena yang dihitung kelompoknya: satu tim, dua tim, tiga tim",
+    "why": "Furniture dan team sama-sama menamai kumpulan, tetapi perlakuannya beda. Satu tim jelas batasnya, jadi kamu bisa menghitung kelompoknya: a team, three teams. Karena itu team termasuk kata benda terhitung (countable noun), sedangkan furniture tak terhitung (uncountable).",
+    "whyWrong": {
+      "Karena tiap tim hanya berisi satu orang": "Team justru berarti kelompok orang yang bekerja bersama. Three di sini menghitung banyaknya tim, bukan banyaknya orang di dalamnya.",
+      "Karena semua kata yang menamai kumpulan boleh diberi -s": "Tidak semua begitu. Furniture dan luggage juga menamai kumpulan, tetapi umumnya tidak diberi -s. Jenisnya perlu dikenali per kata."
+    },
+    "context": "Di pabrik: manajer membagi pegawai untuk pelatihan keselamatan."
+  },
+  {
+    "n": 10,
+    "h": "ca1d56d15a407af4",
+    "concept": "countability",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"The customer has a question, a complaint, and a feedback about the room.\"",
+    "options": [
+      "a feedback",
+      "a question",
+      "a complaint",
+      "about the room"
+    ],
+    "answer": "a feedback",
+    "why": "Tiga hal dijejerkan dengan a, tetapi jenisnya tidak sama. Pertanyaan dan keluhan dihitung satu per satu. Feedback (umpan balik) menamai masukan secara umum dan tak terhitung (uncountable), jadi umumnya tanpa a: \"some feedback\".",
+    "whyWrong": {
+      "a question": "Pertanyaan bisa dihitung satu per satu: a question, two questions. Jadi a di depan question benar.",
+      "a complaint": "Complaint (keluhan) kata benda terhitung (countable noun): a complaint, two complaints. Satu keluhan wajar memakai a.",
+      "about the room": "About the room berarti tentang kamar itu. Room terhitung dan tunggal (singular), dan the menunjuk kamar yang sudah jelas."
+    },
+    "context": "Di meja resepsionis hotel: seorang pegawai menulis catatan untuk manajer."
+  },
+  {
+    "n": 11,
+    "h": "1b263a1feb4bc94a",
+    "concept": "countability",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: pakaian itu ada di koper.",
+    "options": [
+      "The clothes are in the suitcase.",
+      "The clothes is in the suitcase.",
+      "The clothing are in the suitcase."
+    ],
+    "answer": "The clothes are in the suitcase.",
+    "why": "Clothes dan clothing sama-sama berarti pakaian. Clothes berbentuk jamak (plural), jadi memakai are. Clothing tak terhitung (uncountable), jadi memakai is. Dari tiga kalimat ini, hanya clothes dengan are yang pasangannya cocok.",
+    "whyWrong": {
+      "The clothes is in the suitcase.": "Clothes (pakaian) adalah kata berbentuk jamak (plural), jadi pasangannya are. Is dipakai untuk bentuk tunggal (singular) atau kata tak terhitung.",
+      "The clothing are in the suitcase.": "Clothing juga berarti pakaian, tetapi kata ini tak terhitung (uncountable), jadi pasangannya is, walau pakaiannya banyak."
+    },
+    "context": "Di kamar hotel: seorang pelancong bersiap pergi ke bandara."
+  },
+  {
+    "n": 12,
+    "h": "d807f2d50b5eb08d",
+    "concept": "countability",
+    "format": "MCQ",
+    "prompt": "There aren't any ____ in the waiting room.",
+    "options": [
+      "magazines",
+      "magazine",
+      "furniture"
+    ],
+    "answer": "magazines",
+    "why": "Any bisa dipakai untuk kedua jenis kata benda (noun), jadi petunjuknya ada di aren't. Aren't adalah pasangan bentuk jamak (plural), sehingga yang cocok kata terhitung (countable) dengan -s: magazines. Untuk kata tak terhitung (uncountable), kalimatnya memakai isn't any.",
+    "whyWrong": {
+      "magazine": "Majalah bisa dihitung, dan sesudah aren't any kata terhitung memakai bentuk jamak (plural). Bentuk magazine tanpa -s hanya untuk satu majalah.",
+      "furniture": "Any memang bisa dipakai dengan furniture, tetapi furniture tak terhitung (uncountable), jadi kata kerja (verb)nya isn't: \"There isn't any furniture.\" Di sini kata kerjanya aren't."
+    },
+    "context": "Di klinik gigi: perawat memeriksa ruangan sebelum pasien datang."
+  },
+  {
+    "n": 13,
+    "h": "7424c9196bde0849",
+    "concept": "countability",
+    "format": "MCQ",
+    "prompt": "The tailor needs two ____ of scissors.",
+    "options": [
+      "pairs",
+      "pair",
+      "sheets"
+    ],
+    "answer": "pairs",
+    "why": "Scissors (gunting) umumnya hanya berbentuk jamak (plural), karena satu gunting terdiri dari dua bilah. Untuk menghitungnya dipakai satuan (unit) pair: a pair of scissors berarti satu gunting. Karena ada two, satuannya yang mendapat -s: two pairs.",
+    "whyWrong": {
+      "pair": "Pair satuan yang cocok untuk gunting, tetapi bentuk ini tunggal (singular). Angka two meminta bentuk jamak (plural), yaitu dengan -s.",
+      "sheets": "Sheets berarti lembar, satuan untuk benda tipis seperti kertas: two sheets of paper. Gunting tidak dihitung per lembar."
+    },
+    "context": "Di toko pakaian: pegawai menulis daftar alat untuk bulan ini."
+  },
+  {
+    "n": 14,
+    "h": "a228f94efaf8b07a",
+    "concept": "countability",
+    "format": "MCQ",
+    "prompt": "The ____ of furniture on the second floor are heavy.",
+    "options": [
+      "pieces",
+      "piece",
+      "sheets"
+    ],
+    "answer": "pieces",
+    "why": "Kata kerja (verb)nya jauh di belakang: are. Yang menentukannya satuan (unit) sebelum of, bukan furniture atau floor. Are meminta bentuk jamak (plural), dan satuan yang wajar untuk perabot adalah piece, jadi jawabannya pieces.",
+    "whyWrong": {
+      "piece": "Piece satuan yang wajar untuk perabot, tetapi bentuknya tunggal (singular), jadi pasangannya is. Di kalimat ini kata kerjanya are.",
+      "sheets": "Sheets memang jamak dan cocok dengan are, tetapi artinya lembaran, untuk benda tipis seperti kertas. Perabot tidak dihitung per lembar."
+    },
+    "context": "Di kantor yang akan pindah gedung: dua pekerja memeriksa barang."
+  },
+  {
+    "n": 15,
+    "h": "3e6cca51594a3b41",
+    "concept": "countability",
+    "format": "MCQ",
+    "prompt": "The ____ on the two desks is for the new clerks.",
+    "options": [
+      "stationery",
+      "pens",
+      "envelopes"
+    ],
+    "answer": "stationery",
+    "why": "Two desks mudah mengecoh, padahal itu hanya memberi tahu tempatnya. Is berpasangan dengan kata di titik kosong. Stationery (alat tulis) menamai pena, amplop, dan kertas sebagai kumpulan yang tak terhitung (uncountable), jadi memakai is walau barangnya banyak.",
+    "whyWrong": {
+      "pens": "Pens adalah bentuk jamak (plural), jadi pasangannya are. Kata kerja (verb) di kalimat ini is.",
+      "envelopes": "Amplop dihitung satu per satu, dan envelopes berarti lebih dari satu. Bentuk jamak seperti ini memakai are, bukan is."
+    },
+    "context": "Di kantor pusat: sekretaris menyiapkan ruangan pada hari Senin."
+  },
+  {
+    "n": 16,
+    "h": "9d520c5afa571998",
+    "concept": "countability",
+    "format": "WHY",
+    "prompt": "Kenapa chicken memakai -s di \"The farmer has two chickens.\", tetapi tanpa -s di \"The chef needs some chicken for the soup.\"?",
+    "options": [
+      "Karena yang pertama hewan yang dihitung per ekor, sedangkan yang kedua daging sebagai bahan",
+      "Karena koki itu hanya membutuhkan satu ekor ayam",
+      "Karena sesudah some kata benda umumnya tidak boleh memakai -s"
+    ],
+    "answer": "Karena yang pertama hewan yang dihitung per ekor, sedangkan yang kedua daging sebagai bahan",
+    "why": "Di peternakan, ayam bisa dihitung per ekor, jadi chicken di situ terhitung (countable): two chickens. Untuk sup, yang dipikirkan dagingnya sebagai bahan, bukan ekornya, jadi chicken menjadi tak terhitung (uncountable) dan tanpa -s. Satu kata bisa masuk dua jenis, tergantung maknanya.",
+    "whyWrong": {
+      "Karena koki itu hanya membutuhkan satu ekor ayam": "Untuk satu ekor, bentuknya a chicken. Some chicken tidak menyebut jumlah ekornya; yang dimaksud sejumlah daging ayam.",
+      "Karena sesudah some kata benda umumnya tidak boleh memakai -s": "Pilihan ini menyebut kata benda (noun) sesudah some, padahal some biasa diikuti bentuk jamak (plural), misalnya some chairs dan some boxes. Jadi bukan some yang membuat chicken tanpa -s."
+    },
+    "context": "Di dapur restoran: dua pegawai membandingkan dua catatan pesanan."
+  },
+  {
+    "n": 17,
+    "h": "5b60b298c82a1f0d",
+    "concept": "countability",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"The shop sells two hats, a furniture catalog, and some jewelries.\"",
+    "options": [
+      "some jewelries",
+      "sells",
+      "two hats",
+      "a furniture catalog"
+    ],
+    "answer": "some jewelries",
+    "why": "Ada dua kata tak terhitung (uncountable) di kalimat ini: furniture dan jewelry. Di \"a furniture catalog\", a menghitung catalog, jadi tidak ada masalah. Jewelry (perhiasan) menamai cincin dan kalung sebagai satu kumpulan, jadi umumnya tanpa -s: some jewelry.",
+    "whyWrong": {
+      "sells": "Sells memakai -s karena the shop hanya satu toko. Bentuk ini sudah cocok.",
+      "two hats": "Topi dihitung satu per satu, jadi sesudah two bentuk jamak (plural) hats sudah benar.",
+      "a furniture catalog": "Furniture memang tak terhitung, tetapi a di sini menghitung catalog, yang terhitung. Furniture hanya memberi tahu jenis katalognya, jadi a benar."
+    },
+    "context": "Di toko suvenir hotel: seorang tamu bertanya tentang isi toko."
+  }
+]
