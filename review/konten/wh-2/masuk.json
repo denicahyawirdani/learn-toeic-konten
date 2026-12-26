@@ -1,0 +1,745 @@
+[
+  {
+    "n": 1,
+    "h": "bd861e590f6fb280",
+    "format": "MCQ",
+    "prompt": "\"____ does the museum open?\" \"At ten o'clock.\"",
+    "context": "Di lobi hotel: seorang tamu berbicara dengan petugas.",
+    "options": [
+      "Who",
+      "Where",
+      "When",
+      "What"
+    ]
+  },
+  {
+    "n": 2,
+    "h": "a5dea90d126f5bb9",
+    "format": "MCQ",
+    "prompt": "\"____ is at the front desk today?\" \"Mr. Costa.\"",
+    "context": "Di telepon kantor: seorang pegawai cabang berbicara dengan rekannya di kantor pusat.",
+    "options": [
+      "When",
+      "Who",
+      "Where",
+      "What"
+    ]
+  },
+  {
+    "n": 3,
+    "h": "b3a9989626f73760",
+    "format": "MCQ",
+    "prompt": "\"____ did the tourist buy?\" \"A map of the city.\"",
+    "context": "Di toko cendera mata: seorang manajer berbicara dengan kasir.",
+    "options": [
+      "Who",
+      "When",
+      "What",
+      "Where"
+    ]
+  },
+  {
+    "n": 4,
+    "h": "8f13cd6c7d759fd5",
+    "format": "MCQ",
+    "prompt": "\"____ do the drivers park the trucks?\" \"Behind the warehouse.\"",
+    "context": "Di perusahaan pengiriman: seorang pegawai baru berkeliling bersama penyelianya.",
+    "options": [
+      "Where",
+      "Who",
+      "When",
+      "How often"
+    ]
+  },
+  {
+    "n": 5,
+    "h": "cafba2b1de921dbd",
+    "format": "MCQ",
+    "prompt": "\"____ did the sales team travel to Osaka?\" \"By train.\"",
+    "context": "Di kantor: dua staf keuangan memeriksa biaya perjalanan dinas.",
+    "options": [
+      "Who",
+      "When",
+      "How",
+      "Where"
+    ]
+  },
+  {
+    "n": 6,
+    "h": "b0cb6d6b6c1f7fef",
+    "format": "MCQ",
+    "prompt": "\"____ does this printer cost?\" \"Ninety dollars.\"",
+    "context": "Di toko elektronik: seorang pembeli berbicara dengan penjual.",
+    "options": [
+      "How often",
+      "How long",
+      "How much",
+      "How many"
+    ]
+  },
+  {
+    "n": 7,
+    "h": "5d59b1d488acd7f0",
+    "format": "WHY",
+    "prompt": "Jawabannya \"Two boxes.\" Kenapa pertanyaannya \"What did the courier bring?\", bukan \"Who did the courier bring?\"",
+    "context": "Di ruang surat: seorang pegawai baru belajar mencatat kiriman.",
+    "options": [
+      "Karena kejadiannya sudah lewat",
+      "Karena the courier adalah orang",
+      "Karena yang dibawa adalah benda, bukan orang"
+    ]
+  },
+  {
+    "n": 8,
+    "h": "80ba92153eab5716",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"Where did the meeting start, at nine or at ten?\"",
+    "context": "Di kantor: seorang asisten melengkapi catatan rapat kemarin.",
+    "options": [
+      "Where",
+      "did",
+      "start",
+      "or"
+    ]
+  },
+  {
+    "n": 9,
+    "h": "ee2dbed0e9b0832b",
+    "format": "MCQ",
+    "prompt": "\"Why did the client cancel the order?\" \"____\"",
+    "context": "Di kantor penjualan: seorang manajer meninjau pesanan bulan ini.",
+    "options": [
+      "By email.",
+      "Because the price was too high.",
+      "Last Tuesday.",
+      "Yes, the client did."
+    ]
+  },
+  {
+    "n": 10,
+    "h": "3abc311c0f452f99",
+    "format": "TYPE",
+    "prompt": "Ketik satu kata, pilih antara do, does, atau did: \"What ____ the visitors need yesterday?\"",
+    "context": "Di pusat konferensi: seorang koordinator menulis laporan harian."
+  },
+  {
+    "n": 11,
+    "h": "c859cb5d4b6bf3d7",
+    "format": "MCQ",
+    "prompt": "Where ____ the buses stop on weekends?",
+    "context": "Di pusat informasi wisata: seorang pengunjung melihat peta kota.",
+    "options": [
+      "does",
+      "are",
+      "do",
+      "is"
+    ]
+  },
+  {
+    "n": 12,
+    "h": "81e0a2e947278ac3",
+    "format": "WHY",
+    "prompt": "Kenapa \"At the station.\" tidak cocok untuk menjawab \"When do the tourists leave?\"",
+    "context": "Di agen perjalanan: seorang pemandu baru memeriksa jawaban rekannya.",
+    "options": [
+      "Karena the tourists lebih dari satu orang",
+      "Karena at tidak bisa dipakai dalam jawaban pendek",
+      "Karena when meminta waktu, sedangkan at the station menyebut tempat"
+    ]
+  },
+  {
+    "n": 13,
+    "h": "4e25986fcb75c83a",
+    "format": "MCQ",
+    "prompt": "\"When did the shipment arrive?\" \"____\"",
+    "context": "Di gudang: seorang staf keuangan mencocokkan tagihan dengan petugas gudang.",
+    "options": [
+      "By truck.",
+      "On Thursday morning.",
+      "At the front door.",
+      "Yes, it did."
+    ]
+  },
+  {
+    "n": 14,
+    "h": "749b93acc3dc6175",
+    "format": "MCQ",
+    "prompt": "____ chairs does the meeting room have?",
+    "context": "Di telepon: seorang penyelenggara acara berbicara dengan petugas gedung.",
+    "options": [
+      "How often",
+      "How much",
+      "How many",
+      "How long"
+    ]
+  },
+  {
+    "n": 15,
+    "h": "c57bb8acec501d2e",
+    "format": "MCQ",
+    "prompt": "What ____ the new manager want for lunch?",
+    "context": "Di kantor: seorang asisten memesan makanan untuk rapat siang.",
+    "options": [
+      "are",
+      "does",
+      "is",
+      "do"
+    ]
+  },
+  {
+    "n": 16,
+    "h": "223d816e88dc5094",
+    "format": "MCQ",
+    "prompt": "Why ____ the store close early last Friday?",
+    "context": "Di pusat perbelanjaan: seorang pelanggan berbicara dengan petugas informasi.",
+    "options": [
+      "is",
+      "did",
+      "does",
+      "do"
+    ]
+  },
+  {
+    "n": 17,
+    "h": "e5707f511eeff804",
+    "format": "MCQ",
+    "prompt": "____ paper does the office use every week?",
+    "context": "Di bagian pengadaan: seorang staf menyusun daftar belanja.",
+    "options": [
+      "How often",
+      "How far",
+      "How many",
+      "How much"
+    ]
+  },
+  {
+    "n": 18,
+    "h": "758c4f725d34f63e",
+    "format": "MCQ",
+    "prompt": "____ of these two keys opens the front door?",
+    "context": "Di toko: seorang pegawai baru menutup toko bersama rekannya.",
+    "options": [
+      "What",
+      "Who",
+      "Which",
+      "Whose"
+    ]
+  },
+  {
+    "n": 19,
+    "h": "8545854d69e673a6",
+    "format": "TYPE",
+    "prompt": "Ketik satu kata untuk menanyakan jumlah: \"How ____ water does the machine use every day?\"",
+    "context": "Di pabrik minuman: seorang pengawas mencatat pemakaian bahan."
+  },
+  {
+    "n": 20,
+    "h": "42b164e0dc2773b8",
+    "format": "MCQ",
+    "prompt": "\"____ the new branch?\" \"On Hill Street.\"",
+    "context": "Di bank: dua pegawai membicarakan perkembangan perusahaan.",
+    "options": [
+      "Where is",
+      "Where are",
+      "When is",
+      "Where does"
+    ]
+  },
+  {
+    "n": 21,
+    "h": "1d40b5dd82308d1a",
+    "format": "MCQ",
+    "prompt": "\"____ is the airport from the hotel?\" \"About ten kilometers.\"",
+    "context": "Di meja penerima tamu: seorang tamu menyiapkan perjalanan besok.",
+    "options": [
+      "How long",
+      "How far",
+      "How often",
+      "How much"
+    ]
+  },
+  {
+    "n": 22,
+    "h": "7f9558a29c255288",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"When floor is the training room on, the second or the third?\"",
+    "context": "Di gedung baru: seorang peserta pelatihan mengirim pesan kepada panitia.",
+    "options": [
+      "When",
+      "is",
+      "on",
+      "or"
+    ]
+  },
+  {
+    "n": 23,
+    "h": "eae9319c2edd57fc",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"Who's desk is next to the printer, Anna's or Ben's?\"",
+    "context": "Di kantor baru: seorang pegawai menulis pesan sebelum memindahkan barang.",
+    "options": [
+      "Who's",
+      "is",
+      "next to",
+      "or"
+    ]
+  },
+  {
+    "n": 24,
+    "h": "e69a600e357700d7",
+    "format": "TYPE",
+    "prompt": "Ketik satu kata tanya yang menanyakan pemilik: \"____ signature is on this contract?\" \"It is Mr. Grant's.\"",
+    "context": "Di bagian hukum: dua staf memeriksa dokumen lama."
+  },
+  {
+    "n": 25,
+    "h": "39ffe20b7bfadfa8",
+    "format": "WHY",
+    "prompt": "Kenapa \"How many boxes did the driver deliver?\" memakai how many, bukan how much?",
+    "context": "Di gudang: seorang petugas baru mengisi formulir penerimaan barang.",
+    "options": [
+      "Karena kejadiannya sudah lewat",
+      "Karena jumlah kotaknya belum diketahui",
+      "Karena boxes adalah benda yang bisa dihitung satu per satu"
+    ]
+  },
+  {
+    "n": 26,
+    "h": "fe35f38453085e99",
+    "format": "MCQ",
+    "prompt": "\"____ did the repair take?\" \"About forty minutes.\"",
+    "context": "Di bengkel perusahaan: seorang sopir berbicara dengan mekanik.",
+    "options": [
+      "How often",
+      "How long",
+      "How far",
+      "When"
+    ]
+  },
+  {
+    "n": 27,
+    "h": "f80c0863dff4e4e9",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"What did the clerk put the keys, in the drawer or on the shelf?\"",
+    "context": "Di toko alat tulis: seorang penjaga toko mengirim pesan kepada rekannya.",
+    "options": [
+      "What",
+      "did",
+      "put",
+      "on the shelf"
+    ]
+  },
+  {
+    "n": 28,
+    "h": "51de3681dbd04a30",
+    "format": "MCQ",
+    "prompt": "\"____ signed for the package this morning?\" \"The receptionist.\"",
+    "context": "Di ruang surat: seorang staf mencari kiriman yang sudah sampai.",
+    "options": [
+      "Who did",
+      "Whose",
+      "Who does",
+      "Who"
+    ]
+  },
+  {
+    "n": 29,
+    "h": "e5eddee43e199c90",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"How much copies of the report did the manager print yesterday?\"",
+    "context": "Di ruang fotokopi: seorang asisten menghitung pemakaian kertas.",
+    "options": [
+      "How much",
+      "of the report",
+      "did",
+      "print"
+    ]
+  },
+  {
+    "n": 30,
+    "h": "4f58e8e41a954dc5",
+    "format": "MCQ",
+    "prompt": "Why ____ the customers angry this morning?",
+    "context": "Di toko elektronik pada sore hari: manajer berbicara dengan kasir.",
+    "options": [
+      "were",
+      "did",
+      "was",
+      "do"
+    ]
+  },
+  {
+    "n": 31,
+    "h": "c0e6d7d1979c4e01",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: menanyakan barang yang dijual toko di lantai satu.",
+    "context": "Di lobi gedung: seorang tamu berbicara dengan petugas informasi.",
+    "options": [
+      "What the shop on the first floor sells?",
+      "What does the shop on the first floor sell?",
+      "What does the shop on the first floor sells?"
+    ]
+  },
+  {
+    "n": 32,
+    "h": "8811df4ef77e2557",
+    "format": "WHY",
+    "prompt": "Kenapa \"Mr. Grant's.\" cocok untuk menjawab \"Whose office is on this floor?\", tetapi tidak cocok untuk \"Who is on this floor?\"",
+    "context": "Di lift gedung perkantoran: dua tamu mencoba memahami papan petunjuk.",
+    "options": [
+      "Karena whose dipakai untuk banyak orang, sedangkan who dipakai untuk satu orang",
+      "Karena whose menanyakan letak kantor, sedangkan who menanyakan waktu",
+      "Karena whose menanyakan pemilik kantornya, sedangkan who menanyakan orang yang ada di lantai itu"
+    ]
+  },
+  {
+    "n": 33,
+    "h": "556cde6397901df3",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: menanyakan tempat para tamu menunggu kemarin.",
+    "context": "Di hotel: seorang manajer berbicara dengan petugas penerima tamu.",
+    "options": [
+      "Where did the guests wait yesterday?",
+      "Where the guests waited yesterday?",
+      "Where did the guests waited yesterday?"
+    ]
+  },
+  {
+    "n": 34,
+    "h": "e0e1fd56c9bc6add",
+    "format": "MCQ",
+    "prompt": "\"How often do the guards check the doors?\" \"____\"",
+    "context": "Di gedung perkantoran: seorang penyewa baru berbicara dengan pengelola gedung.",
+    "options": [
+      "Every two hours.",
+      "For two hours.",
+      "Two hours ago.",
+      "Two guards."
+    ]
+  },
+  {
+    "n": 35,
+    "h": "3ae817ccc1255d1a",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"How long does the bus come, every ten minutes or every hour?\"",
+    "context": "Di halte dekat kantor: seorang pegawai baru mengirim pesan kepada rekannya.",
+    "options": [
+      "How long",
+      "does",
+      "come",
+      "every hour"
+    ]
+  },
+  {
+    "n": 36,
+    "h": "328f70eb1082f327",
+    "format": "MCQ",
+    "prompt": "\"What does Ms. Kim do?\" \"____\"",
+    "context": "Di acara perusahaan: dua tamu melihat daftar peserta.",
+    "options": [
+      "She is very tired.",
+      "Yes, she does.",
+      "She is in Room 5.",
+      "She is an accountant."
+    ]
+  },
+  {
+    "n": 37,
+    "h": "365f2f169584b68f",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: menanyakan orang yang memperbaiki mesin fotokopi kemarin.",
+    "context": "Di ruang administrasi: seorang penyelia mengisi catatan perawatan alat.",
+    "options": [
+      "Who did repaired the copier yesterday?",
+      "Who repair the copier yesterday?",
+      "Who repaired the copier yesterday?"
+    ]
+  },
+  {
+    "n": 38,
+    "h": "999927d5c7b0a76c",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: menanyakan alasan kantor tutup hari ini.",
+    "context": "Di depan gedung: seorang tamu menelepon petugas keamanan.",
+    "options": [
+      "Why is the office closed today?",
+      "Why does the office closed today?",
+      "Why the office is closed today?"
+    ]
+  },
+  {
+    "n": 39,
+    "h": "12b9bddfa63e0ffc",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"Whose is the new sales manager, Ms. Lee or Mr. Park?\"",
+    "context": "Di bagian penjualan: seorang staf yang baru kembali dari cuti mengirim pesan.",
+    "options": [
+      "Whose",
+      "is",
+      "the new sales manager",
+      "or"
+    ]
+  },
+  {
+    "n": 40,
+    "h": "7e9b2bf129887b10",
+    "format": "MCQ",
+    "prompt": "Do you know where ____?",
+    "context": "Di area parkir rumah sakit: seorang pengantar barang menyapa petugas.",
+    "options": [
+      "does the main entrance",
+      "is the main entrance",
+      "the main entrance are",
+      "the main entrance is"
+    ]
+  },
+  {
+    "n": 41,
+    "h": "dc6e3a622d9a79e3",
+    "format": "MCQ",
+    "prompt": "\"How long did the interview take?\" \"____\"",
+    "context": "Di bagian personalia: dua staf membicarakan seorang pelamar.",
+    "options": [
+      "About an hour.",
+      "An hour ago.",
+      "At one o'clock.",
+      "Every hour."
+    ]
+  },
+  {
+    "n": 42,
+    "h": "e196f92b155e9079",
+    "format": "WHY",
+    "prompt": "Kenapa \"Why did the order arrive late?\" memakai arrive, bukan arrived, padahal kejadiannya sudah lewat?",
+    "context": "Di layanan pelanggan: seorang pelatih membahas contoh pertanyaan dengan stafnya.",
+    "options": [
+      "Karena waktu lampaunya sudah ditunjukkan oleh did",
+      "Karena the order hanya satu barang",
+      "Karena why membuat kejadiannya menjadi kebiasaan"
+    ]
+  },
+  {
+    "n": 43,
+    "h": "5ed04441352ddec4",
+    "format": "MCQ",
+    "prompt": "\"What ____ at the factory last night?\" \"A small fire started.\"",
+    "context": "Di ruang rapat pada pagi hari: manajer berbicara dengan petugas keamanan.",
+    "options": [
+      "happen",
+      "did happened",
+      "was happened",
+      "happened"
+    ]
+  },
+  {
+    "n": 44,
+    "h": "0602486aa7dd26cc",
+    "format": "WHY",
+    "prompt": "Kenapa \"By plane.\" tidak wajar untuk menjawab \"How was the flight?\"",
+    "context": "Di lobi kantor: seorang staf menyambut tamu dari luar negeri.",
+    "options": [
+      "Karena how was di sini menanyakan keadaan penerbangannya, bukan cara bepergian",
+      "Karena how umumnya menanyakan jumlah",
+      "Karena penerbangannya belum terjadi"
+    ]
+  },
+  {
+    "n": 45,
+    "h": "5061193b550e5387",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"Do you know who the new office is, on Park Street or on Main Street?\"",
+    "context": "Di perusahaan pengiriman: seorang kurir mengirim pesan kepada kantornya.",
+    "options": [
+      "who",
+      "the new office",
+      "is",
+      "or"
+    ]
+  },
+  {
+    "n": 46,
+    "h": "ab299470d29900d6",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: menanyakan jumlah meja yang dipesan perusahaan bulan lalu.",
+    "context": "Di bagian keuangan: seorang pegawai memeriksa tagihan mebel.",
+    "options": [
+      "How many desks the company ordered last month?",
+      "How many desks did the company order last month?",
+      "How many did the company order desks last month?"
+    ]
+  },
+  {
+    "n": 47,
+    "h": "2d4d1aba55abf5b7",
+    "format": "MCQ",
+    "prompt": "\"____ the keys to the storage room?\" \"The security guard.\"",
+    "context": "Di gudang: seorang teknisi tidak bisa membuka sebuah pintu.",
+    "options": [
+      "Who has",
+      "Who have",
+      "Who does has"
+    ]
+  },
+  {
+    "n": 48,
+    "h": "160a74b22396778d",
+    "format": "MCQ",
+    "prompt": "\"____ yesterday?\" \"The morning flight.\"",
+    "context": "Di kantor cabang: seorang staf menyambut rekannya dari kota lain.",
+    "options": [
+      "Which flight did you take",
+      "Which flight did you took",
+      "Which flight you took",
+      "Which did you take flight"
+    ]
+  },
+  {
+    "n": 49,
+    "h": "a8059e55b36c0e5a",
+    "format": "MCQ",
+    "prompt": "Do you know why the client ____ the meeting yesterday?",
+    "context": "Di kantor konsultan: dua staf memeriksa kalender tim.",
+    "options": [
+      "cancels",
+      "cancel",
+      "canceled"
+    ]
+  },
+  {
+    "n": 50,
+    "h": "b3d5f25da69cfd3f",
+    "format": "MCQ",
+    "prompt": "Could you tell me when ____?",
+    "context": "Di depan stasiun: seorang pengusaha menyapa petugas.",
+    "options": [
+      "the bus arrive",
+      "does the bus arrive",
+      "arrives the bus",
+      "the bus arrives"
+    ]
+  },
+  {
+    "n": 51,
+    "h": "a67df0c9bb7fd76d",
+    "format": "WHY",
+    "prompt": "Kenapa \"Where does Mr. Ito work?\" memakai does, tetapi \"Do you know where Mr. Ito works?\" tidak?",
+    "context": "Di meja resepsionis: seorang tamu melatih dua cara bertanya.",
+    "options": [
+      "Karena di kalimat kedua, where tidak menanyakan tempat",
+      "Karena di kalimat kedua, Do you know sudah membentuk pertanyaannya",
+      "Karena kalimat kedua membicarakan lebih dari satu orang"
+    ]
+  },
+  {
+    "n": 52,
+    "h": "16252c6f9d44be22",
+    "format": "MCQ",
+    "prompt": "\"____ the director invite to the dinner last night?\" \"Two important clients.\"",
+    "context": "Di kantor pada pagi hari: dua staf membicarakan acara perusahaan.",
+    "options": [
+      "Who",
+      "Who does",
+      "Who did",
+      "Whose did"
+    ]
+  },
+  {
+    "n": 53,
+    "h": "07d9bf0ed9d00ddd",
+    "format": "MCQ",
+    "prompt": "\"____ the workshop last Monday?\" \"Twenty-five.\"",
+    "context": "Di bagian pelatihan: seorang penyelia menyiapkan laporan bulanan.",
+    "options": [
+      "How many did people attend",
+      "How many people attended",
+      "How many people did attended",
+      "How much people attended"
+    ]
+  },
+  {
+    "n": 54,
+    "h": "46630dd6e089efeb",
+    "format": "MCQ",
+    "prompt": "Do you know how much ____?",
+    "context": "Di stasiun: seorang pelancong bisnis bertanya kepada petugas.",
+    "options": [
+      "are the tickets",
+      "the tickets is",
+      "do the tickets",
+      "the tickets are"
+    ]
+  },
+  {
+    "n": 55,
+    "h": "36f58d279812e0c7",
+    "format": "WHY",
+    "prompt": "Kenapa which lebih cocok daripada what di \"Which hotel does the client prefer, the Grand or the Plaza?\"",
+    "context": "Di agen perjalanan: seorang staf memeriksa surel sebelum dikirim.",
+    "options": [
+      "Karena what tidak bisa langsung diikuti nama benda",
+      "Karena hotel adalah tempat",
+      "Karena pilihannya sudah disebut dan terbatas pada dua hotel"
+    ]
+  },
+  {
+    "n": 56,
+    "h": "bf07c7ae901a8083",
+    "format": "MCQ",
+    "prompt": "Could you tell me ____ last month?",
+    "context": "Di kantor pemasok: seorang pembeli berbicara dengan perwakilan penjualan.",
+    "options": [
+      "why did the price go up",
+      "why the price go up",
+      "why the price went up"
+    ]
+  },
+  {
+    "n": 57,
+    "h": "cf1570879985a895",
+    "format": "MCQ",
+    "prompt": "Do you know who ____ the new logo last year?",
+    "context": "Di bagian pemasaran: seorang staf menulis artikel untuk buletin perusahaan.",
+    "options": [
+      "designed",
+      "design",
+      "designs",
+      "did designed"
+    ]
+  },
+  {
+    "n": 58,
+    "h": "73d4a9466a6829f3",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: bertanya dengan sopan milik siapa tas ini.",
+    "context": "Di ruang tunggu bandara: seorang petugas melihat barang di kursi.",
+    "options": [
+      "Do you know who's bag this is?",
+      "Do you know whose bag is this?",
+      "Do you know whose bag this is?"
+    ]
+  },
+  {
+    "n": 59,
+    "h": "e99479790d49d431",
+    "format": "WHY",
+    "prompt": "Kenapa \"Sure.\" bisa menjadi tanggapan yang tepat untuk \"Why don't we meet at noon?\"",
+    "context": "Di kelas pelatihan bahasa Inggris perusahaan: seorang peserta mencatat contoh percakapan.",
+    "options": [
+      "Karena kalimat itu umumnya dipakai untuk mengusulkan sesuatu, bukan meminta alasan",
+      "Karena pertanyaan dengan why umumnya dijawab dengan sure",
+      "Karena at noon membuat kalimat itu menanyakan waktu"
+    ]
+  },
+  {
+    "n": 60,
+    "h": "cf611760d95a6f6e",
+    "format": "WHY",
+    "prompt": "Kenapa \"Yes, on the second floor.\" wajar untuk \"Do you know where the cafeteria is?\", tetapi tidak untuk \"Where is the cafeteria?\"",
+    "context": "Di pelatihan petugas penerima tamu: seorang peserta membandingkan dua percakapan.",
+    "options": [
+      "Karena Do you know bisa dijawab ya atau tidak, sedangkan where di awal langsung meminta tempat",
+      "Karena where hanya menanyakan tempat di kalimat kedua",
+      "Karena on the second floor hanya cocok untuk kalimat pertama"
+    ]
+  }
+]
