@@ -101,3 +101,7 @@ Setiap kali peninjau AI atau validator menemukan pola kesalahan baru, tambahkan 
 
 ## Menggabung beberapa branch Soal (tugas manusia)
 Sesudah `nomor_ulang.py`, `git merge` antar-branch Soal tetap bisa konflik di `packs/core.json` (potongan memotong di tengah Soal). Selesaikan per ID Soal, bukan per potongan teks: ambil semua Soal dari kedua sisi, jangan edit isinya. ID Bacaan, Set Dengar, Adegan, dan Konsep tidak dicek lintas branch oleh alat; pakai slug unik dan kerjakan tiket Bacaan berurutan. Selalu jalankan `tools/konten/periksa.sh` setelah menggabung, dan pastikan folder `review/konten/<slug>/` dari semua branch ikut tergabung; `periksa_baru.py` menolak Soal yang buktinya tertinggal.
+
+## Cabang Vocab
+
+Kosakata di Kamus, Bentuk Kata, dan Kelompok Pembeda otomatis menjadi Paket Kata dan soal di cabang Vocab app; jangan menulis Soal untuk itu. Daftar data yang dibaca dan batasnya: [referensi/cabang-vocab.md](referensi/cabang-vocab.md).
