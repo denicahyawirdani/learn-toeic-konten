@@ -105,3 +105,7 @@ Sesudah `nomor_ulang.py`, `git merge` antar-branch Soal tetap bisa konflik di `p
 ## Cabang Vocab
 
 Kosakata di Kamus, Bentuk Kata, dan Kelompok Pembeda otomatis menjadi Paket Kata dan soal di cabang Vocab app; jangan menulis Soal untuk itu. Daftar data yang dibaca dan batasnya: [referensi/cabang-vocab.md](referensi/cabang-vocab.md).
+
+## Insight
+
+Buku ajar baca-saja di tab Belajar (kelas kata, tense, struktur kalimat, dst.) ditulis ke `packs/insight.json` dengan skill [konten-insight](../konten-insight/SKILL.md), bukan sebagai Konsep atau Soal.
