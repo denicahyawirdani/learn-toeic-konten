@@ -58,3 +58,11 @@ Peninjau tidak menjawab soal; ia **menilai penjelasan**. Tiap temuan membawa `h`
 - Stempel berlaku per entri dan hanya untuk teks yang `h`-nya ditinjau.
 
 Dalam uji skill ini putaran pertama menghasilkan puluhan temuan dan putaran kedua jauh lebih sedikit; satu putaran tidak cukup. Pernyataan yang ditandai ragu dan tidak bisa kamu pastikan dikeluarkan dari teks dan dilaporkan di PR.
+
+## Pelajaran dari Konsep baru (kurikulum)
+
+- `kunci` Konsep (kata yang harus dimuat ke Soal) harus muncul di `name` atau `ringkas` Konsep itu; validator menolak sebaliknya (mis. `kunci` berisi kata yang tidak ada di nama atau ringkasan).
+- Mengubah `bahan.json` Konsep (termasuk `kunci`) mengubah `h`, jadi peninjau penjelasan diulang; tulis `kunci` dari awal.
+- Tulis Konsep baru lebih dulu dan terpisah dari Soalnya; menulisnya dua kali ditolak ('id sudah ada'), jadi ulangi hanya `tambah.py` untuk Soal, bukan `bahan.py`.
+- Bab baru boleh bila Konsep tidak cocok di modul 1–11 (mis. 'Strategi TOEIC (Part 1-7)' untuk Part 1, strategi pertanyaan, tanggapan, konteks kata). Beri `bab` yang sama persis pada Konsep sesamanya.
+- Prasyarat dibuat serendah yang masuk akal supaya Belajar bisa menampilkan Konsep (app memerlukan ≥ 5 Soal tulisan tangan); `peta.py` menandai 'prasyarat belum cukup' sampai prasyaratnya cukup Soal.
