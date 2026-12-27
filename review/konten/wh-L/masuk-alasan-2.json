@@ -1,0 +1,191 @@
+[
+  {
+    "n": 1,
+    "h": "83779a3d31bb03d0",
+    "concept": "whquestions",
+    "format": "LISTEN",
+    "part": 2,
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "say": "Where did you meet the new supplier?",
+    "context": "Di kantor pembelian: dua rekan kerja mengobrol tentang perusahaan pemasok.",
+    "options": [
+      "At a trade show in Berlin.",
+      "On Tuesday afternoon.",
+      "Yes, we did."
+    ],
+    "answer": "At a trade show in Berlin.",
+    "why": "Kata tanya (question word) where meminta tempat. \"At a trade show in Berlin.\" (di sebuah pameran dagang di Berlin) menyebut tempat pertemuannya.",
+    "whyWrong": {
+      "On Tuesday afternoon.": "\"On Tuesday afternoon.\" (Selasa sore) menyebut waktu. Itu cocok untuk pertanyaan dengan when, sedangkan yang terdengar di awal adalah where, yang meminta tempat.",
+      "Yes, we did.": "\"Yes, we did.\" menjawab pertanyaan ya atau tidak seperti \"Did you meet the new supplier?\" Pertanyaan yang diawali where meminta nama tempat, dan tempat itu tidak disebut di sini."
+    }
+  },
+  {
+    "n": 2,
+    "h": "40df0a338d5a4bb9",
+    "concept": "whquestions",
+    "format": "LISTEN",
+    "part": 2,
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "say": "How many boxes did they put on the truck?",
+    "context": "Di gudang: seorang penyelia berbicara dengan petugas sesudah truk berangkat.",
+    "options": [
+      "Just over fifty.",
+      "By the front door.",
+      "Early this morning."
+    ],
+    "answer": "Just over fifty.",
+    "why": "How many menanyakan jumlah benda yang bisa dihitung satu per satu, di sini boxes (kotak). \"Just over fifty.\" (lima puluh lebih sedikit) menyebut jumlah itu.",
+    "whyWrong": {
+      "By the front door.": "\"By the front door.\" (di dekat pintu depan) menyebut tempat. Itu cocok untuk where, sedangkan how many meminta jumlah.",
+      "Early this morning.": "\"Early this morning.\" (pagi tadi) menyebut waktu. Itu cocok untuk when, sedangkan how many meminta jumlah kotaknya."
+    }
+  },
+  {
+    "n": 3,
+    "h": "5d3d3eae2c0a0dbd",
+    "concept": "whquestions",
+    "format": "LISTEN",
+    "part": 2,
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "say": "Which entrance do the visitors use?",
+    "context": "Di gedung perkantoran: seorang petugas keamanan baru berbicara dengan rekannya.",
+    "options": [
+      "The one on Lake Street.",
+      "About thirty visitors.",
+      "At nine o'clock."
+    ],
+    "answer": "The one on Lake Street.",
+    "why": "Which meminta satu pilihan dari beberapa, di sini entrance (pintu masuk). \"The one on Lake Street.\" (yang di Lake Street) menunjuk satu pintu masuk; kata one menggantikan entrance.",
+    "whyWrong": {
+      "About thirty visitors.": "\"About thirty visitors.\" (sekitar tiga puluh pengunjung) menyebut jumlah orang. Itu cocok untuk how many. Kata visitors memang terdengar di pertanyaan, tetapi yang diminta adalah pintu masuknya.",
+      "At nine o'clock.": "\"At nine o'clock.\" (pukul sembilan) menyebut waktu. Itu cocok untuk when, sedangkan which entrance meminta pintu masuk yang mana."
+    }
+  },
+  {
+    "n": 4,
+    "h": "30f3f12b9898d922",
+    "concept": "whquestions",
+    "format": "LISTEN",
+    "part": 2,
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "say": "Whose jacket is this?",
+    "context": "Di ruang istirahat: dua pegawai membereskan ruangan pada sore hari.",
+    "options": [
+      "I think it's Mr. Rossi's.",
+      "He is Mr. Rossi.",
+      "Under the table."
+    ],
+    "answer": "I think it's Mr. Rossi's.",
+    "why": "Whose menanyakan pemilik. \"I think it's Mr. Rossi's.\" (saya kira itu milik Mr. Rossi) menyebut pemilik jaketnya; akhiran 's pada Rossi's menandai kepemilikan.",
+    "whyWrong": {
+      "He is Mr. Rossi.": "\"He is Mr. Rossi.\" (dia adalah Mr. Rossi) memperkenalkan seseorang. Itu cocok untuk \"Who is he?\", sedangkan whose jacket menanyakan pemilik jaket.",
+      "Under the table.": "\"Under the table.\" (di bawah meja) menyebut tempat. Itu cocok untuk \"Where is the jacket?\", sedangkan whose menanyakan pemiliknya."
+    }
+  },
+  {
+    "n": 5,
+    "h": "0865393c4f91fbe0",
+    "concept": "whquestions",
+    "format": "LISTEN",
+    "part": 2,
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "say": "When did Mr. Lopez leave for the airport?",
+    "context": "Di kantor: seorang asisten berbicara dengan petugas resepsionis.",
+    "options": [
+      "About an hour ago.",
+      "For about an hour.",
+      "By taxi."
+    ],
+    "answer": "About an hour ago.",
+    "why": "When meminta waktu terjadinya sesuatu. \"About an hour ago.\" (sekitar satu jam yang lalu) menyebut waktu Mr. Lopez berangkat; ago berarti yang lalu.",
+    "whyWrong": {
+      "For about an hour.": "\"For about an hour.\" (selama kira-kira satu jam) menyebut lamanya sesuatu dan cocok untuk how long. When did he leave meminta waktu berangkatnya, seperti \"at two o'clock\" (pukul dua).",
+      "By taxi.": "\"By taxi.\" (naik taksi) menyebut kendaraan. Itu cocok untuk pertanyaan how tentang cara bepergian, sedangkan when meminta waktu."
+    }
+  },
+  {
+    "n": 6,
+    "h": "61aeab9c2a782bb3",
+    "concept": "whquestions",
+    "format": "LISTEN",
+    "part": 2,
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "say": "How often do you clean the coffee machine?",
+    "context": "Di kafe: seorang pegawai baru berbicara dengan rekannya yang lebih lama bekerja.",
+    "options": [
+      "At the end of every shift.",
+      "For ten minutes.",
+      "With hot water."
+    ],
+    "answer": "At the end of every shift.",
+    "why": "How often menanyakan seberapa sering sesuatu dilakukan. \"At the end of every shift.\" (setiap akhir giliran kerja) menunjukkan kebiasaan yang berulang; petunjuknya adalah kata every (setiap).",
+    "whyWrong": {
+      "For ten minutes.": "\"For ten minutes.\" (selama sepuluh menit) menyebut lamanya membersihkan dan cocok untuk how long. How often menanyakan seberapa sering.",
+      "With hot water.": "\"With hot water.\" (dengan air panas) menyebut cara atau bahan untuk membersihkan. Itu cocok untuk pertanyaan how tanpa often, sedangkan how often menanyakan seberapa sering."
+    }
+  },
+  {
+    "n": 7,
+    "h": "9ddfce92036d0e90",
+    "concept": "whquestions",
+    "format": "LISTEN",
+    "part": 2,
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "say": "What did the client say about the new design?",
+    "context": "Di studio desain: dua rekan kerja berbicara sesudah sebuah rapat.",
+    "options": [
+      "She liked the colors.",
+      "Yes, she did.",
+      "In the meeting room."
+    ],
+    "answer": "She liked the colors.",
+    "why": "What di sini menanyakan isi ucapan klien tentang desain baru. \"She liked the colors.\" (dia menyukai warnanya) menyampaikan pendapat klien itu.",
+    "whyWrong": {
+      "Yes, she did.": "\"Yes, she did.\" menjawab pertanyaan ya atau tidak seperti \"Did the client like it?\" Pertanyaan yang diawali what meminta isi ucapannya, dan isi itu tidak disebut di sini.",
+      "In the meeting room.": "\"In the meeting room.\" (di ruang rapat) menyebut tempat. Itu cocok untuk where, sedangkan what did the client say menanyakan isi ucapan klien."
+    }
+  },
+  {
+    "n": 8,
+    "h": "2c74d80658d42425",
+    "concept": "whquestions",
+    "format": "LISTEN",
+    "part": 2,
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "say": "Who did the director hire last week?",
+    "context": "Di kantin perusahaan: dua pegawai mengobrol tentang kabar di kantor.",
+    "options": [
+      "A young designer from Milan.",
+      "The director did.",
+      "In her office."
+    ],
+    "answer": "A young designer from Milan.",
+    "why": "Di \"Who did the director hire?\", the director adalah subjek (subject), yaitu pelaku yang merekrut, dan who menanyakan orang yang direkrut. \"A young designer from Milan.\" (seorang desainer muda dari Milan) menyebut orang itu.",
+    "whyWrong": {
+      "The director did.": "\"The director did.\" (direktur yang melakukannya) menyebut orang yang merekrut dan cocok untuk \"Who hired the designer?\" Di pertanyaan yang terdengar, perekrutnya sudah disebut, yaitu the director; yang ditanyakan adalah orang yang direkrut.",
+      "In her office.": "\"In her office.\" (di kantornya) menyebut tempat. Itu cocok untuk where, sedangkan who menanyakan orang."
+    }
+  },
+  {
+    "n": 9,
+    "h": "7fa444c1a10595a3",
+    "concept": "whquestions",
+    "format": "LISTEN",
+    "part": 2,
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "say": "Do you know where Ms. Novak works?",
+    "context": "Di acara perusahaan: dua tamu membicarakan seorang kenalan.",
+    "options": [
+      "Yes, at the bank on Hill Street.",
+      "Yes, at five thirty.",
+      "No, she walks to the station."
+    ],
+    "answer": "Yes, at the bank on Hill Street.",
+    "why": "Ini pertanyaan tidak langsung (indirect question): Do you know membuat jawaban Yes wajar, dan where meminta tempat kerja. \"Yes, at the bank on Hill Street.\" (ya, di bank di Hill Street) menjawab Do you know dan menyebut tempat kerjanya.",
+    "whyWrong": {
+      "Yes, at five thirty.": "\"Yes, at five thirty.\" (ya, pukul setengah enam) diawali Yes yang wajar untuk Do you know, tetapi isinya waktu. Bagian where Ms. Novak works meminta tempat kerjanya.",
+      "No, she walks to the station.": "\"No, she walks to the station.\" (tidak, dia berjalan kaki ke stasiun) membicarakan kegiatan berjalan kaki. Bunyi walks mirip works, tetapi yang ditanyakan adalah tempat Ms. Novak bekerja."
+    }
+  }
+]

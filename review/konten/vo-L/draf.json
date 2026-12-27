@@ -1,0 +1,182 @@
+[
+  {
+    "concept": "vocab_office",
+    "format": "LISTEN",
+    "diff": 990,
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "options": [
+      "Ms. Sato, on the second floor.",
+      "It is from Mr. Ortiz.",
+      "At two o'clock this afternoon."
+    ],
+    "answer": "Ms. Sato, on the second floor.",
+    "why": "Recipient berarti penerima. Yang ditanyakan adalah siapa penerima paketnya, dan \"Ms. Sato, on the second floor\" menyebut orangnya sekaligus tempatnya.",
+    "whyWrong": {
+      "It is from Mr. Ortiz.": "From Mr. Ortiz berarti paketnya berasal dari Mr. Ortiz, jadi yang disebut adalah pengirim (sender). Tanggapan ini menggoda karena ada nama orang, tetapi yang ditanyakan recipient, yaitu penerima.",
+      "At two o'clock this afternoon.": "Ini menyebut waktu, yaitu pukul dua siang. Who menanyakan orang, jadi penerima paketnya belum terjawab."
+    },
+    "say": "Who is the recipient of this package?",
+    "part": 2,
+    "context": "Di ruang surat kantor: seorang pegawai memegang sebuah paket dan bertanya kepada rekannya."
+  },
+  {
+    "concept": "vocab_office",
+    "format": "LISTEN",
+    "diff": 1060,
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "options": [
+      "There is a new box in the cabinet.",
+      "Two copies, please.",
+      "Yes, it is a good newspaper."
+    ],
+    "answer": "There is a new box in the cabinet.",
+    "why": "Out of paper berarti kertasnya habis. Tanggapan yang berguna adalah memberi tahu tempat kertas baru: a new box in the cabinet, yaitu satu kotak baru di lemari.",
+    "whyWrong": {
+      "Two copies, please.": "Ini permintaan untuk membuat dua salinan. Copies terdengar mirip photocopier, tetapi mesin yang kertasnya habis belum bisa membuat salinan, dan masalahnya tidak ditanggapi.",
+      "Yes, it is a good newspaper.": "Newspaper berarti koran. Bunyinya memuat paper, tetapi pembicara membahas kertas untuk mesin fotokopi, bukan koran."
+    },
+    "say": "The photocopier is out of paper.",
+    "part": 2,
+    "context": "Di kantor: seorang pegawai berdiri di dekat sebuah mesin dan berbicara kepada rekannya."
+  },
+  {
+    "concept": "vocab_office",
+    "format": "LISTEN",
+    "diff": 1030,
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "options": [
+      "No, this is the first draft.",
+      "The final game is on Saturday.",
+      "To all the employees."
+    ],
+    "answer": "No, this is the first draft.",
+    "why": "Draft berarti versi awal sebuah tulisan yang masih bisa berubah. Jadi \"the first draft\" menjawab bahwa memo itu belum versi akhir (final version).",
+    "whyWrong": {
+      "The final game is on Saturday.": "Final game berarti pertandingan terakhir. Kata final memang terdengar lagi, tetapi kalimat ini membahas pertandingan, bukan versi memo.",
+      "To all the employees.": "Ini menyebut kepada siapa sesuatu dikirim, yaitu semua pegawai. Yang ditanyakan adalah apakah memonya sudah versi akhir, bukan siapa yang menerimanya."
+    },
+    "say": "Is this the final version of the memo?",
+    "part": 2,
+    "context": "Di kantor: seorang manajer melihat selembar memo di meja rekannya."
+  },
+  {
+    "concept": "vocab_office",
+    "format": "LISTEN",
+    "diff": 1080,
+    "prompt": "What does the man ask the woman to do?",
+    "options": [
+      "Put a catalog in with the letter",
+      "Send a catalog by email",
+      "Sign the last page of the letter",
+      "Make copies of the letter"
+    ],
+    "answer": "Put a catalog in with the letter",
+    "why": "Pria itu berkata \"Please enclose our new catalog, too.\" Enclose berarti memasukkan sesuatu ke amplop atau paket bersama surat, jadi katalognya ikut dimasukkan bersama surat.",
+    "whyWrong": {
+      "Send a catalog by email": "Menyertakan berkas di surel disebut attach. Pria itu memakai enclose, dan mereka membahas surat kertas di dalam amplop.",
+      "Sign the last page of the letter": "Wanita itu berkata \"your signature is on the last page\", jadi tanda tangannya sudah ada dan itu tanda tangan si pria.",
+      "Make copies of the letter": "Photocopier disebut untuk menunjukkan letak lemari: \"next to the photocopier\". Tidak ada permintaan untuk menyalin surat."
+    },
+    "listen": "l3:vo-surat-klien"
+  },
+  {
+    "concept": "vocab_office",
+    "format": "LISTEN",
+    "diff": 1170,
+    "prompt": "What is at the top of the letter?",
+    "options": [
+      "The company's name and address",
+      "The man's signature",
+      "The client's phone number",
+      "The price of the catalog"
+    ],
+    "answer": "The company's name and address",
+    "why": "Wanita itu berkata suratnya \"on our letterhead\". Letterhead adalah kertas surat dengan nama dan alamat organisasi yang tercetak, biasanya di bagian atas.",
+    "whyWrong": {
+      "The man's signature": "Tanda tangan si pria ada di halaman terakhir: \"your signature is on the last page\". Jadi letaknya bukan di bagian atas surat.",
+      "The client's phone number": "Klien disebut dalam \"the letter to our client in Lisbon\", tetapi nomor teleponnya tidak dibahas dalam percakapan.",
+      "The price of the catalog": "Katalog disebut karena akan dimasukkan bersama surat. Harganya tidak dibahas sama sekali."
+    },
+    "listen": "l3:vo-surat-klien"
+  },
+  {
+    "concept": "vocab_office",
+    "format": "LISTEN",
+    "diff": 1120,
+    "prompt": "What is in the cabinet next to the photocopier?",
+    "options": [
+      "Envelopes and other writing supplies",
+      "Letters from clients in Lisbon",
+      "Packages for the courier",
+      "Parts for the photocopier"
+    ],
+    "answer": "Envelopes and other writing supplies",
+    "why": "Pria itu berkata amplop besar ada \"in the stationery cabinet, next to the photocopier\". Stationery berarti alat tulis kantor seperti kertas, amplop, dan pena, jadi lemari itu berisi amplop dan perlengkapan tulis lain.",
+    "whyWrong": {
+      "Letters from clients in Lisbon": "Lisbon disebut dalam \"the letter to our client in Lisbon\". Surat itu dikirim kepada klien, bukan datang dari klien, dan tidak ada surat yang disebut berada di lemari.",
+      "Packages for the courier": "Courier (kurir) disebut dalam \"The courier comes at three\", yaitu jam kedatangannya. Tidak ada paket yang disimpan di lemari itu menurut percakapan.",
+      "Parts for the photocopier": "Mesin fotokopi disebut dalam \"next to the photocopier\" untuk menunjukkan letak lemarinya. Suku cadang mesin tidak disebut dalam percakapan."
+    },
+    "listen": "l3:vo-surat-klien"
+  },
+  {
+    "concept": "vocab_office",
+    "format": "LISTEN",
+    "diff": 1100,
+    "prompt": "What is the message about?",
+    "options": [
+      "An early version of an email",
+      "A reply from a client in Spain",
+      "A package for the Madrid office",
+      "A meeting with the sales team"
+    ],
+    "answer": "An early version of an email",
+    "why": "Nina berkata \"Thank you for your draft of the email.\" Draft berarti versi awal sebuah tulisan. Sesudah itu Nina memberi komentar tentang surel itu dan meminta Mr. Reed melengkapinya sebelum meneruskannya, jadi topiknya adalah versi awal sebuah surel.",
+    "whyWrong": {
+      "A reply from a client in Spain": "Klien di Spanyol adalah pihak yang akan dikirimi surel: \"the email to our clients in Spain\". Belum ada balasan (reply) dari mereka.",
+      "A package for the Madrid office": "Madrid disebut sebagai tempat kerja Mr. Costa: \"Mr. Costa in our Madrid office\". Tidak ada paket yang disebut dalam pesan ini.",
+      "A meeting with the sales team": "Sales disebut dalam \"Nina from the sales office\", yaitu tempat kerja Nina. Tidak ada rapat yang dibahas."
+    },
+    "listen": "l4:vo-draf-surel"
+  },
+  {
+    "concept": "vocab_office",
+    "format": "LISTEN",
+    "diff": 1000,
+    "prompt": "What is missing from the email?",
+    "options": [
+      "A file with prices",
+      "The name of the sender",
+      "A photo of the office",
+      "The second line of the text"
+    ],
+    "answer": "A file with prices",
+    "why": "Surel itu menyebut \"the new price list attached\", tetapi Nina berkata \"there is no attachment\". Attachment berarti lampiran, jadi yang belum ada adalah berkas daftar harganya.",
+    "whyWrong": {
+      "The name of the sender": "Sender berarti pengirim. Nina menyapa Mr. Reed dan menyebut namanya sendiri di awal pesan suara, tetapi nama pengirim di surel itu tidak dibahas.",
+      "A photo of the office": "Kata office muncul dalam \"sales office\" dan \"Madrid office\" sebagai tempat kerja. Tidak ada foto yang disebut.",
+      "The second line of the text": "Baris kedua ada, tetapi memuat salah ketik: \"a small typo in the second line\". Jadi baris itu perlu diperbaiki, bukan hilang."
+    },
+    "listen": "l4:vo-draf-surel"
+  },
+  {
+    "concept": "vocab_office",
+    "format": "LISTEN",
+    "diff": 1160,
+    "prompt": "What does Mr. Costa have?",
+    "options": [
+      "A list of the people who get the email",
+      "A printed copy of the old price list",
+      "A signed contract from a client",
+      "A folder with letters from Spain"
+    ],
+    "answer": "A list of the people who get the email",
+    "why": "Nina berkata tentang Mr. Costa, \"He has the list of recipients.\" Recipients berarti para penerima, jadi daftar itu berisi orang-orang yang menerima surelnya.",
+    "whyWrong": {
+      "A printed copy of the old price list": "Daftar harga disebut dalam \"the new price list\", jadi yang dibahas daftar baru, bukan yang lama. Salinan cetaknya juga tidak disebut.",
+      "A signed contract from a client": "Klien disebut dalam \"our clients in Spain\", tetapi kontrak dan tanda tangan tidak disebut dalam pesan ini.",
+      "A folder with letters from Spain": "Spanyol disebut dalam \"our clients in Spain\" sebagai tempat para klien. Surat dari Spanyol dan map (folder) tidak disebut dalam pesan ini."
+    },
+    "listen": "l4:vo-draf-surel"
+  }
+]

@@ -1,0 +1,150 @@
+{
+ "scenes": [
+  {
+   "id": "scene:p-masak",
+   "alt": "Seorang koki bertopi putih tinggi memegang sendok kayu panjang yang ujungnya masuk ke panci biru berisi sup oranye; panci itu ada di atas kompor dengan api kuning di bawahnya.",
+   "w": 32,
+   "h": 20,
+   "palette": {
+    "f": "#9a9a9a",
+    "s": "#f1c27d",
+    "n": "#2b2b3a",
+    "k": "#111111",
+    "w": "#ffffff",
+    "r": "#d94a4a",
+    "m": "#6d6d7a",
+    "b": "#2e6fd8",
+    "o": "#e07a1f",
+    "y": "#f2c230",
+    "t": "#7a4a14",
+    "d": "#bcd3d1"
+   },
+   "rows": [
+    "dddwwwwwwddddddddddddddddddddddd",
+    "dddwwwwwwdddddddddddddwdddwddddd",
+    "ddddwwwwddddddddddddddwddwdddddd",
+    "ddddksssdddddddtdddddddwddwddddd",
+    "ddddksssdddddddsttddddwddwdddddd",
+    "ddddssssddddddssddttdddddddddddd",
+    "dddwwrrrwdddwwddddbottooooobdddd",
+    "dddwwwwwwwwwdddddkbbbbbbbbbbkddd",
+    "dddwwwrwwdddddddddbbbbbbbbbbdddd",
+    "dddwwwwwwdddddddddbbbbbbbbbbdddd",
+    "dddwwwrwwddddddddddyyyyyyyyddddd",
+    "dddwwwwwwdddddkkkkkkkkkkkkkkkkkd",
+    "dddwwwwwwdddddmmrmmrmmmmmrmmrmmd",
+    "ddddnnnnddddddmmmmmmmmmmmmmmmmmd",
+    "ddddnddnddddddmmmmkkkkkkkkkmmmmd",
+    "ddddnddnddddddmmmmkkkkkkkkkmmmmd",
+    "ddddkddkddddddmmmmmmmmmmmmmmmmmd",
+    "ffffffffffffffffffffffffffffffff",
+    "ffffffffffffffffffffffffffffffff",
+    "ffffffffffffffffffffffffffffffff"
+   ]
+  },
+  {
+   "id": "scene:p-pelayan",
+   "alt": "Seorang pelayan bercelemek putih membawa nampan berisi dua gelas minuman oranye; di sebelah kanan, seorang wanita berbaju merah duduk di kursi di depan meja dengan sepiring makanan.",
+   "w": 32,
+   "h": 20,
+   "palette": {
+    "f": "#9a9a9a",
+    "s": "#f1c27d",
+    "n": "#2b2b3a",
+    "k": "#111111",
+    "w": "#ffffff",
+    "r": "#d94a4a",
+    "m": "#6d6d7a",
+    "o": "#e07a1f",
+    "y": "#f2c230",
+    "t": "#7a4a14",
+    "q": "#9ad0f5",
+    "g": "#3aa655"
+   },
+   "rows": [
+    "................................",
+    "................................",
+    "................................",
+    "....kkkk........................",
+    "....ksss..qq..qq................",
+    "....ssss..oo..oo.........yyyy...",
+    "....ssss..oo..oo.........ssyy...",
+    "....nwwn.mmmmmmmm........ssyy...",
+    "....nnrnnnnnss...........ssyy.t.",
+    "....nnnn.................rrry.t.",
+    "....nnnn...........ggg.rrrrrr.t.",
+    "....wwww..........wwwwws.rrrr.t.",
+    "....wwww........tttttttttrrrr.t.",
+    "....wwww............t....rrrr.t.",
+    "....wwww............t..nnnnnntt.",
+    "....n..n............t.kn.tttttt.",
+    "....k..k..........ttttkk.t....t.",
+    "ffffffffffffffffffffffffffffffff",
+    "ffffffffffffffffffffffffffffffff",
+    "ffffffffffffffffffffffffffffffff"
+   ]
+  },
+  {
+   "id": "scene:p-botol",
+   "alt": "Seorang wanita berbaju oranye menjinjing keranjang belanja ungu dan mengulurkan tangan ke botol di rak paling atas; tiga tingkat rak berisi botol hijau, merah, dan biru yang berjajar.",
+   "w": 32,
+   "h": 20,
+   "palette": {
+    "f": "#9a9a9a",
+    "s": "#f1c27d",
+    "h": "#3b2a1a",
+    "n": "#2b2b3a",
+    "k": "#111111",
+    "w": "#ffffff",
+    "r": "#d94a4a",
+    "v": "#8a4fbf",
+    "o": "#e07a1f",
+    "t": "#7a4a14",
+    "g": "#3aa655",
+    "u": "#3a7bd5"
+   },
+   "rows": [
+    "................................",
+    "................tttttttttttttttt",
+    "................t..g...g...g...t",
+    "................t.ggg.ggg.ggg..t",
+    "........hhhh....sswww.www.www..t",
+    "........hsss..oos.ggg.ggg.ggg..t",
+    "........hsss.oo.tttttttttttttttt",
+    "........hsssoo..t..r...r...r...t",
+    "....sooohoooo...t.rrr.rrr.rrr..t",
+    ".vvvsvv.hooo....t.www.www.www..t",
+    ".v..ggv.oooo....t.rrr.rrr.rrr..t",
+    ".vooggv.oooo....tttttttttttttttt",
+    "vvvvvvvvoooo....t..u...u...u...t",
+    ".vwvvwv.nnnn....t.uuu.uuu.uuu..t",
+    ".vwvvwv.n..n....t.www.www.www..t",
+    ".vvvvvv.n..n....t.uuu.uuu.uuu..t",
+    "........k..k....tttttttttttttttt",
+    "ffffffffffffffffffffffffffffffff",
+    "ffffffffffffffffffffffffffffffff",
+    "ffffffffffffffffffffffffffffffff"
+   ]
+  }
+ ],
+ "listens": [
+  {
+   "id": "l1:p-masak",
+   "part": 1,
+   "scene": "scene:p-masak",
+   "lines": []
+  },
+  {
+   "id": "l1:p-pelayan",
+   "part": 1,
+   "scene": "scene:p-pelayan",
+   "lines": []
+  },
+  {
+   "id": "l1:p-botol",
+   "part": 1,
+   "scene": "scene:p-botol",
+   "lines": []
+  }
+ ]
+}
