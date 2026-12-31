@@ -1,0 +1,696 @@
+[
+  {
+    "n": 1,
+    "h": "a9becd8fdd493a26",
+    "concept": "pronouns",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"The technicians packed theirs tools before lunch.\"",
+    "options": [
+      "theirs",
+      "The technicians",
+      "packed",
+      "before lunch"
+    ],
+    "answer": "theirs",
+    "why": "Bandingkan \"their tools\" dan \"The tools are theirs.\" Kalau masih ada kata benda (noun) seperti \"tools\" sesudahnya, dipakai kata sifat kepemilikan (possessive adjective): \"their\". \"Theirs\" adalah kata ganti kepemilikan (possessive pronoun) yang berdiri sendiri, jadi tidak bisa menempel di depan \"tools\".",
+    "whyWrong": {
+      "The technicians": "\"The technicians\" benar sebagai pelaku: mereka yang berkemas, dan letaknya di depan \"packed\".",
+      "packed": "\"packed\" adalah kata kerja (verb) yang menyebut tindakan para teknisi, dan bentuk lampaunya cocok untuk kejadian yang sudah selesai.",
+      "before lunch": "\"before lunch\" menerangkan waktu berkemas dan susunannya sudah benar."
+    },
+    "context": "Di pabrik: tim teknisi selesai memperbaiki mesin menjelang istirahat siang."
+  },
+  {
+    "n": 2,
+    "h": "0bae89286de6f9a7",
+    "concept": "pronouns",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"Our office is on the second floor, and your is on the fifth floor.\"",
+    "options": [
+      "your",
+      "Our office",
+      "is on the second floor",
+      "on the fifth floor"
+    ],
+    "answer": "your",
+    "why": "Bandingkan \"your office is upstairs\" dan \"yours is upstairs\". Di kalimat ini sesudah \"your\" langsung ada \"is\", tidak ada kata benda (noun). Jadi dibutuhkan kata ganti kepemilikan (possessive pronoun) \"yours\", yang berarti \"your office\". \"Your\" adalah kata sifat kepemilikan (possessive adjective) yang butuh kata benda sesudahnya.",
+    "whyWrong": {
+      "Our office": "\"Our office\" benar: \"Our\" menempel pada kata benda (noun) \"office\" untuk menunjukkan pemilik kantor.",
+      "is on the second floor": "\"is on the second floor\" benar: \"is\" cocok dengan satu kantor, dan \"on\" lazim dipakai untuk lantai gedung.",
+      "on the fifth floor": "\"on the fifth floor\" benar: susunannya sama dengan \"on the second floor\" di bagian pertama."
+    },
+    "context": "Di lobi gedung: seorang karyawan menjelaskan letak ruangan kepada perusahaan penyewa lain."
+  },
+  {
+    "n": 3,
+    "h": "af6003b040b24335",
+    "concept": "pronouns",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"The visitors enjoyed the tour, and the guide thanked they warmly.\"",
+    "options": [
+      "they",
+      "The visitors",
+      "enjoyed the tour",
+      "the guide"
+    ],
+    "answer": "they",
+    "why": "Bandingkan \"They thanked the guide\" dan \"The guide thanked them\". Orang yang sama berubah bentuk saat pindah ke belakang kata kerja (verb). Para pengunjung di sini menerima ucapan terima kasih, jadi dipakai kata ganti objek (object pronoun) \"them\". \"They\" adalah kata ganti subjek (subject pronoun) untuk posisi pelaku.",
+    "whyWrong": {
+      "The visitors": "\"The visitors\" benar sebagai pelaku dari \"enjoyed\", dan letaknya di awal kalimat.",
+      "enjoyed the tour": "\"enjoyed the tour\" benar: kata kerja (verb) \"enjoyed\" langsung diikuti hal yang dinikmati.",
+      "the guide": "\"the guide\" benar sebagai pelaku dari \"thanked\", yaitu orang yang mengucapkan terima kasih."
+    },
+    "context": "Di museum: rombongan tamu perusahaan baru selesai berkeliling."
+  },
+  {
+    "n": 4,
+    "h": "4f5a196247feeafe",
+    "concept": "pronouns",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"Us are ready for the safety inspection this morning.\"",
+    "options": [
+      "Us",
+      "are ready",
+      "for the safety inspection",
+      "this morning"
+    ],
+    "answer": "Us",
+    "why": "Bandingkan \"We are ready\" dan \"The inspector called us\". Di depan kata kerja (verb) \"are\" dibutuhkan kata ganti subjek (subject pronoun), yaitu \"We\". \"Us\" adalah kata ganti objek (object pronoun), yang tempatnya sesudah kata kerja atau kata depan (preposition).",
+    "whyWrong": {
+      "are ready": "\"are ready\" benar: \"are\" cocok untuk lebih dari satu orang, dan \"ready\" menerangkan keadaan mereka.",
+      "for the safety inspection": "\"for the safety inspection\" benar: \"ready for\" adalah pasangan yang lazim untuk menyebut hal yang dihadapi.",
+      "this morning": "\"this morning\" benar sebagai keterangan waktu di akhir kalimat."
+    },
+    "context": "Di gudang: kepala regu melapor kepada petugas inspeksi yang baru datang."
+  },
+  {
+    "n": 5,
+    "h": "2ffbfaccd709babe",
+    "concept": "pronouns",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"The two drivers introduced themself to the hotel manager.\"",
+    "options": [
+      "themself",
+      "The two drivers",
+      "introduced",
+      "to the hotel manager"
+    ],
+    "answer": "themself",
+    "why": "Kedua sopir memperkenalkan diri mereka sendiri, jadi dibutuhkan kata ganti refleksif (reflexive pronoun). Bandingkan \"one driver ... himself\" dan \"two drivers ... themselves\": untuk jamak (plural), akhirannya berubah dari -self menjadi -selves. Karena sopirnya dua orang, bentuknya \"themselves\".",
+    "whyWrong": {
+      "The two drivers": "\"The two drivers\" benar: sesudah \"two\", \"drivers\" memakai -s karena orangnya lebih dari satu.",
+      "introduced": "\"introduced\" adalah kata kerja (verb) yang menyebut tindakan para sopir, dan bentuk lampaunya sudah benar.",
+      "to the hotel manager": "\"to the hotel manager\" benar: \"introduce ... to\" menyebut kepada siapa perkenalan itu ditujukan."
+    },
+    "context": "Di hotel: dua sopir dari perusahaan bus wisata tiba di lobi."
+  },
+  {
+    "n": 6,
+    "h": "a0c4a8afef0237b8",
+    "concept": "pronouns",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"Mr. Silva wrote the speech hisself last night.\"",
+    "options": [
+      "hisself",
+      "Mr. Silva",
+      "wrote the speech",
+      "last night"
+    ],
+    "answer": "hisself",
+    "why": "Untuk menekankan bahwa Mr. Silva menulisnya sendiri dipakai kata ganti refleksif (reflexive pronoun). Bentuk untuk satu orang laki-laki adalah \"himself\", dari \"him\" + \"self\". \"Hisself\" bukan bentuk baku, walaupun terlihat masuk akal karena ada \"myself\" dan \"yourself\".",
+    "whyWrong": {
+      "Mr. Silva": "\"Mr. Silva\" benar sebagai pelaku yang menulis pidato.",
+      "wrote the speech": "\"wrote the speech\" benar: kata kerja (verb) \"wrote\" adalah bentuk lampau dari \"write\", dan \"the speech\" adalah hal yang ditulis.",
+      "last night": "\"last night\" benar sebagai keterangan waktu lampau, cocok dengan \"wrote\"."
+    },
+    "context": "Di kantor pusat: staf acara membicarakan pidato pembukaan direktur."
+  },
+  {
+    "n": 7,
+    "h": "3874b03de062d743",
+    "concept": "pronouns",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"The director invited Ms. Cruz and we to the opening ceremony.\"",
+    "options": [
+      "we",
+      "The director",
+      "invited",
+      "to the opening ceremony"
+    ],
+    "answer": "we",
+    "why": "Coba hilangkan \"Ms. Cruz and\": \"The director invited we\" langsung terdengar janggal, sedangkan \"The director invited us\" benar. Tambahan nama orang tidak mengubah posisinya: tetap penerima undangan sesudah kata kerja (verb) \"invited\". Jadi dipakai kata ganti objek (object pronoun) \"us\", bukan kata ganti subjek (subject pronoun) \"we\".",
+    "whyWrong": {
+      "The director": "\"The director\" benar sebagai pelaku, yaitu orang yang mengundang.",
+      "invited": "\"invited\" benar: kata kerja (verb) ini menyebut tindakan direktur dalam bentuk lampau.",
+      "to the opening ceremony": "\"to the opening ceremony\" benar: \"invite ... to\" menyebut acara yang dituju."
+    },
+    "context": "Di kantor cabang: beberapa karyawan membahas undangan peresmian toko baru."
+  },
+  {
+    "n": 8,
+    "h": "6a73c45fac43feaf",
+    "concept": "pronouns",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"This parking space is ours, and that space is their.\"",
+    "options": [
+      "their",
+      "This parking space",
+      "ours",
+      "that space"
+    ],
+    "answer": "their",
+    "why": "Bandingkan \"It is their space\" dan \"The space is theirs\". Di akhir kalimat ini tidak ada kata benda (noun) lagi, jadi dibutuhkan kata ganti kepemilikan (possessive pronoun) \"theirs\". \"Their\" adalah kata sifat kepemilikan (possessive adjective) yang butuh kata benda sesudahnya.",
+    "whyWrong": {
+      "This parking space": "\"This parking space\" benar: \"This\" cocok dengan satu tempat parkir yang dekat.",
+      "ours": "\"ours\" benar: kata itu berdiri sendiri sesudah \"is\" dan berarti tempat parkir milik kami.",
+      "that space": "\"that space\" benar: \"that\" cocok dengan satu tempat parkir yang lebih jauh."
+    },
+    "context": "Di area parkir kantor: petugas menunjukkan pembagian tempat untuk dua perusahaan."
+  },
+  {
+    "n": 9,
+    "h": "335ea877846f884b",
+    "concept": "pronouns",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: tim pembicara memindahkan meja-meja itu tanpa bantuan orang lain.",
+    "options": [
+      "We moved the desks ourselves.",
+      "We moved the desks ours.",
+      "We moved the desks ourself."
+    ],
+    "answer": "We moved the desks ourselves.",
+    "why": "\"We moved the desks\" sudah lengkap; tambahan \"ourselves\" menekankan bahwa kami sendiri yang mengerjakannya. Ini kata ganti refleksif (reflexive pronoun). Untuk jamak (plural), akhirannya -selves: \"myself\" untuk satu orang, \"ourselves\" untuk beberapa orang.",
+    "whyWrong": {
+      "We moved the desks ours.": "\"ours\" berarti \"milik kami\" dan termasuk kata ganti kepemilikan (possessive pronoun). Kata itu membahas kepemilikan meja, bukan siapa yang memindahkannya.",
+      "We moved the desks ourself.": "\"ourself\" memakai akhiran -self untuk satu orang, padahal \"We\" di sini berarti beberapa orang dalam satu tim."
+    },
+    "context": "Di kantor baru: sebuah tim menata ruang kerja pada hari pertama."
+  },
+  {
+    "n": 10,
+    "h": "b716ff104ec6fecb",
+    "concept": "pronouns",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: kunci cadangan itu milik Ms. Vega.",
+    "options": [
+      "The spare key is hers.",
+      "The spare key is her.",
+      "The spare key is her's."
+    ],
+    "answer": "The spare key is hers.",
+    "why": "Bandingkan \"It is her key\" dan \"The key is hers\". Kalau kata benda (noun) \"key\" tidak diulang di belakang, dipakai kata ganti kepemilikan (possessive pronoun) \"hers\", ditulis tanpa apostrof.",
+    "whyWrong": {
+      "The spare key is her.": "\"her\" di akhir kalimat dibaca sebagai kata ganti objek (object pronoun), jadi artinya \"kunci itu adalah dia\", bukan soal kepemilikan.",
+      "The spare key is her's.": "\"her's\" bukan bentuk baku. Apostrof memang dipakai pada nama seperti \"Ms. Vega's\", tetapi tidak pada kata ganti kepemilikan (possessive pronoun)."
+    },
+    "context": "Di pos keamanan: petugas mencocokkan kunci dengan daftar pemegangnya."
+  },
+  {
+    "n": 11,
+    "h": "72b29f6943cd3b75",
+    "concept": "pronouns",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: pembicara dan Mr. Novak menyambut para tamu.",
+    "options": [
+      "Mr. Novak and I welcomed the guests.",
+      "Mr. Novak and me welcomed the guests.",
+      "Mr. Novak and my welcomed the guests."
+    ],
+    "answer": "Mr. Novak and I welcomed the guests.",
+    "why": "Hilangkan dulu \"Mr. Novak and\": yang tersisa \"I welcomed the guests\". Karena pembicara ikut menjadi pelaku sebelum kata kerja (verb) \"welcomed\", dipakai kata ganti subjek (subject pronoun) \"I\", juga ketika ada nama orang lain di depannya.",
+    "whyWrong": {
+      "Mr. Novak and me welcomed the guests.": "\"me\" adalah kata ganti objek (object pronoun). Coba hilangkan \"Mr. Novak and\": \"me welcomed the guests\" jelas janggal.",
+      "Mr. Novak and my welcomed the guests.": "\"my\" adalah kata sifat kepemilikan (possessive adjective) yang butuh kata benda (noun) sesudahnya, misalnya \"my assistant\"; di sini langsung diikuti \"welcomed\"."
+    },
+    "context": "Di pintu masuk aula: panitia menceritakan pembagian tugas acara kemarin."
+  },
+  {
+    "n": 12,
+    "h": "89c991b1a53dc134",
+    "concept": "pronouns",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: pelatih membagikan buku catatan milik para peserta kepada para peserta itu.",
+    "options": [
+      "The trainer gave them their notebooks.",
+      "The trainer gave they their notebooks.",
+      "The trainer gave them they notebooks."
+    ],
+    "answer": "The trainer gave them their notebooks.",
+    "why": "Ada dua posisi yang berbeda. Sesudah kata kerja (verb) \"gave\", penerimanya memakai kata ganti objek (object pronoun) \"them\". Di depan kata benda (noun) \"notebooks\", pemiliknya memakai kata sifat kepemilikan (possessive adjective) \"their\".",
+    "whyWrong": {
+      "The trainer gave they their notebooks.": "\"they\" adalah kata ganti subjek (subject pronoun) untuk pelaku, padahal di sini letaknya sesudah kata kerja (verb) \"gave\" dan pelakunya sudah \"The trainer\".",
+      "The trainer gave them they notebooks.": "\"they\" di depan kata benda (noun) \"notebooks\" tidak bisa menunjukkan pemilik; kata itu dipakai untuk pelaku sebelum kata kerja (verb)."
+    },
+    "context": "Di ruang pelatihan: sesi pertama untuk karyawan baru segera dimulai."
+  },
+  {
+    "n": 13,
+    "h": "65f26ab8deae3810",
+    "concept": "pronouns",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: hotel itu merenovasi lobi miliknya tahun lalu.",
+    "options": [
+      "The hotel renovated its lobby last year.",
+      "The hotel renovated it's lobby last year.",
+      "The hotel renovated it lobby last year."
+    ],
+    "answer": "The hotel renovated its lobby last year.",
+    "why": "Bandingkan \"It is a new lobby\" (it's) dan \"the hotel's lobby\" (its). Untuk milik satu benda atau tempat, di depan kata benda (noun) dipakai kata sifat kepemilikan (possessive adjective) \"its\" tanpa apostrof.",
+    "whyWrong": {
+      "The hotel renovated it's lobby last year.": "\"it's\" adalah singkatan dari \"it is\" atau \"it has\". Kalau dibuka, kalimatnya menjadi \"renovated it is lobby\", yang tidak masuk akal.",
+      "The hotel renovated it lobby last year.": "\"it\" menggantikan sebuah benda secara utuh dan tidak menunjukkan pemilik, jadi tidak bisa menempel di depan kata benda (noun) \"lobby\"."
+    },
+    "context": "Di rapat pengelola hotel: tim membahas perubahan gedung."
+  },
+  {
+    "n": 14,
+    "h": "de4459758ba2485e",
+    "concept": "pronouns",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: meja tim pembicara di dekat jendela, sedangkan meja tim lain di dekat pintu.",
+    "options": [
+      "Our tables are near the window, and theirs are near the door.",
+      "Our tables are near the window, and their are near the door.",
+      "Ours tables are near the window, and theirs are near the door."
+    ],
+    "answer": "Our tables are near the window, and theirs are near the door.",
+    "why": "Lihat kata sesudahnya. Di depan kata benda (noun) \"tables\" dipakai kata sifat kepemilikan (possessive adjective) \"Our\". Di depan \"are\", kata \"tables\" tidak diulang, jadi dipakai kata ganti kepemilikan (possessive pronoun) \"theirs\", yang berarti \"their tables\".",
+    "whyWrong": {
+      "Our tables are near the window, and their are near the door.": "\"their\" adalah kata sifat kepemilikan (possessive adjective); kata itu butuh kata benda (noun) sesudahnya, padahal di sini langsung diikuti \"are\".",
+      "Ours tables are near the window, and theirs are near the door.": "\"Ours\" adalah kata ganti kepemilikan (possessive pronoun) yang berdiri sendiri, padahal di sini masih ada kata benda (noun) \"tables\" sesudahnya."
+    },
+    "context": "Di ruang pameran: dua perusahaan mendapat tempat di aula yang sama."
+  },
+  {
+    "n": 15,
+    "h": "4c723a7a79bf19e0",
+    "concept": "pronouns",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: mesin itu mematikan dirinya sendiri setelah sepuluh menit.",
+    "options": [
+      "The machine turns itself off after ten minutes.",
+      "The machine turns its off after ten minutes.",
+      "The machine turns it's off after ten minutes."
+    ],
+    "answer": "The machine turns itself off after ten minutes.",
+    "why": "Yang mematikan dan yang dimatikan adalah benda yang sama, yaitu mesin itu. Untuk keadaan seperti ini dipakai kata ganti refleksif (reflexive pronoun), dan untuk satu benda bentuknya \"itself\".",
+    "whyWrong": {
+      "The machine turns its off after ten minutes.": "\"its\" adalah kata sifat kepemilikan (possessive adjective) yang butuh kata benda (noun) sesudahnya, misalnya \"its light\"; di sini langsung diikuti \"off\".",
+      "The machine turns it's off after ten minutes.": "\"it's\" adalah singkatan dari \"it is\" atau \"it has\", jadi kalimatnya terbaca \"turns it is off\", yang tidak tersusun benar."
+    },
+    "context": "Di ruang fotokopi: teknisi menjelaskan fitur hemat listrik."
+  },
+  {
+    "n": 16,
+    "h": "301dad7df4158185",
+    "concept": "pronouns",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: kotak-kotak itu berat dan kurir diminta mengangkat semuanya dengan hati-hati.",
+    "options": [
+      "The boxes are heavy. Please lift them carefully.",
+      "The boxes are heavy. Please lift it carefully.",
+      "The boxes are heavy. Please lift they carefully."
+    ],
+    "answer": "The boxes are heavy. Please lift them carefully.",
+    "why": "Ada dua hal yang dicek. Jumlah: \"boxes\" jamak (plural). Posisi: sesudah kata kerja (verb) \"lift\". Kata ganti objek (object pronoun) untuk benda jamak adalah \"them\".",
+    "whyWrong": {
+      "The boxes are heavy. Please lift it carefully.": "\"it\" menggantikan satu benda, padahal kalimat pertama menyebut \"The boxes are\", yaitu beberapa kotak.",
+      "The boxes are heavy. Please lift they carefully.": "\"they\" adalah kata ganti subjek (subject pronoun) untuk pelaku sebelum kata kerja (verb), padahal di sini letaknya sesudah \"lift\"."
+    },
+    "context": "Di gudang: kepala regu memberi arahan kepada kurir."
+  },
+  {
+    "n": 17,
+    "h": "cc7aac4d2df1effb",
+    "concept": "pronouns",
+    "format": "TYPE",
+    "prompt": "Ketik kata ganti refleksif (reflexive pronoun) untuk \"you\" (satu orang): Mr. Diaz, please introduce ____ to the new clients.",
+    "answer": "yourself",
+    "why": "Yang diminta memperkenalkan dan yang diperkenalkan adalah orang yang sama, yaitu Mr. Diaz yang sedang diajak bicara. Karena itu dipakai kata ganti refleksif (reflexive pronoun) \"yourself\". Untuk beberapa orang, akhirannya berubah: \"yourselves\".",
+    "context": "Di ruang rapat: pemimpin rapat membuka pertemuan dengan klien."
+  },
+  {
+    "n": 18,
+    "h": "11340c74fd5b4cfd",
+    "concept": "pronouns",
+    "format": "TYPE",
+    "prompt": "Ketik kata ganti kepemilikan (possessive pronoun) untuk \"they\": Our bus is blue, and ____ is white.",
+    "answer": "theirs",
+    "why": "Bandingkan \"their bus is white\" dan \"theirs is white\". Kata \"bus\" tidak diulang sebelum \"is\", jadi dipakai kata ganti kepemilikan (possessive pronoun) \"theirs\", yang sudah berarti \"their bus\". Penulisannya tanpa apostrof.",
+    "context": "Di terminal: pemandu wisata menunjukkan kendaraan dua rombongan."
+  },
+  {
+    "n": 19,
+    "h": "31c430d202c2c072",
+    "concept": "pronouns",
+    "format": "MCQ",
+    "prompt": "The scanners are old, but ____ still work well.",
+    "options": [
+      "they",
+      "them",
+      "it",
+      "their"
+    ],
+    "answer": "they",
+    "why": "Yang masih bekerja dengan baik adalah \"the scanners\", jumlahnya jamak (plural), dan letaknya sebelum kata kerja (verb) \"work\". Untuk pelaku jamak dipakai kata ganti subjek (subject pronoun) \"they\". Kata ini bisa menggantikan orang maupun benda.",
+    "whyWrong": {
+      "them": "\"them\" adalah kata ganti objek (object pronoun) yang tempatnya sesudah kata kerja (verb) atau kata depan (preposition), padahal di sini letaknya sebelum \"work\".",
+      "it": "\"it\" menggantikan satu benda dan akan diikuti \"works\", padahal \"The scanners are\" menyebut beberapa alat.",
+      "their": "\"their\" adalah kata sifat kepemilikan (possessive adjective) yang butuh kata benda (noun) sesudahnya, padahal di sini diikuti \"still work\"."
+    },
+    "context": "Di bagian arsip: dua karyawan membahas anggaran peralatan."
+  },
+  {
+    "n": 20,
+    "h": "3dc59d8bad3672b6",
+    "concept": "pronouns",
+    "format": "MCQ",
+    "prompt": "Ms. Hall keeps the spare badges, so please ask ____ for one.",
+    "options": [
+      "her",
+      "she",
+      "hers",
+      "herself"
+    ],
+    "answer": "her",
+    "why": "Bandingkan \"She keeps the badges\" dan \"Please ask her\". Ms. Hall di bagian kedua adalah orang yang ditanya, letaknya sesudah kata kerja (verb) \"ask\", jadi dipakai kata ganti objek (object pronoun) \"her\".",
+    "whyWrong": {
+      "she": "\"she\" adalah kata ganti subjek (subject pronoun) untuk pelaku, misalnya \"she keeps the badges\"; di sini letaknya sesudah kata kerja (verb) \"ask\".",
+      "hers": "\"hers\" adalah kata ganti kepemilikan (possessive pronoun) yang berarti \"miliknya\", padahal yang ditanya adalah orang, bukan barang miliknya.",
+      "herself": "\"herself\" adalah kata ganti refleksif (reflexive pronoun) yang dipakai bila pelaku dan penerimanya sama, padahal pelaku \"ask\" di sini adalah orang yang diajak bicara, bukan Ms. Hall."
+    },
+    "context": "Di meja resepsionis: seorang karyawan kehilangan kartu identitasnya."
+  },
+  {
+    "n": 21,
+    "h": "7142cad60d97d6b0",
+    "concept": "pronouns",
+    "format": "MCQ",
+    "prompt": "Please do not carry the heavy boxes by ____, Ms. Ito.",
+    "options": [
+      "yourself",
+      "yourselves",
+      "yours",
+      "your"
+    ],
+    "answer": "yourself",
+    "why": "\"By\" + kata ganti refleksif (reflexive pronoun) berarti \"sendirian, tanpa bantuan\". Yang diajak bicara satu orang, jadi bentuknya \"yourself\" dengan akhiran -self.",
+    "whyWrong": {
+      "yourselves": "\"yourselves\" dipakai saat berbicara kepada beberapa orang, padahal yang diajak bicara di sini satu orang, Ms. Ito.",
+      "yours": "\"yours\" adalah kata ganti kepemilikan (possessive pronoun) yang berarti \"milikmu\"; kalimat ini membahas cara mengangkat kotak, bukan pemiliknya.",
+      "your": "\"your\" adalah kata sifat kepemilikan (possessive adjective) yang butuh kata benda (noun) sesudahnya, padahal sesudah titik kosong ada koma, lalu nama orang yang disapa, \"Ms. Ito\"."
+    },
+    "context": "Di ruang penyimpanan: seorang rekan melihat Ms. Ito memindahkan barang."
+  },
+  {
+    "n": 22,
+    "h": "c1ea0825b5a0a5ba",
+    "concept": "pronouns",
+    "format": "MCQ",
+    "prompt": "The travel company sent Mr. Kaya and ____ our tickets on Monday.",
+    "options": [
+      "me",
+      "I",
+      "my",
+      "mine"
+    ],
+    "answer": "me",
+    "why": "Hilangkan dulu \"Mr. Kaya and\": \"The travel company sent me our tickets\". Pembicara menerima kiriman dan letaknya sesudah kata kerja (verb) \"sent\", jadi dipakai kata ganti objek (object pronoun) \"me\". Adanya nama lain sebelum \"and\" tidak mengubah bentuk itu.",
+    "whyWrong": {
+      "I": "\"I\" sering terasa lebih sopan sesudah \"and\", tetapi kata ganti subjek (subject pronoun) dipakai untuk pelaku. Pelaku \"sent\" di sini adalah \"The travel company\".",
+      "my": "\"my\" adalah kata sifat kepemilikan (possessive adjective) yang langsung menempel pada kata benda (noun); di sini sesudahnya sudah ada \"our tickets\" dengan pemiliknya sendiri.",
+      "mine": "\"mine\" adalah kata ganti kepemilikan (possessive pronoun) yang berarti \"milik saya\", padahal kalimat ini menyebut orang yang dikirimi tiket."
+    },
+    "context": "Di kantor: dua karyawan bersiap untuk perjalanan dinas."
+  },
+  {
+    "n": 23,
+    "h": "0db6b3666c31797b",
+    "concept": "pronouns",
+    "format": "MCQ",
+    "prompt": "We put our coats in the closet, and the guests put ____ on the sofa.",
+    "options": [
+      "theirs",
+      "their",
+      "they",
+      "their's"
+    ],
+    "answer": "theirs",
+    "why": "Bagian kedua membandingkan mantel kami dengan mantel para tamu, tetapi kata \"coats\" tidak diulang. Kata ganti kepemilikan (possessive pronoun) \"theirs\" menggantikan \"their coats\" secara utuh, jadi bisa berdiri sendiri sesudah \"put\".",
+    "whyWrong": {
+      "their": "\"their\" adalah kata sifat kepemilikan (possessive adjective) yang butuh kata benda (noun) sesudahnya, padahal di sini langsung diikuti \"on the sofa\".",
+      "they": "\"they\" adalah kata ganti subjek (subject pronoun) untuk pelaku, padahal pelaku \"put\" sudah disebut, yaitu \"the guests\".",
+      "their's": "\"their's\" bukan bentuk baku. Apostrof dipakai pada kata benda (noun) seperti \"the guest's coat\", bukan pada kata ganti ini."
+    },
+    "context": "Di acara makan malam perusahaan: tuan rumah menceritakan suasana kedatangan tamu."
+  },
+  {
+    "n": 24,
+    "h": "d395a11d95dc0fe7",
+    "concept": "pronouns",
+    "format": "MCQ",
+    "prompt": "The museum is famous for ____ garden.",
+    "options": [
+      "its",
+      "it's",
+      "it",
+      "itself"
+    ],
+    "answer": "its",
+    "why": "Taman itu milik museum, satu tempat. Di depan kata benda (noun) \"garden\", pemilik berupa benda atau tempat ditunjukkan dengan kata sifat kepemilikan (possessive adjective) \"its\". Penulisannya tanpa apostrof, sama seperti \"his\" dan \"her\".",
+    "whyWrong": {
+      "it's": "\"it's\" adalah singkatan dari \"it is\" atau \"it has\", jadi kalimatnya terbaca \"famous for it is garden\", yang tidak masuk akal.",
+      "it": "\"it\" menggantikan benda secara utuh dan tidak menunjukkan pemilik, jadi tidak bisa menempel di depan kata benda (noun) \"garden\".",
+      "itself": "\"itself\" adalah kata ganti refleksif (reflexive pronoun) yang berarti \"dirinya sendiri\" dan tidak menerangkan milik siapa taman itu."
+    },
+    "context": "Di pusat informasi wisata: petugas menyarankan tempat kunjungan kepada tamu bisnis."
+  },
+  {
+    "n": 25,
+    "h": "6574e35f372ef577",
+    "concept": "pronouns",
+    "format": "WHY",
+    "prompt": "Kenapa \"They are our new suppliers\" memakai They, bukan Them?",
+    "options": [
+      "Karena kata itu menjadi subjek (subject) dari \"are\"",
+      "Karena pemasoknya lebih dari satu",
+      "Karena \"suppliers\" adalah orang, bukan benda"
+    ],
+    "answer": "Karena kata itu menjadi subjek (subject) dari \"are\"",
+    "why": "Bandingkan \"They are here\" dan \"I called them\". Orangnya bisa sama, posisinya yang berbeda. Sebelum kata kerja (verb) \"are\" dibutuhkan kata ganti subjek (subject pronoun) \"They\"; \"them\" adalah kata ganti objek (object pronoun) yang dipakai sesudah kata kerja atau kata depan (preposition).",
+    "whyWrong": {
+      "Karena pemasoknya lebih dari satu": "Jumlahnya memang lebih dari satu, tetapi \"them\" juga dipakai untuk lebih dari satu orang, jadi jumlah tidak membedakan keduanya.",
+      "Karena \"suppliers\" adalah orang, bukan benda": "\"They\" dan \"them\" sama-sama bisa dipakai untuk orang maupun benda, jadi hal itu tidak menjelaskan pilihan ini."
+    },
+    "context": "Di bagian pembelian: seorang staf memperkenalkan mitra kerja lewat surel."
+  },
+  {
+    "n": 26,
+    "h": "3c75a1b04f22168d",
+    "concept": "pronouns",
+    "format": "WHY",
+    "prompt": "Kenapa \"The courier waited for us\" memakai us, bukan we?",
+    "options": [
+      "Karena kata itu ada sesudah kata depan (preposition) \"for\"",
+      "Karena orang yang ditunggu lebih dari satu",
+      "Karena \"waited\" berbentuk lampau"
+    ],
+    "answer": "Karena kata itu ada sesudah kata depan (preposition) \"for\"",
+    "why": "Bandingkan \"We waited\" dan \"The courier waited for us\". Pada kalimat kedua, yang menunggu adalah kurir, sedangkan kami disebut sesudah \"for\". Sesudah kata depan (preposition) seperti \"for\", \"to\", dan \"with\" dipakai kata ganti objek (object pronoun), yaitu \"us\".",
+    "whyWrong": {
+      "Karena orang yang ditunggu lebih dari satu": "\"We\" dan \"us\" sama-sama berarti beberapa orang termasuk pembicara, jadi jumlah tidak membedakan keduanya.",
+      "Karena \"waited\" berbentuk lampau": "Bentuk kata kerja (verb) yang lampau tidak mengubah kata ganti: \"We waited\" juga lampau, dan di sana dipakai \"we\"."
+    },
+    "context": "Di kelas bahasa Inggris kantor: peserta membahas kalimat dari laporan pengiriman."
+  },
+  {
+    "n": 27,
+    "h": "898a3317ca354d49",
+    "concept": "pronouns",
+    "format": "WHY",
+    "prompt": "Kenapa \"Their flight was late, but ours was on time\" memakai ours, bukan our?",
+    "options": [
+      "Karena kata itu menggantikan \"our flight\" secara utuh",
+      "Karena penumpangnya lebih dari satu",
+      "Karena \"was\" menunjukkan masa lampau"
+    ],
+    "answer": "Karena kata itu menggantikan \"our flight\" secara utuh",
+    "why": "Bandingkan \"our flight was on time\" dan \"ours was on time\". Di kalimat kedua, kata benda (noun) \"flight\" tidak diulang. Kata ganti kepemilikan (possessive pronoun) \"ours\" berdiri sendiri, sedangkan kata sifat kepemilikan (possessive adjective) \"our\" butuh kata benda sesudahnya.",
+    "whyWrong": {
+      "Karena penumpangnya lebih dari satu": "\"Our\" juga dipakai untuk pemilik yang lebih dari satu, jadi jumlah penumpang tidak membedakan \"our\" dan \"ours\".",
+      "Karena \"was\" menunjukkan masa lampau": "Waktu tidak mengubah bentuk ini: \"our flight was\" juga lampau, dan di sana dipakai \"our\"."
+    },
+    "context": "Di bandara: dua rombongan karyawan membandingkan perjalanan mereka."
+  },
+  {
+    "n": 28,
+    "h": "d4d98b4e8d61cb27",
+    "concept": "pronouns",
+    "format": "WHY",
+    "prompt": "Kenapa \"The laptop and its charger are on the table\" memakai its, bukan their?",
+    "options": [
+      "Karena pemilik charger itu satu benda, yaitu laptop",
+      "Karena charger itu jumlahnya satu",
+      "Karena laptop dan charger dijumlahkan menjadi dua benda"
+    ],
+    "answer": "Karena pemilik charger itu satu benda, yaitu laptop",
+    "why": "Bandingkan \"the laptop and its charger\" dan \"the laptops and their chargers\". Bentuk kata sifat kepemilikan (possessive adjective) mengikuti pemiliknya. Di sini pemiliknya \"the laptop\", satu benda, jadi dipakai \"its\". \"Their\" dipakai bila pemiliknya jamak (plural).",
+    "whyWrong": {
+      "Karena charger itu jumlahnya satu": "Jumlah barang yang dimiliki tidak mengubah bentuk ini: \"the laptop and its two chargers\" juga memakai \"its\".",
+      "Karena laptop dan charger dijumlahkan menjadi dua benda": "Jumlah gabungan itu menjelaskan pemakaian \"are\", bukan kata sebelum \"charger\"."
+    },
+    "context": "Di ruang rapat: petugas TI menyiapkan peralatan presentasi."
+  },
+  {
+    "n": 29,
+    "h": "8545d37ab271567e",
+    "concept": "pronouns",
+    "format": "WHY",
+    "prompt": "Kenapa \"Mr. Adams thanked his new assistant, Ms. Lin\" memakai his, padahal Ms. Lin perempuan?",
+    "options": [
+      "Karena kata itu mengikuti Mr. Adams sebagai atasannya",
+      "Karena kata itu mengikuti orang yang disebut sesudahnya",
+      "Karena \"assistant\" adalah kata untuk laki-laki"
+    ],
+    "answer": "Karena kata itu mengikuti Mr. Adams sebagai atasannya",
+    "why": "Dalam bahasa Indonesia, \"asistennya\" tidak menunjukkan jenis kelamin. Dalam bahasa Inggris, kata sifat kepemilikan (possessive adjective) mengikuti orang yang memiliki hubungan itu. Bandingkan \"Mr. Adams ... his assistant\" dan \"Ms. Adams ... her assistant\": asistennya boleh siapa saja, bentuknya mengikuti Adams.",
+    "whyWrong": {
+      "Karena kata itu mengikuti orang yang disebut sesudahnya": "Orang yang disebut sesudahnya adalah Ms. Lin. Kalau alasan ini benar, kata yang muncul adalah \"her\", bukan \"his\".",
+      "Karena \"assistant\" adalah kata untuk laki-laki": "\"Assistant\" bisa dipakai untuk laki-laki maupun perempuan, dan di kalimat ini orangnya justru Ms. Lin."
+    },
+    "context": "Di kelas bahasa Inggris kantor: peserta membahas kalimat dari buletin perusahaan."
+  },
+  {
+    "n": 30,
+    "h": "2254369cae5dd144",
+    "concept": "pronouns",
+    "format": "WHY",
+    "prompt": "Kenapa \"Ms. Reed taught herself Spanish\" memakai herself, bukan her?",
+    "options": [
+      "Karena yang mengajar dan yang diajar orang yang sama",
+      "Karena \"Spanish\" adalah bahasa, bukan orang",
+      "Karena Ms. Reed seorang perempuan"
+    ],
+    "answer": "Karena yang mengajar dan yang diajar orang yang sama",
+    "why": "Bandingkan \"Ms. Reed taught her\" (mengajar perempuan lain) dan \"Ms. Reed taught herself\" (belajar sendiri). Bila pelaku dan penerima tindakan sama, dipakai kata ganti refleksif (reflexive pronoun), di sini \"herself\".",
+    "whyWrong": {
+      "Karena \"Spanish\" adalah bahasa, bukan orang": "Hal yang diajarkan tidak menentukan bentuk ini: dalam \"Ms. Reed taught her Spanish\", pelajarannya juga bahasa Spanyol.",
+      "Karena Ms. Reed seorang perempuan": "\"Her\" juga dipakai untuk perempuan, jadi jenis kelamin tidak membedakan \"her\" dan \"herself\"."
+    },
+    "context": "Di bagian personalia: staf membaca riwayat hidup seorang pelamar."
+  },
+  {
+    "n": 31,
+    "h": "68b6bfe54424d264",
+    "concept": "pronouns",
+    "format": "WHY",
+    "prompt": "Kenapa dipakai I dalam \"The manager and I reviewed the plan\", tetapi me dalam \"The plan surprised the manager and me\"?",
+    "options": [
+      "Karena yang pertama menjadi pelaku, yang kedua menjadi penerima",
+      "Karena kalimat pertama lebih sopan daripada yang kedua",
+      "Karena kalimat pertama menyebut dua orang"
+    ],
+    "answer": "Karena yang pertama menjadi pelaku, yang kedua menjadi penerima",
+    "why": "Hilangkan \"the manager and\": \"I reviewed the plan\" dan \"The plan surprised me\". Sebelum kata kerja (verb) dipakai kata ganti subjek (subject pronoun) \"I\"; sesudah kata kerja dipakai kata ganti objek (object pronoun) \"me\". Adanya \"and\" dengan orang lain tidak mengubah aturan itu.",
+    "whyWrong": {
+      "Karena kalimat pertama lebih sopan daripada yang kedua": "Pilihan ini bukan soal kesopanan. \"Me\" tidak kasar, dan kedua kalimat sama-sama pantas dipakai di kantor.",
+      "Karena kalimat pertama menyebut dua orang": "Kedua kalimat sama-sama menyebut dua orang, yaitu manajer dan pembicara, jadi hal itu tidak membedakan keduanya."
+    },
+    "context": "Di kelas bahasa Inggris kantor: peserta membandingkan dua kalimat dari catatan rapat."
+  },
+  {
+    "n": 32,
+    "h": "7cdcafd5a13ee8ca",
+    "concept": "pronouns",
+    "format": "WHY",
+    "prompt": "Kenapa \"The drivers parked their trucks outside\" memakai their, bukan theirs?",
+    "options": [
+      "Karena masih ada kata benda (noun) \"trucks\" sesudahnya",
+      "Karena truknya lebih dari satu",
+      "Karena sopirnya lebih dari satu"
+    ],
+    "answer": "Karena masih ada kata benda (noun) \"trucks\" sesudahnya",
+    "why": "Bandingkan \"their trucks\" dan \"The trucks are theirs\". Kata sifat kepemilikan (possessive adjective) \"their\" menempel pada kata benda (noun), sedangkan kata ganti kepemilikan (possessive pronoun) \"theirs\" berdiri sendiri karena kata bendanya tidak diulang.",
+    "whyWrong": {
+      "Karena truknya lebih dari satu": "Jumlah truk tidak membedakan keduanya: \"theirs\" juga bisa berarti beberapa truk, misalnya \"The red trucks are theirs.\"",
+      "Karena sopirnya lebih dari satu": "\"Their\" dan \"theirs\" sama-sama dipakai untuk pemilik yang lebih dari satu, jadi jumlah sopir tidak membedakan keduanya."
+    },
+    "context": "Di pusat distribusi: pengawas mencatat kedatangan armada."
+  },
+  {
+    "n": 33,
+    "h": "f1a58a7956692806",
+    "concept": "pronouns",
+    "format": "WHY",
+    "prompt": "Kenapa \"The chairs are dirty. Please clean them\" memakai them, bukan it?",
+    "options": [
+      "Karena kata itu mengacu pada \"chairs\" yang jamak (plural)",
+      "Karena kata itu ada sesudah kata kerja (verb) \"clean\"",
+      "Karena kursi adalah benda, bukan orang"
+    ],
+    "answer": "Karena kata itu mengacu pada \"chairs\" yang jamak (plural)",
+    "why": "Bandingkan \"The chair is dirty. Please clean it\" dan \"The chairs are dirty. Please clean them\". Keduanya kata ganti objek (object pronoun) sesudah kata kerja (verb); yang berbeda adalah jumlah bendanya. \"Them\" bisa dipakai untuk beberapa orang maupun beberapa benda.",
+    "whyWrong": {
+      "Karena kata itu ada sesudah kata kerja (verb) \"clean\"": "\"It\" juga bisa dipakai sesudah \"clean\", misalnya \"The chair is dirty. Please clean it\", jadi letaknya tidak membedakan keduanya.",
+      "Karena kursi adalah benda, bukan orang": "\"It\" justru umum dipakai untuk benda, jadi alasan ini tidak menjelaskan kenapa \"it\" dihindari di sini."
+    },
+    "context": "Di kafe kantor: pengelola memberi tugas kepada petugas kebersihan."
+  },
+  {
+    "n": 34,
+    "h": "38d0a7e7b6b8a439",
+    "concept": "pronouns",
+    "format": "WHY",
+    "prompt": "Kenapa \"The chef tasted the soup himself\" tetap kalimat lengkap bila himself dihapus?",
+    "options": [
+      "Karena himself di sini menekankan siapa pelakunya",
+      "Karena himself di sini mengacu pada sup",
+      "Karena \"tasted\" sudah berarti \"mencicipi sendirian\""
+    ],
+    "answer": "Karena himself di sini menekankan siapa pelakunya",
+    "why": "Bandingkan \"The chef hurt himself\" dan \"The chef tasted the soup himself\". Pada kalimat pertama, \"himself\" adalah objek (object), yaitu orang yang terluka, jadi dibutuhkan. Pada kalimat kedua, objeknya sudah ada, yaitu \"the soup\"; kata ganti refleksif (reflexive pronoun) \"himself\" menambah penekanan bahwa koki itu yang melakukannya, bukan orang lain.",
+    "whyWrong": {
+      "Karena himself di sini mengacu pada sup": "Sup adalah benda, sedangkan \"himself\" dipakai untuk satu orang laki-laki, jadi kata itu tidak mengacu pada \"the soup\".",
+      "Karena \"tasted\" sudah berarti \"mencicipi sendirian\"": "\"Tasted\" berarti \"mencicipi\" saja. Kata itu tidak menyebut apakah orangnya sendirian atau bersama orang lain."
+    },
+    "context": "Di kelas bahasa Inggris restoran: peserta membahas kalimat dari ulasan makanan."
+  },
+  {
+    "n": 35,
+    "h": "f1043368f5197026",
+    "concept": "pronouns",
+    "format": "WHY",
+    "prompt": "Kenapa \"A client of ours visited the factory\" memakai ours, bukan our?",
+    "options": [
+      "Karena sesudahnya tidak ada kata benda (noun) yang dimiliki",
+      "Karena klien yang datang satu orang",
+      "Karena \"ours\" adalah pelaku dari \"visited\""
+    ],
+    "answer": "Karena sesudahnya tidak ada kata benda (noun) yang dimiliki",
+    "why": "Bandingkan \"our client\" dan \"a client of ours\". Pada pola pertama, kata sifat kepemilikan (possessive adjective) \"our\" menempel pada kata benda (noun) \"client\". Pada pola kedua, \"client\" sudah disebut lebih dulu, dan kata berikutnya sesudah \"ours\" adalah kata kerja (verb) \"visited\", bukan kata benda. Karena itu dipakai kata ganti kepemilikan (possessive pronoun) \"ours\". Artinya \"salah satu klien kami\".",
+    "whyWrong": {
+      "Karena klien yang datang satu orang": "Jumlah klien tidak mengubah bentuk ini: \"Two clients of ours visited the factory\" juga memakai \"ours\".",
+      "Karena \"ours\" adalah pelaku dari \"visited\"": "Pelaku yang mengunjungi pabrik adalah \"a client\"; \"of ours\" menerangkan klien itu."
+    },
+    "context": "Di pabrik: staf humas menulis berita singkat untuk buletin."
+  },
+  {
+    "n": 36,
+    "h": "dc10a9014a25ae82",
+    "concept": "pronouns",
+    "format": "WHY",
+    "prompt": "Kenapa \"Mr. Brown is new. He is at the front desk\" memakai He, bukan It?",
+    "options": [
+      "Karena yang digantikan adalah satu orang laki-laki",
+      "Karena kata itu ada di awal kalimat",
+      "Karena meja depan adalah sebuah tempat"
+    ],
+    "answer": "Karena yang digantikan adalah satu orang laki-laki",
+    "why": "Bandingkan \"Mr. Brown is new. He is here\" dan \"The printer is new. It is here\". Kata ganti (pronoun) dipilih menurut hal yang digantikan: \"Mr. Brown\" menjadi \"He\", sedangkan satu benda menjadi \"It\". Keduanya kata ganti subjek (subject pronoun).",
+    "whyWrong": {
+      "Karena kata itu ada di awal kalimat": "\"It\" juga bisa ada di awal kalimat, misalnya \"It is at the front desk\" untuk sebuah tas, jadi letaknya tidak membedakan keduanya.",
+      "Karena meja depan adalah sebuah tempat": "Meja depan memang tempat, tetapi kata itu menyebut lokasi, bukan hal yang digantikan oleh \"He\"."
+    },
+    "context": "Di lobi kantor: seorang karyawan menunjukkan rekan baru kepada tamu."
+  }
+]

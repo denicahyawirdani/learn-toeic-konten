@@ -1,0 +1,569 @@
+[
+  {
+    "n": 1,
+    "h": "4f217e61d051dfeb",
+    "format": "MCQ",
+    "prompt": "____ the seats near the window free this evening?",
+    "context": "Di restoran hotel: seorang tamu berbicara dengan pelayan sebelum makan malam.",
+    "options": [
+      "Am",
+      "Is",
+      "Are",
+      "Be"
+    ]
+  },
+  {
+    "n": 2,
+    "h": "c482ee9224aa3be6",
+    "format": "MCQ",
+    "prompt": "The training rooms on the third floor ____ large enough for fifty people.",
+    "context": "Di bagian pelatihan: dua staf membahas tempat untuk acara bulan depan.",
+    "options": [
+      "not",
+      "aren't",
+      "am not",
+      "isn't"
+    ]
+  },
+  {
+    "n": 3,
+    "h": "8e3790cf893a1803",
+    "format": "MCQ",
+    "prompt": "Sorry, I ____ at my desk right now.",
+    "context": "Lewat telepon: seorang analis berbicara dengan rekan dari cabang lain.",
+    "options": [
+      "isn't",
+      "aren't",
+      "am not",
+      "not"
+    ]
+  },
+  {
+    "n": 4,
+    "h": "ee4102b67494902f",
+    "format": "MCQ",
+    "prompt": "There ____ a clean glass in the kitchen.",
+    "context": "Di dapur kantor: dua staf menyiapkan minuman untuk rapat.",
+    "options": [
+      "isn't",
+      "am not",
+      "aren't",
+      "not"
+    ]
+  },
+  {
+    "n": 5,
+    "h": "532c6611c4178a46",
+    "format": "MCQ",
+    "prompt": "Excuse me, ____ there a bank near this station?",
+    "context": "Di stasiun kereta: seorang pelancong bertanya kepada petugas.",
+    "options": [
+      "be",
+      "are",
+      "is",
+      "am"
+    ]
+  },
+  {
+    "n": 6,
+    "h": "205ba12e4de01b7a",
+    "format": "MCQ",
+    "prompt": "\"Are the new brochures ready?\" \"Yes, ____.\"",
+    "context": "Di bagian pemasaran: seorang manajer berbicara dengan desainer sebelum pameran.",
+    "options": [
+      "are they",
+      "it is",
+      "they are",
+      "they're"
+    ]
+  },
+  {
+    "n": 7,
+    "h": "bf4df5878ff72f70",
+    "format": "MCQ",
+    "prompt": "The chairs in the waiting area ____ comfortable, but the table is too low.",
+    "context": "Di klinik gigi: seorang pengunjung mengisi kartu saran.",
+    "options": [
+      "be",
+      "is",
+      "am",
+      "are"
+    ]
+  },
+  {
+    "n": 8,
+    "h": "8358bcb27628f725",
+    "format": "MCQ",
+    "prompt": "The café and the gift shop ____ both on the ground floor.",
+    "context": "Di museum: seorang pemandu menjawab pertanyaan rombongan.",
+    "options": [
+      "are",
+      "is",
+      "am",
+      "be"
+    ]
+  },
+  {
+    "n": 9,
+    "h": "014b30546f7af15b",
+    "format": "MCQ",
+    "prompt": "____ the lobby too cold for the guests?",
+    "context": "Di hotel: seorang penyelia berkeliling bersama teknisi gedung.",
+    "options": [
+      "Not",
+      "Isn't",
+      "Aren't",
+      "Am not"
+    ]
+  },
+  {
+    "n": 10,
+    "h": "721e37e9b48eb24a",
+    "format": "MCQ",
+    "prompt": "How many rooms ____ there on the fifth floor?",
+    "context": "Di kantor pengelola gedung: seorang petugas kebersihan baru menanyakan area kerjanya.",
+    "options": [
+      "am",
+      "is",
+      "are",
+      "be"
+    ]
+  },
+  {
+    "n": 11,
+    "h": "ece732fe6b78f310",
+    "format": "WHY",
+    "prompt": "Kenapa di \"Are the windows open?\" kata are berada di depan the windows?",
+    "context": "Di ruang arsip: seorang petugas berbicara dengan rekannya saat hujan mulai turun.",
+    "options": [
+      "Karena open adalah kata kerja (verb) di kalimat ini",
+      "Karena kalimat ini pertanyaan, jadi are pindah ke depan subjek (subject)",
+      "Karena windows jamak (plural), jadi are harus di awal"
+    ]
+  },
+  {
+    "n": 12,
+    "h": "3e5f1371ed236956",
+    "format": "WHY",
+    "prompt": "Kenapa di \"The elevator is not slow\" kata not berada sesudah is?",
+    "context": "Di gedung perkantoran: seorang teknisi menulis catatan setelah pemeriksaan.",
+    "options": [
+      "Karena elevator adalah benda, bukan orang",
+      "Karena not umumnya ditaruh tepat sebelum kata benda (noun)",
+      "Karena not umumnya ditaruh tepat sesudah am, is, atau are"
+    ]
+  },
+  {
+    "n": 13,
+    "h": "cd2152c1eecdee93",
+    "format": "WHY",
+    "prompt": "Kenapa \"There is a bus stop near the offices\" memakai is, padahal offices jamak (plural)?",
+    "context": "Di hari pertama kerja: seorang staf personalia menjelaskan lokasi kantor.",
+    "options": [
+      "Karena yang dinyatakan ada adalah a bus stop, dan itu tunggal (singular)",
+      "Karena kata There berarti satu benda",
+      "Karena near mengubah offices menjadi tunggal (singular)"
+    ]
+  },
+  {
+    "n": 14,
+    "h": "73831787888ede20",
+    "format": "WHY",
+    "prompt": "Kenapa \"The photos of the building are old\" memakai are, padahal building tunggal (singular)?",
+    "context": "Di kantor arsitek: seorang asisten merapikan map proyek.",
+    "options": [
+      "Karena old adalah kata sifat (adjective)",
+      "Karena inti subjek (subject) adalah photos, sedangkan of the building cuma keterangan",
+      "Karena building berubah menjadi jamak (plural) sesudah of"
+    ]
+  },
+  {
+    "n": 15,
+    "h": "a433b99fc4b50f9c",
+    "format": "WHY",
+    "prompt": "Kenapa \"I am not late\" umumnya tidak disingkat menjadi \"I amn't late\"?",
+    "context": "Di kelas pelatihan bahasa kantor: seorang peserta bertanya tentang tulisannya.",
+    "options": [
+      "Karena kalimat negatif tidak boleh disingkat",
+      "Karena late adalah kata benda (noun)",
+      "Karena singkatan yang lazim adalah I'm not, yaitu am digabung dengan I"
+    ]
+  },
+  {
+    "n": 16,
+    "h": "d000b4eecbda521f",
+    "format": "WHY",
+    "prompt": "Kenapa jawaban pendek \"Yes, I am\" tidak ditulis \"Yes, I'm\"?",
+    "context": "Di ruang wawancara: seorang pelamar menjawab pertanyaan singkat.",
+    "options": [
+      "Karena am di ujung kalimat diucapkan jelas, jadi ditulis lengkap",
+      "Karena kata Yes membuat subjek (subject) menjadi jamak (plural)",
+      "Karena I'm dipakai untuk kalimat negatif"
+    ]
+  },
+  {
+    "n": 17,
+    "h": "184b3a6ee1ba34d8",
+    "format": "WHY",
+    "prompt": "Kenapa \"You are the new guide\" memakai are, padahal the new guide adalah satu orang?",
+    "context": "Di kantor agen wisata: seorang penyelia menyambut pegawai yang baru masuk.",
+    "options": [
+      "Karena guide adalah kata benda (noun) jamak (plural)",
+      "Karena you berpasangan dengan are, untuk satu orang maupun banyak orang",
+      "Karena new adalah kata sifat (adjective)"
+    ]
+  },
+  {
+    "n": 18,
+    "h": "56fa3789845e5c49",
+    "format": "WHY",
+    "prompt": "Kenapa \"The new hotel very large\" belum menjadi kalimat yang benar?",
+    "context": "Di kantor majalah perjalanan: seorang editor memeriksa tulisan penulis baru.",
+    "options": [
+      "Karena belum ada is di antara the new hotel dan very large",
+      "Karena hotel seharusnya berbentuk jamak (plural)",
+      "Karena very tidak boleh dipakai bersama large"
+    ]
+  },
+  {
+    "n": 19,
+    "h": "64e2c4d1debab759",
+    "format": "WHY",
+    "prompt": "Kenapa \"The gym and the pool are open\" memakai are, padahal gym dan pool masing-masing satu?",
+    "context": "Di hotel: seorang resepsionis membalas pertanyaan tamu lewat surel.",
+    "options": [
+      "Karena open adalah kata sifat (adjective)",
+      "Karena dua hal yang digabung dengan and dihitung jamak (plural)",
+      "Karena pool adalah kata benda (noun) jamak (plural)"
+    ]
+  },
+  {
+    "n": 20,
+    "h": "420cec0dd7d56274",
+    "format": "WHY",
+    "prompt": "Kenapa \"The news is good\" memakai is, padahal news berakhiran -s?",
+    "context": "Di rapat pagi: seorang direktur membuka laporan penjualan.",
+    "options": [
+      "Karena is boleh dipakai untuk kata apa pun yang berakhiran -s",
+      "Karena good membuat subjek (subject) menjadi tunggal (singular)",
+      "Karena news diperlakukan tunggal (singular) walau berakhiran -s"
+    ]
+  },
+  {
+    "n": 21,
+    "h": "2410fb7edbb23c93",
+    "format": "WHY",
+    "prompt": "Kenapa \"There aren't any lamps in the lobby\" memakai aren't, bukan isn't?",
+    "context": "Di proyek renovasi: seorang perancang interior mencatat kekurangan ruangan.",
+    "options": [
+      "Karena kalimat negatif umumnya memakai aren't",
+      "Karena lamps, benda yang dibicarakan sesudah there, berbentuk jamak (plural)",
+      "Karena lobby berbentuk jamak (plural)"
+    ]
+  },
+  {
+    "n": 22,
+    "h": "6167f271c0a1eef2",
+    "format": "WHY",
+    "prompt": "Kenapa \"There is a café downstairs\" berbeda tugasnya dari \"The café is downstairs\"?",
+    "context": "Di lobi gedung: seorang petugas berbicara dengan pengunjung.",
+    "options": [
+      "Karena yang pertama kalimat berita, yang kedua pertanyaan",
+      "Karena yang pertama berarti beberapa kafe, yang kedua berarti satu kafe",
+      "Karena yang pertama memperkenalkan adanya kafe, yang kedua memberi letak kafe itu"
+    ]
+  },
+  {
+    "n": 23,
+    "h": "d30d4ce01625c1d4",
+    "format": "WHY",
+    "prompt": "Kenapa \"Our office is small\" memakai is, padahal our menunjuk beberapa orang?",
+    "context": "Di acara temu usaha: seorang pendiri perusahaan memperkenalkan timnya.",
+    "options": [
+      "Karena subjek (subject)-nya office, satu tempat, dan our cuma menunjukkan pemilik",
+      "Karena our menunjuk satu orang",
+      "Karena small adalah kata sifat (adjective)"
+    ]
+  },
+  {
+    "n": 24,
+    "h": "51daeb036ba34877",
+    "format": "WHY",
+    "prompt": "Kenapa \"It is two kilometers to the airport\" memakai is, padahal kilometers berakhiran -s?",
+    "context": "Di dalam taksi: seorang sopir menjawab pertanyaan penumpang.",
+    "options": [
+      "Karena two membuat kilometers menjadi tunggal (singular)",
+      "Karena kilometers adalah kata kerja (verb)",
+      "Karena subjek (subject)-nya it, dan it berpasangan dengan is"
+    ]
+  },
+  {
+    "n": 25,
+    "h": "39e37ead01ec38b8",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: menanyakan apakah ruang rapat kosong.",
+    "context": "Di koridor kantor: seorang asisten mencari tempat untuk rapat mendadak.",
+    "options": [
+      "Are the meeting room empty?",
+      "Is empty the meeting room?",
+      "Is the meeting room empty?"
+    ]
+  },
+  {
+    "n": 26,
+    "h": "1a54fc3451fad5d2",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: memberi tahu bahwa kamar di lantai dua tidak besar.",
+    "context": "Di penginapan: pemilik menjelaskan pilihan kamar kepada agen wisata.",
+    "options": [
+      "The rooms on the second floor are not big.",
+      "The rooms on the second floor is not big.",
+      "The rooms on the second floor not are big."
+    ]
+  },
+  {
+    "n": 27,
+    "h": "990292066c4556a3",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: memberi tahu bahwa gedung ini tidak punya lift.",
+    "context": "Di depan gedung tua: seorang petugas menyambut tamu yang membawa koper.",
+    "options": [
+      "There not is an elevator in this building.",
+      "There aren't an elevator in this building.",
+      "There isn't an elevator in this building."
+    ]
+  },
+  {
+    "n": 28,
+    "h": "20c57ae89876c1ad",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: menanyakan apakah ada taksi di luar hotel.",
+    "context": "Di meja depan hotel: seorang tamu bersiap pergi ke bandara.",
+    "options": [
+      "Are there a taxi outside the hotel?",
+      "There a taxi is outside the hotel?",
+      "Is there a taxi outside the hotel?"
+    ]
+  },
+  {
+    "n": 29,
+    "h": "fee6c3a23a0e6f6f",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: menanyakan apakah tamu dari Jepang ada di lobi.",
+    "context": "Lewat telepon: seorang sopir jemputan berbicara dengan resepsionis.",
+    "options": [
+      "Are the guests from Japan in the lobby?",
+      "Are in the lobby the guests from Japan?",
+      "Is the guests from Japan in the lobby?"
+    ]
+  },
+  {
+    "n": 30,
+    "h": "abbf9b0ae538cb7b",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: menjawab \"tidak\" untuk pertanyaan apakah Pak Hadi ada di gudang.",
+    "context": "Di pabrik: seorang petugas keamanan menerima telepon dari kantor pusat.",
+    "options": [
+      "No, he isn't in the warehouse.",
+      "No, he aren't in the warehouse.",
+      "No, he not in the warehouse."
+    ]
+  },
+  {
+    "n": 31,
+    "h": "8a1ab28afc692b5c",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: memberi tahu bahwa cabang baru sangat jauh dari bandara.",
+    "context": "Di bank: seorang manajer wilayah menjelaskan lokasi kepada tim barunya.",
+    "options": [
+      "The new branch be very far from the airport.",
+      "The new branch is very far from the airport.",
+      "The new branch very far from the airport."
+    ]
+  },
+  {
+    "n": 32,
+    "h": "53dfdbfb13ab4662",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: memberi tahu bahwa koper dan ransel ini berat.",
+    "context": "Di bandara: seorang penumpang berbicara dengan petugas bagasi.",
+    "options": [
+      "This suitcase and this backpack is heavy.",
+      "This suitcase and this backpack am heavy.",
+      "This suitcase and this backpack are heavy."
+    ]
+  },
+  {
+    "n": 33,
+    "h": "29166fdbea8ff23a",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: menanyakan letak kunci pintu darurat.",
+    "context": "Di gudang: seorang petugas keselamatan bersiap melakukan latihan evakuasi.",
+    "options": [
+      "Where is the key to the fire exit?",
+      "Where are the key to the fire exit?",
+      "Where the key to the fire exit is?"
+    ]
+  },
+  {
+    "n": 34,
+    "h": "a9c6631e1b74fee6",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: memberi tahu bahwa di rak ada sepuluh kotak pena.",
+    "context": "Di ruang perlengkapan kantor: seorang staf menghitung persediaan.",
+    "options": [
+      "There are ten boxes of pens on the shelf.",
+      "There ten boxes of pens are on the shelf.",
+      "There is ten boxes of pens on the shelf."
+    ]
+  },
+  {
+    "n": 35,
+    "h": "add0f57c987041e7",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: memberi tahu bahwa ada apotek di sebelah bank.",
+    "context": "Di pusat informasi kota: seorang petugas membantu wisatawan.",
+    "options": [
+      "There is a pharmacy next to the bank.",
+      "There are a pharmacy next to the bank.",
+      "There has a pharmacy next to the bank."
+    ]
+  },
+  {
+    "n": 36,
+    "h": "870830fb45f6759b",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: menanyakan dengan nada memastikan apakah tiket anak gratis.",
+    "context": "Di loket museum: seorang pengunjung membaca papan harga.",
+    "options": [
+      "Aren't free the tickets for children?",
+      "Isn't the tickets free for children?",
+      "Aren't the tickets free for children?"
+    ]
+  },
+  {
+    "n": 37,
+    "h": "85a0acd40aa8aa04",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: memberi tahu bahwa pembicara bukan pemilik toko ini.",
+    "context": "Di sebuah toko: seorang pegawai menjawab pertanyaan pemasok.",
+    "options": [
+      "I is not the owner of this shop.",
+      "I not am the owner of this shop.",
+      "I am not the owner of this shop."
+    ]
+  },
+  {
+    "n": 38,
+    "h": "eab0dad75a405865",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: memberi tahu bahwa mesin cetak itu baru, tetapi lambat.",
+    "context": "Di rapat bagian TI: seorang staf melaporkan kondisi peralatan.",
+    "options": [
+      "The printers are new, but they are very slow.",
+      "The printers are new, but they is very slow.",
+      "The printers is new, but they are very slow."
+    ]
+  },
+  {
+    "n": 39,
+    "h": "9cfdeb87733830e7",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: memberi tahu bahwa udara di luar sangat dingin hari ini.",
+    "context": "Di pintu masuk kantor: seorang satpam menyapa pegawai yang akan keluar makan siang.",
+    "options": [
+      "It is very cold outside today.",
+      "There is very cold outside today.",
+      "Is very cold outside today."
+    ]
+  },
+  {
+    "n": 40,
+    "h": "41732b93cb48b1af",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: memberi tahu pekerjaan pemilik dua restoran itu.",
+    "context": "Di acara kuliner: seorang pembawa acara memperkenalkan narasumber.",
+    "options": [
+      "The owner of the two restaurants are a famous chef.",
+      "The owner of the two restaurants be a famous chef.",
+      "The owner of the two restaurants is a famous chef."
+    ]
+  },
+  {
+    "n": 41,
+    "h": "0e3c415b32246ac4",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: memberi tahu bahwa manajer dan asistennya tidak ada di kantor minggu ini.",
+    "context": "Lewat telepon: seorang resepsionis menjawab klien yang ingin bertemu.",
+    "options": [
+      "The manager and her assistant are not in the office this week.",
+      "The manager and her assistant is not in the office this week.",
+      "The manager and her assistant not are in the office this week."
+    ]
+  },
+  {
+    "n": 42,
+    "h": "ebffa42610cca84b",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"The main office be in Singapore.\"",
+    "context": "Di halaman profil perusahaan: seorang staf humas menulis draf pertama.",
+    "options": [
+      "be",
+      "The main office",
+      "in",
+      "Singapore"
+    ]
+  },
+  {
+    "n": 43,
+    "h": "ea41d8ce53b9465e",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"Ms. Sato are our new accountant.\"",
+    "context": "Di surel perkenalan: bagian personalia mengabarkan pegawai yang baru masuk.",
+    "options": [
+      "are",
+      "Ms. Sato",
+      "our",
+      "new accountant"
+    ]
+  },
+  {
+    "n": 44,
+    "h": "ac4fbdbf32b03447",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"Lunch and dinner is not free, but both are cheap.\"",
+    "context": "Di situs web sebuah hotel: seorang penyunting memeriksa bagian tentang restoran.",
+    "options": [
+      "is",
+      "Lunch and dinner",
+      "not free",
+      "both are cheap"
+    ]
+  },
+  {
+    "n": 45,
+    "h": "cb320039c9c76223",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"There are only one window in the storage room.\"",
+    "context": "Di laporan pemeriksaan gedung: seorang inspektur menggambarkan sebuah ruangan.",
+    "options": [
+      "are",
+      "There",
+      "only one window",
+      "in the storage room"
+    ]
+  },
+  {
+    "n": 46,
+    "h": "8ddd2e24a4b011c1",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"The keys to the front door is new, so they are very shiny.\"",
+    "context": "Di kantor sewa apartemen: seorang petugas menulis catatan serah terima.",
+    "options": [
+      "is",
+      "The keys",
+      "to the front door",
+      "they are"
+    ]
+  }
+]
