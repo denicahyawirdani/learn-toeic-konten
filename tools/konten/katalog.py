@@ -82,7 +82,7 @@ def bangun(pack="packs/core.json", insight="packs/insight.json", ringkas=False):
     if ringkas: return "\n".join(L) + "\n"
     L.append("### Cara menambah\n")
     L.append("- Lihat total kapan saja: perintah `/total-konten` (skill `total-konten`) atau `python3 tools/konten/katalog.py --ringkas`.")
-    L.append("- Soal: `python3 tools/konten/peta.py` menunjukkan celah (Konsep <100 Soal, Format yang kurang). Format dan kolom di atas yang bernilai kecil paling butuh tambahan.")
+    L.append("- Soal: `python3 tools/konten/peta.py` menunjukkan celah (Konsep <150 Soal, Format yang kurang). Format dan kolom di atas yang bernilai kecil paling butuh tambahan.")
     L.append("- Insight: tambah Bahasan baru ke Bab yang ada (id Bab/Bahasan yang sudah dirilis tidak boleh berubah) lewat skill `konten-insight`.")
     L.append("- Semua penambahan Konten oleh AI lewat skill di `.claude/skills/` (mulai `konten-inti`); setelah itu jalankan `katalog.py --tulis` dan ikutkan `README.md` di commit.")
     return "\n".join(L) + "\n"

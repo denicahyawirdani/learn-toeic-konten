@@ -44,9 +44,9 @@ Jangan berhenti di antara langkah 3 sampai 9 untuk meminta izin. Berhenti hanya 
 Konsep baru (mis. dari `peta.py` atau usulan kurikulum) dikerjakan berurutan, tiap tahap tiket sendiri dengan peninjauan penuh:
 1. **Konsep penjelasan** (`konten-penjelasan`, satu tiket per Konsep): `bahan.json` berisi `concepts`, `bab`, `kunci`, Entri Grammar; peninjau penjelasan; ditulis lebih dulu karena Soal butuh Konsepnya. Bab baru boleh dibuat bila Konsep tidak masuk Bab yang ada (mis. "Strategi TOEIC (Part 1-7)"); GLOSSARY repo app mengizinkannya.
 2. **Soal teks**: tiket ≤ 60 Soal per berkas, slug `<singkatan>-1`, `-2`, `-3`, ... Tulis berurutan untuk Konsep yang sama (ID `<konsep>:u<N>` bersambung); tiket Konsep berbeda boleh paralel. Sebaran mengikuti profil di `taksonomi.json` (`grammar`, `kosakata`, `urutan` untuk Konsep urutan kata, `tanggapan` untuk Part 2).
-3. **Soal dengar** (`konten-dengar`): sekitar 9 Soal per Konsep (3 Part 2 + 2 Set Dengar, atau variasi lain) supaya LISTEN ≥ 8% dari ≥ 100 Soal. Konsep dengan profil `tanggapan` butuh 40 sampai 70% LISTEN (dua tiket Part 2 dengan fokus berbeda, Wh lalu yes/no, tag, usul).
+3. **Soal dengar** (`konten-dengar`): sekitar 9 Soal per Konsep (3 Part 2 + 2 Set Dengar, atau variasi lain) supaya LISTEN ≥ 8% dari ≥ 150 Soal. Konsep dengan profil `tanggapan` butuh 40 sampai 70% LISTEN (dua tiket Part 2 dengan fokus berbeda, Wh lalu yes/no, tag, usul).
 4. **Adegan** (`konten-adegan`) hanya untuk Konsep gambar (`part1photo`): ≥ 8 Soal LISTEN lewat 2 tiket × 3 Adegan.
-Target akhir tiap Konsep: ≥ 100 Soal, semua minimum Format terpenuhi (`peta.py --konsep ID` tanpa PERINGATAN). Tulis ke paket sesudah semua stempel lengkap; satu PR berisi beberapa tiket yang berurutan boleh, dengan folder `review/konten/<slug>/` tiap tiket ikut di commit.
+Target akhir tiap Konsep: ≥ 150 Soal (sejak 2026-12-31; sebelumnya 100), semua minimum Format terpenuhi (`peta.py --konsep ID` tanpa PERINGATAN). Tulis ke paket sesudah semua stempel lengkap; satu PR berisi beberapa tiket yang berurutan boleh, dengan folder `review/konten/<slug>/` tiap tiket ikut di commit.
 
 ## Menjalankan peninjauan di sesi tingkat atas
 
