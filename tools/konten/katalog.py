@@ -2,7 +2,8 @@
 """Katalog Konten di README: bentuk soal (Format Tugas) yang sudah ada, Konsep, dan Insight, lengkap dengan jumlahnya.
 Supaya penambah Konten tahu apa yang sudah ada dan apa yang bisa ditambah.
 
-  katalog.py            cetak katalog (tidak mengubah apa pun)
+  katalog.py            cetak katalog lengkap (tidak mengubah apa pun)
+  katalog.py --ringkas  cetak hanya total: jenis soal per Part, Format Tugas, Insight per Bab
   katalog.py --tulis    ganti bagian di antara penanda <!-- katalog:mulai --> dan <!-- katalog:selesai --> di README.md
   katalog.py --cek      keluar 1 bila bagian README tidak sama dengan hasil terkini
 
@@ -19,7 +20,7 @@ MULAI, SELESAI = "<!-- katalog:mulai -->", "<!-- katalog:selesai -->"
 FORMAT = [("MCQ", "pilihan ganda (Clue→Function→Reason)"), ("WHY", "\"kenapa?\" (pilih alasan)"), ("ERROR", "cari kesalahan"),
           ("TYPE", "ketik jawaban"), ("REWRITE", "susun atau parafrase kalimat"), ("LISTEN", "dengar (pembeda atau dikte)")]
 
-def bangun(pack="packs/core.json", insight="packs/insight.json"):
+def bangun(pack="packs/core.json", insight="packs/insight.json", ringkas=False):
     d = json.load(open(pack))
     its = peta.ambil_item(d)
     per_f = Counter(i["f"] for i in its)
@@ -52,25 +53,35 @@ def bangun(pack="packs/core.json", insight="packs/insight.json"):
     for f in sorted(set(per_f) - {x for x, _ in FORMAT}): L.append(f"| `{f}` | (lain) | {per_f[f]} |")
     L.append(f"| | **Total** | **{len(its)}** |\n")
     L.append(f"Selain Soal: {len(d.get('readings', []))} Bacaan, {len(d.get('listens', []))} Set Dengar, {len(d.get('scenes', []))} Adegan, {len(d['concepts'])} Konsep.\n")
-    L.append("### Soal per Konsep\n")
     fs = [f for f, _ in FORMAT]
-    L.append("| Bab | Konsep (`id`) | Soal | " + " | ".join(fs) + " |\n|---|---|---|" + "---|" * len(fs))
-    for c in d["concepts"]:
-        k = per_k.get(c["id"], Counter())
-        L.append(f"| {c.get('bab','')} | {c['name']} (`{c['id']}`) | {sum(k.values())} | " + " | ".join(str(k.get(f, 0)) or "0" for f in fs) + " |")
-    L.append("")
+    if not ringkas:
+        L.append("### Soal per Konsep\n")
+        L.append("| Bab | Konsep (`id`) | Soal | " + " | ".join(fs) + " |\n|---|---|---|" + "---|" * len(fs))
+        for c in d["concepts"]:
+            k = per_k.get(c["id"], Counter())
+            L.append(f"| {c.get('bab','')} | {c['name']} (`{c['id']}`) | {sum(k.values())} | " + " | ".join(str(k.get(f, 0)) or "0" for f in fs) + " |")
+        L.append("")
     L.append("### Insight (buku bacaan, tanpa soal)\n")
     if os.path.exists(insight):
         ins = json.load(open(insight)).get("insight", [])
         tot_b = tot_p = 0
-        L.append("| Bab | Bahasan (`id`) | Halaman | Latihan (`practice`) |\n|---|---|---|---|")
-        for b in ins:
-            for t in b["topics"]:
-                n = len(t["pages"]); tot_b += 1; tot_p += n
-                L.append(f"| {b['title']} | {t['title']} (`{t['id']}`) | {n} | {t.get('practice') or '-'} |")
-        L.append(f"| | **Total: {len(ins)} Bab, {tot_b} Bahasan** | **{tot_p}** | |\n")
+        if ringkas:
+            L.append("| Bab | Bahasan | Halaman |\n|---|---|---|")
+            for b in ins:
+                n = sum(len(t["pages"]) for t in b["topics"]); tot_b += len(b["topics"]); tot_p += n
+                L.append(f"| {b['title']} | {len(b['topics'])} | {n} |")
+            L.append(f"| **Total: {len(ins)} Bab** | **{tot_b}** | **{tot_p}** |\n")
+        else:
+            L.append("| Bab | Bahasan (`id`) | Halaman | Latihan (`practice`) |\n|---|---|---|---|")
+            for b in ins:
+                for t in b["topics"]:
+                    n = len(t["pages"]); tot_b += 1; tot_p += n
+                    L.append(f"| {b['title']} | {t['title']} (`{t['id']}`) | {n} | {t.get('practice') or '-'} |")
+            L.append(f"| | **Total: {len(ins)} Bab, {tot_b} Bahasan** | **{tot_p}** | |\n")
     else: L.append("Belum ada `packs/insight.json`.\n")
+    if ringkas: return "\n".join(L) + "\n"
     L.append("### Cara menambah\n")
+    L.append("- Lihat total kapan saja: perintah `/total-konten` (skill `total-konten`) atau `python3 tools/konten/katalog.py --ringkas`.")
     L.append("- Soal: `python3 tools/konten/peta.py` menunjukkan celah (Konsep <100 Soal, Format yang kurang). Format dan kolom di atas yang bernilai kecil paling butuh tambahan.")
     L.append("- Insight: tambah Bahasan baru ke Bab yang ada (id Bab/Bahasan yang sudah dirilis tidak boleh berubah) lewat skill `konten-insight`.")
     L.append("- Semua penambahan Konten oleh AI lewat skill di `.claude/skills/` (mulai `konten-inti`); setelah itu jalankan `katalog.py --tulis` dan ikutkan `README.md` di commit.")
@@ -84,9 +95,11 @@ def sisip(readme, isi):
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("--tulis", action="store_true"); ap.add_argument("--cek", action="store_true")
+    ap.add_argument("--tulis", action="store_true"); ap.add_argument("--ringkas", action="store_true"); ap.add_argument("--cek", action="store_true")
     ap.add_argument("--readme", default="README.md"); ap.add_argument("--pack", default="packs/core.json"); ap.add_argument("--insight", default="packs/insight.json")
-    a = ap.parse_args(); isi = bangun(a.pack, a.insight)
+    a = ap.parse_args()
+    if a.ringkas: print(bangun(a.pack, a.insight, True)); return
+    isi = bangun(a.pack, a.insight)
     if not (a.tulis or a.cek): print(isi); return
     lama = open(a.readme).read(); baru = sisip(lama, isi)
     if a.cek:

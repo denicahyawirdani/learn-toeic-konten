@@ -164,6 +164,7 @@ Selain Soal: 66 Bacaan, 90 Set Dengar, 18 Adegan, 46 Konsep.
 
 ### Cara menambah
 
+- Lihat total kapan saja: perintah `/total-konten` (skill `total-konten`) atau `python3 tools/konten/katalog.py --ringkas`.
 - Soal: `python3 tools/konten/peta.py` menunjukkan celah (Konsep <100 Soal, Format yang kurang). Format dan kolom di atas yang bernilai kecil paling butuh tambahan.
 - Insight: tambah Bahasan baru ke Bab yang ada (id Bab/Bahasan yang sudah dirilis tidak boleh berubah) lewat skill `konten-insight`.
 - Semua penambahan Konten oleh AI lewat skill di `.claude/skills/` (mulai `konten-inti`); setelah itu jalankan `katalog.py --tulis` dan ikutkan `README.md` di commit.

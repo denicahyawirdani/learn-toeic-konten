@@ -104,7 +104,7 @@ Sesudah `nomor_ulang.py`, `git merge` antar-branch Soal tetap bisa konflik di `p
 
 ## Katalog README
 
-Setiap tiket yang mengubah isi `packs/` menutup dengan `python3 tools/konten/katalog.py --tulis` (bagian antara `<!-- katalog:mulai -->` dan `<!-- katalog:selesai -->` di `README.md`; jangan diedit tangan). Isinya: jumlah Soal per Format Tugas, Soal per Konsep per Format, jumlah Bacaan, Set Dengar, Adegan, Konsep, dan tabel Insight (Bab, Bahasan, halaman, Konsep latihan). Tujuannya satu: pemilik repo membaca README dan langsung tahu bentuk soal dan Insight apa yang sudah ada dan berapa banyak, lalu tahu apa yang mau ditambah. Sebut perubahan angkanya di PR.
+Setiap tiket yang mengubah isi `packs/` menutup dengan `python3 tools/konten/katalog.py --tulis` (bagian antara `<!-- katalog:mulai -->` dan `<!-- katalog:selesai -->` di `README.md`; jangan diedit tangan). Isinya: jumlah Soal per jenis menurut Part TOEIC (soal teks, gambar Part 1, tanya-jawab Part 2, percakapan Part 3, monolog Part 4, bacaan Part 6 dan 7) dan jenis Bacaan, jumlah Soal per Format Tugas, Soal per Konsep per Format, jumlah Bacaan, Set Dengar, Adegan, Konsep, dan tabel Insight (Bab, Bahasan, halaman, Konsep latihan). Tujuannya satu: pemilik repo membaca README dan langsung tahu bentuk soal dan Insight apa yang sudah ada dan berapa banyak, lalu tahu apa yang mau ditambah. Sebut perubahan angkanya di PR. Untuk melihat totalnya saja tanpa mengubah apa pun: perintah `/total-konten` ([total-konten](../total-konten/SKILL.md)).
 
 ## Cabang Vocab
 
