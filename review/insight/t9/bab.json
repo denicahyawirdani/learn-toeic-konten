@@ -1,0 +1,2880 @@
+{
+ "insight": [
+  {
+   "id": "baca-kalimat-panjang",
+   "title": "Membaca kalimat panjang (reading long sentences)",
+   "topics": [
+    {
+     "id": "find-the-predicate",
+     "title": "Cari predikat dulu (find the verb first)",
+     "practice": "agreement",
+     "parts": [
+      5,
+      6,
+      7
+     ],
+     "pages": [
+      {
+       "heading": "Kenapa mulai dari predikat?",
+       "body": [
+        "Lihat dua kalimat di bawah. Yang kedua jauh lebih panjang, tetapi kejadiannya sama persis: kirimannya tiba. Sisanya hanya informasi tambahan.",
+        "Kata \"tiba\" (arrived) adalah **predikat (verb)**, yaitu bagian yang memberi tahu apa yang dilakukan atau apa keadaannya. Yang tiba, yaitu kirimannya, adalah **subjek (subject)**: siapa atau apa yang dibicarakan.",
+        "Kalimat bahasa Inggris yang lengkap umumnya punya predikat. Jadi, saat bertemu kalimat panjang, predikat adalah pegangan pertama yang enak dicari. Begitu ketemu, kamu sudah tahu kejadiannya, lalu bagian lain tinggal dipasang di sekelilingnya.",
+        "Contoh kedua juga diberi warna untuk dua jenis tambahan. **Pewatas (modifier)** menerangkan sebuah benda, di sini kiriman apa. **Keterangan (adverbial)** menerangkan kejadiannya, di sini kapan. Keduanya dibahas pelan-pelan di Bahasan berikutnya."
+       ],
+       "examples": [
+        {
+         "en": "The shipment arrived.",
+         "id": "Kiriman itu tiba.",
+         "note": "Hanya subjek dan predikat.",
+         "marks": [
+          {
+           "text": "The shipment",
+           "role": "s"
+          },
+          {
+           "text": "arrived",
+           "role": "v"
+          }
+         ]
+        },
+        {
+         "en": "The shipment of office chairs from our supplier in Taiwan arrived this morning.",
+         "id": "Kiriman kursi kantor dari pemasok kami di Taiwan tiba tadi pagi.",
+         "note": "Intinya tetap \"The shipment arrived\". Tambahannya menjawab kiriman apa dan kapan.",
+         "marks": [
+          {
+           "text": "The shipment",
+           "role": "s"
+          },
+          {
+           "text": "of office chairs from our supplier in Taiwan",
+           "role": "m"
+          },
+          {
+           "text": "arrived",
+           "role": "v"
+          },
+          {
+           "text": "this morning",
+           "role": "a"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "heading": "Seperti apa bentuk predikat?",
+       "body": [
+        "Predikat berisi kata kerja yang menunjukkan waktu atau sikap: sekarang, sudah lewat, akan, harus, bisa. Kadang satu kata, kadang beberapa kata yang bekerja sebagai satu paket.",
+        "Bentuk satu kata contohnya opens atau opened. Kata am, is, are, was, dan were juga bisa menjadi predikat, walaupun dalam bahasa Indonesia sering tidak diterjemahkan.",
+        "Bentuk paket diawali **kata bantu (auxiliary verb)** seperti will, must, can, has, have, is, atau was, lalu diikuti kata kerja utamanya. Baca paket itu sekaligus: will be delivered adalah satu predikat, bukan tiga.",
+        "Di contoh ada dua warna baru. **Objek (object)** adalah yang dikenai tindakan, misalnya orang yang direkrut. **Pelengkap (complement)** menjelaskan subjek, misalnya ruangan yang tersedia."
+       ],
+       "examples": [
+        {
+         "en": "The store opens at nine.",
+         "id": "Toko itu buka pukul sembilan.",
+         "note": "Predikat satu kata. Akhiran -s menandai waktu kini untuk satu orang atau satu benda (he, she, it).",
+         "marks": [
+          {
+           "text": "The store",
+           "role": "s"
+          },
+          {
+           "text": "opens",
+           "role": "v"
+          },
+          {
+           "text": "at nine",
+           "role": "a"
+          }
+         ]
+        },
+        {
+         "en": "The meeting room is available this afternoon.",
+         "id": "Ruang rapat itu tersedia siang ini.",
+         "note": "is adalah predikat, walau tidak muncul di terjemahan.",
+         "marks": [
+          {
+           "text": "The meeting room",
+           "role": "s"
+          },
+          {
+           "text": "is",
+           "role": "v"
+          },
+          {
+           "text": "available",
+           "role": "c"
+          },
+          {
+           "text": "this afternoon",
+           "role": "a"
+          }
+         ]
+        },
+        {
+         "en": "Your order will be delivered on Friday.",
+         "id": "Pesanan kamu akan diantar pada hari Jumat.",
+         "note": "will be delivered dibaca sebagai satu paket.",
+         "marks": [
+          {
+           "text": "Your order",
+           "role": "s"
+          },
+          {
+           "text": "will be delivered",
+           "role": "v"
+          },
+          {
+           "text": "on Friday",
+           "role": "a"
+          }
+         ]
+        },
+        {
+         "en": "The company has hired three new engineers.",
+         "id": "Perusahaan itu sudah merekrut tiga insinyur baru.",
+         "note": "has + hired adalah satu paket.",
+         "marks": [
+          {
+           "text": "The company",
+           "role": "s"
+          },
+          {
+           "text": "has hired",
+           "role": "v"
+          },
+          {
+           "text": "three new engineers",
+           "role": "o"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "heading": "Kata yang mirip predikat, padahal bukan",
+       "body": [
+        "Tidak semua kata yang berbau kegiatan adalah predikat. Ada tiga bentuk yang sering mengecoh di kalimat panjang.",
+        "Pertama, **to + bentuk dasar (infinitive)**, yaitu to diikuti kata kerja tanpa akhiran (base form), misalnya to discuss. Kedua, bentuk **-ing** yang tidak didahului salah satu bentuk be (am, is, are, was, were, be, been), misalnya working. Ketiga, **partisip lampau (past participle)** yang menempel di belakang kata benda tanpa kata bantu, misalnya signed dalam the contract signed yesterday.",
+        "Bandingkan dengan has been working: di situ ada been, jadi working ikut menjadi bagian predikat.",
+        "Ketiga bentuk tadi tidak menunjukkan waktu sendiri, jadi tidak bisa menjadi predikat utama. Cari kata lain di kalimat itu yang menunjukkan waktu."
+       ],
+       "examples": [
+        {
+         "en": "The managers met to discuss the budget.",
+         "id": "Para manajer bertemu untuk membahas anggaran.",
+         "note": "to discuss hanya menjelaskan tujuan. Predikatnya met.",
+         "marks": [
+          {
+           "text": "The managers",
+           "role": "s"
+          },
+          {
+           "text": "met",
+           "role": "v"
+          },
+          {
+           "text": "to discuss the budget",
+           "role": "a"
+          }
+         ]
+        },
+        {
+         "en": "The employees working on the third floor have a new printer.",
+         "id": "Karyawan yang bekerja di lantai tiga punya printer baru.",
+         "note": "working menerangkan karyawan yang mana. Predikatnya have.",
+         "marks": [
+          {
+           "text": "The employees",
+           "role": "s"
+          },
+          {
+           "text": "working on the third floor",
+           "role": "m"
+          },
+          {
+           "text": "have",
+           "role": "v"
+          },
+          {
+           "text": "a new printer",
+           "role": "o"
+          }
+         ]
+        },
+        {
+         "en": "The contract signed yesterday includes a two-year warranty.",
+         "id": "Kontrak yang ditandatangani kemarin mencakup garansi dua tahun.",
+         "note": "signed di sini berarti \"yang ditandatangani\". Predikatnya includes.",
+         "marks": [
+          {
+           "text": "The contract",
+           "role": "s"
+          },
+          {
+           "text": "signed yesterday",
+           "role": "m"
+          },
+          {
+           "text": "includes",
+           "role": "v"
+          },
+          {
+           "text": "a two-year warranty",
+           "role": "o"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "heading": "Dari predikat, temukan subjeknya",
+       "body": [
+        "Setelah predikat ketemu, tanyakan siapa atau apa yang melakukannya. Jawabannya umumnya ada di sebelah kiri predikat.",
+        "Hati-hati, kata benda yang paling dekat dengan predikat belum tentu subjeknya. Di antara keduanya sering ada pewatas (modifier), yaitu bagian yang menerangkan kata benda, misalnya kelompok kata yang diawali of, in, for, atau with.",
+        "Yang kamu cari adalah kata benda inti, biasanya yang muncul sebelum of, in, for, atau with itu. Ini juga menentukan bentuk kata kerjanya: inti yang jamak (plural) umumnya memakai are atau have, inti yang tunggal (singular) memakai is atau has."
+       ],
+       "examples": [
+        {
+         "en": "The prices of the new model are reasonable.",
+         "id": "Harga-harga model baru itu masuk akal.",
+         "note": "Yang masuk akal adalah prices, bukan model. Karena prices jamak, dipakai are.",
+         "marks": [
+          {
+           "text": "The prices",
+           "role": "s"
+          },
+          {
+           "text": "of the new model",
+           "role": "m"
+          },
+          {
+           "text": "are",
+           "role": "v"
+          },
+          {
+           "text": "reasonable",
+           "role": "c"
+          }
+         ]
+        },
+        {
+         "en": "The cost of the repairs is lower than expected.",
+         "id": "Biaya perbaikan itu lebih rendah dari perkiraan.",
+         "note": "Intinya cost (tunggal), jadi is, walaupun repairs berdiri tepat di sebelahnya.",
+         "marks": [
+          {
+           "text": "The cost",
+           "role": "s"
+          },
+          {
+           "text": "of the repairs",
+           "role": "m"
+          },
+          {
+           "text": "is",
+           "role": "v"
+          },
+          {
+           "text": "lower than expected",
+           "role": "c"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "heading": "Kalau predikatnya lebih dari satu",
+       "body": [
+        "Kalimat panjang sering memuat beberapa kata kerja yang menunjukkan waktu. Ini terjadi karena ada beberapa **klausa (clause)**, yaitu kelompok kata yang punya subjek dan predikat sendiri.",
+        "Salah satunya adalah **predikat utama (main verb)**, yang membawa pesan pokok. Predikat lain biasanya berada di belakang kata seperti who, which, that, because, when, atau if. Kata seperti because, when, dan if disebut **kata penghubung (connector)**.",
+        "Cara praktisnya: kalau sebuah kata kerja berada di dalam bagian yang dimulai kata-kata itu, anggap dulu ia bukan predikat utama. Predikat di luar bagian itulah yang utama."
+       ],
+       "examples": [
+        {
+         "en": "The technician who repaired the elevator will return on Monday.",
+         "id": "Teknisi yang memperbaiki lift itu akan kembali pada hari Senin.",
+         "note": "repaired ada di dalam bagian who. Predikat utamanya will return.",
+         "marks": [
+          {
+           "text": "The technician",
+           "role": "s"
+          },
+          {
+           "text": "who repaired the elevator",
+           "role": "m"
+          },
+          {
+           "text": "will return",
+           "role": "v"
+          },
+          {
+           "text": "on Monday",
+           "role": "a"
+          }
+         ]
+        },
+        {
+         "en": "When the client called, Ms. Tan was preparing the invoice.",
+         "id": "Ketika klien itu menelepon, Ms. Tan sedang menyiapkan fakturnya.",
+         "note": "called ada di dalam bagian When. Predikat utamanya was preparing.",
+         "marks": [
+          {
+           "text": "When",
+           "role": "conj"
+          },
+          {
+           "text": "the client",
+           "role": "s"
+          },
+          {
+           "text": "called",
+           "role": "v"
+          },
+          {
+           "text": "Ms. Tan",
+           "role": "s"
+          },
+          {
+           "text": "was preparing",
+           "role": "v"
+          },
+          {
+           "text": "the invoice",
+           "role": "o"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "heading": "Kalimat perintah: predikat di depan",
+       "body": [
+        "Di surel dan pengumuman kamu akan sering bertemu kalimat perintah atau permintaan. Subjeknya tidak ditulis karena sudah jelas, yaitu \"kamu\" (you).",
+        "Karena itu, predikatnya langsung muncul di depan dalam bentuk dasar, kadang sesudah Please. Untuk larangan, dipakai Do not di depannya.",
+        "Jadi, kalau di sebelah kiri kata kerja tidak ada siapa-siapa, kamu tidak salah baca. Yang diminta melakukannya adalah pembaca."
+       ],
+       "examples": [
+        {
+         "en": "Please submit your expense report by Friday.",
+         "id": "Mohon serahkan laporan pengeluaran kamu paling lambat hari Jumat.",
+         "note": "Yang diminta melakukan adalah kamu, pembaca surel itu.",
+         "marks": [
+          {
+           "text": "submit",
+           "role": "v"
+          },
+          {
+           "text": "your expense report",
+           "role": "o"
+          },
+          {
+           "text": "by Friday",
+           "role": "a"
+          }
+         ]
+        },
+        {
+         "en": "Do not leave your bags in the hallway.",
+         "id": "Jangan tinggalkan tasmu di lorong.",
+         "note": "Do not leave dibaca sebagai satu paket.",
+         "marks": [
+          {
+           "text": "Do not leave",
+           "role": "v"
+          },
+          {
+           "text": "your bags",
+           "role": "o"
+          },
+          {
+           "text": "in the hallway",
+           "role": "a"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "heading": "There is dan There are",
+       "body": [
+        "Kalimat yang diawali There is atau There are artinya \"ada\". Predikatnya is atau are.",
+        "Kata There hanya mengisi tempat subjek di depan. Benda yang sebenarnya dibicarakan disebut sesudah predikat, jadi di sini kamu mencari ke kanan, bukan ke kiri. Di contoh, There dan benda itu sama-sama diberi warna subjek: There sebagai pengisi tempat, bendanya sebagai yang benar-benar dibicarakan.",
+        "Bentuk predikatnya umumnya mengikuti benda itu: is untuk satu benda, are untuk benda jamak."
+       ],
+       "examples": [
+        {
+         "en": "There are two openings in the sales department.",
+         "id": "Ada dua lowongan di departemen penjualan.",
+         "note": "There hanya pengisi tempat. Yang dibicarakan adalah two openings, jamak, jadi are.",
+         "marks": [
+          {
+           "text": "There",
+           "role": "s"
+          },
+          {
+           "text": "are",
+           "role": "v"
+          },
+          {
+           "text": "two openings",
+           "role": "s"
+          },
+          {
+           "text": "in the sales department",
+           "role": "a"
+          }
+         ]
+        },
+        {
+         "en": "There is a message from the bank.",
+         "id": "Ada pesan dari bank.",
+         "note": "Yang dibicarakan adalah a message, satu, jadi is.",
+         "marks": [
+          {
+           "text": "There",
+           "role": "s"
+          },
+          {
+           "text": "is",
+           "role": "v"
+          },
+          {
+           "text": "a message",
+           "role": "s"
+          },
+          {
+           "text": "from the bank",
+           "role": "m"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "heading": "Ringkasan",
+       "body": [
+        "Saat kalimatnya panjang, cari dulu kata kerja yang menunjukkan waktu atau didahului kata bantu. Baca seluruh paketnya sebagai satu predikat.",
+        "Lewati to + bentuk dasar, bentuk -ing tanpa be, dan partisip lampau yang menempel di belakang kata benda.",
+        "Lalu tanyakan siapa atau apa yang melakukannya, dan ambil kata benda intinya. Kalau predikatnya beberapa, predikat utama umumnya berada di luar bagian who, which, that, because, when, atau if.",
+        "Dua pola perlu diingat: di kalimat perintah subjeknya tidak ditulis, dan di kalimat There is atau There are bendanya disebut sesudah predikat."
+       ],
+       "examples": [
+        {
+         "en": "The software used by our accounting team needs an update.",
+         "id": "Perangkat lunak yang dipakai tim akuntansi kami perlu pembaruan.",
+         "note": "used dilewati, needs adalah predikat, dan intinya \"The software needs an update\".",
+         "marks": [
+          {
+           "text": "The software",
+           "role": "s"
+          },
+          {
+           "text": "used by our accounting team",
+           "role": "m"
+          },
+          {
+           "text": "needs",
+           "role": "v"
+          },
+          {
+           "text": "an update",
+           "role": "o"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "peel-off-modifiers",
+     "title": "Lepas keterangan dan pewatas (peel off adverbials and modifiers)",
+     "practice": "wordorder",
+     "parts": [
+      5,
+      6,
+      7
+     ],
+     "pages": [
+      {
+       "heading": "Inti dan tempelan",
+       "body": [
+        "Bayangkan kalimat panjang seperti paket yang dibungkus berlapis-lapis. Isinya kecil, bungkusnya yang banyak. Kalau bungkusnya dilepas satu per satu, isinya terlihat.",
+        "Isi itu disebut **inti kalimat (sentence core)**: subjek, predikat, lalu **objek (object)** yang dikenai tindakan atau **pelengkap (complement)** yang menjelaskan subjek, kalau ada.",
+        "Bungkusnya ada dua macam: **keterangan (adverbial)** dan **pewatas (modifier)**. Keduanya umumnya bisa dilepas sementara, supaya kamu melihat intinya dulu. Sesudah itu informasinya kamu pasang lagi.",
+        "Ada pengecualian: keterangan sesudah am, is, are, was, were, dan sesudah beberapa kata kerja tertentu, dibutuhkan supaya kalimatnya utuh. Contohnya ada di halaman \"Yang jangan ikut dilepas\"."
+       ],
+       "examples": [
+        {
+         "en": "The director approved the plan.",
+         "id": "Direktur itu menyetujui rencana tersebut.",
+         "note": "Inti: siapa, melakukan apa, terhadap apa.",
+         "marks": [
+          {
+           "text": "The director",
+           "role": "s"
+          },
+          {
+           "text": "approved",
+           "role": "v"
+          },
+          {
+           "text": "the plan",
+           "role": "o"
+          }
+         ]
+        },
+        {
+         "en": "After a short discussion, the director of the Seoul office approved the plan for the new store.",
+         "id": "Setelah diskusi singkat, direktur kantor Seoul menyetujui rencana untuk toko baru itu.",
+         "note": "Intinya sama. Hanya ada tambahan kapan, direktur yang mana, dan rencana apa.",
+         "marks": [
+          {
+           "text": "After a short discussion",
+           "role": "a"
+          },
+          {
+           "text": "the director",
+           "role": "s"
+          },
+          {
+           "text": "of the Seoul office",
+           "role": "m"
+          },
+          {
+           "text": "approved",
+           "role": "v"
+          },
+          {
+           "text": "the plan",
+           "role": "o"
+          },
+          {
+           "text": "for the new store",
+           "role": "m"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "heading": "Keterangan: kapan, di mana, bagaimana, kenapa",
+       "body": [
+        "**Keterangan (adverbial)** memberi informasi tentang kejadiannya: kapan, di mana, bagaimana, atau kenapa.",
+        "Letaknya sering di dua ujung kalimat. Kalau ada di depan, biasanya ada koma sesudahnya. Koma itu tanda yang enak: bagian pokoknya umumnya mulai setelah koma.",
+        "Keterangan yang pendek, seperti usually atau carefully, juga bisa berada di tengah, dekat kata kerjanya."
+       ],
+       "examples": [
+        {
+         "en": "At the end of each month, the accountants check the inventory.",
+         "id": "Setiap akhir bulan, para akuntan memeriksa persediaan barang.",
+         "note": "Keterangan waktu di depan. Bagian pokok mulai setelah koma.",
+         "marks": [
+          {
+           "text": "At the end of each month",
+           "role": "a"
+          },
+          {
+           "text": "the accountants",
+           "role": "s"
+          },
+          {
+           "text": "check",
+           "role": "v"
+          },
+          {
+           "text": "the inventory",
+           "role": "o"
+          }
+         ]
+        },
+        {
+         "en": "Mr. Ito carefully reviewed the contract in his office.",
+         "id": "Mr. Ito meninjau kontrak itu dengan teliti di kantornya.",
+         "note": "carefully menjawab bagaimana, in his office menjawab di mana.",
+         "marks": [
+          {
+           "text": "Mr. Ito",
+           "role": "s"
+          },
+          {
+           "text": "carefully",
+           "role": "a"
+          },
+          {
+           "text": "reviewed",
+           "role": "v"
+          },
+          {
+           "text": "the contract",
+           "role": "o"
+          },
+          {
+           "text": "in his office",
+           "role": "a"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "heading": "Pewatas: menerangkan kata benda",
+       "body": [
+        "**Pewatas (modifier)** menempel pada kata benda dan menjawab \"yang mana?\" atau \"yang seperti apa?\".",
+        "Pewatas yang pendek, seperti new atau annual, umumnya berada di depan kata benda dan tidak mengganggu. Yang membuat kalimat panjang adalah pewatas di belakang kata benda, terutama yang diawali kata depan (preposition) seperti of, for, in, from, dan with.",
+        "Pewatas bisa beruntun: yang satu menerangkan kata benda di dalam yang lain. Lepas saja seluruh rangkaiannya sekaligus sampai kamu bertemu predikat."
+       ],
+       "examples": [
+        {
+         "en": "The brochure for the conference looks professional.",
+         "id": "Brosur untuk konferensi itu terlihat profesional.",
+         "note": "Brosur yang mana? Yang untuk konferensi.",
+         "marks": [
+          {
+           "text": "The brochure",
+           "role": "s"
+          },
+          {
+           "text": "for the conference",
+           "role": "m"
+          },
+          {
+           "text": "looks",
+           "role": "v"
+          },
+          {
+           "text": "professional",
+           "role": "c"
+          }
+         ]
+        },
+        {
+         "en": "The deadline for applications for the position of branch manager is March 15.",
+         "id": "Batas waktu lamaran untuk posisi manajer cabang adalah 15 Maret.",
+         "note": "Tiga kelompok kata depan beruntun. Setelah dilepas: \"The deadline is March 15\".",
+         "marks": [
+          {
+           "text": "The deadline",
+           "role": "s"
+          },
+          {
+           "text": "for applications for the position of branch manager",
+           "role": "m"
+          },
+          {
+           "text": "is",
+           "role": "v"
+          },
+          {
+           "text": "March 15",
+           "role": "c"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "heading": "Pewatas yang berasal dari kata kerja",
+       "body": [
+        "Kata benda juga bisa diterangkan oleh bentuk kata kerja yang berdiri di belakangnya. Dalam bahasa Indonesia kamu biasanya menambahkan \"yang\".",
+        "Bentuk **-ing (present participle)** umumnya berarti \"yang melakukan\". Bentuk **partisip lampau (past participle)** umumnya berarti \"yang dikenai\", jadi terjemahannya sering \"yang di-\".",
+        "Kalau menempel pada subjek, pewatas seperti ini biasanya berakhir tepat sebelum predikat utama. Jadi, begitu bertemu kata kerja yang menunjukkan waktu, kamu tahu pewatasnya sudah selesai."
+       ],
+       "examples": [
+        {
+         "en": "Passengers traveling to Osaka should go to Gate 12.",
+         "id": "Penumpang yang bepergian ke Osaka sebaiknya menuju Gerbang 12.",
+         "note": "traveling = yang bepergian. Predikatnya should go.",
+         "marks": [
+          {
+           "text": "Passengers",
+           "role": "s"
+          },
+          {
+           "text": "traveling to Osaka",
+           "role": "m"
+          },
+          {
+           "text": "should go",
+           "role": "v"
+          },
+          {
+           "text": "to Gate 12",
+           "role": "a"
+          }
+         ]
+        },
+        {
+         "en": "The products displayed near the entrance are on sale.",
+         "id": "Produk yang dipajang di dekat pintu masuk sedang diskon.",
+         "note": "displayed = yang dipajang. Predikatnya are.",
+         "marks": [
+          {
+           "text": "The products",
+           "role": "s"
+          },
+          {
+           "text": "displayed near the entrance",
+           "role": "m"
+          },
+          {
+           "text": "are",
+           "role": "v"
+          },
+          {
+           "text": "on sale",
+           "role": "c"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "heading": "Bentuknya sama, tugasnya beda",
+       "body": [
+        "Kelompok kata yang sama bisa menjadi pewatas di satu kalimat dan keterangan di kalimat lain. Contohnya near the station di bawah.",
+        "Cara membedakannya adalah melihat apa yang diterangkan. Kalau menerangkan sebuah benda (\"toko yang mana?\"), ia pewatas. Kalau menerangkan kejadian (\"berhentinya di mana?\"), ia keterangan.",
+        "Kadang bedanya tipis, dan itu tidak perlu membuatmu berhenti. Untuk menemukan inti, dua-duanya sama-sama bisa dilepas dulu."
+       ],
+       "examples": [
+        {
+         "en": "The bakery near the station opens at six.",
+         "id": "Toko roti di dekat stasiun itu buka pukul enam.",
+         "note": "Toko roti yang mana? Pewatas.",
+         "marks": [
+          {
+           "text": "The bakery",
+           "role": "s"
+          },
+          {
+           "text": "near the station",
+           "role": "m"
+          },
+          {
+           "text": "opens",
+           "role": "v"
+          },
+          {
+           "text": "at six",
+           "role": "a"
+          }
+         ]
+        },
+        {
+         "en": "The bus stops near the station.",
+         "id": "Bus itu berhenti di dekat stasiun.",
+         "note": "Berhentinya di mana? Keterangan.",
+         "marks": [
+          {
+           "text": "The bus",
+           "role": "s"
+          },
+          {
+           "text": "stops",
+           "role": "v"
+          },
+          {
+           "text": "near the station",
+           "role": "a"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "heading": "Yang jangan ikut dilepas",
+       "body": [
+        "Kalau terlalu semangat melepas, maknanya bisa rusak. Ada beberapa bagian yang perlu tetap tinggal.",
+        "Pertama, kata not dan kata lain yang membalik makna, seperti never atau hardly. Tanpa kata itu, artinya jadi kebalikannya.",
+        "Kedua, objek dan pelengkap. \"The hotel offers\" belum selesai, karena pembaca masih menunggu apa yang ditawarkan.",
+        "Ketiga, tempat yang disebut langsung setelah am, is, are, was, atau were. \"The clinic is\" juga belum selesai tanpa tempatnya. Namanya tetap keterangan (adverbial) tempat, sama seperti di Bab Struktur kalimat, tetapi yang ini tidak bisa dilepas begitu saja. Hal yang sama berlaku untuk waktu, misalnya The interview is at ten.",
+        "Beberapa kata kerja lain juga membutuhkan keterangan tempat, misalnya put (menaruh). \"She put the files\" terasa menggantung, karena pembaca menunggu ditaruh di mana."
+       ],
+       "examples": [
+        {
+         "en": "The store does not accept credit cards.",
+         "id": "Toko itu tidak menerima kartu kredit.",
+         "note": "Tanpa not, artinya berbalik menjadi toko itu menerima kartu kredit.",
+         "marks": [
+          {
+           "text": "The store",
+           "role": "s"
+          },
+          {
+           "text": "does not accept",
+           "role": "v"
+          },
+          {
+           "text": "credit cards",
+           "role": "o"
+          }
+         ]
+        },
+        {
+         "en": "The hotel offers free breakfast on weekdays.",
+         "id": "Hotel itu menawarkan sarapan gratis pada hari kerja.",
+         "note": "Objek free breakfast tinggal. on weekdays boleh dilepas sementara.",
+         "marks": [
+          {
+           "text": "The hotel",
+           "role": "s"
+          },
+          {
+           "text": "offers",
+           "role": "v"
+          },
+          {
+           "text": "free breakfast",
+           "role": "o"
+          },
+          {
+           "text": "on weekdays",
+           "role": "a"
+          }
+         ]
+        },
+        {
+         "en": "The clinic is on the second floor.",
+         "id": "Klinik itu ada di lantai dua.",
+         "note": "Ini keterangan tempat, tetapi harus tinggal: tanpa itu kalimatnya kehilangan makna.",
+         "marks": [
+          {
+           "text": "The clinic",
+           "role": "s"
+          },
+          {
+           "text": "is",
+           "role": "v"
+          },
+          {
+           "text": "on the second floor",
+           "role": "a"
+          }
+         ]
+        },
+        {
+         "en": "She put the files on the desk.",
+         "id": "Dia menaruh berkas-berkas itu di atas meja.",
+         "note": "put membutuhkan tempat, jadi on the desk ikut tinggal.",
+         "marks": [
+          {
+           "text": "She",
+           "role": "s"
+          },
+          {
+           "text": "put",
+           "role": "v"
+          },
+          {
+           "text": "the files",
+           "role": "o"
+          },
+          {
+           "text": "on the desk",
+           "role": "a"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "heading": "Ringkasan",
+       "body": [
+        "Lepas dulu keterangan (kapan, di mana, bagaimana, kenapa) dan pewatas (yang mana, seperti apa). Yang tersisa adalah inti: subjek, predikat, dan objek atau pelengkapnya. Keterangan tempat atau waktu sesudah am, is, are, was, atau were tetap tinggal.",
+        "Setelah intinya jelas, pasang lagi tambahannya. Tanggal, tempat, dan syarat sering justru menjadi rincian yang dicari di Part 7, jadi jangan dibuang selamanya.",
+        "Di bawah ini satu kalimat dilihat dua kali: lengkap, lalu tinggal intinya."
+       ],
+       "examples": [
+        {
+         "en": "Last Tuesday, the owner of a small restaurant in Bandung ordered twenty tables made from recycled wood.",
+         "id": "Selasa lalu, pemilik sebuah restoran kecil di Bandung memesan dua puluh meja yang dibuat dari kayu daur ulang.",
+         "note": "Satu keterangan dan dua pewatas bisa dilepas.",
+         "marks": [
+          {
+           "text": "Last Tuesday",
+           "role": "a"
+          },
+          {
+           "text": "the owner",
+           "role": "s"
+          },
+          {
+           "text": "of a small restaurant in Bandung",
+           "role": "m"
+          },
+          {
+           "text": "ordered",
+           "role": "v"
+          },
+          {
+           "text": "twenty tables",
+           "role": "o"
+          },
+          {
+           "text": "made from recycled wood",
+           "role": "m"
+          }
+         ]
+        },
+        {
+         "en": "The owner ordered twenty tables.",
+         "id": "Pemilik itu memesan dua puluh meja.",
+         "note": "Inilah yang tersisa.",
+         "marks": [
+          {
+           "text": "The owner",
+           "role": "s"
+          },
+          {
+           "text": "ordered",
+           "role": "v"
+          },
+          {
+           "text": "twenty tables",
+           "role": "o"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "split-clauses",
+     "title": "Pecah klausa (split into clauses)",
+     "practice": "relclauses",
+     "parts": [
+      5,
+      6,
+      7
+     ],
+     "pages": [
+      {
+       "heading": "Satu kalimat, beberapa klausa",
+       "body": [
+        "Bandingkan dua kalimat di bawah. Yang pertama memuat satu kejadian. Yang kedua memuat dua kejadian yang disambung.",
+        "Setiap kejadian itu ditulis dalam satu **klausa (clause)**, yaitu kelompok kata yang punya subjek dan predikat. Jadi satu kalimat bisa berisi satu klausa, dua klausa, atau lebih.",
+        "Kalimat yang berisi tiga klausa memang melelahkan kalau dibaca sekaligus. Kalau dipotong di sambungannya, kamu tinggal membaca tiga kalimat pendek. Tanda potongnya adalah **kata penghubung (connector)**."
+       ],
+       "examples": [
+        {
+         "en": "The printer stopped.",
+         "id": "Printer itu berhenti.",
+         "note": "Satu subjek dan satu predikat: satu klausa.",
+         "marks": [
+          {
+           "text": "The printer",
+           "role": "s"
+          },
+          {
+           "text": "stopped",
+           "role": "v"
+          }
+         ]
+        },
+        {
+         "en": "The printer stopped because the paper was wet.",
+         "id": "Printer itu berhenti karena kertasnya basah.",
+         "note": "Dua pasang subjek dan predikat: dua klausa. Potong di because.",
+         "marks": [
+          {
+           "text": "The printer",
+           "role": "s"
+          },
+          {
+           "text": "stopped",
+           "role": "v"
+          },
+          {
+           "text": "because",
+           "role": "conj"
+          },
+          {
+           "text": "the paper",
+           "role": "s"
+          },
+          {
+           "text": "was",
+           "role": "v"
+          },
+          {
+           "text": "wet",
+           "role": "c"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "heading": "Potong di and, but, or, so",
+       "body": [
+        "Kata and (dan), but (tetapi), or (atau), dan so (jadi) bisa menyambung dua klausa yang setara. Setelah dipotong, masing-masing umumnya bisa berdiri sebagai kalimat sendiri.",
+        "Namun, and dan or juga sering hanya menyambung dua kata, misalnya tables and chairs. Di situ tidak ada klausa baru, jadi tidak perlu dipotong. Cek sisi kanannya: kalau ada predikat baru, barulah potong.",
+        "Kadang subjek di sisi kanan and tidak ditulis lagi karena sama dengan yang di kiri. Kamu tinggal membawa subjek yang tadi."
+       ],
+       "examples": [
+        {
+         "en": "The rooms are small, but the service is excellent.",
+         "id": "Kamarnya kecil, tetapi pelayanannya sangat baik.",
+         "note": "Dua klausa setara. Potong di but.",
+         "marks": [
+          {
+           "text": "The rooms",
+           "role": "s"
+          },
+          {
+           "text": "are",
+           "role": "v"
+          },
+          {
+           "text": "small",
+           "role": "c"
+          },
+          {
+           "text": "but",
+           "role": "conj"
+          },
+          {
+           "text": "the service",
+           "role": "s"
+          },
+          {
+           "text": "is",
+           "role": "v"
+          },
+          {
+           "text": "excellent",
+           "role": "c"
+          }
+         ]
+        },
+        {
+         "en": "The projector broke, so we called a technician.",
+         "id": "Proyektornya rusak, jadi kami memanggil teknisi.",
+         "note": "Klausa kedua adalah akibat dari yang pertama. Potong di so.",
+         "marks": [
+          {
+           "text": "The projector",
+           "role": "s"
+          },
+          {
+           "text": "broke",
+           "role": "v"
+          },
+          {
+           "text": "so",
+           "role": "conj"
+          },
+          {
+           "text": "we",
+           "role": "s"
+          },
+          {
+           "text": "called",
+           "role": "v"
+          },
+          {
+           "text": "a technician",
+           "role": "o"
+          }
+         ]
+        },
+        {
+         "en": "Ms. Park called the supplier and changed the order.",
+         "id": "Ms. Park menelepon pemasok dan mengubah pesanannya.",
+         "note": "Yang mengubah pesanan juga Ms. Park. Subjeknya tidak diulang.",
+         "marks": [
+          {
+           "text": "Ms. Park",
+           "role": "s"
+          },
+          {
+           "text": "called",
+           "role": "v"
+          },
+          {
+           "text": "the supplier",
+           "role": "o"
+          },
+          {
+           "text": "and",
+           "role": "conj"
+          },
+          {
+           "text": "changed",
+           "role": "v"
+          },
+          {
+           "text": "the order",
+           "role": "o"
+          }
+         ]
+        },
+        {
+         "en": "The store sells tables and chairs.",
+         "id": "Toko itu menjual meja dan kursi.",
+         "note": "and hanya menyambung dua benda. Tetap satu klausa.",
+         "marks": [
+          {
+           "text": "The store",
+           "role": "s"
+          },
+          {
+           "text": "sells",
+           "role": "v"
+          },
+          {
+           "text": "tables and chairs",
+           "role": "o"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "heading": "Potong di because, although, if, when",
+       "body": [
+        "Kelompok kedua adalah because (karena), although (meskipun), if (jika), when (ketika), before (sebelum), after (setelah), while (sementara), dan until (sampai).",
+        "Klausa yang diawali kata ini disebut **klausa anak (dependent clause)**, karena ia menumpang pada klausa lain. Klausa yang ditumpangi adalah **klausa induk (independent clause)**, dan di sanalah pesan pokoknya.",
+        "Kalau klausa anak ada di depan, umumnya ada koma di antara keduanya. Potong di koma itu. Kalau klausa anak ada di belakang, potong tepat sebelum kata penghubungnya."
+       ],
+       "examples": [
+        {
+         "en": "If your flight is canceled, the airline will refund your ticket.",
+         "id": "Jika penerbangan kamu dibatalkan, maskapai akan mengembalikan uang tiketmu.",
+         "note": "Klausa anak di depan. Potong di koma.",
+         "marks": [
+          {
+           "text": "If",
+           "role": "conj"
+          },
+          {
+           "text": "your flight",
+           "role": "s"
+          },
+          {
+           "text": "is canceled",
+           "role": "v"
+          },
+          {
+           "text": "the airline",
+           "role": "s"
+          },
+          {
+           "text": "will refund",
+           "role": "v"
+          },
+          {
+           "text": "your ticket",
+           "role": "o"
+          }
+         ]
+        },
+        {
+         "en": "Employees must wear a badge when they enter the laboratory.",
+         "id": "Karyawan harus memakai tanda pengenal ketika memasuki laboratorium.",
+         "note": "Klausa anak di belakang. Potong sebelum when.",
+         "marks": [
+          {
+           "text": "Employees",
+           "role": "s"
+          },
+          {
+           "text": "must wear",
+           "role": "v"
+          },
+          {
+           "text": "a badge",
+           "role": "o"
+          },
+          {
+           "text": "when",
+           "role": "conj"
+          },
+          {
+           "text": "they",
+           "role": "s"
+          },
+          {
+           "text": "enter",
+           "role": "v"
+          },
+          {
+           "text": "the laboratory",
+           "role": "o"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "heading": "Potong di who, which, that",
+       "body": [
+        "Kelompok ketiga adalah who, which, dan that yang berdiri setelah kata benda. Mereka membuka **klausa relatif (relative clause)**, yaitu klausa yang menerangkan kata benda di depannya. Artinya kira-kira \"yang\".",
+        "Klausa relatif sering menyelip di tengah, di antara subjek dan predikat utama. Akibatnya subjek dan predikat berjauhan, dan kalimatnya terasa kusut.",
+        "Caranya: mulai potong di who, which, atau that. Kalau klausanya menyelip di tengah, akhiri potongan tepat sebelum predikat utama. Kalau letaknya di akhir kalimat, potongannya umumnya berlanjut sampai akhir.",
+        "Klausa relatif juga termasuk klausa anak, karena menumpang pada kata benda di depannya. Potongan itu bekerja sebagai pewatas, jadi bisa dilepas dulu."
+       ],
+       "examples": [
+        {
+         "en": "The consultant who trained our staff has written a book.",
+         "id": "Konsultan yang melatih staf kami sudah menulis sebuah buku.",
+         "note": "Potongan tengahnya who trained our staff. Klausa induknya \"The consultant has written a book\".",
+         "marks": [
+          {
+           "text": "The consultant",
+           "role": "s"
+          },
+          {
+           "text": "who trained our staff",
+           "role": "m"
+          },
+          {
+           "text": "has written",
+           "role": "v"
+          },
+          {
+           "text": "a book",
+           "role": "o"
+          }
+         ]
+        },
+        {
+         "en": "The museum, which was built in 1920, attracts many tourists.",
+         "id": "Museum itu, yang dibangun pada tahun 1920, menarik banyak wisatawan.",
+         "note": "Koma di kedua sisi membantu menunjukkan batas potongannya.",
+         "marks": [
+          {
+           "text": "The museum",
+           "role": "s"
+          },
+          {
+           "text": "which was built in 1920",
+           "role": "m"
+          },
+          {
+           "text": "attracts",
+           "role": "v"
+          },
+          {
+           "text": "many tourists",
+           "role": "o"
+          }
+         ]
+        },
+        {
+         "en": "We need a printer that works with older computers.",
+         "id": "Kami membutuhkan printer yang bisa dipakai dengan komputer lama.",
+         "note": "Klausa relatifnya di akhir, jadi potongannya berlanjut sampai titik.",
+         "marks": [
+          {
+           "text": "We",
+           "role": "s"
+          },
+          {
+           "text": "need",
+           "role": "v"
+          },
+          {
+           "text": "a printer",
+           "role": "o"
+          },
+          {
+           "text": "that works with older computers",
+           "role": "m"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "heading": "That yang memperkenalkan isi pesan",
+       "body": [
+        "Kata that punya tugas lain. Setelah kata kerja seperti say, announce, state, confirm, atau know, that berarti \"bahwa\" dan membuka isi pesannya.",
+        "Di sini potong tepat di that. Sisi kiri memberi tahu siapa yang menyampaikan, sisi kanan memberi tahu apa isinya. Sering kali justru sisi kanan yang paling kamu perlukan.",
+        "Cara cepat membedakannya: that setelah kata benda umumnya \"yang\", that setelah kata kerja umumnya \"bahwa\". Memang ada kata benda seperti news atau fact yang bisa diikuti that berarti \"bahwa\", jadi tetap cocokkan dengan maknanya."
+       ],
+       "examples": [
+        {
+         "en": "The memo states that the cafeteria will close early.",
+         "id": "Memo itu menyatakan bahwa kafetaria akan tutup lebih awal.",
+         "note": "that setelah states berarti \"bahwa\".",
+         "marks": [
+          {
+           "text": "The memo",
+           "role": "s"
+          },
+          {
+           "text": "states",
+           "role": "v"
+          },
+          {
+           "text": "that",
+           "role": "conj"
+          },
+          {
+           "text": "the cafeteria",
+           "role": "s"
+          },
+          {
+           "text": "will close",
+           "role": "v"
+          },
+          {
+           "text": "early",
+           "role": "a"
+          }
+         ]
+        },
+        {
+         "en": "The laptop that I bought has a large screen.",
+         "id": "Laptop yang saya beli punya layar besar.",
+         "note": "that setelah laptop berarti \"yang\".",
+         "marks": [
+          {
+           "text": "The laptop",
+           "role": "s"
+          },
+          {
+           "text": "that I bought",
+           "role": "m"
+          },
+          {
+           "text": "has",
+           "role": "v"
+          },
+          {
+           "text": "a large screen",
+           "role": "o"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "heading": "Penghubung yang tidak ditulis",
+       "body": [
+        "Bahasa Inggris kadang menghilangkan that. Tanda potongnya tidak terlihat, tetapi klausanya tetap ada.",
+        "Tandanya adalah kata benda yang langsung diikuti subjek baru, misalnya the package you. Sisipkan that di dalam pikiranmu di antara keduanya, dan kalimatnya langsung terurai.",
+        "Hal yang sama terjadi setelah kata kerja seperti think, hope, dan know: \"bahwa\" sering tidak ditulis.",
+        "Untuk klausa relatif, penghubungnya umumnya hanya bisa hilang kalau sesudahnya ada subjek baru, seperti you di the package you ordered. Dalam the consultant who trained our staff, who sendiri adalah subjeknya, jadi harus ditulis."
+       ],
+       "examples": [
+        {
+         "en": "The package you ordered is ready.",
+         "id": "Paket yang kamu pesan sudah siap.",
+         "note": "Sama dengan \"The package that you ordered is ready\".",
+         "marks": [
+          {
+           "text": "The package",
+           "role": "s"
+          },
+          {
+           "text": "you ordered",
+           "role": "m"
+          },
+          {
+           "text": "is",
+           "role": "v"
+          },
+          {
+           "text": "ready",
+           "role": "c"
+          }
+         ]
+        },
+        {
+         "en": "We hope you enjoy your stay.",
+         "id": "Kami berharap kamu menikmati masa menginapmu.",
+         "note": "Sama dengan \"We hope that you enjoy your stay\".",
+         "marks": [
+          {
+           "text": "We",
+           "role": "s"
+          },
+          {
+           "text": "hope",
+           "role": "v"
+          },
+          {
+           "text": "you",
+           "role": "s"
+          },
+          {
+           "text": "enjoy",
+           "role": "v"
+          },
+          {
+           "text": "your stay",
+           "role": "o"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "heading": "Kata yang mirip penghubung klausa",
+       "body": [
+        "Because of (karena), despite (meskipun), dan during (selama) artinya mirip dengan because, although, dan while. Bedanya, di belakangnya umumnya ada kata benda (noun) atau bentuk -ing, bukan klausa.",
+        "Jadi, di situ tidak ada subjek dan predikat baru. Perlakukan seluruh kelompoknya sebagai keterangan, dan lepas seperti biasa.",
+        "Before, after, dan until bisa dipakai dua cara: diikuti klausa atau diikuti kata benda. Caranya sama: lihat apakah di belakangnya ada subjek dan predikat."
+       ],
+       "examples": [
+        {
+         "en": "Because of the storm, the ferry was delayed.",
+         "id": "Karena badai, feri itu tertunda.",
+         "note": "the storm hanya kata benda. Satu klausa saja.",
+         "marks": [
+          {
+           "text": "Because of the storm",
+           "role": "a"
+          },
+          {
+           "text": "the ferry",
+           "role": "s"
+          },
+          {
+           "text": "was delayed",
+           "role": "v"
+          }
+         ]
+        },
+        {
+         "en": "Because the storm was severe, the ferry left late.",
+         "id": "Karena badainya parah, feri itu berangkat terlambat.",
+         "note": "Ada the storm was: ini klausa. Jadi dua klausa.",
+         "marks": [
+          {
+           "text": "Because",
+           "role": "conj"
+          },
+          {
+           "text": "the storm",
+           "role": "s"
+          },
+          {
+           "text": "was",
+           "role": "v"
+          },
+          {
+           "text": "severe",
+           "role": "c"
+          },
+          {
+           "text": "the ferry",
+           "role": "s"
+          },
+          {
+           "text": "left",
+           "role": "v"
+          },
+          {
+           "text": "late",
+           "role": "a"
+          }
+         ]
+        },
+        {
+         "en": "After the meeting, we had lunch.",
+         "id": "Setelah rapat, kami makan siang.",
+         "note": "Di belakang After hanya ada the meeting, jadi ini keterangan. Kalau ditulis After the meeting ended, barulah ia klausa.",
+         "marks": [
+          {
+           "text": "After the meeting",
+           "role": "a"
+          },
+          {
+           "text": "we",
+           "role": "s"
+          },
+          {
+           "text": "had",
+           "role": "v"
+          },
+          {
+           "text": "lunch",
+           "role": "o"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "heading": "Ringkasan",
+       "body": [
+        "Cari kata penghubungnya, lalu cek apakah di belakangnya ada subjek dan predikat. Kalau ada, potong di situ.",
+        "Ada tiga kelompok tanda potong. And, but, or, so menyambung klausa setara. Because, although, if, when dan teman-temannya membuka klausa anak. Who, which, that membuka klausa yang menerangkan kata benda, atau isi pesan setelah kata kerja.",
+        "Setelah dipotong, baca klausa induk dulu, baru klausa lainnya."
+       ],
+       "examples": [
+        {
+         "en": "Although the hotel was full, the clerk who helped us found a room.",
+         "id": "Meskipun hotelnya penuh, petugas yang membantu kami menemukan sebuah kamar.",
+         "note": "Klausa induknya \"The clerk found a room\". Dua klausa lain memberi latar dan menerangkan petugasnya.",
+         "marks": [
+          {
+           "text": "Although",
+           "role": "conj"
+          },
+          {
+           "text": "the hotel",
+           "role": "s"
+          },
+          {
+           "text": "was",
+           "role": "v"
+          },
+          {
+           "text": "full",
+           "role": "c"
+          },
+          {
+           "text": "the clerk",
+           "role": "s"
+          },
+          {
+           "text": "who helped us",
+           "role": "m"
+          },
+          {
+           "text": "found",
+           "role": "v"
+          },
+          {
+           "text": "a room",
+           "role": "o"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "long-sentences-toeic",
+     "title": "Membedah kalimat TOEIC yang panjang (breaking down long TOEIC sentences)",
+     "practice": "linkingwords",
+     "parts": [
+      5,
+      6,
+      7
+     ],
+     "pages": [
+      {
+       "heading": "Tiga langkah yang dipakai berulang",
+       "body": [
+        "Sekarang semua alatnya digabung. Setiap kalimat di Bahasan ini dibedah dengan tiga langkah yang sama.",
+        "**Langkah 1**: cari predikat (verb) dan tandai kata penghubungnya (connector). Kamu jadi tahu ada berapa klausa (clause), yaitu kelompok kata dengan subjek dan predikat.",
+        "**Langkah 2**: ambil inti tiap klausa, yaitu subjek (subject), predikat, dan objek (object) atau pelengkap (complement). Keterangan (adverbial) dan pewatas (modifier) dilepas dulu.",
+        "**Langkah 3**: pasang lagi keterangan dan pewatasnya, lalu baca kalimat lengkapnya. Contoh di bawah masih pendek, supaya kamu melihat polanya dulu."
+       ],
+       "examples": [
+        {
+         "en": "The new schedule starts on Monday.",
+         "id": "Jadwal baru itu mulai pada hari Senin.",
+         "note": "Langkah 1: cari predikat dan tanda potongnya. Predikatnya satu, jadi klausanya satu.",
+         "marks": [
+          {
+           "text": "starts",
+           "role": "v"
+          }
+         ]
+        },
+        {
+         "en": "The new schedule starts.",
+         "id": "Jadwal baru itu mulai.",
+         "note": "Langkah 2: ambil intinya.",
+         "marks": [
+          {
+           "text": "The new schedule",
+           "role": "s"
+          },
+          {
+           "text": "starts",
+           "role": "v"
+          }
+         ]
+        },
+        {
+         "en": "The new schedule starts on Monday.",
+         "id": "Jadwal baru itu mulai pada hari Senin.",
+         "note": "Langkah 3: pasang lagi keterangannya.",
+         "marks": [
+          {
+           "text": "The new schedule",
+           "role": "s"
+          },
+          {
+           "text": "starts",
+           "role": "v"
+          },
+          {
+           "text": "on Monday",
+           "role": "a"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "heading": "Surel: kiriman sampel",
+       "body": [
+        "Kalimat ini khas surel (email) dari pemasok di Part 7. Panjangnya lebih dari dua puluh kata, tetapi isinya hanya dua kejadian: sampel sudah dikirim, dan sampel akan tiba.",
+        "Ada tiga kata kerja yang menunjukkan waktu atau didahului kata bantu: requested, were shipped, dan should arrive. Yang pertama ada di dalam bagian that, jadi ia hanya menerangkan sampel yang mana.",
+        "Di sekitar and, subjeknya tidak diulang. Yang akan tiba juga sampelnya."
+       ],
+       "examples": [
+        {
+         "en": "The samples that you requested last week were shipped from our warehouse in Jakarta this morning and should arrive at your office by Thursday.",
+         "id": "Sampel yang kamu minta minggu lalu sudah dikirim dari gudang kami di Jakarta tadi pagi dan seharusnya tiba di kantormu paling lambat hari Kamis.",
+         "note": "Langkah 1: cari predikat dan tanda potongnya. requested dilewati karena ada di dalam bagian that. Karena that di sini membuka pewatas, ia baru diberi warna di langkah 3.",
+         "marks": [
+          {
+           "text": "were shipped",
+           "role": "v"
+          },
+          {
+           "text": "and",
+           "role": "conj"
+          },
+          {
+           "text": "should arrive",
+           "role": "v"
+          }
+         ]
+        },
+        {
+         "en": "The samples were shipped and should arrive.",
+         "id": "Sampelnya sudah dikirim dan seharusnya tiba.",
+         "note": "Langkah 2: ambil intinya.",
+         "marks": [
+          {
+           "text": "The samples",
+           "role": "s"
+          },
+          {
+           "text": "were shipped",
+           "role": "v"
+          },
+          {
+           "text": "and",
+           "role": "conj"
+          },
+          {
+           "text": "should arrive",
+           "role": "v"
+          }
+         ]
+        },
+        {
+         "en": "The samples that you requested last week were shipped from our warehouse in Jakarta this morning and should arrive at your office by Thursday.",
+         "id": "Sampel yang kamu minta minggu lalu sudah dikirim dari gudang kami di Jakarta tadi pagi dan seharusnya tiba di kantormu paling lambat hari Kamis.",
+         "note": "Langkah 3: sampel yang mana, dari mana, kapan dikirim, ke mana, dan batas waktunya.",
+         "marks": [
+          {
+           "text": "The samples",
+           "role": "s"
+          },
+          {
+           "text": "that you requested last week",
+           "role": "m"
+          },
+          {
+           "text": "were shipped",
+           "role": "v"
+          },
+          {
+           "text": "from our warehouse in Jakarta",
+           "role": "a"
+          },
+          {
+           "text": "this morning",
+           "role": "a"
+          },
+          {
+           "text": "and",
+           "role": "conj"
+          },
+          {
+           "text": "should arrive",
+           "role": "v"
+          },
+          {
+           "text": "at your office",
+           "role": "a"
+          },
+          {
+           "text": "by Thursday",
+           "role": "a"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "heading": "Pengumuman: lift tidak beroperasi",
+       "body": [
+        "Pengumuman (notice) sering menyebut alasan dulu, baru permintaannya. Karena diawali Because, kamu langsung tahu ada klausa anak di depan, dan klausa induknya mulai setelah koma.",
+        "Di klausa induk, subjeknya visitors. Predikatnya are asked, tetapi keduanya dipisahkan pewatas yang cukup panjang.",
+        "Perhatikan arah are asked: pengunjung yang diminta, bukan yang meminta. Bagian to use the stairs memberi tahu apa yang diminta."
+       ],
+       "examples": [
+        {
+         "en": "Because the main elevator will be out of service on Monday, visitors with appointments on the upper floors are asked to use the stairs near the east entrance.",
+         "id": "Karena lift utama tidak akan beroperasi pada hari Senin, pengunjung yang punya janji temu di lantai atas diminta memakai tangga di dekat pintu masuk timur.",
+         "note": "Langkah 1: cari predikat dan tanda potongnya. Dua predikat, jadi dua klausa.",
+         "marks": [
+          {
+           "text": "Because",
+           "role": "conj"
+          },
+          {
+           "text": "will be",
+           "role": "v"
+          },
+          {
+           "text": "are asked",
+           "role": "v"
+          }
+         ]
+        },
+        {
+         "en": "Because the main elevator will be out of service, visitors are asked to use the stairs.",
+         "id": "Karena lift utama tidak akan beroperasi, pengunjung diminta memakai tangga.",
+         "note": "Langkah 2: ambil intinya.",
+         "marks": [
+          {
+           "text": "Because",
+           "role": "conj"
+          },
+          {
+           "text": "the main elevator",
+           "role": "s"
+          },
+          {
+           "text": "will be",
+           "role": "v"
+          },
+          {
+           "text": "out of service",
+           "role": "c"
+          },
+          {
+           "text": "visitors",
+           "role": "s"
+          },
+          {
+           "text": "are asked",
+           "role": "v"
+          },
+          {
+           "text": "to use the stairs",
+           "role": "c"
+          }
+         ]
+        },
+        {
+         "en": "Because the main elevator will be out of service on Monday, visitors with appointments on the upper floors are asked to use the stairs near the east entrance.",
+         "id": "Karena lift utama tidak akan beroperasi pada hari Senin, pengunjung yang punya janji temu di lantai atas diminta memakai tangga di dekat pintu masuk timur.",
+         "note": "Langkah 3: hari apa, pengunjung yang mana, dan tangga yang mana.",
+         "marks": [
+          {
+           "text": "Because",
+           "role": "conj"
+          },
+          {
+           "text": "the main elevator",
+           "role": "s"
+          },
+          {
+           "text": "will be",
+           "role": "v"
+          },
+          {
+           "text": "out of service",
+           "role": "c"
+          },
+          {
+           "text": "on Monday",
+           "role": "a"
+          },
+          {
+           "text": "visitors",
+           "role": "s"
+          },
+          {
+           "text": "with appointments on the upper floors",
+           "role": "m"
+          },
+          {
+           "text": "are asked",
+           "role": "v"
+          },
+          {
+           "text": "to use the stairs",
+           "role": "c"
+          },
+          {
+           "text": "near the east entrance",
+           "role": "m"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "heading": "Iklan: kupon untuk pelanggan",
+       "body": [
+        "Iklan (advertisement) suka menyelipkan syarat di dalam klausa relatif. Di sini syaratnya ada di bagian who: pelanggan yang mendaftar sebelum 30 Juni.",
+        "Kalau dilepas, janjinya terlihat jelas: pelanggan akan menerima kupon. Kalau dipasang lagi, kamu tahu siapa yang berhak dan di mana kuponnya berlaku.",
+        "Ada dua klausa relatif di kalimat ini. Yang satu menerangkan pelanggan, yang lain menerangkan kupon. Masing-masing menempel pada kata benda tepat di depannya."
+       ],
+       "examples": [
+        {
+         "en": "Customers who sign up for our monthly newsletter before June 30 will receive a coupon that can be used at any of our twelve locations.",
+         "id": "Pelanggan yang mendaftar buletin bulanan kami sebelum 30 Juni akan menerima kupon yang bisa dipakai di lokasi mana pun dari dua belas lokasi kami.",
+         "note": "Langkah 1: cari predikat dan tanda potongnya. sign up ada di bagian who, can be used ada di bagian that. Keduanya pewatas, jadi baru diberi warna di langkah 3.",
+         "marks": [
+          {
+           "text": "will receive",
+           "role": "v"
+          }
+         ]
+        },
+        {
+         "en": "Customers will receive a coupon.",
+         "id": "Pelanggan akan menerima kupon.",
+         "note": "Langkah 2: ambil intinya.",
+         "marks": [
+          {
+           "text": "Customers",
+           "role": "s"
+          },
+          {
+           "text": "will receive",
+           "role": "v"
+          },
+          {
+           "text": "a coupon",
+           "role": "o"
+          }
+         ]
+        },
+        {
+         "en": "Customers who sign up for our monthly newsletter before June 30 will receive a coupon that can be used at any of our twelve locations.",
+         "id": "Pelanggan yang mendaftar buletin bulanan kami sebelum 30 Juni akan menerima kupon yang bisa dipakai di lokasi mana pun dari dua belas lokasi kami.",
+         "note": "Langkah 3: pelanggan yang mana (syaratnya) dan kupon yang seperti apa.",
+         "marks": [
+          {
+           "text": "Customers",
+           "role": "s"
+          },
+          {
+           "text": "who sign up for our monthly newsletter before June 30",
+           "role": "m"
+          },
+          {
+           "text": "will receive",
+           "role": "v"
+          },
+          {
+           "text": "a coupon",
+           "role": "o"
+          },
+          {
+           "text": "that can be used at any of our twelve locations",
+           "role": "m"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "heading": "Kalimat Part 5: proposal yang ditinjau",
+       "body": [
+        "Di Part 5, kalimat padat seperti ini juga sering muncul. Di sini submitted berdiri tepat setelah the proposal dan mudah dikira predikat.",
+        "Coba baca sebagai \"yang diajukan\". Karena proposal tidak mengajukan dirinya sendiri, dan di belakangnya masih ada was reviewed, jelas submitted hanya pewatas.",
+        "Kata carefully menyelip di dalam paket predikat, di antara was dan reviewed. Keterangan pendek memang sering berada di situ, jadi baca was reviewed tetap sebagai satu paket."
+       ],
+       "examples": [
+        {
+         "en": "The proposal submitted by the marketing team last month was carefully reviewed by the directors before the final vote took place.",
+         "id": "Proposal yang diajukan tim pemasaran bulan lalu ditinjau dengan teliti oleh para direktur sebelum pemungutan suara akhir berlangsung.",
+         "note": "Langkah 1: cari predikat dan tanda potongnya. Potong di before.",
+         "marks": [
+          {
+           "text": "was",
+           "role": "v"
+          },
+          {
+           "text": "reviewed",
+           "role": "v"
+          },
+          {
+           "text": "before",
+           "role": "conj"
+          },
+          {
+           "text": "took place",
+           "role": "v"
+          }
+         ]
+        },
+        {
+         "en": "The proposal was reviewed before the final vote took place.",
+         "id": "Proposal itu ditinjau sebelum pemungutan suara akhir berlangsung.",
+         "note": "Langkah 2: ambil intinya.",
+         "marks": [
+          {
+           "text": "The proposal",
+           "role": "s"
+          },
+          {
+           "text": "was reviewed",
+           "role": "v"
+          },
+          {
+           "text": "before",
+           "role": "conj"
+          },
+          {
+           "text": "the final vote",
+           "role": "s"
+          },
+          {
+           "text": "took place",
+           "role": "v"
+          }
+         ]
+        },
+        {
+         "en": "The proposal submitted by the marketing team last month was carefully reviewed by the directors before the final vote took place.",
+         "id": "Proposal yang diajukan tim pemasaran bulan lalu ditinjau dengan teliti oleh para direktur sebelum pemungutan suara akhir berlangsung.",
+         "note": "Langkah 3: proposal yang mana, bagaimana ditinjau, dan oleh siapa.",
+         "marks": [
+          {
+           "text": "The proposal",
+           "role": "s"
+          },
+          {
+           "text": "submitted by the marketing team last month",
+           "role": "m"
+          },
+          {
+           "text": "was",
+           "role": "v"
+          },
+          {
+           "text": "carefully",
+           "role": "a"
+          },
+          {
+           "text": "reviewed",
+           "role": "v"
+          },
+          {
+           "text": "by the directors",
+           "role": "a"
+          },
+          {
+           "text": "before",
+           "role": "conj"
+          },
+          {
+           "text": "the final vote",
+           "role": "s"
+          },
+          {
+           "text": "took place",
+           "role": "v"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "heading": "Surat Part 6: perpanjangan waktu bayar",
+       "body": [
+        "Surat bisnis sering menggabungkan kabar kurang enak dan kabar baik. Although memberi sinyal bahwa kedua klausanya berlawanan arah.",
+        "Klausa pertama: pembayarannya belum diterima. Klausa induk, setelah koma: ada kabar baik untuk pembaca surat.",
+        "Predikat klausa induk hanya is, dan pesannya ada di pelengkapnya: pleased to offer you ten extra days. Jadi, setelah am, is, atau are, teruskan membaca sampai pelengkapnya selesai."
+       ],
+       "examples": [
+        {
+         "en": "Although our records do not show your latest payment, the accounting department is pleased to offer you ten extra days to settle the invoice without a late fee.",
+         "id": "Meskipun catatan kami tidak menunjukkan pembayaran terakhirmu, departemen akuntansi dengan senang hati memberimu tambahan sepuluh hari untuk melunasi faktur tanpa denda keterlambatan.",
+         "note": "Langkah 1: cari predikat dan tanda potongnya.",
+         "marks": [
+          {
+           "text": "Although",
+           "role": "conj"
+          },
+          {
+           "text": "do not show",
+           "role": "v"
+          },
+          {
+           "text": "is",
+           "role": "v"
+          }
+         ]
+        },
+        {
+         "en": "Although our records do not show your latest payment, the accounting department is pleased to offer you ten extra days.",
+         "id": "Meskipun catatan kami tidak menunjukkan pembayaran terakhirmu, departemen akuntansi dengan senang hati memberimu tambahan sepuluh hari.",
+         "note": "Langkah 2: ambil intinya. not ikut dibawa karena mengubah makna.",
+         "marks": [
+          {
+           "text": "Although",
+           "role": "conj"
+          },
+          {
+           "text": "our records",
+           "role": "s"
+          },
+          {
+           "text": "do not show",
+           "role": "v"
+          },
+          {
+           "text": "your latest payment",
+           "role": "o"
+          },
+          {
+           "text": "the accounting department",
+           "role": "s"
+          },
+          {
+           "text": "is",
+           "role": "v"
+          },
+          {
+           "text": "pleased to offer you ten extra days",
+           "role": "c"
+          }
+         ]
+        },
+        {
+         "en": "Although our records do not show your latest payment, the accounting department is pleased to offer you ten extra days to settle the invoice without a late fee.",
+         "id": "Meskipun catatan kami tidak menunjukkan pembayaran terakhirmu, departemen akuntansi dengan senang hati memberimu tambahan sepuluh hari untuk melunasi faktur tanpa denda keterlambatan.",
+         "note": "Langkah 3: sepuluh hari untuk apa, dan apa keuntungannya.",
+         "marks": [
+          {
+           "text": "Although",
+           "role": "conj"
+          },
+          {
+           "text": "our records",
+           "role": "s"
+          },
+          {
+           "text": "do not show",
+           "role": "v"
+          },
+          {
+           "text": "your latest payment",
+           "role": "o"
+          },
+          {
+           "text": "the accounting department",
+           "role": "s"
+          },
+          {
+           "text": "is",
+           "role": "v"
+          },
+          {
+           "text": "pleased to offer you ten extra days",
+           "role": "c"
+          },
+          {
+           "text": "to settle the invoice",
+           "role": "m"
+          },
+          {
+           "text": "without a late fee",
+           "role": "a"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "heading": "Kalau kamu tersangkut",
+       "body": [
+        "Kadang kalimatnya tetap terasa kusut setelah langkah pertama. Biasanya penyebabnya salah satu dari dua hal ini.",
+        "Pertama, kamu memilih predikat yang salah. Tandanya, sisa kalimatnya jadi menggantung. Kembali ke kiri, dan cek apakah kata kerja tadi berada di dalam bagian who, which, that, atau berupa partisip lampau yang berarti \"yang di-\".",
+        "Kedua, subjeknya sendiri panjang. Bacalah terus sampai predikat muncul, dan jangan berhenti untuk mengartikan tiap kata di tengahnya.",
+        "Kalimat di bawah menggabungkan keduanya, dan tetap bisa dirapikan."
+       ],
+       "examples": [
+        {
+         "en": "The training materials designed for new employees who will join the company in July are available online.",
+         "id": "Materi pelatihan yang dirancang untuk karyawan baru yang akan bergabung dengan perusahaan pada bulan Juli tersedia secara daring.",
+         "note": "designed berarti \"yang dirancang\" dan will join ada di bagian who. Predikat utamanya are.",
+         "marks": [
+          {
+           "text": "The training materials",
+           "role": "s"
+          },
+          {
+           "text": "designed for new employees who will join the company in July",
+           "role": "m"
+          },
+          {
+           "text": "are",
+           "role": "v"
+          },
+          {
+           "text": "available",
+           "role": "c"
+          },
+          {
+           "text": "online",
+           "role": "a"
+          }
+         ]
+        },
+        {
+         "en": "The training materials are available.",
+         "id": "Materi pelatihannya tersedia.",
+         "note": "Intinya hanya ini.",
+         "marks": [
+          {
+           "text": "The training materials",
+           "role": "s"
+          },
+          {
+           "text": "are",
+           "role": "v"
+          },
+          {
+           "text": "available",
+           "role": "c"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "heading": "Ringkasan",
+       "body": [
+        "Langkah 1, cari predikat dan kata penghubung. Langkah 2, ambil inti tiap klausa. Langkah 3, pasang lagi keterangan dan pewatasnya.",
+        "Urutannya umumnya sama untuk surel, pengumuman, iklan, dan surat. Yang berbeda hanya letak informasinya: pengumuman sering mulai dari alasan, iklan sering menyimpan syarat di bagian who atau that.",
+        "Awalnya ini terasa lambat. Setelah beberapa kali, matamu akan menangkap predikat dan kata penghubung lebih cepat, dan langkahnya berjalan hampir tanpa disadari."
+       ],
+       "examples": [
+        {
+         "en": "When the renovation is complete, the library will offer a quiet room for students who need a place to study.",
+         "id": "Ketika renovasinya selesai, perpustakaan akan menawarkan ruang tenang untuk pelajar yang membutuhkan tempat belajar.",
+         "note": "Inti klausa induknya \"the library will offer a quiet room\".",
+         "marks": [
+          {
+           "text": "When",
+           "role": "conj"
+          },
+          {
+           "text": "the renovation",
+           "role": "s"
+          },
+          {
+           "text": "is",
+           "role": "v"
+          },
+          {
+           "text": "complete",
+           "role": "c"
+          },
+          {
+           "text": "the library",
+           "role": "s"
+          },
+          {
+           "text": "will offer",
+           "role": "v"
+          },
+          {
+           "text": "a quiet room",
+           "role": "o"
+          },
+          {
+           "text": "for students who need a place to study",
+           "role": "m"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "reading-for-meaning",
+     "title": "Membaca untuk makna (reading for meaning)",
+     "practice": "questiontypes",
+     "parts": [
+      6,
+      7
+     ],
+     "pages": [
+      {
+       "heading": "Dari terjemahan kata per kata ke makna",
+       "body": [
+        "Contoh pertama di bawah bisa diterjemahkan kata demi kata menjadi \"Kami menyesal untuk memberi tahu kamu bahwa posisi itu telah diisi\". Setiap katanya benar, tetapi kamu mungkin masih berpikir: jadi maksudnya apa?",
+        "Di surat balasan lamaran kerja, maknanya sederhana: lamaranmu tidak diterima, karena sudah ada orang lain yang mengisi posisi itu. Inilah **membaca untuk makna (reading for meaning)**: kamu menyimpan pesannya, bukan deretan katanya.",
+        "Cara ini lebih ringan. Pesan yang pendek mudah diingat sampai akhir teks, sedangkan terjemahan yang panjang cepat hilang."
+       ],
+       "examples": [
+        {
+         "en": "We regret to inform you that the position has been filled.",
+         "id": "Dengan menyesal kami memberitahukan bahwa posisi itu sudah terisi.",
+         "note": "Maknanya untuk pelamar: lamaranmu tidak diterima.",
+         "marks": [
+          {
+           "text": "We",
+           "role": "s"
+          },
+          {
+           "text": "regret",
+           "role": "v"
+          },
+          {
+           "text": "to inform you",
+           "role": "o"
+          },
+          {
+           "text": "that",
+           "role": "conj"
+          },
+          {
+           "text": "the position",
+           "role": "s"
+          },
+          {
+           "text": "has been filled",
+           "role": "v"
+          }
+         ]
+        },
+        {
+         "en": "Your subscription is about to expire.",
+         "id": "Langgananmu akan segera berakhir.",
+         "note": "Maknanya: langgananmu hampir habis. Kalau masih mau, perpanjang.",
+         "marks": [
+          {
+           "text": "Your subscription",
+           "role": "s"
+          },
+          {
+           "text": "is about to expire",
+           "role": "v"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "heading": "Simpan \"siapa melakukan apa\"",
+       "body": [
+        "Untuk merangkum satu kalimat, mulai dari intinya: siapa atau apa (subjek, subject), melakukan apa atau bagaimana keadaannya (predikat, verb), dan terhadap apa (objek, object).",
+        "Lalu tambahkan satu keterangan (adverbial) yang paling penting, biasanya kapan, di mana, atau syaratnya. Sisanya cukup kamu ingat letaknya, supaya bisa dilihat lagi saat diperlukan.",
+        "Kalau objeknya berupa rencana, permintaan, atau keputusan, ambil juga isinya secara singkat, karena di situlah pesannya.",
+        "Tulis rangkumannya di kepala dengan bahasa Indonesia yang biasa kamu pakai sehari-hari. Tidak perlu rapi, yang penting pesannya tepat."
+       ],
+       "examples": [
+        {
+         "en": "The city council has approved a plan to build a parking garage next to the central train station by the end of next year.",
+         "id": "Dewan kota telah menyetujui rencana untuk membangun gedung parkir di sebelah stasiun kereta pusat paling lambat akhir tahun depan.",
+         "note": "Rangkumannya: dewan kota setuju membangun gedung parkir dekat stasiun, target akhir tahun depan.",
+         "marks": [
+          {
+           "text": "The city council",
+           "role": "s"
+          },
+          {
+           "text": "has approved",
+           "role": "v"
+          },
+          {
+           "text": "a plan",
+           "role": "o"
+          },
+          {
+           "text": "to build a parking garage next to the central train station",
+           "role": "m"
+          },
+          {
+           "text": "by the end of next year",
+           "role": "a"
+          }
+         ]
+        },
+        {
+         "en": "Mr. Lopez, who has worked in our finance department for fifteen years, will retire in May.",
+         "id": "Mr. Lopez, yang sudah bekerja di departemen keuangan kami selama lima belas tahun, akan pensiun pada bulan Mei.",
+         "note": "Rangkumannya: Mr. Lopez pensiun bulan Mei.",
+         "marks": [
+          {
+           "text": "Mr. Lopez",
+           "role": "s"
+          },
+          {
+           "text": "who has worked in our finance department for fifteen years",
+           "role": "m"
+          },
+          {
+           "text": "will retire",
+           "role": "v"
+          },
+          {
+           "text": "in May",
+           "role": "a"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "heading": "Kata kecil yang membelokkan makna",
+       "body": [
+        "Beberapa kata pendek mengubah arah seluruh pesan. Kalau terlewat, rangkumanmu bisa terbalik.",
+        "But dan however memberi tanda bahwa kabar berikutnya berlawanan, dan sering kali justru itu yang penting. Unless berarti \"kecuali jika\". Only membatasi: hanya itu, bukan yang lain.",
+        "Pola **not ... until** juga perlu perhatian. Secara harfiah \"tidak ... sampai\", tetapi lebih enak dipahami sebagai \"baru ... pada\"."
+       ],
+       "examples": [
+        {
+         "en": "The museum will not open until 10 A.M.",
+         "id": "Museum itu baru akan buka pukul 10 pagi.",
+         "note": "Maknanya: bukanya jam 10, sebelum itu masih tutup.",
+         "marks": [
+          {
+           "text": "The museum",
+           "role": "s"
+          },
+          {
+           "text": "will not open",
+           "role": "v"
+          },
+          {
+           "text": "until 10 A.M.",
+           "role": "a"
+          }
+         ]
+        },
+        {
+         "en": "The tour is free, but visitors must register in advance.",
+         "id": "Turnya gratis, tetapi pengunjung harus mendaftar terlebih dahulu.",
+         "note": "Maknanya: gratis, asal daftar dulu. Bagian setelah but memuat hal yang harus dilakukan.",
+         "marks": [
+          {
+           "text": "The tour",
+           "role": "s"
+          },
+          {
+           "text": "is",
+           "role": "v"
+          },
+          {
+           "text": "free",
+           "role": "c"
+          },
+          {
+           "text": "but",
+           "role": "conj"
+          },
+          {
+           "text": "visitors",
+           "role": "s"
+          },
+          {
+           "text": "must register",
+           "role": "v"
+          },
+          {
+           "text": "in advance",
+           "role": "a"
+          }
+         ]
+        },
+        {
+         "en": "Orders cannot be changed unless you contact us within 24 hours.",
+         "id": "Pesanan tidak bisa diubah kecuali jika kamu menghubungi kami dalam waktu 24 jam.",
+         "note": "Maknanya: masih bisa diubah, asal kamu menghubungi mereka dalam 24 jam.",
+         "marks": [
+          {
+           "text": "Orders",
+           "role": "s"
+          },
+          {
+           "text": "cannot be changed",
+           "role": "v"
+          },
+          {
+           "text": "unless",
+           "role": "conj"
+          },
+          {
+           "text": "you",
+           "role": "s"
+          },
+          {
+           "text": "contact",
+           "role": "v"
+          },
+          {
+           "text": "us",
+           "role": "o"
+          },
+          {
+           "text": "within 24 hours",
+           "role": "a"
+          }
+         ]
+        },
+        {
+         "en": "The sale ends on Friday. However, members may shop until Sunday.",
+         "id": "Obralnya berakhir hari Jumat. Namun, anggota boleh berbelanja sampai hari Minggu.",
+         "note": "Maknanya: anggota mendapat tambahan dua hari.",
+         "marks": [
+          {
+           "text": "The sale",
+           "role": "s"
+          },
+          {
+           "text": "ends",
+           "role": "v"
+          },
+          {
+           "text": "on Friday",
+           "role": "a"
+          },
+          {
+           "text": "However",
+           "role": "conj"
+          },
+          {
+           "text": "members",
+           "role": "s"
+          },
+          {
+           "text": "may shop",
+           "role": "v"
+          },
+          {
+           "text": "until Sunday",
+           "role": "a"
+          }
+         ]
+        },
+        {
+         "en": "The coupon is valid only on weekdays.",
+         "id": "Kupon itu hanya berlaku pada hari kerja.",
+         "note": "Maknanya: Sabtu dan Minggu kuponnya tidak bisa dipakai.",
+         "marks": [
+          {
+           "text": "The coupon",
+           "role": "s"
+          },
+          {
+           "text": "is",
+           "role": "v"
+          },
+          {
+           "text": "valid",
+           "role": "c"
+          },
+          {
+           "text": "only on weekdays",
+           "role": "a"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "heading": "Permintaan dan kewajiban dalam kalimat resmi",
+       "body": [
+        "Selain kalimat perintah dengan Please, surel bisnis sering membungkus permintaan dengan kalimat halus yang panjang, padahal maksudnya pendek.",
+        "We would appreciate it if you could ... berarti \"tolong ...\". You are invited to ... berarti \"silakan datang atau ikut\". Employees are required to ... berarti \"karyawan wajib ...\".",
+        "Saat merangkum, buka bungkusnya dan simpan tindakan yang diminta. Tindakan ini sering menjadi hal yang ditanyakan tentang sebuah surel."
+       ],
+       "examples": [
+        {
+         "en": "We would appreciate it if you could return the signed form by Friday.",
+         "id": "Kami akan sangat menghargai jika kamu bisa mengembalikan formulir yang sudah ditandatangani paling lambat hari Jumat.",
+         "note": "Maknanya: tolong kembalikan formulirnya sebelum Jumat berakhir.",
+         "marks": [
+          {
+           "text": "We",
+           "role": "s"
+          },
+          {
+           "text": "would appreciate",
+           "role": "v"
+          },
+          {
+           "text": "it",
+           "role": "o"
+          },
+          {
+           "text": "if",
+           "role": "conj"
+          },
+          {
+           "text": "you",
+           "role": "s"
+          },
+          {
+           "text": "could return",
+           "role": "v"
+          },
+          {
+           "text": "the signed form",
+           "role": "o"
+          },
+          {
+           "text": "by Friday",
+           "role": "a"
+          }
+         ]
+        },
+        {
+         "en": "All employees are required to attend the safety workshop on June 3.",
+         "id": "Semua karyawan wajib menghadiri lokakarya keselamatan pada 3 Juni.",
+         "note": "Maknanya: semua karyawan harus datang tanggal 3 Juni.",
+         "marks": [
+          {
+           "text": "All employees",
+           "role": "s"
+          },
+          {
+           "text": "are required",
+           "role": "v"
+          },
+          {
+           "text": "to attend the safety workshop",
+           "role": "c"
+          },
+          {
+           "text": "on June 3",
+           "role": "a"
+          }
+         ]
+        },
+        {
+         "en": "You are invited to join us for dinner after the conference.",
+         "id": "Kamu diundang untuk makan malam bersama kami setelah konferensi.",
+         "note": "Maknanya: silakan ikut makan malam sesudah konferensi.",
+         "marks": [
+          {
+           "text": "You",
+           "role": "s"
+          },
+          {
+           "text": "are invited",
+           "role": "v"
+          },
+          {
+           "text": "to join us for dinner",
+           "role": "c"
+          },
+          {
+           "text": "after the conference",
+           "role": "a"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "heading": "Ada kata yang tidak kamu kenal",
+       "body": [
+        "Bertemu kata asing di tengah kalimat itu wajar. Yang membuat bacaan macet biasanya bukan katanya, tetapi berhentinya.",
+        "Lihat dulu tugas kata itu. Kalau ia berada di pewatas (modifier) atau keterangan, intinya sering tetap terbaca tanpa kata itu. Lanjutkan saja.",
+        "Kalau kata itu memang di bagian inti, pakai kata di sekitarnya untuk memperkirakan artinya secara kasar. Arti kasar seperti \"sesuatu yang buruk\" atau \"sejenis alat\" sering sudah cukup untuk meneruskan."
+       ],
+       "examples": [
+        {
+         "en": "The outdoor concert has been moved to Saturday because of inclement weather.",
+         "id": "Konser luar ruangan itu dipindahkan ke hari Sabtu karena cuaca buruk.",
+         "note": "inclement mungkin asing. Tanpa kata itu pun pesannya terbaca: konser pindah ke Sabtu karena cuaca.",
+         "marks": [
+          {
+           "text": "The outdoor concert",
+           "role": "s"
+          },
+          {
+           "text": "has been moved",
+           "role": "v"
+          },
+          {
+           "text": "to Saturday",
+           "role": "a"
+          },
+          {
+           "text": "because of inclement weather",
+           "role": "a"
+          }
+         ]
+        },
+        {
+         "en": "The technician replaced the faulty valve, so the machine is working again.",
+         "id": "Teknisi itu mengganti katup yang rusak, jadi mesinnya berfungsi lagi.",
+         "note": "Diganti lalu mesinnya jalan lagi, jadi faulty bisa dipahami sebagai \"rusak\". valve cukup dipahami sebagai bagian mesin.",
+         "marks": [
+          {
+           "text": "The technician",
+           "role": "s"
+          },
+          {
+           "text": "replaced",
+           "role": "v"
+          },
+          {
+           "text": "the faulty valve",
+           "role": "o"
+          },
+          {
+           "text": "so",
+           "role": "conj"
+          },
+          {
+           "text": "the machine",
+           "role": "s"
+          },
+          {
+           "text": "is working",
+           "role": "v"
+          },
+          {
+           "text": "again",
+           "role": "a"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "heading": "Dari kalimat ke seluruh teks",
+       "body": [
+        "Rangkuman tiap kalimat bisa disatukan menjadi rangkuman paragraf. Tiga contoh di bawah adalah satu pesan pendek yang berurutan dari pengelola gedung.",
+        "Kalau disatukan: air akan mati Rabu pagi, jadi siapkan air sebelumnya, dan hubungi pengelola kalau ada pertanyaan. Satu kalimat Indonesia sudah mewakili seluruh pesan."
+       ],
+       "examples": [
+        {
+         "en": "The water supply to all apartments in the building will be turned off on Wednesday from 8 A.M. to noon for pipe repairs.",
+         "id": "Pasokan air ke semua apartemen di gedung ini akan dimatikan pada hari Rabu dari pukul 8 pagi sampai tengah hari untuk perbaikan pipa.",
+         "note": "Rangkumannya: air mati Rabu pagi.",
+         "marks": [
+          {
+           "text": "The water supply",
+           "role": "s"
+          },
+          {
+           "text": "to all apartments in the building",
+           "role": "m"
+          },
+          {
+           "text": "will be turned off",
+           "role": "v"
+          },
+          {
+           "text": "on Wednesday from 8 A.M. to noon",
+           "role": "a"
+          },
+          {
+           "text": "for pipe repairs",
+           "role": "a"
+          }
+         ]
+        },
+        {
+         "en": "We recommend that residents store enough water for drinking and cooking on Tuesday evening.",
+         "id": "Kami menyarankan agar penghuni menyimpan air yang cukup untuk minum dan memasak pada hari Selasa malam.",
+         "note": "Rangkumannya: siapkan air Selasa malam.",
+         "marks": [
+          {
+           "text": "We",
+           "role": "s"
+          },
+          {
+           "text": "recommend",
+           "role": "v"
+          },
+          {
+           "text": "that",
+           "role": "conj"
+          },
+          {
+           "text": "residents",
+           "role": "s"
+          },
+          {
+           "text": "store",
+           "role": "v"
+          },
+          {
+           "text": "enough water",
+           "role": "o"
+          },
+          {
+           "text": "for drinking and cooking",
+           "role": "m"
+          },
+          {
+           "text": "on Tuesday evening",
+           "role": "a"
+          }
+         ]
+        },
+        {
+         "en": "If you have any questions, please contact the management office on the first floor.",
+         "id": "Jika ada pertanyaan, silakan hubungi kantor pengelola di lantai satu.",
+         "note": "Rangkumannya: ada pertanyaan, hubungi pengelola.",
+         "marks": [
+          {
+           "text": "If",
+           "role": "conj"
+          },
+          {
+           "text": "you",
+           "role": "s"
+          },
+          {
+           "text": "have",
+           "role": "v"
+          },
+          {
+           "text": "any questions",
+           "role": "o"
+          },
+          {
+           "text": "contact",
+           "role": "v"
+          },
+          {
+           "text": "the management office",
+           "role": "o"
+          },
+          {
+           "text": "on the first floor",
+           "role": "a"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "heading": "Pesan sama, kata berbeda",
+       "body": [
+        "Satu pesan bisa ditulis dengan kata yang berbeda. Ini disebut **parafrase (paraphrase)**.",
+        "Di Part 7, pilihan jawaban sering berupa parafrase dari teksnya. Kalau yang kamu cari hanya kata yang sama persis, jawaban yang tepat bisa terlewat. Kalau yang kamu simpan maknanya, keduanya terasa sama.",
+        "Dua kalimat di bawah menunjukkan hal itu. Kalimat pertama seperti di pengumuman, kalimat kedua seperti di pilihan jawaban. Kata utamanya berbeda, tetapi rangkumannya satu: air mati Rabu pagi."
+       ],
+       "examples": [
+        {
+         "en": "The water supply will be turned off on Wednesday from 8 A.M. to noon.",
+         "id": "Pasokan air akan dimatikan pada hari Rabu dari pukul 8 pagi sampai tengah hari.",
+         "note": "Kalimat di teks: turned off = dimatikan.",
+         "marks": [
+          {
+           "text": "The water supply",
+           "role": "s"
+          },
+          {
+           "text": "will be turned off",
+           "role": "v"
+          },
+          {
+           "text": "on Wednesday from 8 A.M. to noon",
+           "role": "a"
+          }
+         ]
+        },
+        {
+         "en": "Water service will be interrupted on Wednesday morning.",
+         "id": "Layanan air akan terhenti sementara pada hari Rabu pagi.",
+         "note": "Parafrasenya: will be interrupted = akan terhenti sementara, dan 8 A.M. to noon menjadi morning.",
+         "marks": [
+          {
+           "text": "Water service",
+           "role": "s"
+          },
+          {
+           "text": "will be interrupted",
+           "role": "v"
+          },
+          {
+           "text": "on Wednesday morning",
+           "role": "a"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "heading": "Ringkasan",
+       "body": [
+        "Temukan inti kalimatnya, lalu ucapkan dalam hati dengan bahasa Indonesiamu sendiri: siapa melakukan apa, ditambah satu keterangan terpenting.",
+        "Jaga kata yang membelokkan makna, seperti not, but, unless, dan only. Buka bungkus kalimat sopan sampai terlihat tindakan yang diminta. Kata asing di bagian tambahan umumnya boleh dilewati dulu.",
+        "Kamu tetap boleh kembali ke teks untuk mencari tanggal, harga, atau nama. Rangkuman memberimu peta, dan teksnya tetap ada untuk rinciannya."
+       ],
+       "examples": [
+        {
+         "en": "Although the new branch opened only three months ago, it has already attracted more customers than any other branch in the region.",
+         "id": "Meskipun cabang baru itu baru dibuka tiga bulan lalu, cabang itu sudah menarik lebih banyak pelanggan daripada cabang lain mana pun di wilayah tersebut.",
+         "note": "Rangkumannya: cabang baru ini paling ramai di wilayahnya, padahal baru tiga bulan buka.",
+         "marks": [
+          {
+           "text": "Although",
+           "role": "conj"
+          },
+          {
+           "text": "the new branch",
+           "role": "s"
+          },
+          {
+           "text": "opened",
+           "role": "v"
+          },
+          {
+           "text": "only three months ago",
+           "role": "a"
+          },
+          {
+           "text": "it",
+           "role": "s"
+          },
+          {
+           "text": "has",
+           "role": "v"
+          },
+          {
+           "text": "already",
+           "role": "a"
+          },
+          {
+           "text": "attracted",
+           "role": "v"
+          },
+          {
+           "text": "more customers",
+           "role": "o"
+          },
+          {
+           "text": "than any other branch in the region",
+           "role": "m"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

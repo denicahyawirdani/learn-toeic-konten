@@ -1,0 +1,1755 @@
+{
+  "insight": [
+    {
+      "id": "tense",
+      "title": "Tense (verb tenses)",
+      "topics": [
+        {
+          "id": "future-simple",
+          "title": "Akan (future with will)",
+          "practice": "future",
+          "parts": [
+            5,
+            6
+          ],
+          "pages": [
+            {
+              "heading": "Apa itu future dengan will?",
+              "body": [
+                "Bandingkan dua kalimat ini: \"Ms. Lee reviews the budget every month.\" dan \"Ms. Lee will review the budget tomorrow.\" Yang pertama bercerita tentang kebiasaan. Yang kedua bercerita tentang sesuatu yang belum terjadi.",
+                "Penandanya adalah **will**, kata kerja bantu (auxiliary verb) yang diletakkan di depan kata kerja (verb) untuk membicarakan masa depan. Pola ini biasa disebut **future dengan will (future simple)**.",
+                "Garis waktunya: lampau → sekarang (kamu bicara di sini) → nanti (kejadiannya di sini). Jadi kejadiannya masih ada di depan."
+              ],
+              "examples": [
+                {
+                  "en": "Ms. Lee reviews the budget every month.",
+                  "id": "Bu Lee meninjau anggaran setiap bulan.",
+                  "note": "reviews: kebiasaan, bukan khusus masa depan",
+                  "marks": [
+                    {
+                      "text": "reviews",
+                      "role": "v"
+                    }
+                  ]
+                },
+                {
+                  "en": "Ms. Lee will review the budget tomorrow.",
+                  "id": "Bu Lee akan meninjau anggaran besok.",
+                  "note": "will review: belum terjadi, terjadinya besok",
+                  "marks": [
+                    {
+                      "text": "will review",
+                      "role": "v"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "Bentuknya: will + bentuk dasar",
+              "body": [
+                "Setelah will, kata kerjanya memakai **bentuk dasar (base form)**, yaitu bentuk polos seperti di kamus: send, arrive, be. Tidak ada tambahan -s, -ed, -ing, atau to, siapa pun subjeknya (subject, yaitu pelaku di depan kata kerja).",
+                "Positif: subjek + will + bentuk dasar. Negatif: subjek + will not (disingkat won't) + bentuk dasar. Pertanyaan: will + subjek + bentuk dasar.",
+                "Kalau yang mengikuti will bukan tindakan melainkan kata sifat (adjective) seperti ready, pakai will be. Be adalah bentuk dasar dari am, is, dan are. Bahasa Indonesia cukup berkata \"akan siap\", tetapi bahasa Inggris perlu be: will be ready."
+              ],
+              "examples": [
+                {
+                  "en": "The supplier will send the samples on Monday.",
+                  "id": "Pemasok akan mengirim sampelnya pada hari Senin.",
+                  "note": "send tetap polos walau subjeknya tunggal",
+                  "marks": [
+                    {
+                      "text": "will send",
+                      "role": "v"
+                    }
+                  ]
+                },
+                {
+                  "en": "The store will not open on Sunday.",
+                  "id": "Toko itu tidak akan buka pada hari Minggu.",
+                  "note": "not diletakkan setelah will",
+                  "marks": [
+                    {
+                      "text": "will not open",
+                      "role": "v"
+                    }
+                  ]
+                },
+                {
+                  "en": "Will the manager attend the meeting?",
+                  "id": "Apakah manajer akan menghadiri rapat itu?",
+                  "note": "will pindah ke depan subjek",
+                  "marks": [
+                    {
+                      "text": "Will",
+                      "role": "v"
+                    },
+                    {
+                      "text": "attend",
+                      "role": "v"
+                    }
+                  ]
+                },
+                {
+                  "en": "The report will be ready by noon.",
+                  "id": "Laporan itu akan siap paling lambat tengah hari.",
+                  "note": "ready adalah kata sifat, jadi perlu be",
+                  "marks": [
+                    {
+                      "text": "will be",
+                      "role": "v"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "Dipakai untuk keputusan saat bicara dan tawaran",
+              "body": [
+                "Bayangkan telepon kantor berdering dan kamu berkata, \"I'll get it.\" Kamu tidak merencanakannya dari tadi pagi. Kamu memutuskannya saat itu juga. Untuk keputusan mendadak seperti ini, umumnya dipakai will.",
+                "Tawaran bantuan bekerja dengan cara yang sama: kamu melihat orang butuh bantuan, lalu saat itu juga kamu menawarkan diri. Dalam percakapan, will setelah kata ganti (pronoun) biasanya disingkat: I'll, we'll, she'll."
+              ],
+              "examples": [
+                {
+                  "en": "The printer is out of paper. I'll get some.",
+                  "id": "Printernya kehabisan kertas. Saya ambilkan.",
+                  "note": "keputusan muncul saat bicara; bahasa Indonesianya wajar tanpa \"akan\"",
+                  "marks": [
+                    {
+                      "text": "'ll get",
+                      "role": "v"
+                    }
+                  ]
+                },
+                {
+                  "en": "That box looks heavy. I'll help you with it.",
+                  "id": "Kotak itu kelihatannya berat. Saya bantu, ya.",
+                  "note": "tawaran bantuan",
+                  "marks": [
+                    {
+                      "text": "'ll help",
+                      "role": "v"
+                    }
+                  ]
+                },
+                {
+                  "en": "We'll take the larger conference room, please.",
+                  "id": "Kami ambil ruang rapat yang lebih besar saja.",
+                  "note": "memilih di tempat, misalnya saat memesan ruangan",
+                  "marks": [
+                    {
+                      "text": "'ll take",
+                      "role": "v"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "Dipakai untuk prediksi, janji, dan pengumuman",
+              "body": [
+                "**Prediksi (prediction)** adalah perkiraan tentang masa depan. Will cocok untuk perkiraan yang datang dari pendapat atau pengetahuanmu. Sering ada petunjuk seperti I think (menurut saya), probably (mungkin), atau expect (memperkirakan) di dekatnya.",
+                "**Janji (promise)** adalah kesanggupan kepada orang lain. Surel layanan pelanggan penuh dengan will jenis ini.",
+                "Will juga umum dipakai di pengumuman resmi, walaupun acaranya sudah lama direncanakan. Jadi will tidak terbatas pada keputusan mendadak."
+              ],
+              "examples": [
+                {
+                  "en": "Analysts think that sales will increase next year.",
+                  "id": "Para analis berpendapat penjualan akan naik tahun depan.",
+                  "note": "prediksi; petunjuknya think",
+                  "marks": [
+                    {
+                      "text": "will increase",
+                      "role": "v"
+                    }
+                  ]
+                },
+                {
+                  "en": "We will refund the full amount within five days.",
+                  "id": "Kami akan mengembalikan seluruh uangnya dalam lima hari.",
+                  "note": "janji kepada pelanggan",
+                  "marks": [
+                    {
+                      "text": "will refund",
+                      "role": "v"
+                    }
+                  ]
+                },
+                {
+                  "en": "The workshop will take place in Room 302.",
+                  "id": "Lokakarya itu akan berlangsung di Ruang 302.",
+                  "note": "informasi resmi di pengumuman",
+                  "marks": [
+                    {
+                      "text": "will take place",
+                      "role": "v"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "Penanda waktu yang sering menemani",
+              "body": [
+                "Karena kejadiannya di depan, will sering ditemani keterangan waktu (time expression) masa depan: tomorrow (besok), next week (minggu depan), soon (segera), later today (nanti hari ini), in two days (dua hari lagi).",
+                "Perhatikan in two days. Dengan masa depan, in + lama waktu umumnya berarti \"sekian waktu dari sekarang\", bukan \"di dalam\". Within two days sedikit berbeda: batasnya paling lama dua hari, boleh lebih cepat."
+              ],
+              "examples": [
+                {
+                  "en": "The new branch will open next month.",
+                  "id": "Cabang baru itu akan buka bulan depan.",
+                  "note": "next month menunjuk masa depan",
+                  "marks": [
+                    {
+                      "text": "will open",
+                      "role": "v"
+                    }
+                  ]
+                },
+                {
+                  "en": "The technician will arrive in two hours.",
+                  "id": "Teknisi itu akan tiba dua jam lagi.",
+                  "note": "in two hours: dua jam dari sekarang",
+                  "marks": [
+                    {
+                      "text": "will arrive",
+                      "role": "v"
+                    }
+                  ]
+                },
+                {
+                  "en": "We will contact you soon.",
+                  "id": "Kami akan segera menghubungi Anda.",
+                  "note": "soon: sebentar lagi",
+                  "marks": [
+                    {
+                      "text": "will contact",
+                      "role": "v"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "Jebakan: will setelah if dan when",
+              "body": [
+                "Dalam bahasa Indonesia kamu bisa berkata, \"Kalau dia akan datang, kita mulai.\" Dalam bahasa Inggris, bagian yang dimulai if (jika), when (ketika), before (sebelum), after (sesudah), atau as soon as (begitu) umumnya memakai present simple (bentuk kini biasa: send, sends), walaupun maksudnya masa depan. Will cukup muncul di bagian satunya.",
+                "Alasannya, bagian if atau when hanya menyebut syarat atau waktunya. Will di bagian utama sudah memberi tahu bahwa semuanya terjadi nanti."
+              ],
+              "examples": [
+                {
+                  "en": "When the client arrives, we will start the presentation.",
+                  "id": "Ketika klien tiba, kami akan memulai presentasinya.",
+                  "note": "arrives, bukan will arrive; will ada di bagian utama",
+                  "marks": [
+                    {
+                      "text": "arrives",
+                      "role": "v"
+                    },
+                    {
+                      "text": "will start",
+                      "role": "v"
+                    }
+                  ]
+                },
+                {
+                  "en": "If it rains, the company will move the event indoors.",
+                  "id": "Jika hujan, perusahaan akan memindahkan acaranya ke dalam ruangan.",
+                  "note": "rains, bukan will rain",
+                  "marks": [
+                    {
+                      "text": "rains",
+                      "role": "v"
+                    },
+                    {
+                      "text": "will move",
+                      "role": "v"
+                    }
+                  ]
+                },
+                {
+                  "en": "As soon as we receive the payment, we will ship the order.",
+                  "id": "Begitu kami menerima pembayarannya, kami akan mengirim pesanannya.",
+                  "note": "receive, bukan will receive",
+                  "marks": [
+                    {
+                      "text": "receive",
+                      "role": "v"
+                    },
+                    {
+                      "text": "will ship",
+                      "role": "v"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "Pengecualian: when = kapan, if = apakah",
+              "body": [
+                "Ada kalimat yang kelihatannya melanggar aturan tadi: \"I don't know when he will arrive.\" Padahal kalimat ini benar. Di sini when berarti \"kapan\", dan bagian when adalah isi dari hal yang tidak diketahui.",
+                "If juga begitu. Setelah know (tahu), ask (bertanya), atau wonder (bertanya-tanya), if bisa berarti \"apakah\", dan will boleh mengikutinya.",
+                "Cara membedakannya: coba terjemahkan. Kalau artinya \"ketika\" atau \"jika\", umumnya tanpa will. Kalau artinya \"kapan\" atau \"apakah\", will boleh dipakai untuk masa depan."
+              ],
+              "examples": [
+                {
+                  "en": "I don't know when the shipment will arrive.",
+                  "id": "Saya tidak tahu kapan kirimannya akan tiba.",
+                  "note": "when = kapan, jadi will benar",
+                  "marks": [
+                    {
+                      "text": "don't know",
+                      "role": "v"
+                    },
+                    {
+                      "text": "will arrive",
+                      "role": "v"
+                    }
+                  ]
+                },
+                {
+                  "en": "I will call you when the shipment arrives.",
+                  "id": "Saya akan menelepon Anda ketika kirimannya tiba.",
+                  "note": "when = ketika, jadi arrives tanpa will",
+                  "marks": [
+                    {
+                      "text": "will call",
+                      "role": "v"
+                    },
+                    {
+                      "text": "arrives",
+                      "role": "v"
+                    }
+                  ]
+                },
+                {
+                  "en": "I wonder if the manager will attend the meeting tomorrow.",
+                  "id": "Saya bertanya-tanya apakah manajer akan menghadiri rapat besok.",
+                  "note": "if = apakah, jadi will boleh",
+                  "marks": [
+                    {
+                      "text": "wonder",
+                      "role": "v"
+                    },
+                    {
+                      "text": "will attend",
+                      "role": "v"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "Ringkasan",
+              "body": [
+                "Will + bentuk dasar menempatkan kejadian di masa depan. Pemakaian utamanya: keputusan saat bicara, tawaran, prediksi, janji, dan informasi resmi.",
+                "Setelah will, jaga kata kerjanya tetap polos: will send, bukan will sends atau will to send. Sebelum kata sifat, ingat be: will be late.",
+                "Bagian if (jika) atau when (ketika) yang menyebut syarat atau waktu umumnya memakai present simple. Satu hal lagi: \"akan\" tidak otomatis menjadi will. Rencana dan jadwal punya bentuk lain, dan itu isi Bahasan berikutnya."
+              ],
+              "examples": [
+                {
+                  "en": "I'll call the hotel now.",
+                  "id": "Saya telepon hotelnya sekarang.",
+                  "note": "keputusan saat bicara",
+                  "marks": [
+                    {
+                      "text": "'ll call",
+                      "role": "v"
+                    }
+                  ]
+                },
+                {
+                  "en": "The flight will probably be late.",
+                  "id": "Penerbangannya mungkin akan terlambat.",
+                  "note": "prediksi; be muncul karena late kata sifat",
+                  "marks": [
+                    {
+                      "text": "will",
+                      "role": "v"
+                    },
+                    {
+                      "text": "be",
+                      "role": "v"
+                    }
+                  ]
+                },
+                {
+                  "en": "If you order today, we will ship it tomorrow.",
+                  "id": "Jika Anda memesan hari ini, kami akan mengirimnya besok.",
+                  "note": "if + present simple, bagian utama + will",
+                  "marks": [
+                    {
+                      "text": "order",
+                      "role": "v"
+                    },
+                    {
+                      "text": "will ship",
+                      "role": "v"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "future-plans",
+          "title": "Rencana dan jadwal (be going to and present for the future)",
+          "practice": "future",
+          "parts": [
+            5,
+            6
+          ],
+          "pages": [
+            {
+              "heading": "\"Akan\" punya lebih dari satu bentuk",
+              "body": [
+                "Bandingkan: \"I'll call the client.\" dan \"I'm going to call the client.\" Terjemahannya bisa sama-sama \"Saya akan menelepon klien itu\". Bedanya ada pada kapan keputusan itu dibuat.",
+                "Dengan will, keputusannya biasanya baru muncul saat bicara. Dengan **be going to**, niatnya sudah ada sebelum kamu bicara.",
+                "Garis waktunya: niat dibuat → sekarang (kamu bicara) → nanti dikerjakan. Selain be going to, ada dua bentuk kini yang juga bisa dipakai untuk masa depan: present continuous (am/is/are + bentuk -ing) dan present simple (bentuk kini biasa: send, sends). Kita bahas satu per satu."
+              ],
+              "examples": [
+                {
+                  "en": "The client is waiting. I'll call her now.",
+                  "id": "Kliennya sedang menunggu. Saya telepon sekarang.",
+                  "note": "baru diputuskan setelah tahu keadaannya",
+                  "marks": [
+                    {
+                      "text": "is waiting",
+                      "role": "v"
+                    },
+                    {
+                      "text": "'ll call",
+                      "role": "v"
+                    }
+                  ]
+                },
+                {
+                  "en": "I'm going to call the client after lunch.",
+                  "id": "Saya akan menelepon klien itu setelah makan siang.",
+                  "note": "niatnya sudah ada sebelum bicara",
+                  "marks": [
+                    {
+                      "text": "'m going to call",
+                      "role": "v"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "Be going to: bentuk dan rencana",
+              "body": [
+                "Rumusnya: subjek (subject) + am/is/are + going to + **bentuk dasar (base form)**. Be mengikuti subjek: I am, she is, they are. Negatifnya menambahkan not setelah be, dan pertanyaannya memindahkan be ke depan.",
+                "Pakai pola ini untuk **niat atau rencana (intention)**: hal yang sudah kamu putuskan untuk dilakukan. Pengaturannya, misalnya tiket atau jam, belum tentu sudah ada.",
+                "Going di sini tidak berarti \"pergi\". Seluruh going to bekerja sebagai penanda \"akan\"."
+              ],
+              "examples": [
+                {
+                  "en": "The company is going to hire ten new employees.",
+                  "id": "Perusahaan itu akan merekrut sepuluh karyawan baru.",
+                  "note": "is mengikuti the company",
+                  "marks": [
+                    {
+                      "text": "is going to hire",
+                      "role": "v"
+                    }
+                  ]
+                },
+                {
+                  "en": "We are not going to renew the contract.",
+                  "id": "Kami tidak akan memperpanjang kontrak itu.",
+                  "note": "keputusan sudah diambil",
+                  "marks": [
+                    {
+                      "text": "are not going to renew",
+                      "role": "v"
+                    }
+                  ]
+                },
+                {
+                  "en": "Are you going to apply for the position?",
+                  "id": "Apakah kamu akan melamar posisi itu?",
+                  "note": "are pindah ke depan subjek",
+                  "marks": [
+                    {
+                      "text": "Are",
+                      "role": "v"
+                    },
+                    {
+                      "text": "going to apply",
+                      "role": "v"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "Be going to: ada tandanya sekarang",
+              "body": [
+                "Be going to juga dipakai untuk prediksi yang buktinya sudah terlihat. Langit gelap, antrean panjang, atau jarum jam bisa menjadi tandanya.",
+                "Bandingkan dengan will, yang cocok untuk perkiraan dari pendapat. Batas ini tidak kaku. Dalam banyak prediksi keduanya wajar, tetapi be going to terasa lebih pas saat tandanya ada di depan mata."
+              ],
+              "examples": [
+                {
+                  "en": "Look at those clouds. It's going to rain.",
+                  "id": "Lihat awan itu. Sebentar lagi hujan.",
+                  "note": "tandanya terlihat: awan",
+                  "marks": [
+                    {
+                      "text": "'s going to rain",
+                      "role": "v"
+                    }
+                  ]
+                },
+                {
+                  "en": "The traffic isn't moving. We're going to be late.",
+                  "id": "Lalu lintasnya tidak bergerak. Kita bakal terlambat.",
+                  "note": "tandanya macet; be muncul karena late kata sifat",
+                  "marks": [
+                    {
+                      "text": "'re going to be",
+                      "role": "v"
+                    }
+                  ]
+                },
+                {
+                  "en": "I think the new product will be popular.",
+                  "id": "Menurut saya produk baru itu akan disukai.",
+                  "note": "pendapat, jadi will wajar",
+                  "marks": [
+                    {
+                      "text": "will be",
+                      "role": "v"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "Present continuous: janji temu yang sudah diatur",
+              "body": [
+                "**Present continuous (am/is/are + bentuk -ing)** mungkin sudah kamu kenal untuk kegiatan yang sedang berlangsung. Bentuk yang sama dipakai untuk **pengaturan (arrangement)** di masa depan: orangnya sudah dihubungi, harinya sudah ditentukan, atau tiketnya sudah dibeli.",
+                "Supaya jelas bahwa maksudnya nanti, biasanya ada keterangan waktu masa depan atau konteks yang menunjukkannya. \"I'm meeting the client.\" bisa berarti sedang bertemu. \"I'm meeting the client on Friday.\" umumnya berarti janji hari Jumat nanti."
+              ],
+              "examples": [
+                {
+                  "en": "I'm meeting the client on Friday at ten.",
+                  "id": "Saya akan bertemu klien itu hari Jumat pukul sepuluh.",
+                  "note": "janji sudah dibuat dengan orangnya",
+                  "marks": [
+                    {
+                      "text": "'m meeting",
+                      "role": "v"
+                    }
+                  ]
+                },
+                {
+                  "en": "Mr. Tanaka is flying to Singapore tomorrow.",
+                  "id": "Pak Tanaka akan terbang ke Singapura besok.",
+                  "note": "perjalanan sudah diatur",
+                  "marks": [
+                    {
+                      "text": "is flying",
+                      "role": "v"
+                    }
+                  ]
+                },
+                {
+                  "en": "We are interviewing two candidates this afternoon.",
+                  "id": "Kami akan mewawancarai dua kandidat sore ini.",
+                  "note": "jadwal wawancara sudah disepakati",
+                  "marks": [
+                    {
+                      "text": "are interviewing",
+                      "role": "v"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "Present simple: jadwal tetap",
+              "body": [
+                "Kereta, pesawat, toko, dan acara resmi berjalan menurut **jadwal tetap (timetable)**. Untuk hal seperti ini, bahasa Inggris sering memakai present simple, walaupun kejadiannya besok.",
+                "Cara membayangkannya: jadwal itu fakta yang tertulis sekarang. Kata kerja yang sering muncul adalah leave (berangkat), arrive (tiba), open (buka), close (tutup), start (mulai), dan end (berakhir).",
+                "Will juga wajar di sini: \"The train will leave at 6:00.\" Jadi present simple untuk jadwal adalah pilihan yang lazim, bukan satu-satunya."
+              ],
+              "examples": [
+                {
+                  "en": "The train leaves at 6:00 tomorrow morning.",
+                  "id": "Keretanya berangkat pukul 6.00 besok pagi.",
+                  "note": "jadwal kereta; leaves memakai -s",
+                  "marks": [
+                    {
+                      "text": "leaves",
+                      "role": "v"
+                    }
+                  ]
+                },
+                {
+                  "en": "The conference starts next Monday.",
+                  "id": "Konferensinya dimulai Senin depan.",
+                  "note": "jadwal acara resmi",
+                  "marks": [
+                    {
+                      "text": "starts",
+                      "role": "v"
+                    }
+                  ]
+                },
+                {
+                  "en": "My flight arrives in Jakarta at noon on Tuesday.",
+                  "id": "Penerbangan saya tiba di Jakarta pada hari Selasa pukul dua belas siang.",
+                  "note": "jadwal penerbangan",
+                  "marks": [
+                    {
+                      "text": "arrives",
+                      "role": "v"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "Jebakan: be yang hilang",
+              "body": [
+                "\"I going to visit the factory\" salah karena am hilang. Dalam bahasa Indonesia \"akan\" cukup satu kata, jadi be mudah terlewat. Dalam bahasa Inggris, going to butuh am, is, atau are di depannya.",
+                "Hal yang sama berlaku untuk present continuous: \"She meeting the client tomorrow\" kurang is."
+              ],
+              "examples": [
+                {
+                  "en": "I am going to visit the factory next week.",
+                  "id": "Saya akan mengunjungi pabrik itu minggu depan.",
+                  "note": "am wajib ada sebelum going to",
+                  "marks": [
+                    {
+                      "text": "am going to visit",
+                      "role": "v"
+                    }
+                  ]
+                },
+                {
+                  "en": "She is meeting the client tomorrow.",
+                  "id": "Dia akan bertemu klien itu besok.",
+                  "note": "is wajib ada sebelum meeting",
+                  "marks": [
+                    {
+                      "text": "is meeting",
+                      "role": "v"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "Jebakan: memilih bentuk \"akan\" yang kurang pas",
+              "body": [
+                "Setiap \"akan\" mudah langsung diterjemahkan menjadi will. Kalau rencananya sudah ada sebelum kamu bicara, be going to atau present continuous biasanya lebih alami.",
+                "Sebaliknya, present simple jangan dipakai untuk rencana pribadi biasa. \"I visit my friend tomorrow\" umumnya terdengar janggal, karena itu bukan jadwal tetap."
+              ],
+              "examples": [
+                {
+                  "en": "I'm going to paint my house this weekend.",
+                  "id": "Saya akan mengecat rumah akhir pekan ini.",
+                  "note": "menjawab pertanyaan tentang rencana; niatnya sudah ada, jadi lebih alami daripada I'll paint",
+                  "marks": [
+                    {
+                      "text": "'m going to paint",
+                      "role": "v"
+                    }
+                  ]
+                },
+                {
+                  "en": "I'm visiting a friend tomorrow.",
+                  "id": "Saya akan mengunjungi teman besok.",
+                  "note": "rencana pribadi yang sudah diatur",
+                  "marks": [
+                    {
+                      "text": "'m visiting",
+                      "role": "v"
+                    }
+                  ]
+                },
+                {
+                  "en": "The museum opens at nine tomorrow.",
+                  "id": "Museum itu buka pukul sembilan besok.",
+                  "note": "jadwal tetap, jadi present simple pas",
+                  "marks": [
+                    {
+                      "text": "opens",
+                      "role": "v"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "Ringkasan",
+              "body": [
+                "Tanyakan dari mana \"akan\" itu berasal. Baru diputuskan saat bicara: will. Sudah diniatkan atau tandanya terlihat: be going to. Sudah diatur dengan orang lain: present continuous. Tertulis di jadwal: present simple.",
+                "Batasnya bisa tumpang tindih, terutama antara be going to dan present continuous. Yang berubah biasanya kesan yang muncul, bukan benar atau salahnya kalimat."
+              ],
+              "examples": [
+                {
+                  "en": "I'll take the bus.",
+                  "id": "Saya naik bus saja.",
+                  "note": "baru diputuskan",
+                  "marks": [
+                    {
+                      "text": "'ll take",
+                      "role": "v"
+                    }
+                  ]
+                },
+                {
+                  "en": "I'm going to take the bus this week.",
+                  "id": "Saya akan naik bus minggu ini.",
+                  "note": "sudah diniatkan",
+                  "marks": [
+                    {
+                      "text": "'m going to take",
+                      "role": "v"
+                    }
+                  ]
+                },
+                {
+                  "en": "I'm taking the 8:30 bus to Bandung tomorrow.",
+                  "id": "Saya akan naik bus pukul 8.30 ke Bandung besok.",
+                  "note": "sudah diatur, misalnya tiketnya sudah ada",
+                  "marks": [
+                    {
+                      "text": "'m taking",
+                      "role": "v"
+                    }
+                  ]
+                },
+                {
+                  "en": "The bus leaves at 8:30.",
+                  "id": "Busnya berangkat pukul 8.30.",
+                  "note": "jadwal bus",
+                  "marks": [
+                    {
+                      "text": "leaves",
+                      "role": "v"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "future-continuous",
+          "title": "Akan sedang berlangsung (future continuous)",
+          "practice": "future",
+          "parts": [
+            5,
+            6
+          ],
+          "pages": [
+            {
+              "heading": "Apa itu future continuous?",
+              "body": [
+                "Bandingkan: \"We will start the meeting at ten.\" dan \"We will be having a meeting at ten.\" Kalimat pertama berkata rapatnya dimulai pukul sepuluh. Kalimat kedua biasanya berarti pada pukul sepuluh rapatnya sedang berjalan.",
+                "Bentuk kedua disebut **future continuous**. Ia memotret satu titik di masa depan dan menunjukkan kegiatan yang sedang berlangsung di titik itu.",
+                "Garis waktunya: sekarang → kegiatan mulai → titik yang dibicarakan (kegiatan masih berjalan) → kegiatan selesai."
+              ],
+              "examples": [
+                {
+                  "en": "We will start the meeting at ten.",
+                  "id": "Kami akan memulai rapat pukul sepuluh.",
+                  "note": "pukul sepuluh = titik mulai",
+                  "marks": [
+                    {
+                      "text": "will start",
+                      "role": "v"
+                    }
+                  ]
+                },
+                {
+                  "en": "We will be having a meeting at ten.",
+                  "id": "Pada pukul sepuluh nanti, kami sedang rapat.",
+                  "note": "pukul sepuluh = di tengah kegiatan",
+                  "marks": [
+                    {
+                      "text": "will be having",
+                      "role": "v"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "Bentuknya: will be + bentuk -ing",
+              "body": [
+                "Rumusnya: subjek (subject) + will be + kata kerja (verb) bentuk -ing. Be tetap be untuk semua subjek, karena letaknya setelah will.",
+                "Negatif: will not be (won't be) + bentuk -ing. Pertanyaan: will + subjek + be + bentuk -ing.",
+                "Tiap bagian membawa arti sendiri. Will memberi arti \"nanti\", sedangkan be + bentuk -ing memberi arti \"sedang\". Dalam terjemahan, cukup salah satu yang muncul, karena \"akan sedang\" jarang dipakai dalam bahasa Indonesia sehari-hari."
+              ],
+              "examples": [
+                {
+                  "en": "The engineers will be testing the system all morning.",
+                  "id": "Para insinyur akan menguji sistem itu sepanjang pagi.",
+                  "note": "all morning: berlangsung selama itu",
+                  "marks": [
+                    {
+                      "text": "will be testing",
+                      "role": "v"
+                    }
+                  ]
+                },
+                {
+                  "en": "I won't be working next Friday.",
+                  "id": "Saya tidak akan bekerja Jumat depan.",
+                  "note": "won't = will not",
+                  "marks": [
+                    {
+                      "text": "won't be working",
+                      "role": "v"
+                    }
+                  ]
+                },
+                {
+                  "en": "Will you be using the projector this afternoon?",
+                  "id": "Apakah Anda akan memakai proyektornya sore ini?",
+                  "note": "will di depan subjek, be tetap setelah subjek",
+                  "marks": [
+                    {
+                      "text": "Will",
+                      "role": "v"
+                    },
+                    {
+                      "text": "be using",
+                      "role": "v"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "Dipakai untuk kegiatan di tengah jalan",
+              "body": [
+                "Pemakaian yang paling jelas adalah saat ada satu titik waktu di masa depan. Titik itu bisa berupa jam, seperti at this time tomorrow, atau kejadian lain, seperti when you arrive.",
+                "Kalau titiknya ditandai when, bagian when umumnya memakai present simple (bentuk kini biasa: send, sends). Bagian utamanya yang memakai will be + bentuk -ing."
+              ],
+              "examples": [
+                {
+                  "en": "At this time tomorrow, she will be flying to Seoul.",
+                  "id": "Besok pada jam seperti ini, dia sedang dalam penerbangan ke Seoul.",
+                  "note": "titiknya: jam yang sama besok",
+                  "marks": [
+                    {
+                      "text": "will be flying",
+                      "role": "v"
+                    }
+                  ]
+                },
+                {
+                  "en": "When you arrive, our driver will be waiting outside.",
+                  "id": "Saat Anda tiba nanti, sopir kami sudah menunggu di luar.",
+                  "note": "menunggunya sudah berjalan sebelum kamu tiba",
+                  "marks": [
+                    {
+                      "text": "arrive",
+                      "role": "v"
+                    },
+                    {
+                      "text": "will be waiting",
+                      "role": "v"
+                    }
+                  ]
+                },
+                {
+                  "en": "They will be interviewing candidates from nine to noon.",
+                  "id": "Mereka akan mewawancarai kandidat dari pukul sembilan sampai tengah hari.",
+                  "note": "menonjolkan rentang kegiatannya",
+                  "marks": [
+                    {
+                      "text": "will be interviewing",
+                      "role": "v"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "Dipakai untuk pengumuman rencana",
+              "body": [
+                "Di surel dan pengumuman kantor, bentuk ini sering dipakai untuk hal yang sudah masuk rencana. Di sini belum tentu ada satu titik waktu yang dipotret.",
+                "Terjemahannya cukup \"akan\". Dibandingkan will biasa, kesannya lebih ke \"begini rencananya\", bukan janji atau keputusan baru."
+              ],
+              "examples": [
+                {
+                  "en": "Ms. Park will be joining our team in March.",
+                  "id": "Bu Park akan bergabung dengan tim kami pada bulan Maret.",
+                  "note": "pengumuman rencana",
+                  "marks": [
+                    {
+                      "text": "will be joining",
+                      "role": "v"
+                    }
+                  ]
+                },
+                {
+                  "en": "The cafeteria will be closing early on Friday.",
+                  "id": "Kantin akan tutup lebih awal pada hari Jumat.",
+                  "note": "pengumuman hal yang sudah direncanakan",
+                  "marks": [
+                    {
+                      "text": "will be closing",
+                      "role": "v"
+                    }
+                  ]
+                },
+                {
+                  "en": "We will be moving to a new office in June.",
+                  "id": "Kami akan pindah ke kantor baru pada bulan Juni.",
+                  "note": "rencana perusahaan",
+                  "marks": [
+                    {
+                      "text": "will be moving",
+                      "role": "v"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "Dipakai untuk pertanyaan yang lebih halus",
+              "body": [
+                "Bandingkan \"Will you join us?\" dan \"Will you be joining us?\" Yang pertama bisa terdengar seperti ajakan atau permintaan. Yang kedua hanya menanyakan rencanamu.",
+                "Karena tidak terasa menekan, bentuk kedua sering dipakai oleh petugas hotel, resepsionis, dan rekan kerja."
+              ],
+              "examples": [
+                {
+                  "en": "Will you be joining us for lunch?",
+                  "id": "Apakah Anda akan ikut makan siang bersama kami?",
+                  "note": "menanyakan rencana dengan halus",
+                  "marks": [
+                    {
+                      "text": "Will",
+                      "role": "v"
+                    },
+                    {
+                      "text": "be joining",
+                      "role": "v"
+                    }
+                  ]
+                },
+                {
+                  "en": "How long will you be staying at the hotel?",
+                  "id": "Berapa lama Anda akan menginap di hotel ini?",
+                  "note": "pertanyaan umum resepsionis",
+                  "marks": [
+                    {
+                      "text": "will",
+                      "role": "v"
+                    },
+                    {
+                      "text": "be staying",
+                      "role": "v"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "Jebakan: be yang hilang",
+              "body": [
+                "\"She will working\" salah, karena setelah will harus ada bentuk dasar. Pilihannya will work (akan bekerja) atau will be working (nanti sedang bekerja)."
+              ],
+              "examples": [
+                {
+                  "en": "She will be working from home tomorrow.",
+                  "id": "Dia akan bekerja dari rumah besok.",
+                  "note": "will + be + working lengkap; menonjolkan kegiatannya berlangsung besok",
+                  "marks": [
+                    {
+                      "text": "will be working",
+                      "role": "v"
+                    }
+                  ]
+                },
+                {
+                  "en": "She will work from home tomorrow.",
+                  "id": "Dia akan bekerja dari rumah besok.",
+                  "note": "tanpa be, pakai bentuk dasar work; terjemahannya sama, tetapi kegiatannya disebut sebagai fakta biasa",
+                  "marks": [
+                    {
+                      "text": "will work",
+                      "role": "v"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "Jebakan: kata kerja keadaan",
+              "body": [
+                "**Kata kerja keadaan (stative verb)** menyebut keadaan, bukan kegiatan. Contohnya know (tahu), need (memerlukan), dan belong (menjadi milik). Keadaan tidak punya proses yang bisa \"sedang\" dikerjakan.",
+                "Karena itu, kata kerja jenis ini umumnya tetap memakai will + bentuk dasar: will need, bukan will be needing."
+              ],
+              "examples": [
+                {
+                  "en": "You will need a password to log in.",
+                  "id": "Anda akan memerlukan kata sandi untuk masuk.",
+                  "note": "need menyebut keadaan, jadi will need",
+                  "marks": [
+                    {
+                      "text": "will need",
+                      "role": "v"
+                    }
+                  ]
+                },
+                {
+                  "en": "By Friday, everyone will know the results.",
+                  "id": "Paling lambat hari Jumat, semua orang akan tahu hasilnya.",
+                  "note": "know menyebut keadaan, jadi will know",
+                  "marks": [
+                    {
+                      "text": "will know",
+                      "role": "v"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "Ringkasan",
+              "body": [
+                "Future continuous = will be + bentuk -ing. Bayangkan foto yang diambil di masa depan: kegiatannya sedang berjalan di dalam foto itu.",
+                "Penandanya antara lain at this time tomorrow, at ten tomorrow, when you arrive, dan all day tomorrow. Penanda ini membantu, tetapi maknanya tetap harus dilihat: kegiatan sedang berjalan, atau baru dimulai di titik itu?",
+                "Bentuk ini juga dipakai untuk mengumumkan rencana dan untuk menanyakan rencana orang lain dengan halus."
+              ],
+              "examples": [
+                {
+                  "en": "I will call you at three.",
+                  "id": "Saya akan menelepon Anda pukul tiga.",
+                  "note": "teleponnya mulai pukul tiga",
+                  "marks": [
+                    {
+                      "text": "will call",
+                      "role": "v"
+                    }
+                  ]
+                },
+                {
+                  "en": "I will be driving at three, so please send a message.",
+                  "id": "Pukul tiga nanti saya sedang menyetir, jadi tolong kirim pesan saja.",
+                  "note": "menyetirnya sedang berjalan pukul tiga",
+                  "marks": [
+                    {
+                      "text": "will be driving",
+                      "role": "v"
+                    }
+                  ]
+                },
+                {
+                  "en": "Will you be attending the workshop?",
+                  "id": "Apakah Anda akan menghadiri lokakarya itu?",
+                  "note": "menanyakan rencana dengan halus",
+                  "marks": [
+                    {
+                      "text": "Will",
+                      "role": "v"
+                    },
+                    {
+                      "text": "be attending",
+                      "role": "v"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "future-perfect",
+          "title": "Akan sudah selesai (future perfect)",
+          "practice": "future",
+          "parts": [
+            5,
+            6
+          ],
+          "pages": [
+            {
+              "heading": "Apa itu future perfect?",
+              "body": [
+                "Bandingkan: \"At five, I will write the report.\" dan \"By five, I will have written the report.\" Di kalimat pertama, pukul lima kamu baru mulai menulis. Di kalimat kedua, paling lambat pukul lima laporannya sudah jadi.",
+                "Bentuk kedua disebut **future perfect**. Kamu berdiri di satu titik di masa depan, lalu melihat ke belakang: pada titik itu, pekerjaannya sudah selesai.",
+                "Garis waktunya: sekarang → pekerjaan selesai → titik batas di masa depan. Jam selesainya tidak disebut. Yang penting, sebelum batas itu sudah beres."
+              ],
+              "examples": [
+                {
+                  "en": "At five, I will write the report.",
+                  "id": "Pukul lima, saya akan menulis laporannya.",
+                  "note": "pukul lima = mulai menulis",
+                  "marks": [
+                    {
+                      "text": "will write",
+                      "role": "v"
+                    }
+                  ]
+                },
+                {
+                  "en": "By five, I will have written the report.",
+                  "id": "Paling lambat pukul lima, saya sudah selesai menulis laporannya.",
+                  "note": "pukul lima = batas, laporannya sudah jadi",
+                  "marks": [
+                    {
+                      "text": "will have written",
+                      "role": "v"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "Bentuknya: will have + past participle",
+              "body": [
+                "Rumusnya: subjek (subject) + will have + **partisip lampau (past participle)**. Itu bentuk yang sudah kamu temui di present perfect (have/has + past participle, misalnya has finished): finished, sent, written.",
+                "Setelah have, kata kerjanya memakai past participle, jadi will have finished, bukan will have finish. Have tidak berubah menjadi has walaupun subjeknya she atau the team, karena letaknya setelah will. Negatifnya will not have (won't have) + past participle. Pertanyaannya will + subjek + have + past participle.",
+                "Dalam terjemahan, artinya cukup \"sudah\" ditambah batas waktunya, karena \"akan sudah\" terdengar janggal."
+              ],
+              "examples": [
+                {
+                  "en": "The team will have finished the design by Thursday.",
+                  "id": "Paling lambat hari Kamis, tim itu sudah menyelesaikan desainnya.",
+                  "note": "have, bukan has, karena setelah will",
+                  "marks": [
+                    {
+                      "text": "will have finished",
+                      "role": "v"
+                    }
+                  ]
+                },
+                {
+                  "en": "They won't have received the package by then.",
+                  "id": "Pada saat itu, mereka belum menerima paketnya.",
+                  "note": "sampai titik itu, paketnya belum sampai",
+                  "marks": [
+                    {
+                      "text": "won't have received",
+                      "role": "v"
+                    }
+                  ]
+                },
+                {
+                  "en": "Will you have completed the training by June?",
+                  "id": "Apakah pelatihannya sudah Anda selesaikan paling lambat bulan Juni?",
+                  "note": "will di depan subjek",
+                  "marks": [
+                    {
+                      "text": "Will",
+                      "role": "v"
+                    },
+                    {
+                      "text": "have completed",
+                      "role": "v"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "Penanda utamanya: by + waktu",
+              "body": [
+                "**By + waktu** berarti \"paling lambat\" atau \"menjelang\" waktu itu. Karena by memberi batas akhir, ia sering berpasangan dengan future perfect: by Friday, by the end of the month, by next year.",
+                "**By the time** berarti \"paling lambat ketika\" dan sering diterjemahkan \"saat ..., sudah ...\". Setelahnya ada klausa (clause), yaitu kelompok kata yang punya subjek dan kata kerja (verb). Untuk masa depan, bagian ini umumnya memakai present simple (bentuk kini biasa: send, sends), sama seperti bagian if dan when."
+              ],
+              "examples": [
+                {
+                  "en": "By the end of this month, we will have opened three new stores.",
+                  "id": "Paling lambat akhir bulan ini, kami sudah membuka tiga toko baru.",
+                  "note": "batasnya: akhir bulan ini",
+                  "marks": [
+                    {
+                      "text": "will have opened",
+                      "role": "v"
+                    }
+                  ]
+                },
+                {
+                  "en": "By the time the guests arrive, the staff will have prepared the room.",
+                  "id": "Saat para tamu tiba nanti, staf sudah selesai menyiapkan ruangannya.",
+                  "note": "arrive, bukan will arrive",
+                  "marks": [
+                    {
+                      "text": "arrive",
+                      "role": "v"
+                    },
+                    {
+                      "text": "will have prepared",
+                      "role": "v"
+                    }
+                  ]
+                },
+                {
+                  "en": "The renovation will have ended by next March.",
+                  "id": "Paling lambat Maret tahun depan, renovasinya sudah berakhir.",
+                  "note": "by boleh di akhir kalimat",
+                  "marks": [
+                    {
+                      "text": "will have ended",
+                      "role": "v"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "Menghitung lama sampai titik tertentu",
+              "body": [
+                "Future perfect juga dipakai untuk menyebut lama suatu keadaan sampai titik di masa depan. Ini sering muncul saat perusahaan merayakan masa kerja karyawan.",
+                "Di sini keadaannya belum tentu berakhir. Yang dihitung hanya sampai titik itu. Petunjuknya adalah for + lama waktu, ditambah titik di masa depan."
+              ],
+              "examples": [
+                {
+                  "en": "By next May, Mr. Kim will have worked here for twenty years.",
+                  "id": "Pada bulan Mei tahun depan, Pak Kim genap bekerja di sini selama dua puluh tahun.",
+                  "note": "dihitung sampai Mei; ia mungkin tetap bekerja setelahnya",
+                  "marks": [
+                    {
+                      "text": "will have worked",
+                      "role": "v"
+                    }
+                  ]
+                },
+                {
+                  "en": "In December, we will have been partners for a decade.",
+                  "id": "Pada bulan Desember nanti, kami genap menjadi mitra selama sepuluh tahun.",
+                  "note": "been adalah past participle dari be",
+                  "marks": [
+                    {
+                      "text": "will have been",
+                      "role": "v"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "Jebakan: by tidak otomatis future perfect",
+              "body": [
+                "By hanya memberi batas waktu. \"I will send it by Friday\" juga benar dan sangat umum.",
+                "Bedanya ada pada yang ditonjolkan. Will send menonjolkan tindakan atau janjinya. Will have sent menonjolkan bahwa pada batas itu semuanya sudah beres."
+              ],
+              "examples": [
+                {
+                  "en": "I will send the invoice by Friday.",
+                  "id": "Saya akan mengirim fakturnya paling lambat hari Jumat.",
+                  "note": "janji; will + by tetap benar",
+                  "marks": [
+                    {
+                      "text": "will send",
+                      "role": "v"
+                    }
+                  ]
+                },
+                {
+                  "en": "I will have sent the invoice by Friday.",
+                  "id": "Paling lambat hari Jumat, fakturnya sudah saya kirim.",
+                  "note": "menonjolkan keadaan sudah beres",
+                  "marks": [
+                    {
+                      "text": "will have sent",
+                      "role": "v"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "Jebakan: by atau until?",
+              "body": [
+                "Dalam bahasa Indonesia keduanya kadang sama-sama memakai \"sampai\", jadi mudah tertukar.",
+                "By Friday berarti selesai paling lambat Jumat. **Until Friday** berarti keadaan atau kegiatannya berlanjut terus sampai Jumat. Karena itu future perfect untuk pekerjaan yang selesai cocok dengan by."
+              ],
+              "examples": [
+                {
+                  "en": "The team will have completed the repairs by Friday.",
+                  "id": "Paling lambat hari Jumat, tim itu sudah menyelesaikan perbaikannya.",
+                  "note": "by: batas selesainya",
+                  "marks": [
+                    {
+                      "text": "will have completed",
+                      "role": "v"
+                    }
+                  ]
+                },
+                {
+                  "en": "The office will be closed until Friday.",
+                  "id": "Kantor akan tutup sampai hari Jumat.",
+                  "note": "until: keadaan tutup terus berlanjut",
+                  "marks": [
+                    {
+                      "text": "will be",
+                      "role": "v"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "Ringkasan",
+              "body": [
+                "Future perfect = will have + past participle. Artinya, pada titik tertentu di masa depan, sesuatu sudah selesai atau sudah berjalan selama sekian waktu.",
+                "Bandingkan tiga bentuk masa depan di satu titik yang sama. Mulai di titik itu: will + bentuk dasar. Sedang berjalan di titik itu: will be + bentuk -ing. Sudah selesai sebelum titik itu: will have + past participle."
+              ],
+              "examples": [
+                {
+                  "en": "At noon, we will load the truck.",
+                  "id": "Pada tengah hari, kami akan memuat barang ke truk.",
+                  "note": "mulai tengah hari",
+                  "marks": [
+                    {
+                      "text": "will load",
+                      "role": "v"
+                    }
+                  ]
+                },
+                {
+                  "en": "At noon, we will be loading the truck.",
+                  "id": "Pada tengah hari nanti, kami sedang memuat barang ke truk.",
+                  "note": "di tengah kegiatan",
+                  "marks": [
+                    {
+                      "text": "will be loading",
+                      "role": "v"
+                    }
+                  ]
+                },
+                {
+                  "en": "By noon, we will have loaded the truck.",
+                  "id": "Paling lambat tengah hari, kami sudah selesai memuat barang ke truk.",
+                  "note": "selesai sebelum atau tepat tengah hari",
+                  "marks": [
+                    {
+                      "text": "will have loaded",
+                      "role": "v"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "choosing-tense",
+          "title": "Memilih tense yang tepat (choosing the right tense)",
+          "practice": "perfecttense",
+          "parts": [
+            5,
+            6
+          ],
+          "pages": [
+            {
+              "heading": "Memilih tense berarti menjawab dua pertanyaan",
+              "body": [
+                "Bandingkan: \"She worked here for five years.\" dan \"She has worked here for five years.\" Lamanya sama, lima tahun. Tetapi di kalimat pertama ia umumnya sudah tidak bekerja di sini, sedangkan di kalimat kedua ia masih bekerja di sini.",
+                "**Tense** adalah bentuk kata kerja (verb) yang memberi tahu waktu. Kamu tidak perlu mencocokkan kalimat dengan semua tense sekaligus. Cukup dua pertanyaan: pertama, kapan? Kedua, di waktu itu kejadiannya bagaimana: fakta atau kejadian biasa, sedang berlangsung, atau sudah selesai lebih dulu?"
+              ],
+              "examples": [
+                {
+                  "en": "She worked here for five years.",
+                  "id": "Dulu dia bekerja di sini selama lima tahun.",
+                  "note": "lampau, masanya sudah selesai",
+                  "marks": [
+                    {
+                      "text": "worked",
+                      "role": "v"
+                    }
+                  ]
+                },
+                {
+                  "en": "She has worked here for five years.",
+                  "id": "Dia sudah bekerja di sini selama lima tahun.",
+                  "note": "dari dulu sampai sekarang",
+                  "marks": [
+                    {
+                      "text": "has worked",
+                      "role": "v"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "Pertanyaan pertama: kapan?",
+              "body": [
+                "Cari keterangan waktunya dulu. Yesterday, last week, dan two days ago menunjuk masa lampau, jadi umumnya memakai past simple (bentuk lampau: sent, worked). Every day dan usually menunjuk kebiasaan, yang untuk masa kini memakai present simple (bentuk kini biasa: send, sends). Tomorrow dan next week menunjuk masa depan.",
+                "Since 2020 (sejak 2020) dan so far (sejauh ini) menjembatani lampau dan sekarang, jadi umumnya cocok dengan present perfect (have/has + past participle). Now dan currently biasanya cocok dengan present continuous (am/is/are + bentuk -ing), kecuali kata kerjanya menyebut keadaan, seperti need (memerlukan) atau own (memiliki).",
+                "Kalau keterangan waktunya tidak ada, lihat kata kerja lain di kalimat itu atau kalimat di sekitarnya. Di Part 6 TOEIC (melengkapi teks), petunjuknya sering ada di kalimat sebelum atau sesudahnya."
+              ],
+              "examples": [
+                {
+                  "en": "The accountant submitted the report last week.",
+                  "id": "Akuntan itu menyerahkan laporannya minggu lalu.",
+                  "note": "last week → past simple",
+                  "marks": [
+                    {
+                      "text": "submitted",
+                      "role": "v"
+                    }
+                  ]
+                },
+                {
+                  "en": "Sales have increased since January.",
+                  "id": "Penjualan telah naik sejak Januari.",
+                  "note": "since January → present perfect",
+                  "marks": [
+                    {
+                      "text": "have increased",
+                      "role": "v"
+                    }
+                  ]
+                },
+                {
+                  "en": "The IT department is currently updating the software.",
+                  "id": "Departemen TI sedang memperbarui perangkat lunaknya.",
+                  "note": "currently → present continuous",
+                  "marks": [
+                    {
+                      "text": "is",
+                      "role": "v"
+                    },
+                    {
+                      "text": "updating",
+                      "role": "v"
+                    }
+                  ]
+                },
+                {
+                  "en": "The supplier will deliver the chairs next Tuesday.",
+                  "id": "Pemasok akan mengantar kursi-kursi itu Selasa depan.",
+                  "note": "next Tuesday → masa depan",
+                  "marks": [
+                    {
+                      "text": "will deliver",
+                      "role": "v"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "Pertanyaan kedua: bagaimana kejadiannya?",
+              "body": [
+                "Setelah tahu waktunya, lihat keadaan kejadian di titik itu. Fakta, kebiasaan, atau kejadian utuh: bentuk simple. Sedang berlangsung: bentuk continuous (be + bentuk -ing). Sudah terjadi sebelum titik itu, atau berlanjut sampai titik itu: bentuk perfect (have + partisip lampau atau past participle).",
+                "Pola ini berulang di tiga waktu. Yang berubah adalah kata kerja bantunya (auxiliary verb): is/are, was/were, will be untuk yang sedang berlangsung; have/has, had, will have untuk yang sudah terjadi lebih dulu. Bentuk lampaunya bernama past continuous (was/were + bentuk -ing) dan past perfect (had + past participle). Jadi kamu cukup memahami satu pola, lalu menggesernya di garis waktu."
+              ],
+              "examples": [
+                {
+                  "en": "When I called, she was having lunch.",
+                  "id": "Ketika saya menelepon, dia sedang makan siang.",
+                  "note": "lampau + sedang berlangsung",
+                  "marks": [
+                    {
+                      "text": "called",
+                      "role": "v"
+                    },
+                    {
+                      "text": "was having",
+                      "role": "v"
+                    }
+                  ]
+                },
+                {
+                  "en": "When I called, she had left the office.",
+                  "id": "Ketika saya menelepon, dia sudah meninggalkan kantor.",
+                  "note": "lampau + sudah terjadi lebih dulu",
+                  "marks": [
+                    {
+                      "text": "called",
+                      "role": "v"
+                    },
+                    {
+                      "text": "had left",
+                      "role": "v"
+                    }
+                  ]
+                },
+                {
+                  "en": "When I call tomorrow, she will be having lunch.",
+                  "id": "Ketika saya menelepon besok, dia sedang makan siang.",
+                  "note": "masa depan + sedang berlangsung",
+                  "marks": [
+                    {
+                      "text": "call",
+                      "role": "v"
+                    },
+                    {
+                      "text": "will be having",
+                      "role": "v"
+                    }
+                  ]
+                },
+                {
+                  "en": "By the time I call, she will have left the office.",
+                  "id": "Saat saya menelepon nanti, dia sudah meninggalkan kantor.",
+                  "note": "masa depan + sudah terjadi lebih dulu",
+                  "marks": [
+                    {
+                      "text": "call",
+                      "role": "v"
+                    },
+                    {
+                      "text": "will have left",
+                      "role": "v"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "Pasangan mirip: lampau atau present perfect?",
+              "body": [
+                "Bahasa Indonesia memakai \"sudah\" untuk keduanya, jadi pasangan ini mudah tertukar. **Past simple** menempatkan kejadian di waktu lampau yang sudah lewat. **Present perfect** menghubungkannya dengan sekarang, dan waktu pastinya tidak disebut.",
+                "Kalau ada waktu lampau yang sudah selesai, seperti yesterday atau in 2019, umumnya pakai past simple. Kalau yang penting hasilnya sekarang, atau ada already (sudah), yet (\"belum\" di kalimat negatif, \"sudah ... belum\" di pertanyaan), atau since (sejak), present perfect biasanya lebih cocok."
+              ],
+              "examples": [
+                {
+                  "en": "I sent the contract yesterday.",
+                  "id": "Saya mengirim kontraknya kemarin.",
+                  "note": "yesterday menyebut waktu yang sudah lewat",
+                  "marks": [
+                    {
+                      "text": "sent",
+                      "role": "v"
+                    }
+                  ]
+                },
+                {
+                  "en": "I have already sent the contract.",
+                  "id": "Saya sudah mengirim kontraknya.",
+                  "note": "hasilnya sekarang: kontrak sudah terkirim",
+                  "marks": [
+                    {
+                      "text": "have",
+                      "role": "v"
+                    },
+                    {
+                      "text": "sent",
+                      "role": "v"
+                    }
+                  ]
+                },
+                {
+                  "en": "I haven't sent the contract yet.",
+                  "id": "Saya belum mengirim kontraknya.",
+                  "note": "not ... yet = belum, sampai sekarang",
+                  "marks": [
+                    {
+                      "text": "haven't sent",
+                      "role": "v"
+                    }
+                  ]
+                },
+                {
+                  "en": "Ms. Cruz has managed the Manila office since 2019.",
+                  "id": "Bu Cruz memimpin kantor Manila sejak 2019.",
+                  "note": "since 2019: masih memimpin sampai sekarang",
+                  "marks": [
+                    {
+                      "text": "has managed",
+                      "role": "v"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "Pasangan mirip: kebiasaan atau sementara?",
+              "body": [
+                "Present simple menyebut hal yang tetap atau berulang. Present continuous menyebut hal yang sedang terjadi atau hanya sementara. Kata kerjanya sama, tetapi kesan yang diterima pembaca berbeda.",
+                "Petunjuknya sering ada pada keterangan waktu seperti this month (bulan ini) atau this week (minggu ini). Kalau tidak ada petunjuk, tanyakan: apakah hal ini memang begitu biasanya, atau hanya untuk sekarang?"
+              ],
+              "examples": [
+                {
+                  "en": "He works in the sales department.",
+                  "id": "Dia bekerja di departemen penjualan.",
+                  "note": "pekerjaan tetap",
+                  "marks": [
+                    {
+                      "text": "works",
+                      "role": "v"
+                    }
+                  ]
+                },
+                {
+                  "en": "He is working in the sales department this month.",
+                  "id": "Bulan ini dia bekerja di departemen penjualan.",
+                  "note": "sementara, petunjuknya this month",
+                  "marks": [
+                    {
+                      "text": "is working",
+                      "role": "v"
+                    }
+                  ]
+                },
+                {
+                  "en": "The hotel offers free breakfast.",
+                  "id": "Hotel itu menyediakan sarapan gratis.",
+                  "note": "layanan tetap",
+                  "marks": [
+                    {
+                      "text": "offers",
+                      "role": "v"
+                    }
+                  ]
+                },
+                {
+                  "en": "The hotel is offering a discount this week.",
+                  "id": "Hotel itu sedang memberi diskon minggu ini.",
+                  "note": "promo sementara",
+                  "marks": [
+                    {
+                      "text": "is offering",
+                      "role": "v"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "Cara membaca kalimat di Part 5",
+              "body": [
+                "Part 5 TOEIC berisi kalimat yang perlu dilengkapi. Langkah satu: cari keterangan waktu dan garis bawahi di kepala. Langkah dua: lihat kata kerja lain di kalimat itu. Langkah tiga: cocokkan dengan dua pertanyaan tadi. Langkah empat: periksa apakah bentuknya sesuai dengan subjeknya, misalnya has untuk he, she, it, atau satu orang atau benda (the manager has), tetapi have untuk I, you, we, they.",
+                "Coba ikuti jalan pikirannya di kalimat ini: \"By the time the inspector arrived, the workers had cleaned the factory.\" By the time (paling lambat ketika) memberi titik waktu. Arrived menunjukkan titik itu di masa lampau. Pabriknya dibersihkan sebelum titik itu, jadi dipakai had cleaned.",
+                "Sekarang ganti arrived dengan arrives. Titiknya pindah ke masa depan, jadi pasangannya ikut berubah menjadi will have cleaned."
+              ],
+              "examples": [
+                {
+                  "en": "By the time the inspector arrived, the workers had cleaned the factory.",
+                  "id": "Saat inspektur itu tiba, para pekerja sudah selesai membersihkan pabriknya.",
+                  "note": "arrived → titik lampau → had cleaned",
+                  "marks": [
+                    {
+                      "text": "arrived",
+                      "role": "v"
+                    },
+                    {
+                      "text": "had cleaned",
+                      "role": "v"
+                    }
+                  ]
+                },
+                {
+                  "en": "By the time the inspector arrives, the workers will have cleaned the factory.",
+                  "id": "Saat inspektur itu tiba nanti, para pekerja sudah selesai membersihkan pabriknya.",
+                  "note": "arrives → titik masa depan → will have cleaned",
+                  "marks": [
+                    {
+                      "text": "arrives",
+                      "role": "v"
+                    },
+                    {
+                      "text": "will have cleaned",
+                      "role": "v"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "Jebakan: penanda waktu yang menipu",
+              "body": [
+                "Penanda waktu adalah petunjuk, bukan tombol otomatis. This week bisa menemani beberapa tense. For five years bisa dipakai untuk masa yang sudah berakhir atau yang masih berlanjut. Today bisa menunjuk ke tadi, sekarang, atau nanti.",
+                "Jadi setelah menemukan penandanya, baca lagi seluruh kalimat. Tanyakan apakah kejadiannya sudah lewat, masih berjalan, atau belum terjadi."
+              ],
+              "examples": [
+                {
+                  "en": "We finished two projects this week.",
+                  "id": "Kami menyelesaikan dua proyek minggu ini.",
+                  "note": "this week + kejadian yang dipandang sudah lewat; We have finished juga mungkin bila yang ditonjolkan hasilnya sekarang",
+                  "marks": [
+                    {
+                      "text": "finished",
+                      "role": "v"
+                    }
+                  ]
+                },
+                {
+                  "en": "We are finishing two projects this week.",
+                  "id": "Kami sedang menyelesaikan dua proyek minggu ini.",
+                  "note": "this week + masih dikerjakan",
+                  "marks": [
+                    {
+                      "text": "are finishing",
+                      "role": "v"
+                    }
+                  ]
+                },
+                {
+                  "en": "We will finish two projects this week.",
+                  "id": "Kami akan menyelesaikan dua proyek minggu ini.",
+                  "note": "this week + belum terjadi",
+                  "marks": [
+                    {
+                      "text": "will finish",
+                      "role": "v"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "Ringkasan",
+              "body": [
+                "Kapan? Lampau, sekarang, atau nanti. Bagaimana di waktu itu? Biasa (simple), sedang berlangsung (continuous), atau sudah terjadi lebih dulu atau berlanjut sampai titik itu (perfect).",
+                "Penanda waktu mempersempit pilihan, lalu makna seluruh kalimat yang memutuskan. Ingat juga, bagian if (jika) atau when (ketika) untuk masa depan umumnya memakai present simple, bukan will. Bila ragu, gambar garis waktu kecil di kepala: taruh titiknya, lalu lihat apakah kejadiannya sebelum, tepat di, atau sedang melewati titik itu."
+              ],
+              "examples": [
+                {
+                  "en": "The team meets every Monday.",
+                  "id": "Tim itu rapat setiap hari Senin.",
+                  "note": "kebiasaan",
+                  "marks": [
+                    {
+                      "text": "meets",
+                      "role": "v"
+                    }
+                  ]
+                },
+                {
+                  "en": "The team is meeting right now.",
+                  "id": "Tim itu sedang rapat sekarang.",
+                  "note": "sedang berlangsung",
+                  "marks": [
+                    {
+                      "text": "is meeting",
+                      "role": "v"
+                    }
+                  ]
+                },
+                {
+                  "en": "The team has met twice this month.",
+                  "id": "Tim itu sudah rapat dua kali bulan ini.",
+                  "note": "dari awal bulan sampai sekarang",
+                  "marks": [
+                    {
+                      "text": "has met",
+                      "role": "v"
+                    }
+                  ]
+                },
+                {
+                  "en": "The team will meet again next Monday.",
+                  "id": "Tim itu akan rapat lagi Senin depan.",
+                  "note": "masa depan",
+                  "marks": [
+                    {
+                      "text": "will meet",
+                      "role": "v"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
