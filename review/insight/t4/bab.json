@@ -842,8 +842,8 @@
        "heading": "Subjek pengisi tempat: it dan there",
        "body": [
         "Bahasa Inggris begitu membutuhkan subjek sampai kadang tempatnya diisi kata yang hampir tidak punya arti. Untuk cuaca, waktu, dan jarak dipakai **it**, misalnya \"It is raining\" (sedang hujan) atau \"It is five o'clock\" (sekarang pukul lima). Tidak ada benda yang sedang ditunjuk oleh it di sini.",
-        "Untuk mengatakan \"ada sesuatu\", dipakai **there**: \"There is a problem.\" There mengisi tempat subjek, sedangkan benda yang dimaksud muncul sesudah is atau are.",
-        "Pada kalimat dengan there, is atau are umumnya mengikuti benda sesudahnya: there is a problem (satu masalah), there are two problems (dua masalah). Di contoh, benda itu sengaja tidak diberi warna, karena tempat subjeknya sudah diisi there."
+        "Untuk mengatakan \"ada sesuatu\", dipakai **there**: \"There is a problem.\" There hanya mengisi tempat subjek, sedangkan benda yang sebenarnya dibicarakan muncul sesudah is atau are.",
+        "Pada kalimat dengan there, is atau are umumnya mengikuti benda sesudahnya: there is a problem (satu masalah), there are two problems (dua masalah). Di contoh, there dan benda itu sama-sama diberi warna subjek: there sebagai pengisi tempat, bendanya sebagai yang benar-benar dibicarakan."
        ],
        "examples": [
         {
@@ -891,7 +891,7 @@
         {
          "en": "There is a problem with the invoice.",
          "id": "Ada masalah pada faktur itu.",
-         "note": "Bendanya a problem, satu, jadi is. With the invoice memberi tahu masalah yang mana.",
+         "note": "There hanya pengisi tempat. Yang dibicarakan a problem, satu, jadi is. With the invoice memberi tahu masalah yang mana.",
          "marks": [
           {
            "text": "There",
@@ -902,6 +902,10 @@
            "role": "v"
           },
           {
+           "text": "a problem",
+           "role": "s"
+          },
+          {
            "text": "with the invoice",
            "role": "m"
           }
@@ -910,7 +914,7 @@
         {
          "en": "There are two meeting rooms on this floor.",
          "id": "Ada dua ruang rapat di lantai ini.",
-         "note": "Bendanya two meeting rooms, jamak, jadi are.",
+         "note": "Yang dibicarakan two meeting rooms, jamak, jadi are.",
          "marks": [
           {
            "text": "There",
@@ -919,6 +923,10 @@
           {
            "text": "are",
            "role": "v"
+          },
+          {
+           "text": "two meeting rooms",
+           "role": "s"
           },
           {
            "text": "on this floor",
@@ -1060,7 +1068,7 @@
         {
          "en": "There are some documents on your desk.",
          "id": "Ada beberapa dokumen di mejamu.",
-         "note": "There mengisi tempat subjek, are mengikuti documents.",
+         "note": "There hanya pengisi tempat. Yang dibicarakan some documents, jamak, jadi are.",
          "marks": [
           {
            "text": "There",
@@ -1069,6 +1077,10 @@
           {
            "text": "are",
            "role": "v"
+          },
+          {
+           "text": "some documents",
+           "role": "s"
           },
           {
            "text": "on your desk",

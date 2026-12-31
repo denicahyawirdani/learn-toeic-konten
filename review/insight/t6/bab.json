@@ -57,7 +57,7 @@
        "body": [
         "Setiap tense menjawab dua hal sekaligus. Yang pertama adalah **waktu (time)**: kejadiannya di masa lampau (past), masa kini (present), atau masa depan (future).",
         "Yang kedua adalah **cara melihat kejadian (aspect)**: sebagai fakta atau kebiasaan biasa, sebagai sesuatu yang sedang berjalan, atau sebagai sesuatu yang sudah selesai sebelum titik waktu tertentu.",
-        "Bahasa Indonesia menyampaikan cara melihat itu dengan kata tambahan seperti \"sedang\" dan \"sudah\". Bahasa Inggris menyampaikannya dengan **kata kerja bantu (auxiliary verb)** seperti be atau have, ditambah perubahan bentuk pada kata kerja utamanya."
+        "Bahasa Indonesia menyampaikan cara melihat itu dengan kata tambahan seperti \"sedang\" dan \"sudah\". Bahasa Inggris menyampaikannya dengan **kata kerja bantu (auxiliary verb)** seperti be atau have, ditambah perubahan bentuk pada **kata kerja utama (main verb)**, yaitu kata kerja yang membawa makna kegiatannya."
        ],
        "examples": [
         {
@@ -112,7 +112,7 @@
        "body": [
         "Bayangkan sebuah garis dari kiri ke kanan. Di tengahnya ada titik SEKARANG. Di sebelah kiri ada masa lampau, di sebelah kanan ada masa depan:",
         "LAMPAU (past) ← SEKARANG (present) → DEPAN (future)",
-        "Untuk masa lampau, kata kerja memakai **bentuk lampau (past form)**, misalnya opened. Untuk masa kini, kata kerja memakai **bentuk dasar (base form)**, misalnya open, atau bentuk -s, yaitu opens. Untuk masa depan, cara yang paling umum adalah will ditambah bentuk dasar, misalnya will open."
+        "Pada bentuk yang paling sederhana, kata kerja masa lampau memakai **bentuk lampau (past form)**, misalnya opened. Untuk masa kini, kata kerja memakai **bentuk dasar (base form)**, misalnya open, atau bentuk -s, yaitu opens. Untuk masa depan, cara yang paling umum adalah will ditambah bentuk dasar, misalnya will open."
        ],
        "examples": [
         {
@@ -307,14 +307,16 @@
       {
        "heading": "Jebakan: mengandalkan kata waktu saja",
        "body": [
-        "Karena bahasa Indonesia tidak mengubah kata kerja, kita mudah merasa cukup menambahkan kata waktu. Akibatnya muncul kalimat seperti \"I send the file yesterday\". Kata yesterday memang sudah menunjukkan masa lampau, tetapi kata kerjanya tetap harus ikut berubah: I sent the file yesterday.",
-        "Jebakan kedua: nama tense tidak selalu sama dengan waktu kejadiannya. Jadwal resmi di masa depan, misalnya, sering ditulis dengan present simple. Anggap nama tense sebagai nama bentuk; maknanya kamu baca bersama konteks kalimatnya."
+        "Karena bahasa Indonesia tidak mengubah kata kerja, kita mudah merasa cukup menambahkan kata waktu. Padahal dalam bahasa Inggris, kata kerjanya tetap harus ikut berubah.",
+        "**Keliru:** I send the file yesterday.",
+        "**Benar:** I sent the file yesterday.",
+        "Kata yesterday memang sudah menunjukkan masa lampau, tetapi kata itu tidak menggantikan tugas kata kerja. Keduanya harus cocok."
        ],
        "examples": [
         {
          "en": "We sent the invoice yesterday.",
          "id": "Kami mengirim tagihan itu kemarin.",
-         "note": "Ada yesterday, jadi memakai bentuk lampau sent, bukan send.",
+         "note": "Ada yesterday, jadi kata kerjanya memakai bentuk lampau, sent.",
          "marks": [
           {
            "text": "We",
@@ -327,9 +329,48 @@
          ]
         },
         {
+         "en": "The client called two hours ago.",
+         "id": "Klien itu menelepon dua jam yang lalu.",
+         "note": "two hours ago menunjukkan masa lampau, dan called ikut memakai bentuk lampau.",
+         "marks": [
+          {
+           "text": "The client",
+           "role": "s"
+          },
+          {
+           "text": "called",
+           "role": "v"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "heading": "Jebakan: nama tense dan waktu kejadian",
+       "body": [
+        "Nama tense tidak selalu sama dengan waktu kejadiannya. Present simple, misalnya, memuat kata present (kini), tetapi sering dipakai untuk jadwal resmi di masa depan.",
+        "Jadi anggap nama tense sebagai nama bentuk kata kerjanya. Maknanya kamu baca bersama konteks kalimat, terutama keterangan waktunya."
+       ],
+       "examples": [
+        {
+         "en": "The train leaves every hour.",
+         "id": "Kereta itu berangkat setiap jam.",
+         "note": "Bentuknya present simple, dan maknanya kejadian yang berulang di masa kini.",
+         "marks": [
+          {
+           "text": "The train",
+           "role": "s"
+          },
+          {
+           "text": "leaves",
+           "role": "v"
+          }
+         ]
+        },
+        {
          "en": "The train leaves at 8:15 tomorrow morning.",
          "id": "Kereta itu berangkat pukul 8.15 besok pagi.",
-         "note": "Bentuknya present simple, tetapi waktunya besok, karena ini jadwal tetap.",
+         "note": "Bentuknya tetap present simple, tetapi waktunya besok, karena ini jadwal tetap.",
          "marks": [
           {
            "text": "The train",
@@ -507,8 +548,8 @@
        "heading": "Rumus bentuk: kapan memakai -s",
        "body": [
         "Kata kerjanya memakai **bentuk dasar (base form)**, yaitu bentuk yang kamu temukan di kamus: work, send, open. Bentuk ini dipakai untuk subjek (subject) I, you, we, they, dan kata benda jamak (plural noun).",
-        "Bila subjeknya he, she, it, satu orang atau benda, atau benda yang tidak bisa dihitung seperti equipment (peralatan), kata kerjanya mendapat akhiran -s: works, sends, opens.",
-        "Ejaannya kadang sedikit berubah. Setelah akhiran s, sh, ch, x, z dan pada go serta do, tambahkan -es: watches, goes, does. Bila berakhir dengan konsonan + y, y berubah menjadi -ies: carry menjadi carries. Bila sebelum y ada huruf vokal, cukup -s: play menjadi plays. Have berubah menjadi has."
+        "Bila subjeknya he, she, it, satu orang atau benda, atau kata benda tak terhitung (uncountable noun) seperti equipment (peralatan), kata kerjanya mendapat akhiran -s: works, sends, opens. Pengecualiannya kata kerja bantu modal (modal verb) seperti can, will, dan must, yang tidak memakai -s: he can work.",
+        "Ejaannya kadang sedikit berubah. Bila kata kerja berakhir dengan s, sh, ch, x, atau z, dan juga pada go serta do, tambahkan -es: watches, goes, does. Bila berakhir dengan huruf konsonan (consonant) + y, y berubah menjadi -ies: carry menjadi carries. Bila sebelum y ada huruf vokal (vowel), cukup -s: play menjadi plays. Have berubah menjadi has."
        ],
        "examples": [
         {
@@ -563,8 +604,9 @@
        "body": [
         "Untuk mengatakan \"tidak\" atau bertanya, present simple meminjam kata kerja bantu (auxiliary verb) **do** atau **does**. Does dipakai untuk he, she, it, dan subjek tunggal; do untuk yang lainnya.",
         "Negatif: subjek + do/does + not + bentuk dasar. Tanya: Do/Does + subjek + bentuk dasar.",
-        "Perhatikan bahwa akhiran -s sudah \"pindah\" ke does. Karena itu kata kerja utamanya kembali ke bentuk dasar: does not open, bukan does not opens.",
-        "Kata kerja **be** berbeda: bentuknya I am, he/she/it is, you/we/they are, dan ia tidak butuh do atau does. Negatifnya cukup ditambah not: The managers are not in the office. Untuk bertanya, be pindah ke depan subjek."
+        "Perhatikan bahwa akhiran -s sudah \"pindah\" ke does. Karena itu kata kerja utamanya (main verb) kembali ke bentuk dasar: does not open, bukan does not opens.",
+        "Kata kerja **be** berbeda: bentuknya I am, he/she/it is, you/we/they are, dan ia tidak butuh do atau does. Negatifnya cukup ditambah not: The managers are not in the office. Untuk bertanya, be pindah ke depan subjek.",
+        "Karena be sudah menjadi kata kerja sendiri, jangan menambahkannya di depan kata kerja lain yang berbentuk dasar. **Keliru:** I am agree. **Benar:** I agree."
        ],
        "examples": [
         {
@@ -578,21 +620,6 @@
           },
           {
            "text": "does not open",
-           "role": "v"
-          }
-         ]
-        },
-        {
-         "en": "They do not accept credit cards.",
-         "id": "Mereka tidak menerima kartu kredit.",
-         "note": "Subjek they memakai do not.",
-         "marks": [
-          {
-           "text": "They",
-           "role": "s"
-          },
-          {
-           "text": "do not accept",
            "role": "v"
           }
          ]
@@ -632,6 +659,21 @@
           {
            "text": "open",
            "role": "c"
+          }
+         ]
+        },
+        {
+         "en": "I agree with your proposal.",
+         "id": "Saya setuju dengan usulan Anda.",
+         "note": "agree sudah menjadi kata kerja kalimatnya, jadi tidak perlu am.",
+         "marks": [
+          {
+           "text": "I",
+           "role": "s"
+          },
+          {
+           "text": "agree",
+           "role": "v"
           }
          ]
         }
@@ -732,10 +774,10 @@
        ]
       },
       {
-       "heading": "Jebakan: salah subjek dan be berlebih",
+       "heading": "Jebakan: kata inti subjek",
        "body": [
-        "**Tertipu kata di dekat kata kerja.** Yang menentukan bentuk kata kerja adalah **kata inti (head noun)** subjeknya, bukan kata benda terakhir sebelum kata kerja.",
-        "**Menambahkan be tanpa perlu.** \"I am agree\" keliru, karena agree sudah menjadi kata kerja kalimatnya. Cukup I agree."
+        "Subjek kadang terdiri atas beberapa kata, dan kata benda yang paling dekat dengan kata kerja belum tentu yang menentukan bentuknya. Yang menentukan adalah **kata inti (head noun)**, yaitu kata benda utama yang sedang dibicarakan.",
+        "Cara menemukannya: lepaskan dulu keterangan yang menempel di belakangnya, seperti of new employees atau on the top shelf. Kata benda yang tersisa di depan biasanya kata intinya."
        ],
        "examples": [
         {
@@ -754,16 +796,16 @@
          ]
         },
         {
-         "en": "I agree with your proposal.",
-         "id": "Saya setuju dengan usulan Anda.",
-         "note": "agree sudah kata kerja, jadi tidak perlu am.",
+         "en": "The boxes on the top shelf belong to Ms. Kim.",
+         "id": "Kotak-kotak di rak paling atas itu milik Ibu Kim.",
+         "note": "Kata intinya boxes (jamak), bukan shelf. Karena itu belong tanpa -s.",
          "marks": [
           {
-           "text": "I",
+           "text": "The boxes on the top shelf",
            "role": "s"
           },
           {
-           "text": "agree",
+           "text": "belong",
            "role": "v"
           }
          ]
@@ -865,7 +907,7 @@
        "heading": "Rumus bentuk: be + bentuk -ing",
        "body": [
         "Rumusnya: subjek (subject) + am/is/are + **bentuk -ing (-ing form)**. Tiap bagian punya tugas. Am/is/are menunjukkan waktu kini dan menyesuaikan diri dengan subjek. Bentuk -ing menunjukkan bahwa kejadiannya sedang berjalan.",
-        "Keduanya harus ada. \"She working now\" belum lengkap, karena bentuk -ing sendirian tidak bisa menjadi predikat (predicate) kalimat. Yang benar: She is working now.",
+        "Keduanya harus ada. **Keliru:** She working now. Kalimat ini belum lengkap, karena bentuk -ing sendirian tidak bisa menjadi **predikat (predicate)**, yaitu bagian kalimat yang menyatakan apa yang dilakukan subjek. **Benar:** She is working now.",
         "Negatif: tambahkan not setelah am/is/are. Tanya: pindahkan am/is/are ke depan subjek. Do dan does tidak dipakai di sini."
        ],
        "examples": [
@@ -887,7 +929,7 @@
         {
          "en": "The technicians are not using this room.",
          "id": "Para teknisi tidak sedang menggunakan ruangan ini.",
-         "note": "Negatif: are + not + using. Huruf e pada use hilang.",
+         "note": "Negatif: are + not + using. Huruf e pada use hilang; aturannya ada di halaman berikut.",
          "marks": [
           {
            "text": "The technicians",
@@ -924,9 +966,9 @@
        "heading": "Ejaan bentuk -ing",
        "body": [
         "Umumnya -ing tinggal ditambahkan di belakang bentuk dasar (base form): work menjadi working, visit menjadi visiting.",
-        "Bila kata berakhir dengan e yang tidak dibunyikan, e itu biasanya hilang: make menjadi making. Kata be dan see tetap menyimpan e-nya: being, seeing.",
-        "Kata kerja **satu suku kata (one syllable)** yang berakhir dengan satu huruf vokal + satu huruf konsonan umumnya menggandakan konsonannya: plan menjadi planning, run menjadi running. Akhiran w, x, dan y tidak digandakan: fix menjadi fixing.",
-        "Kata yang lebih panjang umumnya tidak menggandakan konsonannya bila tekanan suaranya bukan di suku kata terakhir: open menjadi opening, offer menjadi offering."
+        "Bila kata berakhir dengan e yang tidak dibunyikan, e itu biasanya hilang: make menjadi making. Kata be dan kata yang berakhir dengan -ee, seperti see, agree, dan free, tetap menyimpan e-nya: being, seeing, agreeing, freeing. Akhiran -ie berubah menjadi -y: lie menjadi lying.",
+        "Kata kerja **satu suku kata (one syllable)** yang berakhir dengan satu huruf vokal (vowel) + satu huruf konsonan (consonant) umumnya menggandakan konsonannya: plan menjadi planning, run menjadi running. Akhiran w, x, dan y tidak digandakan: fix menjadi fixing.",
+        "Kata yang lebih panjang umumnya tidak menggandakan konsonannya bila tekanan suaranya (stress) bukan di suku kata terakhir: open menjadi opening, offer menjadi offering."
        ],
        "examples": [
         {
@@ -1081,7 +1123,7 @@
        "examples": [
         {
          "en": "We are currently hiring two designers.",
-         "id": "Kami saat ini sedang merekrut dua perancang.",
+         "id": "Kami saat ini sedang merekrut dua desainer.",
          "note": "currently terletak di antara are dan hiring.",
          "marks": [
           {
@@ -1138,14 +1180,14 @@
        "heading": "Jebakan: kata kerja keadaan",
        "body": [
         "Tidak semua kata kerja cocok dengan bentuk -ing. **Kata kerja keadaan (stative verb)** menyatakan keadaan, bukan tindakan: know (tahu), need (membutuhkan), want (menginginkan), believe (percaya), belong (menjadi milik), own (memiliki). Umumnya kata-kata ini tetap memakai present simple, walaupun maknanya \"sekarang\".",
-        "Alasannya, keadaan tidak punya proses yang bisa dilihat \"sedang berjalan\". Kamu bisa sedang menulis, tetapi kamu tidak \"sedang mengetahui\".",
+        "Alasannya, keadaan tidak punya proses yang bisa dilihat \"sedang berjalan\". Kamu bisa sedang menulis, tetapi kamu tidak \"sedang mengetahui\". Karena itu I am needing help terdengar keliru; yang wajar adalah I need help.",
         "Beberapa kata punya dua makna. Have yang berarti \"memiliki\" adalah keadaan, tetapi have lunch adalah kegiatan. Think yang berarti \"berpendapat\" adalah keadaan, tetapi think about bisa berarti sedang menimbang-nimbang."
        ],
        "examples": [
         {
          "en": "I need your signature now.",
          "id": "Saya membutuhkan tanda tangan Anda sekarang.",
-         "note": "Ada now, tetapi need adalah kata kerja keadaan. Bukan am needing.",
+         "note": "Ada now, tetapi need adalah kata kerja keadaan, jadi memakai present simple.",
          "marks": [
           {
            "text": "I",
@@ -1183,6 +1225,21 @@
           },
           {
            "text": "are having",
+           "role": "v"
+          }
+         ]
+        },
+        {
+         "en": "We are thinking about a new office.",
+         "id": "Kami sedang mempertimbangkan kantor baru.",
+         "note": "think about = menimbang-nimbang, sebuah kegiatan, jadi bentuk -ing wajar.",
+         "marks": [
+          {
+           "text": "We",
+           "role": "s"
+          },
+          {
+           "text": "are thinking",
            "role": "v"
           }
          ]
@@ -1230,7 +1287,7 @@
         {
          "en": "The team knows the deadline.",
          "id": "Tim itu tahu tenggat waktunya.",
-         "note": "Kata kerja keadaan: knows, bukan is knowing.",
+         "note": "know adalah kata kerja keadaan, jadi memakai present simple.",
          "marks": [
           {
            "text": "The team",
@@ -1360,7 +1417,7 @@
        "body": [
         "Pemakaian pertama adalah kejadian lampau dengan **hasil di masa kini (present result)**. Garis waktunya: kejadian (waktunya tidak disebut) → hasilnya terasa SEKARANG.",
         "Pemakaian kedua adalah **pengalaman (experience)** sampai saat ini. Garis waktunya: dari dulu sampai SEKARANG, pernah terjadi atau belum. Kapan persisnya tidak penting.",
-        "Untuk pengalaman, kata yang sering muncul adalah ever (pernah, dalam pertanyaan), never (belum pernah), dan before (sebelumnya)."
+        "Untuk pengalaman, kata yang sering muncul adalah ever (pernah, dalam pertanyaan), never (belum pernah), dan before (sebelumnya). Untuk pengalaman mengunjungi tempat, dipakai has/have been to; been adalah partisip lampau dari be."
        ],
        "examples": [
         {
@@ -1414,7 +1471,7 @@
         },
         {
          "en": "Mr. Silva has been to Tokyo twice.",
-         "id": "Pak Silva sudah dua kali pergi ke Tokyo.",
+         "id": "Pak Silva pernah dua kali ke Tokyo.",
          "note": "has been to: pernah ke sana dan sudah kembali. Bila orangnya belum kembali, yang dipakai has gone to.",
          "marks": [
           {
@@ -1471,7 +1528,7 @@
         {
          "en": "The shop has been closed since Monday.",
          "id": "Toko itu tutup sejak Senin.",
-         "note": "since + titik mulai. Tokonya masih tutup. been adalah partisip lampau dari be.",
+         "note": "since + titik mulai. Tokonya masih tutup.",
          "marks": [
           {
            "text": "The shop",
@@ -1574,8 +1631,8 @@
        "heading": "Jebakan: \"sudah\" belum tentu present perfect",
        "body": [
         "Kita sering menerjemahkan \"sudah\" langsung menjadi have/has. Padahal bila kalimatnya menyebut waktu lampau yang sudah selesai, seperti yesterday, last week, in 2019, atau two days ago, bahasa Inggris umumnya memakai past simple.",
-        "Alasannya, penyebutan waktu itu memindahkan perhatian ke masa lampau, sedangkan present perfect melihat dari sekarang. Karena itu \"I have sent it yesterday\" keliru.",
-        "Hal ini tidak berlaku untuk since. Since yesterday (sejak kemarin) cocok dengan present perfect, karena rentangnya sampai sekarang."
+        "Alasannya, penyebutan waktu itu memindahkan perhatian ke masa lampau, sedangkan present perfect melihat dari sekarang. **Keliru:** I have sent it yesterday. **Benar:** I sent it yesterday.",
+        "Hal ini tidak berlaku untuk since. Since yesterday (sejak kemarin) cocok dengan present perfect, karena rentangnya sampai sekarang. Begitu juga rentang yang belum berakhir, seperti today, this week, atau this month."
        ],
        "examples": [
         {
@@ -1632,14 +1689,14 @@
       {
        "heading": "Jebakan: bentuk yang tertukar",
        "body": [
-        "Setelah have/has, pakai partisip lampau, bukan bentuk lampau. Pada kata kerja beraturan keduanya sama sehingga tidak terasa. Pada kata kerja tak beraturan bedanya terlihat: has written, bukan has wrote.",
+        "Setelah have/has, pakai partisip lampau, bukan bentuk lampau. Pada kata kerja beraturan keduanya sama sehingga tidak terasa. Pada kata kerja tak beraturan bedanya terlihat. **Keliru:** She has wrote the report. **Benar:** She has written the report.",
         "Perhatikan juga dua peran have. Di sini have adalah kata kerja bantu (auxiliary verb), jadi artinya bukan \"memiliki\". Bila setelahnya ada partisip lampau, kemungkinan besar kamu sedang melihat present perfect."
        ],
        "examples": [
         {
          "en": "Ms. Allen has written three reports this month.",
          "id": "Ibu Allen sudah menulis tiga laporan bulan ini.",
-         "note": "written, bukan wrote. Bulan ini belum berakhir, jadi masih terhubung dengan sekarang.",
+         "note": "has + partisip lampau written. Bulan ini belum berakhir, jadi masih terhubung dengan sekarang.",
          "marks": [
           {
            "text": "Ms. Allen",
@@ -1654,7 +1711,7 @@
         {
          "en": "Ms. Allen has taken the training course.",
          "id": "Ibu Allen sudah mengikuti kursus pelatihan itu.",
-         "note": "has + partisip lampau taken: has di sini kata kerja bantu. Bukan has took.",
+         "note": "has + partisip lampau taken: has di sini kata kerja bantu.",
          "marks": [
           {
            "text": "Ms. Allen",

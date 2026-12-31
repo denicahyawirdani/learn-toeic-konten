@@ -507,8 +507,12 @@
                 {
                   "en": "There are two printers in this office.",
                   "id": "Ada dua printer di kantor ini.",
-                  "note": "There hanya mengisi tempat di depan. Yang dibicarakan, two printers, ada setelah are.",
+                  "note": "There hanya mengisi tempat subjek di depan. Yang benar-benar dibicarakan, two printers, ada setelah are.",
                   "marks": [
+                    {
+                      "text": "There",
+                      "role": "s"
+                    },
                     {
                       "text": "are",
                       "role": "v"
