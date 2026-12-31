@@ -1,0 +1,61 @@
+[
+  {
+    "n": 1,
+    "h": "e2a4cfaa47665254",
+    "concept": "pasttenses",
+    "format": "LISTEN",
+    "prompt": "Dengarkan, lalu pilih kalimat yang kamu dengar.",
+    "say": "The guests were eating when I came in.",
+    "part": 2,
+    "options": [
+      "The guests were eating when I came in.",
+      "The guests ate when I came in."
+    ],
+    "answer": "The guests were eating when I came in.",
+    "context": "Di restoran, seorang pegawai bercerita tentang tadi malam.",
+    "why": "Sesudah guests terdengar were eating. Bentuk was atau were + kata kerja berakhiran -ing disebut past continuous (sedang berlangsung di masa lalu). Jadi para tamu sudah mulai makan dan belum selesai waktu pembicara masuk.",
+    "whyWrong": {
+      "The guests ate when I came in.": "Ate adalah bentuk lampau (simple past). Dengan bentuk ini, para tamu makan pada saat atau sesudah pembicara masuk. Kata ate hanya satu suku kata, sedangkan bagian itu di rekaman lebih panjang."
+    }
+  },
+  {
+    "n": 2,
+    "h": "bdd4effb5089ef3f",
+    "concept": "pasttenses",
+    "format": "LISTEN",
+    "prompt": "Dengarkan, lalu pilih kalimat yang kamu dengar.",
+    "say": "When we got back, they had cleaned the kitchen.",
+    "part": 2,
+    "options": [
+      "When we got back, they were cleaning the kitchen.",
+      "When we got back, they had cleaned the kitchen."
+    ],
+    "answer": "When we got back, they had cleaned the kitchen.",
+    "context": "Di sebuah kafe, dua pegawai membicarakan kejadian kemarin.",
+    "why": "Sesudah they terdengar had cleaned. Had + V3 (bentuk ketiga atau past participle) disebut past perfect dan menandai kejadian yang lebih dulu selesai. Jadi dapurnya sudah bersih sebelum pembicara kembali.",
+    "whyWrong": {
+      "When we got back, they were cleaning the kitchen.": "Were cleaning adalah past continuous (sedang berlangsung di masa lalu), jadi pekerjaannya belum selesai waktu pembicara kembali. Bunyi were dan akhiran -ing tidak terdengar di rekaman."
+    }
+  },
+  {
+    "n": 3,
+    "h": "b321d7961c303137",
+    "concept": "pasttenses",
+    "format": "LISTEN",
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "say": "Was the shop still open when you got there?",
+    "part": 2,
+    "options": [
+      "No, they had just closed.",
+      "It's across from the bank.",
+      "We go there every week."
+    ],
+    "answer": "No, they had just closed.",
+    "context": "Di kantor, dua rekan berbicara sesudah jam istirahat.",
+    "why": "Penanya ingin tahu keadaan toko pada saat pendengar tiba. No menjawab tidak, lalu had just closed (baru saja tutup) memakai had + V3 (bentuk ketiga atau past participle) karena tokonya tutup lebih dulu, sebelum pendengar tiba.",
+    "whyWrong": {
+      "It's across from the bank.": "Letak toko menjawab pertanyaan where (di mana). Penanya ingin tahu apakah tokonya masih buka waktu pendengar tiba.",
+      "We go there every week.": "Go dengan every week adalah kebiasaan masa kini (simple present) dan menjawab seberapa sering. Pertanyaannya memakai was dan got, jadi tentang satu kunjungan yang sudah lewat."
+    }
+  }
+]

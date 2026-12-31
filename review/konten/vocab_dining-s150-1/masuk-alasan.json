@@ -1,0 +1,920 @@
+[
+  {
+    "n": 1,
+    "h": "793843d8a17b8d3a",
+    "concept": "vocab_dining",
+    "format": "MCQ",
+    "prompt": "This steak is thick. Please bring me a sharp ____.",
+    "options": [
+      "knife",
+      "spoon",
+      "bowl",
+      "napkin"
+    ],
+    "answer": "knife",
+    "why": "Sharp berarti tajam, dan steiknya tebal. Alat makan tajam yang dipakai untuk memotong daging disebut knife (pisau).",
+    "whyWrong": {
+      "spoon": "Spoon adalah sendok, dipakai untuk makanan berkuah seperti sup. Bentuknya cekung dan tumpul, jadi tidak cocok dengan sharp (tajam).",
+      "bowl": "Bowl adalah mangkuk, wadah untuk sup atau nasi. Wadah tidak disebut sharp (tajam).",
+      "napkin": "Napkin adalah serbet makan dari kain atau kertas. Benda lembut ini tidak bisa disebut sharp (tajam)."
+    },
+    "context": "Di restoran bandara: seorang tamu berbicara kepada pelayan."
+  },
+  {
+    "n": 2,
+    "h": "04f7f57150ecd6c6",
+    "concept": "vocab_dining",
+    "format": "MCQ",
+    "prompt": "The soup is very hot. The waiter serves it in a deep ____.",
+    "options": [
+      "bowl",
+      "fork",
+      "napkin",
+      "menu"
+    ],
+    "answer": "bowl",
+    "why": "Sup itu berkuah, jadi wadahnya perlu cekung dan dalam (deep). Wadah seperti itu disebut bowl (mangkuk).",
+    "whyWrong": {
+      "fork": "Fork adalah garpu, alat untuk menusuk makanan. Kuah sup tidak bisa ditaruh di dalamnya.",
+      "napkin": "Napkin adalah serbet makan untuk mengelap mulut atau tangan. Sup tidak bisa disajikan di dalam kain atau kertas.",
+      "menu": "Menu adalah daftar makanan dan minuman. Tamu membacanya, dan sup tidak bisa ditaruh di dalam daftar."
+    },
+    "context": "Di kantin gedung pemerintah: seorang pelayan baru sedang bekerja."
+  },
+  {
+    "n": 3,
+    "h": "9a31d2ee5ca4b835",
+    "concept": "vocab_dining",
+    "format": "MCQ",
+    "prompt": "There is a clean white ____ on every table, under the plates and the glasses.",
+    "options": [
+      "tablecloth",
+      "apron",
+      "oven",
+      "kettle"
+    ],
+    "answer": "tablecloth",
+    "why": "Benda ini ada di atas meja, tetapi di bawah piring dan gelas. Kain yang menutupi meja makan disebut tablecloth (taplak meja), gabungan dari table (meja) dan cloth (kain).",
+    "whyWrong": {
+      "apron": "Apron adalah celemek, yaitu kain yang dipakai di badan orang yang memasak. Celemek tidak ditaruh di bawah piring tamu.",
+      "oven": "Oven adalah alat pemanggang di dapur. Benda besar ini tidak ditaruh di setiap meja tamu.",
+      "kettle": "Kettle adalah ceret untuk memanaskan air. Piring dan gelas tidak ditaruh di atas ceret."
+    },
+    "context": "Di ruang makan hotel: seorang pengawas memeriksa ruangan sebelum tamu datang."
+  },
+  {
+    "n": 4,
+    "h": "dbd90ea95f49776a",
+    "concept": "vocab_dining",
+    "format": "TYPE",
+    "prompt": "Ketik satu kata benda (noun) Inggris berawalan s, lima huruf, yang berarti \"sendok\": There is a fork next to my plate, but I have soup. Please bring me a ____.",
+    "answer": "spoon",
+    "why": "Sup itu berkuah, jadi alat makannya sendok, bukan garpu (fork). Sendok dalam bahasa Inggris adalah spoon, ditulis dengan dua huruf o.",
+    "context": "Di restoran keluarga: seorang tamu memanggil pelayan."
+  },
+  {
+    "n": 5,
+    "h": "ebcdb544bd05934e",
+    "concept": "vocab_dining",
+    "format": "MCQ",
+    "prompt": "The chef wears a white ____ over her clothes and cooks the soup.",
+    "options": [
+      "apron",
+      "tablecloth",
+      "tray",
+      "lid"
+    ],
+    "answer": "apron",
+    "why": "Wears berarti memakai di badan, dan benda ini dipakai di atas baju (over her clothes). Kain pelindung baju saat memasak disebut apron (celemek).",
+    "whyWrong": {
+      "tablecloth": "Tablecloth adalah taplak, kain untuk menutupi meja. Bahannya memang kain, tetapi tempatnya di meja, bukan di badan orang.",
+      "tray": "Tray adalah nampan untuk membawa gelas dan piring. Orang memegangnya dengan tangan, jadi tidak cocok dengan wears (memakai di badan).",
+      "lid": "Lid adalah tutup panci atau stoples. Benda ini dipasang di wadah, bukan dipakai di badan."
+    },
+    "context": "Di dapur restoran: seorang fotografer mengambil gambar untuk brosur."
+  },
+  {
+    "n": 6,
+    "h": "1f94bebc51d44271",
+    "concept": "vocab_dining",
+    "format": "MCQ",
+    "prompt": "The water in the ____ is hot now, so we are ready to make tea.",
+    "options": [
+      "kettle",
+      "freezer",
+      "napkin",
+      "menu"
+    ],
+    "answer": "kettle",
+    "why": "Air panas untuk membuat teh dimasak di dalam kettle (ceret), yaitu wadah untuk memanaskan air.",
+    "whyWrong": {
+      "freezer": "Freezer adalah lemari pembeku. Suhunya sangat dingin, jadi air di dalamnya menjadi es, bukan panas (hot).",
+      "napkin": "Napkin adalah serbet makan. Air tidak bisa disimpan di dalam kain atau kertas.",
+      "menu": "Menu adalah daftar makanan dan minuman. Daftar itu bisa memuat kata tea, tetapi tidak bisa berisi air."
+    },
+    "context": "Di dapur kecil kantor: seorang resepsionis menyiapkan minuman untuk tamu."
+  },
+  {
+    "n": 7,
+    "h": "5a3c600b495bb67a",
+    "concept": "vocab_dining",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: piringmu kotor dan kamu meminta piring yang bersih.",
+    "options": [
+      "Please bring me a clean plate.",
+      "Please bring me a clean glass.",
+      "Please bring me a clean fork."
+    ],
+    "answer": "Please bring me a clean plate.",
+    "why": "Piring untuk makan disebut plate, dan bersih adalah clean. Jadi kalimatnya \"Please bring me a clean plate.\"",
+    "whyWrong": {
+      "Please bring me a clean glass.": "Glass adalah gelas, wadah untuk minuman. Kalimat ini cocok bila yang kotor gelasmu.",
+      "Please bring me a clean fork.": "Fork adalah garpu, alat untuk menusuk makanan. Kalimat ini cocok bila yang kotor garpumu."
+    },
+    "context": "Di restoran hotel: seorang pengacara makan siang sendirian."
+  },
+  {
+    "n": 8,
+    "h": "db319341b1544acf",
+    "concept": "vocab_dining",
+    "format": "MCQ",
+    "prompt": "Please put the ice cream back in the ____. It is very cold in there.",
+    "options": [
+      "freezer",
+      "oven",
+      "stove",
+      "kettle"
+    ],
+    "answer": "freezer",
+    "why": "Es krim harus tetap beku, dan tempat ini sangat dingin (very cold). Tempat untuk membekukan makanan disebut freezer (lemari pembeku).",
+    "whyWrong": {
+      "oven": "Oven adalah alat pemanggang. Bagian dalamnya panas saat dipakai, jadi bertentangan dengan very cold (sangat dingin).",
+      "stove": "Stove adalah kompor untuk memasak. Kompor memberi panas, jadi tidak cocok dengan very cold (sangat dingin).",
+      "kettle": "Kettle adalah ceret untuk memanaskan air. Es krim tidak disimpan di dalamnya, dan gunanya bukan mendinginkan."
+    },
+    "context": "Di toko makanan: seorang manajer memberi petunjuk kepada pegawai baru."
+  },
+  {
+    "n": 9,
+    "h": "9df016492d9b7085",
+    "concept": "vocab_dining",
+    "format": "MCQ",
+    "prompt": "There are eight of us, so please cut the cake into eight ____.",
+    "options": [
+      "slices",
+      "bottles",
+      "jars",
+      "lids"
+    ],
+    "answer": "slices",
+    "why": "Kue dipotong (cut) untuk delapan orang. Satu potong tipis dari kue atau roti disebut slice (irisan). Karena jumlahnya delapan, bentuknya jamak (plural): slices.",
+    "whyWrong": {
+      "bottles": "Bottles berarti botol-botol, wadah untuk minuman. Kue yang dipotong tidak berubah menjadi botol.",
+      "jars": "Jars berarti stoples-stoples, wadah untuk selai atau biskuit. Memotong kue tidak menghasilkan wadah.",
+      "lids": "Lids berarti tutup-tutup panci atau stoples. Benda itu bukan sesuatu yang didapat dengan memotong kue."
+    },
+    "context": "Di ruang istirahat kantor: tim penjualan berkumpul pada sore hari."
+  },
+  {
+    "n": 10,
+    "h": "f43e297608aa4106",
+    "concept": "vocab_dining",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"Two knife are on the table, next to the blue plates.\"",
+    "options": [
+      "knife",
+      "are",
+      "table",
+      "plates"
+    ],
+    "answer": "knife",
+    "why": "Two berarti dua, jadi kata benda (noun) sesudahnya perlu bentuk jamak (plural). Knife (pisau) berubah menjadi knives, dengan f menjadi v: \"Two knives are on the table, next to the blue plates.\"",
+    "whyWrong": {
+      "are": "Are cocok karena yang dibicarakan ada dua benda. Untuk satu benda barulah dipakai is.",
+      "table": "Table berarti meja. Mejanya satu, jadi bentuk tunggal (singular) tanpa -s sudah wajar.",
+      "plates": "Plates berarti piring-piring. Bentuk jamak (plural) dengan -s ini wajar untuk beberapa piring biru."
+    },
+    "context": "Di ruang jamuan: seorang pelayan menata meja."
+  },
+  {
+    "n": 11,
+    "h": "bd4e4b5a1450a7ad",
+    "concept": "vocab_dining",
+    "format": "MCQ",
+    "prompt": "These bananas are yellow, soft, and sweet. They are ____ and ready to eat.",
+    "options": [
+      "ripe",
+      "stale",
+      "salty",
+      "bland"
+    ],
+    "answer": "ripe",
+    "why": "Pisangnya kuning, lunak, dan manis, jadi sudah siap dimakan. Buah dalam keadaan seperti ini disebut ripe (matang).",
+    "whyWrong": {
+      "stale": "Stale berarti basi atau tidak segar lagi, biasanya untuk roti atau biskuit lama. Kata ini bertentangan dengan ready to eat (siap dimakan).",
+      "salty": "Salty berarti asin. Rasa pisang ini disebut sweet (manis), jadi asin tidak cocok.",
+      "bland": "Bland berarti hambar, yaitu hampir tidak ada rasanya. Pisang di kalimat ini rasanya manis (sweet)."
+    },
+    "context": "Di pasar pagi: seorang koki berbicara dengan penjual buah."
+  },
+  {
+    "n": 12,
+    "h": "64dbfca0b01a0f74",
+    "concept": "vocab_dining",
+    "format": "MCQ",
+    "prompt": "Do not cook this fish. It smells bad because it is ____.",
+    "options": [
+      "rotten",
+      "fresh",
+      "tasty",
+      "hungry"
+    ],
+    "answer": "rotten",
+    "why": "Ikannya berbau tidak sedap (smells bad) dan tidak boleh dimasak. Makanan yang sudah rusak seperti itu disebut rotten (busuk).",
+    "whyWrong": {
+      "fresh": "Fresh berarti segar. Ikan segar umumnya tidak berbau tidak sedap dan boleh dimasak.",
+      "tasty": "Tasty berarti enak. Kata ini bertentangan dengan smells bad (berbau tidak sedap) dan larangan memasaknya.",
+      "hungry": "Hungry berarti lapar. Kata ini menggambarkan orang atau hewan yang ingin makan, bukan alasan makanan berbau tidak sedap."
+    },
+    "context": "Di dapur hotel: seorang koki membuka kotak dari pemasok."
+  },
+  {
+    "n": 13,
+    "h": "06eada29594b2f9f",
+    "concept": "vocab_dining",
+    "format": "WHY",
+    "prompt": "Roti itu sudah tiga hari di atas meja, dan sekarang keras. Kenapa kamu berkata \"The bread is stale.\", bukan \"The bread is ripe.\"?",
+    "options": [
+      "Karena stale dipakai untuk makanan yang tidak segar lagi, sedangkan ripe dipakai untuk buah yang sudah matang",
+      "Karena stale dipakai untuk makanan yang baru dipanggang, sedangkan ripe dipakai untuk makanan yang dingin",
+      "Karena stale dipakai untuk rasa yang manis, sedangkan ripe dipakai untuk rasa yang asin"
+    ],
+    "answer": "Karena stale dipakai untuk makanan yang tidak segar lagi, sedangkan ripe dipakai untuk buah yang sudah matang",
+    "why": "Lihat keadaannya: roti itu lama dibiarkan sampai keras. Roti yang tidak segar lagi disebut stale. Ripe juga menggambarkan makanan, tetapi biasanya untuk buah yang sudah matang, misalnya \"The banana is ripe.\"",
+    "whyWrong": {
+      "Karena stale dipakai untuk makanan yang baru dipanggang, sedangkan ripe dipakai untuk makanan yang dingin": "Roti yang baru dipanggang biasanya disebut fresh, dan makanan dingin disebut cold. Roti di sini sudah tiga hari dan keras.",
+      "Karena stale dipakai untuk rasa yang manis, sedangkan ripe dipakai untuk rasa yang asin": "Manis adalah sweet, dan asin adalah salty. Keadaan di sini adalah roti yang keras sesudah tiga hari, bukan rasanya."
+    },
+    "context": "Di toko roti: seorang pegawai memeriksa rak pada pagi hari."
+  },
+  {
+    "n": 14,
+    "h": "02b7ecf38e834b52",
+    "concept": "vocab_dining",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"This soup is very salt, so I want a glass of water.\"",
+    "options": [
+      "salt",
+      "soup",
+      "want",
+      "glass"
+    ],
+    "answer": "salt",
+    "why": "Sesudah is very dibutuhkan kata sifat (adjective) yang menggambarkan supnya. Salt adalah garam, sebuah kata benda (noun). Kata sifatnya salty (asin): \"This soup is very salty, so I want a glass of water.\"",
+    "whyWrong": {
+      "soup": "Soup berarti sup. Kata benda (noun) ini tepat sesudah this karena menyebut hidangan yang dibicarakan.",
+      "want": "Want berarti ingin. Kata kerja (verb) ini cocok dengan pelaku I, tanpa tambahan -s.",
+      "glass": "Glass berarti gelas. Susunan a glass of water (segelas air) sudah wajar."
+    },
+    "context": "Di kedai mi: seorang teknisi makan siang bersama rekannya."
+  },
+  {
+    "n": 15,
+    "h": "d506916ee6ad81c7",
+    "concept": "vocab_dining",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"The restaurant serves freshly fish and rice every Friday.\"",
+    "options": [
+      "freshly",
+      "serves",
+      "rice",
+      "every"
+    ],
+    "answer": "freshly",
+    "why": "Fish (ikan) adalah kata benda (noun), jadi kata yang menggambarkannya perlu kata sifat (adjective): fresh. Freshly adalah kata keterangan (adverb). Kalimat yang benar: \"The restaurant serves fresh fish and rice every Friday.\"",
+    "whyWrong": {
+      "serves": "Serves berarti menyajikan. Tambahan -s cocok karena pelakunya satu restoran.",
+      "rice": "Rice berarti nasi. Kata ini umumnya tak terhitung (uncountable), jadi wajar tanpa -s.",
+      "every": "Every berarti setiap. Every Friday (setiap hari Jumat) adalah keterangan waktu yang wajar."
+    },
+    "context": "Di papan depan restoran: seorang editor memeriksa tulisannya."
+  },
+  {
+    "n": 16,
+    "h": "888d11b757a244b1",
+    "concept": "vocab_dining",
+    "format": "MCQ",
+    "prompt": "I am not hungry this morning. I have no ____, so tea is enough for me.",
+    "options": [
+      "appetite",
+      "recipe",
+      "apron",
+      "invitation"
+    ],
+    "answer": "appetite",
+    "why": "Orang ini tidak lapar (not hungry) dan cukup minum teh. Keinginan untuk makan disebut appetite (nafsu makan), jadi I have no appetite berarti saya tidak berselera makan.",
+    "whyWrong": {
+      "recipe": "Recipe adalah resep, petunjuk membuat makanan. Tidak punya resep tidak menerangkan kenapa ia tidak lapar.",
+      "apron": "Apron adalah celemek untuk orang yang memasak. Tamu di ruang sarapan tidak memasak, dan celemek tidak berhubungan dengan rasa lapar.",
+      "invitation": "Invitation adalah undangan. Kalimat pertama membicarakan rasa lapar, bukan acara yang mengundang orang."
+    },
+    "context": "Di ruang sarapan hotel: dua peserta konferensi duduk bersama."
+  },
+  {
+    "n": 17,
+    "h": "0831076459c674c4",
+    "concept": "vocab_dining",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: kamu dan rekanmu ingin membawa pulang sisa makanan.",
+    "options": [
+      "We want to take the leftovers home.",
+      "We want to take the ingredients home.",
+      "We want to take the tablecloths home."
+    ],
+    "answer": "We want to take the leftovers home.",
+    "why": "Sisa makanan sesudah makan disebut leftovers, dari left (tersisa) dan over (sesudah selesai). Jadi kalimatnya \"We want to take the leftovers home.\"",
+    "whyWrong": {
+      "We want to take the ingredients home.": "Ingredients adalah bahan untuk membuat makanan, misalnya tepung dan telur. Kalimat ini cocok untuk orang yang mau memasak di rumah.",
+      "We want to take the tablecloths home.": "Tablecloths adalah taplak meja. Kain itu milik restoran dan bukan makanan."
+    },
+    "context": "Di restoran Tiongkok: seorang akuntan berbicara kepada pelayan."
+  },
+  {
+    "n": 18,
+    "h": "1fc6e5deb9a6127a",
+    "concept": "vocab_dining",
+    "format": "MCQ",
+    "prompt": "This small shop has no tables, but it sells ____. Customers eat the food at home or at the office.",
+    "options": [
+      "takeout",
+      "furniture",
+      "vinegar",
+      "equipment"
+    ],
+    "answer": "takeout",
+    "why": "Toko ini tidak punya meja, dan pembeli makan di rumah atau di kantor. Makanan yang dibeli untuk dibawa pergi disebut takeout (makanan bawa pulang), dari take (membawa) dan out (ke luar).",
+    "whyWrong": {
+      "furniture": "Furniture berarti mebel, misalnya meja dan kursi. Kalimat kedua membicarakan the food (makanan), dan mebel tidak dimakan.",
+      "vinegar": "Vinegar adalah cuka, bumbu cair yang asam. Cuka biasanya ditambahkan ke makanan, bukan menjadi makan siang orang di kantor.",
+      "equipment": "Equipment berarti peralatan. Peralatan bukan makanan, sedangkan pembeli toko ini makan apa yang mereka beli."
+    },
+    "context": "Di dekat stasiun: seorang pegawai menjelaskan sebuah toko kepada rekan barunya."
+  },
+  {
+    "n": 19,
+    "h": "8b9e3b1dbfc7322f",
+    "concept": "vocab_dining",
+    "format": "WHY",
+    "prompt": "Tagihan makan siang sudah dibayar. Seorang tamu lalu memberi pelayan lima dolar lagi karena pelayanannya bagus. Kenapa uang itu disebut \"a tip\", bukan \"a bill\"?",
+    "options": [
+      "Karena tip adalah uang tambahan untuk pelayan, sedangkan bill adalah tagihan makanannya",
+      "Karena tip adalah harga makanannya, sedangkan bill adalah hadiah dari restoran",
+      "Karena tip adalah uang yang dikembalikan kepada tamu, sedangkan bill adalah uang untuk koki"
+    ],
+    "answer": "Karena tip adalah uang tambahan untuk pelayan, sedangkan bill adalah tagihan makanannya",
+    "why": "Tamu itu sudah membayar makanannya. Lima dolar itu diberikan sebagai terima kasih atas pelayanan, dan uang seperti itu disebut tip. Bill adalah tagihan, yaitu jumlah yang harus dibayar untuk makanannya.",
+    "whyWrong": {
+      "Karena tip adalah harga makanannya, sedangkan bill adalah hadiah dari restoran": "Harga makanan sudah dibayar sebelum lima dolar itu diberikan. Bill juga bukan hadiah, karena tamu harus membayarnya.",
+      "Karena tip adalah uang yang dikembalikan kepada tamu, sedangkan bill adalah uang untuk koki": "Di sini uangnya bergerak dari tamu ke pelayan, jadi bukan dikembalikan kepada tamu. Bill adalah tagihan dari restoran, bukan uang khusus untuk koki."
+    },
+    "context": "Di restoran pusat kota: seorang tamu dari luar negeri bertanya kepada rekannya."
+  },
+  {
+    "n": 20,
+    "h": "c6ec40c4b89cf2ee",
+    "concept": "vocab_dining",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"The waiters at this hotel are very politely to all guests.\"",
+    "options": [
+      "politely",
+      "waiters",
+      "very",
+      "guests"
+    ],
+    "answer": "politely",
+    "why": "Sesudah are very dibutuhkan kata yang menggambarkan para pelayan, yaitu kata sifat (adjective) polite (sopan). Politely adalah kata keterangan (adverb), biasanya untuk cara melakukan sesuatu. Kalimat yang benar: \"The waiters at this hotel are very polite to all guests.\"",
+    "whyWrong": {
+      "waiters": "Waiters berarti para pelayan. Bentuk jamak (plural) ini cocok dengan are.",
+      "very": "Very berarti sangat dan menguatkan kata yang menggambarkan orang. Letaknya sesudah are sudah wajar.",
+      "guests": "Guests berarti tamu-tamu. Bentuk jamak (plural) ini cocok sesudah all."
+    },
+    "context": "Di situs perjalanan: seorang tamu menulis ulasan."
+  },
+  {
+    "n": 21,
+    "h": "38d2c4978d0f6573",
+    "concept": "vocab_dining",
+    "format": "MCQ",
+    "prompt": "Take this knife and ____ the garlic into very small pieces.",
+    "options": [
+      "chop",
+      "pour",
+      "melt",
+      "boil"
+    ],
+    "answer": "chop",
+    "why": "Alatnya pisau (knife), dan hasilnya potongan kecil-kecil (into very small pieces). Tindakan ini disebut chop (mencincang atau memotong).",
+    "whyWrong": {
+      "pour": "Pour berarti menuang, dipakai untuk benda cair seperti air. Bawang putih itu padat, dan pisau tidak dipakai untuk menuang.",
+      "melt": "Melt berarti meleleh atau melelehkan, misalnya mentega yang dipanaskan. Ini butuh panas, bukan pisau (knife).",
+      "boil": "Boil berarti merebus dalam air panas. Merebus tidak memakai pisau dan tidak menghasilkan small pieces (potongan kecil)."
+    },
+    "context": "Di kelas memasak: seorang pengajar berdiri di depan para peserta."
+  },
+  {
+    "n": 22,
+    "h": "97055db38b01d88e",
+    "concept": "vocab_dining",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: porsi makanan di restoran ini besar.",
+    "options": [
+      "The portions at this restaurant are large.",
+      "The kitchens at this restaurant are large.",
+      "The tables at this restaurant are large."
+    ],
+    "answer": "The portions at this restaurant are large.",
+    "why": "Jumlah makanan yang disajikan untuk satu orang disebut portion (porsi). Jadi kalimatnya \"The portions at this restaurant are large.\"",
+    "whyWrong": {
+      "The kitchens at this restaurant are large.": "Kitchens adalah dapur. Kalimat ini membicarakan ukuran ruang memasak, bukan banyaknya makanan.",
+      "The tables at this restaurant are large.": "Tables adalah meja. Kalimat ini membicarakan ukuran perabot, bukan banyaknya makanan."
+    },
+    "context": "Di ruang rapat: dua pegawai memilih tempat makan untuk klien."
+  },
+  {
+    "n": 23,
+    "h": "88977d10f9e48aa3",
+    "concept": "vocab_dining",
+    "format": "MCQ",
+    "prompt": "Please ____ the potatoes first. The guests do not like the skin.",
+    "options": [
+      "peel",
+      "stir",
+      "fry",
+      "serve"
+    ],
+    "answer": "peel",
+    "why": "Tamu tidak menyukai kulitnya (the skin). Membuang kulit buah atau sayur disebut peel (mengupas), jadi kentangnya dikupas dulu.",
+    "whyWrong": {
+      "stir": "Stir berarti mengaduk, misalnya sup di dalam panci. Kulit kentang tetap ada walaupun kentangnya diaduk.",
+      "fry": "Fry berarti menggoreng dalam minyak panas. Kentang yang digoreng begitu saja masih punya kulit.",
+      "serve": "Serve berarti menyajikan. Bila kentangnya disajikan dulu, tamu masih menemukan kulit yang tidak mereka sukai."
+    },
+    "context": "Di dapur restoran: seorang koki membagi tugas pagi."
+  },
+  {
+    "n": 24,
+    "h": "236261c8652db227",
+    "concept": "vocab_dining",
+    "format": "WHY",
+    "prompt": "Piringnya lebar, tetapi makanan di atasnya sedikit. Kenapa kamu berkata \"The portion is small.\", bukan \"The plate is small.\"?",
+    "options": [
+      "Karena portion menyebut banyaknya makanan untuk satu orang, sedangkan plate menyebut piringnya",
+      "Karena portion menyebut harga makanannya, sedangkan plate menyebut rasa makanannya",
+      "Karena portion menyebut meja makannya, sedangkan plate menyebut kursinya"
+    ],
+    "answer": "Karena portion menyebut banyaknya makanan untuk satu orang, sedangkan plate menyebut piringnya",
+    "why": "Yang sedikit adalah makanannya, dan banyaknya makanan untuk satu orang disebut portion (porsi). Plate (piring) adalah wadahnya, dan di sini wadahnya lebar.",
+    "whyWrong": {
+      "Karena portion menyebut harga makanannya, sedangkan plate menyebut rasa makanannya": "Harga disebut price, dan rasa disebut flavor atau taste. Keduanya tidak dibicarakan dalam keadaan ini.",
+      "Karena portion menyebut meja makannya, sedangkan plate menyebut kursinya": "Meja disebut table, dan kursi disebut chair. Keadaan ini membicarakan apa yang ada di atas meja, bukan perabotnya."
+    },
+    "context": "Di restoran baru: seorang penulis ulasan mencatat kesannya."
+  },
+  {
+    "n": 25,
+    "h": "c31d768cea5a1a00",
+    "concept": "vocab_dining",
+    "format": "MCQ",
+    "prompt": "Butter is hard when it is cold. In a hot kitchen, it ____ and becomes soft.",
+    "options": [
+      "melts",
+      "freezes",
+      "arrives",
+      "chews"
+    ],
+    "answer": "melts",
+    "why": "Mentega yang dingin itu keras, lalu di dapur panas menjadi lunak. Perubahan karena panas ini disebut melt (meleleh), dan memakai -s karena pelakunya it.",
+    "whyWrong": {
+      "freezes": "Freeze berarti membeku. Ini terjadi di tempat sangat dingin, bukan di dapur panas (hot kitchen), dan hasilnya keras.",
+      "arrives": "Arrive berarti tiba. Kata ini dipakai untuk orang atau kiriman yang datang, bukan untuk perubahan dari keras menjadi lunak.",
+      "chews": "Chew berarti mengunyah. Yang mengunyah adalah orang atau hewan, bukan mentega."
+    },
+    "context": "Di sekolah memasak: seorang peserta mencatat penjelasan pengajar."
+  },
+  {
+    "n": 26,
+    "h": "1c51382d1be556db",
+    "concept": "vocab_dining",
+    "format": "TYPE",
+    "prompt": "Ketik satu kata benda (noun) Inggris berawalan s, tujuh huruf, yang berarti \"makanan laut\": This restaurant is near the harbor, and its ____ is very fresh. The shrimp and the fish are popular.",
+    "answer": "seafood",
+    "why": "Udang (shrimp) dan ikan (fish) berasal dari laut. Makanan laut disebut seafood, gabungan dari sea (laut) dan food (makanan), ditulis sebagai satu kata.",
+    "context": "Di kota pelabuhan: seorang pemandu wisata berbicara kepada rombongannya."
+  },
+  {
+    "n": 27,
+    "h": "41ab2991a7795fe4",
+    "concept": "vocab_dining",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"The soup is very hot, so please carry the bowls careful.\"",
+    "options": [
+      "careful",
+      "hot",
+      "carry",
+      "bowls"
+    ],
+    "answer": "careful",
+    "why": "Kata ini menerangkan cara membawa mangkuknya. Untuk menerangkan tindakan seperti carry dibutuhkan kata keterangan (adverb), yaitu carefully (dengan hati-hati). Careful adalah kata sifat (adjective). Kalimat yang benar: \"The soup is very hot, so please carry the bowls carefully.\"",
+    "whyWrong": {
+      "hot": "Hot berarti panas. Kata sifat (adjective) ini cocok sesudah is very untuk menggambarkan sup.",
+      "carry": "Carry berarti membawa. Sesudah please, permintaan memakai bentuk dasar (base form) kata kerja (verb), jadi bagian ini wajar.",
+      "bowls": "Bowls berarti mangkuk-mangkuk. Bentuk jamak (plural) ini wajar karena supnya untuk beberapa tamu."
+    },
+    "context": "Di dapur acara: seorang manajer berbicara kepada pelayan baru."
+  },
+  {
+    "n": 28,
+    "h": "7acf7393cdeef4be",
+    "concept": "vocab_dining",
+    "format": "MCQ",
+    "prompt": "The baker mixes flour, water, and salt. Then she puts the ____ in the oven to make bread.",
+    "options": [
+      "dough",
+      "lettuce",
+      "beverage",
+      "apron"
+    ],
+    "answer": "dough",
+    "why": "Tepung, air, dan garam dicampur, lalu dipanggang menjadi roti. Campuran mentah sebelum menjadi roti disebut dough (adonan).",
+    "whyWrong": {
+      "lettuce": "Lettuce adalah selada, sayuran daun untuk salad. Selada tidak dibuat dari tepung dan tidak menjadi roti di oven.",
+      "beverage": "Beverage adalah minuman, misalnya teh atau jus. Roti tidak dibuat dengan memasukkan minuman ke dalam oven.",
+      "apron": "Apron adalah celemek yang dipakai pembuat roti di badannya. Kain itu tidak dimasukkan ke dalam oven."
+    },
+    "context": "Di toko roti: seorang wartawan mengamati pekerjaan pada pagi hari."
+  },
+  {
+    "n": 29,
+    "h": "55de195c015b09b3",
+    "concept": "vocab_dining",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: kafe itu punya teras yang tenang.",
+    "options": [
+      "The cafe has a quiet patio.",
+      "The cafe has a patio quiet.",
+      "The cafe has a quietly patio."
+    ],
+    "answer": "The cafe has a quiet patio.",
+    "why": "Patio adalah teras, sebuah kata benda (noun). Kata yang menggambarkannya adalah kata sifat (adjective) quiet (tenang), dan dalam bahasa Inggris kata sifat umumnya ditulis sebelum kata bendanya: a quiet patio.",
+    "whyWrong": {
+      "The cafe has a patio quiet.": "Urutan ini meniru bahasa Indonesia, \"teras tenang\". Dalam bahasa Inggris, kata sifat (adjective) seperti quiet umumnya tidak ditaruh sesudah kata benda (noun) yang digambarkannya.",
+      "The cafe has a quietly patio.": "Quietly adalah kata keterangan (adverb), biasanya untuk menerangkan tindakan, misalnya speak quietly. Patio menamai benda, jadi tidak digambarkan dengan quietly."
+    },
+    "context": "Di kantor konsultan: seorang asisten menyarankan tempat minum kopi."
+  },
+  {
+    "n": 30,
+    "h": "b0a4f46e46f131aa",
+    "concept": "vocab_dining",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"Mr. Cole is allergy to shrimp, so his meal is chicken and rice.\"",
+    "options": [
+      "allergy",
+      "shrimp",
+      "his",
+      "meal"
+    ],
+    "answer": "allergy",
+    "why": "Is allergy to berusaha menggambarkan keadaan Mr. Cole, jadi dibutuhkan kata sifat (adjective): allergic (alergi terhadap sesuatu). Allergy adalah kata benda (noun), nama kondisinya. Kalimat yang benar: \"Mr. Cole is allergic to shrimp, so his meal is chicken and rice.\"",
+    "whyWrong": {
+      "shrimp": "Shrimp berarti udang. Bentuk tanpa -s ini wajar untuk menyebut udang sebagai jenis makanan.",
+      "his": "His berarti miliknya dan merujuk ke Mr. Cole. Letaknya sebelum meal sudah wajar.",
+      "meal": "Meal berarti makanan untuk satu waktu makan. Bentuk tunggal (singular) ini cocok dengan is."
+    },
+    "context": "Di perusahaan katering: seorang pegawai menulis catatan untuk dapur."
+  },
+  {
+    "n": 31,
+    "h": "0d9b17fa02fb34ff",
+    "concept": "vocab_dining",
+    "format": "MCQ",
+    "prompt": "The lettuce in this salad is fresh and ____. It makes a sound when you eat it.",
+    "options": [
+      "crisp",
+      "stale",
+      "rotten",
+      "liquid"
+    ],
+    "answer": "crisp",
+    "why": "Selada segar berbunyi saat dimakan (makes a sound). Tekstur seperti itu disebut crisp (renyah).",
+    "whyWrong": {
+      "stale": "Stale berarti tidak segar lagi. Kata ini bertentangan dengan fresh (segar) di kalimat yang sama.",
+      "rotten": "Rotten berarti busuk. Sayuran busuk bukan sayuran segar (fresh), dan orang tidak memakannya.",
+      "liquid": "Liquid berarti cair. Selada itu sayuran daun yang padat, bukan benda cair, jadi kata ini tidak menggambarkan teksturnya."
+    },
+    "context": "Di restoran dekat kantor: dua rekan kerja membicarakan makan siang mereka."
+  },
+  {
+    "n": 32,
+    "h": "1a50ada10449e1d9",
+    "concept": "vocab_dining",
+    "format": "WHY",
+    "prompt": "Seorang tamu berkata, \"This chicken is bland.\" Kenapa pelayan membawakan garam dan lada, bukan segelas air?",
+    "options": [
+      "Karena bland berarti hambar, jadi ayamnya kurang berbumbu",
+      "Karena bland berarti pedas, jadi mulut tamu itu terasa panas",
+      "Karena bland berarti terlalu asin, jadi tamu itu menjadi haus"
+    ],
+    "answer": "Karena bland berarti hambar, jadi ayamnya kurang berbumbu",
+    "why": "Bland menggambarkan makanan yang hampir tidak ada rasanya, yaitu hambar. Garam dan lada menambah rasa, sedangkan air tidak.",
+    "whyWrong": {
+      "Karena bland berarti pedas, jadi mulut tamu itu terasa panas": "Pedas disebut spicy. Tamu yang kepedasan biasanya lebih terbantu dengan minuman daripada lada.",
+      "Karena bland berarti terlalu asin, jadi tamu itu menjadi haus": "Asin disebut salty. Menambah garam pada makanan yang terlalu asin membuatnya lebih buruk."
+    },
+    "context": "Di restoran kapal pesiar: seorang pelayan melayani meja dekat jendela."
+  },
+  {
+    "n": 33,
+    "h": "2eec3260ad683b98",
+    "concept": "vocab_dining",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: pelayan mengisi ulang gelas air kami.",
+    "options": [
+      "The waiter refills our water glasses.",
+      "The waiter rinses our water glasses.",
+      "The waiter collects our water glasses."
+    ],
+    "answer": "The waiter refills our water glasses.",
+    "why": "Fill berarti mengisi, dan awalan re- di sini berarti lagi. Mengisi ulang disebut refill, jadi kalimatnya \"The waiter refills our water glasses.\"",
+    "whyWrong": {
+      "The waiter rinses our water glasses.": "Rinse berarti membilas. Kalimat ini menyebut pekerjaan membersihkan gelas dengan air.",
+      "The waiter collects our water glasses.": "Collect berarti mengumpulkan atau mengambil. Kalimat ini berarti gelasnya dibawa pergi dari meja."
+    },
+    "context": "Di restoran steik: tiga manajer makan malam bersama."
+  },
+  {
+    "n": 34,
+    "h": "e034211a92f86067",
+    "concept": "vocab_dining",
+    "format": "MCQ",
+    "prompt": "Put the dirty plates and cups in the ____. It cleans everything in one hour.",
+    "options": [
+      "dishwasher",
+      "refrigerator",
+      "oven",
+      "pantry"
+    ],
+    "answer": "dishwasher",
+    "why": "Piring dan cangkirnya kotor (dirty), dan alat ini membersihkannya dalam satu jam. Mesin pencuci piring disebut dishwasher, dari dish (piring) dan washer (pencuci).",
+    "whyWrong": {
+      "refrigerator": "Refrigerator adalah kulkas untuk menyimpan makanan tetap dingin. Alat ini tidak membersihkan piring kotor.",
+      "oven": "Oven adalah alat pemanggang. Piring kotor di dalam oven menjadi panas, tetapi tetap kotor.",
+      "pantry": "Pantry adalah ruang penyimpanan makanan. Ruangan itu tidak bisa membersihkan apa pun (cleans everything)."
+    },
+    "context": "Di kantin pabrik: seorang pengawas berbicara kepada pegawai dapur."
+  },
+  {
+    "n": 35,
+    "h": "9ad101e1186553dc",
+    "concept": "vocab_dining",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"The supplier delivery fresh vegetables to our kitchen every Monday.\"",
+    "options": [
+      "delivery",
+      "fresh",
+      "vegetables",
+      "kitchen"
+    ],
+    "answer": "delivery",
+    "why": "Kalimat ini membutuhkan kata kerja (verb) yang menyatakan tindakan pemasok. Delivery adalah kata benda (noun), artinya pengiriman. Kata kerjanya deliver, dan dengan satu pemasok bentuknya delivers: \"The supplier delivers fresh vegetables to our kitchen every Monday.\"",
+    "whyWrong": {
+      "fresh": "Fresh berarti segar. Kata sifat (adjective) ini tepat berada sebelum vegetables.",
+      "vegetables": "Vegetables berarti sayuran. Bentuk jamak (plural) ini wajar karena dapur membutuhkan beberapa macam.",
+      "kitchen": "Kitchen berarti dapur, tujuan sayurannya. Kata benda (noun) ini wajar sesudah our."
+    },
+    "context": "Di kantin sekolah: seorang manajer menulis jadwal mingguan."
+  },
+  {
+    "n": 36,
+    "h": "007c47251e6a673d",
+    "concept": "vocab_dining",
+    "format": "MCQ",
+    "prompt": "Ms. Reyes teaches at a ____ school. Her students learn to cook, and many of them become chefs.",
+    "options": [
+      "culinary",
+      "medical",
+      "musical",
+      "legal"
+    ],
+    "answer": "culinary",
+    "why": "Muridnya belajar memasak (learn to cook) dan banyak yang menjadi koki. Kata sifat (adjective) untuk hal yang berhubungan dengan masak-memasak adalah culinary (kuliner).",
+    "whyWrong": {
+      "medical": "Medical berarti berhubungan dengan kedokteran. Murid sekolah seperti itu belajar merawat orang sakit, bukan menjadi chefs.",
+      "musical": "Musical berarti berhubungan dengan musik. Murid di sana belajar bernyanyi atau bermain alat musik, bukan menjadi chefs.",
+      "legal": "Legal berarti berhubungan dengan hukum. Bidang itu untuk calon pengacara, bukan calon chefs."
+    },
+    "context": "Di acara perkenalan: seorang tamu bercerita tentang temannya."
+  },
+  {
+    "n": 37,
+    "h": "582bfb8b50ba1d27",
+    "concept": "vocab_dining",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: restoran ini tidak menyajikan alkohol.",
+    "options": [
+      "This restaurant does not serve alcohol.",
+      "This restaurant does not reserve alcohol.",
+      "This restaurant does not deserve alcohol."
+    ],
+    "answer": "This restaurant does not serve alcohol.",
+    "why": "Menyajikan makanan atau minuman disebut serve, jadi kalimatnya \"This restaurant does not serve alcohol.\" Serve, reserve, dan deserve mirip bentuknya, tetapi artinya berbeda.",
+    "whyWrong": {
+      "This restaurant does not reserve alcohol.": "Reserve berarti memesan atau menyimpan tempat untuk nanti, misalnya meja. Kalimat ini membicarakan penyimpanan untuk nanti, bukan apa yang diberikan kepada tamu.",
+      "This restaurant does not deserve alcohol.": "Deserve berarti pantas mendapat sesuatu, misalnya pujian. Kalimat ini berarti restorannya tidak pantas mendapat alkohol."
+    },
+    "context": "Di biro perjalanan: seorang pegawai membaca keterangan tentang tempat makan."
+  },
+  {
+    "n": 38,
+    "h": "cd55cacca219b296",
+    "concept": "vocab_dining",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"We have a reserve for six people at the hotel restaurant tonight.\"",
+    "options": [
+      "reserve",
+      "have",
+      "people",
+      "tonight"
+    ],
+    "answer": "reserve",
+    "why": "Yang dimiliki di sini adalah pemesanan meja untuk enam orang, dan namanya reservation, sebuah kata benda (noun). Reserve di restoran biasanya dipakai sebagai kata kerja (verb), artinya memesan tempat. Kalimat yang benar: \"We have a reservation for six people at the hotel restaurant tonight.\"",
+    "whyWrong": {
+      "have": "Have berarti mempunyai. Bentuk ini cocok dengan pelaku we.",
+      "people": "People berarti orang-orang. Kata ini sudah jamak (plural), jadi wajar sesudah six tanpa -s.",
+      "tonight": "Tonight berarti malam ini. Keterangan waktu ini wajar di akhir kalimat."
+    },
+    "context": "Di lobi hotel: seorang direktur berbicara kepada pegawai."
+  },
+  {
+    "n": 39,
+    "h": "b1f5716732e4a63a",
+    "concept": "vocab_dining",
+    "format": "MCQ",
+    "prompt": "Kitchen ____ is very important here. The cooks wash their hands often, and the floor is clean.",
+    "options": [
+      "hygiene",
+      "appetite",
+      "cuisine",
+      "furniture"
+    ],
+    "answer": "hygiene",
+    "why": "Kalimat kedua memberi contohnya: tangan sering dicuci dan lantainya bersih. Kebersihan untuk menjaga kesehatan disebut hygiene (higiene).",
+    "whyWrong": {
+      "appetite": "Appetite adalah nafsu makan, yaitu keinginan orang untuk makan. Mencuci tangan dan lantai tidak berhubungan dengan keinginan itu.",
+      "cuisine": "Cuisine adalah gaya masakan suatu daerah, misalnya Thai cuisine. Contoh di kalimat kedua tidak menyebut jenis masakan.",
+      "furniture": "Furniture adalah mebel, misalnya meja dan kursi. Contoh di kalimat kedua membicarakan tangan dan lantai, bukan perabot."
+    },
+    "context": "Di dapur rumah sakit: seorang pengawas berbicara kepada pegawai baru."
+  },
+  {
+    "n": 40,
+    "h": "5a19520a49c324a4",
+    "concept": "vocab_dining",
+    "format": "WHY",
+    "prompt": "Catatan untuk dapur berbunyi, \"Mr. Chen does not eat dairy.\" Kenapa koki tidak memakai keju, tetapi tetap memakai telur?",
+    "options": [
+      "Karena dairy adalah makanan dari susu, dan telur tidak termasuk di dalamnya",
+      "Karena dairy adalah makanan yang asin, dan telur tidak terasa asin",
+      "Karena dairy adalah makanan yang mahal, dan telur biasanya murah"
+    ],
+    "answer": "Karena dairy adalah makanan dari susu, dan telur tidak termasuk di dalamnya",
+    "why": "Dairy berarti produk susu, misalnya keju, mentega, dan krim. Keju dibuat dari susu, jadi tidak dipakai. Telur sering dijual di dekat susu, tetapi berasal dari ayam dan bukan dibuat dari susu.",
+    "whyWrong": {
+      "Karena dairy adalah makanan yang asin, dan telur tidak terasa asin": "Asin disebut salty. Dairy menyebut asal makanannya, bukan rasanya, dan susu sendiri tidak asin.",
+      "Karena dairy adalah makanan yang mahal, dan telur biasanya murah": "Mahal disebut expensive. Catatan itu membicarakan apa yang tidak dimakan Mr. Chen, bukan harganya."
+    },
+    "context": "Di dapur hotel: seorang koki menyiapkan sarapan untuk rombongan."
+  },
+  {
+    "n": 41,
+    "h": "390d939723f0dd7d",
+    "concept": "vocab_dining",
+    "format": "MCQ",
+    "prompt": "We have no butter today, but oil is a good ____ for it in this recipe.",
+    "options": [
+      "substitute",
+      "supplier",
+      "compliment",
+      "container"
+    ],
+    "answer": "substitute",
+    "why": "Menteganya tidak ada, lalu minyak dipakai di tempatnya. Benda yang menggantikan benda lain disebut substitute (pengganti), dan pasangan katanya memang for: a substitute for butter.",
+    "whyWrong": {
+      "supplier": "Supplier adalah pemasok, orang atau perusahaan yang menjual bahan. Minyak (oil) adalah bahan makanan, bukan perusahaan.",
+      "compliment": "Compliment adalah pujian, misalnya kepada koki. Minyak bukan ucapan yang memuji sesuatu.",
+      "container": "Container adalah wadah, misalnya kotak atau stoples. Minyak itu cair dan justru membutuhkan wadah."
+    },
+    "context": "Di dapur kafe: dua koki membaca buku masak."
+  },
+  {
+    "n": 42,
+    "h": "ad90506e4cf026ed",
+    "concept": "vocab_dining",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: para pelanggan restoran kami menyukai menu baru.",
+    "options": [
+      "Our patrons love the new menu.",
+      "Our partners love the new menu.",
+      "Our patterns love the new menu."
+    ],
+    "answer": "Our patrons love the new menu.",
+    "why": "Pelanggan restoran, toko, atau hotel bisa disebut patrons, kata yang lebih resmi daripada customers. Jadi kalimatnya \"Our patrons love the new menu.\"",
+    "whyWrong": {
+      "Our partners love the new menu.": "Partners berarti mitra, yaitu orang atau perusahaan yang bekerja sama dengan kita. Kalimat ini cocok untuk laporan tentang pemasok atau perusahaan rekanan.",
+      "Our patterns love the new menu.": "Patterns berarti pola, misalnya gambar pada taplak meja. Pola bukan orang, jadi tidak bisa menyukai menu."
+    },
+    "context": "Di rapat bulanan restoran: seorang manajer membaca laporan."
+  },
+  {
+    "n": 43,
+    "h": "3d1130a4f51a8dcd",
+    "concept": "vocab_dining",
+    "format": "MCQ",
+    "prompt": "There are eighteen guests and twenty plates, so the number of plates is ____.",
+    "options": [
+      "adequate",
+      "vacant",
+      "absent",
+      "edible"
+    ],
+    "answer": "adequate",
+    "why": "Tamunya delapan belas dan piringnya dua puluh, jadi setiap tamu mendapat piring. Jumlah yang cukup disebut adequate (cukup).",
+    "whyWrong": {
+      "vacant": "Vacant berarti kosong atau tidak ditempati, misalnya kursi atau kamar. Kata ini tidak dipakai untuk menilai jumlah piring.",
+      "absent": "Absent berarti tidak hadir. Kata ini umumnya untuk orang yang tidak datang, sedangkan yang dinilai di sini adalah jumlah piring.",
+      "edible": "Edible berarti bisa dimakan dengan aman. Jumlah piring bukan makanan, jadi tidak bisa disebut edible."
+    },
+    "context": "Di perusahaan katering: dua pegawai memeriksa daftar barang."
+  },
+  {
+    "n": 44,
+    "h": "3a5e4227dd7667fc",
+    "concept": "vocab_dining",
+    "format": "WHY",
+    "prompt": "Papan di depan restoran berbunyi, \"This parking area is for patrons.\" Kenapa sopir yang mau ke bank di sebelahnya mencari tempat lain?",
+    "options": [
+      "Karena patrons adalah pelanggan, dan sopir itu bukan pelanggan restoran",
+      "Karena patrons adalah koki restoran, dan sopir itu tidak bisa memasak",
+      "Karena patrons adalah mobil kecil, dan mobil sopir itu besar"
+    ],
+    "answer": "Karena patrons adalah pelanggan, dan sopir itu bukan pelanggan restoran",
+    "why": "Patrons adalah orang yang memakai jasa sebuah tempat usaha, yaitu pelanggan. Di restoran, mereka adalah orang yang datang untuk makan. Sopir itu mau ke bank, jadi tempat parkirnya bukan untuknya.",
+    "whyWrong": {
+      "Karena patrons adalah koki restoran, dan sopir itu tidak bisa memasak": "Koki disebut chefs. Papan itu tidak menyebut pekerjaan memasak.",
+      "Karena patrons adalah mobil kecil, dan mobil sopir itu besar": "Mobil kecil disebut small cars. Patrons menyebut orang, bukan kendaraan, dan ukuran mobilnya tidak disebut."
+    },
+    "context": "Di jalan yang ramai: sebuah mobil berhenti di depan bangunan tua."
+  },
+  {
+    "n": 45,
+    "h": "28f38030043e91b2",
+    "concept": "vocab_dining",
+    "format": "MCQ",
+    "prompt": "The ____ of this restaurant is fish soup. The chef is famous for it, and guests travel far to eat it.",
+    "options": [
+      "specialty",
+      "location",
+      "reservation",
+      "capacity"
+    ],
+    "answer": "specialty",
+    "why": "Kokinya terkenal karena sup ikan itu, dan tamu datang dari jauh untuk memakannya. Hidangan yang menjadi keahlian khusus sebuah restoran disebut specialty.",
+    "whyWrong": {
+      "location": "Location adalah lokasi, misalnya nama jalan atau kota. Fish soup adalah makanan, jadi bukan lokasi.",
+      "reservation": "Reservation adalah pemesanan tempat. Sup ikan bukan pemesanan meja.",
+      "capacity": "Capacity adalah daya tampung, biasanya berupa jumlah orang. Fish soup tidak menyebut berapa orang yang bisa masuk."
+    },
+    "context": "Di majalah perjalanan: sebuah artikel membahas restoran di kota kecil."
+  },
+  {
+    "n": 46,
+    "h": "73b31b6b08e26646",
+    "concept": "vocab_dining",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"The waiter gives us a good recommend for the main course.\"",
+    "options": [
+      "recommend",
+      "gives",
+      "good",
+      "course"
+    ],
+    "answer": "recommend",
+    "why": "Sesudah a good dibutuhkan kata benda (noun), karena good menggambarkan suatu hal. Recommend adalah kata kerja (verb), artinya menyarankan. Kata bendanya recommendation (saran): \"The waiter gives us a good recommendation for the main course.\"",
+    "whyWrong": {
+      "gives": "Gives berarti memberi. Tambahan -s cocok karena pelakunya satu orang, the waiter.",
+      "good": "Good berarti baik. Kata sifat (adjective) ini wajar sesudah a dan sebelum hal yang digambarkannya.",
+      "course": "Course di restoran berarti hidangan dalam satu rangkaian makan. Main course (hidangan utama) adalah pasangan kata yang wajar."
+    },
+    "context": "Di restoran Prancis: seorang klien menulis pesan kepada rekannya."
+  }
+]

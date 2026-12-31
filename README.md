@@ -42,9 +42,9 @@ _Dibuat otomatis oleh `python3 tools/konten/katalog.py --tulis`; jangan diedit t
 
 | Jenis | Soal | Sumber |
 |---|---|---|
-| Soal teks mandiri (latihan Konsep: grammar, kosakata, kenapa, cari kesalahan, susun, ketik) | 6136 | tanpa sumber, tiap Soal berdiri sendiri |
+| Soal teks mandiri (latihan Konsep: grammar, kosakata, kenapa, cari kesalahan, susun, ketik) | 6414 | tanpa sumber, tiap Soal berdiri sendiri |
 | Soal gambar (Part 1) | 24 | 18 Adegan (gambar kisi warna), 18 Set Dengar |
-| Soal dengar tanya-jawab (Part 2) | 228 | audio per Soal (TTS) |
+| Soal dengar tanya-jawab (Part 2) | 593 | audio per Soal (TTS) |
 | Soal dengar percakapan (Part 3) | 129 | 43 Set Dengar |
 | Soal dengar monolog (Part 4) | 87 | 29 Set Dengar |
 | Soal bacaan isian teks rumpang (Part 6) | 48 | 12 Bacaan |
@@ -56,13 +56,13 @@ Jenis Bacaan: email 12, announcement 6, memo 5, notice 5, letter 5, review 3, sc
 
 | Format | Bentuk | Soal |
 |---|---|---|
-| `MCQ` | pilihan ganda (Clue→Function→Reason) | 3877 |
-| `WHY` | "kenapa?" (pilih alasan) | 883 |
-| `ERROR` | cari kesalahan | 619 |
-| `TYPE` | ketik jawaban | 326 |
-| `REWRITE` | susun atau parafrase kalimat | 641 |
-| `LISTEN` | dengar (pembeda atau dikte) | 468 |
-| | **Total** | **6814** |
+| `MCQ` | pilihan ganda (Clue→Function→Reason) | 4011 |
+| `WHY` | "kenapa?" (pilih alasan) | 929 |
+| `ERROR` | cari kesalahan | 663 |
+| `TYPE` | ketik jawaban | 342 |
+| `REWRITE` | susun atau parafrase kalimat | 679 |
+| `LISTEN` | dengar (pembeda atau dikte) | 833 |
+| | **Total** | **7457** |
 
 Selain Soal: 66 Bacaan, 90 Set Dengar, 18 Adegan, 46 Konsep.
 
@@ -71,51 +71,51 @@ Selain Soal: 66 Bacaan, 90 Set Dengar, 18 Adegan, 46 Konsep.
 | Bab | Konsep (`id`) | Soal | MCQ | WHY | ERROR | TYPE | REWRITE | LISTEN |
 |---|---|---|---|---|---|---|---|---|
 | Dasar kata benda | Bentuk jamak (plural) (`plural`) | 150 | 53 | 18 | 16 | 29 | 13 | 21 |
-| Dasar kata benda | Artikel (article): a / an / the (`articles`) | 138 | 85 | 15 | 28 | 0 | 10 | 0 |
+| Dasar kata benda | Artikel (article): a / an / the (`articles`) | 150 | 85 | 15 | 28 | 0 | 10 | 12 |
 | Dasar kalimat | Kata kerja to be (am / is / are) (`tobe`) | 148 | 87 | 18 | 14 | 0 | 19 | 10 |
-| Dasar kalimat | Waktu sekarang (simple present) (`simplepresent`) | 138 | 89 | 17 | 15 | 3 | 14 | 0 |
+| Dasar kalimat | Waktu sekarang (simple present) (`simplepresent`) | 150 | 89 | 17 | 15 | 3 | 14 | 12 |
 | Waktu kejadian | Waktu lampau (simple past) (`past`) | 119 | 36 | 11 | 8 | 28 | 5 | 31 |
 | Waktu kejadian | Masa depan (future) dengan will (`future`) | 150 | 90 | 17 | 16 | 3 | 12 | 12 |
-| Grammar TOEIC (Part 5) | Jenis kata (parts of speech) (`wordforms`) | 138 | 94 | 16 | 15 | 0 | 13 | 0 |
-| Grammar TOEIC (Part 5) | Kata depan (preposition): under, below, beneath (`prepositions`) | 138 | 92 | 16 | 18 | 0 | 12 | 0 |
-| Grammar TOEIC (Part 5) | Kalimat pasif (passive voice) (`passive`) | 138 | 91 | 18 | 14 | 3 | 12 | 0 |
-| Grammar TOEIC (Part 5) | Perbandingan dan kata keterangan (comparison and adverbs) (`comparison`) | 138 | 66 | 19 | 19 | 16 | 18 | 0 |
-| Grammar TOEIC (Part 5) | Kata sambung (conjunction) (`conjunctions`) | 138 | 76 | 18 | 18 | 11 | 15 | 0 |
-| Dasar kalimat | Kata ganti (pronoun) (`pronouns`) | 138 | 80 | 19 | 16 | 8 | 15 | 0 |
-| Grammar TOEIC (Part 5) | Kata kerja bantu modal (modal verb) (`modals`) | 138 | 76 | 18 | 15 | 12 | 17 | 0 |
-| Grammar TOEIC (Part 5) | Gerund dan infinitive (kata kerja -ing dan to + kata kerja) (`gerundinf`) | 138 | 69 | 24 | 18 | 10 | 17 | 0 |
-| Grammar TOEIC (Part 5) | Pola kata kerja (verb pattern) (`verbpatterns`) | 138 | 79 | 17 | 16 | 10 | 16 | 0 |
-| Grammar TOEIC (Part 5) | Kalimat bersyarat (conditional sentence) (`conditionals`) | 138 | 68 | 20 | 19 | 13 | 18 | 0 |
-| Grammar TOEIC (Part 5) | Klausa relatif (relative clause) (`relclauses`) | 138 | 70 | 20 | 18 | 11 | 19 | 0 |
-| Dasar kalimat | Kesesuaian subjek-kata kerja (subject-verb agreement) (`agreement`) | 138 | 81 | 18 | 16 | 7 | 16 | 0 |
+| Grammar TOEIC (Part 5) | Jenis kata (parts of speech) (`wordforms`) | 150 | 94 | 16 | 15 | 0 | 13 | 12 |
+| Grammar TOEIC (Part 5) | Kata depan (preposition): under, below, beneath (`prepositions`) | 150 | 92 | 16 | 18 | 0 | 12 | 12 |
+| Grammar TOEIC (Part 5) | Kalimat pasif (passive voice) (`passive`) | 150 | 91 | 18 | 14 | 3 | 12 | 12 |
+| Grammar TOEIC (Part 5) | Perbandingan dan kata keterangan (comparison and adverbs) (`comparison`) | 150 | 66 | 19 | 19 | 16 | 18 | 12 |
+| Grammar TOEIC (Part 5) | Kata sambung (conjunction) (`conjunctions`) | 150 | 76 | 18 | 18 | 11 | 15 | 12 |
+| Dasar kalimat | Kata ganti (pronoun) (`pronouns`) | 150 | 80 | 19 | 16 | 8 | 15 | 12 |
+| Grammar TOEIC (Part 5) | Kata kerja bantu modal (modal verb) (`modals`) | 150 | 76 | 18 | 15 | 12 | 17 | 12 |
+| Grammar TOEIC (Part 5) | Gerund dan infinitive (kata kerja -ing dan to + kata kerja) (`gerundinf`) | 150 | 69 | 24 | 18 | 10 | 17 | 12 |
+| Grammar TOEIC (Part 5) | Pola kata kerja (verb pattern) (`verbpatterns`) | 150 | 79 | 17 | 16 | 10 | 16 | 12 |
+| Grammar TOEIC (Part 5) | Kalimat bersyarat (conditional sentence) (`conditionals`) | 150 | 68 | 20 | 19 | 13 | 18 | 12 |
+| Grammar TOEIC (Part 5) | Klausa relatif (relative clause) (`relclauses`) | 150 | 70 | 20 | 18 | 11 | 19 | 12 |
+| Dasar kalimat | Kesesuaian subjek-kata kerja (subject-verb agreement) (`agreement`) | 150 | 81 | 18 | 16 | 7 | 16 | 12 |
 | Kosakata TOEIC | Kosakata dan parafrase (vocabulary and paraphrase) (`paraphrase`) | 425 | 205 | 7 | 0 | 6 | 9 | 198 |
-| Tense | Present perfect dan present continuous (present perfect and present continuous) (`perfecttense`) | 138 | 75 | 20 | 18 | 11 | 14 | 0 |
-| Kata kerja | Kata kerja frasa (phrasal verb) (`phrasalverbs`) | 138 | 73 | 17 | 17 | 12 | 19 | 0 |
-| Kosakata | Kolokasi (collocation) (`collocations`) | 138 | 81 | 16 | 19 | 7 | 15 | 0 |
-| Kosakata | Kosakata perjalanan dan hotel (travel and hotel vocabulary) (`vocab_travel`) | 98 | 54 | 15 | 10 | 8 | 11 | 0 |
-| Kata kerja | Partisipel (participle) (`participles`) | 99 | 51 | 15 | 13 | 8 | 12 | 0 |
-| Kalimat | Kalimat tidak langsung (reported speech) (`reported`) | 106 | 56 | 16 | 13 | 8 | 13 | 0 |
-| Kosakata | Kosakata tempat kerja (workplace vocabulary) (`vocab_workplace`) | 106 | 67 | 13 | 9 | 8 | 9 | 0 |
-| Kosakata | Kosakata bisnis dan keuangan (business and finance vocabulary) (`vocab_business`) | 138 | 86 | 16 | 12 | 13 | 11 | 0 |
+| Tense | Present perfect dan present continuous (present perfect and present continuous) (`perfecttense`) | 150 | 75 | 20 | 18 | 11 | 14 | 12 |
+| Kata kerja | Kata kerja frasa (phrasal verb) (`phrasalverbs`) | 150 | 73 | 17 | 17 | 12 | 19 | 12 |
+| Kosakata | Kolokasi (collocation) (`collocations`) | 150 | 81 | 16 | 19 | 7 | 15 | 12 |
+| Kosakata | Kosakata perjalanan dan hotel (travel and hotel vocabulary) (`vocab_travel`) | 124 | 54 | 15 | 10 | 8 | 11 | 26 |
+| Kata kerja | Partisipel (participle) (`participles`) | 146 | 67 | 21 | 19 | 10 | 17 | 12 |
+| Kalimat | Kalimat tidak langsung (reported speech) (`reported`) | 147 | 71 | 21 | 18 | 8 | 17 | 12 |
+| Kosakata | Kosakata tempat kerja (workplace vocabulary) (`vocab_workplace`) | 150 | 81 | 18 | 14 | 11 | 14 | 12 |
+| Kosakata | Kosakata bisnis dan keuangan (business and finance vocabulary) (`vocab_business`) | 150 | 86 | 16 | 12 | 13 | 11 | 12 |
 | Kosakata TOEIC (Part 5) | Keluarga kata (word families) (`wordfamily`) | 515 | 515 | 0 | 0 | 0 | 0 | 0 |
-| Dasar kalimat | Mengenal kelas kata: kata benda, kerja, sifat, keterangan (noun, verb, adjective, adverb) (`wordclass`) | 145 | 65 | 29 | 18 | 6 | 18 | 9 |
-| Dasar kalimat | Urutan kata dalam kalimat (word order) (`wordorder`) | 147 | 60 | 22 | 16 | 0 | 40 | 9 |
-| Dasar kalimat | Pertanyaan dengan kata tanya (wh- questions) (`whquestions`) | 147 | 67 | 24 | 18 | 11 | 18 | 9 |
-| Dasar kata benda | Kata benda terhitung dan tak terhitung (countable and uncountable nouns) (`countability`) | 147 | 67 | 25 | 22 | 6 | 18 | 9 |
-| Kosakata | Kosakata surat-menyurat dan perlengkapan kantor (office and correspondence vocabulary) (`vocab_office`) | 147 | 74 | 24 | 14 | 10 | 16 | 9 |
-| Kosakata | Kosakata belanja dan layanan pelanggan (shopping and customer service vocabulary) (`vocab_shopping`) | 147 | 77 | 21 | 15 | 8 | 17 | 9 |
-| Strategi TOEIC (Part 1-7) | Memilih tanggapan yang tepat (question and response, Part 2) (`part2response`) | 100 | 40 | 20 | 0 | 0 | 0 | 40 |
-| Strategi TOEIC (Part 1-7) | Jenis pertanyaan TOEIC: gagasan utama, rincian, simpulan (main idea, detail, inference) (`questiontypes`) | 147 | 97 | 41 | 0 | 0 | 0 | 9 |
+| Dasar kalimat | Mengenal kelas kata: kata benda, kerja, sifat, keterangan (noun, verb, adjective, adverb) (`wordclass`) | 150 | 65 | 29 | 18 | 6 | 18 | 14 |
+| Dasar kalimat | Urutan kata dalam kalimat (word order) (`wordorder`) | 150 | 60 | 22 | 16 | 0 | 40 | 12 |
+| Dasar kalimat | Pertanyaan dengan kata tanya (wh- questions) (`whquestions`) | 150 | 67 | 24 | 18 | 11 | 18 | 12 |
+| Dasar kata benda | Kata benda terhitung dan tak terhitung (countable and uncountable nouns) (`countability`) | 150 | 67 | 25 | 22 | 6 | 18 | 12 |
+| Kosakata | Kosakata surat-menyurat dan perlengkapan kantor (office and correspondence vocabulary) (`vocab_office`) | 150 | 74 | 24 | 14 | 10 | 16 | 12 |
+| Kosakata | Kosakata belanja dan layanan pelanggan (shopping and customer service vocabulary) (`vocab_shopping`) | 150 | 77 | 21 | 15 | 8 | 17 | 12 |
+| Strategi TOEIC (Part 1-7) | Memilih tanggapan yang tepat (question and response, Part 2) (`part2response`) | 135 | 40 | 20 | 0 | 0 | 0 | 75 |
+| Strategi TOEIC (Part 1-7) | Jenis pertanyaan TOEIC: gagasan utama, rincian, simpulan (main idea, detail, inference) (`questiontypes`) | 150 | 97 | 41 | 0 | 0 | 0 | 12 |
 | Strategi TOEIC (Part 1-7) | Kosakata foto dan posisi benda (photograph vocabulary) (`part1photo`) | 150 | 82 | 22 | 13 | 3 | 18 | 12 |
-| Dasar kata benda | Kata jumlah (quantifiers): much, many, few, little (`quantifiers`) | 147 | 74 | 25 | 16 | 6 | 17 | 9 |
-| Grammar TOEIC (Part 5) | Kata sambung atau kata depan (conjunction or preposition): although/despite, because/because of, while/during (`linkingwords`) | 145 | 73 | 24 | 19 | 0 | 20 | 9 |
-| Dasar kata benda | Kata benda majemuk (compound nouns) (`compoundnouns`) | 147 | 65 | 26 | 22 | 0 | 25 | 9 |
-| Strategi TOEIC (Part 1-7) | Kosakata dalam konteks (vocabulary in context, Part 6 and 7) (`contextwords`) | 147 | 97 | 41 | 0 | 0 | 0 | 9 |
-| Waktu kejadian | Dua kejadian di masa lalu (past continuous and past perfect) (`pasttenses`) | 147 | 72 | 25 | 18 | 4 | 19 | 9 |
-| Kosakata | Kosakata teknologi dan gangguan alat (technology and troubleshooting vocabulary) (`vocab_technology`) | 101 | 57 | 15 | 5 | 6 | 9 | 9 |
-| Kosakata | Kosakata restoran dan makan (dining and restaurant vocabulary) (`vocab_dining`) | 101 | 54 | 18 | 4 | 6 | 10 | 9 |
-| Kosakata | Kosakata pemasaran dan promosi (marketing vocabulary) (`vocab_marketing`) | 101 | 55 | 15 | 4 | 7 | 11 | 9 |
-| Kosakata | Kosakata kesehatan dan janji temu (health and appointment vocabulary) (`vocab_health`) | 101 | 56 | 12 | 5 | 8 | 11 | 9 |
+| Dasar kata benda | Kata jumlah (quantifiers): much, many, few, little (`quantifiers`) | 150 | 74 | 25 | 16 | 6 | 17 | 12 |
+| Grammar TOEIC (Part 5) | Kata sambung atau kata depan (conjunction or preposition): although/despite, because/because of, while/during (`linkingwords`) | 150 | 73 | 24 | 19 | 0 | 20 | 14 |
+| Dasar kata benda | Kata benda majemuk (compound nouns) (`compoundnouns`) | 150 | 65 | 26 | 22 | 0 | 25 | 12 |
+| Strategi TOEIC (Part 1-7) | Kosakata dalam konteks (vocabulary in context, Part 6 and 7) (`contextwords`) | 150 | 97 | 41 | 0 | 0 | 0 | 12 |
+| Waktu kejadian | Dua kejadian di masa lalu (past continuous and past perfect) (`pasttenses`) | 150 | 72 | 25 | 18 | 4 | 19 | 12 |
+| Kosakata | Kosakata teknologi dan gangguan alat (technology and troubleshooting vocabulary) (`vocab_technology`) | 150 | 82 | 23 | 10 | 9 | 14 | 12 |
+| Kosakata | Kosakata restoran dan makan (dining and restaurant vocabulary) (`vocab_dining`) | 150 | 76 | 24 | 13 | 8 | 17 | 12 |
+| Kosakata | Kosakata pemasaran dan promosi (marketing vocabulary) (`vocab_marketing`) | 149 | 73 | 24 | 12 | 10 | 18 | 12 |
+| Kosakata | Kosakata kesehatan dan janji temu (health and appointment vocabulary) (`vocab_health`) | 149 | 80 | 19 | 11 | 11 | 16 | 12 |
 
 ### Insight (buku bacaan, tanpa soal)
 

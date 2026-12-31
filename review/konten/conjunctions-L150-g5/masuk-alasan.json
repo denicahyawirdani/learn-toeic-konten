@@ -1,0 +1,244 @@
+[
+  {
+    "n": 1,
+    "h": "d311f62fde43996a",
+    "concept": "conjunctions",
+    "format": "LISTEN",
+    "part": 2,
+    "prompt": "Dengarkan, lalu pilih kalimat yang kamu dengar.",
+    "say": "Please bring your badge and your passport.",
+    "context": "Di telepon: seorang staf berbicara dengan peserta sebelum sebuah acara.",
+    "options": [
+      "Please bring your badge and your passport.",
+      "Please bring your badge or your passport."
+    ],
+    "answer": "Please bring your badge and your passport.",
+    "why": "Di antara badge dan passport terdengar and (dan). Kata sambung (conjunction) ini menambahkan, jadi peserta diminta membawa dua benda itu: tanda pengenal dan paspor.",
+    "whyWrong": {
+      "Please bring your badge or your passport.": "Or berarti atau, jadi menurut kalimat ini salah satu benda sudah cukup. Kalimatnya benar, tetapi kata or tidak diucapkan di antara badge dan passport."
+    }
+  },
+  {
+    "n": 2,
+    "h": "acec601a48cfd225",
+    "concept": "conjunctions",
+    "format": "LISTEN",
+    "part": 2,
+    "prompt": "Dengarkan, lalu pilih kalimat yang kamu dengar.",
+    "say": "The store is busy, so we open early.",
+    "context": "Di toko pakaian: seorang manajer berbicara dengan pegawai baru.",
+    "options": [
+      "The store is busy because we open early.",
+      "The store is busy, so we open early."
+    ],
+    "answer": "The store is busy, so we open early.",
+    "why": "Sesudah busy terdengar so (jadi). Kata sambung (conjunction) so memperkenalkan akibat: tokonya ramai, dan akibatnya toko dibuka lebih awal.",
+    "whyWrong": {
+      "The store is busy because we open early.": "Because berarti karena dan memperkenalkan sebab, sehingga di sini buka lebih awal menjadi alasan toko ramai. Arah sebab dan akibatnya terbalik dari ucapan pembicara, dan kata because tidak terdengar."
+    }
+  },
+  {
+    "n": 3,
+    "h": "73b66be6280dc269",
+    "concept": "conjunctions",
+    "format": "LISTEN",
+    "part": 2,
+    "prompt": "Dengarkan, lalu pilih kalimat yang kamu dengar.",
+    "say": "The shop closes at six unless it is busy.",
+    "context": "Di pusat perbelanjaan: seorang pegawai menjelaskan jam kerja kepada rekannya.",
+    "options": [
+      "The shop closes at six unless it is busy.",
+      "The shop closes at six if it is busy."
+    ],
+    "answer": "The shop closes at six unless it is busy.",
+    "why": "Sesudah six terdengar unless (kecuali jika). Kata sambung (conjunction) ini memberi pengecualian: toko tutup pukul enam, kecuali jika sedang ramai.",
+    "whyWrong": {
+      "The shop closes at six if it is busy.": "If berarti jika, sehingga keadaan ramai menjadi syarat toko tutup pukul enam. Artinya berlawanan dengan ucapan pembicara, dan kata if yang pendek tidak terdengar sesudah six."
+    }
+  },
+  {
+    "n": 4,
+    "h": "f70b2ad95f1ebc0a",
+    "concept": "conjunctions",
+    "format": "LISTEN",
+    "part": 2,
+    "prompt": "Dengarkan, lalu pilih kalimat yang kamu dengar.",
+    "say": "Both the manager and the assistant speak Spanish.",
+    "context": "Di hotel: seorang pegawai berbicara tentang rekan-rekannya kepada tamu.",
+    "options": [
+      "Either the manager or the assistant speaks Spanish.",
+      "Both the manager and the assistant speak Spanish."
+    ],
+    "answer": "Both the manager and the assistant speak Spanish.",
+    "why": "Terdengar both di awal, lalu and di tengah. Pasangan kata sambung (conjunction) both ... and berarti baik ... maupun ..., jadi dua orang itu bisa berbahasa Spanyol. Karena subjeknya (subject) dua orang, kata kerjanya (verb) speak tanpa -s.",
+    "whyWrong": {
+      "Either the manager or the assistant speaks Spanish.": "Either ... or berarti salah satu dari dua orang itu. Kalimat ini juga memakai speaks dengan bunyi s di akhir. Kata either, or, dan bunyi s itu tidak ada dalam ucapan pembicara."
+    }
+  },
+  {
+    "n": 5,
+    "h": "aa07dfd85dd32f30",
+    "concept": "conjunctions",
+    "format": "LISTEN",
+    "part": 2,
+    "prompt": "Dengarkan, lalu pilih kalimat yang kamu dengar.",
+    "say": "Although the café is new, it is busy every day.",
+    "context": "Di trotoar: dua rekan kerja melewati sebuah kafe.",
+    "options": [
+      "Although the café is new, it is busy every day.",
+      "Because the café is new, it is busy every day."
+    ],
+    "answer": "Although the café is new, it is busy every day.",
+    "why": "Kata pertama yang terdengar adalah although (meskipun). Kata sambung (conjunction) ini menandai pertentangan: kafenya baru, tetapi ternyata sudah ramai setiap hari.",
+    "whyWrong": {
+      "Because the café is new, it is busy every day.": "Because berarti karena, sehingga kafe yang baru menjadi alasan tempat itu ramai. Kalimatnya masuk akal, tetapi hubungan sebab itu bukan maksud pembicara dan kata because tidak terdengar di awal."
+    }
+  },
+  {
+    "n": 6,
+    "h": "2d3c7bb6961a731e",
+    "concept": "conjunctions",
+    "format": "LISTEN",
+    "part": 2,
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "say": "Is the workshop on Monday or on Tuesday?",
+    "context": "Di kantor: dua staf membicarakan sebuah lokakarya.",
+    "options": [
+      "Yes, it is.",
+      "In the main hall.",
+      "It's on Tuesday."
+    ],
+    "answer": "It's on Tuesday.",
+    "why": "Kata sambung (conjunction) or (atau) menawarkan dua pilihan hari. \"It's on Tuesday.\" memilih salah satunya, yaitu Selasa.",
+    "whyWrong": {
+      "Yes, it is.": "Balasan ini berarti \"ya, benar\". Pertanyaan dengan or di sini meminta salah satu dari dua hari, jadi yes tanpa nama hari tidak memberi tahu jadwalnya.",
+      "In the main hall.": "Balasan ini berarti \"di aula utama\". Itu menyebut tempat, sedangkan yang ditanyakan adalah hari."
+    }
+  },
+  {
+    "n": 7,
+    "h": "c2c7ed819bab4cc8",
+    "concept": "conjunctions",
+    "format": "LISTEN",
+    "part": 2,
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "say": "Do you walk to work because the bus is slow?",
+    "context": "Di pantry kantor: dua rekan kerja mengobrol pada pagi hari.",
+    "options": [
+      "No, because I like the exercise.",
+      "Yes, he is a bus driver.",
+      "At the next bus stop."
+    ],
+    "answer": "No, because I like the exercise.",
+    "why": "Pembicara menebak sebuah alasan dengan kata sambung (conjunction) because (karena). Penjawab menolak tebakan itu dengan no, lalu memberi alasannya sendiri: ia suka berolahraga.",
+    "whyWrong": {
+      "Yes, he is a bus driver.": "Balasan ini berarti \"ya, dia sopir bus\". Kata bus diulang, tetapi he menunjuk orang lain, sedangkan yang ditanya adalah kebiasaan lawan bicara (you).",
+      "At the next bus stop.": "Balasan ini berarti \"di halte bus berikutnya\". Itu menyebut tempat, sedangkan pembicara ingin memastikan sebuah alasan."
+    }
+  },
+  {
+    "n": 8,
+    "h": "b67a670a8ed55cf1",
+    "concept": "conjunctions",
+    "format": "LISTEN",
+    "part": 2,
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "say": "What do you do when a customer is angry?",
+    "context": "Di ruang wawancara: seorang manajer toko berbicara dengan pelamar.",
+    "options": [
+      "About twenty customers a day.",
+      "I listen first, and then I apologize.",
+      "Yes, she is very hungry."
+    ],
+    "answer": "I listen first, and then I apologize.",
+    "why": "Kata sambung (conjunction) when (ketika) memperkenalkan keadaannya: pelanggan sedang marah. Balasan ini menyebut dua tindakan berurutan dalam keadaan itu: mendengarkan dulu, lalu meminta maaf.",
+    "whyWrong": {
+      "About twenty customers a day.": "Balasan ini berarti \"sekitar dua puluh pelanggan sehari\". Kata customer diulang, tetapi yang disebut adalah jumlah, bukan tindakan.",
+      "Yes, she is very hungry.": "Balasan ini berarti \"ya, dia sangat lapar\". Bunyi hungry mirip angry, tetapi pertanyaan dengan what do you do meminta tindakan, bukan ya atau tidak."
+    }
+  },
+  {
+    "n": 9,
+    "h": "61dcf74b1efcbcc0",
+    "concept": "conjunctions",
+    "format": "LISTEN",
+    "part": 2,
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "say": "Do we meet the clients before or after lunch?",
+    "context": "Di kantor: dua staf melihat jadwal hari itu.",
+    "options": [
+      "Yes, the lunch is delicious.",
+      "In the room upstairs.",
+      "Right after we eat."
+    ],
+    "answer": "Right after we eat.",
+    "why": "Pilihannya before (sebelum) atau after (sesudah) makan siang. \"Right after we eat.\" berarti tepat sesudah kita makan. Di balasan ini after adalah kata sambung (conjunction) karena diikuti klausa (clause) we eat, yang punya subjek (subject) dan kata kerja (verb).",
+    "whyWrong": {
+      "Yes, the lunch is delicious.": "Balasan ini berarti \"ya, makan siangnya enak\". Kata lunch diulang, tetapi rasa makanan tidak memberi tahu waktu pertemuannya.",
+      "In the room upstairs.": "Balasan ini berarti \"di ruangan di lantai atas\". Itu menyebut tempat, sedangkan before or after menanyakan waktu."
+    }
+  },
+  {
+    "n": 10,
+    "h": "1d8c265c9adec816",
+    "concept": "conjunctions",
+    "format": "LISTEN",
+    "part": 2,
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "say": "Do the boat tours run if it rains?",
+    "context": "Di pusat informasi wisata: seorang turis berbicara dengan petugas.",
+    "options": [
+      "Yes, unless the wind is very strong.",
+      "Yes, the trains are very fast.",
+      "It's a blue umbrella."
+    ],
+    "answer": "Yes, unless the wind is very strong.",
+    "why": "Kata sambung (conjunction) if (jika) menanyakan keadaan saat hujan. Penjawab berkata ya, lalu memberi pengecualian dengan unless (kecuali jika): tur tidak berjalan bila anginnya sangat kencang.",
+    "whyWrong": {
+      "Yes, the trains are very fast.": "Balasan ini berarti \"ya, keretanya sangat cepat\". Bunyi trains mirip rains, tetapi yang dibahas adalah tur perahu, bukan kereta.",
+      "It's a blue umbrella.": "Balasan ini berarti \"itu payung biru\". Payung memang berkaitan dengan hujan, tetapi warnanya tidak menjelaskan jadwal tur."
+    }
+  },
+  {
+    "n": 11,
+    "h": "d133e861beb4b74a",
+    "concept": "conjunctions",
+    "format": "LISTEN",
+    "part": 2,
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "say": "Both the elevator and the escalator are broken.",
+    "context": "Di lobi gedung: dua rekan kerja hendak naik ke lantai tiga.",
+    "options": [
+      "Either Monday or Thursday.",
+      "Then let's take the stairs.",
+      "Yes, he is on vacation."
+    ],
+    "answer": "Then let's take the stairs.",
+    "why": "Pasangan kata sambung (conjunction) both ... and (baik ... maupun ...) berarti dua alat itu rusak, yaitu lift dan eskalator. Usul naik tangga (stairs) menanggapi keadaan itu dengan jalan lain.",
+    "whyWrong": {
+      "Either Monday or Thursday.": "Balasan ini berarti \"Senin atau Kamis\". Either ... or menawarkan pilihan hari, padahal pembicara tidak menanyakan hari.",
+      "Yes, he is on vacation.": "Balasan ini berarti \"ya, dia sedang berlibur\". He menunjuk seorang laki-laki, sedangkan pembicara membahas dua alat yang rusak."
+    }
+  },
+  {
+    "n": 12,
+    "h": "7492d0b5cdf176d8",
+    "concept": "conjunctions",
+    "format": "LISTEN",
+    "part": 2,
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "say": "Although this printer is old, it works well.",
+    "context": "Di kantor: dua staf membahas peralatan yang mau diganti.",
+    "options": [
+      "Because he starts work at nine.",
+      "Yes, my brother is a painter.",
+      "Good, so we can keep it."
+    ],
+    "answer": "Good, so we can keep it.",
+    "why": "Kata sambung (conjunction) although (meskipun) mempertentangkan dua hal: printernya tua, tetapi masih bekerja baik. Balasan ini menarik akibatnya dengan so (jadi): printer itu bisa tetap dipakai.",
+    "whyWrong": {
+      "Because he starts work at nine.": "Balasan ini berarti \"karena dia mulai bekerja pukul sembilan\". Kata work terdengar lagi dengan arti bekerja, tetapi he menunjuk orang, sedangkan pembicara membahas mesin.",
+      "Yes, my brother is a painter.": "Balasan ini berarti \"ya, saudara laki-laki saya pelukis\". Bunyi painter mirip printer, tetapi pekerjaan seseorang tidak menanggapi keadaan mesin itu."
+    }
+  }
+]
