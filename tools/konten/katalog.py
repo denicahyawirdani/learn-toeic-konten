@@ -27,6 +27,25 @@ def bangun(pack="packs/core.json", insight="packs/insight.json"):
     for i in its: per_k[i["c"]][i["f"]] += 1
     L = []
     L.append(f"_Dibuat otomatis oleh `python3 tools/konten/katalog.py --tulis`; jangan diedit tangan._\n")
+    L.append("### Jenis soal menurut Part TOEIC\n")
+    jenis = Counter()
+    for q in d["bank"]:
+        if peta.pensiun_kah(q): continue
+        jenis[str(q["part"]) if q.get("part") else "teks"] += 1
+    for t in d["templates"]:
+        jenis[str(t["part"]) if t.get("part") else "teks"] += len(t.get("rows", []))
+    sets = Counter(str(x["part"]) for x in d.get("listens", []))
+    bac = Counter(str(x["part"]) for x in d.get("readings", []))
+    L.append("| Jenis | Soal | Sumber |\n|---|---|---|")
+    L.append(f"| Soal teks mandiri (latihan Konsep: grammar, kosakata, kenapa, cari kesalahan, susun, ketik) | {jenis['teks']} | tanpa sumber, tiap Soal berdiri sendiri |")
+    L.append(f"| Soal gambar (Part 1) | {jenis['1']} | {len(d.get('scenes', []))} Adegan (gambar kisi warna), {sets['1']} Set Dengar |")
+    L.append(f"| Soal dengar tanya-jawab (Part 2) | {jenis['2']} | audio per Soal (TTS) |")
+    L.append(f"| Soal dengar percakapan (Part 3) | {jenis['3']} | {sets['3']} Set Dengar |")
+    L.append(f"| Soal dengar monolog (Part 4) | {jenis['4']} | {sets['4']} Set Dengar |")
+    L.append(f"| Soal bacaan isian teks rumpang (Part 6) | {jenis['6']} | {bac['6']} Bacaan |")
+    L.append(f"| Soal bacaan (Part 7) | {jenis['7']} | {bac['7']} Bacaan |\n")
+    jb = Counter(x.get("kind", "?") for x in d.get("readings", []))
+    L.append("Jenis Bacaan: " + ", ".join(f"{k} {v}" for k, v in jb.most_common()) + ".\n")
     L.append("### Bentuk soal (Format Tugas) yang sudah ada\n")
     L.append("| Format | Bentuk | Soal |\n|---|---|---|")
     for f, ket in FORMAT: L.append(f"| `{f}` | {ket} | {per_f.get(f, 0)} |")

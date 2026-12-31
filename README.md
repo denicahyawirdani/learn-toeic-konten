@@ -38,6 +38,20 @@ lalu menerbitkannya di GitHub Releases. Alamat manifest rilis terbaru yang dimas
 <!-- katalog:mulai -->
 _Dibuat otomatis oleh `python3 tools/konten/katalog.py --tulis`; jangan diedit tangan._
 
+### Jenis soal menurut Part TOEIC
+
+| Jenis | Soal | Sumber |
+|---|---|---|
+| Soal teks mandiri (latihan Konsep: grammar, kosakata, kenapa, cari kesalahan, susun, ketik) | 4509 | tanpa sumber, tiap Soal berdiri sendiri |
+| Soal gambar (Part 1) | 24 | 18 Adegan (gambar kisi warna), 18 Set Dengar |
+| Soal dengar tanya-jawab (Part 2) | 228 | audio per Soal (TTS) |
+| Soal dengar percakapan (Part 3) | 129 | 43 Set Dengar |
+| Soal dengar monolog (Part 4) | 87 | 29 Set Dengar |
+| Soal bacaan isian teks rumpang (Part 6) | 48 | 12 Bacaan |
+| Soal bacaan (Part 7) | 162 | 54 Bacaan |
+
+Jenis Bacaan: email 12, announcement 6, memo 5, notice 5, letter 5, review 3, schedule 3, invoice 2, brochure 2, chat 2, policy 2, advertisement 2, news 2, ad 2, job 2, form 2, job ad 1, article 1, invitation 1, report 1, press 1, event 1, timetable 1, faq 1, bill 1.
+
 ### Bentuk soal (Format Tugas) yang sudah ada
 
 | Format | Bentuk | Soal |
