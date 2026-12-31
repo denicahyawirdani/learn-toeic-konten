@@ -7,7 +7,7 @@ description: Dipakai bersama konten-inti saat AI membuat Konsep baru (termasuk k
 
 Ikuti alur `konten-inti`; skill ini mengisi langkah 1 dan 3. Satu tiket = satu Konsep baru, satu Konsep yang ditulis ulang, atau ≤ 10 Entri Kata dari satu Kelompok Pembeda.
 
-Di luar cakupan (berhenti dan laporkan): `vocab.json` (penjelasan istilah Kelas Kata, Peran Kata, dan bentuk kata), `kamus.json` besar dan `review/` (pipeline Kamus di repo app), `periksa` (latihan tulis berbasis regex), dan mengubah `id`, `prereq`, `kunci`, `name`, atau `bab` Konsep lama.
+Di luar cakupan (berhenti dan laporkan): `vocab.json` (penjelasan istilah Kelas Kata, Peran Kata, dan bentuk kata), `kamus.json` besar dan `review/` (pipeline Kamus di repo app), `periksa` (latihan tulis berbasis regex), dan mengubah `id`, `prereq`, `name`, atau `bab` Konsep lama. `kunci` Konsep lama boleh ditinjau ulang lewat tiket sendiri dengan kriteria di bawah.
 
 ## Konsep baru
 
@@ -18,6 +18,16 @@ Alat: `tools/konten/bahan.py` dengan kunci `concepts`. Konsep baru dirilis hanya
 3. **Tulis** `name` (Indonesia + Inggris dalam kurung), `tujuan`, `contoh` (3 sampai 6, `note` menjelaskan apa yang terjadi), `cek` (satu pertanyaan 3 pilihan dengan `hint`), `ringkas`, `kunci` (3 sampai 5 kata yang **muncul** di `name` atau `ringkas`; validator mengecek), `istilah` (tiap istilah `id` Indonesia, `en`, `arti`), dan `gram` (`title`, `alias` berisi kata pencarian, `ex` pasangan [kalimat, catatan]).
    Sumber luar yang dipakai dicatat lewat kunci `credits` di `bahan.json` yang sama (lihat [lisensi](../konten-inti/referensi/lisensi.md)); jalankan `kemiripan.py bahan.json sumber.txt`.
 4. **Periksa**: `bahan.py bahan.json` (tanpa `--tulis`) sampai tidak ada MASALAH.
+
+## Kata kunci (`kunci`) Ringkasan
+
+Pelajar harus menyebut minimal 2 kata kunci dalam ringkasannya, jadi kata kunci adalah bukti ia memahami **inti Konsep**. Kriteria:
+1. **Istilah Konsep, bukan kata sehari-hari.** Buruk: `rencana`, `janji`, `perkiraan`, `hasil`, `paket`, `arti`, `tipe`, `konteks`, `foto`. Baik: `will`, `masa depan`, `passive voice`, `kalimat pasif`, `to infinitive`.
+2. **Sulit muncul kebetulan** di kalimat tentang topik lain, dan **sulit dihindari** oleh penjelasan yang benar.
+3. **Dua bahasa bila ada pasangan** (`kata depan` dan `preposition`): Pelajar menulis dengan istilah mana pun yang ia kenal.
+4. **Jangan saling memuat** (mis. `terhitung` di dalam `tak terhitung`): satu frasa tidak boleh menghasilkan dua kata kunci.
+5. 4 sampai 5 kata kunci; tiap kata kunci muncul di `name` atau `ringkas` (validator mengecek).
+Konsep yang punya `periksa` (kalimat contoh Inggris) memakai kalimat itu sebagai satu-satunya tugas di langkah Ringkasan; `kunci`-nya tetap diisi dengan kriteria yang sama.
 
 ## Menulis ulang Konsep lama
 
