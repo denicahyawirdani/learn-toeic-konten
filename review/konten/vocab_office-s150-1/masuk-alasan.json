@@ -1,0 +1,894 @@
+[
+  {
+    "n": 1,
+    "h": "3ed5d0cf01efc883",
+    "concept": "vocab_office",
+    "format": "MCQ",
+    "prompt": "This label does not stick to the box. Please put some ____ on the back.",
+    "options": [
+      "glue",
+      "ink",
+      "postage",
+      "toner"
+    ],
+    "answer": "glue",
+    "why": "Labelnya tidak mau menempel, jadi bagian belakangnya perlu diberi sesuatu yang lengket. Itu glue (lem).",
+    "whyWrong": {
+      "ink": "Ink (tinta) dipakai pena atau printer untuk menghasilkan tulisan. Tinta di belakang label membuatnya kotor, tetapi labelnya tetap lepas.",
+      "postage": "Postage adalah biaya kirim lewat pos. Biaya bukan bahan yang bisa dioleskan ke belakang label.",
+      "toner": "Toner adalah bubuk tinta untuk mesin fotokopi atau printer. Bubuk ini menghasilkan tulisan di kertas, bukan menahan label di kotak."
+    },
+    "context": "Di gudang toko buku: dua pegawai menyiapkan kiriman untuk cabang lain."
+  },
+  {
+    "n": 2,
+    "h": "a6c1bb92df0fa90a",
+    "concept": "vocab_office",
+    "format": "MCQ",
+    "prompt": "The date on this page is in pencil, and it is wrong. I need an ____ to remove it.",
+    "options": [
+      "eraser",
+      "envelope",
+      "invoice",
+      "email"
+    ],
+    "answer": "eraser",
+    "why": "Tanggalnya ditulis dengan pensil dan perlu dihilangkan (remove). Alat untuk menghilangkan tulisan pensil adalah eraser (penghapus).",
+    "whyWrong": {
+      "envelope": "Envelope (amplop) adalah pembungkus surat. Halaman itu bisa dimasukkan ke amplop, tetapi tanggal yang salah tetap ada.",
+      "invoice": "Invoice (faktur) adalah dokumen tagihan. Dokumen ini tidak bisa menghilangkan tulisan di halaman lain.",
+      "email": "Email (surel) adalah pesan yang dikirim lewat komputer. Mengirim pesan tidak mengubah tulisan pensil di kertas."
+    },
+    "context": "Di kantor notaris: seorang asisten memeriksa berkas sebelum rapat."
+  },
+  {
+    "n": 3,
+    "h": "c19853bf686dbd27",
+    "concept": "vocab_office",
+    "format": "MCQ",
+    "prompt": "The courier puts our letters in the ____ outside the front door.",
+    "options": [
+      "mailbox",
+      "ruler",
+      "signature",
+      "stapler"
+    ],
+    "answer": "mailbox",
+    "why": "Kurir menaruh surat di sebuah wadah di luar pintu depan. Wadah untuk surat yang datang disebut mailbox (kotak surat).",
+    "whyWrong": {
+      "ruler": "Ruler (penggaris) dipakai untuk mengukur atau membuat garis lurus. Surat tidak bisa ditaruh di dalam penggaris.",
+      "signature": "Signature (tanda tangan) adalah nama yang ditulis dengan tangan. Ini bukan wadah, jadi surat tidak bisa dimasukkan ke dalamnya.",
+      "stapler": "Stapler menyatukan beberapa kertas dengan jepitan logam. Alat kecil ini bukan tempat menaruh surat di luar pintu."
+    },
+    "context": "Di kantor kecil di pinggir kota: seorang pegawai baru bertanya tentang kiriman pagi."
+  },
+  {
+    "n": 4,
+    "h": "0d0ae9c37e75eb4f",
+    "concept": "vocab_office",
+    "format": "MCQ",
+    "prompt": "Take this ____ to the meeting, and write your questions on its pages.",
+    "options": [
+      "notepad",
+      "calculator",
+      "stapler",
+      "stamp"
+    ],
+    "answer": "notepad",
+    "why": "Its pages berarti benda ini punya halaman, dan halamannya bisa ditulisi. Itu notepad (buku catatan kecil).",
+    "whyWrong": {
+      "calculator": "Calculator (kalkulator) dipakai untuk menghitung angka. Alat ini tidak punya halaman untuk ditulisi.",
+      "stapler": "Stapler dipakai untuk menyatukan kertas. Benda ini sendiri tidak punya halaman, jadi pertanyaan tidak bisa ditulis di sana.",
+      "stamp": "Stamp (prangko) adalah tempelan kecil di amplop. Ukurannya kecil dan tidak punya halaman untuk catatan rapat."
+    },
+    "context": "Di perusahaan arsitektur: seorang manajer berbicara kepada pegawai magang."
+  },
+  {
+    "n": 5,
+    "h": "a602612c5bd8abb3",
+    "concept": "vocab_office",
+    "format": "MCQ",
+    "prompt": "The letter A on this ____ does not work, so I cannot type my name.",
+    "options": [
+      "keyboard",
+      "cabinet",
+      "envelope",
+      "drawer"
+    ],
+    "answer": "keyboard",
+    "why": "Type berarti mengetik, dan huruf A yang tidak berfungsi adalah salah satu tombolnya. Alat dengan tombol huruf untuk mengetik adalah keyboard (papan ketik).",
+    "whyWrong": {
+      "cabinet": "Cabinet (lemari) dipakai untuk menyimpan dokumen. Lemari tidak dipakai untuk mengetik nama.",
+      "envelope": "Envelope (amplop) bisa ditulisi alamat, tetapi tidak punya tombol huruf yang bisa rusak.",
+      "drawer": "Drawer (laci) adalah tempat menyimpan barang di meja. Laci yang rusak tidak membuat orang gagal mengetik huruf A."
+    },
+    "context": "Di pusat layanan pelanggan: seorang pegawai melapor kepada petugas komputer."
+  },
+  {
+    "n": 6,
+    "h": "16578fa61fa45b2b",
+    "concept": "vocab_office",
+    "format": "MCQ",
+    "prompt": "This ____ has a picture of Rome on the front and a short message on the back. It has a stamp, but no envelope.",
+    "options": [
+      "postcard",
+      "invoice",
+      "receipt",
+      "contract"
+    ],
+    "answer": "postcard",
+    "why": "Ada gambar di depan, pesan pendek di belakang, dan prangko, tetapi tidak ada amplop. Ciri-ciri itu cocok dengan postcard (kartu pos).",
+    "whyWrong": {
+      "invoice": "Invoice (faktur) berisi daftar barang atau jasa dan jumlah uang yang harus dibayar. Gambar kota dan pesan pendek tidak cocok dengan isi tagihan.",
+      "receipt": "Receipt (kuitansi) adalah bukti bahwa sesuatu sudah dibayar. Isinya jumlah uang, bukan gambar Rome.",
+      "contract": "Contract (kontrak) berisi perjanjian antara dua pihak. Umumnya isinya panjang dan tidak dihiasi gambar kota."
+    },
+    "context": "Di agen perjalanan: seorang pegawai menunjukkan kiriman dari pelanggan."
+  },
+  {
+    "n": 7,
+    "h": "71f1dfb848d65d30",
+    "concept": "vocab_office",
+    "format": "MCQ",
+    "prompt": "I do not want holes in these pages. Please use a small metal ____ to hold them together.",
+    "options": [
+      "clip",
+      "key",
+      "drawer",
+      "stamp"
+    ],
+    "answer": "clip",
+    "why": "Halamannya perlu disatukan (hold together) tanpa dilubangi. Benda logam kecil yang menjepit kertas seperti itu adalah clip (klip, penjepit).",
+    "whyWrong": {
+      "key": "Key (kunci) memang kecil dan biasanya dari logam, tetapi gunanya membuka pintu atau lemari. Kertas tidak bisa dijepit dengannya.",
+      "drawer": "Drawer (laci) bisa menyimpan halaman-halaman itu, tetapi laci bukan benda kecil yang menahan kertas supaya menyatu.",
+      "stamp": "Stamp (prangko) adalah tempelan tanda bayar kirim di amplop. Prangko dibuat dari kertas, bukan logam."
+    },
+    "context": "Di kantor museum: seorang pegawai menyiapkan surat lama untuk pameran."
+  },
+  {
+    "n": 8,
+    "h": "0e340cf52389a5ca",
+    "concept": "vocab_office",
+    "format": "MCQ",
+    "prompt": "The letters for Ms. Cole go in the plastic ____ on her desk.",
+    "options": [
+      "tray",
+      "ruler",
+      "calculator",
+      "signature"
+    ],
+    "answer": "tray",
+    "why": "Suratnya ditaruh di wadah plastik di atas meja. Wadah datar dan terbuka seperti itu disebut tray (baki), dan di kantor sering dipakai untuk surat atau dokumen.",
+    "whyWrong": {
+      "ruler": "Ruler (penggaris) sering dibuat dari plastik dan ada di meja, tetapi bentuknya batang tipis. Surat tidak bisa ditaruh di dalamnya.",
+      "calculator": "Calculator (kalkulator) bisa ada di meja, tetapi gunanya menghitung. Alat ini bukan wadah untuk surat.",
+      "signature": "Signature (tanda tangan) adalah nama yang ditulis dengan tangan. Tanda tangan bukan benda plastik."
+    },
+    "context": "Di kantor pajak: seorang petugas menunjukkan meja kepada rekan barunya."
+  },
+  {
+    "n": 9,
+    "h": "499afaa8872df6d2",
+    "concept": "vocab_office",
+    "format": "MCQ",
+    "prompt": "This stapler is empty. Please ____ it before the meeting.",
+    "options": [
+      "refill",
+      "proofread",
+      "enclose",
+      "notify"
+    ],
+    "answer": "refill",
+    "why": "Staplernya kosong (empty), jadi perlu diisi lagi supaya bisa dipakai. Tindakan mengisi ulang disebut refill.",
+    "whyWrong": {
+      "proofread": "Proofread berarti memeriksa tulisan untuk mencari kesalahan. Stapler adalah alat, bukan tulisan.",
+      "enclose": "Enclose berarti memasukkan sesuatu ke amplop bersama surat. Memasukkan stapler ke amplop tidak menyelesaikan masalah isinya yang habis.",
+      "notify": "Notify berarti memberi tahu seseorang. Yang diberi tahu haruslah orang, sedangkan it di sini adalah stapler."
+    },
+    "context": "Di kantor percetakan: seorang asisten menata meja rapat."
+  },
+  {
+    "n": 10,
+    "h": "024a3ac10aa33117",
+    "concept": "vocab_office",
+    "format": "MCQ",
+    "prompt": "Our contracts from 1990 to 2010 are not in this office. They are in the ____ in the basement.",
+    "options": [
+      "archive",
+      "postage",
+      "letterhead",
+      "draft"
+    ],
+    "answer": "archive",
+    "why": "Kontraknya sudah lama dan disimpan di ruang bawah tanah. Tempat menyimpan dokumen lama disebut archive (arsip).",
+    "whyWrong": {
+      "postage": "Postage adalah biaya kirim lewat pos. Kontrak tidak bisa disimpan di dalam sebuah biaya.",
+      "letterhead": "Letterhead (kop surat) adalah nama dan alamat perusahaan di bagian atas kertas surat. Ini bagian dari surat, bukan tempat di ruang bawah tanah.",
+      "draft": "Draft adalah versi awal sebuah tulisan. Kontrak lama tidak disimpan di dalam versi awal, dan draft bukan nama ruangan."
+    },
+    "context": "Di perusahaan asuransi: seorang auditor mencari dokumen lama."
+  },
+  {
+    "n": 11,
+    "h": "16d9252c4436266b",
+    "concept": "vocab_office",
+    "format": "MCQ",
+    "prompt": "\"Dept.\" is an ____ of \"department.\"",
+    "options": [
+      "abbreviation",
+      "attachment",
+      "address",
+      "inquiry"
+    ],
+    "answer": "abbreviation",
+    "why": "Dept. adalah bentuk pendek dari department. Bentuk pendek dari sebuah kata disebut abbreviation (singkatan). Di surat dan memo, singkatan seperti ini cukup sering muncul.",
+    "whyWrong": {
+      "attachment": "Attachment (lampiran) adalah berkas yang dikirim bersama surel. Dept. adalah cara menulis sebuah kata, bukan berkas.",
+      "address": "Address (alamat) menunjukkan letak sebuah tempat. Dept. bisa muncul di dalam alamat, tetapi ia sendiri tidak menunjukkan jalan atau kota.",
+      "inquiry": "Inquiry adalah permintaan informasi. Dept. tidak menanyakan apa pun."
+    },
+    "context": "Di ruang pelatihan: seorang pegawai baru membaca memo pertamanya."
+  },
+  {
+    "n": 12,
+    "h": "77c3bb57f6002837",
+    "concept": "vocab_office",
+    "format": "MCQ",
+    "prompt": "The address on this envelope is ____, so the courier cannot read it.",
+    "options": [
+      "illegible",
+      "urgent",
+      "brief",
+      "polite"
+    ],
+    "answer": "illegible",
+    "why": "Akibatnya disebut di kalimat: kurir tidak bisa membacanya (cannot read it). Tulisan yang tidak bisa dibaca disebut illegible.",
+    "whyWrong": {
+      "urgent": "Urgent berarti mendesak, jadi perlu ditangani dengan cepat. Kata ini membahas waktu pengiriman, sehingga tidak menjelaskan kenapa kurir gagal membaca alamatnya.",
+      "brief": "Brief berarti singkat. Alamat yang singkat justru bisa mudah dibaca, jadi tidak cocok dengan so the courier cannot read it.",
+      "polite": "Polite berarti sopan, sifat untuk orang atau ucapan. Kesopanan tidak berhubungan dengan bentuk tulisan di amplop, jadi tidak menjelaskan masalah kurirnya."
+    },
+    "context": "Di ruang surat rumah sakit: dua petugas memeriksa kiriman sore."
+  },
+  {
+    "n": 13,
+    "h": "163efcae4874ebf2",
+    "concept": "vocab_office",
+    "format": "MCQ",
+    "prompt": "The copiers on this floor are out of service today. We apologize for the ____.",
+    "options": [
+      "inconvenience",
+      "correspondence",
+      "summary",
+      "signature"
+    ],
+    "answer": "inconvenience",
+    "why": "Mesin fotokopinya tidak berfungsi, jadi pegawai menjadi repot. Kerepotan seperti itu disebut inconvenience, dan \"We apologize for the inconvenience\" adalah ungkapan resmi yang umum di pengumuman.",
+    "whyWrong": {
+      "correspondence": "Correspondence berarti surat-menyurat. Mesin fotokopi yang rusak tidak membuat perusahaan perlu meminta maaf atas surat-suratnya.",
+      "summary": "Summary berarti ringkasan. Pengumuman ini membahas mesin yang tidak berfungsi, bukan ringkasan sebuah laporan.",
+      "signature": "Signature berarti tanda tangan. Tidak ada tanda tangan yang bermasalah di pengumuman ini."
+    },
+    "context": "Di gedung kantor: sebuah pengumuman ditempel di dekat tangga."
+  },
+  {
+    "n": 14,
+    "h": "9b922f8cb5079be1",
+    "concept": "vocab_office",
+    "format": "MCQ",
+    "prompt": "The old contract is in the archive downstairs. Please go there, ____ it, and bring it to my desk.",
+    "options": [
+      "retrieve",
+      "delete",
+      "postpone",
+      "notify"
+    ],
+    "answer": "retrieve",
+    "why": "Kontraknya disimpan di bawah, lalu perlu dibawa ke meja. Di antara keduanya ada tindakan mengambil kembali barang yang disimpan, yaitu retrieve.",
+    "whyWrong": {
+      "delete": "Delete berarti menghapus, biasanya berkas atau surel di komputer. Kontrak yang dihapus tidak bisa dibawa ke meja.",
+      "postpone": "Postpone berarti menunda sebuah acara, misalnya rapat. Kontrak adalah dokumen, bukan acara.",
+      "notify": "Notify berarti memberi tahu seseorang. It di sini adalah kontrak, dan kontrak tidak bisa diberi tahu."
+    },
+    "context": "Di firma hukum: seorang pengacara berbicara kepada asistennya."
+  },
+  {
+    "n": 15,
+    "h": "d4b0f9ce89723218",
+    "concept": "vocab_office",
+    "format": "MCQ",
+    "prompt": "Please keep your email ____. Two short paragraphs are enough.",
+    "options": [
+      "concise",
+      "illegible",
+      "handwritten",
+      "blank"
+    ],
+    "answer": "concise",
+    "why": "Dua paragraf pendek sudah cukup, jadi surelnya diminta tidak panjang. Sifat tulisan yang ringkas dan langsung ke inti disebut concise.",
+    "whyWrong": {
+      "illegible": "Illegible berarti tidak bisa dibaca. Orang tidak akan meminta surel yang tidak bisa dibaca penerimanya.",
+      "handwritten": "Handwritten berarti ditulis dengan tangan. Surel diketik di komputer atau telepon, jadi sifat ini tidak cocok.",
+      "blank": "Blank berarti kosong, tanpa tulisan. Surel dengan dua paragraf tentu tidak kosong."
+    },
+    "context": "Di perusahaan konsultan: seorang manajer memberi saran kepada stafnya."
+  },
+  {
+    "n": 16,
+    "h": "aee5bcca174790c9",
+    "concept": "vocab_office",
+    "format": "MCQ",
+    "prompt": "Please do not write on the text. Write your comments in the ____ on the left side of the page.",
+    "options": [
+      "margin",
+      "letterhead",
+      "envelope",
+      "postage"
+    ],
+    "answer": "margin",
+    "why": "Komentarnya ditulis di sisi kiri halaman, di luar teks. Ruang kosong di tepi halaman disebut margin.",
+    "whyWrong": {
+      "letterhead": "Letterhead (kop surat) umumnya ada di bagian atas kertas dan berisi nama perusahaan. Letaknya bukan di sisi kiri untuk komentar.",
+      "envelope": "Envelope (amplop) adalah pembungkus surat yang terpisah dari halaman. Amplop bukan bagian di sisi kiri halaman.",
+      "postage": "Postage adalah biaya kirim lewat pos. Komentar tidak bisa ditulis di dalam sebuah biaya."
+    },
+    "context": "Di kantor penerbit: seorang editor memberikan naskah kepada penulis."
+  },
+  {
+    "n": 17,
+    "h": "d161b29586a88435",
+    "concept": "vocab_office",
+    "format": "MCQ",
+    "prompt": "The ____ on the wall next to the elevator tells visitors about the new parking rules.",
+    "options": [
+      "bulletin",
+      "cartridge",
+      "correspondence",
+      "postage"
+    ],
+    "answer": "bulletin",
+    "why": "Yang ada di dinding ini memberi tahu pengunjung tentang aturan baru. Pengumuman resmi yang singkat seperti itu disebut bulletin.",
+    "whyWrong": {
+      "cartridge": "Cartridge adalah wadah tinta di dalam printer. Benda ini tidak memberi informasi kepada pengunjung.",
+      "correspondence": "Correspondence adalah surat-menyurat antara dua pihak. Tulisan di dinding untuk siapa saja yang lewat bukan surat-menyurat.",
+      "postage": "Postage adalah biaya kirim lewat pos. Biaya tidak ditempel di dinding untuk menjelaskan aturan parkir."
+    },
+    "context": "Di lobi kantor pemerintah: seorang tamu bertanya kepada petugas keamanan."
+  },
+  {
+    "n": 18,
+    "h": "de0fbc09c27dead6",
+    "concept": "vocab_office",
+    "format": "MCQ",
+    "prompt": "Kamu belum menerima balasan dari pemasok. Kalimat mana yang meminta balasan cepat dengan sopan?",
+    "options": [
+      "We look forward to your prompt reply.",
+      "Your reply is very helpful.",
+      "I apologize for my late reply."
+    ],
+    "answer": "We look forward to your prompt reply.",
+    "why": "Look forward to berarti menantikan, dan prompt berarti cepat. Jadi kalimat ini memberi tahu pemasok bahwa kamu menunggu balasan yang cepat, tanpa terdengar kasar.",
+    "whyWrong": {
+      "Your reply is very helpful.": "Kalimat ini berarti balasanmu sangat membantu. Isinya pujian untuk balasan yang sudah ada, padahal pemasoknya belum membalas.",
+      "I apologize for my late reply.": "Apologize for berarti meminta maaf atas sesuatu. My late reply adalah balasan penulis sendiri yang terlambat, bukan balasan dari pemasok."
+    },
+    "context": "Di restoran hotel: seorang staf pembelian menulis surel tentang harga sayur."
+  },
+  {
+    "n": 19,
+    "h": "c82e32cc442cbb3a",
+    "concept": "vocab_office",
+    "format": "MCQ",
+    "prompt": "We ____ all packages before noon, so they reach our clients the next day.",
+    "options": [
+      "dispatch",
+      "retrieve",
+      "revise",
+      "proofread"
+    ],
+    "answer": "dispatch",
+    "why": "Paketnya berangkat sebelum siang, lalu sampai di klien keesokan harinya. Tindakan mengirim barang ke tujuannya disebut dispatch.",
+    "whyWrong": {
+      "retrieve": "Retrieve berarti mengambil kembali. Paket yang diambil kembali tidak akan sampai di klien keesokan harinya.",
+      "revise": "Revise berarti memperbaiki isi tulisan atau rencana. Packages adalah paket, bukan tulisan.",
+      "proofread": "Proofread berarti mencari kesalahan di sebuah tulisan. Paket tidak diperiksa ejaannya, dan tindakan itu tidak membuatnya sampai di klien."
+    },
+    "context": "Di gudang toko daring: seorang supervisor menjelaskan jadwal kepada pekerja baru."
+  },
+  {
+    "n": 20,
+    "h": "4d9c50d4cb9be222",
+    "concept": "vocab_office",
+    "format": "MCQ",
+    "prompt": "The full price tables are in the ____ at the end of the report, after the last chapter.",
+    "options": [
+      "appendix",
+      "margin",
+      "letterhead",
+      "recipient"
+    ],
+    "answer": "appendix",
+    "why": "Tabelnya ada di bagian tambahan sesudah bab terakhir. Bagian tambahan di akhir laporan atau buku disebut appendix (lampiran).",
+    "whyWrong": {
+      "margin": "Margin adalah ruang kosong di tepi halaman. Letaknya ada di tiap halaman, dan ruangnya terlalu sempit untuk tabel lengkap.",
+      "letterhead": "Letterhead (kop surat) ada di bagian atas kertas surat. Isinya nama dan alamat perusahaan, bukan tabel harga di akhir laporan.",
+      "recipient": "Recipient adalah orang yang menerima surat atau surel. Tabel tidak bisa berada di dalam seorang penerima."
+    },
+    "context": "Di perusahaan energi: seorang analis menjawab pertanyaan direktur."
+  },
+  {
+    "n": 21,
+    "h": "83fde0281e68d104",
+    "concept": "vocab_office",
+    "format": "MCQ",
+    "prompt": "We reply ____ to every inquiry, often within one hour.",
+    "options": [
+      "promptly",
+      "slowly",
+      "nearly",
+      "temporarily"
+    ],
+    "answer": "promptly",
+    "why": "Within one hour berarti dalam waktu satu jam, jadi balasannya cepat. Cara membalas yang cepat disebut promptly, dan kata ini menerangkan kata kerja (verb) reply.",
+    "whyWrong": {
+      "slowly": "Slowly berarti dengan lambat. Balasan dalam waktu satu jam bertentangan dengan arti lambat.",
+      "nearly": "Nearly berarti hampir. Reply nearly tidak menerangkan cara membalas, dan artinya tidak jelas di kalimat ini.",
+      "temporarily": "Temporarily berarti untuk sementara. Keterangan within one hour membahas kecepatan, bukan layanan yang berjalan sementara."
+    },
+    "context": "Di situs web toko elektronik: sebuah kalimat di halaman layanan pelanggan."
+  },
+  {
+    "n": 22,
+    "h": "a9fd188ec3722276",
+    "concept": "vocab_office",
+    "format": "MCQ",
+    "prompt": "I am writing in ____ to your letter of May 3. The answers to your questions are below.",
+    "options": [
+      "reply",
+      "attachment",
+      "recipient",
+      "draft"
+    ],
+    "answer": "reply",
+    "why": "Suratnya berisi jawaban atas surat tanggal 3 Mei. Ungkapan in reply to berarti sebagai balasan atas, dan sering dipakai di awal surat resmi.",
+    "whyWrong": {
+      "attachment": "Attachment adalah berkas yang menyertai surel. In attachment to bukan ungkapan yang lazim, dan surat tanggal 3 Mei bukan tempat menyambungkan berkas.",
+      "recipient": "Recipient adalah orang yang menerima surat. In recipient to your letter tidak punya arti yang jelas, karena yang dibutuhkan di sini bukan sebutan orang.",
+      "draft": "Draft adalah versi awal tulisan. In draft bisa berarti masih berupa konsep, tetapi tidak dilanjutkan dengan to your letter."
+    },
+    "context": "Di kantor bank: seorang petugas menulis kepada nasabah."
+  },
+  {
+    "n": 23,
+    "h": "94af009b5623220f",
+    "concept": "vocab_office",
+    "format": "WHY",
+    "prompt": "Kenapa \"The stapler is empty.\" tidak berarti bahwa staplernya hilang?",
+    "options": [
+      "Karena empty berarti isinya tidak ada, tetapi alatnya masih ada",
+      "Karena empty berarti alatnya rusak dan harus dibuang",
+      "Karena empty berarti alatnya sedang dipakai orang lain"
+    ],
+    "answer": "Karena empty berarti isinya tidak ada, tetapi alatnya masih ada",
+    "why": "Empty berarti kosong. Yang habis adalah isi staplernya, sedangkan staplernya sendiri masih ada di tempatnya dan bisa dipakai lagi sesudah diisi.",
+    "whyWrong": {
+      "Karena empty berarti alatnya rusak dan harus dibuang": "Rusak adalah arti broken. Empty membahas isi sebuah benda, jadi tidak ada petunjuk bahwa staplernya perlu dibuang.",
+      "Karena empty berarti alatnya sedang dipakai orang lain": "Empty tidak menyebut siapa yang memakai alatnya. Untuk arti itu, kalimatnya bisa berupa \"Ana has the stapler.\""
+    },
+    "context": "Di sekolah bahasa: seorang guru berbicara kepada staf kantor."
+  },
+  {
+    "n": 24,
+    "h": "c2b095abce0b83dd",
+    "concept": "vocab_office",
+    "format": "WHY",
+    "prompt": "Kenapa postcard umumnya bisa dikirim tanpa envelope?",
+    "options": [
+      "Karena pesan dan alamatnya ditulis langsung di kartunya",
+      "Karena kartunya dikirim lewat surel",
+      "Karena kartunya tidak membutuhkan alamat"
+    ],
+    "answer": "Karena pesan dan alamatnya ditulis langsung di kartunya",
+    "why": "Postcard (kartu pos) punya tempat untuk pesan dan alamat di kartunya sendiri. Envelope (amplop) biasanya dipakai untuk membungkus surat dan menjadi tempat alamat, jadi kartu pos umumnya tidak membutuhkannya.",
+    "whyWrong": {
+      "Karena kartunya dikirim lewat surel": "Postcard adalah kartu kertas yang dikirim lewat pos. Pesan yang dikirim lewat surel disebut email.",
+      "Karena kartunya tidak membutuhkan alamat": "Tanpa alamat, petugas pos tidak tahu ke mana kartunya harus diantar. Kartu pos memerlukan alamat, seperti surat biasa."
+    },
+    "context": "Di toko suvenir bandara: seorang turis bertanya kepada penjaga toko."
+  },
+  {
+    "n": 25,
+    "h": "5a32025b44258a0e",
+    "concept": "vocab_office",
+    "format": "WHY",
+    "prompt": "Di kalimat \"Your reply is very helpful.\", kenapa reply adalah kata benda (noun), bukan kata kerja (verb)?",
+    "options": [
+      "Karena reply ada sesudah your dan menamai jawabannya",
+      "Karena reply tidak diberi -s di belakangnya",
+      "Karena reply ditulis di surel, bukan di surat"
+    ],
+    "answer": "Karena reply ada sesudah your dan menamai jawabannya",
+    "why": "Bandingkan dengan \"Please reply today.\" Di sana reply adalah tindakan yang diminta, jadi kata kerja (verb). Di \"Your reply is very helpful.\", ada your di depannya dan yang dibicarakan adalah jawabannya, jadi reply adalah kata benda (noun).",
+    "whyWrong": {
+      "Karena reply tidak diberi -s di belakangnya": "Tidak adanya -s belum menentukan jenis katanya. Di \"Please reply today.\", reply sama-sama tanpa -s, tetapi di sana ia kata kerja (verb).",
+      "Karena reply ditulis di surel, bukan di surat": "Tempat menulisnya tidak mengubah jenis kata. Reply bisa muncul di surel ataupun surat, sebagai benda ataupun tindakan."
+    },
+    "context": "Di kelas bahasa Inggris untuk pegawai: seorang peserta bertanya kepada pengajar."
+  },
+  {
+    "n": 26,
+    "h": "6274d62a290641a5",
+    "concept": "vocab_office",
+    "format": "WHY",
+    "prompt": "Di sebuah amplop ada tulisan \"Confidential\". Kenapa tulisan itu bukan permintaan supaya suratnya dibaca dengan cepat?",
+    "options": [
+      "Karena confidential berarti rahasia, bukan mendesak",
+      "Karena confidential berarti suratnya sudah dibaca",
+      "Karena confidential berarti suratnya tidak penting"
+    ],
+    "answer": "Karena confidential berarti rahasia, bukan mendesak",
+    "why": "Confidential memberi tahu bahwa isi suratnya rahasia, jadi orang lain tidak boleh membacanya. Untuk surat yang perlu segera dibaca, kata yang cocok adalah urgent (mendesak).",
+    "whyWrong": {
+      "Karena confidential berarti suratnya sudah dibaca": "Confidential tidak menceritakan apakah suratnya sudah dibuka. Kata ini membahas siapa yang boleh mengetahui isinya.",
+      "Karena confidential berarti suratnya tidak penting": "Surat dengan tulisan ini justru sering penting, misalnya surat tentang gaji. Kata untuk tidak penting adalah unimportant."
+    },
+    "context": "Di bagian personalia: seorang pegawai menerima kiriman dari kantor pusat."
+  },
+  {
+    "n": 27,
+    "h": "62f84b3a72e583c2",
+    "concept": "vocab_office",
+    "format": "WHY",
+    "prompt": "Kenapa \"Please proofread the report.\" bukan permintaan untuk menulis laporan baru?",
+    "options": [
+      "Karena proofread berarti mencari kesalahan di tulisan yang sudah ada",
+      "Karena proofread berarti mencetak tulisan di kertas",
+      "Karena proofread berarti mengirim tulisan ke klien"
+    ],
+    "answer": "Karena proofread berarti mencari kesalahan di tulisan yang sudah ada",
+    "why": "Proofread berarti membaca tulisan dengan teliti untuk menemukan kesalahan, misalnya salah ketik (typo). Supaya bisa diperiksa, laporannya harus sudah ada lebih dulu.",
+    "whyWrong": {
+      "Karena proofread berarti mencetak tulisan di kertas": "Mencetak di kertas adalah arti kata print. Proofread memuat kata read (membaca), jadi kegiatannya berhubungan dengan membaca tulisan, bukan dengan mesin cetak.",
+      "Karena proofread berarti mengirim tulisan ke klien": "Mengirim adalah arti send. Kalimatnya tidak menyebut klien atau penerima mana pun."
+    },
+    "context": "Di majalah bisnis: seorang editor mengirim pesan kepada rekannya."
+  },
+  {
+    "n": 28,
+    "h": "c68a81b7a608cadf",
+    "concept": "vocab_office",
+    "format": "WHY",
+    "prompt": "Kenapa \"The attached file is our price list.\" memakai attached, bukan attachment, di depan file?",
+    "options": [
+      "Karena kata di posisi itu menerangkan file, jadi dibutuhkan kata sifat (adjective)",
+      "Karena attachment dipakai untuk lebih dari satu file",
+      "Karena attachment dipakai untuk surat kertas, bukan surel"
+    ],
+    "answer": "Karena kata di posisi itu menerangkan file, jadi dibutuhkan kata sifat (adjective)",
+    "why": "File adalah kata benda (noun), dan kata di depannya menjelaskan file yang mana: file yang terlampir. Attached bekerja sebagai kata sifat (adjective), sama seperti new di the new file. Attachment sendiri sudah berupa nama benda, yaitu lampiran.",
+    "whyWrong": {
+      "Karena attachment dipakai untuk lebih dari satu file": "Attachment berbentuk tunggal (singular), jadi menunjuk satu lampiran. Untuk lebih dari satu, bentuknya attachments.",
+      "Karena attachment dipakai untuk surat kertas, bukan surel": "Attachment justru sering dipakai untuk berkas di surel. Jenis pesannya bukan penyebab kata itu tidak cocok di depan file."
+    },
+    "context": "Di perusahaan mebel: seorang staf penjualan memeriksa surelnya sebelum dikirim."
+  },
+  {
+    "n": 29,
+    "h": "47262d6444a11793",
+    "concept": "vocab_office",
+    "format": "WHY",
+    "prompt": "Sebuah surel berisi \"For your reference, last year's price list is attached.\" Kenapa pembaca tidak diminta mengubah daftar harga itu?",
+    "options": [
+      "Karena for your reference berarti sebagai bahan untuk dilihat bila perlu",
+      "Karena for your reference berarti daftarnya bersifat rahasia",
+      "Karena for your reference berarti pembaca sudah setuju dengan harganya"
+    ],
+    "answer": "Karena for your reference berarti sebagai bahan untuk dilihat bila perlu",
+    "why": "Reference di sini berarti bahan rujukan. Dengan for your reference, penulis memberikan daftar harga tahun lalu sebagai informasi yang bisa dilihat pembaca. Tidak ada kata yang meminta perbaikan, misalnya please revise.",
+    "whyWrong": {
+      "Karena for your reference berarti daftarnya bersifat rahasia": "Rahasia adalah arti confidential. For your reference tidak membatasi siapa yang boleh membaca daftarnya.",
+      "Karena for your reference berarti pembaca sudah setuju dengan harganya": "Ungkapan ini tidak menyatakan persetujuan. Kata untuk setuju adalah agree atau approve, dan keduanya tidak ada di kalimat itu."
+    },
+    "context": "Di perusahaan distribusi: seorang pegawai baru membaca surel dari atasannya."
+  },
+  {
+    "n": 30,
+    "h": "a795bfd7943c414b",
+    "concept": "vocab_office",
+    "format": "WHY",
+    "prompt": "Kenapa \"Thank you in advance for your reply.\" bisa dipakai walaupun pembacanya belum menjawab?",
+    "options": [
+      "Karena in advance berarti terima kasihnya disampaikan lebih dulu",
+      "Karena your reply di sini adalah surel dari penulisnya sendiri",
+      "Karena thank you di sini berarti meminta maaf"
+    ],
+    "answer": "Karena in advance berarti terima kasihnya disampaikan lebih dulu",
+    "why": "In advance berarti sebelumnya atau lebih dulu. Penulis berterima kasih sekarang untuk balasan yang masih ia tunggu. Tanpa in advance, \"Thank you for your reply.\" biasanya dipakai sesudah balasannya datang.",
+    "whyWrong": {
+      "Karena your reply di sini adalah surel dari penulisnya sendiri": "Your menunjuk pembaca, jadi your reply adalah balasan milik pembaca. Surel dari penulis akan disebut my reply.",
+      "Karena thank you di sini berarti meminta maaf": "Thank you berarti terima kasih. Permintaan maaf memakai apologize atau sorry, dan kedua kata itu tidak ada di sini."
+    },
+    "context": "Di universitas: seorang staf menutup surelnya kepada pembicara tamu."
+  },
+  {
+    "n": 31,
+    "h": "0ed540dc6277b870",
+    "concept": "vocab_office",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"There is a invoice in this envelope.\"",
+    "options": [
+      "a",
+      "There",
+      "in",
+      "envelope"
+    ],
+    "answer": "a",
+    "why": "Invoice diawali bunyi vokal /ɪ/. Di depan bunyi vokal, a berubah menjadi an, jadi yang benar \"There is an invoice in this envelope.\"",
+    "whyWrong": {
+      "There": "There is dipakai untuk mengatakan bahwa sesuatu ada di suatu tempat. There di awal kalimat ini sudah tepat.",
+      "in": "In berarti di dalam. Fakturnya memang ada di dalam amplop, jadi kata ini cocok.",
+      "envelope": "Envelope (amplop) adalah kata benda tunggal (singular noun), dan this memang dipakai di depan kata benda tunggal."
+    },
+    "context": "Di bagian keuangan: seorang pegawai membuka kiriman dari pemasok."
+  },
+  {
+    "n": 32,
+    "h": "e2ca89b66b343611",
+    "concept": "vocab_office",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"Please put the two envelope on my desk.\"",
+    "options": [
+      "envelope",
+      "Please",
+      "on",
+      "desk"
+    ],
+    "answer": "envelope",
+    "why": "Two berarti jumlahnya dua, jadi kata bendanya perlu bentuk jamak (plural), yaitu bentuk untuk lebih dari satu: \"Please put the two envelopes on my desk.\"",
+    "whyWrong": {
+      "Please": "Please membuat permintaan terdengar sopan. Letaknya di awal kalimat perintah (imperative) sudah wajar.",
+      "on": "On berarti di atas permukaan. Kata ini cocok untuk barang yang ditaruh di atas meja.",
+      "desk": "Desk (meja kerja) berbentuk tunggal (singular) karena meja yang dimaksud satu, yaitu meja pembicara."
+    },
+    "context": "Di kantor pengiriman: seorang kepala bagian berbicara kepada asistennya."
+  },
+  {
+    "n": 33,
+    "h": "f75cc2ee9fc558c1",
+    "concept": "vocab_office",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"I am writing about you invoice for May.\"",
+    "options": [
+      "you",
+      "writing",
+      "about",
+      "for"
+    ],
+    "answer": "you",
+    "why": "Yang dibicarakan adalah faktur milik pembaca. Untuk menyatakan milik di depan kata benda (noun) invoice, dipakai your, bukan you: \"I am writing about your invoice for May.\"",
+    "whyWrong": {
+      "writing": "I am writing about ... adalah pembuka surel yang umum untuk menyebut topik. Bentuk writing sesudah am sudah tepat.",
+      "about": "About berarti tentang, dan sesudahnya disebut topik surelnya. Kata ini cocok sesudah writing.",
+      "for": "For May berarti untuk bulan Mei. Kata ini menghubungkan faktur dengan bulan tagihannya."
+    },
+    "context": "Di perusahaan kebersihan: seorang staf keuangan menulis kepada pelanggan."
+  },
+  {
+    "n": 34,
+    "h": "4f0582e2522c7424",
+    "concept": "vocab_office",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"The signature in the last page is not clear.\"",
+    "options": [
+      "in",
+      "signature",
+      "last",
+      "clear"
+    ],
+    "answer": "in",
+    "why": "Tanda tangan ada di permukaan halaman. Untuk letak tulisan di sebuah halaman, bahasa Inggris memakai on: \"The signature on the last page is not clear.\"",
+    "whyWrong": {
+      "signature": "Signature (tanda tangan) adalah kata benda (noun) dan cocok sesudah the. Hal inilah yang tidak jelas di halaman itu.",
+      "last": "Last berarti terakhir dan menerangkan page. Letaknya di antara the dan kata benda (noun) sudah benar.",
+      "clear": "Clear berarti jelas. Sesudah is not dipakai kata sifat (adjective), dan clear memang kata sifat."
+    },
+    "context": "Di kantor properti: seorang agen memeriksa kontrak sewa."
+  },
+  {
+    "n": 35,
+    "h": "a6b9d468ab29cd82",
+    "concept": "vocab_office",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"Please find attach our new price list.\"",
+    "options": [
+      "attach",
+      "Please",
+      "new",
+      "list"
+    ],
+    "answer": "attach",
+    "why": "Ungkapan surel yang baku adalah please find attached, artinya daftarnya terlampir di surel ini. Attach adalah kata kerja (verb) untuk tindakan melampirkan, sedangkan di sini dibutuhkan bentuk yang menerangkan keadaan daftarnya: \"Please find attached our new price list.\"",
+    "whyWrong": {
+      "Please": "Please membuka ungkapan ini dengan sopan. Kata ini memang biasa ada di awal kalimat seperti itu.",
+      "new": "New berarti baru dan menerangkan price list. Letaknya di depan kata benda (noun) sudah tepat.",
+      "list": "Price list berarti daftar harga. List berbentuk tunggal (singular) karena daftarnya satu."
+    },
+    "context": "Di pabrik keramik: seorang staf ekspor menulis kepada calon pembeli."
+  },
+  {
+    "n": 36,
+    "h": "483b938c4f2457fa",
+    "concept": "vocab_office",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"We apologize of the late reply to your inquiry.\"",
+    "options": [
+      "of",
+      "apologize",
+      "late",
+      "to"
+    ],
+    "answer": "of",
+    "why": "Hal yang dimintakan maaf disebut sesudah for: apologize for the late reply. Jadi kalimatnya \"We apologize for the late reply to your inquiry.\"",
+    "whyWrong": {
+      "apologize": "Apologize (meminta maaf) adalah kata kerja (verb) dan cocok sesudah we. Bentuk dasarnya memang dipakai untuk we.",
+      "late": "Late berarti terlambat dan menerangkan reply. Letaknya di depan kata benda (noun) sudah benar.",
+      "to": "Reply biasa berpasangan dengan to untuk menyebut hal yang dibalas, yaitu your inquiry."
+    },
+    "context": "Di perusahaan perangkat lunak: seorang staf layanan menulis kepada pelanggan."
+  },
+  {
+    "n": 37,
+    "h": "e4e3ab84c571c882",
+    "concept": "vocab_office",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: kamu perlu tiga prangko untuk tiga surat.",
+    "options": [
+      "I need three stamps.",
+      "I need three stamp.",
+      "I need three stickers."
+    ],
+    "answer": "I need three stamps.",
+    "why": "Prangko adalah stamp. Jumlahnya tiga, jadi dipakai bentuk jamak (plural), yaitu bentuk untuk lebih dari satu: three stamps.",
+    "whyWrong": {
+      "I need three stamp.": "Three berarti tiga, sedangkan stamp tanpa -s adalah bentuk tunggal (singular), yaitu bentuk untuk satu benda. Keduanya tidak cocok.",
+      "I need three stickers.": "Bentuk katanya sudah benar, tetapi sticker berarti stiker. Stiker biasa tidak menunjukkan bahwa biaya kirim surat sudah dibayar."
+    },
+    "context": "Di kantor pos: seorang pegawai toko berbicara di loket."
+  },
+  {
+    "n": 38,
+    "h": "a4a9934d56a4e7c0",
+    "concept": "vocab_office",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: kamu meminta rekanmu mengganti kartrid di printer.",
+    "options": [
+      "Please replace the cartridge in the printer.",
+      "Please replace the printer in the cartridge.",
+      "Please replacement the cartridge in the printer."
+    ],
+    "answer": "Please replace the cartridge in the printer.",
+    "why": "Replace berarti mengganti. Yang diganti disebut langsung sesudahnya, yaitu the cartridge, lalu in the printer menunjukkan tempatnya.",
+    "whyWrong": {
+      "Please replace the printer in the cartridge.": "Kalimat ini meminta printernya yang diganti, dan printer itu berada di dalam kartrid. Letak kedua bendanya terbalik.",
+      "Please replacement the cartridge in the printer.": "Sesudah please dibutuhkan kata kerja (verb), yaitu tindakan yang diminta. Replacement adalah kata benda (noun), artinya pengganti."
+    },
+    "context": "Di kantor redaksi: seorang wartawan mengirim pesan kepada staf umum."
+  },
+  {
+    "n": 39,
+    "h": "c66974219d8131b1",
+    "concept": "vocab_office",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: kamu meminta kontrak itu digandakan menjadi dua salinan.",
+    "options": [
+      "Please make two copies of the contract.",
+      "Please make two copy of the contract.",
+      "Please make two drafts of the contract."
+    ],
+    "answer": "Please make two copies of the contract.",
+    "why": "Salinan dokumen disebut copy, dan ungkapannya make a copy. Karena jumlahnya dua, dipakai bentuk jamak (plural) copies: huruf y berubah menjadi ies.",
+    "whyWrong": {
+      "Please make two copy of the contract.": "Two membutuhkan bentuk jamak (plural), yaitu bentuk untuk lebih dari satu, sedangkan copy di kalimat ini masih berbentuk tunggal (singular).",
+      "Please make two drafts of the contract.": "Draft adalah versi awal yang masih bisa berubah. Kalimat ini meminta dua versi awal, padahal isi kontraknya tidak perlu disusun lagi."
+    },
+    "context": "Di kantor agen properti: seorang manajer berbicara kepada resepsionis."
+  },
+  {
+    "n": 40,
+    "h": "c97832aee070b186",
+    "concept": "vocab_office",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: kamu bertanya apakah laporan ini sudah versi terakhir.",
+    "options": [
+      "Is this the final version of the report?",
+      "Is this the finally version of the report?",
+      "Is this the first draft of the report?"
+    ],
+    "answer": "Is this the final version of the report?",
+    "why": "Final version berarti versi akhir. Final adalah kata sifat (adjective), yaitu kata yang menerangkan benda, jadi cocok di depan kata benda (noun) version.",
+    "whyWrong": {
+      "Is this the finally version of the report?": "Finally adalah kata keterangan (adverb), artinya akhirnya. Di depan kata benda (noun) version dibutuhkan kata sifat (adjective).",
+      "Is this the first draft of the report?": "Susunan kalimatnya benar, tetapi first draft berarti konsep pertama. Artinya berlawanan dengan yang ingin ditanyakan."
+    },
+    "context": "Di perusahaan riset pasar: seorang direktur membuka sebuah berkas."
+  },
+  {
+    "n": 41,
+    "h": "15a5d0b0c3185042",
+    "concept": "vocab_office",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: kamu mempersilakan pembaca menghubungi resepsionis untuk informasi lain.",
+    "options": [
+      "For more information, please contact the receptionist.",
+      "For more information, please contact to the receptionist.",
+      "For more information, please contact with the receptionist."
+    ],
+    "answer": "For more information, please contact the receptionist.",
+    "why": "Sebagai kata kerja (verb), contact langsung diikuti orang yang dihubungi: contact the receptionist. Terjemahan \"berhubungan dengan\" bisa membuat orang menambah kata depan (preposition), padahal di sini tidak diperlukan.",
+    "whyWrong": {
+      "For more information, please contact to the receptionist.": "To menggoda karena \"kepada\" terasa wajar, seperti pada write to. Kata kerja (verb) contact tidak memakai kata depan (preposition) sebelum orangnya.",
+      "For more information, please contact with the receptionist.": "With muncul di ungkapan in contact with. Di sini contact adalah kata kerja (verb), jadi with tidak dipakai sebelum orangnya."
+    },
+    "context": "Di klinik gigi: seorang staf menulis pemberitahuan di situs web."
+  },
+  {
+    "n": 42,
+    "h": "e063288bfab6a9e5",
+    "concept": "vocab_office",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: perusahaanmu menantikan kerja sama dengan klien baru.",
+    "options": [
+      "We look forward to working with you.",
+      "We look forward to work with you.",
+      "We look forward working with you."
+    ],
+    "answer": "We look forward to working with you.",
+    "why": "Look forward to berarti menantikan. To di sini adalah kata depan (preposition), jadi tindakan sesudahnya memakai bentuk -ing: working with you. Bandingkan dengan look forward to your visit, yang memakai kata benda (noun) sesudah to.",
+    "whyWrong": {
+      "We look forward to work with you.": "Kalimat ini menggoda karena to sering diikuti bentuk dasar (base form), misalnya want to work. Pada look forward to, to adalah kata depan (preposition), jadi pola itu tidak cocok.",
+      "We look forward working with you.": "Ungkapannya kehilangan to. Look forward memerlukan to sebelum hal yang dinantikan."
+    },
+    "context": "Di perusahaan logistik: seorang manajer menutup surel pertamanya kepada klien."
+  },
+  {
+    "n": 43,
+    "h": "f72c7b586e84c951",
+    "concept": "vocab_office",
+    "format": "TYPE",
+    "prompt": "Ketik kata benda (noun) yang cocok (huruf awal p, 6 huruf, artinya alat tulis yang tulisannya mudah dihapus): Write the date with a ____. It is easy to erase.",
+    "answer": "pencil",
+    "why": "Erase berarti menghapus. Alat tulis yang tulisannya mudah dihapus adalah pencil (pensil), sedangkan tulisan pen (pena) biasanya sulit dihapus.",
+    "context": "Di ruang rapat hotel: seorang koordinator acara mengisi papan jadwal kertas."
+  },
+  {
+    "n": 44,
+    "h": "6b5c176f9718045f",
+    "concept": "vocab_office",
+    "format": "TYPE",
+    "prompt": "Ketik kata benda (noun) yang cocok (huruf awal s, 7 huruf, artinya kertas kecil berperekat di bagian belakangnya): Please put this red ____ on the box. It says \"Glass.\"",
+    "answer": "sticker",
+    "why": "Benda ini ditempel di kotak dan punya tulisan \"Glass\" supaya orang berhati-hati. Kertas kecil berperekat seperti itu disebut sticker (stiker).",
+    "context": "Di gudang toko lampu: seorang pekerja menyiapkan kiriman."
+  },
+  {
+    "n": 45,
+    "h": "22d23beff55ee3aa",
+    "concept": "vocab_office",
+    "format": "TYPE",
+    "prompt": "Ketik kata benda (noun) yang cocok (huruf awal m, 10 huruf, bentuk panjang dari kata memo): The title at the top of this office message is \"____,\" not \"Memo,\" but the meaning is the same.",
+    "answer": "memorandum",
+    "why": "Memo adalah bentuk pendek dari memorandum. Keduanya berarti pesan tertulis di dalam kantor; memorandum terdengar lebih resmi dan sering muncul sebagai judul dokumen.",
+    "context": "Di kantor kementerian: seorang pegawai baru membaca dokumen di mejanya."
+  },
+  {
+    "n": 46,
+    "h": "68e8b733d347b2b1",
+    "concept": "vocab_office",
+    "format": "TYPE",
+    "prompt": "Ketik kata benda (noun) yang cocok (huruf awal o, 7 huruf, artinya kerangka tulisan): Before you write the full report, please send me an ____ with the main points.",
+    "answer": "outline",
+    "why": "Laporan lengkapnya belum ditulis, dan yang diminta baru pokok-pokoknya (the main points). Kerangka seperti itu disebut outline.",
+    "context": "Di lembaga penelitian: seorang kepala tim menulis kepada anggotanya."
+  }
+]
