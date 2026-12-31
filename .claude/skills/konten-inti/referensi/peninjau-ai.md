@@ -120,3 +120,11 @@ Peninjau alasan menandai pola berikut; penulis menghindarinya sejak awal:
 6. **Kutipan yang tidak cocok dengan teks**: kutipan Inggris di alasan harus sama persis dengan transkrip, teks, atau `say` (cocokkan dengan skrip sebelum meninjau).
 7. **`prompt` atau `context` yang membocorkan kunci** (mis. `context` "memuji anggota timnya" menyisakan satu sifat positif; prompt "kenapa tamu tidak perlu membayar" menjelaskan arti kunci). Netralkan konteksnya.
 8. **Pernyataan Part 1 tentang gambar** harus cocok dengan PNG yang tampak (posisi, warna); peninjau alasan membuka PNG.
+
+## Peninjau Insight
+
+Insight tidak punya stempel hash; buktinya berkas `review/insight/tN/tinjau*.md` yang dikomit. Peninjau berperan sebagai Pelajar dari nol yang sekaligus penyunting, hanya membaca satu berkas `bab.json` fragmen, tidak mengedit, dan menulis temuan WAJIB atau SARAN per halaman dengan `VERDIK:` di akhir. Pemeriksaannya: istilah dipakai sebelum dijelaskan (termasuk label `marks`), kalimat Inggris salah, terjemahan meleset, klaim terlalu mutlak, `marks` (teks ada di `en`, peran benar menurut konvensi buku), deretan bentuk kata kerja, halaman lebih dari satu gagasan, 3 sampai 8 halaman, judul `Indonesia (English)`. Alur lengkap, termasuk putaran peninjauan dan konvensi buku: [konten-insight](../../konten-insight/SKILL.md).
+
+## Batas pemakaian (rate limit) dan agen terputus
+
+Agen (penulis atau peninjau) bisa terhenti di tengah dengan galat 429 ("5-hour limit" atau "weekly limit"). Hasil kerja yang sudah ditulis ke berkas tersimpan. Cara melanjutkan: tunggu tanggal pulih yang disebut galat, lalu `SendMessage` ke agen yang sama (jangan membuat duplikat) dengan perintah memeriksa dulu apa yang sudah ia kerjakan. Peninjau buta yang terputus tanpa menulis hasil lengkap diganti peninjau baru; hasil `hasil.json` yang formatnya tidak valid dihapus sebelum commit. Rancang pekerjaan paralel supaya tiap agen mandiri (berkas keluarannya sendiri) dan tidak berbagi folder scratchpad.
