@@ -1,0 +1,702 @@
+[
+  {
+    "concept": "agreement",
+    "format": "MCQ",
+    "diff": 1040,
+    "prompt": "All of the furniture in the two lobbies ____ new.",
+    "options": [
+      "is",
+      "are",
+      "were",
+      "be"
+    ],
+    "answer": "is",
+    "why": "Bandingkan: \"All of the chairs are new\" dan \"All of the furniture is new\". Sesudah \"all of\", lihat kata benda (noun) yang dibicarakan. \"chairs\" bisa dihitung dan jamak (plural), sedangkan \"furniture\" (perabot) adalah kata benda tak terhitung (uncountable noun), jadi kata kerjanya (verb) tunggal (singular).",
+    "whyWrong": {
+      "are": "\"are\" menggoda karena ada \"two lobbies\" tepat sebelumnya, tetapi itu cuma keterangan tempat. \"furniture\" tidak dihitung satu per satu, jadi tidak cocok dengan bentuk jamak.",
+      "were": "\"were\" adalah bentuk jamak untuk masa lampau, padahal \"furniture\" di sini diperlakukan sebagai satu kumpulan.",
+      "be": "\"be\" adalah bentuk dasar (base form); kalimat ini memerlukan bentuk be yang sudah disesuaikan dengan subjeknya (subject)."
+    },
+    "context": "Di hotel: manajer operasional menunjukkan gedung kepada calon mitra."
+  },
+  {
+    "concept": "agreement",
+    "format": "MCQ",
+    "diff": 1050,
+    "prompt": "Half of the rooms on the third floor ____ empty tonight.",
+    "options": [
+      "are",
+      "is",
+      "was",
+      "has"
+    ],
+    "answer": "are",
+    "why": "Bandingkan: \"Half of the room is empty\" (setengah dari satu kamar) dan \"Half of the rooms are empty\" (beberapa kamar). Sesudah \"half of\", kata kerja (verb) mengikuti kata benda (noun) yang dibagi. Di sini \"rooms\" jamak (plural), jadi dipakai \"are\".",
+    "whyWrong": {
+      "is": "\"is\" untuk subjek (subject) tunggal (singular). \"floor\" memang satu, tetapi yang kosong adalah kamar-kamarnya, bukan lantainya.",
+      "was": "\"was\" tunggal dan lampau, sedangkan \"rooms\" jamak dan kalimat ini membicarakan malam ini.",
+      "has": "\"has\" berarti memiliki dan berbentuk tunggal; \"has empty\" juga tidak membentuk makna keadaan kamar."
+    },
+    "context": "Di meja resepsionis hotel: petugas sif malam melihat daftar kamar."
+  },
+  {
+    "concept": "agreement",
+    "format": "MCQ",
+    "diff": 1060,
+    "prompt": "On the table near the entrance ____ two boxes of brochures.",
+    "options": [
+      "are",
+      "is",
+      "was",
+      "has"
+    ],
+    "answer": "are",
+    "why": "Kalimat ini dibalik: tempatnya disebut dulu, bendanya belakangan. Urutan biasanya \"Two boxes of brochures are on the table\". Jadi subjeknya (subject) \"two boxes\", yang jamak (plural), walaupun letaknya sesudah kata kerja (verb).",
+    "whyWrong": {
+      "is": "\"is\" cocok bila yang ada di meja itu satu benda. \"table\" dan \"entrance\" hanya bagian dari keterangan tempat, bukan subjek.",
+      "was": "\"was\" untuk satu benda di masa lampau, padahal benda yang dibicarakan di kalimat ini ada dua.",
+      "has": "\"has\" berarti memiliki; sesudah keterangan tempat \"On the table\", yang diperlukan adalah kata kerja be untuk menyatakan letak."
+    },
+    "context": "Di gedung pameran: panitia memberi arahan kepada petugas stan."
+  },
+  {
+    "concept": "agreement",
+    "format": "MCQ",
+    "diff": 1070,
+    "prompt": "____ the printers on the second floor work on weekends?",
+    "options": [
+      "Do",
+      "Does",
+      "Is",
+      "Are"
+    ],
+    "answer": "Do",
+    "why": "Bandingkan: \"Does the printer work?\" dan \"Do the printers work?\". Pada pertanyaan, kata bantu (auxiliary verb) di depan yang menyesuaikan diri dengan subjek (subject). Subjek di sini \"the printers\", jamak (plural), jadi dibuka dengan \"Do\" dan \"work\" tetap bentuk dasar (base form).",
+    "whyWrong": {
+      "Does": "\"Does\" dipakai untuk subjek tunggal (singular). \"floor\" memang tunggal, tetapi hanya menerangkan letak \"printers\".",
+      "Is": "\"Is\" untuk subjek tunggal dan tidak dipasangkan dengan \"work\" yang berbentuk dasar.",
+      "Are": "\"Are\" memang cocok dengan subjek jamak, tetapi tidak bisa dipasangkan dengan \"work\"; pertanyaan dengan kata kerja biasa (main verb) memerlukan kata bantu lain."
+    },
+    "context": "Di kantor: karyawan baru bertanya kepada petugas teknologi informasi."
+  },
+  {
+    "concept": "agreement",
+    "format": "MCQ",
+    "diff": 1080,
+    "prompt": "The instructions in this manual ____ not explain the safety rules.",
+    "options": [
+      "do",
+      "does",
+      "is",
+      "are"
+    ],
+    "answer": "do",
+    "why": "Tanya dulu: apa yang tidak menjelaskan aturan itu? \"The instructions\", dan itu jamak (plural). Kalimat negatif dengan kata kerja biasa (main verb) seperti \"explain\" memakai kata bantu (auxiliary verb) do atau does; untuk subjek (subject) jamak bentuknya \"do not\".",
+    "whyWrong": {
+      "does": "\"does\" dipakai untuk subjek tunggal (singular). \"manual\" tunggal, tetapi hanya menerangkan letak \"instructions\".",
+      "is": "\"is\" tunggal dan tidak dipasangkan dengan \"explain\" yang berbentuk dasar (base form).",
+      "are": "\"are\" cocok untuk subjek jamak, tetapi \"are not explain\" tidak terbentuk karena \"explain\" adalah kata kerja biasa berbentuk dasar."
+    },
+    "context": "Di pabrik: penyelia membaca buku petunjuk mesin baru."
+  },
+  {
+    "concept": "agreement",
+    "format": "MCQ",
+    "diff": 1090,
+    "prompt": "Most of the equipment in these laboratories ____ from Germany.",
+    "options": [
+      "comes",
+      "come",
+      "are coming",
+      "coming"
+    ],
+    "answer": "comes",
+    "why": "Bandingkan: \"Most of the machines come from Germany\" dan \"Most of the equipment comes from Germany\". Sesudah \"most of\", lihat kata bendanya (noun). \"equipment\" (peralatan) adalah kata benda tak terhitung (uncountable noun), jadi kata kerjanya (verb) tunggal (singular) dan mendapat -s.",
+    "whyWrong": {
+      "come": "\"come\" menggoda karena ada \"laboratories\" di depannya. Namun \"in these laboratories\" hanya keterangan tempat, dan \"equipment\" tidak punya bentuk jamak (plural) yang umum.",
+      "are coming": "\"are\" untuk subjek (subject) jamak, padahal \"equipment\" adalah kata benda tak terhitung.",
+      "coming": "\"coming\" sendirian, tanpa be, tidak bisa menjadi kata kerja utama (main verb) kalimat."
+    },
+    "context": "Di pusat penelitian: seorang pemandu menerangkan fasilitas kepada tamu."
+  },
+  {
+    "concept": "agreement",
+    "format": "MCQ",
+    "diff": 1100,
+    "prompt": "The keys to the storage room ____ on my desk yesterday morning.",
+    "options": [
+      "were",
+      "was",
+      "is",
+      "are"
+    ],
+    "answer": "were",
+    "why": "Ada dua hal yang dilihat. Pertama, subjeknya (subject) \"the keys\", jamak (plural); \"to the storage room\" hanya menerangkan kunci yang mana. Kedua, \"yesterday morning\" menunjuk waktu lampau. Be untuk subjek jamak di masa lampau adalah \"were\".",
+    "whyWrong": {
+      "was": "\"was\" cocok untuk satu benda. \"room\" memang tunggal (singular), tetapi yang berada di meja adalah kunci-kuncinya.",
+      "is": "\"is\" tunggal dan untuk masa kini, tidak cocok dengan \"keys\" maupun \"yesterday morning\".",
+      "are": "\"are\" cocok dengan subjek jamak, tetapi menyatakan masa kini, sedangkan kalimat ini memuat \"yesterday morning\"."
+    },
+    "context": "Di kantor gudang: dua rekan mencari barang yang hilang."
+  },
+  {
+    "concept": "agreement",
+    "format": "MCQ",
+    "diff": 1110,
+    "prompt": "Everybody in the two departments ____ a parking card.",
+    "options": [
+      "has",
+      "have",
+      "are",
+      "having"
+    ],
+    "answer": "has",
+    "why": "\"Everybody\" memang membicarakan banyak orang, tetapi caranya satu per satu: tiap orang punya satu kartu. Karena itu kata kerjanya (verb) tunggal (singular), seperti pada \"Every person has a card\". \"in the two departments\" hanya keterangan.",
+    "whyWrong": {
+      "have": "\"have\" menggoda karena \"everybody\" terasa seperti banyak orang dan ada \"two departments\". Namun tata bahasa Inggris memperlakukan \"everybody\" sebagai tunggal.",
+      "are": "\"are\" untuk subjek (subject) jamak (plural) dan membuat artinya aneh: orang disebut sebagai kartu.",
+      "having": "\"having\" sendirian tidak bisa menjadi kata kerja utama (main verb) kalimat."
+    },
+    "context": "Di ruang satpam: petugas menjelaskan aturan parkir gedung."
+  },
+  {
+    "concept": "agreement",
+    "format": "MCQ",
+    "diff": 1130,
+    "prompt": "Two hours ____ a long time for a short meeting.",
+    "options": [
+      "is",
+      "are",
+      "were",
+      "be"
+    ],
+    "answer": "is",
+    "why": "Bandingkan: \"Two clocks are on the wall\" (dua benda terpisah) dan \"Two hours is a long time\" (satu lama waktu). Jumlah waktu yang dipandang sebagai satu ukuran umumnya memakai kata kerja (verb) tunggal (singular). \"a long time\" menegaskan bahwa itu satu ukuran.",
+    "whyWrong": {
+      "are": "\"are\" menggoda karena \"hours\" berakhiran -s. Namun kalimat ini menilai satu lama waktu, bukan jam-jamnya satu per satu.",
+      "were": "\"were\" jamak (plural) dan lampau, padahal \"a long time\" menunjukkan bahwa yang dinilai adalah satu jangka waktu.",
+      "be": "\"be\" adalah bentuk dasar (base form) dan belum disesuaikan dengan subjek (subject) kalimat ini."
+    },
+    "context": "Di ruang rapat: dua manajer membahas jadwal mingguan tim."
+  },
+  {
+    "concept": "agreement",
+    "format": "MCQ",
+    "diff": 1150,
+    "prompt": "What ____ the hotels near the airport charge for breakfast?",
+    "options": [
+      "do",
+      "does",
+      "is",
+      "are"
+    ],
+    "answer": "do",
+    "why": "Di pertanyaan ini subjeknya (subject) berada sesudah titik kosong: \"the hotels\", jamak (plural). \"near the airport\" hanya keterangan. Karena ada kata kerja biasa (main verb) \"charge\" (mengenakan biaya), pertanyaannya memakai kata bantu (auxiliary verb) \"do\" untuk subjek jamak.",
+    "whyWrong": {
+      "does": "\"does\" dipakai untuk subjek tunggal (singular). \"airport\" tunggal, tetapi hanya menerangkan letak hotelnya.",
+      "is": "\"is\" tunggal dan tidak dipasangkan dengan \"charge\" yang berbentuk dasar (base form).",
+      "are": "\"are\" cocok untuk subjek jamak, tetapi tidak bisa dipasangkan langsung dengan \"charge\" yang berbentuk dasar."
+    },
+    "context": "Di kantor perjalanan: seorang staf menyusun perbandingan biaya."
+  },
+  {
+    "concept": "agreement",
+    "format": "MCQ",
+    "diff": 1160,
+    "prompt": "The guide who speaks three languages ____ at the museum on weekdays.",
+    "options": [
+      "works",
+      "work",
+      "are working",
+      "working"
+    ],
+    "answer": "works",
+    "why": "Coba lepaskan dulu keterangan \"who speaks three languages\". Yang tersisa: \"The guide ... at the museum on weekdays\". Subjeknya (subject) \"the guide\", satu orang, jadi kata kerja (verb) kebiasaan mendapat -s.",
+    "whyWrong": {
+      "work": "\"work\" menggoda karena \"languages\" berada tepat di depannya. Namun \"languages\" adalah bagian dari keterangan \"who speaks three languages\", bukan yang bekerja di museum.",
+      "are working": "\"are\" untuk subjek jamak (plural), padahal orang yang dibicarakan di kalimat ini satu.",
+      "working": "\"working\" sendirian, tanpa be, tidak bisa menjadi kata kerja utama (main verb) kalimat."
+    },
+    "context": "Di museum: petugas informasi menjawab pertanyaan rombongan sekolah."
+  },
+  {
+    "concept": "agreement",
+    "format": "MCQ",
+    "diff": 1180,
+    "prompt": "Either the two receptionists or the manager ____ a key to the safe.",
+    "options": [
+      "has",
+      "have",
+      "having"
+    ],
+    "answer": "has",
+    "why": "Pada \"either A or B\", kata kerja (verb) umumnya mengikuti subjek (subject) yang paling dekat dengannya. Yang terdekat di sini \"the manager\", tunggal (singular). Bila urutannya dibalik (\"Either the manager or the two receptionists\"), kata kerjanya menjadi jamak (plural).",
+    "whyWrong": {
+      "have": "\"have\" mengikuti \"receptionists\" yang jauh di depan. Pada pola \"either ... or\", bukan subjek pertama yang menentukan bentuk kata kerja.",
+      "having": "\"having\" sendirian tidak bisa menjadi kata kerja utama (main verb) kalimat."
+    },
+    "context": "Di hotel: petugas keamanan menanyakan akses ke brankas."
+  },
+  {
+    "concept": "agreement",
+    "format": "MCQ",
+    "diff": 1190,
+    "prompt": "The managers of the Seoul office each ____ a company car.",
+    "options": [
+      "have",
+      "has",
+      "is",
+      "having"
+    ],
+    "answer": "have",
+    "why": "Bandingkan: \"Each manager has a car\" dan \"The managers each have a car\". Pada kalimat pertama \"each\" berada di dalam subjek (subject). Pada kalimat kedua subjeknya \"the managers\", jamak (plural), dan \"each\" (masing-masing) hanya disisipkan sesudahnya, jadi kata kerjanya (verb) tetap jamak.",
+    "whyWrong": {
+      "has": "\"has\" menggoda karena ada \"each\". Namun di sini \"each\" bukan subjek; ia hanya tambahan sesudah subjek, dan \"office\" pun hanya bagian keterangan.",
+      "is": "\"is\" tunggal (singular) dan membuat artinya aneh: orang disebut sebagai mobil.",
+      "having": "\"having\" sendirian tidak bisa menjadi kata kerja utama (main verb) kalimat."
+    },
+    "context": "Di bagian personalia: staf menjelaskan fasilitas jabatan."
+  },
+  {
+    "concept": "agreement",
+    "format": "MCQ",
+    "diff": 1210,
+    "prompt": "The only problem with the new office ____ the old chairs.",
+    "options": [
+      "is",
+      "are",
+      "were",
+      "be"
+    ],
+    "answer": "is",
+    "why": "Kata kerja (verb) be mengikuti subjek (subject) di depannya, bukan kata benda (noun) sesudahnya. Di sini subjeknya \"The only problem\", tunggal (singular). Bila kalimatnya dibalik, subjeknya ikut berganti: \"The old chairs are the only problem\".",
+    "whyWrong": {
+      "are": "\"are\" menggoda karena sesudahnya ada \"chairs\". Namun \"chairs\" di sini menjelaskan apa masalahnya, bukan subjek kalimat.",
+      "were": "\"were\" jamak (plural) dan lampau, padahal yang dibicarakan di awal kalimat adalah satu masalah.",
+      "be": "\"be\" adalah bentuk dasar (base form) dan belum disesuaikan dengan subjek kalimat ini."
+    },
+    "context": "Di kantor cabang: seorang karyawan menilai tempat kerja barunya."
+  },
+  {
+    "concept": "agreement",
+    "format": "REWRITE",
+    "diff": 1040,
+    "prompt": "Mana kalimat yang benar? Posisi: menjelaskan isi lemari di ruang rapat.",
+    "options": [
+      "There are two projectors and a laptop in the cabinet.",
+      "There is two projectors and a laptop in the cabinet.",
+      "There has two projectors and a laptop in the cabinet."
+    ],
+    "answer": "There are two projectors and a laptop in the cabinet.",
+    "why": "Bandingkan: \"There is a laptop\" dan \"There are two projectors\". Pada pola ini, kata kerja (verb) melihat kata benda (noun) sesudahnya. Yang pertama disebut di sini \"two projectors\", jamak (plural), dan keseluruhan bendanya juga lebih dari satu.",
+    "whyWrong": {
+      "There is two projectors and a laptop in the cabinet.": "\"is\" cocok untuk satu benda, padahal yang disebut tepat sesudahnya adalah \"two projectors\".",
+      "There has two projectors and a laptop in the cabinet.": "\"has\" berarti memiliki; untuk menyatakan bahwa sesuatu ada di suatu tempat, \"there\" dipasangkan dengan be."
+    },
+    "context": "Di ruang rapat: asisten menyiapkan alat untuk presentasi."
+  },
+  {
+    "concept": "agreement",
+    "format": "REWRITE",
+    "diff": 1060,
+    "prompt": "Mana kalimat yang benar? Posisi: menilai isi beberapa halaman di situs perusahaan.",
+    "options": [
+      "The information on these pages is correct.",
+      "The information on these pages are correct.",
+      "The informations on these pages are correct."
+    ],
+    "answer": "The information on these pages is correct.",
+    "why": "Yang dinilai benar adalah \"information\", bukan \"pages\". \"Information\" adalah kata benda tak terhitung (uncountable noun): tidak dihitung satu, dua, jadi tidak memakai -s dan kata kerjanya (verb) tunggal (singular).",
+    "whyWrong": {
+      "The information on these pages are correct.": "\"are\" mengikuti \"pages\", padahal \"on these pages\" hanya menerangkan letak informasinya.",
+      "The informations on these pages are correct.": "\"informations\" bukan bentuk yang dipakai; \"information\" umumnya tidak mendapat -s."
+    },
+    "context": "Di bagian pemasaran: editor membaca ulang situs perusahaan."
+  },
+  {
+    "concept": "agreement",
+    "format": "REWRITE",
+    "diff": 1070,
+    "prompt": "Mana kalimat yang benar? Posisi: memberi tahu penumpang tentang rute bus.",
+    "options": [
+      "The bus to the two terminals does not stop here.",
+      "The bus to the two terminals do not stop here.",
+      "The bus to the two terminals does not stops here."
+    ],
+    "answer": "The bus to the two terminals does not stop here.",
+    "why": "Yang berhenti atau tidak adalah \"the bus\", tunggal (singular); \"to the two terminals\" hanya keterangan tujuan. Kalimat negatif untuk subjek (subject) tunggal memakai \"does not\", lalu kata kerja utamanya (main verb) kembali ke bentuk dasar (base form), \"stop\".",
+    "whyWrong": {
+      "The bus to the two terminals do not stop here.": "\"do\" untuk subjek jamak (plural). \"terminals\" memang jamak, tetapi hanya menerangkan tujuan busnya.",
+      "The bus to the two terminals does not stops here.": "\"does\" sudah membawa penanda tunggal, jadi \"stops\" menandainya dua kali; sesudah \"does not\" dipakai bentuk dasar."
+    },
+    "context": "Di halte bandara: petugas berbicara dengan seorang penumpang."
+  },
+  {
+    "concept": "agreement",
+    "format": "REWRITE",
+    "diff": 1080,
+    "prompt": "Mana kalimat yang benar? Posisi: melaporkan keadaan koper penumpang.",
+    "options": [
+      "Some of the luggage is still on the plane.",
+      "Some of the luggage are still on the plane.",
+      "Some of the luggages are still on the plane."
+    ],
+    "answer": "Some of the luggage is still on the plane.",
+    "why": "Bandingkan: \"Some of the bags are on the plane\" dan \"Some of the luggage is on the plane\". Sesudah \"some of\", lihat kata bendanya (noun). \"bags\" jamak (plural), sedangkan \"luggage\" (barang bawaan) adalah kata benda tak terhitung (uncountable noun), jadi kata kerjanya (verb) tunggal (singular).",
+    "whyWrong": {
+      "Some of the luggage are still on the plane.": "\"are\" memperlakukan \"luggage\" sebagai jamak, padahal kata ini tidak dihitung satu per satu.",
+      "Some of the luggages are still on the plane.": "\"luggages\" bukan bentuk yang umum dipakai; \"luggage\" tidak mendapat -s."
+    },
+    "context": "Di bandara: petugas darat berbicara lewat radio."
+  },
+  {
+    "concept": "agreement",
+    "format": "REWRITE",
+    "diff": 1100,
+    "prompt": "Mana kalimat yang benar? Posisi: menceritakan keadaan lift gedung tadi pagi.",
+    "options": [
+      "Both of the elevators were slow this morning.",
+      "Both of the elevators was slow this morning.",
+      "Both of the elevator were slow this morning."
+    ],
+    "answer": "Both of the elevators were slow this morning.",
+    "why": "\"Both\" berarti keduanya, jadi bendanya dua. Karena itu kata bendanya (noun) jamak (plural) (\"elevators\") dan kata kerjanya (verb) juga jamak. Untuk keadaan yang sudah lewat, be yang jamak adalah \"were\".",
+    "whyWrong": {
+      "Both of the elevators was slow this morning.": "\"was\" untuk satu benda, padahal \"both\" membicarakan dua lift sekaligus.",
+      "Both of the elevator were slow this morning.": "\"elevator\" tanpa -s berarti satu lift, dan itu bertentangan dengan \"both\"."
+    },
+    "context": "Di lobi gedung kantor: dua karyawan mengobrol sebelum bekerja."
+  },
+  {
+    "concept": "agreement",
+    "format": "REWRITE",
+    "diff": 1110,
+    "prompt": "Mana kalimat yang benar? Posisi: memastikan peserta tur sudah memegang tiket.",
+    "options": [
+      "Does everyone in the group have a ticket?",
+      "Do everyone in the group have a ticket?",
+      "Does everyone in the group has a ticket?"
+    ],
+    "answer": "Does everyone in the group have a ticket?",
+    "why": "\"Everyone\" membicarakan orang satu per satu, jadi tunggal (singular). Pada pertanyaan, penanda tunggal itu dibawa oleh \"Does\" di depan, sehingga kata kerja utamanya (main verb) kembali ke bentuk dasar (base form), \"have\".",
+    "whyWrong": {
+      "Do everyone in the group have a ticket?": "\"Do\" untuk subjek (subject) jamak (plural). \"everyone\" memang terasa banyak, tetapi dalam tata bahasa diperlakukan tunggal.",
+      "Does everyone in the group has a ticket?": "\"Does\" sudah membawa penanda tunggal, jadi \"has\" menandainya dua kali; sesudah subjek dipakai bentuk dasar."
+    },
+    "context": "Di depan museum: pemandu berbicara dengan ketua rombongan."
+  },
+  {
+    "concept": "agreement",
+    "format": "REWRITE",
+    "diff": 1140,
+    "prompt": "Mana kalimat yang benar? Posisi: memberi tahu pelanggan tentang jam tutup sebuah toko.",
+    "options": [
+      "The shop that sells these phones closes at six.",
+      "The shop that sells these phones close at six.",
+      "The shop that sell these phones closes at six."
+    ],
+    "answer": "The shop that sells these phones closes at six.",
+    "why": "Ada dua kata kerja (verb) dengan pelaku yang sama. Toko itu menjual telepon, dan toko itu pula yang tutup pukul enam. \"The shop\" tunggal (singular), dan \"that\" merujuk ke sana, jadi keduanya mendapat -s: \"sells\" dan \"closes\".",
+    "whyWrong": {
+      "The shop that sells these phones close at six.": "\"close\" mengikuti \"phones\", padahal yang tutup pukul enam bukan teleponnya.",
+      "The shop that sell these phones closes at six.": "\"sell\" tidak cocok dengan \"shop\"; \"that\" di sini menunjuk satu toko, jadi kata kerja sesudahnya juga perlu bentuk tunggal."
+    },
+    "context": "Di pusat perbelanjaan: petugas informasi membantu seorang pelanggan."
+  },
+  {
+    "concept": "agreement",
+    "format": "REWRITE",
+    "diff": 1160,
+    "prompt": "Mana kalimat yang benar? Posisi: memberi tahu di mana tamu lainnya berada.",
+    "options": [
+      "The rest of the guests are in the garden.",
+      "The rest of the guests is in the garden.",
+      "The rest of the guest are in the garden."
+    ],
+    "answer": "The rest of the guests are in the garden.",
+    "why": "Bandingkan: \"The rest of the food is here\" dan \"The rest of the guests are here\". \"The rest of\" (sisanya) menyerahkan bentuk kata kerja (verb) kepada kata benda (noun) sesudahnya. \"guests\" jamak (plural), jadi kata kerjanya jamak.",
+    "whyWrong": {
+      "The rest of the guests is in the garden.": "\"is\" memperlakukan \"the rest\" sebagai satu benda, padahal yang berada di taman adalah beberapa tamu.",
+      "The rest of the guest are in the garden.": "\"guest\" tanpa -s berarti satu tamu, dan \"sisa dari satu tamu\" tidak masuk akal di sini."
+    },
+    "context": "Di acara makan malam perusahaan: pelayan berbicara dengan panitia."
+  },
+  {
+    "concept": "agreement",
+    "format": "REWRITE",
+    "diff": 1180,
+    "prompt": "Mana kalimat yang benar? Posisi: menerangkan kunjungan rutin satu manajer ke pabrik.",
+    "options": [
+      "The manager, along with two assistants, visits the factory every month.",
+      "The manager, along with two assistants, visit the factory every month.",
+      "The managers, along with two assistants, visits the factory every month."
+    ],
+    "answer": "The manager, along with two assistants, visits the factory every month.",
+    "why": "Bandingkan: \"The manager and two assistants visit\" dan \"The manager, along with two assistants, visits\". Kata \"and\" menggabungkan subjek (subject) menjadi jamak (plural). \"along with ...\" di antara dua koma hanya keterangan tambahan, jadi kata kerja (verb) tetap mengikuti \"the manager\", tunggal (singular).",
+    "whyWrong": {
+      "The manager, along with two assistants, visit the factory every month.": "\"visit\" memperlakukan manajer dan asistennya seperti subjek gabungan dengan \"and\", padahal \"along with\" hanya menambahkan keterangan.",
+      "The managers, along with two assistants, visits the factory every month.": "\"managers\" jamak, sedangkan \"visits\" berbentuk tunggal, jadi keduanya tidak cocok."
+    },
+    "context": "Di kantor pusat: sekretaris menyusun jadwal kunjungan."
+  },
+  {
+    "concept": "agreement",
+    "format": "REWRITE",
+    "diff": 1200,
+    "prompt": "Mana kalimat yang benar? Posisi: menerangkan isi katalog tahun lalu.",
+    "options": [
+      "Neither the lamp nor the tables were in the catalog last year.",
+      "Neither the lamp nor the tables was in the catalog last year.",
+      "Neither the tables nor the lamp are in the catalog last year."
+    ],
+    "answer": "Neither the lamp nor the tables were in the catalog last year.",
+    "why": "Pada \"neither A nor B\", kata kerja (verb) umumnya mengikuti subjek (subject) yang paling dekat dengannya. Di sini yang terdekat \"the tables\", jamak (plural), dan \"last year\" menunjuk masa lampau. Be yang cocok untuk keduanya adalah \"were\".",
+    "whyWrong": {
+      "Neither the lamp nor the tables was in the catalog last year.": "\"was\" mengikuti \"lamp\" yang disebut lebih dulu, padahal pada pola \"neither ... nor\" bukan subjek pertama yang menentukan.",
+      "Neither the tables nor the lamp are in the catalog last year.": "\"are\" menyatakan masa kini, padahal ada \"last year\"; bentuk jamaknya juga tidak cocok dengan \"lamp\" yang terdekat."
+    },
+    "context": "Di toko perabot: dua staf membandingkan katalog lama dan baru."
+  },
+  {
+    "concept": "agreement",
+    "format": "ERROR",
+    "diff": 1050,
+    "prompt": "Mana bagian yang salah? \"The advice from the two lawyers are very useful.\"",
+    "options": [
+      "are",
+      "The advice",
+      "the two lawyers",
+      "very useful"
+    ],
+    "answer": "are",
+    "why": "Yang berguna adalah \"the advice\" (nasihat), bukan pengacaranya. \"Advice\" adalah kata benda tak terhitung (uncountable noun), jadi kata kerjanya (verb) tunggal (singular): \"The advice ... is very useful\". \"from the two lawyers\" hanya menerangkan asal nasihat itu.",
+    "whyWrong": {
+      "The advice": "\"The advice\" sudah tepat: kata ini tak terhitung, jadi tidak mendapat -s.",
+      "the two lawyers": "\"the two lawyers\" sudah tepat: sesudah \"two\" kata bendanya memang jamak (plural).",
+      "very useful": "\"very useful\" sudah tepat: \"useful\" menerangkan nasihatnya, dan \"very\" menguatkannya."
+    },
+    "context": "Di kantor direksi: direktur membahas hasil pertemuan dengan konsultan."
+  },
+  {
+    "concept": "agreement",
+    "format": "ERROR",
+    "diff": 1090,
+    "prompt": "Mana bagian yang salah? \"Everyone in the two teams know the new password.\"",
+    "options": [
+      "know",
+      "Everyone",
+      "in the two teams",
+      "the new password"
+    ],
+    "answer": "know",
+    "why": "\"Everyone\" membicarakan orang satu per satu, jadi diperlakukan tunggal (singular), sama seperti \"every person\". Kata kerjanya (verb) mendapat -s: \"Everyone in the two teams knows the new password\". \"two teams\" tidak mengubahnya karena hanya keterangan.",
+    "whyWrong": {
+      "Everyone": "\"Everyone\" sudah tepat sebagai subjek (subject) yang berarti setiap orang.",
+      "in the two teams": "\"in the two teams\" sudah tepat: sesudah \"two\" kata bendanya (noun) memang jamak (plural), dan bagian ini hanya keterangan.",
+      "the new password": "\"the new password\" sudah tepat sebagai hal yang diketahui."
+    },
+    "context": "Di ruang kerja bersama: ketua tim berbicara dengan petugas jaringan."
+  },
+  {
+    "concept": "agreement",
+    "format": "ERROR",
+    "diff": 1140,
+    "prompt": "Mana bagian yang salah? \"Each of the printer in this office has a number on the back.\"",
+    "options": [
+      "the printer",
+      "Each of",
+      "has",
+      "on the back"
+    ],
+    "answer": "the printer",
+    "why": "\"Each of\" mengambil satu per satu dari sebuah kelompok, jadi kelompoknya perlu lebih dari satu: \"Each of the printers\". Kata kerjanya (verb) tetap tunggal (singular) karena mengikuti \"each\". Bandingkan dengan \"Each printer has a number\", tanpa \"of the\".",
+    "whyWrong": {
+      "Each of": "\"Each of\" sudah tepat untuk membicarakan benda dalam kelompok satu per satu.",
+      "has": "\"has\" sudah tepat: \"each\" diperlakukan tunggal.",
+      "on the back": "\"on the back\" sudah tepat sebagai keterangan letak nomornya."
+    },
+    "context": "Di kantor: petugas inventaris mendata peralatan."
+  },
+  {
+    "concept": "agreement",
+    "format": "ERROR",
+    "diff": 1170,
+    "prompt": "Mana bagian yang salah? \"The traffic on the roads near the two airports were very heavy last night.\"",
+    "options": [
+      "were",
+      "The traffic",
+      "on the roads",
+      "the two airports"
+    ],
+    "answer": "were",
+    "why": "Yang padat adalah \"the traffic\" (lalu lintas). \"Traffic\" adalah kata benda tak terhitung (uncountable noun), jadi kata kerjanya (verb) tunggal (singular): \"The traffic ... was very heavy last night\". \"roads\" dan \"airports\" sama-sama jamak (plural), tetapi keduanya hanya bagian dari keterangan tempat.",
+    "whyWrong": {
+      "The traffic": "\"The traffic\" sudah tepat: kata ini tak terhitung, jadi tidak mendapat -s.",
+      "on the roads": "\"on the roads\" sudah tepat sebagai keterangan tempat.",
+      "the two airports": "\"the two airports\" sudah tepat: sesudah \"two\" kata bendanya memang jamak."
+    },
+    "context": "Di kantor logistik: sopir melapor kepada koordinator pengiriman."
+  },
+  {
+    "concept": "agreement",
+    "format": "TYPE",
+    "diff": 1100,
+    "prompt": "Tulis bentuk kata kerja (verb) yang tepat: The map of the two train stations ____ (show, bentuk masa kini atau simple present) all the exits.",
+    "answer": "shows",
+    "why": "Yang memperlihatkan pintu keluar adalah \"the map\", satu peta; \"of the two train stations\" hanya menerangkan peta apa. Subjeknya (subject) tunggal (singular), jadi kata kerja masa kini mendapat -s: \"shows\".",
+    "context": "Di stasiun: petugas menunjukkan papan informasi kepada turis."
+  },
+  {
+    "concept": "agreement",
+    "format": "TYPE",
+    "diff": 1200,
+    "prompt": "Tulis bentuk kata kerja (verb) yang tepat: Behind the two office towers ____ (be, bentuk masa lampau atau simple past) a small garden.",
+    "answer": "was",
+    "why": "Kalimat ini dibalik: tempat disebut dulu, subjeknya (subject) belakangan. Urutan biasanya \"A small garden was behind the two office towers\". Subjeknya \"a small garden\", tunggal (singular), jadi be untuk masa lampau adalah \"was\", bukan \"were\" yang mengikuti \"towers\".",
+    "context": "Di kantor arsitek: seorang perancang memperlihatkan foto lama."
+  },
+  {
+    "concept": "agreement",
+    "format": "WHY",
+    "diff": 1040,
+    "prompt": "Kenapa \"The boxes behind the door were empty\" memakai \"were\", bukan \"was\"?",
+    "options": [
+      "Karena yang kosong adalah \"boxes\", dan kata itu jamak (plural)",
+      "Karena \"door\" tepat di depannya menuntut \"were\"",
+      "Karena \"empty\" adalah kata sifat (adjective) berbentuk jamak (plural)"
+    ],
+    "answer": "Karena yang kosong adalah \"boxes\", dan kata itu jamak (plural)",
+    "why": "Bandingkan: \"The box behind the door was empty\" dan \"The boxes behind the door were empty\". Pintunya sama, yang berubah hanya jumlah kotaknya, dan kata kerja (verb) ikut berubah. Jadi kata kerja melihat inti subjek (head noun), yaitu \"boxes\".",
+    "whyWrong": {
+      "Karena \"door\" tepat di depannya menuntut \"were\"": "\"door\" memang paling dekat, tetapi hanya bagian dari keterangan tempat \"behind the door\". Kata itu juga tunggal (singular), jadi tidak bisa menjadi alasan memakai \"were\".",
+      "Karena \"empty\" adalah kata sifat (adjective) berbentuk jamak (plural)": "Kata sifat bahasa Inggris tidak punya bentuk jamak: \"one empty box\" dan \"two empty boxes\" memakai \"empty\" yang sama."
+    },
+    "context": "Di gudang: pegawai membuat catatan tentang stok."
+  },
+  {
+    "concept": "agreement",
+    "format": "WHY",
+    "diff": 1060,
+    "prompt": "Kenapa \"Does the hotel near the stations have a pool?\" memakai \"Does\", bukan \"Do\"?",
+    "options": [
+      "Karena yang ditanyakan adalah \"the hotel\", subjek (subject) tunggal (singular)",
+      "Karena \"stations\" adalah kata benda (noun) jamak (plural)",
+      "Karena pertanyaannya tentang masa lampau"
+    ],
+    "answer": "Karena yang ditanyakan adalah \"the hotel\", subjek (subject) tunggal (singular)",
+    "why": "Balikkan menjadi pernyataan: \"The hotel near the stations has a pool\". Yang memiliki kolam adalah satu hotel. Pada pertanyaan, penanda tunggal itu pindah ke kata bantu (auxiliary verb) di depan, sehingga \"has\" kembali menjadi \"have\".",
+    "whyWrong": {
+      "Karena \"stations\" adalah kata benda (noun) jamak (plural)": "\"stations\" memang jamak, tetapi hanya menerangkan letak, jadi jumlahnya tidak berpengaruh pada kata bantu di depan.",
+      "Karena pertanyaannya tentang masa lampau": "\"Does\" menandai masa kini, dan tidak ada kata yang menunjuk waktu lampau di kalimat ini."
+    },
+    "context": "Di biro perjalanan: seorang pelanggan bertanya soal penginapan."
+  },
+  {
+    "concept": "agreement",
+    "format": "WHY",
+    "diff": 1070,
+    "prompt": "Kenapa \"Most of the rooms are ready\" memakai \"are\", sedangkan \"Most of the water is cold\" memakai \"is\"?",
+    "options": [
+      "Karena sesudah \"most of\", kata kerja (verb) mengikuti kata bendanya (noun)",
+      "Karena \"most\" berarti satu di kalimat kedua",
+      "Karena \"ready\" dan \"cold\" mengatur kata kerjanya (verb)"
+    ],
+    "answer": "Karena sesudah \"most of\", kata kerja (verb) mengikuti kata bendanya (noun)",
+    "why": "\"Most of\" (sebagian besar) tidak menentukan tunggal (singular) atau jamak (plural) sendiri. \"rooms\" bisa dihitung dan jamak, jadi \"are\". \"water\" adalah kata benda tak terhitung (uncountable noun), jadi \"is\". Pola yang sama berlaku pada \"all of\", \"some of\", dan \"half of\".",
+    "whyWrong": {
+      "Karena \"most\" berarti satu di kalimat kedua": "\"most\" berarti sebagian besar di kedua kalimat, jadi artinya tidak berubah menjadi satu.",
+      "Karena \"ready\" dan \"cold\" mengatur kata kerjanya (verb)": "\"ready\" dan \"cold\" hanya menerangkan keadaan; kata seperti itu tidak mengatur bentuk be. \"The room is ready\" dan \"The rooms are ready\" memakai \"ready\" yang sama."
+    },
+    "context": "Di hotel: penyelia kebersihan membaca dua catatan sif pagi."
+  },
+  {
+    "concept": "agreement",
+    "format": "WHY",
+    "diff": 1080,
+    "prompt": "Kenapa \"There were three guests in the lobby\" memakai \"were\", bukan \"was\"?",
+    "options": [
+      "Karena \"three guests\" sesudah kata kerja (verb) itu jamak (plural)",
+      "Karena \"there\" adalah kata benda (noun) jamak (plural)",
+      "Karena \"lobby\" menunjukkan masa lampau"
+    ],
+    "answer": "Karena \"three guests\" sesudah kata kerja (verb) itu jamak (plural)",
+    "why": "Bandingkan: \"There was one guest\" dan \"There were three guests\". \"There\" di awal hanya membuka kalimat; benda atau orang yang ada disebut sesudahnya. Jumlah itulah yang diikuti kata kerja: tiga tamu, jadi \"were\".",
+    "whyWrong": {
+      "Karena \"there\" adalah kata benda (noun) jamak (plural)": "\"there\" di sini hanya kata pembuka, bukan kata benda, jadi tidak punya bentuk tunggal (singular) atau jamak sendiri.",
+      "Karena \"lobby\" menunjukkan masa lampau": "\"lobby\" menunjukkan tempat, bukan waktu. Lagi pula \"was\" dan \"were\" sama-sama untuk masa lampau, jadi waktu tidak membedakan keduanya."
+    },
+    "context": "Di hotel: petugas malam menulis laporan sif."
+  },
+  {
+    "concept": "agreement",
+    "format": "WHY",
+    "diff": 1110,
+    "prompt": "Kenapa \"On the wall is a map of our stores\" memakai \"is\", bukan \"are\"?",
+    "options": [
+      "Karena subjeknya (subject) \"a map\", walaupun letaknya di belakang",
+      "Karena subjeknya (subject) \"the wall\", yang letaknya di depan",
+      "Karena \"stores\" adalah kata benda (noun) tunggal (singular)"
+    ],
+    "answer": "Karena subjeknya (subject) \"a map\", walaupun letaknya di belakang",
+    "why": "Urutan biasanya: \"A map of our stores is on the wall\". Bila tempat dipindah ke depan, subjek dan kata kerja (verb) bertukar letak, tetapi hubungannya tetap. Yang ada di dinding adalah satu peta, jadi kata kerjanya tunggal.",
+    "whyWrong": {
+      "Karena subjeknya (subject) \"the wall\", yang letaknya di depan": "\"the wall\" memang disebut lebih dulu, tetapi \"On the wall\" menjawab di mana, bukan apa yang ada di sana, jadi bukan subjek.",
+      "Karena \"stores\" adalah kata benda (noun) tunggal (singular)": "\"stores\" berakhiran -s dan jamak (plural): beberapa toko. Kata itu juga hanya menerangkan isi petanya."
+    },
+    "context": "Di kantor pusat: pegawai baru diajak berkeliling ruangan."
+  },
+  {
+    "concept": "agreement",
+    "format": "WHY",
+    "diff": 1150,
+    "prompt": "Kenapa \"Five kilometers is a long walk\" memakai \"is\", padahal ada \"five\"?",
+    "options": [
+      "Karena jarak itu dipandang sebagai satu ukuran",
+      "Karena \"kilometers\" tidak punya bentuk jamak (plural)",
+      "Karena \"walk\" di sini adalah kata kerja (verb) tunggal (singular)"
+    ],
+    "answer": "Karena jarak itu dipandang sebagai satu ukuran",
+    "why": "Bandingkan: \"Five cars are outside\" (lima benda terpisah) dan \"Five kilometers is a long walk\" (satu jarak). Jarak, lama waktu, dan jumlah uang yang dinilai sebagai satu kesatuan umumnya memakai kata kerja tunggal.",
+    "whyWrong": {
+      "Karena \"kilometers\" tidak punya bentuk jamak (plural)": "\"kilometers\" justru sudah berbentuk jamak dengan -s: \"one kilometer\", \"five kilometers\".",
+      "Karena \"walk\" di sini adalah kata kerja (verb) tunggal (singular)": "Di kalimat ini \"a long walk\" adalah kata benda (noun), terlihat dari \"a\" dan \"long\" di depannya; kata kerjanya be."
+    },
+    "context": "Di tempat wisata: pemandu menerangkan rute kepada peserta."
+  },
+  {
+    "concept": "agreement",
+    "format": "WHY",
+    "diff": 1170,
+    "prompt": "Kenapa \"The drivers who work at night have a free room\" memakai \"work\", bukan \"works\"?",
+    "options": [
+      "Karena \"who\" di sini menunjuk \"drivers\", yang jamak (plural)",
+      "Karena \"who\" menuntut bentuk jamak (plural) di kalimat apa pun",
+      "Karena \"night\" menuntut kata kerja (verb) tanpa -s"
+    ],
+    "answer": "Karena \"who\" di sini menunjuk \"drivers\", yang jamak (plural)",
+    "why": "Bandingkan: \"The driver who works at night\" dan \"The drivers who work at night\". \"Who\" menggantikan orang yang disebut tepat sebelumnya, jadi kata kerja sesudahnya mengikuti orang itu. Di sini para sopir, lebih dari satu.",
+    "whyWrong": {
+      "Karena \"who\" menuntut bentuk jamak (plural) di kalimat apa pun": "\"who\" tidak punya jumlah sendiri. Pada \"The driver who works at night\", kata sesudah \"who\" justru mendapat -s.",
+      "Karena \"night\" menuntut kata kerja (verb) tanpa -s": "\"night\" hanya menerangkan waktu. Keterangan waktu tidak mengatur ada atau tidaknya -s pada kata kerja."
+    },
+    "context": "Di perusahaan bus: bagian personalia menulis pengumuman fasilitas."
+  },
+  {
+    "concept": "agreement",
+    "format": "WHY",
+    "diff": 1200,
+    "prompt": "Kenapa \"Either the lamps or the desk is from Italy\" memakai \"is\", bukan \"are\"?",
+    "options": [
+      "Karena subjek (subject) terdekat dengan kata kerja (verb) adalah \"the desk\"",
+      "Karena \"either ... or\" menuntut \"is\" di kalimat apa pun",
+      "Karena \"the lamps\" di sini adalah subjek (subject) tunggal (singular)"
+    ],
+    "answer": "Karena subjek (subject) terdekat dengan kata kerja (verb) adalah \"the desk\"",
+    "why": "Pada \"either A or B\", dua subjek tidak dijumlahkan seperti pada \"A and B\". Kata kerja umumnya mengikuti subjek yang paling dekat dengannya. Di sini yang terdekat satu meja, jadi bentuknya tunggal.",
+    "whyWrong": {
+      "Karena \"either ... or\" menuntut \"is\" di kalimat apa pun": "Pola ini tidak terikat pada satu bentuk: \"Either the desk or the lamps are from Italy\" juga benar.",
+      "Karena \"the lamps\" di sini adalah subjek (subject) tunggal (singular)": "\"the lamps\" berakhiran -s dan jamak (plural), jadi tidak bisa menjadi alasan memakai \"is\"."
+    },
+    "context": "Di toko perabot: seorang penjual mengingat asal barang."
+  }
+]

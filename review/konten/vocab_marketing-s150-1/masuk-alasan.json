@@ -1,0 +1,882 @@
+[
+  {
+    "n": 1,
+    "h": "c5a6c99095445aa5",
+    "concept": "vocab_marketing",
+    "format": "MCQ",
+    "prompt": "Today the public can see our new electric car for the first time. This show is the car's ____.",
+    "options": [
+      "debut",
+      "survey",
+      "slogan",
+      "competitor"
+    ],
+    "answer": "debut",
+    "why": "Mobil itu baru sekarang bisa dilihat publik, dan petunjuknya adalah for the first time (untuk pertama kali). Penampilan perdana seperti itu disebut debut.",
+    "whyWrong": {
+      "survey": "Survey adalah kegiatan mengumpulkan informasi, misalnya dengan bertanya kepada banyak orang. Di acara ini publik melihat mobil, bukan menjawab pertanyaan.",
+      "slogan": "Slogan adalah ungkapan pendek untuk sebuah merek. This show menunjuk ke sebuah acara, sedangkan slogan berupa kata-kata.",
+      "competitor": "Competitor adalah pesaing, yaitu orang atau perusahaan yang berebut pembeli yang sama. Sebuah acara pameran mobil bukan pesaing bagi mobil itu."
+    },
+    "context": "Di gedung pameran: seorang pembawa acara menyapa para tamu."
+  },
+  {
+    "n": 2,
+    "h": "4b80ce528454e869",
+    "concept": "vocab_marketing",
+    "format": "MCQ",
+    "prompt": "Our customers do not know these two ice cream flavors yet. Today we ____ them to our customers with free cups.",
+    "options": [
+      "introduce",
+      "refund",
+      "compete",
+      "remove"
+    ],
+    "answer": "introduce",
+    "why": "Pembeli belum mengenal kedua rasa itu, lalu hari ini rasa itu dibawa ke hadapan mereka. Membuat orang mengenal sesuatu yang baru disebut introduce (memperkenalkan), dan polanya introduce something to someone.",
+    "whyWrong": {
+      "refund": "Refund berarti mengembalikan uang pembeli. Yang dibicarakan di sini adalah dua rasa es krim, bukan uang.",
+      "compete": "Compete berarti bersaing, biasanya dengan perusahaan lain (compete with). Rasa es krim di kalimat ini bukan lawan perusahaan.",
+      "remove": "Remove berarti menyingkirkan atau menghapus. Itu bertentangan dengan free cups (cup gratis), karena pembeli justru diajak mencicipi rasa itu."
+    },
+    "context": "Di toko es krim: seorang manajer memberi arahan kepada pegawainya."
+  },
+  {
+    "n": 3,
+    "h": "32a866ed786cd1af",
+    "concept": "vocab_marketing",
+    "format": "WHY",
+    "prompt": "Kenapa \"This coffee machine is only a prototype, so it is not in stores.\" masuk akal?",
+    "options": [
+      "Karena prototype adalah model pertama untuk dicoba, jadi barang itu belum siap dijual",
+      "Karena prototype adalah barang lama yang sudah habis terjual di semua toko",
+      "Karena prototype adalah iklan mesin kopi, jadi yang ada hanya gambarnya"
+    ],
+    "answer": "Karena prototype adalah model pertama untuk dicoba, jadi barang itu belum siap dijual",
+    "why": "Prototype (prototipe) adalah model pertama yang dibuat untuk diuji sebelum barangnya diproduksi dalam jumlah besar. Kata only (hanya) menegaskan bahwa mesin kopi ini masih di tahap itu, jadi wajar bila belum ada di toko.",
+    "whyWrong": {
+      "Karena prototype adalah barang lama yang sudah habis terjual di semua toko": "Barang yang habis terjual disebut sold out. Kata prototype tidak bercerita tentang stok yang habis, dan mesin ini juga bukan barang lama.",
+      "Karena prototype adalah iklan mesin kopi, jadi yang ada hanya gambarnya": "Iklan disebut advertisement. This coffee machine menunjuk ke mesin yang nyata, bukan ke gambar di iklan."
+    },
+    "context": "Di laboratorium perusahaan alat dapur: seorang insinyur menjawab pertanyaan tamu."
+  },
+  {
+    "n": 4,
+    "h": "01ccb82128310644",
+    "concept": "vocab_marketing",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"At nine o'clock, there is a short introduce to our new phone.\"",
+    "options": [
+      "introduce",
+      "short",
+      "nine o'clock",
+      "new"
+    ],
+    "answer": "introduce",
+    "why": "Sesudah a short dibutuhkan nama bendanya. Introduce berarti memperkenalkan, yaitu tindakan atau kata kerja (verb). Kata bendanya (noun) adalah introduction (perkenalan), jadi yang benar \"At nine o'clock, there is a short introduction to our new phone.\"",
+    "whyWrong": {
+      "short": "Short (singkat) adalah kata sifat (adjective), dan tempatnya memang sesudah a. Bagian ini sudah benar.",
+      "nine o'clock": "Nine o'clock adalah cara biasa menyebut pukul sembilan, dan kata at di depannya sudah cocok untuk jam.",
+      "new": "New (baru) adalah kata sifat (adjective) yang menjelaskan phone. Letaknya sebelum benda yang dijelaskan sudah tepat."
+    },
+    "context": "Di hotel tempat acara peluncuran: seorang panitia menulis jadwal pagi."
+  },
+  {
+    "n": 5,
+    "h": "8b78f813aef9e015",
+    "concept": "vocab_marketing",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"Our new desk lamp is very innovation, and many reporters like it.\"",
+    "options": [
+      "innovation",
+      "desk lamp",
+      "many",
+      "reporters"
+    ],
+    "answer": "innovation",
+    "why": "Sesudah is very dibutuhkan kata yang menyebut sifat. Innovation berarti inovasi, yaitu kata benda (noun). Kata sifat (adjective)nya adalah innovative (inovatif), jadi yang benar \"Our new desk lamp is very innovative, and many reporters like it.\"",
+    "whyWrong": {
+      "desk lamp": "Desk lamp berarti lampu meja. Dua kata itu memang lazim digabung untuk menyebut satu jenis lampu.",
+      "many": "Many (banyak) dipakai sebelum benda yang bisa dihitung, dan reporters (wartawan) bisa dihitung.",
+      "reporters": "Reporters berarti para wartawan. Bentuk jamak (plural) dengan -s sudah cocok sesudah many."
+    },
+    "context": "Sesudah acara peluncuran: seorang pegawai menulis surel kepada direktur."
+  },
+  {
+    "n": 6,
+    "h": "386e44856e7d4cb8",
+    "concept": "vocab_marketing",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: kami memperkenalkan merek kopi baru kepada pelanggan kami.",
+    "options": [
+      "We introduce a new coffee brand to our customers.",
+      "We introduction a new coffee brand to our customers.",
+      "We interview a new coffee brand to our customers."
+    ],
+    "answer": "We introduce a new coffee brand to our customers.",
+    "why": "Memperkenalkan adalah introduce. Yang diperkenalkan, a new coffee brand, ditulis langsung sesudahnya, lalu to our customers menyebut kepada siapa.",
+    "whyWrong": {
+      "We introduction a new coffee brand to our customers.": "Introduction berarti perkenalan. Artinya masih berdekatan, tetapi ia kata benda (noun), padahal sesudah we dibutuhkan kata yang menyatakan tindakan.",
+      "We interview a new coffee brand to our customers.": "Interview berarti mewawancarai, dan yang diwawancarai umumnya orang. Merek kopi tidak bisa ditanyai."
+    },
+    "context": "Di kantor importir kopi: seorang pegawai menulis laporan mingguan."
+  },
+  {
+    "n": 7,
+    "h": "53de4bf8bc5141e8",
+    "concept": "vocab_marketing",
+    "format": "TYPE",
+    "prompt": "Ketik satu kata kerja (verb) Inggris yang berarti \"mengumumkan\" (huruf pertamanya a): The launch date is April 9. Please ____ it to the reporters this afternoon.",
+    "answer": "announce",
+    "why": "Tanggal peluncurannya sudah ada, dan sekarang tanggal itu perlu diberitahukan kepada wartawan. Memberi tahu publik secara resmi disebut announce (mengumumkan). Perhatikan ejaannya: huruf n ditulis dua kali di tengah.",
+    "context": "Di kantor pusat jaringan toko buku: seorang direktur menulis pesan kepada timnya."
+  },
+  {
+    "n": 8,
+    "h": "89c18a41ec75f19d",
+    "concept": "vocab_marketing",
+    "format": "MCQ",
+    "prompt": "The ____ is in a large hall. Eighty companies show their products there, and some of them launch new machines.",
+    "options": [
+      "exhibition",
+      "questionnaire",
+      "logo",
+      "reputation"
+    ],
+    "answer": "exhibition",
+    "why": "Tempatnya aula besar dan delapan puluh perusahaan menunjukkan produknya di sana. Acara untuk memperlihatkan produk kepada umum disebut exhibition (pameran).",
+    "whyWrong": {
+      "questionnaire": "Questionnaire adalah daftar pertanyaan untuk mengumpulkan jawaban. Perusahaan tidak bisa memperlihatkan mesin di dalam daftar pertanyaan.",
+      "logo": "Logo adalah gambar atau lambang sebuah merek. Logo bisa dipasang di aula, tetapi there (di sana) menunjuk ke acara yang diikuti banyak perusahaan.",
+      "reputation": "Reputation berarti reputasi, yaitu penilaian orang. Penilaian tidak bertempat di sebuah aula besar."
+    },
+    "context": "Di meja informasi: seorang petugas menjelaskan acara kepada pengunjung."
+  },
+  {
+    "n": 9,
+    "h": "596522dd8e889496",
+    "concept": "vocab_marketing",
+    "format": "WHY",
+    "prompt": "Kenapa \"We postpone the launch.\" tidak berarti bahwa peluncurannya batal?",
+    "options": [
+      "Karena postpone berarti menunda, jadi peluncurannya tetap ada tetapi waktunya lebih lambat",
+      "Karena postpone berarti mengumumkan, jadi peluncurannya baru diberitahukan kepada publik",
+      "Karena postpone berarti mengulang, jadi peluncurannya diadakan dua kali"
+    ],
+    "answer": "Karena postpone berarti menunda, jadi peluncurannya tetap ada tetapi waktunya lebih lambat",
+    "why": "Postpone berarti menunda, yaitu memindahkan acara ke waktu yang lebih kemudian, misalnya dari Mei ke Juli. Bila acaranya benar-benar tidak jadi, kata yang dipakai adalah cancel (membatalkan).",
+    "whyWrong": {
+      "Karena postpone berarti mengumumkan, jadi peluncurannya baru diberitahukan kepada publik": "Mengumumkan adalah announce. Kata postpone tidak bercerita tentang pemberitahuan kepada publik.",
+      "Karena postpone berarti mengulang, jadi peluncurannya diadakan dua kali": "Mengulang adalah repeat. Awalan post- memang terlihat di kata lain seperti postwar, tetapi di sini tidak ada arti dua kali."
+    },
+    "context": "Di kantor produsen sepeda: dua pegawai membahas isi surel dari pabrik."
+  },
+  {
+    "n": 10,
+    "h": "6fd8c899e1d6c793",
+    "concept": "vocab_marketing",
+    "format": "MCQ",
+    "prompt": "The song in our radio advertisement is very ____. People hear it once and then sing it all day.",
+    "options": [
+      "catchy",
+      "confidential",
+      "loyal",
+      "seasonal"
+    ],
+    "answer": "catchy",
+    "why": "Orang mendengar lagunya sekali lalu menyanyikannya sepanjang hari, jadi lagu itu menarik dan cepat menempel di ingatan. Sifat seperti itu disebut catchy.",
+    "whyWrong": {
+      "confidential": "Confidential berarti rahasia. Lagu iklan justru diputar di radio supaya didengar banyak orang.",
+      "loyal": "Loyal berarti setia, biasanya untuk pelanggan atau pegawai. Sebuah lagu tidak bisa setia kepada siapa pun.",
+      "seasonal": "Seasonal berarti musiman, yaitu ada pada musim tertentu. Kalimat ini tidak menyebut musim, tetapi reaksi orang yang mendengarnya."
+    },
+    "context": "Di stasiun radio: seorang produser berbicara dengan pemasang iklan."
+  },
+  {
+    "n": 11,
+    "h": "04bfb1e8d74d2043",
+    "concept": "vocab_marketing",
+    "format": "MCQ",
+    "prompt": "A famous ____ is in our new television advertisement. Everyone in the country knows her face.",
+    "options": [
+      "celebrity",
+      "billboard",
+      "campaign",
+      "respondent"
+    ],
+    "answer": "celebrity",
+    "why": "Her face (wajahnya) menunjukkan bahwa yang dibicarakan adalah seseorang, dan semua orang di negara itu mengenalnya. Orang terkenal disebut celebrity (selebritas).",
+    "whyWrong": {
+      "billboard": "Billboard adalah papan reklame besar di luar ruangan. Papan bisa terkenal, tetapi tidak punya wajah yang disebut her face.",
+      "campaign": "Campaign adalah rangkaian kegiatan untuk satu tujuan. Kegiatan bukan orang, jadi tidak cocok dengan her.",
+      "respondent": "Respondent adalah orang yang menjawab survei. Ia memang orang, tetapi iklan ini tidak menyebut survei, dan penjawab survei umumnya tidak dikenal seluruh negeri."
+    },
+    "context": "Di studio: seorang manajer merek bercerita kepada tamunya."
+  },
+  {
+    "n": 12,
+    "h": "3bce22f4481b8a55",
+    "concept": "vocab_marketing",
+    "format": "MCQ",
+    "prompt": "Please do not ____ in the advertisement. The battery is good for ten hours, so do not write \"fifty hours\".",
+    "options": [
+      "exaggerate",
+      "subscribe",
+      "participate",
+      "compete"
+    ],
+    "answer": "exaggerate",
+    "why": "Baterainya tahan sepuluh jam, sedangkan angka lima puluh jam jauh lebih besar dari kenyataan. Menggambarkan sesuatu lebih hebat daripada sebenarnya disebut exaggerate (melebih-lebihkan).",
+    "whyWrong": {
+      "subscribe": "Subscribe berarti berlangganan, misalnya majalah. Menulis angka fifty hours di iklan tidak ada hubungannya dengan berlangganan.",
+      "participate": "Participate berarti ikut serta dalam kegiatan. Masalah di kalimat ini adalah angka jam yang keliru, bukan siapa yang ikut.",
+      "compete": "Compete berarti bersaing. Kalimat ini membahas angka tentang baterai sendiri dan tidak menyebut perusahaan lain."
+    },
+    "context": "Di kantor produsen laptop: seorang penyelia memeriksa naskah iklan."
+  },
+  {
+    "n": 13,
+    "h": "397ecfd4bb03b4b3",
+    "concept": "vocab_marketing",
+    "format": "MCQ",
+    "prompt": "The advertisements say, \"This is the best phone in the world!\" In fact, it is a very ordinary phone. It is all just ____.",
+    "options": [
+      "hype",
+      "loyalty",
+      "research",
+      "demand"
+    ],
+    "answer": "hype",
+    "why": "Iklannya memuji ponsel itu setinggi langit, tetapi kenyataannya (in fact) ponselnya biasa saja. Promosi yang berlebihan seperti itu disebut hype.",
+    "whyWrong": {
+      "loyalty": "Loyalty berarti kesetiaan, misalnya pelanggan yang terus membeli merek yang sama. Kalimat ini membandingkan isi iklan dengan kenyataan, bukan membahas kesetiaan.",
+      "research": "Research berarti riset, yaitu kegiatan mencari informasi dengan teliti. Pujian di iklan ini justru tidak didukung kenyataan.",
+      "demand": "Demand berarti permintaan, yaitu keinginan orang untuk membeli. Kalimat ini tidak menyebut banyaknya pembeli."
+    },
+    "context": "Di kantor majalah teknologi: seorang penulis memberi pendapat kepada rekannya."
+  },
+  {
+    "n": 14,
+    "h": "5aed1836e0f4deed",
+    "concept": "vocab_marketing",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"This soap advertisement is very persuade, and many people like it.\"",
+    "options": [
+      "persuade",
+      "soap",
+      "advertisement",
+      "many"
+    ],
+    "answer": "persuade",
+    "why": "Sesudah is very dibutuhkan kata yang menyebut sifat iklannya. Persuade berarti membujuk, yaitu kata kerja (verb). Kata sifat (adjective)nya adalah persuasive (meyakinkan), jadi yang benar \"This soap advertisement is very persuasive, and many people like it.\"",
+    "whyWrong": {
+      "soap": "Soap berarti sabun. Diletakkan sebelum advertisement, kata ini memberi tahu barang apa yang diiklankan, jadi sudah benar.",
+      "advertisement": "Advertisement berarti iklan. Ia kata benda (noun) yang cocok menjadi hal yang dibicarakan sesudah this.",
+      "many": "Many (banyak) cocok sebelum people, karena orang bisa dihitung."
+    },
+    "context": "Di kantor biro iklan: seorang pegawai mengirim komentar kepada timnya."
+  },
+  {
+    "n": 15,
+    "h": "c540ca965d62dad7",
+    "concept": "vocab_marketing",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"Please put ten brochure on every table in the lobby.\"",
+    "options": [
+      "brochure",
+      "table",
+      "every",
+      "lobby"
+    ],
+    "answer": "brochure",
+    "why": "Jumlahnya sepuluh, jadi kata benda (noun)nya memakai bentuk jamak (plural): brochures. Yang benar \"Please put ten brochures on every table in the lobby.\"",
+    "whyWrong": {
+      "table": "Table berarti meja. Sesudah every (setiap) memang dipakai bentuk tunggal (singular), jadi bagian ini sudah benar.",
+      "every": "Every berarti setiap, dan kata ini cocok sebelum satu benda seperti table.",
+      "lobby": "Lobby adalah ruang depan hotel atau kantor. In the lobby menyebut tempat mejanya dengan benar."
+    },
+    "context": "Di hotel: seorang manajer menulis catatan untuk petugas pagi."
+  },
+  {
+    "n": 16,
+    "h": "96b0dfa2b957f278",
+    "concept": "vocab_marketing",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"We have free promote gifts for the first fifty visitors.\"",
+    "options": [
+      "promote",
+      "free",
+      "first",
+      "visitors"
+    ],
+    "answer": "promote",
+    "why": "Yang dibutuhkan sebelum gifts adalah kata yang menjelaskan jenis hadiahnya. Promote berarti mempromosikan, yaitu kata kerja (verb). Kata sifat (adjective)nya adalah promotional (untuk promosi), jadi yang benar \"We have free promotional gifts for the first fifty visitors.\"",
+    "whyWrong": {
+      "free": "Free berarti gratis. Kata sifat (adjective) ini menjelaskan hadiahnya dan letaknya sebelum gifts sudah tepat.",
+      "first": "First berarti pertama. Urutan the first fifty (lima puluh yang pertama) memang seperti ini dalam bahasa Inggris.",
+      "visitors": "Visitors berarti para pengunjung. Bentuk jamak (plural) cocok karena jumlahnya lima puluh."
+    },
+    "context": "Di toko olahraga yang baru buka: seorang pegawai menulis pengumuman."
+  },
+  {
+    "n": 17,
+    "h": "c0e4f90f85778f29",
+    "concept": "vocab_marketing",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: pamflet ini berisi informasi tentang tur kota.",
+    "options": [
+      "This pamphlet has information about city tours.",
+      "This sponsor has information about city tours.",
+      "This billboard has information about city tours."
+    ],
+    "answer": "This pamphlet has information about city tours.",
+    "why": "Pamflet adalah pamphlet, yaitu buku tipis atau lembaran dengan informasi tentang satu topik. Has information about city tours lalu menyebut isinya.",
+    "whyWrong": {
+      "This sponsor has information about city tours.": "Sponsor adalah pihak yang mendanai acara. Sponsor mungkin tahu tentang tur, tetapi yang disebut di posisi adalah bahan bacaan.",
+      "This billboard has information about city tours.": "Billboard adalah papan reklame besar di luar ruangan. Papan juga bisa memuat informasi, tetapi bukan benda itu yang disebut di posisi."
+    },
+    "context": "Di bandara: seorang petugas meja informasi berbicara dengan pelancong."
+  },
+  {
+    "n": 18,
+    "h": "e66b8952359a67fd",
+    "concept": "vocab_marketing",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: majalah kami punya 9.000 pelanggan.",
+    "options": [
+      "Our magazine has 9,000 subscribers.",
+      "Our magazine has 9,000 advertisers.",
+      "Our magazine has 9,000 subscribe."
+    ],
+    "answer": "Our magazine has 9,000 subscribers.",
+    "why": "Orang yang berlangganan majalah disebut subscriber. Jumlahnya sembilan ribu, jadi dipakai bentuk jamak (plural) dengan -s.",
+    "whyWrong": {
+      "Our magazine has 9,000 advertisers.": "Advertisers adalah para pemasang iklan. Mereka memang berhubungan dengan majalah, tetapi mereka membayar untuk ruang iklan, bukan untuk membaca majalahnya.",
+      "Our magazine has 9,000 subscribe.": "Subscribe berarti berlangganan, yaitu kata kerja (verb). Sesudah angka 9,000 dibutuhkan kata yang menyebut orangnya."
+    },
+    "context": "Di kantor majalah: seorang staf penjualan menulis surel kepada calon pemasang iklan."
+  },
+  {
+    "n": 19,
+    "h": "d214459c4326adff",
+    "concept": "vocab_marketing",
+    "format": "WHY",
+    "prompt": "Kenapa \"Our campaign is very successful.\" memakai successful, bukan success?",
+    "options": [
+      "Karena sesudah very dibutuhkan kata sifat (adjective) yang menggambarkan kampanyenya",
+      "Karena success berarti kampanye yang gagal",
+      "Karena successful dipakai untuk kampanye, sedangkan success dipakai untuk orang"
+    ],
+    "answer": "Karena sesudah very dibutuhkan kata sifat (adjective) yang menggambarkan kampanyenya",
+    "why": "Very (sangat) menguatkan sebuah sifat. Successful (berhasil) adalah kata sifat (adjective), jadi cocok sesudah very. Success (keberhasilan) adalah kata benda (noun), misalnya di \"The campaign is a success.\"",
+    "whyWrong": {
+      "Karena success berarti kampanye yang gagal": "Success berarti keberhasilan, jadi artinya positif. Kegagalan disebut failure.",
+      "Karena successful dipakai untuk kampanye, sedangkan success dipakai untuk orang": "Kedua kata ini bisa dipakai untuk orang maupun kegiatan, misalnya a successful manager. Jenis hal yang dibicarakan bukan pembedanya."
+    },
+    "context": "Di ruang rapat: dua pegawai memeriksa kalimat untuk laporan kampanye."
+  },
+  {
+    "n": 20,
+    "h": "133b31a7416c2ac1",
+    "concept": "vocab_marketing",
+    "format": "MCQ",
+    "prompt": "The market for ski jackets is ____. Our sales are high every winter and low every summer.",
+    "options": [
+      "seasonal",
+      "anonymous",
+      "loyal",
+      "catchy"
+    ],
+    "answer": "seasonal",
+    "why": "Penjualannya naik setiap musim dingin dan turun setiap musim panas, jadi naik turunnya mengikuti musim. Sifat itu disebut seasonal (musiman).",
+    "whyWrong": {
+      "anonymous": "Anonymous berarti tanpa nama, misalnya jawaban survei tanpa nama penulisnya. Kalimat ini membahas naik turunnya penjualan, bukan nama.",
+      "loyal": "Loyal berarti setia, dan biasanya menjelaskan pelanggan. Pasar jaket yang turun setiap musim panas tidak sedang digambarkan sebagai setia.",
+      "catchy": "Catchy berarti mudah diingat, misalnya untuk lagu atau slogan. Angka penjualan di kalimat ini tidak membahas ingatan orang."
+    },
+    "context": "Di toko perlengkapan ski: seorang manajer menjelaskan laporan penjualan."
+  },
+  {
+    "n": 21,
+    "h": "572f0144af523207",
+    "concept": "vocab_marketing",
+    "format": "MCQ",
+    "prompt": "Two large companies ____ the ferry market in this country. Nine of every ten passengers travel with them.",
+    "options": [
+      "dominate",
+      "imitate",
+      "interview",
+      "postpone"
+    ],
+    "answer": "dominate",
+    "why": "Sembilan dari sepuluh penumpang memakai dua perusahaan itu, jadi merekalah yang paling kuat di pasar. Memegang kekuatan terbesar seperti itu disebut dominate (menguasai).",
+    "whyWrong": {
+      "imitate": "Imitate berarti meniru cara atau penampilan. Sebuah pasar bukan hal yang ditiru, dan jumlah penumpang tidak menunjukkan peniruan.",
+      "interview": "Interview berarti mewawancarai, dan yang diwawancarai umumnya orang. Pasar kapal penyeberangan tidak bisa ditanyai.",
+      "postpone": "Postpone berarti menunda, misalnya acara atau rapat. Kalimat ini tidak menyebut jadwal yang mundur."
+    },
+    "context": "Di kantor pelabuhan: seorang analis berbicara tentang usaha kapal penyeberangan."
+  },
+  {
+    "n": 22,
+    "h": "e1a5f19c5b482a25",
+    "concept": "vocab_marketing",
+    "format": "MCQ",
+    "prompt": "Big stores do not sell guitars for left-handed players, but our small shop has twenty of them. It is a good ____ for us.",
+    "options": [
+      "niche",
+      "questionnaire",
+      "motto",
+      "respondent"
+    ],
+    "answer": "niche",
+    "why": "Toko besar tidak melayani pemain gitar kidal, sedangkan toko kecil ini melayaninya. Bagian pasar yang khusus dan kecil seperti itu disebut niche (ceruk pasar).",
+    "whyWrong": {
+      "questionnaire": "Questionnaire adalah daftar pertanyaan. Menjual gitar untuk pemain kidal adalah bidang usaha, bukan daftar pertanyaan.",
+      "motto": "Motto adalah semboyan, yaitu ungkapan pendek tentang keyakinan. Kalimat ini tidak menyebut ungkapan apa pun.",
+      "respondent": "Respondent adalah orang yang menjawab survei. It di sini menunjuk ke usaha menjual gitar jenis tertentu, bukan ke seseorang."
+    },
+    "context": "Di toko musik: seorang pemilik menjelaskan usahanya kepada pegawai bank."
+  },
+  {
+    "n": 23,
+    "h": "75a1180a9270f8f9",
+    "concept": "vocab_marketing",
+    "format": "MCQ",
+    "prompt": "Ms. Park is a ____ customer. She has an interest in our machines, but this is her first visit, and she is not a buyer yet.",
+    "options": [
+      "prospective",
+      "loyal",
+      "former",
+      "regular"
+    ],
+    "answer": "prospective",
+    "why": "Not a buyer yet berarti ia belum membeli, tetapi ia tertarik, jadi mungkin nanti membeli. Untuk orang yang mungkin menjadi pelanggan dipakai prospective (calon).",
+    "whyWrong": {
+      "loyal": "Loyal berarti setia, yaitu terus membeli dari perusahaan yang sama. Ms. Park baru pertama kali datang.",
+      "former": "Former berarti mantan, yaitu dulu pernah menjadi pelanggan. Her first visit menunjukkan bahwa hubungan itu belum pernah ada.",
+      "regular": "Regular customer adalah pelanggan yang sering datang. Itu bertentangan dengan her first visit (kunjungan pertamanya)."
+    },
+    "context": "Di pabrik mesin: seorang tenaga penjualan memberi tahu atasannya tentang seorang tamu."
+  },
+  {
+    "n": 24,
+    "h": "bc46c83d54607f93",
+    "concept": "vocab_marketing",
+    "format": "WHY",
+    "prompt": "Kenapa \"The demand for bicycles is low this year.\" adalah kabar buruk bagi toko sepeda?",
+    "options": [
+      "Karena kalimat itu berarti hanya sedikit orang yang ingin membeli sepeda",
+      "Karena kalimat itu berarti toko sepeda punya terlalu banyak pesaing",
+      "Karena kalimat itu berarti persediaan sepeda di toko hampir habis"
+    ],
+    "answer": "Karena kalimat itu berarti hanya sedikit orang yang ingin membeli sepeda",
+    "why": "Demand berarti permintaan, yaitu keinginan pembeli untuk membeli suatu barang. Bila permintaannya low (rendah), pembelinya sedikit, dan toko sulit menjual sepedanya.",
+    "whyWrong": {
+      "Karena kalimat itu berarti toko sepeda punya terlalu banyak pesaing": "Pesaing adalah competitors. Kalimat ini tidak menyebut toko lain, dan demand bukan kata untuk jumlah pesaing.",
+      "Karena kalimat itu berarti persediaan sepeda di toko hampir habis": "Persediaan adalah supply atau stock. Low memang bisa dipakai untuk stok yang menipis, tetapi kata yang dijelaskan di sini adalah demand."
+    },
+    "context": "Di toko sepeda: seorang pemilik membaca laporan pasar bersama pegawainya."
+  },
+  {
+    "n": 25,
+    "h": "2f4748fc2e4748b7",
+    "concept": "vocab_marketing",
+    "format": "WHY",
+    "prompt": "Kenapa \"Northline has a monopoly on train services here.\" bertentangan dengan \"Northline has three competitors in train services here.\"?",
+    "options": [
+      "Karena monopoly berarti satu perusahaan menguasai seluruh layanan itu, jadi pesaingnya tidak ada",
+      "Karena monopoly berarti perusahaan itu tidak punya penumpang",
+      "Karena monopoly dipakai untuk kereta, sedangkan competitors dipakai untuk toko"
+    ],
+    "answer": "Karena monopoly berarti satu perusahaan menguasai seluruh layanan itu, jadi pesaingnya tidak ada",
+    "why": "Monopoly (monopoli) berarti satu perusahaan memegang kendali penuh atas suatu produk atau layanan. Competitors (pesaing) berarti ada perusahaan lain yang menawarkan layanan serupa. Untuk layanan kereta di tempat yang sama, dua keadaan ini tidak cocok.",
+    "whyWrong": {
+      "Karena monopoly berarti perusahaan itu tidak punya penumpang": "Kata monopoly tidak menyebut jumlah penumpang. Perusahaan dengan monopoli justru sering punya banyak pembeli, karena pilihannya terbatas.",
+      "Karena monopoly dipakai untuk kereta, sedangkan competitors dipakai untuk toko": "Kedua kata ini tidak terikat pada satu jenis usaha. Toko, bank, atau perusahaan kereta bisa dibicarakan dengan keduanya."
+    },
+    "context": "Di kantor koran bisnis: seorang editor memeriksa dua kalimat yang tidak cocok."
+  },
+  {
+    "n": 26,
+    "h": "c1d44e078206ff16",
+    "concept": "vocab_marketing",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"There is strong compete between the two coffee shops on this street.\"",
+    "options": [
+      "compete",
+      "strong",
+      "between",
+      "coffee shops"
+    ],
+    "answer": "compete",
+    "why": "Sesudah there is strong dibutuhkan nama bendanya. Compete berarti bersaing, yaitu kata kerja (verb). Kata bendanya (noun) adalah competition (persaingan), jadi yang benar \"There is strong competition between the two coffee shops on this street.\"",
+    "whyWrong": {
+      "strong": "Strong berarti kuat atau ketat. Kata sifat (adjective) ini menjelaskan keadaan antara kedua kedai, dan letaknya sudah tepat.",
+      "between": "Between berarti antara, dan cocok karena yang dibicarakan ada dua kedai.",
+      "coffee shops": "Coffee shops berarti kedai kopi. Bentuk jamak (plural) dengan -s cocok sesudah two."
+    },
+    "context": "Di kantor agen properti: seorang pegawai menulis tentang sebuah jalan."
+  },
+  {
+    "n": 27,
+    "h": "3f316a835ad9fe7f",
+    "concept": "vocab_marketing",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: permintaan akan mobil listrik tinggi.",
+    "options": [
+      "The demand for electric cars is high.",
+      "The brand for electric cars is high.",
+      "The supply of electric cars is high."
+    ],
+    "answer": "The demand for electric cars is high.",
+    "why": "Permintaan pembeli terhadap suatu barang disebut demand, dan biasanya diikuti for lalu nama barangnya: the demand for electric cars.",
+    "whyWrong": {
+      "The brand for electric cars is high.": "Brand berarti merek. Bunyinya sedikit mirip, tetapi sebuah merek mobil tidak digambarkan dengan high (tinggi) seperti ini.",
+      "The supply of electric cars is high.": "Supply berarti pasokan, yaitu jumlah barang yang tersedia. Kalimatnya wajar, tetapi yang disebut di posisi datang dari sisi pembeli, bukan dari sisi penjual."
+    },
+    "context": "Di dealer mobil: seorang manajer menulis ringkasan pasar."
+  },
+  {
+    "n": 28,
+    "h": "aece2f14cd68dd40",
+    "concept": "vocab_marketing",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: konsumen muda menyukai tren ini.",
+    "options": [
+      "Young consumers like this trend.",
+      "Young trends like this consumer.",
+      "Young competitors like this trend."
+    ],
+    "answer": "Young consumers like this trend.",
+    "why": "Konsumen, yaitu orang yang membeli dan memakai barang, adalah consumers. Merekalah yang menyukai, jadi ditulis sebelum like, sedangkan this trend adalah hal yang disukai.",
+    "whyWrong": {
+      "Young trends like this consumer.": "Kedua kata benda (noun) tertukar tempat. Kalimat ini mengatakan bahwa tren menyukai seorang konsumen, padahal tren tidak bisa menyukai apa pun.",
+      "Young competitors like this trend.": "Competitors berarti pesaing, yaitu pihak yang berebut pembeli yang sama. Yang disebut di posisi adalah orang yang memakai barang."
+    },
+    "context": "Di kantor perusahaan pakaian: seorang analis menulis catatan pendek."
+  },
+  {
+    "n": 29,
+    "h": "453d10dfb0f1cbbe",
+    "concept": "vocab_marketing",
+    "format": "TYPE",
+    "prompt": "Ketik satu kata benda (noun) Inggris yang berarti \"strategi\" (huruf pertamanya s): We want to sell our tea in five new markets. We have a clear ____: first the big cities, and then the small towns.",
+    "answer": "strategy",
+    "why": "Perusahaan itu punya rencana bertahap untuk mencapai tujuannya: kota besar dulu, lalu kota kecil. Rencana seperti itu disebut strategy (strategi). Perhatikan akhirannya: bahasa Indonesia memakai -i, sedangkan bahasa Inggris memakai -y.",
+    "context": "Di kantor perusahaan teh: seorang direktur menjelaskan rencana tahun depan."
+  },
+  {
+    "n": 30,
+    "h": "6eda81ed8ee5a8cb",
+    "concept": "vocab_marketing",
+    "format": "MCQ",
+    "prompt": "Our website has a quick ____ today: \"Do you like the red box or the blue box?\" Every visitor can vote.",
+    "options": [
+      "poll",
+      "slogan",
+      "delivery",
+      "trademark"
+    ],
+    "answer": "poll",
+    "why": "Pengunjung memilih antara dua kotak dengan memberi suara (vote). Kegiatan cepat untuk mengetahui pendapat banyak orang disebut poll (jajak pendapat).",
+    "whyWrong": {
+      "slogan": "Slogan adalah ungkapan pendek untuk mengiklankan merek. Yang tertulis di situs ini adalah pertanyaan yang dijawab pengunjung.",
+      "delivery": "Delivery berarti pengiriman barang. Kotak merah dan biru memang disebut, tetapi pengunjung diminta memilih, bukan menerima kiriman.",
+      "trademark": "Trademark adalah merek dagang yang terdaftar. Sebuah pertanyaan dengan dua pilihan bukan merek dagang."
+    },
+    "context": "Di kantor produsen cokelat: seorang pengelola situs berbicara kepada timnya."
+  },
+  {
+    "n": 31,
+    "h": "7b6dfbb8c5b920ef",
+    "concept": "vocab_marketing",
+    "format": "MCQ",
+    "prompt": "This survey is for 200 ____ customers. A computer picks the names from our list, and it has no special plan.",
+    "options": [
+      "random",
+      "famous",
+      "unhappy",
+      "wealthy"
+    ],
+    "answer": "random",
+    "why": "Komputer mengambil nama dari daftar tanpa rencana khusus, jadi siapa saja bisa terpilih. Pilihan tanpa pola seperti itu disebut random (acak).",
+    "whyWrong": {
+      "famous": "Famous berarti terkenal. Bila yang dicari orang terkenal, berarti ada syarat tertentu, padahal komputer memilih tanpa rencana khusus.",
+      "unhappy": "Unhappy berarti tidak puas. Komputer hanya mengambil nama dan tidak melihat perasaan pelanggan.",
+      "wealthy": "Wealthy berarti kaya. Kalimat ini tidak menyebut uang, dan daftar itu tidak disaring menurut kekayaan."
+    },
+    "context": "Di kantor riset pasar: seorang peneliti menjelaskan cara kerjanya."
+  },
+  {
+    "n": 32,
+    "h": "3ad785f19e4382aa",
+    "concept": "vocab_marketing",
+    "format": "MCQ",
+    "prompt": "The survey answers from our ten branches are in ten different files. Please ____ them into one report.",
+    "options": [
+      "compile",
+      "advertise",
+      "postpone",
+      "persuade"
+    ],
+    "answer": "compile",
+    "why": "Jawabannya tersebar di sepuluh berkas dan harus menjadi satu laporan. Mengumpulkan informasi dari banyak tempat lalu menyusunnya disebut compile, dan pasangannya di sini adalah into one report.",
+    "whyWrong": {
+      "advertise": "Advertise berarti mengiklankan. Jawaban survei di berkas kantor bukan barang yang ditawarkan kepada pembeli.",
+      "postpone": "Postpone berarti menunda acara ke waktu lain. Into one report menyebut hasil akhirnya, bukan waktu yang baru.",
+      "persuade": "Persuade berarti membujuk, dan yang dibujuk umumnya orang. Them di sini menunjuk ke jawaban survei."
+    },
+    "context": "Di kantor pusat jaringan apotek: seorang manajer memberi tugas kepada stafnya."
+  },
+  {
+    "n": 33,
+    "h": "afb5d8bbc2d78375",
+    "concept": "vocab_marketing",
+    "format": "MCQ",
+    "prompt": "Not many people answer our survey. A free coffee is a good ____: people want the coffee, so they answer the questions.",
+    "options": [
+      "incentive",
+      "respondent",
+      "trademark",
+      "competitor"
+    ],
+    "answer": "incentive",
+    "why": "Orang menginginkan kopinya, lalu mereka mau menjawab. Sesuatu yang mendorong orang untuk melakukan sebuah tindakan disebut incentive (insentif atau dorongan).",
+    "whyWrong": {
+      "respondent": "Respondent adalah orang yang menjawab survei. Kopi gratis adalah barang yang diterima orang itu, bukan orangnya.",
+      "trademark": "Trademark adalah merek dagang yang terdaftar. Kalimat ini tidak membahas nama atau lambang kopinya.",
+      "competitor": "Competitor adalah pesaing. Kopi gratis di sini membantu survei berjalan, bukan berebut pembeli."
+    },
+    "context": "Di ruang rapat sebuah kedai: dua pegawai mencari ide untuk survei mereka."
+  },
+  {
+    "n": 34,
+    "h": "09549916ac715c8e",
+    "concept": "vocab_marketing",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"Every respond in this customer survey is important to our team.\"",
+    "options": [
+      "respond",
+      "customer",
+      "important",
+      "team"
+    ],
+    "answer": "respond",
+    "why": "Sesudah every dibutuhkan nama bendanya. Respond berarti menanggapi, yaitu kata kerja (verb). Kata bendanya (noun) adalah response (tanggapan), jadi yang benar \"Every response in this customer survey is important to our team.\"",
+    "whyWrong": {
+      "customer": "Customer survey berarti survei pelanggan. Kata customer di depan survey menjelaskan jenis surveinya, jadi sudah benar.",
+      "important": "Important (penting) adalah kata sifat (adjective), dan tempatnya sesudah is sudah tepat.",
+      "team": "Team berarti tim. Kata benda (noun) ini cocok sesudah our."
+    },
+    "context": "Di kantor maskapai: seorang manajer menulis surel terima kasih."
+  },
+  {
+    "n": 35,
+    "h": "930f34538466e086",
+    "concept": "vocab_marketing",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"Each participate in the interview has a small gift from our company.\"",
+    "options": [
+      "participate",
+      "interview",
+      "small",
+      "gift"
+    ],
+    "answer": "participate",
+    "why": "Sesudah each dibutuhkan kata yang menyebut orangnya. Participate berarti ikut serta, yaitu kata kerja (verb). Kata benda (noun)nya adalah participant (peserta), jadi yang benar \"Each participant in the interview has a small gift from our company.\"",
+    "whyWrong": {
+      "interview": "Interview berarti wawancara. Kata benda (noun) ini cocok sesudah in the.",
+      "small": "Small (kecil) adalah kata sifat (adjective) yang menjelaskan gift, dan letaknya sudah tepat.",
+      "gift": "Gift berarti hadiah. Bentuk tunggal (singular) cocok sesudah a."
+    },
+    "context": "Di kantor produsen mi instan: seorang peneliti menulis catatan tentang riset rasa."
+  },
+  {
+    "n": 36,
+    "h": "53bb6eb4b5bbe2a4",
+    "concept": "vocab_marketing",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: kami menganalisis jawaban para responden.",
+    "options": [
+      "We analyze the answers of the respondents.",
+      "We analysis the answers of the respondents.",
+      "We advertise the answers of the respondents."
+    ],
+    "answer": "We analyze the answers of the respondents.",
+    "why": "Sesudah we dibutuhkan kata kerja (verb), dan menganalisis adalah analyze. Yang dianalisis adalah the answers, lalu of the respondents menyebut jawaban siapa.",
+    "whyWrong": {
+      "We analysis the answers of the respondents.": "Analysis berarti analisis. Bentuknya mirip dengan kata Indonesianya, tetapi ia kata benda (noun), jadi tidak bisa menyatakan tindakan sesudah we.",
+      "We advertise the answers of the respondents.": "Advertise berarti mengiklankan. Kalimat ini mengatakan bahwa jawaban itu dipasarkan kepada umum, bukan dipelajari."
+    },
+    "context": "Di kantor riset: seorang analis menjelaskan pekerjaannya kepada karyawan magang."
+  },
+  {
+    "n": 37,
+    "h": "4f8bd59f324d223a",
+    "concept": "vocab_marketing",
+    "format": "WHY",
+    "prompt": "Kenapa \"The respondents answer ten questions.\" memakai respondents, bukan interviewers?",
+    "options": [
+      "Karena respondents adalah orang yang menjawab, sedangkan interviewers adalah orang yang bertanya",
+      "Karena respondents adalah pembeli lama, sedangkan interviewers adalah pembeli baru",
+      "Karena respondents bekerja di kantor, sedangkan interviewers bekerja di toko"
+    ],
+    "answer": "Karena respondents adalah orang yang menjawab, sedangkan interviewers adalah orang yang bertanya",
+    "why": "Kegiatan di kalimat itu adalah answer (menjawab). Orang yang menjawab survei disebut respondents (responden). Interviewers (pewawancara) ada di sisi lain: merekalah yang mengajukan pertanyaan.",
+    "whyWrong": {
+      "Karena respondents adalah pembeli lama, sedangkan interviewers adalah pembeli baru": "Kedua kata ini tidak menjelaskan berapa lama seseorang menjadi pembeli. Kalimatnya juga tidak menyebut pembelian.",
+      "Karena respondents bekerja di kantor, sedangkan interviewers bekerja di toko": "Tempat kerja tidak menjadi bagian arti kedua kata ini. Keduanya bisa berada di kantor, toko, atau di telepon."
+    },
+    "context": "Di kantor riset pasar: seorang penyelia memeriksa laporan karyawan magang."
+  },
+  {
+    "n": 38,
+    "h": "16b470c485ae4c63",
+    "concept": "vocab_marketing",
+    "format": "WHY",
+    "prompt": "Di sebuah survei ada dua jawaban. Kenapa \"The box is ugly.\" adalah opinion, sedangkan \"The box is blue and has a lid.\" bukan?",
+    "options": [
+      "Karena ugly adalah penilaian pribadi, dan orang lain bisa menilai kotak itu berbeda",
+      "Karena kalimat pertama lebih pendek daripada kalimat kedua",
+      "Karena opinion dipakai untuk hal yang buruk saja"
+    ],
+    "answer": "Karena ugly adalah penilaian pribadi, dan orang lain bisa menilai kotak itu berbeda",
+    "why": "Opinion berarti pendapat. Seseorang bisa menyebut kotak itu jelek, dan orang lain menyebutnya bagus. Warna biru dan adanya tutup (lid) bisa dilihat langsung pada kotaknya, jadi itu keterangan tentang fakta.",
+    "whyWrong": {
+      "Karena kalimat pertama lebih pendek daripada kalimat kedua": "Panjang kalimat tidak menentukan jenis isinya. Pendapat bisa ditulis panjang, dan fakta bisa ditulis pendek.",
+      "Karena opinion dipakai untuk hal yang buruk saja": "Opinion juga bisa positif, misalnya \"The box is beautiful.\" Jadi buruk atau baiknya isi bukan pembedanya."
+    },
+    "context": "Di kantor desain kemasan: dua pegawai mengelompokkan jawaban survei."
+  },
+  {
+    "n": 39,
+    "h": "60b34b80c9797616",
+    "concept": "vocab_marketing",
+    "format": "MCQ",
+    "prompt": "This watch has our logo on it, but it is not from our factory. It is a ____ watch.",
+    "options": [
+      "counterfeit",
+      "reputable",
+      "official",
+      "seasonal"
+    ],
+    "answer": "counterfeit",
+    "why": "Logo perusahaan ada di jam itu, padahal jamnya bukan buatan pabrik mereka. Barang yang dibuat supaya tampak seperti aslinya disebut counterfeit (palsu).",
+    "whyWrong": {
+      "reputable": "Reputable berarti tepercaya dan punya nama baik, biasanya untuk toko atau perusahaan. Jam yang memakai logo orang lain justru tidak bisa dipercaya.",
+      "official": "Official berarti resmi. Itu bertentangan dengan not from our factory (bukan dari pabrik kami).",
+      "seasonal": "Seasonal berarti musiman. Kalimat ini membahas asal jam itu, bukan musim penjualannya."
+    },
+    "context": "Di toko resmi jam tangan: seorang teknisi memeriksa barang milik pengunjung."
+  },
+  {
+    "n": 40,
+    "h": "d6d8e9fbb245b13e",
+    "concept": "vocab_marketing",
+    "format": "MCQ",
+    "prompt": "Few people here know our name. We want more brand ____, so our name is on every city bus this month.",
+    "options": [
+      "awareness",
+      "delivery",
+      "payment",
+      "storage"
+    ],
+    "answer": "awareness",
+    "why": "Masalahnya sedikit orang yang tahu nama mereknya, dan nama di bus kota membuat lebih banyak orang mengenalnya. Pengetahuan orang bahwa sebuah merek ada disebut brand awareness (kesadaran merek).",
+    "whyWrong": {
+      "delivery": "Delivery berarti pengiriman barang. Bus kota di sini membawa nama merek sebagai iklan, bukan mengantar pesanan.",
+      "payment": "Payment berarti pembayaran. Kalimat ini membahas orang yang belum tahu sebuah nama, bukan uang yang belum dibayar.",
+      "storage": "Storage berarti penyimpanan, misalnya di gudang. Nama yang dipasang di bus tidak menambah tempat menyimpan barang."
+    },
+    "context": "Di kantor cabang yang baru buka: seorang manajer menjelaskan rencananya."
+  },
+  {
+    "n": 41,
+    "h": "376832d040e6a456",
+    "concept": "vocab_marketing",
+    "format": "MCQ",
+    "prompt": "Our perfume bottle has a very ____ shape. It is like a small moon, and no other brand has a bottle like it.",
+    "options": [
+      "distinctive",
+      "ordinary",
+      "punctual",
+      "loyal"
+    ],
+    "answer": "distinctive",
+    "why": "Botolnya seperti bulan kecil dan tidak ada merek lain yang serupa, jadi bentuknya jelas berbeda dari yang lain. Sifat itu disebut distinctive (khas).",
+    "whyWrong": {
+      "ordinary": "Ordinary berarti biasa saja. Itu bertentangan dengan no other brand has a bottle like it (tidak ada merek lain yang punya botol seperti itu).",
+      "punctual": "Punctual berarti tepat waktu, dan biasanya menjelaskan orang. Bentuk botol tidak berhubungan dengan jam.",
+      "loyal": "Loyal berarti setia, misalnya loyal customers. Bentuk sebuah botol tidak bisa setia."
+    },
+    "context": "Di toko parfum: seorang pegawai menunjukkan produk kepada pembeli."
+  },
+  {
+    "n": 42,
+    "h": "79d3083407613ad3",
+    "concept": "vocab_marketing",
+    "format": "WHY",
+    "prompt": "Kenapa \"a reputable company\" sudah pasti pujian, tetapi \"the reputation of the company\" belum tentu?",
+    "options": [
+      "Karena reputable berarti punya nama baik, sedangkan reputation bisa baik atau buruk",
+      "Karena reputable dipakai untuk perusahaan besar, sedangkan reputation dipakai untuk perusahaan kecil",
+      "Karena reputable berarti mahal, sedangkan reputation berarti murah"
+    ],
+    "answer": "Karena reputable berarti punya nama baik, sedangkan reputation bisa baik atau buruk",
+    "why": "Reputable adalah kata sifat (adjective) yang artinya sudah positif: tepercaya dan bernama baik. Reputation adalah kata benda (noun) yang artinya netral, yaitu penilaian orang. Karena itu ada a good reputation dan ada a bad reputation.",
+    "whyWrong": {
+      "Karena reputable dipakai untuk perusahaan besar, sedangkan reputation dipakai untuk perusahaan kecil": "Ukuran perusahaan bukan bagian dari arti kedua kata ini. Toko kecil pun bisa disebut a reputable store.",
+      "Karena reputable berarti mahal, sedangkan reputation berarti murah": "Mahal adalah expensive dan murah adalah cheap. Kedua kata di pertanyaan ini membahas penilaian orang, bukan harga."
+    },
+    "context": "Di kantor penerjemah: dua pegawai membahas kalimat untuk brosur sebuah perusahaan."
+  },
+  {
+    "n": 43,
+    "h": "68ae7ae15de7bcd4",
+    "concept": "vocab_marketing",
+    "format": "WHY",
+    "prompt": "Kenapa \"Our company has two brands: Vela and Pino.\" tidak berarti bahwa perusahaan itu hanya menjual dua barang?",
+    "options": [
+      "Karena brand adalah nama merek, dan satu merek bisa dipakai untuk banyak barang",
+      "Karena brand adalah toko, dan perusahaan itu punya dua toko",
+      "Karena brand adalah pembeli, dan perusahaan itu punya dua pembeli besar"
+    ],
+    "answer": "Karena brand adalah nama merek, dan satu merek bisa dipakai untuk banyak barang",
+    "why": "Brand berarti merek, yaitu nama yang diberikan pada produk. Dengan satu nama seperti Vela, perusahaan bisa menjual sepatu, tas, dan topi sekaligus. Jadi jumlah merek tidak sama dengan jumlah barang.",
+    "whyWrong": {
+      "Karena brand adalah toko, dan perusahaan itu punya dua toko": "Toko adalah store atau shop. Vela dan Pino disebut sebagai brands, dan kalimatnya tidak menyebut tempat berjualan.",
+      "Karena brand adalah pembeli, dan perusahaan itu punya dua pembeli besar": "Pembeli adalah customer atau buyer. Kata brand tidak dipakai untuk orang yang membeli."
+    },
+    "context": "Di kantor perusahaan pakaian: seorang manajer menjawab pertanyaan karyawan baru."
+  },
+  {
+    "n": 44,
+    "h": "aee2298f0f16c6bb",
+    "concept": "vocab_marketing",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: slogan baru kami pendek.",
+    "options": [
+      "Our new slogan is short.",
+      "Our new logo is short.",
+      "Our new sponsor is short."
+    ],
+    "answer": "Our new slogan is short.",
+    "why": "Slogan, yaitu ungkapan pendek yang mudah diingat, dalam bahasa Inggris juga slogan. New (baru) ditulis sebelum bendanya, dan short (pendek) sesudah is.",
+    "whyWrong": {
+      "Our new logo is short.": "Logo adalah gambar atau lambang merek. Yang disebut di posisi berupa kata-kata, bukan gambar.",
+      "Our new sponsor is short.": "Sponsor adalah pihak yang mendanai acara. Kalimat ini jadi membahas tinggi badan seorang sponsor, bukan kata-kata iklan."
+    },
+    "context": "Di kantor produsen sampo: seorang penulis iklan mengirim pesan kepada rekannya."
+  },
+  {
+    "n": 45,
+    "h": "315cb955bd7bf7df",
+    "concept": "vocab_marketing",
+    "format": "TYPE",
+    "prompt": "Ketik satu kata benda (noun) Inggris yang berarti \"merek\" (huruf pertamanya b): These shoes are from Vela, and my bag is from Vela too. It is my favorite ____.",
+    "answer": "brand",
+    "why": "Sepatu dan tasnya sama-sama dari Vela, jadi Vela adalah nama yang dipakai pada beberapa produk. Nama produk seperti itu disebut brand (merek).",
+    "context": "Di toko tas: seorang pembeli mengobrol dengan pegawai toko."
+  }
+]

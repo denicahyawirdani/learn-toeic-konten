@@ -1,0 +1,123 @@
+[
+  {
+    "n": 1,
+    "h": "db3aba224f82a5ac",
+    "format": "MCQ",
+    "prompt": "Di kalimat \"The budget report is on the desk.\", apa yang ada di meja?",
+    "context": "Di kantor akuntan: seorang pegawai membaca pesan singkat dari atasannya.",
+    "options": [
+      "Laporan tentang anggaran",
+      "Anggaran untuk membuat laporan",
+      "Dua dokumen: sebuah anggaran dan sebuah laporan"
+    ]
+  },
+  {
+    "n": 2,
+    "h": "3e6be666e60fa51e",
+    "format": "MCQ",
+    "prompt": "The new ____ is on the wall.",
+    "context": "Di dapur restoran: seorang pelayan memberi tahu rekannya.",
+    "options": [
+      "schedule staff",
+      "staff schedules",
+      "staff schedule"
+    ]
+  },
+  {
+    "n": 3,
+    "h": "a0e2a7b9cc2b5a6d",
+    "format": "MCQ",
+    "prompt": "The hotel is famous for its friendly ____.",
+    "context": "Di pameran wisata: seorang agen perjalanan menjawab pertanyaan pengunjung.",
+    "options": [
+      "serve customer",
+      "customer service",
+      "service customer"
+    ]
+  },
+  {
+    "n": 4,
+    "h": "d0e90826b850623f",
+    "format": "WHY",
+    "prompt": "Kenapa \"two ticket counters\" benar, tetapi \"two tickets counters\" salah?",
+    "context": "Di stasiun: dua petugas baru membaca papan petunjuk.",
+    "options": [
+      "Karena yang dihitung adalah counter, sedangkan ticket hanya menyebut jenisnya",
+      "Karena ticket termasuk kata benda tak terhitung",
+      "Karena di setiap konter hanya ada satu tiket"
+    ]
+  },
+  {
+    "n": 5,
+    "h": "ab85bbbf85509733",
+    "format": "MCQ",
+    "prompt": "There are three ____ in the station.",
+    "context": "Di meja informasi: seorang petugas membantu turis yang baru datang.",
+    "options": [
+      "toy stores",
+      "toys stores",
+      "toy store"
+    ]
+  },
+  {
+    "n": 6,
+    "h": "83b968de53f090b1",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"The guide has a schedule train for the visitors.\"",
+    "context": "Di kantor wisata: seorang pegawai memeriksa pesan sebelum dikirim.",
+    "options": [
+      "a schedule train",
+      "The guide",
+      "has",
+      "for the visitors"
+    ]
+  },
+  {
+    "n": 7,
+    "h": "a0a2c857bebd264d",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: beberapa pintu mobil itu terbuka.",
+    "context": "Di garasi perusahaan: seorang penjaga menelepon bagian kendaraan.",
+    "options": [
+      "The doors car are open.",
+      "The cars door are open.",
+      "The car doors are open."
+    ]
+  },
+  {
+    "n": 8,
+    "h": "fd320bdfe2eeb4c5",
+    "format": "WHY",
+    "prompt": "Kenapa \"pemeriksaan keselamatan\" dalam bahasa Inggris adalah \"safety inspection\", bukan \"safe inspection\"?",
+    "context": "Di pabrik: seorang mandor menerjemahkan judul laporan untuk tamu.",
+    "options": [
+      "Karena safety menyebut hal yang diperiksa, sedangkan safe menggambarkan pemeriksaannya sendiri",
+      "Karena kata sifat tidak boleh dipakai di depan kata benda",
+      "Karena safe adalah kata kerja, sedangkan safety kata benda"
+    ]
+  },
+  {
+    "n": 9,
+    "h": "8fbfede49ac1f4bb",
+    "format": "MCQ",
+    "prompt": "The store sends a new ____ catalog to its customers every month.",
+    "context": "Di bagian pemasaran: seorang asisten memeriksa daftar kiriman.",
+    "options": [
+      "product",
+      "productively",
+      "productive"
+    ]
+  },
+  {
+    "n": 10,
+    "h": "10cdfff1460c5f39",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: kedua manajer toko yang baru itu ramah.",
+    "context": "Di pusat perbelanjaan: seorang petugas bercerita kepada rekannya.",
+    "options": [
+      "The two new store managers are friendly.",
+      "The two store new managers are friendly.",
+      "The two new stores manager are friendly."
+    ]
+  }
+]

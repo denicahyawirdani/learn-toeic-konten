@@ -18,4 +18,5 @@ s=open('packs/core.json').read()
 d=json.loads(s)
 if s!=json.dumps(d,ensure_ascii=False,indent=2)+'\n': sys.exit('MASALAH core.json harus ditulis dengan json.dumps(ensure_ascii=False, indent=2) + newline')
 print('format JSON sesuai aturan')" || gagal=1
+python3 tools/konten/katalog.py --cek || echo "PERINGATAN: katalog README usang; jalankan python3 tools/konten/katalog.py --tulis dan ikutkan README.md di commit"
 exit $gagal

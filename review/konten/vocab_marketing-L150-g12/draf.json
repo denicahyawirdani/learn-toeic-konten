@@ -1,0 +1,60 @@
+[
+  {
+    "concept": "vocab_marketing",
+    "format": "LISTEN",
+    "diff": 1060,
+    "prompt": "Dengarkan, lalu pilih kalimat yang kamu dengar.",
+    "options": [
+      "The lunch starts at noon.",
+      "The launch starts at noon."
+    ],
+    "answer": "The launch starts at noon.",
+    "why": "Yang terdengar adalah launch, dengan bunyi vokal o yang panjang. Launch (peluncuran) adalah acara saat produk baru diperkenalkan kepada umum, dan acara itu mulai pada tengah hari.",
+    "whyWrong": {
+      "The lunch starts at noon.": "Lunch (makan siang) punya bunyi vokal a yang pendek, dan bunyi itu tidak terdengar di sini. Kalimat ini membicarakan acara makan pada siang hari."
+    },
+    "context": "Dua karyawan bagian pemasaran membicarakan jadwal hari Senin.",
+    "say": "The launch starts at noon.",
+    "part": 2
+  },
+  {
+    "concept": "vocab_marketing",
+    "format": "LISTEN",
+    "diff": 1100,
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "options": [
+      "They buy two boxes a week.",
+      "The food is in the back room.",
+      "No, there are only six comments."
+    ],
+    "answer": "No, there are only six comments.",
+    "why": "Feedback (umpan balik) adalah pendapat atau komentar dari orang yang memakai produk. No, there are only six comments (Tidak, komentarnya cuma enam) menjawab bahwa jumlahnya belum cukup.",
+    "whyWrong": {
+      "They buy two boxes a week.": "Artinya \"Mereka membeli dua kotak seminggu.\" They bisa menunjuk para pelanggan, tetapi yang disebut adalah jumlah belanja mereka, bukan feedback (umpan balik).",
+      "The food is in the back room.": "Artinya \"Makanannya ada di ruang belakang.\" Bunyi food dan back mirip dengan feedback, tetapi kalimat ini menyebutkan letak makanan."
+    },
+    "context": "Di kantor: dua karyawan bagian pemasaran membicarakan produk baru.",
+    "say": "Do we have enough feedback from our customers?",
+    "part": 2
+  },
+  {
+    "concept": "vocab_marketing",
+    "format": "LISTEN",
+    "diff": 1010,
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "options": [
+      "The bread is fresh every morning.",
+      "About twenty people.",
+      "Yes, many students wear its shoes."
+    ],
+    "answer": "Yes, many students wear its shoes.",
+    "why": "Brand (merek) adalah nama yang dipakai perusahaan untuk produknya, dan popular berarti disukai banyak orang. Yes, many students wear its shoes (Ya, banyak pelajar memakai sepatunya) menjawab ya dan memberi buktinya. Its menunjuk merek itu.",
+    "whyWrong": {
+      "The bread is fresh every morning.": "Artinya \"Rotinya segar setiap pagi.\" Bread (roti) terdengar mirip dengan brand (merek), tetapi kalimat ini membicarakan makanan.",
+      "About twenty people.": "Artinya \"Kira-kira dua puluh orang.\" Kata people terdengar lagi, tetapi ini cocok untuk pertanyaan How many (berapa banyak). Pertanyaannya tentang disukai atau tidaknya sebuah brand (merek)."
+    },
+    "context": "Di toko sepatu: seorang pembeli bertanya kepada pegawai.",
+    "say": "Is this brand popular with young people?",
+    "part": 2
+  }
+]

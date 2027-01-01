@@ -3,7 +3,7 @@
 - Bacaan Part 6: tiap kosong [n] punya tepat satu Soal; Bacaan Part 7: minimal 2 Soal.
 - Set Dengar Part 3 dan 4: minimal 2 Soal; Part 1: minimal 1 Soal.
 - Adegan dipakai oleh satu Set Dengar Part 1.
-- Konsep: jumlah Soal (bank + baris Templat) dilaporkan; peringatan bila < 100.
+- Konsep: jumlah Soal (bank + baris Templat) dilaporkan; peringatan bila < 150.
 Soal yang sudah pensiun tidak dihitung di mana pun.
 Keluar kode 1 bila ada MASALAH. Peringatan tidak menggagalkan.
 """
@@ -38,7 +38,18 @@ cnt = {}
 for q in bank: cnt[q["concept"]] = cnt.get(q["concept"], 0) + 1
 for t in d["templates"]: cnt[t["concept"]] = cnt.get(t["concept"], 0) + len(t.get("rows", []))
 for c in d["concepts"]:
-    if cnt.get(c["id"], 0) < 100: warn.append(f"Konsep {c['id']}: {cnt.get(c['id'], 0)} Soal (< 100)")
+    if cnt.get(c["id"], 0) < 150: warn.append(f"Konsep {c['id']}: {cnt.get(c['id'], 0)} Soal (< 150)")
+# Kata kunci Ringkasan: bukti Pelajar menyebut inti Konsep, jadi harus istilah, bukan kata sehari-hari (skill konten-penjelasan).
+SEHARI = set("""rencana janji perkiraan hasil paket arti tipe konteks foto keadaan waktu kata kerja benda sifat contoh jawaban pilihan soal tujuan
+  kegiatan kejadian bentuk fungsi posisi orang barang tempat gagasan petunjuk rincian informasi subjek objek pelaku jumlah akar penghubung rujukan
+  the a an is are am be to of and or in on at for it that this""".split())
+def _kata(s): return re.sub(r"[^a-z0-9]+", " ", s.lower()).split()
+for c in d["concepts"]:
+    ks = c.get("kunci", [])
+    for k in ks:
+        alt = [_kata(x) for x in k.split(" / ")]
+        if all(len(x) == 1 and x[0] in SEHARI for x in alt): errs.append(f"Konsep {c['id']}: kata kunci \"{k}\" kata sehari-hari; pakai istilah Konsep (frasa dua kata atau istilah Inggris), lihat konten-penjelasan")
+# Salin judul, frasa termuat, dan kata kunci tak ada di teks diperiksa validator (Summaries.problems), jadi ikut periksa.sh dan CI.
 for e in errs: print("MASALAH", e)
 for w in warn: print("peringatan", w)
 print("kelengkapan:", "OK" if not errs else f"{len(errs)} masalah", f"({len(warn)} peringatan)")

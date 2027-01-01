@@ -1,0 +1,224 @@
+[
+  {
+    "n": 1,
+    "h": "1f7d2acc33a46681",
+    "concept": "vocab_shopping",
+    "format": "LISTEN",
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "options": [
+      "Yes, until this Sunday.",
+      "In aisle four, on the top shelf.",
+      "No, the shopping cart is full."
+    ],
+    "answer": "Yes, until this Sunday.",
+    "why": "Valid berarti masih berlaku. Penanya ingin tahu apakah kuponnya (coupon) masih bisa dipakai, jadi tanggapan yang cocok menyebut batas waktunya: ya, sampai hari Minggu ini.",
+    "whyWrong": {
+      "In aisle four, on the top shelf.": "Tanggapan ini menyebut letak barang: di lorong (aisle) empat, di rak paling atas. Itu cocok untuk pertanyaan \"di mana\", sedangkan yang ditanyakan adalah apakah kuponnya masih berlaku.",
+      "No, the shopping cart is full.": "Kata No terdengar seperti jawaban, tetapi lanjutannya membahas kereta belanja (shopping cart) yang penuh. Penuh atau tidaknya kereta belanja tidak ada kaitannya dengan masa berlaku kupon."
+    },
+    "context": "Di sebuah toko: seorang pembeli bertanya kepada petugas sambil menunjukkan selembar kertas kecil.",
+    "say": "Is this coupon still valid?",
+    "part": 2
+  },
+  {
+    "n": 2,
+    "h": "26a01ade516e7aa7",
+    "concept": "vocab_shopping",
+    "format": "LISTEN",
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "options": [
+      "Of course. What size is right for you?",
+      "My change is two dollars.",
+      "Yes, it is cold outside today."
+    ],
+    "answer": "Of course. What size is right for you?",
+    "why": "Exchange berarti menukar: sweter ini diserahkan, lalu sweter lain diterima. Karena itu wajar bila petugas setuju, lalu menanyakan ukuran yang pas untuk sweter gantinya.",
+    "whyWrong": {
+      "My change is two dollars.": "Change di sini adalah uang kembalian. Bunyinya mirip exchange, tetapi pembeli ingin menukar sweter, bukan membicarakan uang kembalian milik petugas.",
+      "Yes, it is cold outside today.": "Kalimat ini membahas cuaca dingin. Topiknya terasa dekat dengan sweter, tetapi tidak menanggapi keinginan pembeli untuk menukar barang."
+    },
+    "context": "Di meja layanan toko pakaian: seorang pembeli membawa sebuah sweter dan berbicara kepada petugas.",
+    "say": "I want to exchange this sweater, please.",
+    "part": 2
+  },
+  {
+    "n": 3,
+    "h": "9ede45dbb31e0fd0",
+    "concept": "vocab_shopping",
+    "format": "LISTEN",
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "options": [
+      "I am sorry. What is the problem?",
+      "Thank you. I am glad you like it.",
+      "Yes, the driver has two children."
+    ],
+    "answer": "I am sorry. What is the problem?",
+    "why": "Complaint berarti keluhan, jadi pelanggan ini tidak puas dengan pengirimannya (delivery). Tanggapan yang tepat adalah meminta maaf lalu menanyakan masalahnya.",
+    "whyWrong": {
+      "Thank you. I am glad you like it.": "Tanggapan ini cocok untuk pujian: petugas senang karena pelanggan suka. Padahal complaint berarti keluhan, jadi pelanggan justru tidak puas.",
+      "Yes, the driver has two children.": "Kata driver (sopir) terasa dekat dengan delivery (pengiriman), tetapi kalimat ini membahas anak-anak sopir. Keluhan pelanggan tidak ditanggapi."
+    },
+    "context": "Di telepon: seorang pelanggan berbicara kepada petugas layanan sebuah toko mebel.",
+    "say": "I have a complaint about the delivery.",
+    "part": 2
+  },
+  {
+    "n": 4,
+    "h": "e8764b58811cf733",
+    "concept": "vocab_shopping",
+    "format": "LISTEN",
+    "prompt": "What is the problem with the suitcase?",
+    "options": [
+      "One of its parts is faulty.",
+      "It is too small for the trip.",
+      "Its price is too high.",
+      "Its color is wrong."
+    ],
+    "answer": "One of its parts is faulty.",
+    "why": "Pria berkata \"one wheel does not turn\" (satu rodanya tidak berputar), padahal kopernya baru. Roda adalah bagian dari koper, dan faulty berarti cacat atau tidak bekerja dengan baik.",
+    "whyWrong": {
+      "It is too small for the trip.": "Pria memang menyebut perjalanan (\"My trip is tomorrow\"), tetapi ia tidak mengeluhkan ukuran koper. Kata small atau keluhan soal ukuran tidak muncul di percakapan.",
+      "Its price is too high.": "Angka sembilan puluh dolar muncul dalam \"The refund is ninety dollars\", yang diucapkan wanita sebagai informasi. Pria tidak berkata bahwa harga kopernya terlalu mahal.",
+      "Its color is wrong.": "Warna disebut untuk payung (\"black umbrellas\" dan \"blue ones\"). Warna koper tidak dibahas di percakapan ini."
+    },
+    "part": 3,
+    "transkrip": [
+      "Man: Hello. This suitcase is new, but one wheel does not turn. Here is my receipt.",
+      "Woman: I am sorry about that. Do you want a replacement? We have the same suitcase in our warehouse.",
+      "Man: No, thank you. My trip is tomorrow, and I have another suitcase at home. A refund is better for me.",
+      "Woman: That is fine. The refund is ninety dollars. Please wait here for the cashier.",
+      "Man: Thank you. My umbrella is old, so I want a new one too. Where are the black umbrellas?",
+      "Woman: Sorry, the black umbrellas are out of stock. The blue ones are available in aisle six, and they are on sale this week."
+    ]
+  },
+  {
+    "n": 5,
+    "h": "21d5cf90a1b33b3b",
+    "concept": "vocab_shopping",
+    "format": "LISTEN",
+    "prompt": "What does the man want for the suitcase?",
+    "options": [
+      "His money back",
+      "A suitcase of the same kind",
+      "A repair of the wheel",
+      "A discount on a new suitcase"
+    ],
+    "answer": "His money back",
+    "why": "Pria berkata \"A refund is better for me\". Refund adalah uang yang dikembalikan kepada pembeli, jadi ia ingin uangnya kembali.",
+    "whyWrong": {
+      "A suitcase of the same kind": "Ini ditawarkan wanita dalam \"Do you want a replacement?\". Replacement berarti barang pengganti, dan pria menolaknya dengan \"No, thank you\".",
+      "A repair of the wheel": "Pria memang menyebut roda (\"one wheel does not turn\"), tetapi ia tidak meminta perbaikan. Kata repair (perbaikan) tidak muncul di percakapan.",
+      "A discount on a new suitcase": "Discount adalah potongan harga. Pria tidak berencana membeli koper baru, karena ia berkata \"I have another suitcase at home\"."
+    },
+    "part": 3,
+    "transkrip": [
+      "Man: Hello. This suitcase is new, but one wheel does not turn. Here is my receipt.",
+      "Woman: I am sorry about that. Do you want a replacement? We have the same suitcase in our warehouse.",
+      "Man: No, thank you. My trip is tomorrow, and I have another suitcase at home. A refund is better for me.",
+      "Woman: That is fine. The refund is ninety dollars. Please wait here for the cashier.",
+      "Man: Thank you. My umbrella is old, so I want a new one too. Where are the black umbrellas?",
+      "Woman: Sorry, the black umbrellas are out of stock. The blue ones are available in aisle six, and they are on sale this week."
+    ]
+  },
+  {
+    "n": 6,
+    "h": "29565a84562cab93",
+    "concept": "vocab_shopping",
+    "format": "LISTEN",
+    "prompt": "What does the woman say about the black umbrellas?",
+    "options": [
+      "The store has none of them now.",
+      "They are in aisle six.",
+      "They are cheaper this week.",
+      "They are too old for the store."
+    ],
+    "answer": "The store has none of them now.",
+    "why": "Wanita berkata \"the black umbrellas are out of stock\". Out of stock berarti persediaannya habis, jadi toko itu sekarang tidak punya payung hitam.",
+    "whyWrong": {
+      "They are in aisle six.": "Lorong enam disebut untuk payung dengan warna lain: \"The blue ones are available in aisle six\". Pertanyaannya tentang payung hitam.",
+      "They are cheaper this week.": "Kata they dalam \"they are on sale this week\" merujuk ke \"the blue ones\", yaitu payung biru. Pertanyaannya tentang payung hitam.",
+      "They are too old for the store.": "Kata old dipakai pria untuk payungnya sendiri (\"My umbrella is old\"). Wanita tidak menyebut umur payung hitam di toko."
+    },
+    "part": 3,
+    "transkrip": [
+      "Man: Hello. This suitcase is new, but one wheel does not turn. Here is my receipt.",
+      "Woman: I am sorry about that. Do you want a replacement? We have the same suitcase in our warehouse.",
+      "Man: No, thank you. My trip is tomorrow, and I have another suitcase at home. A refund is better for me.",
+      "Woman: That is fine. The refund is ninety dollars. Please wait here for the cashier.",
+      "Man: Thank you. My umbrella is old, so I want a new one too. Where are the black umbrellas?",
+      "Woman: Sorry, the black umbrellas are out of stock. The blue ones are available in aisle six, and they are on sale this week."
+    ]
+  },
+  {
+    "n": 7,
+    "h": "267d12c7f26c9f41",
+    "concept": "vocab_shopping",
+    "format": "LISTEN",
+    "prompt": "What does Mr. Brown get on Thursday?",
+    "options": [
+      "New plates",
+      "His money back",
+      "A new dinner table",
+      "A receipt for the plates"
+    ],
+    "answer": "New plates",
+    "why": "Pembicara berkata \"Your replacement plates are ready, and the delivery is on Thursday morning\". Replacement plates adalah piring pengganti, dan delivery adalah pengirimannya. Jadi pada hari Kamis ia menerima piring baru.",
+    "whyWrong": {
+      "His money back": "Uang yang dikembalikan kepada pembeli disebut refund. Pembicara tidak menyebut refund atau pengembalian uang di pesan ini.",
+      "A new dinner table": "Kata dinner memang terdengar dalam \"dinner plates\" (piring makan), tetapi pesan ini tidak menyebut meja makan.",
+      "A receipt for the plates": "Receipt adalah bukti pembayaran. Pembicara tidak menyebut receipt atau bukti pembayaran di pesan ini."
+    },
+    "part": 4,
+    "transkrip": [
+      "Speaker: Hello, Mister Brown. This is Maria from Green Home Store. Thank you for your message about the dinner plates. We are sorry about the damage. Your replacement plates are ready, and the delivery is on Thursday morning. Please return the damaged plates to our driver at that time. We also have a small gift for you. It is a voucher for fifteen dollars. Please use it at our store. It is valid until the end of June. Thank you, and have a good day."
+    ]
+  },
+  {
+    "n": 8,
+    "h": "c37df5f79f9a65c2",
+    "concept": "vocab_shopping",
+    "format": "LISTEN",
+    "prompt": "What does the speaker ask Mr. Brown to do?",
+    "options": [
+      "Give the broken plates to the driver",
+      "Pay the driver in cash",
+      "Bring the broken plates to the store",
+      "Repair the plates at home"
+    ],
+    "answer": "Give the broken plates to the driver",
+    "why": "Pembicara berkata \"Please return the damaged plates to our driver\". Return berarti mengembalikan, dan damaged berarti rusak. Jadi Mr. Brown diminta menyerahkan piring yang rusak kepada sopir.",
+    "whyWrong": {
+      "Pay the driver in cash": "Sopir memang disebut dalam pesan ini, tetapi pembicara tidak meminta pembayaran apa pun dan tidak menyebut uang tunai (cash).",
+      "Bring the broken plates to the store": "Toko memang disebut dalam \"Please use it at our store\", tetapi kalimat itu tentang voucher. Mr. Brown tidak diminta membawa piring ke toko.",
+      "Repair the plates at home": "Repair berarti memperbaiki. Pembicara memang menyebut kerusakan (\"We are sorry about the damage\"), tetapi tidak meminta Mr. Brown memperbaiki piringnya."
+    },
+    "part": 4,
+    "transkrip": [
+      "Speaker: Hello, Mister Brown. This is Maria from Green Home Store. Thank you for your message about the dinner plates. We are sorry about the damage. Your replacement plates are ready, and the delivery is on Thursday morning. Please return the damaged plates to our driver at that time. We also have a small gift for you. It is a voucher for fifteen dollars. Please use it at our store. It is valid until the end of June. Thank you, and have a good day."
+    ]
+  },
+  {
+    "n": 9,
+    "h": "eeb6b372f629d929",
+    "concept": "vocab_shopping",
+    "format": "LISTEN",
+    "prompt": "What is true about the voucher?",
+    "options": [
+      "It is worth fifteen dollars at the store.",
+      "It makes every item fifteen percent cheaper.",
+      "It expires on Thursday.",
+      "It is proof of payment for the plates."
+    ],
+    "answer": "It is worth fifteen dollars at the store.",
+    "why": "Pembicara berkata \"a voucher for fifteen dollars\" dan \"Please use it at our store\". Voucher biasanya punya nilai tertentu dan dipakai untuk membayar sebagai pengganti uang. Di sini nilainya lima belas dolar.",
+    "whyWrong": {
+      "It makes every item fifteen percent cheaper.": "Kata fifteen memang terdengar, tetapi kata percent (persen) tidak muncul di pesan ini. Pembicara juga tidak berkata bahwa harga semua barang turun.",
+      "It expires on Thursday.": "Kamis adalah hari pengiriman: \"the delivery is on Thursday morning\". Tentang masa berlaku voucher, pembicara berkata \"It is valid until the end of June\".",
+      "It is proof of payment for the plates.": "Bukti pembayaran biasanya disebut receipt. Pembicara menyebut voucher ini \"a small gift\" (hadiah kecil), bukan bukti pembayaran."
+    },
+    "part": 4,
+    "transkrip": [
+      "Speaker: Hello, Mister Brown. This is Maria from Green Home Store. Thank you for your message about the dinner plates. We are sorry about the damage. Your replacement plates are ready, and the delivery is on Thursday morning. Please return the damaged plates to our driver at that time. We also have a small gift for you. It is a voucher for fifteen dollars. Please use it at our store. It is valid until the end of June. Thank you, and have a good day."
+    ]
+  }
+]

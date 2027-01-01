@@ -1,0 +1,65 @@
+[
+  {
+    "n": 1,
+    "h": "0437651d41b5253e",
+    "format": "MCQ",
+    "prompt": "Ucapan di toko mebel: The buyer said, \"These chairs are comfortable.\" Laporan dua bulan kemudian dari kota lain: The buyer said that ____ chairs were comfortable.",
+    "context": "Di kantor pusat: staf penjualan menulis ringkasan pendapat pelanggan.",
+    "options": [
+      "that",
+      "these",
+      "those",
+      "this"
+    ]
+  },
+  {
+    "n": 2,
+    "h": "1b9c13766f79d78b",
+    "format": "ERROR",
+    "prompt": "Ucapan: The caretaker said, \"The storm damaged the roof last night.\" Mana bagian yang salah dalam laporan yang ditulis setahun kemudian? \"The caretaker said that the storm had damaged the roof last night.\"",
+    "context": "Di perusahaan asuransi: seorang staf merangkum berkas klaim lama.",
+    "options": [
+      "The caretaker said",
+      "the storm",
+      "had damaged",
+      "last night"
+    ]
+  },
+  {
+    "n": 3,
+    "h": "cb7bbd67e58af5fc",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: melaporkan pertanyaan seorang operator pabrik, \"Why didn't the machine start?\"",
+    "context": "Di lantai produksi: kepala regu mengisi buku catatan gangguan.",
+    "options": [
+      "The operator asked why the machine had not start.",
+      "The operator asked why the machine had not started.",
+      "The operator asked why had not the machine started."
+    ]
+  },
+  {
+    "n": 4,
+    "h": "e04515601acb9418",
+    "format": "MCQ",
+    "prompt": "Laporan yang ditulis setahun kemudian: \"Mr. Aydin told me that he had met my assistant the day before.\" Apa ucapan asli Mr. Aydin?",
+    "context": "Di ruang arsip: seorang manajer membaca lagi catatan percakapan lamanya.",
+    "options": [
+      "\"I met your assistant yesterday.\"",
+      "\"I will meet your assistant tomorrow.\"",
+      "\"I met my assistant yesterday.\"",
+      "\"You met my assistant yesterday.\""
+    ]
+  },
+  {
+    "n": 5,
+    "h": "3581cf71bcf5a15e",
+    "format": "WHY",
+    "prompt": "Kenapa \"Mr. Abe said that he had repaired the fan\" dan \"Mr. Abe said that he would repair the fan\" berbeda arti?",
+    "context": "Di bagian pemeliharaan gedung: dua staf membandingkan dua catatan.",
+    "options": [
+      "Karena had repaired menunjuk pekerjaan yang selesai sebelum Mr. Abe berbicara, sedangkan would repair menunjuk rencana sesudah ia berbicara",
+      "Karena had repaired mengutip kata-kata asli Mr. Abe, sedangkan would repair menyampaikan pendapat si pelapor",
+      "Karena had repaired dipakai untuk satu kipas angin, sedangkan would repair dipakai untuk beberapa kipas angin"
+    ]
+  }
+]

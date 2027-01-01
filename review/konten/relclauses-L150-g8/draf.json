@@ -1,0 +1,232 @@
+[
+ {
+  "concept": "relclauses",
+  "format": "LISTEN",
+  "diff": 980,
+  "part": 2,
+  "prompt": "Dengarkan, lalu pilih kalimat yang kamu dengar.",
+  "say": "The man who called is outside.",
+  "context": "Di meja resepsionis: seorang staf berbicara kepada manajernya.",
+  "options": [
+   "The man who called is outside.",
+   "The man you called is outside."
+  ],
+  "answer": "The man who called is outside.",
+  "why": "Sesudah man terdengar who, lalu called. Who called adalah klausa relatif (relative clause, bagian kalimat yang menerangkan orang atau benda di depannya). Di sini who menjadi pelaku called, jadi pria itulah yang menelepon.",
+  "whyWrong": {
+   "The man you called is outside.": "Di pilihan ini kata sesudah man adalah you. Artinya \"pria yang kamu telepon\", jadi pelaku called adalah you. Bunyi you tidak terdengar di kalimatnya."
+  }
+ },
+ {
+  "concept": "relclauses",
+  "format": "LISTEN",
+  "diff": 1080,
+  "part": 2,
+  "prompt": "Dengarkan, lalu pilih kalimat yang kamu dengar.",
+  "say": "The manager that Anna hired is very friendly.",
+  "context": "Saat makan siang: dua karyawan membicarakan orang-orang di kantor mereka.",
+  "options": [
+   "The manager that Anna hired is very friendly.",
+   "The manager that hired Anna is very friendly."
+  ],
+  "answer": "The manager that Anna hired is very friendly.",
+  "why": "Sesudah that terdengar Anna dulu, baru hired. Di dalam klausa relatif (relative clause, bagian kalimat yang menerangkan orang atau benda di depannya) ini Anna adalah pelakunya, jadi Anna yang merekrut manajer itu.",
+  "whyWrong": {
+   "The manager that hired Anna is very friendly.": "Katanya sama, tetapi di pilihan ini hired langsung mengikuti that. Artinya \"manajer yang merekrut Anna\", dan urutan bunyi itu tidak terdengar."
+  }
+ },
+ {
+  "concept": "relclauses",
+  "format": "LISTEN",
+  "diff": 1120,
+  "part": 2,
+  "prompt": "Dengarkan, lalu pilih kalimat yang kamu dengar.",
+  "say": "That is the designer whose work is in Paris.",
+  "context": "Di sebuah pameran: dua pengunjung melihat seseorang di dekat pintu.",
+  "options": [
+   "That is the designer whose work is in Paris.",
+   "That is the designer who works in Paris."
+  ],
+  "answer": "That is the designer whose work is in Paris.",
+  "why": "Sesudah designer terdengar whose, dengan bunyi z di akhir, lalu work is. Whose adalah kata ganti relatif (relative pronoun) yang menyatakan milik, jadi yang berada di Paris adalah karya atau pekerjaan desainer itu.",
+  "whyWrong": {
+   "That is the designer who works in Paris.": "Who works berarti desainernya sendiri yang bekerja di Paris. Di pilihan ini tidak ada bunyi z sebelum kata work, dan tidak ada is sesudahnya, jadi tidak cocok dengan yang terdengar."
+  }
+ },
+ {
+  "concept": "relclauses",
+  "format": "LISTEN",
+  "diff": 1150,
+  "part": 2,
+  "prompt": "Dengarkan, lalu pilih kalimat yang kamu dengar.",
+  "say": "That is the studio where Paul is painting.",
+  "context": "Di depan sebuah gedung: dua orang berbicara tentang teman mereka.",
+  "options": [
+   "That is the studio where Paul is painting.",
+   "That is the studio that Paul is painting."
+  ],
+  "answer": "That is the studio where Paul is painting.",
+  "why": "Sesudah studio terdengar where. Where memulai klausa relatif (relative clause, bagian kalimat yang menerangkan orang atau benda di depannya) yang menerangkan tempat, jadi studio itu adalah tempat Paul melukis atau mengecat.",
+  "whyWrong": {
+   "That is the studio that Paul is painting.": "Dengan that, studio menjadi benda yang dikenai painting: \"studio yang sedang dicat atau dilukis Paul\". Bunyi that memang terdengar di awal kalimat, tetapi tidak terdengar lagi sesudah studio."
+  }
+ },
+ {
+  "concept": "relclauses",
+  "format": "LISTEN",
+  "diff": 1200,
+  "part": 2,
+  "prompt": "Dengarkan, lalu pilih kalimat yang kamu dengar.",
+  "say": "Where is the box of pens that were on the desk?",
+  "context": "Di ruang fotokopi: seorang staf bertanya kepada rekannya.",
+  "options": [
+   "Where is the box of pens that were on the desk?",
+   "Where is the box of pens that was on the desk?"
+  ],
+  "answer": "Where is the box of pens that were on the desk?",
+  "why": "Sesudah that terdengar were. Were di sini cocok dengan kata benda (noun) jamak (plural) pens, jadi klausa relatif (relative clause, bagian kalimat yang menerangkan orang atau benda di depannya) ini menerangkan pulpennya: pulpen-pulpen itulah yang tadinya di meja.",
+  "whyWrong": {
+   "Where is the box of pens that was on the desk?": "Was cocok dengan kata benda tunggal (singular), yaitu box. Artinya, kotaknya yang tadinya di meja. Bunyi was tidak terdengar sesudah that."
+  }
+ },
+ {
+  "concept": "relclauses",
+  "format": "LISTEN",
+  "diff": 960,
+  "part": 2,
+  "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+  "say": "Who is the woman who is talking to Mr. Lee?",
+  "context": "Di sebuah acara perusahaan: dua karyawan melihat ke arah pintu masuk.",
+  "options": [
+   "She's our new accountant.",
+   "He's from the Tokyo office.",
+   "Yes, they talked yesterday."
+  ],
+  "answer": "She's our new accountant.",
+  "why": "Who is the woman menanyakan siapa wanita itu. Who is talking to Mr. Lee adalah klausa relatif (relative clause, bagian kalimat yang menerangkan orang atau benda di depannya) yang menunjukkan wanita mana yang dimaksud. \"She's our new accountant\" (dia akuntan baru kami) menjelaskan siapa dia.",
+  "whyWrong": {
+   "He's from the Tokyo office.": "He dipakai untuk pria, padahal yang ditanyakan the woman. Balasan ini lebih cocok untuk pertanyaan tentang Mr. Lee.",
+   "Yes, they talked yesterday.": "Yes cocok untuk pertanyaan ya atau tidak, sedangkan pertanyaan ini dimulai dengan who. Talked mengulang talking, tetapi identitas orangnya tidak disebut."
+  }
+ },
+ {
+  "concept": "relclauses",
+  "format": "LISTEN",
+  "diff": 1000,
+  "part": 2,
+  "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+  "say": "Which laptop is the one that you use?",
+  "context": "Di ruang kerja bersama: seorang teknisi berbicara dengan seorang karyawan.",
+  "options": [
+   "The silver one by the window.",
+   "For about two years.",
+   "Yes, he is very useful."
+  ],
+  "answer": "The silver one by the window.",
+  "why": "Which laptop meminta penjawab menunjuk satu laptop. That you use adalah klausa relatif (relative clause, bagian kalimat yang menerangkan orang atau benda di depannya) yang berarti \"yang kamu pakai\". \"The silver one by the window\" (yang perak di dekat jendela) menunjuk laptop itu.",
+  "whyWrong": {
+   "For about two years.": "Balasan ini berarti \"selama kira-kira dua tahun\". Lama waktu cocok untuk how long, sedangkan which meminta pilihan benda.",
+   "Yes, he is very useful.": "Yes tidak cocok untuk pertanyaan which, dan he merujuk pada seorang pria, bukan laptop. Useful (berguna) mirip bunyi use, tetapi tidak menunjuk benda mana pun."
+  }
+ },
+ {
+  "concept": "relclauses",
+  "format": "LISTEN",
+  "diff": 1060,
+  "part": 2,
+  "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+  "say": "Do you know the man whose car is parked outside?",
+  "context": "Di lobi gedung: seorang penjaga berbicara dengan seorang penghuni.",
+  "options": [
+   "Yes, he's my neighbor.",
+   "Yes, the park opens early.",
+   "No, I came by bus."
+  ],
+  "answer": "Yes, he's my neighbor.",
+  "why": "Yang ditanyakan adalah apakah penjawab mengenal pria itu. Whose car is parked outside adalah klausa relatif (relative clause, bagian kalimat yang menerangkan orang atau benda di depannya) yang berarti \"yang mobilnya diparkir di luar\". \"Yes, he's my neighbor\" (ya, dia tetangga saya) menjawabnya, dan he merujuk pada the man.",
+  "whyWrong": {
+   "Yes, the park opens early.": "Balasan ini berarti \"ya, tamannya buka pagi-pagi\". Bunyi park mirip parked (diparkir), tetapi di sini park adalah taman, dan pria itu tidak disinggung.",
+   "No, I came by bus.": "Balasan ini menyebut kendaraan yang dipakai penjawab sendiri. Itu cocok untuk pertanyaan apakah ia datang naik mobil, bukan apakah ia mengenal seseorang."
+  }
+ },
+ {
+  "concept": "relclauses",
+  "format": "LISTEN",
+  "diff": 1050,
+  "part": 2,
+  "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+  "say": "What happened to the documents that I left on the printer?",
+  "context": "Di kantor: seorang karyawan kembali dari rapat dan berbicara dengan rekannya.",
+  "options": [
+   "I put them on your desk.",
+   "Yes, turn left at the corner.",
+   "It was a very cheap printer."
+  ],
+  "answer": "I put them on your desk.",
+  "why": "Pembicara mencari dokumennya. That I left on the printer adalah klausa relatif (relative clause, bagian kalimat yang menerangkan orang atau benda di depannya) yang berarti \"yang saya tinggalkan di atas printer\". \"I put them on your desk\" (saya menaruhnya di mejamu) menjelaskan nasib dokumen itu, dan them merujuk pada the documents.",
+  "whyWrong": {
+   "Yes, turn left at the corner.": "Di sini left berarti kiri: \"ya, belok kiri di sudut\". Bunyinya sama dengan left (meninggalkan), tetapi petunjuk jalan tidak menjelaskan dokumennya.",
+   "It was a very cheap printer.": "Balasan ini membahas harga printernya. Printer di pertanyaan menunjukkan letak dokumen, bukan hal yang ditanyakan."
+  }
+ },
+ {
+  "concept": "relclauses",
+  "format": "LISTEN",
+  "diff": 1070,
+  "part": 2,
+  "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+  "say": "Is this the restaurant where you had your birthday dinner?",
+  "context": "Di jalan pusat kota: dua teman berjalan melewati sebuah restoran.",
+  "options": [
+   "No, that one was near the station.",
+   "Yes, she was born in June.",
+   "At seven in the evening."
+  ],
+  "answer": "No, that one was near the station.",
+  "why": "Pembicara menanyakan apakah restoran ini tempat makan malam ulang tahun itu. Where you had your birthday dinner adalah klausa relatif (relative clause, bagian kalimat yang menerangkan orang atau benda di depannya) yang menerangkan tempat. \"No, that one was near the station\" (bukan, yang itu di dekat stasiun) menjawabnya, dan that one merujuk pada restoran ulang tahun itu.",
+  "whyWrong": {
+   "Yes, she was born in June.": "Balasan ini berarti \"ya, dia lahir bulan Juni\". Born berkaitan dengan birthday, tetapi she tidak merujuk pada siapa pun di pertanyaan, dan restorannya tidak dibahas.",
+   "At seven in the evening.": "Balasan ini menyebut jam, yang cocok untuk when. Where di tengah kalimat ini menerangkan restoran, dan pertanyaannya meminta kepastian ya atau tidak."
+  }
+ },
+ {
+  "concept": "relclauses",
+  "format": "LISTEN",
+  "diff": 1110,
+  "part": 2,
+  "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+  "say": "Have you met the designer who made our new logo?",
+  "context": "Di kantor pemasaran: dua rekan kerja melihat brosur terbaru.",
+  "options": [
+   "Not yet, but I like her work.",
+   "It was made in Italy.",
+   "Yes, the meeting is at nine."
+  ],
+  "answer": "Not yet, but I like her work.",
+  "why": "Yang ditanyakan adalah apakah penjawab sudah bertemu desainer itu. Who made our new logo adalah klausa relatif (relative clause, bagian kalimat yang menerangkan orang atau benda di depannya) yang berarti \"yang membuat logo baru kita\". \"Not yet, but I like her work\" (belum, tetapi saya suka karyanya) menjawabnya, dan her merujuk pada the designer.",
+  "whyWrong": {
+   "It was made in Italy.": "Balasan ini menyebut negara tempat suatu barang dibuat. Made diulang, tetapi it tidak merujuk pada desainer, dan soal pertemuan tidak dijawab.",
+   "Yes, the meeting is at nine.": "Balasan ini menyebut jam rapat. Meeting mirip met (bertemu), tetapi jadwal rapat tidak menjawab apakah penjawab sudah pernah bertemu dengan desainer itu."
+  }
+ },
+ {
+  "concept": "relclauses",
+  "format": "LISTEN",
+  "diff": 1170,
+  "part": 2,
+  "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+  "say": "The clients who are visiting tomorrow don't eat meat.",
+  "context": "Di kantor: dua staf menyiapkan kunjungan tamu.",
+  "options": [
+   "Then let's book a vegetarian restaurant.",
+   "No, he ate lunch at noon.",
+   "Yes, the visit was too short."
+  ],
+  "answer": "Then let's book a vegetarian restaurant.",
+  "why": "Ini pernyataan (statement), bukan pertanyaan. Who are visiting tomorrow adalah klausa relatif (relative clause, bagian kalimat yang menerangkan orang atau benda di depannya) yang menunjukkan klien mana yang tidak makan daging. \"Then let's book a vegetarian restaurant\" (kalau begitu, ayo pesan tempat di restoran vegetarian) menanggapi keadaan itu dengan usul.",
+  "whyWrong": {
+   "No, he ate lunch at noon.": "He merujuk pada satu pria, padahal the clients lebih dari satu orang. Jam makan siang yang sudah lewat juga tidak menanggapi kunjungan besok.",
+   "Yes, the visit was too short.": "Was menunjukkan kunjungan yang sudah selesai, sedangkan kunjungan yang dibahas baru terjadi besok (tomorrow)."
+  }
+ }
+]

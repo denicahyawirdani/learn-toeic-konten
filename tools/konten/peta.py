@@ -13,7 +13,7 @@ Posisi (level): kedalaman = rantai prasyarat terpanjang. Pita kesulitan Konsep =
 sampai +300 (maks 1550); sebaran sasaran 30% mudah, 45% sedang, 25% sulit di dalam pita itu.
 Konsep tidak boleh lebih mudah (median) daripada prasyaratnya.
 
-Urutan rekomendasi = kelas (Konsep <100 Soal, subtopik, kontras, format, kesulitan), lalu Konsep yang lebih dasar,
+Urutan rekomendasi = kelas (Konsep <150 Soal, subtopik, kontras, format, kesulitan), lalu Konsep yang lebih dasar,
 lalu kekurangan terbanyak. Teks yang dihitung sudah terisi: ____ diganti kunci, {placeholder} Templat diganti nilai baris.
 """
 import argparse, itertools, json, os, re, signal, sys
@@ -26,7 +26,7 @@ from aturan import pensiun_kah
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 UKURAN_TIKET = {"teks": 60, "LISTEN": 25}
-TARGET_MIN = 100
+TARGET_MIN = 150
 KELAS_REKOM = {"konsep": 5, "subtopik": 4, "kontras": 3, "format": 2, "kesulitan": 1}
 ALIAS_KELAS = {"adj": "adjective", "adv": "adverb", "n": "noun", "v": "verb", "prep": "preposition", "conj": "conjunction", "pron": "pronoun", "num": "number", "aux": "auxiliary verb", "det": "determiner"}
 PEMISAH = " | "  # antarbagian teks (prompt, say, pilihan, kunci), supaya pola tidak cocok melintasi dua bagian
@@ -53,6 +53,12 @@ def kedalaman(concepts):
 def pita(depth):
     lo = 850 + 25 * depth
     return lo, min(lo + 300, 1550)
+
+def pesan_posisi(konsep, diff, dp):
+    """Pesan bila diff jauh di luar pita Konsep, atau None; dp dari kedalaman()."""
+    if konsep not in dp: return None
+    lo, hi = pita(dp[konsep])
+    if diff < lo - 100 or diff > hi + 250: return f"{konsep} diff {diff} jauh di luar pita Konsep {lo}-{hi} (kedalaman {dp[konsep]})"
 
 def tier(diff, lo, hi):
     t = (hi - lo) / 3
@@ -324,7 +330,7 @@ def cmd_kamus(a, d, tak):
     print("PERHATIAN: Kamus tidak punya data frekuensi atau tingkat TOEIC, jadi urutan ini hanya heuristik; jangan menyebutnya 'paling sering'.")
     cs, dp, per = analisis(d, tak)
     voc = [(c["id"], len(per.get(c["id"], []))) for c in cs if tak.get("profil_konsep", {}).get(c["id"]) == "kosakata" or c["bab"].lower().startswith("kosakata")]
-    print("Konsep kosakata sasaran (jumlah Soal): " + ", ".join(f"{i} ({n}{', <100' if n < TARGET_MIN else ''})" for i, n in sorted(voc, key=lambda x: x[1])))
+    print("Konsep kosakata sasaran (jumlah Soal): " + ", ".join(f"{i} ({n}{', <150' if n < TARGET_MIN else ''})" for i, n in sorted(voc, key=lambda x: x[1])))
     print("Satu tiket = satu tema dari daftar ini ke SATU Konsep kosakata; kata yang makna Kamusnya beda dari pemakaian TOEIC ditulis dengan konteks yang memaksa makna Kamus.")
     for e, c in pil[:a.n]:
         print(f"  {e['w']:<18}{c:<10}{'[kurasi] ' if e['w'].lower() in pem else ''}{'[group:' + e['group'] + '] ' if e.get('group') else ''}{e['id'][:50]}")

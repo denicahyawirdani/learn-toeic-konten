@@ -1,0 +1,61 @@
+[
+  {
+    "n": 1,
+    "h": "4747462f5db7f863",
+    "concept": "wordorder",
+    "format": "LISTEN",
+    "prompt": "Dengarkan, lalu pilih kalimat yang kamu dengar.",
+    "options": [
+      "The bus from the airport goes to the hotel every hour.",
+      "The bus from the hotel goes to the airport every hour."
+    ],
+    "answer": "The bus from the airport goes to the hotel every hour.",
+    "why": "From the airport terdengar tepat sesudah the bus, jadi bus itu berangkat dari bandara. To the hotel terdengar sesudah kata kerja (verb) goes, jadi tujuannya hotel. Keterangan waktu every hour (setiap jam) ada di akhir, sesudah tempat.",
+    "whyWrong": {
+      "The bus from the hotel goes to the airport every hour.": "Kata-katanya sama dan kalimatnya benar, tetapi airport dan hotel bertukar tempat, sehingga arah perjalanannya terbalik. Di ucapan itu, kata hotel tidak terdengar tepat sesudah from the."
+    },
+    "say": "The bus from the airport goes to the hotel every hour.",
+    "part": 2,
+    "context": "Di meja informasi: seorang petugas menjelaskan jadwal bus kepada seorang tamu."
+  },
+  {
+    "n": 2,
+    "h": "db1164158eed1297",
+    "concept": "wordorder",
+    "format": "LISTEN",
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "options": [
+      "On the terrace every morning.",
+      "They usually eat eggs.",
+      "At seven in the morning."
+    ],
+    "answer": "On the terrace every morning.",
+    "why": "Where menanyakan tempat, dan on the terrace (di teras) menyebut tempat itu. Tanggapan ini juga menambahkan waktu, every morning (setiap pagi). Dalam bahasa Inggris, keterangan tempat (place) umumnya disebut dulu, baru keterangan waktu (time).",
+    "whyWrong": {
+      "They usually eat eggs.": "Eggs (telur) adalah objek (object) dari eat, yaitu makanan yang dimakan. Pertanyaannya tidak meminta nama makanan, melainkan tempat.",
+      "At seven in the morning.": "Tanggapan ini menyebut jam sarapan, jadi cocok untuk pertanyaan when. Where meminta tempat, dan di sini tidak ada tempat yang disebut."
+    },
+    "say": "Where do the hotel guests usually eat breakfast?",
+    "part": 2,
+    "context": "Di sebuah hotel: seorang pegawai baru bertanya kepada rekannya."
+  },
+  {
+    "n": 3,
+    "h": "81309d2fc43b95be",
+    "concept": "wordorder",
+    "format": "LISTEN",
+    "prompt": "Dengarkan, lalu pilih kalimat yang kamu dengar.",
+    "options": [
+      "The clerk shows the visitors the drivers' photos.",
+      "The clerk shows the drivers the visitors' photos."
+    ],
+    "answer": "The clerk shows the visitors the drivers' photos.",
+    "why": "The visitors terdengar tepat sesudah shows, jadi merekalah yang diperlihatkan sesuatu. Sesudah itu baru terdengar bendanya, the drivers' photos (foto para sopir). Pada kata kerja (verb) seperti show, orang yang menerima bisa disebut dulu sebelum bendanya, tanpa to.",
+    "whyWrong": {
+      "The clerk shows the drivers the visitors' photos.": "Visitors dan drivers bertukar tempat di sini. Artinya, para sopir yang melihat foto, dan fotonya adalah foto para tamu. Kalimatnya benar, tetapi kata drivers tidak terdengar tepat sesudah shows the."
+    },
+    "say": "The clerk shows the visitors the drivers' photos.",
+    "part": 2,
+    "context": "Di meja penerima tamu: seorang manajer menjelaskan tugas seorang petugas."
+  }
+]

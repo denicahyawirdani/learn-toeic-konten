@@ -1,0 +1,232 @@
+[
+  {
+    "concept": "modals",
+    "format": "LISTEN",
+    "diff": 960,
+    "prompt": "Dengarkan, lalu pilih kalimat yang kamu dengar.",
+    "options": [
+      "The driver must wait outside.",
+      "The driver might wait outside."
+    ],
+    "answer": "The driver must wait outside.",
+    "why": "Yang terdengar must (wajib). Kata ini adalah kata kerja bantu modal (modal verb), jadi wait sesudahnya memakai bentuk dasar (base form), tanpa -s, walaupun the driver hanya satu orang.",
+    "whyWrong": {
+      "The driver might wait outside.": "Kalimat ini memakai might (mungkin), padahal kata itu tidak diucapkan. Tata bahasanya benar, tetapi artinya sopir itu mungkin menunggu di luar."
+    },
+    "context": "Di depan kantor: seorang petugas keamanan berbicara tentang sebuah mobil yang baru datang.",
+    "say": "The driver must wait outside.",
+    "part": 2
+  },
+  {
+    "concept": "modals",
+    "format": "LISTEN",
+    "diff": 1040,
+    "prompt": "Dengarkan, lalu pilih kalimat yang kamu dengar.",
+    "options": [
+      "You shouldn't park behind the shop.",
+      "You should park behind the shop."
+    ],
+    "answer": "You shouldn't park behind the shop.",
+    "why": "Yang terdengar shouldn't, singkatan dari should not (sebaiknya tidak). Untuk membuat kalimat negatif (negative), not langsung menempel pada should, tanpa do atau does.",
+    "whyWrong": {
+      "You should park behind the shop.": "Kalimat ini memakai should tanpa bunyi n't. Tata bahasanya benar, tetapi isinya menyarankan parkir di belakang toko, dan saran itu tidak diucapkan."
+    },
+    "context": "Di sebuah toko: seorang pegawai berbicara dengan pelanggan yang membawa mobil.",
+    "say": "You shouldn't park behind the shop.",
+    "part": 2
+  },
+  {
+    "concept": "modals",
+    "format": "LISTEN",
+    "diff": 1080,
+    "prompt": "Dengarkan, lalu pilih kalimat yang kamu dengar.",
+    "options": [
+      "We could meet at the station.",
+      "We should meet at the station."
+    ],
+    "answer": "We could meet at the station.",
+    "why": "Yang terdengar could, dengan bunyi awal k. Di kalimat ini could berarti \"bisa saja\", jadi pembicara menawarkan stasiun sebagai salah satu pilihan tempat bertemu.",
+    "whyWrong": {
+      "We should meet at the station.": "Kalimat ini memakai should (sebaiknya), yang diawali bunyi sh. Bunyi awal itu tidak ada pada kalimat yang diucapkan, walaupun bagian lainnya sama."
+    },
+    "context": "Lewat telepon: dua teman membicarakan rencana perjalanan mereka.",
+    "say": "We could meet at the station.",
+    "part": 2
+  },
+  {
+    "concept": "modals",
+    "format": "LISTEN",
+    "diff": 1060,
+    "prompt": "Dengarkan, lalu pilih kalimat yang kamu dengar.",
+    "options": [
+      "She won't sign the contract.",
+      "She will sign the contract."
+    ],
+    "answer": "She won't sign the contract.",
+    "why": "Yang terdengar won't, singkatan dari will not. Artinya ia tidak akan, atau tidak mau, menandatangani kontrak itu. Sesudah won't, kata kerja (verb) sign tetap tanpa -s.",
+    "whyWrong": {
+      "She will sign the contract.": "Kalimat ini memakai will tanpa not, sehingga isinya ia akan tanda tangan. Bunyi will itu tidak diucapkan di rekaman."
+    },
+    "context": "Di ruang rapat: dua pegawai membicarakan seorang klien.",
+    "say": "She won't sign the contract.",
+    "part": 2
+  },
+  {
+    "concept": "modals",
+    "format": "LISTEN",
+    "diff": 1160,
+    "prompt": "Dengarkan, lalu pilih kalimat yang kamu dengar.",
+    "options": [
+      "Guests mustn't use the back door.",
+      "Guests must use the back door."
+    ],
+    "answer": "Guests mustn't use the back door.",
+    "why": "Yang terdengar mustn't, singkatan dari must not. Artinya dilarang: tamu tidak boleh memakai pintu belakang. Huruf t di tengah mustn't biasanya tidak dibunyikan, jadi dengarkan bunyi n sesudah s.",
+    "whyWrong": {
+      "Guests must use the back door.": "Kalimat ini memakai must tanpa not, yang berarti wajib. Isinya mengharuskan tamu lewat pintu belakang, dan itu tidak diucapkan."
+    },
+    "context": "Di hotel: seorang manajer memberi penjelasan kepada pegawai baru.",
+    "say": "Guests mustn't use the back door.",
+    "part": 2
+  },
+  {
+    "concept": "modals",
+    "format": "LISTEN",
+    "diff": 950,
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "options": [
+      "Yes, he makes great soup.",
+      "No, I can't.",
+      "The kitchen is very clean."
+    ],
+    "answer": "Yes, he makes great soup.",
+    "why": "Can your brother cook? menanyakan apakah saudara laki-lakimu bisa memasak. \"Yes, he makes great soup.\" (ya, sup buatannya enak sekali) mengiyakan dan memberi contoh kemampuannya.",
+    "whyWrong": {
+      "No, I can't.": "Kata can't memang cocok dengan can, tetapi balasan ini tentang I (saya). Yang ditanyakan adalah your brother (saudara laki-lakimu).",
+      "The kitchen is very clean.": "Kitchen (dapur) masih satu topik dengan memasak, tetapi kalimat ini memberi tahu keadaan dapur, bukan kemampuan seseorang."
+    },
+    "context": "Di pesta makan malam: dua tamu mengobrol tentang keluarga.",
+    "say": "Can your brother cook?",
+    "part": 2
+  },
+  {
+    "concept": "modals",
+    "format": "LISTEN",
+    "diff": 1000,
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "options": [
+      "Sure, it's hot in here.",
+      "It opens at nine o'clock.",
+      "The window is made of glass."
+    ],
+    "answer": "Sure, it's hot in here.",
+    "why": "Could you ..., please? adalah permintaan sopan. Sure (tentu) menyanggupi permintaan itu, lalu \"it's hot in here\" menunjukkan bahwa penjawab juga merasa ruangannya panas.",
+    "whyWrong": {
+      "It opens at nine o'clock.": "Kata opens mirip dengan open di permintaan, tetapi balasan ini menyebut jam buka, misalnya jam buka toko. Permintaan membuka jendela belum ditanggapi.",
+      "The window is made of glass.": "Kata window memang diulang, tetapi kalimat ini menjelaskan bahan jendela, yaitu kaca. Permintaannya tidak ditanggapi."
+    },
+    "context": "Di ruang kelas bahasa: seorang peserta berbicara kepada orang yang duduk di sebelahnya.",
+    "say": "Could you open the window, please?",
+    "part": 2
+  },
+  {
+    "concept": "modals",
+    "format": "LISTEN",
+    "diff": 1190,
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "options": [
+      "Mr. Lopez usually sits there.",
+      "It's at the end of May.",
+      "The desk costs ninety dollars."
+    ],
+    "answer": "Mr. Lopez usually sits there.",
+    "why": "May I ...? dipakai untuk meminta izin dengan sopan. \"Mr. Lopez usually sits there.\" (Pak Lopez biasanya duduk di situ) adalah tanggapan tidak langsung (indirect response): meja itu sudah ada pemakainya, jadi sebaiknya cari meja lain.",
+    "whyWrong": {
+      "It's at the end of May.": "May di balasan ini adalah nama bulan (Mei). Di pertanyaan, May dipakai untuk meminta izin, jadi tanggal tidak menanggapinya.",
+      "The desk costs ninety dollars.": "Kata desk memang diulang, tetapi yang disebut adalah harganya. Pembicara meminta izin memakai meja, bukan ingin membelinya."
+    },
+    "context": "Di kantor: seorang pegawai baru mencari tempat untuk bekerja.",
+    "say": "May I use this desk?",
+    "part": 2
+  },
+  {
+    "concept": "modals",
+    "format": "LISTEN",
+    "diff": 1180,
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "options": [
+      "There's a computer in the room.",
+      "Yes, he should.",
+      "The meeting is at ten."
+    ],
+    "answer": "There's a computer in the room.",
+    "why": "Should I ...? meminta saran: perlukah saya membawa laptop? \"There's a computer in the room.\" (di ruangan itu ada komputer) adalah tanggapan tidak langsung (indirect response): sudah ada komputer, jadi laptop tidak perlu dibawa.",
+    "whyWrong": {
+      "Yes, he should.": "Should memang diulang, tetapi balasan ini membicarakan he (dia, laki-laki). Yang bertanya memakai I (saya), dan tidak ada orang lain yang disebut.",
+      "The meeting is at ten.": "Kata meeting memang terdengar di pertanyaan, tetapi balasan ini menyebut jam rapat. Yang diminta adalah saran tentang membawa laptop."
+    },
+    "context": "Di koridor kantor: dua rekan kerja berbicara sebelum sebuah rapat.",
+    "say": "Should I bring my laptop to the meeting?",
+    "part": 2
+  },
+  {
+    "concept": "modals",
+    "format": "LISTEN",
+    "diff": 1040,
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "options": [
+      "Under the table by the door.",
+      "Yes, we should.",
+      "About twenty boxes."
+    ],
+    "answer": "Under the table by the door.",
+    "why": "Where (di mana) menanyakan tempat, dan should we meminta arahan. \"Under the table by the door.\" (di bawah meja dekat pintu) memberi arahan tempat yang jelas.",
+    "whyWrong": {
+      "Yes, we should.": "Pertanyaan yang dibuka dengan Where meminta tempat, jadi tidak cocok dijawab dengan Yes. Balasan ini hanya mengulang should.",
+      "About twenty boxes.": "Balasan ini menyebut jumlah kotak, yaitu sekitar dua puluh. Itu cocok untuk pertanyaan How many, bukan Where."
+    },
+    "context": "Di gudang: beberapa pegawai baru selesai menurunkan barang dari truk.",
+    "say": "Where should we put these boxes?",
+    "part": 2
+  },
+  {
+    "concept": "modals",
+    "format": "LISTEN",
+    "diff": 1100,
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "options": [
+      "No, jeans are fine.",
+      "Yes, she must.",
+      "He walks to work."
+    ],
+    "answer": "No, jeans are fine.",
+    "why": "Must we ...? menanyakan apakah sesuatu wajib. No menjawab bahwa seragam tidak wajib, lalu \"jeans are fine\" (celana jin boleh) memberi contoh pakaian yang boleh dipakai. Must pindah ke depan subjek (subject) we, tanpa do.",
+    "whyWrong": {
+      "Yes, she must.": "Must memang diulang, tetapi balasan ini tentang she (dia, perempuan). Yang ditanyakan adalah we (kami), dan tidak ada perempuan yang disebut.",
+      "He walks to work.": "Kata work memang terdengar di pertanyaan, tetapi kalimat ini memberi tahu cara seseorang pergi ke tempat kerja, bukan aturan pakaian."
+    },
+    "context": "Di hari pertama kerja: seorang pegawai baru bertanya kepada manajernya.",
+    "say": "Must we wear a uniform at work?",
+    "part": 2
+  },
+  {
+    "concept": "modals",
+    "format": "LISTEN",
+    "diff": 1090,
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "options": [
+      "Try the technician upstairs.",
+      "No, it can't.",
+      "It prints in color."
+    ],
+    "answer": "Try the technician upstairs.",
+    "why": "Who can fix ...? menanyakan orang yang mampu memperbaiki printer. \"Try the technician upstairs.\" (coba teknisi di lantai atas) menunjuk seseorang yang bisa dimintai bantuan. Sesudah can, fix tanpa -s.",
+    "whyWrong": {
+      "No, it can't.": "Who meminta seseorang, jadi tidak cocok dijawab dengan No. Kata it juga menunjuk benda, bukan orang.",
+      "It prints in color.": "Prints mirip dengan printer, tetapi kalimat ini menjelaskan bahwa hasil cetaknya berwarna. Tidak ada orang yang disebut."
+    },
+    "context": "Di kantor: seorang pegawai berdiri di depan mesin yang tidak menyala.",
+    "say": "Who can fix the printer?",
+    "part": 2
+  }
+]

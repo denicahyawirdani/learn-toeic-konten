@@ -1,0 +1,648 @@
+[
+  {
+    "n": 1,
+    "h": "321958fc63c61d58",
+    "concept": "reported",
+    "format": "MCQ",
+    "prompt": "Ucapan: Ms. Novak said, \"The train may be late tonight.\" Laporan sebulan kemudian: Ms. Novak said that the train ____ be late that night.",
+    "options": [
+      "might",
+      "might to",
+      "will",
+      "did"
+    ],
+    "answer": "might",
+    "why": "Bandingkan \"The train may be late\" (diucapkan malam itu) dengan laporan sebulan kemudian. Malamnya sudah lewat dan said berbentuk lampau (past), jadi may mundur satu langkah menjadi might. Artinya tetap \"mungkin\", dan be sesudahnya tetap bentuk dasar (base form).",
+    "whyWrong": {
+      "might to": "might to be tidak dipakai: kata bantu (auxiliary verb) jenis ini langsung diikuti bentuk dasar tanpa to.",
+      "will": "will menyatakan kepastian tentang masa depan. Ms. Novak cuma menyebut kemungkinan, dan malam itu pun sudah lewat saat dilaporkan.",
+      "did": "did be bukan susunan yang dipakai: be tidak memakai kata kerja bantu (auxiliary verb) did dalam pernyataan seperti ini."
+    },
+    "context": "Di kantor cabang: seorang staf menulis catatan tentang perjalanan dinas bulan lalu."
+  },
+  {
+    "n": 2,
+    "h": "f5063cde1ccd9724",
+    "concept": "reported",
+    "format": "MCQ",
+    "prompt": "Ucapan: Mr. Osei said, \"The new menu starts tonight.\" Laporan tiga minggu kemudian: Mr. Osei said that the new menu started ____.",
+    "options": [
+      "that night",
+      "tonight",
+      "last night",
+      "tomorrow night"
+    ],
+    "answer": "that night",
+    "why": "Kata tonight dihitung dari hari Mr. Osei berbicara. Tiga minggu kemudian, malam yang dimaksud sudah jauh di belakang, jadi pelapor menunjuknya dari jauh: that night, \"malam itu\".",
+    "whyWrong": {
+      "tonight": "tonight berarti malam di hari kalimat ini diucapkan. Karena laporannya dibuat tiga minggu kemudian, pembaca akan mengira menunya mulai pada malam laporan.",
+      "last night": "last night berarti malam sebelum laporan dibuat. Padahal Mr. Osei berbicara tiga minggu sebelumnya, jadi malam yang ditunjuk keliru.",
+      "tomorrow night": "tomorrow night menunjuk malam sesudah laporan, sedangkan started menyatakan menunya sudah mulai."
+    },
+    "context": "Di restoran hotel: manajer menyusun ringkasan kegiatan dapur."
+  },
+  {
+    "n": 3,
+    "h": "65d4494a3071ee0e",
+    "concept": "reported",
+    "format": "MCQ",
+    "prompt": "Ucapan: Ms. Duarte said, \"The factory is very busy this week.\" Laporan tiga bulan kemudian: Ms. Duarte said that the factory was very busy ____.",
+    "options": [
+      "that week",
+      "this week",
+      "next week",
+      "last week"
+    ],
+    "answer": "that week",
+    "why": "Kata this week berarti minggu saat orang berbicara. Tiga bulan kemudian minggu itu sudah lewat, jadi kata penunjuk dekat this berubah menjadi penunjuk jauh that: that week, \"minggu itu\".",
+    "whyWrong": {
+      "this week": "this week akan terbaca sebagai minggu saat laporan dibuat, padahal kesibukan pabrik itu terjadi tiga bulan sebelumnya.",
+      "next week": "next week menunjuk minggu yang belum datang, sehingga bertabrakan dengan was yang menyatakan keadaan lampau (past).",
+      "last week": "last week berarti minggu tepat sebelum laporan dibuat, sedangkan ucapan Ms. Duarte sudah berumur tiga bulan."
+    },
+    "context": "Di pabrik: bagian produksi menulis laporan triwulan."
+  },
+  {
+    "n": 4,
+    "h": "3b7be4a4f9a04702",
+    "concept": "reported",
+    "format": "MCQ",
+    "prompt": "Ucapan: The suppliers told me, \"We will send our samples to you on Monday.\" Laporan: The suppliers told me that they would send ____ on Monday.",
+    "options": [
+      "their samples to me",
+      "our samples to me",
+      "their samples to you",
+      "your samples to them"
+    ],
+    "answer": "their samples to me",
+    "why": "Tanyakan siapa pemilik barang dan siapa penerimanya dari sudut pandang pelapor. Sampelnya milik para pemasok, jadi our menjadi their. Penerimanya adalah aku yang sekarang melapor, jadi you menjadi me. Inilah penyesuaian kata ganti (pronoun).",
+    "whyWrong": {
+      "our samples to me": "our di mulut pelapor berarti sampel milik pelapor, padahal barang itu milik para pemasok.",
+      "their samples to you": "you di laporan menunjuk orang yang sedang membaca laporan, padahal para pemasok berbicara kepada pelapor.",
+      "your samples to them": "your dan them membalik arah pengiriman: sampelnya seolah milik pembaca dan dikirim kepada para pemasok."
+    },
+    "context": "Di bagian pembelian: seorang staf meneruskan pesan pemasok kepada atasannya."
+  },
+  {
+    "n": 5,
+    "h": "e2cc43bb1c112bb2",
+    "concept": "reported",
+    "format": "MCQ",
+    "prompt": "Ucapan: The guard told the visitors, \"Don't park behind the warehouse.\" Laporan: The guard told the visitors ____ behind the warehouse.",
+    "options": [
+      "not to park",
+      "don't park",
+      "not parking",
+      "didn't park"
+    ],
+    "answer": "not to park",
+    "why": "Bandingkan \"told them to park\" (disuruh parkir) dengan \"told them not to park\" (dilarang parkir). Larangan dilaporkan dengan tell + orang + not + to + kata kerja (verb) bentuk dasar (base form).",
+    "whyWrong": {
+      "don't park": "don't park adalah bentuk larangan langsung. Bentuk itu cocok di dalam tanda kutip, bukan sesudah told the visitors.",
+      "not parking": "Sesudah told the visitors, isi larangan tidak disambung dengan bentuk -ing seperti parking.",
+      "didn't park": "didn't park menceritakan bahwa seseorang tidak parkir pada masa lalu. Lagi pula, kata kerja bantu (auxiliary verb) did tidak bisa langsung mengikuti told the visitors."
+    },
+    "context": "Di gudang: petugas keamanan mencatat kejadian pagi ini."
+  },
+  {
+    "n": 6,
+    "h": "2ffa6e163cb25aca",
+    "concept": "reported",
+    "format": "MCQ",
+    "prompt": "Ucapan: Mr. Bauer asked me, \"Where do you keep the spare keys?\" Laporan: Mr. Bauer asked me where ____ the spare keys.",
+    "options": [
+      "I kept",
+      "did I keep",
+      "do you keep",
+      "kept I"
+    ],
+    "answer": "I kept",
+    "why": "Pertanyaan yang dilaporkan disusun seperti pernyataan: where + subjek (subject) + kata kerja (verb). Kata do hilang, keep mundur menjadi kept karena asked berbentuk lampau (past), dan you menjadi I karena pertanyaan itu ditujukan kepada pelapor.",
+    "whyWrong": {
+      "did I keep": "did di depan subjek adalah susunan pertanyaan langsung. Kalimat ini melaporkan pertanyaan, bukan mengajukannya.",
+      "do you keep": "do you keep menyalin ucapan asli apa adanya: susunannya masih bertanya dan you akan menunjuk pembaca laporan.",
+      "kept I": "kept I menaruh kata kerja di depan subjek. Urutan itu tidak dipakai sesudah where dalam laporan."
+    },
+    "context": "Di kantor pengelola gedung: petugas malam menulis buku catatan."
+  },
+  {
+    "n": 7,
+    "h": "f00bfffaa7d90e97",
+    "concept": "reported",
+    "format": "MCQ",
+    "prompt": "Di situs museum tertulis: \"The museum opens at nine every day.\" Laporan: The website says that the museum ____ at nine every day.",
+    "options": [
+      "opens",
+      "would open",
+      "had opened",
+      "open"
+    ],
+    "answer": "opens",
+    "why": "Bandingkan \"The website said\" dengan \"The website says\". Di sini kata kerja pelapor (reporting verb) says berbentuk sekarang (present) dan jadwalnya masih berlaku, jadi isi laporan tidak mundur. Museum itu tunggal (singular), sehingga bentuknya opens dengan -s.",
+    "whyWrong": {
+      "would open": "would open adalah bentuk mundur dari will open. Tulisan di situs tidak memakai will, dan says tidak meminta kala (tense) dimundurkan.",
+      "had opened": "had opened menunjuk kejadian yang sudah selesai sebelum suatu waktu lampau, sedangkan tulisan di situs itu tentang jadwal harian.",
+      "open": "open tanpa -s cocok untuk subjek jamak (plural), sedangkan the museum adalah satu tempat."
+    },
+    "context": "Di meja informasi hotel: petugas membacakan jadwal wisata untuk tamu."
+  },
+  {
+    "n": 8,
+    "h": "a7e187a55dc72810",
+    "concept": "reported",
+    "format": "MCQ",
+    "prompt": "The architect said ____ the lobby looked too dark.",
+    "options": [
+      "to us that",
+      "us that",
+      "us to",
+      "that to us"
+    ],
+    "answer": "to us that",
+    "why": "Bandingkan \"told us that\" dengan \"said to us that\". Kata tell langsung diikuti orang, sedangkan say memerlukan to sebelum orangnya, lalu that sebagai pembuka isi ucapan.",
+    "whyWrong": {
+      "us that": "us langsung sesudah said tidak lazim, karena say tidak langsung diikuti orang yang diajak bicara.",
+      "us to": "us to adalah pola untuk menyuruh, seperti pada told us to wait. Di sini sesudahnya ada pernyataan lengkap: the lobby looked too dark.",
+      "that to us": "that membuka isi ucapan, jadi pendengarnya tidak disisipkan sesudah that. Susunan that to us the lobby looked membuat kalimatnya kacau."
+    },
+    "context": "Di lokasi proyek: tim desain membahas hasil kunjungan."
+  },
+  {
+    "n": 9,
+    "h": "a0ad5dd76281e0e2",
+    "concept": "reported",
+    "format": "MCQ",
+    "prompt": "Mr. Farah ____ us whether we had enough chairs, so we counted them.",
+    "options": [
+      "asked",
+      "said",
+      "explained",
+      "spoke"
+    ],
+    "answer": "asked",
+    "why": "Kata whether (\"apakah\") menandai pertanyaan ya atau tidak yang dilaporkan, dan us adalah orang yang ditanya. Kata kerja pelapor (reporting verb) yang cocok untuk pertanyaan dan bisa langsung diikuti orang adalah asked.",
+    "whyWrong": {
+      "said": "said tidak langsung diikuti orang seperti us, dan umumnya dipakai untuk melaporkan pernyataan.",
+      "explained": "explained us tidak lazim karena explain memakai to sebelum orang. Artinya pun \"menjelaskan\", padahal Mr. Farah belum tahu jumlah kursinya.",
+      "spoke": "spoke berarti \"berbicara\" dan memakai to atau with sebelum orang, jadi spoke us bukan susunan yang benar."
+    },
+    "context": "Di ruang seminar: panitia menyiapkan tempat duduk peserta."
+  },
+  {
+    "n": 10,
+    "h": "b5c2e8f9acb693c9",
+    "concept": "reported",
+    "format": "MCQ",
+    "prompt": "Ucapan: Mr. Baker said, \"The lights are too bright.\" Laporan sesudah semua lampu itu diganti: Mr. Baker said that the lights ____ too bright.",
+    "options": [
+      "were",
+      "are",
+      "was",
+      "be"
+    ],
+    "answer": "were",
+    "why": "Ucapan aslinya memakai are karena lampunya masih terpasang. Saat dilaporkan, lampu itu sudah diganti dan said berbentuk lampau (past), jadi are mundur menjadi were. The lights jamak (plural), sehingga pasangannya were.",
+    "whyWrong": {
+      "are": "are menyatakan keadaan sekarang, seolah lampu lama itu masih menyilaukan. Padahal lampunya sudah diganti saat laporan dibuat.",
+      "was": "was sudah berbentuk lampau, tetapi dipakai untuk subjek tunggal (singular), sedangkan the lights lebih dari satu.",
+      "be": "be adalah bentuk dasar (base form) yang tidak berdiri sendiri sesudah the lights dalam pernyataan ini."
+    },
+    "context": "Di ruang pamer: petugas perawatan menulis riwayat perbaikan."
+  },
+  {
+    "n": 11,
+    "h": "c7365640eaf33ec3",
+    "concept": "reported",
+    "format": "MCQ",
+    "prompt": "Ucapan: Mr. Haddad asked the clerk, \"Does the store open on Sundays?\" Laporan: Mr. Haddad asked the clerk ____ on Sundays.",
+    "options": [
+      "if the store opened",
+      "did the store open",
+      "if did the store open",
+      "that the store opened"
+    ],
+    "answer": "if the store opened",
+    "why": "Pertanyaan ini dijawab ya atau tidak dan tidak punya kata tanya seperti where, jadi laporannya disambung dengan if (\"apakah\"). Sesudah itu susunannya seperti pernyataan: the store lalu opened. Kata does hilang dan tanda lampau (past) pindah ke opened.",
+    "whyWrong": {
+      "did the store open": "did the store open masih bersusunan pertanyaan langsung dan tidak punya kata penghubung (conjunction) sesudah asked the clerk.",
+      "if did the store open": "if sudah menandai pertanyaan yang dilaporkan, jadi did di depan the store membuat susunannya bertanya dua kali.",
+      "that the store opened": "that membuka laporan pernyataan. Mr. Haddad justru belum tahu apakah toko itu buka."
+    },
+    "context": "Di pusat perbelanjaan: petugas mencatat pertanyaan pengunjung."
+  },
+  {
+    "n": 12,
+    "h": "bbb624e00a7ebc83",
+    "concept": "reported",
+    "format": "MCQ",
+    "prompt": "Ucapan: Ms. Kowalski asked Mr. Lim, \"Where did you park the van?\" Laporan: Ms. Kowalski asked Mr. Lim where ____ the van.",
+    "options": [
+      "he had parked",
+      "did he park",
+      "had he parked",
+      "you had parked"
+    ],
+    "answer": "he had parked",
+    "why": "Mobil diparkir lebih dulu, baru Ms. Kowalski bertanya. Karena itu did you park mundur menjadi had parked: had + bentuk ketiga (past participle). Susunannya seperti pernyataan, he lalu had parked, dan you menjadi he karena yang ditanya Mr. Lim.",
+    "whyWrong": {
+      "did he park": "did he park sudah mengganti you, tetapi urutannya masih urutan pertanyaan langsung dengan did di depan subjek (subject).",
+      "had he parked": "had he parked sudah memakai kala (tense) yang mundur, tetapi had masih berada di depan subjek seperti pada pertanyaan langsung.",
+      "you had parked": "you akan menunjuk orang yang membaca laporan, padahal pertanyaan itu ditujukan kepada Mr. Lim."
+    },
+    "context": "Di bagian transportasi: seorang petugas menulis laporan serah terima kendaraan."
+  },
+  {
+    "n": 13,
+    "h": "427e11b7f6594c3f",
+    "concept": "reported",
+    "format": "MCQ",
+    "prompt": "Laporan yang ditulis sebulan kemudian: \"Ms. Lund said that she would meet the investors the next day.\" Apa ucapan asli Ms. Lund?",
+    "options": [
+      "\"I will meet the investors tomorrow.\"",
+      "\"I met the investors yesterday.\"",
+      "\"She will meet the investors tomorrow.\"",
+      "\"I will meet the investors today.\""
+    ],
+    "answer": "\"I will meet the investors tomorrow.\"",
+    "why": "Kembalikan tiap perubahan ke saat Ms. Lund berbicara: she kembali menjadi I, would kembali menjadi will, dan the next day kembali menjadi tomorrow. Laporan ini adalah kalimat tidak langsung (reported speech), jadi ketiganya telah disesuaikan oleh pelapor.",
+    "whyWrong": {
+      "\"I met the investors yesterday.\"": "Kalimat ini bercerita tentang pertemuan yang sudah terjadi. Dalam laporan, would dan the next day menunjuk pertemuan sesudah hari ucapan.",
+      "\"She will meet the investors tomorrow.\"": "Kata she di sini berarti Ms. Lund membicarakan orang lain, padahal laporan itu tentang rencana Ms. Lund sendiri.",
+      "\"I will meet the investors today.\"": "Kata today berarti pertemuannya di hari yang sama dengan ucapan, sedangkan the next day dalam laporan menunjuk hari sesudahnya."
+    },
+    "context": "Di arsip perusahaan: seorang asisten membaca notulen lama."
+  },
+  {
+    "n": 14,
+    "h": "88632c3cf822fa4c",
+    "concept": "reported",
+    "format": "MCQ",
+    "prompt": "Laporan: \"Mr. Silva asked me if I had the tickets.\" Apa ucapan asli Mr. Silva?",
+    "options": [
+      "\"Do you have the tickets?\"",
+      "\"Do I have the tickets?\"",
+      "\"You have the tickets.\"",
+      "\"Where are the tickets?\""
+    ],
+    "answer": "\"Do you have the tickets?\"",
+    "why": "Kata if (\"apakah\") menunjukkan bahwa ucapan aslinya pertanyaan ya atau tidak. Kata I dalam laporan adalah pelapor, yaitu orang yang ditanya, jadi dulu disebut you. Had mundur dari have, sehingga pertanyaannya memakai do.",
+    "whyWrong": {
+      "\"Do I have the tickets?\"": "Kata I di sini berarti Mr. Silva bertanya tentang dirinya sendiri, padahal I dalam laporan adalah pelapor.",
+      "\"You have the tickets.\"": "Kalimat ini pernyataan. Kata asked dan if dalam laporan menandakan bahwa Mr. Silva bertanya.",
+      "\"Where are the tickets?\"": "Kalimat ini menanyakan tempat, jadi laporannya akan memuat where, bukan if."
+    },
+    "context": "Di stasiun: rombongan kantor bersiap naik kereta."
+  },
+  {
+    "n": 15,
+    "h": "0099e1d1fe2f8738",
+    "concept": "reported",
+    "format": "ERROR",
+    "prompt": "Ucapan: Ms. Rossi told the team, \"The budget is final.\" Mana bagian yang salah? \"Ms. Rossi told to the team that the budget was final.\"",
+    "options": [
+      "told to",
+      "Ms. Rossi",
+      "the team that",
+      "the budget was final"
+    ],
+    "answer": "told to",
+    "why": "Bandingkan \"said to the team\" dengan \"told the team\". Say memerlukan to sebelum orang, sedangkan tell langsung diikuti orang. Jadi to di sini dibuang: told the team that ...",
+    "whyWrong": {
+      "Ms. Rossi": "\"Ms. Rossi\" adalah orang yang berbicara, jadi sudah tepat berada di awal kalimat.",
+      "the team that": "\"the team\" menyebut pendengarnya dan \"that\" membuka isi ucapan, jadi bagian ini sudah tepat.",
+      "the budget was final": "\"was\" sudah sesuai: is dari ucapan asli mundur ke bentuk lampau (past), dan the budget tunggal (singular)."
+    },
+    "context": "Di ruang rapat: sekretaris merapikan notulen."
+  },
+  {
+    "n": 16,
+    "h": "af882490ae8c8bcb",
+    "concept": "reported",
+    "format": "ERROR",
+    "prompt": "Ucapan: Mr. Ono asked me, \"Is the elevator working?\" Mana bagian yang salah? \"Mr. Ono asked me that the elevator was working.\"",
+    "options": [
+      "that",
+      "asked me",
+      "the elevator",
+      "was working"
+    ],
+    "answer": "that",
+    "why": "Mr. Ono bertanya, dan jawabannya ya atau tidak. Pertanyaan seperti itu dilaporkan dengan if atau whether (\"apakah\"), sedangkan that (\"bahwa\") dipakai untuk melaporkan pernyataan.",
+    "whyWrong": {
+      "asked me": "\"asked me\" sudah tepat: ask boleh langsung diikuti orang yang ditanya.",
+      "the elevator": "\"the elevator\" sudah tepat sebagai subjek (subject) dan letaknya sebelum was, seperti pada pernyataan.",
+      "was working": "\"was working\" sudah tepat: is working dari ucapan asli mundur ke bentuk lampau (past) sesudah asked."
+    },
+    "context": "Di lobi gedung: resepsionis menulis pesan untuk teknisi."
+  },
+  {
+    "n": 17,
+    "h": "0322907c63c8f46d",
+    "concept": "reported",
+    "format": "ERROR",
+    "prompt": "Ucapan: The guard told me, \"Your badge is ready.\" Mana bagian yang salah dalam laporan yang kutulis untuk atasanku? \"The guard told me that your badge was ready.\"",
+    "options": [
+      "your badge",
+      "The guard",
+      "told me that",
+      "was ready"
+    ],
+    "answer": "your badge",
+    "why": "Saat petugas berbicara, your berarti milikku. Dalam laporan yang dibaca atasanku, your akan berarti milik atasanku. Kata kepemilikan harus mengikuti sudut pandang pelapor, jadi yang benar my badge.",
+    "whyWrong": {
+      "The guard": "\"The guard\" sudah tepat karena dialah yang mengucapkan kalimat itu.",
+      "told me that": "\"told me that\" sudah tepat: tell langsung diikuti orang, lalu that membuka isi ucapan.",
+      "was ready": "\"was ready\" sudah tepat: is mundur ke bentuk lampau (past) sesudah told."
+    },
+    "context": "Di hari pertama kerja: seorang karyawan baru menulis pesan kepada atasannya."
+  },
+  {
+    "n": 18,
+    "h": "38e93cb40026325c",
+    "concept": "reported",
+    "format": "ERROR",
+    "prompt": "Ucapan: The technician said, \"I left my ladder here.\" Mana bagian yang salah dalam laporan yang dibuat dari kota lain? \"The technician said that he had left his ladder here.\"",
+    "options": [
+      "here",
+      "The technician said",
+      "he had left",
+      "his ladder"
+    ],
+    "answer": "here",
+    "why": "Kata here berarti tempat orang yang sedang berbicara. Teknisi itu berada di lokasi tangga, sedangkan pelapor ada di kota lain. Dari sana tempat itu jauh, jadi here diganti there.",
+    "whyWrong": {
+      "The technician said": "\"The technician said\" sudah tepat: say diikuti isi ucapan tanpa menyebut pendengar.",
+      "he had left": "\"he had left\" sudah tepat: I menjadi he, dan left mundur menjadi had left karena tangganya ditinggalkan sebelum ia berbicara.",
+      "his ladder": "\"his ladder\" sudah tepat: my dari ucapan asli mengikuti teknisi, yaitu his."
+    },
+    "context": "Di kantor pusat: petugas gudang melacak alat yang tertinggal."
+  },
+  {
+    "n": 19,
+    "h": "ecf34bd98a24b5da",
+    "concept": "reported",
+    "format": "ERROR",
+    "prompt": "Ucapan: The receptionist said to the guests, \"Please return your keys by noon.\" Mana bagian yang salah? \"The receptionist asked the guests return their keys by noon.\"",
+    "options": [
+      "return",
+      "asked the guests",
+      "their keys",
+      "by noon"
+    ],
+    "answer": "return",
+    "why": "Bandingkan \"asked the guests\" + permintaan dengan \"asked the guests\" + pertanyaan. Permintaan dilaporkan dengan ask + orang + to + kata kerja (verb) bentuk dasar (base form), jadi seharusnya to return.",
+    "whyWrong": {
+      "asked the guests": "\"asked the guests\" sudah tepat: ask dipakai untuk meminta dan langsung diikuti orang yang diminta.",
+      "their keys": "\"their keys\" sudah tepat: your dari ucapan asli mengikuti para tamu, jadi menjadi their.",
+      "by noon": "\"by noon\" sudah tepat: batas waktu dari ucapan asli tetap disebut sebagai tengah hari."
+    },
+    "context": "Di hotel: manajer meninjau catatan meja depan."
+  },
+  {
+    "n": 20,
+    "h": "0998db73842367e4",
+    "concept": "reported",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: melaporkan pertanyaan seorang tamu tentang lamanya tur.",
+    "options": [
+      "The guest asked how long the tour lasted.",
+      "The guest asked how long did the tour last.",
+      "The guest asked how long lasted the tour."
+    ],
+    "answer": "The guest asked how long the tour lasted.",
+    "why": "Bandingkan pertanyaan langsung \"How long does the tour last?\" dengan laporannya. Dalam laporan, sesudah how long datang subjek (subject) the tour, lalu kata kerja (verb) lasted. Kata does hilang karena kalimat ini tidak lagi bertanya.",
+    "whyWrong": {
+      "The guest asked how long did the tour last.": "\"did the tour last\" masih memakai susunan pertanyaan langsung, padahal kalimat ini melaporkan pertanyaan.",
+      "The guest asked how long lasted the tour.": "\"lasted the tour\" menaruh kata kerja di depan subjek. Urutan itu tidak dipakai sesudah how long."
+    },
+    "context": "Di agen perjalanan: petugas meneruskan pertanyaan pelanggan."
+  },
+  {
+    "n": 21,
+    "h": "48b7ba87d1737172",
+    "concept": "reported",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: melaporkan perintah pengawas kepada para pekerja.",
+    "options": [
+      "The supervisor told the workers to wear gloves.",
+      "The supervisor said the workers to wear gloves.",
+      "The supervisor told to the workers wear gloves."
+    ],
+    "answer": "The supervisor told the workers to wear gloves.",
+    "why": "Perintah \"Wear gloves\" dilaporkan dengan tell + orang + to + kata kerja (verb) bentuk dasar (base form). Orangnya the workers, lalu to wear gloves menyebut apa yang harus mereka lakukan.",
+    "whyWrong": {
+      "The supervisor said the workers to wear gloves.": "\"said the workers to wear\" tidak dipakai: say tidak langsung diikuti orang yang disuruh.",
+      "The supervisor told to the workers wear gloves.": "\"told to the workers\" menaruh to di depan orang, padahal tell langsung diikuti orang. Akibatnya wear pun kehilangan penghubungnya."
+    },
+    "context": "Di lantai produksi: petugas keselamatan menulis laporan harian."
+  },
+  {
+    "n": 22,
+    "h": "28dbd4ce5b22d1cd",
+    "concept": "reported",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: sebulan kemudian, melaporkan ucapan petugas bank Ms. Kaya, \"I can't open the safe today.\"",
+    "options": [
+      "Ms. Kaya said that she could not open the safe that day.",
+      "Ms. Kaya said that she cannot open the safe that day.",
+      "Ms. Kaya said that she could not opened the safe that day."
+    ],
+    "answer": "Ms. Kaya said that she could not open the safe that day.",
+    "why": "Harinya sudah lewat sebulan, jadi can't mundur menjadi could not dan today menjadi that day. Kata I menjadi she. Sesudah could not, kata kerja (verb) open tetap dalam bentuk dasar (base form).",
+    "whyWrong": {
+      "Ms. Kaya said that she cannot open the safe that day.": "\"cannot\" menyatakan keadaan sekarang, sedangkan \"that day\" menunjuk hari sebulan yang lalu. Keduanya bertabrakan.",
+      "Ms. Kaya said that she could not opened the safe that day.": "\"could not opened\" menandai lampau (past) dua kali. Sesudah kata bantu (auxiliary verb) could, kata kerja tidak diberi -ed."
+    },
+    "context": "Di bank: tim audit memeriksa catatan kejadian."
+  },
+  {
+    "n": 23,
+    "h": "4568c04946206f39",
+    "concept": "reported",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: melaporkan pertanyaan ya atau tidak dari seorang pembeli.",
+    "options": [
+      "The buyer asked whether the sofa came with a warranty.",
+      "The buyer asked whether did the sofa come with a warranty.",
+      "The buyer asked that the sofa came with a warranty."
+    ],
+    "answer": "The buyer asked whether the sofa came with a warranty.",
+    "why": "Pertanyaan aslinya \"Does the sofa come with a warranty?\" Laporannya memakai whether (\"apakah\"), lalu susunan pernyataan: the sofa + came. Kata does hilang, dan tanda lampau (past) ada di came.",
+    "whyWrong": {
+      "The buyer asked whether did the sofa come with a warranty.": "\"whether did the sofa come\" mencampur kata penghubung laporan dengan susunan pertanyaan langsung.",
+      "The buyer asked that the sofa came with a warranty.": "\"asked that\" membuat isinya terdengar seperti pernyataan, padahal pembeli itu ingin tahu."
+    },
+    "context": "Di toko mebel: pramuniaga mengirim pesan kepada manajer."
+  },
+  {
+    "n": 24,
+    "h": "3aba584b257f402d",
+    "concept": "reported",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: menyampaikan isi papan petunjuk yang masih terpasang.",
+    "options": [
+      "The sign says that the pool closes at ten.",
+      "The sign tells that the pool closes at ten.",
+      "The sign says us that the pool closes at ten."
+    ],
+    "answer": "The sign says that the pool closes at ten.",
+    "why": "Papan itu masih terpasang, jadi says dan closes sama-sama berbentuk sekarang (present). Say cocok di sini karena langsung diikuti that tanpa menyebut siapa pembacanya.",
+    "whyWrong": {
+      "The sign tells that the pool closes at ten.": "\"tells that\" kehilangan orang: untuk melaporkan pernyataan, tell umumnya diikuti pendengarnya dulu, misalnya us.",
+      "The sign says us that the pool closes at ten.": "\"says us\" menaruh orang langsung sesudah say, padahal say memerlukan to sebelum orang."
+    },
+    "context": "Di hotel: petugas kebersihan menjawab pertanyaan rekan barunya."
+  },
+  {
+    "n": 25,
+    "h": "c13b01ec8b6a826d",
+    "concept": "reported",
+    "format": "WHY",
+    "prompt": "Kenapa \"The guide told us not to touch the display\" memakai \"not to touch\", bukan \"don't touch\"?",
+    "options": [
+      "Karena larangan yang dilaporkan sesudah tell + orang disusun dengan not + to + kata kerja (verb) bentuk dasar (base form)",
+      "Karena pemandu itu berbicara tentang kejadian yang sudah selesai",
+      "Karena don't tidak boleh dipakai bersama touch"
+    ],
+    "answer": "Karena larangan yang dilaporkan sesudah tell + orang disusun dengan not + to + kata kerja (verb) bentuk dasar (base form)",
+    "why": "Di mulut pemandu, larangannya berbunyi \"Don't touch the display.\" Begitu dilaporkan, larangan itu menjadi isi dari told us, jadi disambung dengan to. Kata not diletakkan di depan to: not to touch.",
+    "whyWrong": {
+      "Karena pemandu itu berbicara tentang kejadian yang sudah selesai": "Larangan itu berlaku untuk tindakan sesudah pemandu berbicara, bukan tentang kejadian yang telah selesai.",
+      "Karena don't tidak boleh dipakai bersama touch": "\"Don't touch the display\" adalah larangan langsung yang benar, jadi don't dan touch bisa dipakai bersama."
+    },
+    "context": "Di museum: ketua rombongan kantor bercerita tentang kunjungannya."
+  },
+  {
+    "n": 26,
+    "h": "3cab4bdbf0a373be",
+    "concept": "reported",
+    "format": "WHY",
+    "prompt": "Kenapa \"She asked what time the store closed\" tidak memakai did, padahal ucapan aslinya \"What time does the store close?\"",
+    "options": [
+      "Karena pertanyaan yang dilaporkan disusun seperti pernyataan, jadi kata bantu (auxiliary verb) untuk bertanya tidak diperlukan",
+      "Karena close adalah kata kerja yang tidak bisa dipakai bersama did",
+      "Karena toko itu masih buka ketika ia bertanya"
+    ],
+    "answer": "Karena pertanyaan yang dilaporkan disusun seperti pernyataan, jadi kata bantu (auxiliary verb) untuk bertanya tidak diperlukan",
+    "why": "Does ada di ucapan asli karena kalimat itu bertanya langsung. Dalam laporan, bagian sesudah what time menjadi pernyataan: subjek (subject) the store lalu closed. Tanda lampau (past) sudah ada di closed.",
+    "whyWrong": {
+      "Karena close adalah kata kerja yang tidak bisa dipakai bersama did": "close bisa dipakai bersama did, misalnya \"Did the store close early?\" Jadi sifat kata close bukan penyebabnya.",
+      "Karena toko itu masih buka ketika ia bertanya": "Buka atau tutupnya toko saat itu tidak menentukan susunan kalimat. Kalimat ini membahas jam tutup, bukan keadaan toko saat itu."
+    },
+    "context": "Di pusat informasi: petugas baru belajar menulis catatan pengunjung."
+  },
+  {
+    "n": 27,
+    "h": "d9255825d4154d57",
+    "concept": "reported",
+    "format": "WHY",
+    "prompt": "Kenapa here menjadi there dalam laporan yang dibuat di kota lain?",
+    "options": [
+      "Karena here menunjuk tempat pembicara asli, sedangkan pelapor sekarang berada jauh dari tempat itu",
+      "Karena here merupakan kata yang tidak sopan dalam laporan tertulis",
+      "Karena there merupakan bentuk lampau dari here"
+    ],
+    "answer": "Karena here menunjuk tempat pembicara asli, sedangkan pelapor sekarang berada jauh dari tempat itu",
+    "why": "Bayangkan seseorang di Surabaya berkata \"The files are here.\" Bila kamu melaporkannya dari Jakarta dengan here, orang akan mencari berkasnya di Jakarta. Dengan there, tempat yang dimaksud tetap Surabaya.",
+    "whyWrong": {
+      "Karena here merupakan kata yang tidak sopan dalam laporan tertulis": "here adalah kata biasa yang netral. Kesopanan tidak ada hubungannya dengan perubahan ini.",
+      "Karena there merupakan bentuk lampau dari here": "here dan there adalah kata keterangan tempat (adverb of place). Keduanya tidak punya bentuk lampau (past) seperti kata kerja (verb)."
+    },
+    "context": "Di kantor cabang: dua staf membahas isi laporan."
+  },
+  {
+    "n": 28,
+    "h": "e1abfb042b98bf28",
+    "concept": "reported",
+    "format": "WHY",
+    "prompt": "Ucapan aslinya \"The elevator stopped.\" Kenapa laporannya bisa berbunyi \"The clerk said that the elevator had stopped\"?",
+    "options": [
+      "Karena lift itu berhenti lebih dulu daripada saat petugas berbicara, dan had stopped menandai urutan itu",
+      "Karena lift itu masih berhenti pada saat laporan dibaca",
+      "Karena petugas itu memiliki lift tersebut"
+    ],
+    "answer": "Karena lift itu berhenti lebih dulu daripada saat petugas berbicara, dan had stopped menandai urutan itu",
+    "why": "Ada dua kejadian lampau (past): lift berhenti, lalu petugas berbicara. Said menandai kejadian kedua. Untuk menandai yang lebih awal, dipakai had + bentuk ketiga (past participle): had stopped. Inilah lampau sempurna (past perfect).",
+    "whyWrong": {
+      "Karena lift itu masih berhenti pada saat laporan dibaca": "had stopped tidak menyatakan keadaan pada saat laporan dibaca. Lift itu bisa saja sudah berjalan lagi.",
+      "Karena petugas itu memiliki lift tersebut": "had di sini adalah kata bantu (auxiliary verb) bagi stopped, bukan had yang berarti \"memiliki\"."
+    },
+    "context": "Di kantor pengelola gedung: staf membaca laporan gangguan."
+  },
+  {
+    "n": 29,
+    "h": "3454cd47bf891d7d",
+    "concept": "reported",
+    "format": "WHY",
+    "prompt": "Kenapa \"The notice says that the office is closed\" memakai is, bukan was, untuk pengumuman yang masih berlaku?",
+    "options": [
+      "Karena kata kerja pelapor (reporting verb) says berbentuk sekarang (present), jadi isi laporan tidak perlu mundur",
+      "Karena pengumuman ditulis oleh kantor, bukan oleh orang",
+      "Karena the office merupakan kata benda (noun) tunggal (singular)"
+    ],
+    "answer": "Karena kata kerja pelapor (reporting verb) says berbentuk sekarang (present), jadi isi laporan tidak perlu mundur",
+    "why": "Bandingkan \"The notice said ...\" yang bercerita dari masa lalu dengan \"The notice says ...\" yang menyampaikan isi pengumuman saat ini. Pada kalimat kedua tidak ada jarak waktu, jadi is dari pengumuman asli tetap is.",
+    "whyWrong": {
+      "Karena pengumuman ditulis oleh kantor, bukan oleh orang": "Siapa penulisnya tidak menentukan kala (tense). \"The notice said that the office was closed\" juga bisa dipakai untuk pengumuman kantor.",
+      "Karena the office merupakan kata benda (noun) tunggal (singular)": "Tunggal memang cocok dengan is, tetapi was juga dipakai untuk tunggal. Jadi jumlah kantor tidak menjelaskan pilihan antara keduanya."
+    },
+    "context": "Di depan kantor layanan: seorang kurir menelepon rekannya."
+  },
+  {
+    "n": 30,
+    "h": "16cf0581b98983f1",
+    "concept": "reported",
+    "format": "WHY",
+    "prompt": "Kenapa \"said to me that\" memakai to, sedangkan \"told me that\" tidak?",
+    "options": [
+      "Karena say memerlukan to sebelum pendengar, sedangkan tell langsung diikuti pendengarnya",
+      "Karena said dipakai untuk atasan dan told dipakai untuk bawahan",
+      "Karena told berbentuk sekarang, sedangkan said berbentuk lampau"
+    ],
+    "answer": "Karena say memerlukan to sebelum pendengar, sedangkan tell langsung diikuti pendengarnya",
+    "why": "Lihat isi yang langsung mengikuti kata kerjanya (verb). Say diikuti ucapan: said that the room was ready. Tell diikuti orang: told me. Bila pendengar ingin disebut bersama say, orang itu dimasukkan lewat to: said to me.",
+    "whyWrong": {
+      "Karena said dipakai untuk atasan dan told dipakai untuk bawahan": "Jabatan pendengar tidak menentukan pilihan ini. \"I told my manager that ...\" dan \"My manager said to me that ...\" sama-sama wajar.",
+      "Karena told berbentuk sekarang, sedangkan said berbentuk lampau": "told dan said sama-sama berbentuk lampau (past), masing-masing dari tell dan say. Jadi waktu bukan pembedanya."
+    },
+    "context": "Di ruang pelatihan: peserta membahas contoh notulen."
+  },
+  {
+    "n": 31,
+    "h": "ff956baacce41dd8",
+    "concept": "reported",
+    "format": "WHY",
+    "prompt": "Ucapan aslinya \"My train is late.\" Kenapa laporannya berbunyi \"Ms. Berg said that her train was late\" dengan her?",
+    "options": [
+      "Karena my merujuk pada Ms. Berg yang berbicara, dan pelapor menyebut Ms. Berg sebagai orang lain",
+      "Karena my tidak boleh dipakai sesudah kata that",
+      "Karena keretanya sudah berangkat ketika laporan dibuat"
+    ],
+    "answer": "Karena my merujuk pada Ms. Berg yang berbicara, dan pelapor menyebut Ms. Berg sebagai orang lain",
+    "why": "Kalau pelapor tetap memakai my, keretanya menjadi kereta pelapor. Pemiliknya tetap Ms. Berg, jadi dari sudut pandang pelapor kata kepemilikan (possessive) itu menjadi her.",
+    "whyWrong": {
+      "Karena my tidak boleh dipakai sesudah kata that": "\"I said that my train was late\" adalah kalimat yang benar, jadi my bisa muncul sesudah that.",
+      "Karena keretanya sudah berangkat ketika laporan dibuat": "Keberangkatan kereta berkaitan dengan waktu, sedangkan my dan her menyatakan pemilik."
+    },
+    "context": "Di kantor: seorang asisten memberi tahu tim soal rapat yang tertunda."
+  },
+  {
+    "n": 32,
+    "h": "2ef7e7961edc0649",
+    "concept": "reported",
+    "format": "WHY",
+    "prompt": "Kenapa if dalam \"She asked if the café was open\" tidak diterjemahkan \"jika\"?",
+    "options": [
+      "Karena if di sini membuka pertanyaan ya atau tidak yang dilaporkan, jadi artinya \"apakah\"",
+      "Karena café adalah nama tempat, bukan nama orang",
+      "Karena if berarti \"jika\" bila berada di awal kalimat saja"
+    ],
+    "answer": "Karena if di sini membuka pertanyaan ya atau tidak yang dilaporkan, jadi artinya \"apakah\"",
+    "why": "Bandingkan \"We will eat there if the café is open\" (jika kafenya buka) dengan \"She asked if the café was open\" (ia bertanya apakah kafenya buka). Sesudah asked, if menyambung isi pertanyaan \"Is the café open?\" dan bisa diganti whether.",
+    "whyWrong": {
+      "Karena café adalah nama tempat, bukan nama orang": "Jenis kata benda (noun) sesudah if tidak mengubah arti if. \"If the café is open\" pada kalimat syarat tetap berarti \"jika\".",
+      "Karena if berarti \"jika\" bila berada di awal kalimat saja": "Letak bukan penentunya. Pada \"We will eat there if the café is open\", if ada di tengah kalimat dan tetap berarti \"jika\"."
+    },
+    "context": "Di ruang istirahat: dua rekan kerja membahas isi pesan singkat."
+  }
+]

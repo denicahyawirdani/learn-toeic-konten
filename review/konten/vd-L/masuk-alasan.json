@@ -1,0 +1,224 @@
+[
+  {
+    "n": 1,
+    "h": "189396667c1b4e55",
+    "concept": "vocab_dining",
+    "format": "LISTEN",
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "options": [
+      "Of course. Cash or credit card?",
+      "No, he is the chef.",
+      "The dessert is very sweet."
+    ],
+    "answer": "Of course. Cash or credit card?",
+    "why": "Bill di restoran berarti tagihan, yaitu catatan jumlah yang harus dibayar. Could we have the bill, please? berarti tamu meminta tagihannya. Of course. Cash or credit card? (Tentu. Tunai atau kartu kredit?) menyetujui permintaan itu, lalu menanyakan cara membayarnya.",
+    "whyWrong": {
+      "No, he is the chef.": "Artinya \"Bukan, dia kokinya.\" Kalimat ini memberi tahu pekerjaan seseorang, padahal tamu meminta bill (tagihan) dan tidak menanyakan siapa pun. He (dia laki-laki) juga tidak merujuk ke siapa pun di permintaan itu.",
+      "The dessert is very sweet.": "Artinya \"Pencuci mulutnya sangat manis.\" Kalimat ini terdengar cocok karena masih tentang restoran, tetapi isinya rasa makanan. Permintaan tamu untuk mendapat bill (tagihan) tidak ditanggapi."
+    },
+    "context": "Di restoran: seorang tamu berbicara kepada pelayan.",
+    "say": "Could we have the bill, please?",
+    "part": 2
+  },
+  {
+    "n": 2,
+    "h": "af787780f13c633a",
+    "concept": "vocab_dining",
+    "format": "LISTEN",
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "options": [
+      "The mushroom soup has no meat in it.",
+      "The chicken soup is very good.",
+      "The vegetarian is at table two."
+    ],
+    "answer": "The mushroom soup has no meat in it.",
+    "why": "Appetizer adalah hidangan pembuka, dan vegetarian adalah orang yang tidak makan daging. Jadi penanya mencari hidangan pembuka tanpa daging. The mushroom soup has no meat in it. (Sup jamurnya tidak mengandung daging.) menyebut hidangan yang bisa menjadi pembuka dan cocok untuk orang itu.",
+    "whyWrong": {
+      "The chicken soup is very good.": "Artinya \"Sup ayamnya enak sekali.\" Sup memang bisa menjadi appetizer (hidangan pembuka), tetapi chicken (ayam) adalah daging. Penanya mencari hidangan untuk vegetarian, yaitu orang yang tidak makan daging.",
+      "The vegetarian is at table two.": "Artinya \"Orang vegetarian itu ada di meja dua.\" Kalimat ini mengulang kata vegetarian, tetapi memberi tahu tempat duduk seseorang. Pertanyaan which appetizer (hidangan pembuka yang mana) meminta nama hidangan."
+    },
+    "context": "Di sebuah restoran: seorang tamu bertanya tentang isi menu kepada pelayan.",
+    "say": "Which appetizer is good for a vegetarian?",
+    "part": 2
+  },
+  {
+    "n": 3,
+    "h": "c3e9e63068b44ad8",
+    "concept": "vocab_dining",
+    "format": "LISTEN",
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "options": [
+      "A local restaurant, and the food is great.",
+      "On the last Friday in December.",
+      "In the main hall, near the entrance."
+    ],
+    "answer": "A local restaurant, and the food is great.",
+    "why": "Cater berarti menyediakan makanan dan minuman untuk acara, dan who menanyakan siapa. Jadi yang ditanyakan adalah pihak yang menyediakan makanan untuk jamuan kantor. A local restaurant, and the food is great. (Sebuah restoran setempat, dan makanannya enak sekali.) menyebut pihak itu.",
+    "whyWrong": {
+      "On the last Friday in December.": "Artinya \"Pada hari Jumat terakhir di bulan Desember.\" Ini menjawab pertanyaan when (kapan). Pertanyaannya memakai who (siapa), yaitu siapa yang menyediakan makanannya.",
+      "In the main hall, near the entrance.": "Artinya \"Di aula utama, dekat pintu masuk.\" Ini menjawab pertanyaan where (di mana), misalnya tempat banquet (jamuan makan besar yang resmi) diadakan. Siapa yang menyediakan makanannya tidak disebut."
+    },
+    "context": "Di kantor: dua karyawan membicarakan acara makan perusahaan.",
+    "say": "Who caters your office banquets?",
+    "part": 2
+  },
+  {
+    "n": 4,
+    "h": "fc89df7c95740eb9",
+    "concept": "vocab_dining",
+    "format": "LISTEN",
+    "prompt": "Who most likely is the woman?",
+    "options": [
+      "A server",
+      "A chef",
+      "A diner",
+      "A supplier"
+    ],
+    "answer": "A server",
+    "why": "Wanita itu memberikan menu (\"Here are the menus.\"), menawarkan minuman, dan berkata \"I can bring the juice and the soup now.\" Orang yang melayani tamu dan membawa makanan ke meja di restoran disebut server (pelayan).",
+    "whyWrong": {
+      "A chef": "Chef adalah koki, orang yang memasak. Wanita itu memang membicarakan sup dan kue, tetapi yang ia lakukan adalah memberi menu dan membawa minuman ke meja (\"I can bring the juice and the soup now.\"), bukan memasak.",
+      "A diner": "Diner di sini berarti orang yang makan di restoran. Yang memilih makanan di percakapan ini adalah pria itu (\"two bowls of soup, please\"), sedangkan wanita itu melayaninya.",
+      "A supplier": "Supplier adalah pemasok, yaitu orang atau perusahaan yang menjual barang, misalnya sayur, ke restoran. Wanita itu berbicara kepada tamu dan memberinya menu (\"Here are the menus.\"), bukan menjual bahan ke restoran."
+    },
+    "transkrip": [
+      "Woman: Good evening. Here are the menus. Would you like something to drink?",
+      "Man: Yes, two glasses of orange juice, please. My client is still in the parking lot.",
+      "Woman: Of course. And would you like an appetizer? The tomato soup is very popular.",
+      "Man: That sounds good. Are there any nuts in it? My client is allergic to nuts.",
+      "Woman: No, the soup is safe. But please be careful with the desserts. The chocolate cake has nuts in it.",
+      "Man: Thank you. Then two bowls of soup, please, and fresh fruit for dessert.",
+      "Woman: Great. I can bring the juice and the soup now.",
+      "Man: The juice is fine now, but please bring the soup in ten minutes. I want to wait for my client."
+    ]
+  },
+  {
+    "n": 5,
+    "h": "04d115f0362cc156",
+    "concept": "vocab_dining",
+    "format": "LISTEN",
+    "prompt": "What is the problem with the chocolate cake?",
+    "options": [
+      "One of its ingredients is unsafe for the client.",
+      "It is too expensive for the man.",
+      "It is not available this evening.",
+      "It is not sweet enough for a dessert."
+    ],
+    "answer": "One of its ingredients is unsafe for the client.",
+    "why": "Pria itu berkata \"My client is allergic to nuts.\" (Klien saya alergi kacang), dan wanita itu berkata \"The chocolate cake has nuts in it.\" Kacang adalah salah satu ingredient (bahan makanan) kue itu, jadi kue itu tidak aman untuk klien tersebut.",
+    "whyWrong": {
+      "It is too expensive for the man.": "Expensive berarti mahal. Harga kue tidak dibicarakan. Yang disebut tentang kue itu adalah isinya: \"The chocolate cake has nuts in it.\" (Kue cokelatnya mengandung kacang.)",
+      "It is not available this evening.": "Not available berarti tidak tersedia. Wanita itu tidak berkata kuenya habis. Ia meminta tamunya berhati-hati karena kue itu mengandung kacang (\"has nuts in it\").",
+      "It is not sweet enough for a dessert.": "Artinya kue itu kurang manis untuk menjadi dessert (pencuci mulut). Rasa manis kue tidak disebut. Wanita itu membicarakan kacang di dalamnya: \"The chocolate cake has nuts in it.\""
+    },
+    "transkrip": [
+      "Woman: Good evening. Here are the menus. Would you like something to drink?",
+      "Man: Yes, two glasses of orange juice, please. My client is still in the parking lot.",
+      "Woman: Of course. And would you like an appetizer? The tomato soup is very popular.",
+      "Man: That sounds good. Are there any nuts in it? My client is allergic to nuts.",
+      "Woman: No, the soup is safe. But please be careful with the desserts. The chocolate cake has nuts in it.",
+      "Man: Thank you. Then two bowls of soup, please, and fresh fruit for dessert.",
+      "Woman: Great. I can bring the juice and the soup now.",
+      "Man: The juice is fine now, but please bring the soup in ten minutes. I want to wait for my client."
+    ]
+  },
+  {
+    "n": 6,
+    "h": "ea151f86e593839f",
+    "concept": "vocab_dining",
+    "format": "LISTEN",
+    "prompt": "What does the man want the woman to do with the appetizer?",
+    "options": [
+      "Serve it a little later",
+      "Serve it with the dessert",
+      "Replace it with a salad",
+      "Remove it from the bill"
+    ],
+    "answer": "Serve it a little later",
+    "why": "Appetizer (hidangan pembuka) di percakapan ini adalah sup tomat. Pria itu berkata \"please bring the soup in ten minutes\" karena ia mau menunggu kliennya. Jadi ia ingin supnya disajikan (serve) sedikit lebih lambat, bukan sekarang.",
+    "whyWrong": {
+      "Serve it with the dessert": "Artinya menyajikannya bersama pencuci mulut. Pria itu memang meminta buah segar untuk dessert (pencuci mulut), tetapi waktu untuk supnya ia sebut sendiri: \"in ten minutes\" (sepuluh menit lagi).",
+      "Replace it with a salad": "Artinya menggantinya dengan salad. Salad tidak disebut di percakapan ini. Pria itu tetap memilih sup: \"two bowls of soup, please\" (dua mangkuk sup).",
+      "Remove it from the bill": "Artinya menghapusnya dari tagihan (bill). Tagihan tidak dibicarakan karena mereka baru memilih makanan. Permintaan pria itu tentang waktu: \"please bring the soup in ten minutes\"."
+    },
+    "transkrip": [
+      "Woman: Good evening. Here are the menus. Would you like something to drink?",
+      "Man: Yes, two glasses of orange juice, please. My client is still in the parking lot.",
+      "Woman: Of course. And would you like an appetizer? The tomato soup is very popular.",
+      "Man: That sounds good. Are there any nuts in it? My client is allergic to nuts.",
+      "Woman: No, the soup is safe. But please be careful with the desserts. The chocolate cake has nuts in it.",
+      "Man: Thank you. Then two bowls of soup, please, and fresh fruit for dessert.",
+      "Woman: Great. I can bring the juice and the soup now.",
+      "Man: The juice is fine now, but please bring the soup in ten minutes. I want to wait for my client."
+    ]
+  },
+  {
+    "n": 7,
+    "h": "49cd09dfb131bdca",
+    "concept": "vocab_dining",
+    "format": "LISTEN",
+    "prompt": "What is the message mainly about?",
+    "options": [
+      "A room for a formal company dinner",
+      "A delivery of lunch to an office",
+      "A new recipe from the restaurant's chef",
+      "A complaint about a restaurant bill"
+    ],
+    "answer": "A room for a formal company dinner",
+    "why": "Pembicara berkata \"This message is about your company banquet on Friday evening\". Banquet adalah jamuan makan besar yang resmi, jadi sama maksudnya dengan formal company dinner. Isi pesan selanjutnya membandingkan dua ruangan untuk acara itu: dining room (ruang makan) dan garden hall (aula taman).",
+    "whyWrong": {
+      "A delivery of lunch to an office": "Artinya pengantaran makan siang ke kantor. Acara di pesan ini berlangsung di restoran pada malam hari (\"on Friday evening\"), dan yang dibicarakan adalah ruangannya, bukan pengantaran makanan.",
+      "A new recipe from the restaurant's chef": "Recipe adalah resep, yaitu petunjuk memasak. Resep dan koki tidak disebut di pesan ini. Pembicara membicarakan reservation (pemesanan tempat) untuk enam puluh tamu.",
+      "A complaint about a restaurant bill": "Artinya keluhan tentang tagihan restoran. Tidak ada yang mengeluhkan tagihan. Harga disebut sekali saja, untuk memberi tahu bahwa harganya tetap: \"The price is the same\"."
+    },
+    "transkrip": [
+      "Speaker: Hello, Ms. Carter. This is Daniel from the Lakeside Restaurant. This message is about your company banquet on Friday evening. Your reservation is for sixty guests, but our dining room has space for only forty. The good news is that our garden hall is available that night, and it has space for eighty. The price is the same, and coffee is complimentary for all your guests. Please send us an email before Wednesday to confirm the new room. Thank you."
+    ]
+  },
+  {
+    "n": 8,
+    "h": "fa7b677380d238e8",
+    "concept": "vocab_dining",
+    "format": "LISTEN",
+    "prompt": "What is the problem with the dining room?",
+    "options": [
+      "It does not accommodate all the guests.",
+      "It is closed on Friday evening.",
+      "It is more expensive than the garden hall.",
+      "It is too far from the kitchen."
+    ],
+    "answer": "It does not accommodate all the guests.",
+    "why": "Accommodate di sini berarti cukup luas untuk menampung orang. Pembicara berkata pemesanannya untuk enam puluh tamu (\"sixty guests\"), \"but our dining room has space for only forty\". Ruang makan itu cukup untuk empat puluh orang, jadi tidak semua tamu bisa masuk.",
+    "whyWrong": {
+      "It is closed on Friday evening.": "Artinya ruang itu tutup pada Jumat malam. \"Friday evening\" memang disebut, tetapi sebagai waktu acaranya. Masalah ruang makan yang disebut adalah ukurannya: \"has space for only forty\".",
+      "It is more expensive than the garden hall.": "Artinya ruang itu lebih mahal daripada aula taman. Pembicara berkata \"The price is the same\" (harganya sama), jadi tidak ada perbedaan harga antara kedua ruangan.",
+      "It is too far from the kitchen.": "Artinya ruang itu terlalu jauh dari dapur. Dapur tidak disebut di pesan ini. Yang disebut adalah tempatnya kurang untuk enam puluh tamu: \"has space for only forty\"."
+    },
+    "transkrip": [
+      "Speaker: Hello, Ms. Carter. This is Daniel from the Lakeside Restaurant. This message is about your company banquet on Friday evening. Your reservation is for sixty guests, but our dining room has space for only forty. The good news is that our garden hall is available that night, and it has space for eighty. The price is the same, and coffee is complimentary for all your guests. Please send us an email before Wednesday to confirm the new room. Thank you."
+    ]
+  },
+  {
+    "n": 9,
+    "h": "a2ee06e95291363d",
+    "concept": "vocab_dining",
+    "format": "LISTEN",
+    "prompt": "What is free for the guests?",
+    "options": [
+      "A beverage",
+      "An appetizer",
+      "A dessert",
+      "A parking space"
+    ],
+    "answer": "A beverage",
+    "why": "Pembicara berkata \"coffee is complimentary for all your guests\". Complimentary di sini berarti diberikan gratis, dan coffee (kopi) termasuk beverage (minuman). Jadi yang gratis untuk tamu adalah minuman.",
+    "whyWrong": {
+      "An appetizer": "Appetizer adalah hidangan pembuka, misalnya sup kecil. Hidangan pembuka tidak disebut di pesan ini. Yang disebut complimentary (gratis) adalah coffee (kopi), dan kopi adalah minuman.",
+      "A dessert": "Dessert adalah pencuci mulut, misalnya kue. Kopi memang sering diminum sesudah makan, tetapi kopi adalah minuman, bukan pencuci mulut. Pesannya berbunyi \"coffee is complimentary\".",
+      "A parking space": "Artinya tempat parkir. Kata space memang terdengar di pesan ini, tetapi maksudnya tempat untuk tamu di dalam ruangan (\"space for eighty\"). Parkir tidak disebut."
+    },
+    "transkrip": [
+      "Speaker: Hello, Ms. Carter. This is Daniel from the Lakeside Restaurant. This message is about your company banquet on Friday evening. Your reservation is for sixty guests, but our dining room has space for only forty. The good news is that our garden hall is available that night, and it has space for eighty. The price is the same, and coffee is complimentary for all your guests. Please send us an email before Wednesday to confirm the new room. Thank you."
+    ]
+  }
+]

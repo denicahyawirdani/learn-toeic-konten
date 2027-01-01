@@ -34,3 +34,20 @@ Buang butir yang mengandung pola ini kecuali pilihan lainnya dibuat jelas salah.
 - ERROR: bagian palsu seperti "(tidak ada)" jangan dibuat; setiap bagian harus potongan kalimat nyata. Pastikan hanya satu bagian yang salah.
 - Dua pilihan yang sama maknanya setelah ditulis ulang (mis. `a lot of` / `lots of`).
 - Pilihan salah yang ternyata benar karena subjek atau waktu di kalimat berbeda dari yang kamu kira. Baca ulang tiap pilihan salah dengan kalimat penuh.
+
+## Temuan dari peninjauan kurikulum (2026-12)
+- `projects manager` dan `markets report` sah sebagai kata benda majemuk; jangan jadikan pengecoh bentuk jamak yang bisa diterima. Pakai bentuk yang jelas bertentangan dengan kata kerja atau subjek di kalimat (mis. `project managers` dengan `is`).
+- `The museum is open all day except Monday`: `all` dan `every` sama-sama wajar; ganti pengecoh dengan bentuk yang jelas salah (mis. `few` + `day` tunggal).
+- `However` dan `As a result` tanpa petunjuk logika yang tegas: pastikan kalimat sebelumnya memaksa hubungan sebab (mis. 'cannot hold more cars') sebelum memakai konjungsi pengecoh.
+- `replace` dan `repair` pada laptop rusak: keduanya masuk akal di meja layanan; pakai pengecoh yang jelas tidak relevan (mis. `recycle`).
+- Deskripsi foto yang menyebut 'pagar' dan kalimat dengan `gate` membuat pengecoh bisa dibela; samakan kosakata gambar dengan kalimat.
+- Pasangan 'pilih kalimat yang kamu dengar' hanya sah bila kedua pilihan benar secara tata bahasa dan kunci ditentukan oleh `say`; peninjau buta harus memilih lewat `say`.
+- Part 2: balasan yang diawali `Yes` bisa tetap tidak menjawab; pastikan pengecoh tidak terbaca sebagai jawaban tidak langsung yang sopan.
+
+## Temuan dari peninjauan Insight (2026-12)
+- Insight: tulis istilah tata bahasa Indonesia dengan padanan Inggris pada pemakaian pertamanya, termasuk label peran `marks` (objek, pelengkap, keterangan, pewatas) sebelum dipakai; peninjau buta paling sering menemukan ini.
+- Insight: jangan menyebut deretan bentuk kata kerja (send, sent, sent) walau dalam kalimat; itu tabel V1/V2/V3 yang dilarang. Tunjukkan beda bentuk lewat dua kalimat contoh.
+- Insight: tempat atau waktu sesudah be ditandai `a` di seluruh buku (S-V-A); keadaan seperti `on sale`, `out of order`, `on leave` ditandai `c`. Jelaskan bahwa bagian ini tidak bisa dilepas.
+- Insight: tandai frasa nomina utuh pada `marks`; jangan menandai artikel atau angka sendirian sebagai subjek atau objek.
+- Insight: terjemahan "akan sedang" dan "akan sudah" tidak alami; pakai "pukul 3 besok dia sedang ..." dan "saat ..., sudah ...".
+- Insight: klaim "kata kerja X selalu butuh objek/tempat" hampir selalu punya pengecualian (finish, place an order); tulis "umumnya".

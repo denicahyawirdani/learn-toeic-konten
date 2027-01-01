@@ -1,0 +1,98 @@
+[
+  {
+    "concept": "wordclass",
+    "format": "LISTEN",
+    "diff": 950,
+    "prompt": "Dengarkan, lalu pilih kalimat yang kamu dengar.",
+    "options": [
+      "Ms. Park drives carefully.",
+      "Ms. Park is a careful driver."
+    ],
+    "answer": "Ms. Park drives carefully.",
+    "why": "Yang terdengar adalah drives carefully. Drives (mengemudi) adalah kata kerja (verb), dan carefully (dengan hati-hati) adalah kata keterangan (adverb) yang menjelaskan cara mengemudinya.",
+    "whyWrong": {
+      "Ms. Park is a careful driver.": "Kalimat ini benar dan artinya mirip, tetapi susunannya lain: careful (hati-hati) adalah kata sifat (adjective) yang menjelaskan kata benda (noun) driver (sopir). Bunyi is a careful driver tidak ada di ucapan itu."
+    },
+    "say": "Ms. Park drives carefully.",
+    "part": 2,
+    "context": "Di kantor perusahaan bus: dua pegawai membicarakan seorang rekan."
+  },
+  {
+    "concept": "wordclass",
+    "format": "LISTEN",
+    "diff": 1090,
+    "prompt": "Dengarkan, lalu pilih kalimat yang kamu dengar.",
+    "options": [
+      "The florist wraps flowers beautifully.",
+      "The florist wraps beautiful flowers."
+    ],
+    "answer": "The florist wraps flowers beautifully.",
+    "why": "Kata terakhir yang terdengar adalah beautifully (dengan indah). Kata ini adalah kata keterangan (adverb) dan menjelaskan kata kerja (verb) wraps, yaitu cara penjual bunga itu membungkus. Jadi yang indah adalah hasil kerjanya saat membungkus.",
+    "whyWrong": {
+      "The florist wraps beautiful flowers.": "Di sini beautiful (indah) ada di depan flowers. Beautiful adalah kata sifat (adjective) yang menjelaskan kata benda (noun) flowers, jadi yang dipuji bunganya. Kalimatnya benar, tetapi beautiful flowers tidak diucapkan."
+    },
+    "say": "The florist wraps flowers beautifully.",
+    "part": 2,
+    "context": "Di sebuah toko bunga: pemilik toko membicarakan pegawainya dengan seorang teman."
+  },
+  {
+    "concept": "wordclass",
+    "format": "LISTEN",
+    "diff": 1020,
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "options": [
+      "Very carefully, with a big map.",
+      "The plan is on the desk.",
+      "They are long trips."
+    ],
+    "answer": "Very carefully, with a big map.",
+    "why": "Di pertanyaan ini plan berarti merencanakan, jadi ia kata kerja (verb). How menanyakan cara Mr. Chen melakukannya. Very carefully (dengan sangat hati-hati) memakai kata keterangan (adverb) carefully untuk menyebut cara itu, lalu with a big map menyebut alatnya.",
+    "whyWrong": {
+      "The plan is on the desk.": "Sesudah the, plan menamai sebuah benda, yaitu rencana, jadi ia kata benda (noun). Kalimat ini memberi tahu letak rencana itu, padahal yang ditanyakan adalah cara Mr. Chen melakukan sesuatu.",
+      "They are long trips.": "Trips memang terulang, tetapi long (panjang) adalah kata sifat (adjective) yang menjelaskan perjalanannya. Kalimat ini belum menyebut cara Mr. Chen membuat rencana."
+    },
+    "say": "How does Mr. Chen plan his trips?",
+    "part": 2,
+    "context": "Di kantor: dua rekan kerja membicarakan seorang manajer yang sering bepergian."
+  },
+  {
+    "concept": "wordclass",
+    "format": "LISTEN",
+    "diff": 1050,
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "options": [
+      "Next to the main entrance.",
+      "The visitors sign their names.",
+      "It is blue and white."
+    ],
+    "answer": "Next to the main entrance.",
+    "why": "Sesudah the, sign berarti papan petunjuk, jadi ia kata benda (noun). Where menanyakan letak papan itu, dan next to the main entrance (di sebelah pintu masuk utama) menyebut sebuah tempat.",
+    "whyWrong": {
+      "The visitors sign their names.": "Di kalimat ini sign berarti menandatangani atau menuliskan nama, jadi ia kata kerja (verb). Bunyinya sama dengan sign di pertanyaan, tetapi artinya lain dan tidak ada tempat yang disebut.",
+      "It is blue and white.": "Blue (biru) dan white (putih) adalah kata sifat (adjective) yang menjelaskan warna papan. Where menanyakan letak, bukan warna."
+    },
+    "say": "Where is the sign for the parking area?",
+    "part": 2,
+    "context": "Di sebuah museum: seorang tamu bertanya kepada petugas."
+  },
+  {
+    "concept": "wordclass",
+    "format": "LISTEN",
+    "diff": 1130,
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "options": [
+      "Yes, she sings very well.",
+      "Yes, the song is very long.",
+      "She sits near the singer."
+    ],
+    "answer": "Yes, she sings very well.",
+    "why": "Good (bagus) adalah kata sifat (adjective) yang menjelaskan kata benda (noun) singer, yaitu penyanyi. Tanggapan ini menyampaikan penilaian yang sama dengan kata kerja (verb) sings, jadi yang dipakai well (dengan baik), sebuah kata keterangan (adverb).",
+    "whyWrong": {
+      "Yes, the song is very long.": "Song (lagu) mirip bunyinya dengan singer, dan ada kata Yes. Tetapi long (panjang) adalah kata sifat (adjective) yang menjelaskan lagunya, bukan kemampuan Ms. Vega.",
+      "She sits near the singer.": "Singer terulang, tetapi kalimat ini menyebut tempat duduk seseorang lewat kata kerja (verb) sits. Penilaian tentang Ms. Vega yang diminta penanya belum diberikan."
+    },
+    "say": "Is Ms. Vega a good singer?",
+    "part": 2,
+    "context": "Di sebuah hotel: dua pegawai membicarakan acara musik malam ini."
+  }
+]

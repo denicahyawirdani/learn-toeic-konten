@@ -1,0 +1,63 @@
+[
+  {
+    "n": 1,
+    "h": "2d992170d63e1432",
+    "concept": "vocab_technology",
+    "format": "LISTEN",
+    "prompt": "Dengarkan, lalu pilih kalimat yang kamu dengar.",
+    "say": "Please download the file before the meeting.",
+    "part": 2,
+    "options": [
+      "Please upload the file before the meeting.",
+      "Please download the file before the meeting."
+    ],
+    "answer": "Please download the file before the meeting.",
+    "context": "Di kantor, seorang manajer berbicara kepada pegawainya.",
+    "why": "Kata kerja (verb) yang terdengar adalah download, dengan bunyi down di depannya. Download berarti mengunduh: mengambil berkas dari internet atau server ke perangkat sendiri.",
+    "whyWrong": {
+      "Please upload the file before the meeting.": "Upload berarti mengunggah: mengirim berkas dari perangkat sendiri ke internet atau server. Kalimat ini wajar, tetapi bunyi up tidak terdengar di awal kata kerjanya."
+    }
+  },
+  {
+    "n": 2,
+    "h": "7f7a361fc321c54d",
+    "concept": "vocab_technology",
+    "format": "LISTEN",
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "say": "Is the projector working now?",
+    "part": 2,
+    "options": [
+      "Yes, I work in the evening.",
+      "The project starts in May.",
+      "No, we're waiting for a new cable."
+    ],
+    "answer": "No, we're waiting for a new cable.",
+    "context": "Di ruang rapat, dua pegawai menyiapkan presentasi.",
+    "why": "Projector adalah proyektor, dan working untuk alat berarti berfungsi. No menyatakan alatnya belum berfungsi, dan menunggu cable (kabel) baru menjelaskan sebabnya.",
+    "whyWrong": {
+      "Yes, I work in the evening.": "Work di sini berarti bekerja, dan subjeknya I (saya). Untuk alat seperti projector (proyektor), working berarti berfungsi, jadi jam kerja seseorang tidak menjawab pertanyaannya.",
+      "The project starts in May.": "Project (proyek) terdengar mirip dengan projector (proyektor), tetapi artinya berbeda. Waktu mulai proyek tidak menjelaskan keadaan alatnya."
+    }
+  },
+  {
+    "n": 3,
+    "h": "7f26e9df2bf6ceac",
+    "concept": "vocab_technology",
+    "format": "LISTEN",
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "say": "I can't remember my password.",
+    "part": 2,
+    "options": [
+      "You can reset it on this page.",
+      "The bank is past the station.",
+      "Yes, I remember that day."
+    ],
+    "answer": "You can reset it on this page.",
+    "context": "Di kantor, seorang pegawai duduk di depan komputer dan berbicara kepada rekannya.",
+    "why": "Password adalah kata sandi, dan pembicara tidak bisa mengingatnya. Reset berarti mengatur ulang, dan it menunjuk ke my password. Jadi rekannya memberi jalan keluar: membuat kata sandi baru di halaman itu.",
+    "whyWrong": {
+      "The bank is past the station.": "Past (melewati) terdengar mirip dengan awal kata password (kata sandi), tetapi kalimat ini memberi tahu letak bank. Masalah kata sandinya tidak ditanggapi.",
+      "Yes, I remember that day.": "Kata remember terdengar lagi, tetapi yang diingat di sini adalah suatu hari. Pembicara menyampaikan masalah dengan password (kata sandi), bukan mengenang sebuah kejadian."
+    }
+  }
+]

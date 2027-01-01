@@ -1,6 +1,6 @@
 ---
 name: konten-soal
-description: Dipakai bersama konten-inti saat AI membuat Soal teks baru (pilihan ganda, cari kesalahan, "kenapa?", susun kalimat, ketik jawaban) untuk Konsep mana pun, termasuk kosakata dan jenis kata, atau memperbaiki penjelasan (why, whyWrong, context) Soal lama. Tidak untuk Soal dengar, Bacaan, Adegan, atau Templat.
+description: Dipakai bersama konten-inti saat AI membuat Soal teks baru (pilihan ganda, cari kesalahan, "kenapa?", susun kalimat, ketik jawaban) untuk Konsep mana pun, termasuk kosakata dan jenis kata, atau memperbaiki penjelasan (why, whyWrong, context) atau Konsep Soal lama. Tidak untuk Soal dengar, Bacaan, Adegan, atau Templat.
 ---
 
 # Konten soal (Soal teks)
@@ -52,6 +52,22 @@ Jalankan `tambah.py` tanpa `--tulis`. Alat memeriksa: Konsep ada, jawaban ada di
 ## Soal lama
 
 - Penjelasannya kurang atau keliru, soalnya benar: ganti `why`, `whyWrong`, atau `context` lewat kunci `ubah_soal` di `bahan.json` (langkahnya di "Mengubah penjelasan Soal lama" di `konten-inti`). Aturan "Isi wajib" di atas berlaku.
+- Soal dan kuncinya benar, tetapi menguji Konsep lain dari tag-nya: pindahkan lewat kunci `ubah_tag` di `bahan.json` (langkahnya di "Memindahkan Soal ke Konsep yang benar" di `konten-inti`). Tanya: aturan apa yang harus diketahui Pelajar untuk memilih kunci? Itulah Konsepnya, bukan kata yang kebetulan muncul di kalimat.
 - Soalnya sendiri salah (`prompt`, pilihan, kunci): pensiunkan lewat kunci `pensiun` di `bahan.json`, bukan dihapus atau diedit (lihat "Batas" di `konten-inti`).
 
 Alat tidak bisa memeriksa kebenaran bahasanya; itu tugas langkah 5 di `konten-inti`.
+
+## Pelajaran dari tiket besar (kurikulum 18 Konsep)
+
+- **Istilah dua bahasa per butir**: tiap butir dibaca sendiri, jadi istilah tata bahasa (kata kerja (verb), kata benda (noun), jamak (plural), tunggal (singular), terhitung (countable), bentuk dasar (base form), klausa (clause), ...) diberi padanan pada kemunculan pertama di teks butir itu, juga di teks pilihan jawaban bila memuatnya.
+- **Tanpa kata mutlak** di `why` dan `whyWrong` (selalu, tidak pernah, hanya, semua): pakai "umumnya", "biasanya", atau batasi dengan "di sini".
+- **`prompt` dan `context` tidak boleh mengandung arti atau petunjuk kunci**: `context` 'memuji' menyisakan satu sifat positif; prompt 'kenapa tamu tidak perlu membayar' sudah menjelaskan arti kunci. Beri latar yang netral.
+- **TYPE**: `prompt` memuat kelas kata dan huruf awal bila ada sinonim ('Ketik kata kerja (verb) yang berarti ...: huruf awal r, 7 huruf'); peninjau buta menandai jawaban lain yang wajar.
+- **ERROR hanya satu bagian salah dan satu perbaikan**; pola interaksi dua bagian diganti REWRITE atau MCQ.
+- **REWRITE dan MCQ pengecoh yang juga sah** (mis. 'projects manager', 'markets report', 'all day' lawan 'every day', 'However' lawan 'As a result' tanpa petunjuk logika): ganti pengecoh dengan bentuk yang jelas salah (mis. bentuk jamak yang bertentangan dengan `is`) atau tambahkan petunjuk di kalimat.
+- **Kata Kamus bermasalah**: bila entri Kamus hanya memuat arti lain (mis. `order`, `why`, `never`, `help`, `need`, `check`, `call`, `form`, `subject`, `patient`, `appointment`, `doctor`, `dose`, `account`), jangan menjadikannya kunci; laporkan entri itu di PR untuk manusia (AI tidak boleh mengubah `kamus.json`).
+- **Sebaran satu Konsep besar**: bagi 60 Soal per berkas (tiket `-1`, `-2`, ...) dengan sebaran format profil Konsep (`peta.py --konsep ID`); sisa menuju ≥ 150 diisi LISTEN (`konten-dengar`).
+
+## Katalog README
+
+Sesudah menulis ke paket, jalankan `python3 tools/konten/katalog.py --tulis` dan ikutkan `README.md` di commit: README memuat jumlah Soal per Format Tugas dan per Konsep, jadi pemilik repo bisa melihat bentuk soal apa yang masih sedikit. Lihat bagian "Katalog README" di `konten-inti`.

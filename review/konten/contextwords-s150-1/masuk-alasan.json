@@ -1,0 +1,882 @@
+[
+  {
+    "n": 1,
+    "h": "c2f77f9246b86f5d",
+    "concept": "contextwords",
+    "format": "MCQ",
+    "prompt": "\"The hotel does not charge for breakfast. It is free for all guests.\" The word \"charge\" is closest in meaning to",
+    "options": [
+      "ask for money",
+      "fill with power",
+      "attack"
+    ],
+    "answer": "ask for money",
+    "why": "Kalimat kedua menyebut sarapannya gratis. Jadi yang tidak dilakukan hotel itu adalah menarik bayaran, yaitu ask for money.",
+    "whyWrong": {
+      "fill with power": "Charge bisa berarti mengisi daya, misalnya untuk telepon atau baterai. Sarapan bukan alat listrik, jadi arti itu tidak masuk di sini.",
+      "attack": "Charge bisa berarti menyerbu, misalnya untuk hewan yang marah. Teks ini membicarakan layanan hotel, bukan serangan."
+    },
+    "context": "Di sebuah hotel: seorang tamu membaca lembar informasi kamar."
+  },
+  {
+    "n": 2,
+    "h": "c3685ee3a50091f4",
+    "concept": "contextwords",
+    "format": "MCQ",
+    "prompt": "\"The current price is 30 dollars a ticket. The old price, 25 dollars, is still on our website.\" The word \"current\" is closest in meaning to",
+    "options": [
+      "present",
+      "electric",
+      "former"
+    ],
+    "answer": "present",
+    "why": "Teks ini membandingkan dua harga: harga lama (old price) dan current price. Lawan dari harga lama adalah harga yang berlaku sekarang, jadi current sama dengan present.",
+    "whyWrong": {
+      "electric": "Current memang bisa berkaitan dengan listrik bila menjadi kata benda (noun), yaitu arus. Di sini current menerangkan harga tiket, dan harga tidak bisa berlistrik.",
+      "former": "Former berarti yang dulu. Harga yang dulu sudah disebut sendiri di kalimat kedua sebagai the old price, yaitu 25 dolar."
+    },
+    "context": "Di loket teater: seorang petugas menjawab pertanyaan pembeli."
+  },
+  {
+    "n": 3,
+    "h": "4e2857978a7723e1",
+    "concept": "contextwords",
+    "format": "MCQ",
+    "prompt": "\"A party of eight is at table five. They want to sit near the window.\" The word \"party\" is closest in meaning to",
+    "options": [
+      "group",
+      "celebration",
+      "political organization"
+    ],
+    "answer": "group",
+    "why": "Of eight menyebut jumlah orangnya, dan kalimat kedua memakai they untuk orang-orang itu. Jadi party di sini berarti rombongan, sama dengan group.",
+    "whyWrong": {
+      "celebration": "Party memang sering berarti pesta. Tetapi sebuah acara tidak bisa ingin duduk di dekat jendela, dan of eight juga bukan cara menyebut sebuah pesta.",
+      "political organization": "Party juga bisa berarti partai politik. Teks ini membicarakan tamu di meja restoran, dan tidak ada petunjuk tentang politik."
+    },
+    "context": "Di sebuah restoran: seorang pelayan berbicara dengan rekannya."
+  },
+  {
+    "n": 4,
+    "h": "59237634748a747b",
+    "concept": "contextwords",
+    "format": "MCQ",
+    "prompt": "\"The board meets on the first Monday of each month. Its seven members decide the budget.\" The word \"board\" is closest in meaning to",
+    "options": [
+      "group of directors",
+      "flat piece of wood",
+      "place for messages"
+    ],
+    "answer": "group of directors",
+    "why": "Board ini punya tujuh anggota, mengadakan rapat, dan memutuskan anggaran. Yang bisa melakukan itu adalah dewan pimpinan, yaitu group of directors.",
+    "whyWrong": {
+      "flat piece of wood": "Board bisa berarti papan kayu. Papan tidak punya anggota dan tidak bisa memutuskan anggaran.",
+      "place for messages": "Board bisa berarti papan pengumuman di dinding. Papan seperti itu tidak mengadakan rapat setiap bulan."
+    },
+    "context": "Di kantor pusat: seorang sekretaris menjelaskan jadwal kepada pegawai baru."
+  },
+  {
+    "n": 5,
+    "h": "8be75c8823b3ea9e",
+    "concept": "contextwords",
+    "format": "MCQ",
+    "prompt": "\"The machine runs all night. It stops only for one hour in the morning.\" The word \"runs\" is closest in meaning to",
+    "options": [
+      "operates",
+      "moves fast on foot",
+      "manages"
+    ],
+    "answer": "operates",
+    "why": "Kalimat kedua menyebut mesin itu berhenti satu jam saja di pagi hari. Lawan dari berhenti adalah bekerja atau beroperasi, jadi runs sama dengan operates.",
+    "whyWrong": {
+      "moves fast on foot": "Run memang bisa berarti berlari. Mesin tidak punya kaki, jadi arti untuk orang atau hewan ini tidak masuk.",
+      "manages": "Run bisa berarti mengelola bila diikuti hal yang dikelola, misalnya \"She runs a hotel\". Di sini tidak ada hal yang dikelola mesin itu."
+    },
+    "context": "Di sebuah pabrik: seorang pengawas menjelaskan peralatan."
+  },
+  {
+    "n": 6,
+    "h": "37222d6fed6da29a",
+    "concept": "contextwords",
+    "format": "MCQ",
+    "prompt": "\"The chairs come in a range of colors, such as red, blue, green, and gray.\" The word \"range\" is closest in meaning to",
+    "options": [
+      "variety",
+      "distance",
+      "stove"
+    ],
+    "answer": "variety",
+    "why": "Sesudah such as disebut empat warna yang berbeda. Jadi a range of colors berarti berbagai macam warna, dan padanannya adalah variety.",
+    "whyWrong": {
+      "distance": "Range bisa berarti jarak jangkauan, misalnya jarak tempuh sebuah mobil. Merah, biru, hijau, dan abu-abu adalah warna, bukan jarak.",
+      "stove": "Range bisa berarti kompor besar di dapur. Kursi tidak dijual di dalam kompor, dan yang disebut sesudahnya adalah nama warna."
+    },
+    "context": "Di toko perabot: seorang pembeli membaca katalog."
+  },
+  {
+    "n": 7,
+    "h": "a7f324b329862609",
+    "concept": "contextwords",
+    "format": "MCQ",
+    "prompt": "\"Our store honors coupons from other shops. Show us the coupon, and you pay the low price on it.\" The word \"honors\" is closest in meaning to",
+    "options": [
+      "accepts",
+      "praises",
+      "prints"
+    ],
+    "answer": "accepts",
+    "why": "Pembeli cukup menunjukkan kupon dari toko lain, lalu membayar harga murah di kupon itu. Artinya kupon itu berlaku di toko ini: honors sama dengan accepts (menerima).",
+    "whyWrong": {
+      "praises": "Honor bisa berarti memberi penghormatan, misalnya kepada pegawai yang berjasa. Kupon bukan orang yang bisa mendapat pujian.",
+      "prints": "Print berarti mencetak. Kupon di teks ini berasal dari toko lain, jadi bukan toko ini yang membuatnya."
+    },
+    "context": "Di pusat perbelanjaan: seorang pengunjung membaca papan di pintu toko."
+  },
+  {
+    "n": 8,
+    "h": "4f92079b076000f2",
+    "concept": "contextwords",
+    "format": "MCQ",
+    "prompt": "\"The factory has a poor safety record. Accidents happen there every month.\" The word \"poor\" is closest in meaning to",
+    "options": [
+      "bad",
+      "without money",
+      "excellent"
+    ],
+    "answer": "bad",
+    "why": "Kecelakaan terjadi di pabrik itu setiap bulan. Catatan keselamatan seperti itu buruk, jadi poor di sini sama dengan bad.",
+    "whyWrong": {
+      "without money": "Poor memang bisa berarti miskin, misalnya untuk orang atau negara. Yang diterangkan di sini adalah catatan keselamatan, dan catatan tidak punya uang.",
+      "excellent": "Excellent berarti sangat bagus. Arti itu bertentangan dengan kecelakaan yang terjadi setiap bulan."
+    },
+    "context": "Di sebuah kantor: seorang manajer membaca laporan tentang pabrik."
+  },
+  {
+    "n": 9,
+    "h": "1ced5564e0a72702",
+    "concept": "contextwords",
+    "format": "MCQ",
+    "prompt": "\"The date of the conference is firm. Please buy your plane tickets now, because we do not plan to change it.\" The word \"firm\" is closest in meaning to",
+    "options": [
+      "fixed",
+      "hard to the touch",
+      "uncertain"
+    ],
+    "answer": "fixed",
+    "why": "Penyelenggara tidak berencana mengubah tanggalnya, dan peserta diminta membeli tiket sekarang. Jadi tanggal itu sudah pasti, yaitu fixed.",
+    "whyWrong": {
+      "hard to the touch": "Firm bisa berarti keras bila disentuh, misalnya untuk kasur. Tanggal tidak bisa disentuh, jadi arti itu tidak masuk.",
+      "uncertain": "Uncertain berarti belum jelas. Arti itu bertentangan dengan permintaan untuk membeli tiket pesawat sekarang."
+    },
+    "context": "Di sebuah asosiasi dagang: seorang panitia menulis surel kepada peserta."
+  },
+  {
+    "n": 10,
+    "h": "26b7e2d49f1d4e1b",
+    "concept": "contextwords",
+    "format": "MCQ",
+    "prompt": "\"The price of the sofa is 500 dollars. Pay 100 dollars today and the balance next month.\" The word \"balance\" is closest in meaning to",
+    "options": [
+      "remaining amount",
+      "steady position",
+      "first payment"
+    ],
+    "answer": "remaining amount",
+    "why": "Harga sofanya 500 dolar dan hari ini dibayar 100 dolar. Yang dibayar bulan depan adalah sisanya, jadi balance sama dengan remaining amount.",
+    "whyWrong": {
+      "steady position": "Balance bisa berarti keseimbangan tubuh atau benda. Di sini balance adalah sesuatu yang dibayar bulan depan, dan posisi tubuh tidak bisa dibayar.",
+      "first payment": "First payment berarti pembayaran pertama. Pembayaran pertama di teks ini adalah 100 dolar hari ini, sedangkan the balance dibayar bulan depan."
+    },
+    "context": "Di toko perabot: seorang penjual menerangkan cara pembayaran."
+  },
+  {
+    "n": 11,
+    "h": "064416cb697e288c",
+    "concept": "contextwords",
+    "format": "MCQ",
+    "prompt": "\"The hall has a capacity of 300 people. We do not sell ticket number 301.\" The word \"capacity\" is closest in meaning to",
+    "options": [
+      "maximum number",
+      "job position",
+      "mental ability"
+    ],
+    "answer": "maximum number",
+    "why": "Tiket nomor 301 tidak dijual karena aulanya memuat paling banyak 300 orang. Jadi capacity di sini berarti jumlah terbanyak, yaitu maximum number.",
+    "whyWrong": {
+      "job position": "Capacity bisa berarti jabatan atau peran, misalnya \"in his capacity as director\". Yang punya capacity di sini adalah sebuah aula, dan aula tidak punya jabatan.",
+      "mental ability": "Capacity bisa berarti kemampuan berpikir atau belajar seseorang. Aula adalah ruangan, dan angka 300 people di teks ini tidak membicarakan kemampuan berpikir."
+    },
+    "context": "Di gedung konser: seorang manajer melatih petugas loket."
+  },
+  {
+    "n": 12,
+    "h": "fe08bedeb46c9184",
+    "concept": "contextwords",
+    "format": "MCQ",
+    "prompt": "\"The monthly fee covers water and electricity. Tenants do not pay extra for them.\" The word \"covers\" is closest in meaning to",
+    "options": [
+      "includes",
+      "hides",
+      "reports on"
+    ],
+    "answer": "includes",
+    "why": "Penyewa tidak membayar lagi untuk air dan listrik. Artinya keduanya sudah termasuk dalam biaya bulanan, jadi covers sama dengan includes.",
+    "whyWrong": {
+      "hides": "Cover bisa berarti menutupi sampai tidak terlihat, misalnya kain di atas meja. Biaya bulanan tidak bisa menutupi air dan listrik dari pandangan orang.",
+      "reports on": "Cover bisa berarti meliput berita, dan yang melakukannya biasanya wartawan. Di sini yang disebut adalah biaya sewa, bukan wartawan."
+    },
+    "context": "Di kantor apartemen: seorang calon penyewa membaca brosur."
+  },
+  {
+    "n": 13,
+    "h": "c3f0bdacd044e919",
+    "concept": "contextwords",
+    "format": "MCQ",
+    "prompt": "\"The manager addresses every complaint on the same day. Customers like her quick solutions.\" The word \"addresses\" is closest in meaning to",
+    "options": [
+      "deals with",
+      "gives a speech to",
+      "writes a location on"
+    ],
+    "answer": "deals with",
+    "why": "Pelanggan menyukai solusinya yang cepat. Jadi setiap keluhan itu ditangani pada hari yang sama: addresses sama dengan deals with.",
+    "whyWrong": {
+      "gives a speech to": "Address bisa berarti berpidato di depan orang, misalnya kepada para pegawai. Sesudah addresses di sini disebut keluhan, bukan pendengar.",
+      "writes a location on": "Address bisa berarti menuliskan tujuan pada amplop atau paket. Yang disebut di sini adalah keluhan pelanggan, bukan kiriman pos."
+    },
+    "context": "Di sebuah toko elektronik: pemilik toko memuji seorang manajer."
+  },
+  {
+    "n": 14,
+    "h": "83f1ac21badb76be",
+    "concept": "contextwords",
+    "format": "MCQ",
+    "prompt": "\"The May issue has ten pages about travel. You can buy it at any bookstore.\" The word \"issue\" is closest in meaning to",
+    "options": [
+      "edition",
+      "problem",
+      "argument"
+    ],
+    "answer": "edition",
+    "why": "Issue ini terbit untuk bulan Mei, punya halaman, dan dijual di toko buku. Itu ciri majalah, jadi issue berarti edisi, yaitu edition.",
+    "whyWrong": {
+      "problem": "Issue memang sering berarti masalah. Tetapi sebuah masalah tidak punya sepuluh halaman dan tidak dijual di toko buku.",
+      "argument": "Issue bisa berkaitan dengan hal yang diperdebatkan. Teks ini menyebut halaman tentang perjalanan yang bisa dibeli, bukan perdebatan."
+    },
+    "context": "Di kantor penerbit: seorang staf menjawab pertanyaan pembaca."
+  },
+  {
+    "n": 15,
+    "h": "7fc4a73071180e6a",
+    "concept": "contextwords",
+    "format": "MCQ",
+    "prompt": "Di kalimat mana kata \"meet\" berarti memenuhi?",
+    "options": [
+      "Our helmets meet the safety rules for building sites.",
+      "The managers meet in the lobby before lunch.",
+      "The two roads meet near the train station."
+    ],
+    "answer": "Our helmets meet the safety rules for building sites.",
+    "why": "Sesudah meet disebut the safety rules, yaitu aturan. Helm tidak bisa bertemu dengan aturan, tetapi bisa sesuai dengan yang diminta aturan itu. Jadi meet di sini berarti memenuhi.",
+    "whyWrong": {
+      "The managers meet in the lobby before lunch.": "Yang disebut di kalimat ini adalah para manajer dan sebuah tempat, yaitu the lobby. Di sini meet berarti bertemu atau berkumpul.",
+      "The two roads meet near the train station.": "Yang disebut di kalimat ini adalah dua jalan dan sebuah lokasi. Di sini meet berarti bersambung di satu titik."
+    },
+    "context": "Di kelas bahasa Inggris kantor: seorang pelatih membandingkan tiga kalimat."
+  },
+  {
+    "n": 16,
+    "h": "f8598d59385c15d3",
+    "concept": "contextwords",
+    "format": "WHY",
+    "prompt": "\"Your bill has an outstanding amount of 80 dollars. Please send the money by June 1.\" Kenapa outstanding di sini berarti belum dibayar, bukan luar biasa bagus?",
+    "options": [
+      "Karena pembaca diminta mengirim uang itu",
+      "Karena 80 dolar adalah jumlah yang besar",
+      "Karena outstanding ditulis sebelum kata benda (noun)"
+    ],
+    "answer": "Karena pembaca diminta mengirim uang itu",
+    "why": "Outstanding bisa memuji hasil kerja, misalnya \"outstanding work\". Di sini yang diterangkan adalah jumlah uang di tagihan, dan pembaca diminta mengirimkannya sebelum tanggal tertentu. Jumlah yang masih ditagih berarti belum dibayar.",
+    "whyWrong": {
+      "Karena 80 dolar adalah jumlah yang besar": "Besar atau kecilnya jumlah tidak menentukan arti outstanding. Teks ini juga tidak menilai apakah 80 dolar itu banyak.",
+      "Karena outstanding ditulis sebelum kata benda (noun)": "Letak itu tidak membedakan kedua artinya. Outstanding yang berarti luar biasa bagus juga bisa ditulis sebelum kata benda, misalnya \"outstanding service\"."
+    },
+    "context": "Di rumah: seorang pelanggan membaca surat dari perusahaan listrik."
+  },
+  {
+    "n": 17,
+    "h": "dfe5ef58bd95262f",
+    "concept": "contextwords",
+    "format": "WHY",
+    "prompt": "\"The bus company charges 5 dollars for each large bag. Small bags are free.\" The word \"charges\" is closest in meaning to \"asks for payment\". Kenapa?",
+    "options": [
+      "Karena ada tarif untuk tas besar, sedangkan tas kecil gratis",
+      "Karena bus itu mengisi baterainya di perusahaan",
+      "Karena tas besar terlalu berat untuk sopir"
+    ],
+    "answer": "Karena ada tarif untuk tas besar, sedangkan tas kecil gratis",
+    "why": "Charge punya beberapa arti, misalnya mengisi daya dan menagih. Di sini ada angka 5 dollars dan lawannya, yaitu free. Pertentangan antara bertarif dan gratis menunjukkan bahwa charges berarti menagih.",
+    "whyWrong": {
+      "Karena bus itu mengisi baterainya di perusahaan": "Charge memang bisa berarti mengisi daya baterai. Teks ini tidak menyebut baterai atau listrik; yang disebut sesudah charges adalah 5 dollars.",
+      "Karena tas besar terlalu berat untuk sopir": "Berat tas tidak disebut di teks ini. Tas yang berat juga tidak menjelaskan arti kata charges."
+    },
+    "context": "Di terminal: seorang penumpang membaca aturan bagasi."
+  },
+  {
+    "n": 18,
+    "h": "511b6a43ed294b82",
+    "concept": "contextwords",
+    "format": "WHY",
+    "prompt": "\"The terms of the lease are simple. Pay on the first day of each month, and do not keep pets.\" The word \"terms\" is closest in meaning to \"conditions\". Kenapa?",
+    "options": [
+      "Karena kalimat kedua menyebut aturan untuk penyewa",
+      "Karena kalimat kedua menerangkan arti sebuah kata",
+      "Karena kalimat kedua menyebut lamanya masa sewa"
+    ],
+    "answer": "Karena kalimat kedua menyebut aturan untuk penyewa",
+    "why": "Lease adalah perjanjian sewa. Sesudah terms, teks ini menyebut dua hal yang diminta dari penyewa: bayar pada tanggal satu dan jangan memelihara hewan. Jadi terms berarti ketentuan, yaitu conditions.",
+    "whyWrong": {
+      "Karena kalimat kedua menerangkan arti sebuah kata": "Term bisa berarti istilah, dan biasanya diikuti penjelasan arti kata itu. Kalimat kedua di sini membicarakan pembayaran dan hewan peliharaan; tidak ada kata yang diterangkan artinya.",
+      "Karena kalimat kedua menyebut lamanya masa sewa": "Term bisa berarti jangka waktu. Tetapi the first day of each month adalah tanggal pembayaran; lamanya masa sewa tidak disebut di teks ini."
+    },
+    "context": "Di kantor properti: seorang penyewa membaca ringkasan perjanjian."
+  },
+  {
+    "n": 19,
+    "h": "b2536652c436d741",
+    "concept": "contextwords",
+    "format": "WHY",
+    "prompt": "\"Please cover the soup with this lid. There are flies in the kitchen.\" Kenapa cover di sini berarti menutupi, bukan menanggung biaya?",
+    "options": [
+      "Karena ada tutup panci dan lalat yang disebut di teks itu",
+      "Karena cover ada di dalam kalimat permintaan",
+      "Karena sup di dapur itu dijual dengan harga murah"
+    ],
+    "answer": "Karena ada tutup panci dan lalat yang disebut di teks itu",
+    "why": "Lid adalah tutup panci, dan lalat adalah alasan supnya harus dilindungi. Dua petunjuk itu menunjukkan tindakan menutup sesuatu, bukan membayar sesuatu.",
+    "whyWrong": {
+      "Karena cover ada di dalam kalimat permintaan": "Bentuk permintaan tidak menentukan arti cover. \"Please cover my taxi fare\" juga permintaan, tetapi artinya menanggung biaya.",
+      "Karena sup di dapur itu dijual dengan harga murah": "Teks ini tidak menyebut harga supnya. Bila yang dibahas memang harga, arti yang berkaitan dengan uang justru lebih mungkin."
+    },
+    "context": "Di dapur hotel: seorang juru masak berbicara dengan asistennya."
+  },
+  {
+    "n": 20,
+    "h": "26f825d76b97665f",
+    "concept": "contextwords",
+    "format": "MCQ",
+    "prompt": "Di kalimat mana kata \"address\" berarti menangani?",
+    "options": [
+      "These new rules address the noise problem in the office.",
+      "The address of the bank is on the back of the card.",
+      "The director's address to the workers starts at noon."
+    ],
+    "answer": "These new rules address the noise problem in the office.",
+    "why": "Sesudah address disebut sebuah masalah, yaitu kebisingan di kantor. Aturan dibuat untuk mengatasi masalah, jadi address di sini berarti menangani.",
+    "whyWrong": {
+      "The address of the bank is on the back of the card.": "Di kalimat ini address adalah kata benda (noun) milik sebuah bank dan tertulis di kartu. Artinya alamat.",
+      "The director's address to the workers starts at noon.": "Di kalimat ini address dimulai pukul dua belas dan ada pendengarnya, yaitu para pekerja. Artinya pidato."
+    },
+    "context": "Di kelas bahasa Inggris kantor: seorang pelatih menulis tiga kalimat di papan."
+  },
+  {
+    "n": 21,
+    "h": "178cca324074c6da",
+    "concept": "contextwords",
+    "format": "MCQ",
+    "prompt": "\"The library issues a card to every new member. Members use it to borrow books.\" The word \"issues\" is closest in meaning to",
+    "options": [
+      "gives out",
+      "argues about",
+      "takes back"
+    ],
+    "answer": "gives out",
+    "why": "Setelah menjadi anggota, orang memakai kartu itu untuk meminjam buku. Jadi perpustakaan membagikan kartu kepada mereka: issues sama dengan gives out.",
+    "whyWrong": {
+      "argues about": "Issue sebagai kata benda (noun) bisa berarti hal yang diperdebatkan. Di sini issues adalah tindakan perpustakaan terhadap sebuah kartu, dan tidak ada perdebatan.",
+      "takes back": "Take back berarti mengambil kembali. Anggota baru memakai kartu itu untuk meminjam buku, jadi kartunya ada pada mereka."
+    },
+    "context": "Di perpustakaan kota: seorang petugas menerangkan pendaftaran."
+  },
+  {
+    "n": 22,
+    "h": "a748959e0ab6c94c",
+    "concept": "contextwords",
+    "format": "MCQ",
+    "prompt": "\"Ms. Rossi is a key figure in the hotel business. Many young managers follow her advice.\" The word \"figure\" is closest in meaning to",
+    "options": [
+      "person",
+      "number",
+      "drawing"
+    ],
+    "answer": "person",
+    "why": "Yang disebut a key figure adalah Ms. Rossi, dan banyak manajer mengikuti nasihatnya. Jadi figure di sini berarti tokoh, yaitu person.",
+    "whyWrong": {
+      "number": "Figure sering berarti angka, misalnya dalam laporan penjualan. Ms. Rossi bukan angka, dan angka tidak bisa memberi nasihat.",
+      "drawing": "Figure bisa berarti gambar dalam buku. Gambar tidak bekerja di bisnis hotel dan tidak memberi nasihat kepada manajer."
+    },
+    "context": "Di sebuah majalah bisnis: seorang editor membaca artikel."
+  },
+  {
+    "n": 23,
+    "h": "0eb445b8173d3f91",
+    "concept": "contextwords",
+    "format": "WHY",
+    "prompt": "\"There is a figure on page six of the lamp manual. It shows all the parts of the lamp.\" Kenapa figure di sini berarti gambar, bukan angka?",
+    "options": [
+      "Karena figure itu memperlihatkan bagian-bagian lampu",
+      "Karena figure itu ada di halaman enam",
+      "Karena lampu itu terdiri dari enam bagian"
+    ],
+    "answer": "Karena figure itu memperlihatkan bagian-bagian lampu",
+    "why": "Figure bisa berarti angka atau gambar. Kalimat kedua memakai shows (memperlihatkan) untuk semua bagian lampu. Yang bisa memperlihatkan bentuk bagian-bagian lampu adalah gambar.",
+    "whyWrong": {
+      "Karena figure itu ada di halaman enam": "Nomor halaman tidak membedakan kedua arti itu. Angka juga bisa dicetak di halaman enam sebuah buku petunjuk.",
+      "Karena lampu itu terdiri dari enam bagian": "Enam di teks ini adalah nomor halaman, bukan jumlah bagian lampu. Jumlah bagian juga justru akan mengarah ke arti angka."
+    },
+    "context": "Di toko lampu: seorang pegawai membuka buku petunjuk."
+  },
+  {
+    "n": 24,
+    "h": "ad9e083ac666c246",
+    "concept": "contextwords",
+    "format": "MCQ",
+    "prompt": "\"Ms. Hill is in charge of the night team. She plans their work and answers their questions.\" The phrase \"in charge of\" is closest in meaning to",
+    "options": [
+      "responsible for",
+      "in debt to",
+      "angry with"
+    ],
+    "answer": "responsible for",
+    "why": "Ms. Hill mengatur pekerjaan tim malam dan menjawab pertanyaan mereka. Itu tugas pemimpin, jadi in charge of berarti bertanggung jawab atas, yaitu responsible for.",
+    "whyWrong": {
+      "in debt to": "Charge memang bisa berkaitan dengan tagihan uang. Teks ini tidak menyebut utang; yang disebut adalah mengatur pekerjaan dan menjawab pertanyaan.",
+      "angry with": "Angry with berarti marah kepada. Tidak ada tanda kemarahan di teks ini; Ms. Hill malah menjawab pertanyaan timnya."
+    },
+    "context": "Di rumah sakit: seorang perawat baru menerima penjelasan."
+  },
+  {
+    "n": 25,
+    "h": "4d2e759051cec8a3",
+    "concept": "contextwords",
+    "format": "MCQ",
+    "prompt": "\"The museum shop sells books and toys. [1] Therefore, please pay in cash.\" Kalimat mana yang paling cocok untuk [1]?",
+    "options": [
+      "It does not accept credit cards.",
+      "It accepts all credit cards.",
+      "It has toys for young children."
+    ],
+    "answer": "It does not accept credit cards.",
+    "why": "Therefore (oleh karena itu) menunjukkan bahwa [1] berisi alasan pengunjung diminta membayar tunai. Toko yang tidak menerima kartu kredit adalah alasan yang cocok.",
+    "whyWrong": {
+      "It accepts all credit cards.": "Bila kartu kredit diterima, permintaan \"please pay in cash\" menjadi aneh. Kalimat ini bertentangan dengan kalimat sesudah [1].",
+      "It has toys for young children.": "Mainan untuk anak kecil bukan alasan untuk membayar tunai, padahal sesudah [1] ada therefore yang meminta alasan."
+    },
+    "context": "Di sebuah museum: seorang pengunjung membaca papan di toko suvenir."
+  },
+  {
+    "n": 26,
+    "h": "b93dcd9592518fc4",
+    "concept": "contextwords",
+    "format": "MCQ",
+    "prompt": "\"This umbrella has a two-year guarantee. [1] Simply bring it to any of our stores with the receipt.\" Kalimat mana yang paling cocok untuk [1]?",
+    "options": [
+      "When it breaks, we repair it for free.",
+      "It is also available in red.",
+      "Our stores do not accept broken umbrellas."
+    ],
+    "answer": "When it breaks, we repair it for free.",
+    "why": "Guarantee berarti jaminan, dan kalimat terakhir menyuruh pembeli membawa payungnya ke toko. Kalimat tentang perbaikan gratis menghubungkan keduanya: itu isi jaminannya, dan itu alasan payungnya dibawa.",
+    "whyWrong": {
+      "It is also available in red.": "Pilihan warna tidak berkaitan dengan jaminan dua tahun. Kalimat ini juga tidak menjelaskan kenapa pembeli membawa payung dan struknya ke toko.",
+      "Our stores do not accept broken umbrellas.": "Kalimat ini bertentangan dengan jaminan dua tahun dan dengan ajakan membawa payung ke toko mana pun."
+    },
+    "context": "Di toko perlengkapan perjalanan: seorang pembeli membaca kartu di dalam kemasan."
+  },
+  {
+    "n": 27,
+    "h": "d43d6a308b6433a1",
+    "concept": "contextwords",
+    "format": "MCQ",
+    "prompt": "\"The city has a new bus line. [1] The first one leaves at five in the morning, and the last one leaves at midnight.\" Kalimat mana yang paling cocok untuk [1]?",
+    "options": [
+      "Its buses run every ten minutes.",
+      "It has only one bus a day.",
+      "The drivers wear blue uniforms."
+    ],
+    "answer": "Its buses run every ten minutes.",
+    "why": "Kalimat terakhir menyebut the first one dan the last one, yaitu yang pertama dan yang terakhir dari sejumlah bus. Jadi [1] perlu menyebut bus-bus itu lebih dulu, dan kalimat ini melakukannya.",
+    "whyWrong": {
+      "It has only one bus a day.": "Bila busnya satu kali sehari, tidak ada bus pertama pukul lima dan bus terakhir tengah malam. Kalimat ini bertentangan dengan kalimat sesudah [1].",
+      "The drivers wear blue uniforms.": "Bila kalimat ini dipakai, the first one akan terbaca sebagai sopir pertama. Warna seragam juga tidak berkaitan dengan jam berangkat."
+    },
+    "context": "Di halte: seorang penumpang membaca pengumuman dari kantor kota."
+  },
+  {
+    "n": 28,
+    "h": "3f973648385b5ee3",
+    "concept": "contextwords",
+    "format": "MCQ",
+    "prompt": "\"Thank you for your interest in the sales position. [1] Please bring a copy of your resume to it.\" Kalimat mana yang paling cocok untuk [1]?",
+    "options": [
+      "Your interview is on Monday at ten.",
+      "The position is no longer open.",
+      "Our products are popular in many countries."
+    ],
+    "answer": "Your interview is on Monday at ten.",
+    "why": "It di kalimat terakhir merujuk ke sesuatu yang didatangi sambil membawa resume. Wawancara kerja cocok: pelamar datang ke sana dengan salinan resumenya.",
+    "whyWrong": {
+      "The position is no longer open.": "Bila lowongannya sudah ditutup, pelamar tidak diminta membawa resume. Kalimat ini bertentangan dengan kalimat sesudah [1].",
+      "Our products are popular in many countries.": "Kalimat ini tidak menyebut acara atau tempat tunggal (singular) yang bisa dirujuk oleh it, sehingga \"to it\" menjadi tidak jelas."
+    },
+    "context": "Di sebuah perusahaan: seorang staf personalia menulis surel kepada pelamar."
+  },
+  {
+    "n": 29,
+    "h": "d7f34007f471ed35",
+    "concept": "contextwords",
+    "format": "MCQ",
+    "prompt": "\"The conference hotel has two types of rooms. Single rooms cost 80 dollars a night. [1] Both prices include breakfast.\" Kalimat mana yang paling cocok untuk [1]?",
+    "options": [
+      "Double rooms cost 120 dollars a night.",
+      "Single rooms have a view of the garden.",
+      "Breakfast costs 15 dollars for all guests."
+    ],
+    "answer": "Double rooms cost 120 dollars a night.",
+    "why": "Kalimat terakhir menyebut both prices, yaitu kedua harga. Sebelum [1] baru ada satu harga, jadi [1] harus memberi harga untuk tipe kamar yang satu lagi.",
+    "whyWrong": {
+      "Single rooms have a view of the garden.": "Kalimat ini membahas pemandangan kamar tipe yang sama. Sesudahnya, both prices masih kekurangan satu harga.",
+      "Breakfast costs 15 dollars for all guests.": "Kalimat ini bertentangan dengan \"include breakfast\", yang berarti tamu tidak membayar sarapan secara terpisah."
+    },
+    "context": "Di kantor panitia konferensi: seorang peserta membaca informasi penginapan."
+  },
+  {
+    "n": 30,
+    "h": "b1e14e2a23a859b0",
+    "concept": "contextwords",
+    "format": "WHY",
+    "prompt": "\"Our delivery trucks are old. [1] As a result, many packages arrive late.\" Kenapa \"They often stop working on the road.\" cocok untuk [1]?",
+    "options": [
+      "Karena truk yang mogok bisa membuat paket terlambat",
+      "Karena they di kalimat itu merujuk ke paket-paket",
+      "Karena as a result menandai contoh dari truk tua"
+    ],
+    "answer": "Karena truk yang mogok bisa membuat paket terlambat",
+    "why": "As a result (akibatnya) meminta sebuah sebab di kalimat sebelumnya. Truk yang sering mogok di jalan adalah sebab yang masuk akal untuk paket yang terlambat.",
+    "whyWrong": {
+      "Karena they di kalimat itu merujuk ke paket-paket": "Paket tidak bekerja dan tidak mogok di jalan. Paket juga baru disebut sesudah [1], jadi belum ada saat pembaca sampai di they.",
+      "Karena as a result menandai contoh dari truk tua": "Contoh biasanya ditandai dengan for example. As a result menandai akibat, dan paket yang terlambat bukan contoh sebuah truk."
+    },
+    "context": "Di perusahaan pengiriman: seorang manajer menulis laporan."
+  },
+  {
+    "n": 31,
+    "h": "76592abc5978dae6",
+    "concept": "contextwords",
+    "format": "WHY",
+    "prompt": "\"The tour includes a visit to a chocolate factory. [1] Afterward, the bus takes everyone back to the hotel.\" Kenapa \"Guests can try many kinds of chocolate there.\" cocok untuk [1]?",
+    "options": [
+      "Karena there merujuk ke pabrik di kalimat pertama",
+      "Karena there merujuk ke hotel di kalimat terakhir",
+      "Karena afterward menandai sebab tamu kembali ke hotel"
+    ],
+    "answer": "Karena there merujuk ke pabrik di kalimat pertama",
+    "why": "There (di sana) perlu tempat yang sudah disebut. Kalimat pertama menyebut pabrik cokelat, dan mencicipi cokelat memang masuk akal dilakukan di sana. Sesudah itu barulah bus kembali ke hotel.",
+    "whyWrong": {
+      "Karena there merujuk ke hotel di kalimat terakhir": "Hotel baru disebut sesudah [1], dan bus baru menuju hotel setelah kunjungan selesai. Mencicipi cokelat juga tidak berkaitan dengan hotel itu.",
+      "Karena afterward menandai sebab tamu kembali ke hotel": "Afterward berarti sesudah itu, jadi yang ditunjukkannya adalah urutan waktu. Sebab biasanya ditandai dengan kata seperti because."
+    },
+    "context": "Di biro perjalanan: seorang pegawai menyusun brosur wisata."
+  },
+  {
+    "n": 32,
+    "h": "e9a139b226ca6d26",
+    "concept": "contextwords",
+    "format": "WHY",
+    "prompt": "\"Most of our shops open at nine. [1] It opens at six because many travelers are there early in the morning.\" Kenapa \"The airport shop is different.\" lebih cocok untuk [1] daripada \"The city shops are different.\"?",
+    "options": [
+      "Karena it di kalimat terakhir merujuk ke satu toko",
+      "Karena sebagian besar toko itu buka pukul enam",
+      "Karena it di kalimat terakhir merujuk ke para pelancong"
+    ],
+    "answer": "Karena it di kalimat terakhir merujuk ke satu toko",
+    "why": "It dipakai untuk satu hal, sedangkan they untuk lebih dari satu. Kalimat terakhir memakai it, jadi [1] perlu menyebut satu toko: the airport shop. The city shops berbentuk jamak (plural), sehingga tidak cocok dengan it.",
+    "whyWrong": {
+      "Karena sebagian besar toko itu buka pukul enam": "Kalimat pertama menyebut sebagian besar toko buka pukul sembilan, bukan pukul enam. Jadi alasan ini bertentangan dengan teksnya.",
+      "Karena it di kalimat terakhir merujuk ke para pelancong": "Many travelers adalah banyak orang, dan orang tidak dirujuk dengan it. Yang buka pukul enam juga bukan pelancong."
+    },
+    "context": "Di kantor jaringan toko: seorang staf menulis pengumuman jam buka."
+  },
+  {
+    "n": 33,
+    "h": "7eed166157e1a6a5",
+    "concept": "contextwords",
+    "format": "MCQ",
+    "prompt": "We sell many kinds of fruit. ____, we have apples, mangoes, and grapes.",
+    "options": [
+      "For example",
+      "However",
+      "Otherwise",
+      "Instead"
+    ],
+    "answer": "For example",
+    "why": "Kalimat pertama menyebut banyak jenis buah, lalu kalimat kedua menyebut tiga di antaranya. Apel, mangga, dan anggur adalah contohnya, jadi dipakai for example (misalnya).",
+    "whyWrong": {
+      "However": "However (namun) menandai hal yang berlawanan. Menjual apel dan mangga tidak berlawanan dengan menjual banyak jenis buah.",
+      "Otherwise": "Otherwise berarti kalau tidak. Kata ini cocok sesudah permintaan atau syarat, sedangkan kalimat pertama di sini menyebut isi toko.",
+      "Instead": "Instead berarti sebagai gantinya. Tidak ada barang yang diganti; apel, mangga, dan anggur juga termasuk buah."
+    },
+    "context": "Di sebuah pasar: seorang penjual menerangkan tokonya."
+  },
+  {
+    "n": 34,
+    "h": "d859b13720fe81ca",
+    "concept": "contextwords",
+    "format": "MCQ",
+    "prompt": "Please keep your ticket until the end of the trip. ____, you pay the full fare again.",
+    "options": [
+      "Otherwise",
+      "For example",
+      "In other words"
+    ],
+    "answer": "Otherwise",
+    "why": "Coba bayangkan penumpang yang membuang tiketnya: ia harus membayar lagi. Otherwise (kalau tidak) memperkenalkan akibat bila permintaan di kalimat pertama tidak diikuti.",
+    "whyWrong": {
+      "For example": "For example (misalnya) memperkenalkan contoh. Membayar ongkos lagi bukan contoh dari menyimpan tiket.",
+      "In other words": "In other words (dengan kata lain) mengulang isi yang sama dengan kata yang berbeda. Menyimpan tiket dan membayar ongkos lagi adalah dua hal yang berbeda."
+    },
+    "context": "Di dalam kereta: seorang petugas berbicara kepada penumpang."
+  },
+  {
+    "n": 35,
+    "h": "1c3acdfdc6016737",
+    "concept": "contextwords",
+    "format": "MCQ",
+    "prompt": "The shop is closed on weekends. ____, you can visit it only from Monday to Friday.",
+    "options": [
+      "In other words",
+      "However",
+      "Otherwise",
+      "Meanwhile"
+    ],
+    "answer": "In other words",
+    "why": "Tutup pada akhir pekan dan bisa didatangi hanya dari Senin sampai Jumat adalah informasi yang sama. Kalimat kedua mengatakannya sekali lagi dengan cara lain, jadi dipakai in other words (dengan kata lain).",
+    "whyWrong": {
+      "However": "However (namun) memerlukan dua hal yang berlawanan. Jadwal Senin sampai Jumat justru cocok dengan tutup pada akhir pekan.",
+      "Otherwise": "Otherwise (kalau tidak) memperkenalkan akibat bila sesuatu tidak dilakukan. Kalimat pertama di sini tidak meminta atau mensyaratkan apa pun.",
+      "Meanwhile": "Meanwhile (sementara itu) menghubungkan dua kejadian yang berlangsung bersamaan. Akhir pekan dan Senin sampai Jumat adalah waktu yang berbeda."
+    },
+    "context": "Di pusat perbelanjaan: seorang petugas informasi menjawab pertanyaan."
+  },
+  {
+    "n": 36,
+    "h": "466d311a406ba77f",
+    "concept": "contextwords",
+    "format": "MCQ",
+    "prompt": "The cooks prepare the food in the kitchen from four to five. ____, the waiters set the tables in the dining room.",
+    "options": [
+      "Meanwhile",
+      "Otherwise",
+      "In other words",
+      "For example"
+    ],
+    "answer": "Meanwhile",
+    "why": "Ada dua kelompok yang bekerja di dua tempat pada jam yang sama: juru masak di dapur dan pelayan di ruang makan. Untuk dua kegiatan yang bersamaan dipakai meanwhile (sementara itu).",
+    "whyWrong": {
+      "Otherwise": "Otherwise (kalau tidak) menandai akibat bila sesuatu tidak dilakukan. Menata meja bukan akibat dari makanan yang tidak disiapkan.",
+      "In other words": "In other words (dengan kata lain) mengulang isi yang sama. Menyiapkan makanan dan menata meja adalah dua pekerjaan yang berbeda.",
+      "For example": "For example (misalnya) memperkenalkan contoh. Pekerjaan pelayan di ruang makan bukan contoh pekerjaan juru masak di dapur."
+    },
+    "context": "Di sebuah restoran: seorang manajer menerangkan persiapan makan malam."
+  },
+  {
+    "n": 37,
+    "h": "912c30d599acfec5",
+    "concept": "contextwords",
+    "format": "MCQ",
+    "prompt": "\"The tablet is light, and its battery lasts two days. However, ____\" Bagian mana yang paling cocok?",
+    "options": [
+      "its screen is difficult to read in the sun.",
+      "it is easy to carry on long trips.",
+      "many travelers are happy with it."
+    ],
+    "answer": "its screen is difficult to read in the sun.",
+    "why": "Kalimat pertama menyebut dua kelebihan tablet: ringan dan baterainya tahan lama. However (namun) mengantar ke arah sebaliknya, jadi bagian berikutnya menyebut kekurangan, yaitu layar yang sulit dibaca di bawah matahari.",
+    "whyWrong": {
+      "it is easy to carry on long trips.": "Mudah dibawa adalah hal yang wajar untuk tablet yang ringan. Bagian ini searah dengan kalimat pertama, padahal however meminta arah yang berbeda.",
+      "many travelers are happy with it.": "Pelancong yang puas adalah hal yang wajar untuk tablet yang ringan dan tahan lama. Tidak ada pertentangan yang bisa ditandai dengan however."
+    },
+    "context": "Di majalah teknologi: seorang penulis menyusun ulasan produk."
+  },
+  {
+    "n": 38,
+    "h": "cd14047ea34aa55e",
+    "concept": "contextwords",
+    "format": "WHY",
+    "prompt": "\"Some rooms have a view of the sea. For example, Room 801 looks over the beach.\" Kenapa dipakai For example, bukan However?",
+    "options": [
+      "Karena Room 801 adalah salah satu kamar di kalimat pertama",
+      "Karena Room 801 berbeda dari kamar di kalimat pertama",
+      "Karena Room 801 menggantikan kamar di kalimat pertama"
+    ],
+    "answer": "Karena Room 801 adalah salah satu kamar di kalimat pertama",
+    "why": "Kalimat pertama menyebut beberapa kamar yang menghadap laut. Room 801 menghadap pantai, jadi kamar itu termasuk kelompok tersebut. Hubungan kelompok dan anggotanya ditandai dengan for example (misalnya).",
+    "whyWrong": {
+      "Karena Room 801 berbeda dari kamar di kalimat pertama": "Perbedaan justru cocok dengan however (namun). Room 801 menghadap pantai, jadi pemandangannya tidak berbeda dari kamar-kamar itu.",
+      "Karena Room 801 menggantikan kamar di kalimat pertama": "Penggantian biasanya ditandai dengan instead (sebagai gantinya). Teks ini tidak menyebut kamar yang diganti."
+    },
+    "context": "Di meja resepsionis: seorang pegawai hotel menerangkan pilihan kamar."
+  },
+  {
+    "n": 39,
+    "h": "ba0800317c3ffe74",
+    "concept": "contextwords",
+    "format": "WHY",
+    "prompt": "\"Please lock the storage room at night. Otherwise, the tools are not safe.\" Kenapa dipakai Otherwise, bukan Therefore?",
+    "options": [
+      "Karena alat itu tidak aman bila ruangannya tidak dikunci",
+      "Karena alat itu tidak aman sesudah ruangannya dikunci",
+      "Karena alat itu adalah contoh barang di ruangan itu"
+    ],
+    "answer": "Karena alat itu tidak aman bila ruangannya tidak dikunci",
+    "why": "Otherwise berarti kalau tidak. Kalimat kedua menyebut akibat bila permintaan mengunci tidak diikuti. Therefore (oleh karena itu) akan berarti alat itu tidak aman karena ruangannya dikunci, dan itu tidak masuk akal.",
+    "whyWrong": {
+      "Karena alat itu tidak aman sesudah ruangannya dikunci": "Mengunci ruangan umumnya melindungi isinya. Bila mengunci memang menjadi sebab bahaya, kata yang cocok justru therefore.",
+      "Karena alat itu adalah contoh barang di ruangan itu": "Contoh biasanya ditandai dengan for example (misalnya). Kalimat kedua membicarakan keamanan alat, bukan memberi contoh isi ruangan."
+    },
+    "context": "Di sebuah bengkel: seorang pengawas menulis pesan untuk pegawainya."
+  },
+  {
+    "n": 40,
+    "h": "878d691e91fcb330",
+    "concept": "contextwords",
+    "format": "WHY",
+    "prompt": "\"The hotel's airport bus is free. However, few guests use it.\" Kenapa dipakai However, bukan As a result?",
+    "options": [
+      "Karena jumlah penumpangnya tidak sesuai dengan dugaan",
+      "Karena bus yang gratis menjadi sebab tamu sedikit",
+      "Karena kedua kalimat menyebut kelebihan bus itu"
+    ],
+    "answer": "Karena jumlah penumpangnya tidak sesuai dengan dugaan",
+    "why": "Bila sebuah bus gratis, kita menduga banyak tamu akan memakainya. Kenyataannya, few guests (sedikit tamu) yang naik. Dugaan dan kenyataan berlawanan, jadi dipakai however (namun).",
+    "whyWrong": {
+      "Karena bus yang gratis menjadi sebab tamu sedikit": "Bus gratis biasanya menarik orang, bukan membuat mereka pergi. Bila yang ditandai memang sebab dan akibat, as a result yang dipakai.",
+      "Karena kedua kalimat menyebut kelebihan bus itu": "Gratis memang kelebihan, tetapi sedikit penumpang bukan kelebihan. Dua kelebihan juga biasanya dihubungkan dengan in addition (selain itu)."
+    },
+    "context": "Di ruang rapat hotel: seorang manajer membahas layanan tamu."
+  },
+  {
+    "n": 41,
+    "h": "54800d36ce2cd7be",
+    "concept": "contextwords",
+    "format": "MCQ",
+    "prompt": "\"The manager keeps the spare keys in a small box. They open every door on this floor.\" Kata \"They\" merujuk ke apa?",
+    "options": [
+      "the spare keys",
+      "the small box",
+      "the manager"
+    ],
+    "answer": "the spare keys",
+    "why": "They dipakai untuk lebih dari satu hal. Yang bisa membuka setiap pintu adalah kunci, dan the spare keys memang lebih dari satu.",
+    "whyWrong": {
+      "the small box": "Kotak itu satu benda, sedangkan they dipakai untuk lebih dari satu. Kotak juga tidak membuka pintu.",
+      "the manager": "The manager adalah satu orang, dan open di sini tidak berakhiran -s. Untuk satu orang, bentuknya he atau she dengan opens."
+    },
+    "context": "Di kantor gedung: seorang petugas keamanan menerima penjelasan."
+  },
+  {
+    "n": 42,
+    "h": "ce1b569d72e42541",
+    "concept": "contextwords",
+    "format": "MCQ",
+    "prompt": "\"Ms. Park has two assistants, Leo and Nina. Ms. Park is not in the office today, so please speak to one of them.\" Kata \"them\" merujuk ke apa?",
+    "options": [
+      "Leo and Nina",
+      "Ms. Park and Nina",
+      "Ms. Park and Leo"
+    ],
+    "answer": "Leo and Nina",
+    "why": "One of them berarti salah satu dari orang-orang yang bisa diajak bicara. Ms. Park tidak ada di kantor, jadi yang tersisa adalah kedua asistennya, Leo dan Nina.",
+    "whyWrong": {
+      "Ms. Park and Nina": "Ms. Park tidak ada di kantor hari ini. Meminta pembaca berbicara dengannya bertentangan dengan so, yang menandai akibat dari ketidakhadirannya.",
+      "Ms. Park and Leo": "Teks ini menyebut Ms. Park tidak ada di kantor. Jadi ia tidak termasuk orang yang bisa ditemui hari ini."
+    },
+    "context": "Di sebuah kantor: seorang resepsionis menulis pesan untuk tamu."
+  },
+  {
+    "n": 43,
+    "h": "43836f74b04b89b9",
+    "concept": "contextwords",
+    "format": "MCQ",
+    "prompt": "\"The hotel offers free parking and a free airport bus. The former is for guests with cars.\" Kata \"The former\" merujuk ke apa?",
+    "options": [
+      "the free parking",
+      "the free airport bus",
+      "the hotel"
+    ],
+    "answer": "the free parking",
+    "why": "Bila ada dua hal yang disebut, the former berarti yang disebut lebih dulu dan the latter berarti yang disebut kemudian. Yang lebih dulu adalah free parking, dan tempat parkir memang untuk tamu yang membawa mobil.",
+    "whyWrong": {
+      "the free airport bus": "Bus bandara disebut di urutan kedua, jadi kata rujukannya adalah the latter. Tamu yang membawa mobil juga biasanya tidak memerlukan bus.",
+      "the hotel": "The former memilih satu dari dua hal yang disebut berpasangan. Hotel di teks ini adalah pihak yang menawarkan, bukan bagian dari pasangan itu."
+    },
+    "context": "Di situs web hotel: seorang calon tamu membaca daftar layanan."
+  },
+  {
+    "n": 44,
+    "h": "15e71e664cf4a82d",
+    "concept": "contextwords",
+    "format": "WHY",
+    "prompt": "\"The waiter puts the glasses on the tables. They are full of cold water, so please be careful.\" Kenapa They merujuk ke the glasses, bukan the tables?",
+    "options": [
+      "Karena gelas bisa berisi air, sedangkan meja tidak",
+      "Karena di ruangan itu ada satu meja saja",
+      "Karena they umumnya dipakai untuk benda kecil"
+    ],
+    "answer": "Karena gelas bisa berisi air, sedangkan meja tidak",
+    "why": "The glasses dan the tables sama-sama jamak (plural), jadi bentuk they saja tidak cukup untuk memilih. Lihat keterangannya: full of cold water. Yang masuk akal penuh air dingin adalah gelas.",
+    "whyWrong": {
+      "Karena di ruangan itu ada satu meja saja": "The tables berakhiran -s, jadi mejanya lebih dari satu. Karena itu, jumlah meja tidak bisa dipakai untuk menyingkirkannya.",
+      "Karena they umumnya dipakai untuk benda kecil": "Ukuran benda tidak menentukan pemakaian they. Meja, truk, dan gedung juga bisa dirujuk dengan they bila lebih dari satu."
+    },
+    "context": "Di ruang makan hotel: seorang pengawas berbicara kepada para pegawai."
+  },
+  {
+    "n": 45,
+    "h": "dc4a680e7dd71993",
+    "concept": "contextwords",
+    "format": "WHY",
+    "prompt": "\"Visitors with a badge can enter the lab. Those without one wait in the lobby.\" Kenapa Those merujuk ke visitors, bukan ke tanda pengenal?",
+    "options": [
+      "Karena yang menunggu di lobi adalah orang",
+      "Karena those tidak bisa dipakai untuk benda",
+      "Karena tanda pengenal itu dibagikan di lobi"
+    ],
+    "answer": "Karena yang menunggu di lobi adalah orang",
+    "why": "Those without one berarti mereka yang tidak punya tanda pengenal; one menggantikan a badge. Kelompok ini menunggu (wait) di lobi, dan menunggu dilakukan oleh orang. Jadi those adalah para pengunjung.",
+    "whyWrong": {
+      "Karena those tidak bisa dipakai untuk benda": "Those juga dipakai untuk benda, misalnya \"those chairs\". Jadi jenis katanya saja tidak cukup untuk menyingkirkan tanda pengenal.",
+      "Karena tanda pengenal itu dibagikan di lobi": "Teks ini tidak menyebut tempat tanda pengenal dibagikan. Yang disebut tentang lobi adalah kegiatan wait."
+    },
+    "context": "Di pusat penelitian: seorang petugas menerangkan aturan masuk."
+  },
+  {
+    "n": 46,
+    "h": "f9d1ce86a7c3f942",
+    "concept": "contextwords",
+    "format": "MCQ",
+    "prompt": "\"The employees choose their own work hours. This is very popular with parents of young children.\" Kata \"This\" merujuk ke apa?",
+    "options": [
+      "keadaan bahwa pegawai memilih sendiri jam kerjanya",
+      "para pegawai yang punya anak kecil",
+      "jumlah jam kerja pegawai dalam seminggu"
+    ],
+    "answer": "keadaan bahwa pegawai memilih sendiri jam kerjanya",
+    "why": "This bisa merujuk ke seluruh isi kalimat sebelumnya, bukan satu benda saja. Yang disukai para orang tua adalah kebebasan memilih jam kerja, karena itu memudahkan mereka mengurus anak.",
+    "whyWrong": {
+      "para pegawai yang punya anak kecil": "This dipakai untuk satu hal atau keadaan, bukan untuk banyak orang. Orang tua yang punya anak kecil di teks ini adalah pihak yang menyukai hal itu.",
+      "jumlah jam kerja pegawai dalam seminggu": "Teks ini tidak menyebut berapa jam pegawai bekerja dalam seminggu, jadi tidak ada jumlah yang bisa dirujuk oleh this."
+    },
+    "context": "Di sebuah perusahaan: seorang staf personalia menulis artikel untuk buletin."
+  }
+]

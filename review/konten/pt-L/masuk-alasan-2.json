@@ -1,0 +1,124 @@
+[
+  {
+    "n": 1,
+    "h": "4d5cca3372aacf31",
+    "concept": "pasttenses",
+    "format": "LISTEN",
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "options": [
+      "Yes, so I missed the first two rooms.",
+      "Yes, so I saw everything from the first room.",
+      "No, I joined it half an hour late."
+    ],
+    "answer": "Yes, so I missed the first two rooms.",
+    "why": "Had the tour started menanyakan apakah tur sudah mulai sebelum kamu sampai. Susunan had + bentuk ketiga (past participle) ini disebut past perfect. Jawaban Yes berarti tur mulai lebih dulu, dan karena itu wajar bila dua ruangan pertama terlewat.",
+    "whyWrong": {
+      "Yes, so I saw everything from the first room.": "Yes berarti tur sudah mulai sebelum orang itu sampai. Padahal saw everything from the first room berarti ia ikut sejak awal tur. Dua bagian jawaban ini bertentangan.",
+      "No, I joined it half an hour late.": "No berarti tur belum mulai waktu orang itu sampai. Padahal joined it half an hour late berarti ia bergabung setengah jam sesudah tur mulai, jadi dua bagian jawaban ini bertentangan."
+    },
+    "context": "Di lobi museum: dua rekan kerja membicarakan kunjungan kemarin.",
+    "say": "Had the tour started when you got there?",
+    "part": 2
+  },
+  {
+    "n": 2,
+    "h": "6584c85faed70094",
+    "concept": "pasttenses",
+    "format": "LISTEN",
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "options": [
+      "They had put flowers in every room.",
+      "They served tea after the guests sat down.",
+      "The guests came by bus."
+    ],
+    "answer": "They had put flowers in every room.",
+    "why": "Yang ditanyakan adalah pekerjaan yang sudah selesai sebelum para tamu tiba. Had put flowers menyebut pekerjaan itu. Had + bentuk ketiga (past participle) disebut past perfect dan menandai kejadian yang lebih dulu. Bentuk ketiga dari put tetap put.",
+    "whyWrong": {
+      "They served tea after the guests sat down.": "Kalimat ini memang menyebut pekerjaan staf, tetapi after the guests sat down berarti teh dihidangkan sesudah para tamu duduk. Yang ditanyakan adalah hal sebelum mereka tiba.",
+      "The guests came by bus.": "Kata guests terdengar lagi, tetapi kalimat ini menyebut kendaraan para tamu. Yang ditanyakan adalah pekerjaan staf."
+    },
+    "context": "Di hotel: seorang manajer berbicara dengan penyelianya tentang acara minggu lalu.",
+    "say": "What had the staff done before the guests arrived?",
+    "part": 2
+  },
+  {
+    "n": 3,
+    "h": "a402817e1936a1ac",
+    "concept": "pasttenses",
+    "format": "LISTEN",
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "options": [
+      "No, two people were still working there.",
+      "Yes, I will lock it tonight.",
+      "I usually go home by train."
+    ],
+    "answer": "No, two people were still working there.",
+    "why": "Pertanyaannya tentang dua kejadian yang sudah lewat: mengunci kantor, lalu pulang. Jawaban No diberi alasan yang cocok dengan saat itu: were still working berarti dua orang masih bekerja di sana. Was atau were + bentuk -ing seperti ini disebut past continuous.",
+    "whyWrong": {
+      "Yes, I will lock it tonight.": "Yes berarti kantor sudah dikunci sebelum pulang, tetapi will lock it tonight berarti kantor baru akan dikunci nanti malam. Keduanya bertentangan.",
+      "I usually go home by train.": "Kata home terdengar lagi, tetapi kalimat ini menceritakan kebiasaan pulang naik kereta. Soal mengunci kantor tidak dijawab."
+    },
+    "context": "Di dapur kantor pada pagi hari: dua rekan kerja membicarakan kemarin malam.",
+    "say": "Did you lock the office before you went home?",
+    "part": 2
+  },
+  {
+    "n": 4,
+    "h": "9e0580577ef57d19",
+    "concept": "pasttenses",
+    "format": "LISTEN",
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "options": [
+      "I was printing some tickets.",
+      "They went out at about seven.",
+      "I print tickets on Fridays."
+    ],
+    "answer": "I was printing some tickets.",
+    "why": "Were you doing menanyakan kegiatan yang sedang berlangsung saat lampu padam. Was printing menyebut kegiatan itu. Susunan was atau were + bentuk -ing disebut past continuous, sedangkan went out adalah kejadian pendek di tengahnya.",
+    "whyWrong": {
+      "They went out at about seven.": "Kalimat ini menyebut jam lampu padam. Pertanyaannya memakai what dan doing, jadi yang diminta adalah kegiatan orang itu, bukan waktunya.",
+      "I print tickets on Fridays.": "Print di sini adalah simple present (bentuk kini) dan menceritakan kebiasaan tiap Jumat. Yang ditanyakan adalah kegiatan pada satu saat di masa lalu, yaitu waktu lampu padam."
+    },
+    "context": "Di loket bioskop: dua pegawai membicarakan kejadian kemarin malam.",
+    "say": "What were you doing when the lights went out?",
+    "part": 2
+  },
+  {
+    "n": 5,
+    "h": "a4a4d619885a350b",
+    "concept": "pasttenses",
+    "format": "LISTEN",
+    "prompt": "Dengarkan, lalu pilih kalimat yang kamu dengar.",
+    "options": [
+      "The concert had begun when we sat down.",
+      "The concert began when we sat down."
+    ],
+    "answer": "The concert had begun when we sat down.",
+    "why": "Sesudah concert terdengar had, lalu begun. Had + bentuk ketiga (past participle) disebut past perfect. Artinya konser sudah mulai sebelum kami duduk.",
+    "whyWrong": {
+      "The concert began when we sat down.": "Kalimat ini tidak memuat had, dan kata kerjanya began, bukan begun. Artinya juga beda: konser mulai waktu kami duduk, jadi bagian awalnya tidak terlewat."
+    },
+    "context": "Di gedung konser: seorang karyawan bercerita tentang acara kantor.",
+    "say": "The concert had begun when we sat down.",
+    "part": 2
+  },
+  {
+    "n": 6,
+    "h": "13f6ce770892b115",
+    "concept": "pasttenses",
+    "format": "LISTEN",
+    "prompt": "Dengarkan, lalu pilih arti kalimat yang kamu dengar.",
+    "options": [
+      "Dua pegawai sudah mulai memasang gambar dan belum selesai waktu direktur masuk",
+      "Dua pegawai mulai memasang gambar sesudah direktur masuk"
+    ],
+    "answer": "Dua pegawai sudah mulai memasang gambar dan belum selesai waktu direktur masuk",
+    "why": "Were hanging adalah were + bentuk -ing, yang disebut past continuous. Bentuk ini menunjukkan kegiatan yang sedang berlangsung saat kejadian lain datang. Kejadian lain itu adalah walked in, yaitu masuknya direktur.",
+    "whyWrong": {
+      "Dua pegawai mulai memasang gambar sesudah direktur masuk": "When di awal kalimat bisa membuatnya terdengar berurutan: direktur masuk, lalu pemasangan dimulai. Tetapi urutan seperti itu umumnya disampaikan dengan hung (simple past, bentuk lampau) atau started hanging, sedangkan yang terdengar adalah were hanging."
+    },
+    "context": "Di kantor cabang baru: seorang karyawan menceritakan hari pertamanya.",
+    "say": "When the director walked in, two clerks were hanging a picture.",
+    "part": 2
+  }
+]

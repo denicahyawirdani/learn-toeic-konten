@@ -1,0 +1,154 @@
+[
+  {
+    "n": 1,
+    "h": "175c73644ad160c1",
+    "format": "MCQ",
+    "prompt": "The printer paper is on the top ____ of the cabinet. I am not tall, so please help me.",
+    "context": "Di perusahaan pelayaran: seorang pegawai meminta tolong kepada rekannya.",
+    "options": [
+      "ruler",
+      "stapler",
+      "shelf",
+      "label"
+    ]
+  },
+  {
+    "n": 2,
+    "h": "b65d45a2c07ae186",
+    "format": "MCQ",
+    "prompt": "I need a straight line under the title of this page. Where is the ____?",
+    "context": "Di kantor arsitek: seorang asisten menyiapkan halaman depan sebuah laporan kertas.",
+    "options": [
+      "envelope",
+      "ruler",
+      "calculator",
+      "glue"
+    ]
+  },
+  {
+    "n": 3,
+    "h": "85e4c5607db99910",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"Please put an stamp on this envelope.\"",
+    "context": "Di kantor pengacara: seorang resepsionis menyiapkan surat untuk klien.",
+    "options": [
+      "an",
+      "on",
+      "this",
+      "envelope"
+    ]
+  },
+  {
+    "n": 4,
+    "h": "9b36eaee504dbc02",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: alamat orang yang akan menerima surat ada di bagian depan amplop.",
+    "context": "Di ruang surat sebuah universitas: seorang petugas memeriksa kiriman sore.",
+    "options": [
+      "The recipient's address is on the front of the envelope.",
+      "The recipient's signature is on the front of the envelope.",
+      "The sender's address is on the front of the envelope."
+    ]
+  },
+  {
+    "n": 5,
+    "h": "da9adad4f255c445",
+    "format": "MCQ",
+    "prompt": "This ____ shows that our payment for the desks is complete. Please keep it in the folder.",
+    "context": "Di bagian keuangan sebuah hotel: seorang staf merapikan dokumen pembelian.",
+    "options": [
+      "envelope",
+      "draft",
+      "receipt",
+      "letterhead"
+    ]
+  },
+  {
+    "n": 6,
+    "h": "dc4ff99860cddaa0",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"There are two attachment in this email.\"",
+    "context": "Di biro perjalanan: seorang agen menulis surel kepada klien tentang tiket dan jadwal.",
+    "options": [
+      "attachment",
+      "are",
+      "in",
+      "this"
+    ]
+  },
+  {
+    "n": 7,
+    "h": "531e1f81733b965d",
+    "format": "WHY",
+    "prompt": "Kenapa \"Please print this email.\" memakai print, bukan scan?",
+    "context": "Di klinik gigi: seorang pegawai baru membaca pesan dari manajernya.",
+    "options": [
+      "Karena surelnya hanya satu, sedangkan scan untuk banyak dokumen",
+      "Karena surelnya berisi tulisan, sedangkan scan hanya untuk foto",
+      "Karena surelnya ada di komputer dan diminta dalam bentuk kertas"
+    ]
+  },
+  {
+    "n": 8,
+    "h": "36f93b79fb5fed86",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"This email is a confirm of your hotel reservation.\"",
+    "context": "Di hotel tepi pantai: seorang petugas memeriksa surel sebelum dikirim kepada tamu.",
+    "options": [
+      "confirm",
+      "of",
+      "your",
+      "reservation"
+    ]
+  },
+  {
+    "n": 9,
+    "h": "810b86a7b401b299",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: di akhir surel, kamu mempersilakan pembaca menghubungimu bila ingin bertanya.",
+    "context": "Di perusahaan asuransi: seorang agen menyelesaikan surel untuk klien baru.",
+    "options": [
+      "Please contact me with any questions.",
+      "Please answer all my questions.",
+      "I am writing to ask a few questions."
+    ]
+  },
+  {
+    "n": 10,
+    "h": "84ad2e75d1637f9e",
+    "format": "MCQ",
+    "prompt": "Our office is open every day. Please do not ____ to contact us.",
+    "context": "Di bank: seorang petugas layanan menulis bagian akhir surat untuk nasabah.",
+    "options": [
+      "notify",
+      "enclose",
+      "hesitate",
+      "revise"
+    ]
+  },
+  {
+    "n": 11,
+    "h": "d9494aced8bad14e",
+    "format": "WHY",
+    "prompt": "Surel seorang asisten dimulai dengan \"I am writing on behalf of Ms. Tran.\" Kenapa Ms. Tran di kalimat ini bukan penerima surelnya?",
+    "context": "Di perusahaan furnitur: seorang staf penjualan membuka surel dari kantor lain.",
+    "options": [
+      "Karena on behalf of berarti bersama seseorang",
+      "Karena on behalf of berarti atas nama seseorang",
+      "Karena on behalf of berarti tentang seseorang"
+    ]
+  },
+  {
+    "n": 12,
+    "h": "c0193f48888b99e0",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"Thank you for your quickly response to our inquiry.\"",
+    "context": "Di pabrik kertas: seorang manajer pembelian membalas surel dari pemasok.",
+    "options": [
+      "quickly",
+      "for",
+      "response",
+      "inquiry"
+    ]
+  }
+]

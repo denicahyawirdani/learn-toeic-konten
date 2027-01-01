@@ -1,0 +1,697 @@
+[
+  {
+    "concept": "collocations",
+    "format": "MCQ",
+    "diff": 1000,
+    "prompt": "The new delivery schedule ____ sense for small shops.",
+    "options": [
+      "makes",
+      "does",
+      "takes",
+      "gives"
+    ],
+    "answer": "makes",
+    "why": "Bandingkan \"The schedule is new\" dan \"The schedule makes sense\": yang kedua berarti jadwalnya masuk akal. Kata kerja (verb) yang lazim di depan sense untuk arti ini adalah make, dan karena subjeknya tunggal (singular), bentuknya makes.",
+    "whyWrong": {
+      "does": "\"does\" biasanya untuk tugas atau kegiatan, misalnya \"does the paperwork\". Sense di sini bukan tugas, jadi \"does sense\" tidak lazim.",
+      "takes": "\"takes\" menggoda karena sering dipakai dalam frasa seperti \"takes time\", tetapi \"takes sense\" tidak punya arti yang lazim.",
+      "gives": "\"gives\" berarti memberi. Dari terjemahan kata per kata \"memberi arti\" ia terlihat cocok, tetapi \"gives sense\" tidak dipakai untuk menilai sebuah jadwal."
+    },
+    "context": "Di gudang distribusi: dua staf membahas jadwal truk yang baru."
+  },
+  {
+    "concept": "collocations",
+    "format": "MCQ",
+    "diff": 1050,
+    "prompt": "Suppliers ____ an important role in our production schedule.",
+    "options": [
+      "play",
+      "make",
+      "do",
+      "give"
+    ],
+    "answer": "play",
+    "why": "\"Suppliers are important\" menyebut sifat, sedangkan \"Suppliers play an important role\" berarti pemasok punya peran penting. Kata benda (noun) role lazimnya berpasangan dengan kata kerja (verb) play, walaupun tidak ada permainan di sini.",
+    "whyWrong": {
+      "make": "\"make\" biasanya untuk sesuatu yang dihasilkan, misalnya \"make a list\". Peran tidak dihasilkan pemasok, dan \"make a role\" tidak lazim.",
+      "do": "\"do\" cocok untuk pekerjaan seperti \"do the paperwork\". Role adalah peran, bukan pekerjaan yang diselesaikan, jadi \"do a role in\" tidak lazim di sini.",
+      "give": "\"give someone an important role\" memang wajar, tetapi artinya menugaskan sebuah peran kepada orang lain. Kalimat ini membahas peran pemasok itu sendiri dalam jadwal produksi, bukan peran yang mereka tugaskan, jadi give tidak menghasilkan arti yang dimaksud."
+    },
+    "context": "Di pabrik elektronik: manajer produksi berbicara tentang para pemasok."
+  },
+  {
+    "concept": "collocations",
+    "format": "MCQ",
+    "diff": 1050,
+    "prompt": "Each supervisor ____ full responsibility for the safety of the night shift.",
+    "options": [
+      "takes",
+      "makes",
+      "does",
+      "pays"
+    ],
+    "answer": "takes",
+    "why": "Orang yang \"is responsible\" punya tanggung jawab; orang yang \"takes responsibility\" memikul tanggung jawab itu. Kata benda (noun) responsibility lazimnya berpasangan dengan kata kerja (verb) take untuk arti memikul.",
+    "whyWrong": {
+      "makes": "\"makes\" biasanya untuk menghasilkan sesuatu, misalnya \"makes a list\". Tanggung jawab dipikul, bukan dihasilkan, jadi \"makes responsibility\" tidak lazim.",
+      "does": "\"does\" cocok untuk tugas harian seperti \"does the cleaning\". Responsibility bukan nama tugas, sehingga \"does responsibility\" tidak lazim.",
+      "pays": "\"pays\" berhubungan dengan uang atau frasa seperti \"pays attention\". Ia tidak membentuk pasangan yang lazim dengan responsibility."
+    },
+    "context": "Di pabrik kemasan: papan pengumuman memuat aturan untuk para penyelia."
+  },
+  {
+    "concept": "collocations",
+    "format": "MCQ",
+    "diff": 1100,
+    "prompt": "The sales manager ____ clear goals for the team every quarter.",
+    "options": [
+      "sets",
+      "does",
+      "lays",
+      "pays"
+    ],
+    "answer": "sets",
+    "why": "Goal adalah sasaran yang ditentukan lebih dulu, baru dikejar. Untuk menentukan sasaran, pasangan yang lazim adalah set a goal: kata kerja (verb) set berarti menetapkan, seperti pada \"set a price\".",
+    "whyWrong": {
+      "does": "\"does\" dipakai untuk mengerjakan tugas. Kalimat ini tentang manajer dan sasaran bagi timnya, dan \"does goals\" tidak lazim.",
+      "lays": "\"lays\" berarti meletakkan benda, misalnya \"lays the boxes on the floor\". Sasaran bukan benda yang diletakkan, jadi \"lays goals\" tidak lazim.",
+      "pays": "\"pays\" berhubungan dengan pembayaran atau frasa seperti \"pays attention\". \"Pays goals\" tidak punya arti yang lazim."
+    },
+    "context": "Di ruang rapat divisi penjualan: seorang staf menjelaskan kebiasaan kerja timnya."
+  },
+  {
+    "concept": "collocations",
+    "format": "MCQ",
+    "diff": 1100,
+    "prompt": "Smart shoppers ____ advantage of the winter sale.",
+    "options": [
+      "take",
+      "make",
+      "do",
+      "pay"
+    ],
+    "answer": "take",
+    "why": "\"Shoppers like the sale\" berarti mereka menyukainya; \"Shoppers take advantage of the sale\" berarti mereka memanfaatkannya. Paket yang lazim adalah take advantage of: kata kerja (verb) take, lalu advantage, lalu of.",
+    "whyWrong": {
+      "make": "\"make\" menggoda karena ada frasa \"make use of\", tetapi make tidak lazim berpasangan dengan advantage dalam pola \"... advantage of the sale\".",
+      "do": "\"do\" biasanya untuk tugas atau kegiatan. Advantage berarti keuntungan, bukan kegiatan, jadi \"do advantage of\" tidak lazim.",
+      "pay": "\"pay\" terdengar cocok karena orang membayar saat belanja, tetapi \"pay advantage of\" tidak punya arti yang lazim."
+    },
+    "context": "Di pusat perbelanjaan: sebuah artikel majalah memberi saran kepada pembeli."
+  },
+  {
+    "concept": "collocations",
+    "format": "MCQ",
+    "diff": 1100,
+    "prompt": "Please ____ in mind that the front desk closes at ten.",
+    "options": [
+      "keep",
+      "put",
+      "take",
+      "make"
+    ],
+    "answer": "keep",
+    "why": "\"Keep the key\" berarti menyimpan kunci; \"keep in mind\" berarti menyimpan sebuah informasi di pikiran, yaitu mengingatnya. Kata kerja (verb) keep bersama in mind sudah menjadi satu paket, lalu diikuti informasinya: that the front desk closes at ten.",
+    "whyWrong": {
+      "put": "\"put\" berarti menaruh. Terjemahan \"taruh di pikiran\" membuatnya menggoda, tetapi \"put in mind that\" bukan ungkapan yang lazim untuk pengingat seperti ini.",
+      "take": "\"take\" berarti mengambil. Ia memang ada di frasa \"take note\", tetapi \"take in mind\" tidak lazim.",
+      "make": "\"make\" berarti membuat. \"Make in mind\" tidak lazim, karena tidak ada hal yang dibuat di kalimat ini."
+    },
+    "context": "Di hotel: petugas berbicara kepada tamu yang baru datang."
+  },
+  {
+    "concept": "collocations",
+    "format": "MCQ",
+    "diff": 1150,
+    "prompt": "Ms. Okada is a ____ qualified engineer with three licenses.",
+    "options": [
+      "highly",
+      "heavily",
+      "sharply",
+      "thickly"
+    ],
+    "answer": "highly",
+    "why": "Kata sifat (adjective) qualified diperkuat oleh kata keterangan (adverb). Untuk tingkat kemampuan yang tinggi, pasangan yang lazim adalah highly qualified, artinya sangat memenuhi kualifikasi. Di sini highly berarti \"sangat\", bukan tinggi secara fisik.",
+    "whyWrong": {
+      "heavily": "\"heavily\" lazim untuk jumlah atau beban yang besar, misalnya \"heavily loaded\". Ia tidak lazim untuk memperkuat qualified.",
+      "sharply": "\"sharply\" lazim untuk perubahan yang tajam, misalnya \"Prices rise sharply\". Kualifikasi seseorang di sini bukan perubahan angka.",
+      "thickly": "\"thickly\" berarti secara tebal, misalnya \"thickly sliced bread\". Arti tebal tidak cocok untuk menggambarkan kemampuan insinyur."
+    },
+    "context": "Di kantor konsultan teknik: seorang manajer memperkenalkan anggota timnya."
+  },
+  {
+    "concept": "collocations",
+    "format": "MCQ",
+    "diff": 1200,
+    "prompt": "The design and marketing departments work ____ with each other on every project.",
+    "options": [
+      "closely",
+      "nearly",
+      "narrowly",
+      "shortly"
+    ],
+    "answer": "closely",
+    "why": "\"They work together\" menyebut kerja sama, sedangkan \"They work closely with each other\" berarti kerja samanya erat. Kata keterangan (adverb) closely di sini tentang hubungan yang erat, dan work closely with adalah pasangan yang lazim di dunia kerja.",
+    "whyWrong": {
+      "nearly": "\"nearly\" berarti hampir, misalnya \"nearly ten people\". Near memang berarti dekat, tetapi nearly tidak menerangkan cara dua departemen bekerja.",
+      "narrowly": "\"narrowly\" biasanya berarti dengan selisih tipis, misalnya nyaris gagal. Arti itu tidak cocok dengan kerja rutin di setiap proyek.",
+      "shortly": "\"shortly\" berarti sebentar lagi, misalnya \"The bus leaves shortly\". Ia menerangkan waktu, bukan cara dua departemen bekerja."
+    },
+    "context": "Di perusahaan furnitur: seorang karyawan menjelaskan kebiasaan kerja di kantornya."
+  },
+  {
+    "concept": "collocations",
+    "format": "MCQ",
+    "diff": 1200,
+    "prompt": "Wet floors ____ a risk to visitors in the lobby.",
+    "options": [
+      "pose",
+      "take",
+      "do",
+      "put"
+    ],
+    "answer": "pose",
+    "why": "Orang bisa \"take a risk\", artinya berani mengambil risiko. Lantai basah tidak mengambil keputusan; ia menimbulkan risiko bagi orang lain. Untuk arti itu, kata kerja (verb) yang lazim adalah pose, dengan pola pose a risk to seseorang.",
+    "whyWrong": {
+      "take": "\"take a risk\" memang ada, tetapi artinya seseorang berani mengambil risiko. Subjek di sini lantai basah, bukan orang yang membuat pilihan.",
+      "do": "\"do\" biasanya untuk tugas atau kegiatan. Risk bukan kegiatan yang dikerjakan lantai, dan \"do a risk\" tidak lazim.",
+      "put": "\"put\" berarti menaruh dan biasanya butuh tempat tujuan benda itu. \"Put a risk to visitors\" bukan susunan yang lazim."
+    },
+    "context": "Di gedung perkantoran: petugas keamanan membaca panduan keselamatan."
+  },
+  {
+    "concept": "collocations",
+    "format": "MCQ",
+    "diff": 1200,
+    "prompt": "Our brand ____ great emphasis on product quality.",
+    "options": [
+      "places",
+      "makes",
+      "does",
+      "takes"
+    ],
+    "answer": "places",
+    "why": "\"Quality is important to us\" punya arti dekat dengan \"We place great emphasis on quality\": kami sangat menekankan mutu. Kata benda (noun) emphasis lazimnya memakai kata kerja (verb) place atau put, lalu on. Di pilihan ini, yang cocok adalah places.",
+    "whyWrong": {
+      "makes": "\"makes\" biasanya untuk hal yang dihasilkan, misalnya \"makes furniture\". \"Makes emphasis on\" menggoda dari kata \"membuat penekanan\", tetapi tidak lazim.",
+      "does": "\"does\" cocok untuk tugas atau kegiatan. Emphasis bukan tugas, jadi \"does emphasis on\" tidak lazim.",
+      "takes": "\"takes\" berarti mengambil. Merek di kalimat ini tidak mengambil sesuatu, dan \"takes emphasis on\" tidak lazim."
+    },
+    "context": "Di pameran dagang: seorang perwakilan merek berbicara kepada pengunjung stan."
+  },
+  {
+    "concept": "collocations",
+    "format": "MCQ",
+    "diff": 1250,
+    "prompt": "The ____ majority of our hotel guests come from other countries.",
+    "options": [
+      "vast",
+      "thick",
+      "deep",
+      "tall"
+    ],
+    "answer": "vast",
+    "why": "\"Most guests\" berarti sebagian besar tamu; \"the vast majority of guests\" lebih kuat: bagian yang sangat besar, jauh di atas setengah. Kata sifat (adjective) vast lazim dipasangkan dengan majority untuk arti itu.",
+    "whyWrong": {
+      "thick": "\"thick\" berarti tebal, misalnya \"a thick book\". Majority adalah bagian dari suatu jumlah dan tidak punya ketebalan, jadi pasangan ini tidak lazim.",
+      "deep": "\"deep\" berarti dalam, misalnya \"deep water\". \"Deep majority\" tidak lazim untuk menyebut jumlah tamu.",
+      "tall": "\"tall\" dipakai untuk tinggi orang atau bangunan. Jumlah tamu tidak diukur dengan tinggi seperti itu."
+    },
+    "context": "Di kantor manajemen hotel: seorang analis menulis laporan tentang tamu."
+  },
+  {
+    "concept": "collocations",
+    "format": "MCQ",
+    "diff": 1250,
+    "prompt": "Our airport shop relies ____ on business travelers.",
+    "options": [
+      "heavily",
+      "tightly",
+      "sharply",
+      "nearly"
+    ],
+    "answer": "heavily",
+    "why": "\"We rely on travelers\" berarti kami bergantung pada mereka; \"We rely heavily on travelers\" berarti ketergantungannya besar. Kata keterangan (adverb) heavily lazim menyertai rely on. Di sini ia tentang derajat, bukan berat benda.",
+    "whyWrong": {
+      "tightly": "\"tightly\" berarti dengan kencang, misalnya \"Close the bottle tightly\". Ia menerangkan cara menutup atau memegang, bukan besarnya ketergantungan.",
+      "sharply": "\"sharply\" lazim untuk perubahan tajam, misalnya \"Prices fall sharply\". Kalimat ini tidak menyebut kenaikan atau penurunan.",
+      "nearly": "\"nearly\" berarti hampir dan biasanya berdiri di depan kata yang diterangkannya, misalnya \"nearly full\". \"Relies nearly on\" tidak bermakna jelas."
+    },
+    "context": "Di bandara: pemilik toko berbicara tentang usahanya."
+  },
+  {
+    "concept": "collocations",
+    "format": "WHY",
+    "diff": 1100,
+    "prompt": "Kenapa \"The lab does research on batteries\", bukan \"The lab makes research on batteries\"?",
+    "options": [
+      "Karena research di sini kegiatan yang dikerjakan, dan pasangan lazimnya do",
+      "Karena research di sini kata kerja (verb), jadi butuh does di depannya",
+      "Karena the lab jamak (plural), sedangkan makes untuk subjek tunggal (singular)"
+    ],
+    "answer": "Karena research di sini kegiatan yang dikerjakan, dan pasangan lazimnya do",
+    "why": "Bandingkan \"The lab makes batteries\" (baterai adalah barang hasil) dengan \"The lab does research\" (penelitian adalah kegiatan). Kata kerja (verb) do lazim untuk kegiatan seperti research; conduct research juga lazim. Pasangan kata yang mapan seperti ini disebut kolokasi (collocation).",
+    "whyWrong": {
+      "Karena research di sini kata kerja (verb), jadi butuh does di depannya": "Research di sini kata benda (noun): ia objek dari does, yaitu hal yang dikerjakan lab itu.",
+      "Karena the lab jamak (plural), sedangkan makes untuk subjek tunggal (singular)": "The lab tunggal, dan does serta makes sama-sama bentuk untuk subjek tunggal. Jadi jumlah subjek tidak membedakan keduanya."
+    },
+    "context": "Di universitas: seorang asisten menyunting profil laboratorium."
+  },
+  {
+    "concept": "collocations",
+    "format": "WHY",
+    "diff": 1100,
+    "prompt": "Kenapa \"The store sells a wide range of chairs\", bukan \"a tall range of chairs\"?",
+    "options": [
+      "Karena wide bisa menggambarkan pilihan yang beragam, sedangkan tall untuk tinggi fisik",
+      "Karena range berarti lebar kursi, jadi ukurannya harus disebut",
+      "Karena tall adalah kata benda (noun), jadi tidak bisa berdiri di depan range"
+    ],
+    "answer": "Karena wide bisa menggambarkan pilihan yang beragam, sedangkan tall untuk tinggi fisik",
+    "why": "\"A tall chair\" menggambarkan tinggi kursi. \"A wide range of chairs\" menggambarkan pilihan yang beragam: banyak jenis, banyak model. Kata sifat (adjective) wide lazim dipasangkan dengan range untuk arti itu.",
+    "whyWrong": {
+      "Karena range berarti lebar kursi, jadi ukurannya harus disebut": "Range di kalimat ini bukan ukuran kursi. \"A range of chairs\" berarti sederet jenis kursi yang dijual.",
+      "Karena tall adalah kata benda (noun), jadi tidak bisa berdiri di depan range": "Tall adalah kata sifat, sama seperti pada \"a tall building\". Kelas katanya tidak menghalangi posisi di depan range."
+    },
+    "context": "Di toko perabot kantor: penulis iklan memeriksa kalimat untuk brosur."
+  },
+  {
+    "concept": "collocations",
+    "format": "WHY",
+    "diff": 1100,
+    "prompt": "Kenapa \"The bank charges a fee\", bukan \"The bank costs a fee\"?",
+    "options": [
+      "Karena charge berarti meminta bayaran, sedangkan cost biasanya bersubjek barang atau jasa",
+      "Karena cost adalah kata benda (noun) dan tidak bisa menjadi kata kerja (verb)",
+      "Karena charge berarti membayar, jadi bank yang mengeluarkan uang"
+    ],
+    "answer": "Karena charge berarti meminta bayaran, sedangkan cost biasanya bersubjek barang atau jasa",
+    "why": "Lihat siapa subjeknya. \"The ticket costs ten dollars\": tiket punya harga. \"The bank charges a fee\": bank meminta bayaran. Subjek di sini bank sebagai pihak yang meminta, jadi kata kerja (verb) charge yang cocok dengan fee.",
+    "whyWrong": {
+      "Karena cost adalah kata benda (noun) dan tidak bisa menjadi kata kerja (verb)": "Cost bisa menjadi kata kerja, misalnya \"The ticket costs ten dollars\". Jadi kelas kata bukan penyebabnya.",
+      "Karena charge berarti membayar, jadi bank yang mengeluarkan uang": "Charge bukan membayar. Pada \"The bank charges a fee\", uang mengalir dari nasabah ke bank."
+    },
+    "context": "Di kantor bank: petugas menulis lembar informasi tentang transfer."
+  },
+  {
+    "concept": "collocations",
+    "format": "WHY",
+    "diff": 1100,
+    "prompt": "Kenapa \"Interns gain experience\", bukan \"Interns learn experience\"?",
+    "options": [
+      "Karena experience bertambah lewat praktik, sedangkan learn untuk ilmu atau keterampilan",
+      "Karena learn tidak boleh diikuti kata benda (noun)",
+      "Karena interns tunggal (singular), sedangkan learn untuk subjek jamak (plural)"
+    ],
+    "answer": "Karena experience bertambah lewat praktik, sedangkan learn untuk ilmu atau keterampilan",
+    "why": "\"Interns learn Excel\": ada keterampilan yang dipelajari. \"Interns gain experience\": pengalaman mereka bertambah karena bekerja. Kata kerja (verb) gain berarti memperoleh sedikit demi sedikit, dan ia lazim berpasangan dengan experience.",
+    "whyWrong": {
+      "Karena learn tidak boleh diikuti kata benda (noun)": "Learn bisa diikuti kata benda, misalnya \"Interns learn Excel\" atau \"learn a language\".",
+      "Karena interns tunggal (singular), sedangkan learn untuk subjek jamak (plural)": "Interns jamak karena berakhiran -s, dan learn memang cocok dengan subjek jamak. Jadi bentuk subjek bukan masalahnya."
+    },
+    "context": "Di kantor desain: staf HRD menyunting brosur program magang."
+  },
+  {
+    "concept": "collocations",
+    "format": "WHY",
+    "diff": 1100,
+    "prompt": "Kenapa \"Fuel prices have an effect on delivery costs\", bukan \"Fuel prices make an effect on delivery costs\"?",
+    "options": [
+      "Karena effect lazim berpasangan dengan have dalam pola have an effect on",
+      "Karena effect di sini kata kerja (verb), jadi butuh have sebagai kata bantu",
+      "Karena make tidak cocok dengan subjek jamak (plural) seperti prices"
+    ],
+    "answer": "Karena effect lazim berpasangan dengan have dalam pola have an effect on",
+    "why": "Dalam bahasa Indonesia kita bilang \"punya pengaruh pada\", dan bahasa Inggris di sini mirip: have an effect on. Kata kerja (verb) have, kata benda (noun) effect, lalu on membentuk satu paket. Pasangan mapan seperti ini disebut kolokasi (collocation).",
+    "whyWrong": {
+      "Karena effect di sini kata kerja (verb), jadi butuh have sebagai kata bantu": "Effect di sini kata benda (noun); tandanya ada an di depannya. Jadi have bukan kata bantu di kalimat ini.",
+      "Karena make tidak cocok dengan subjek jamak (plural) seperti prices": "Make cocok dengan subjek jamak, misalnya \"The factories make chairs\". Jumlah subjek bukan penyebabnya."
+    },
+    "context": "Di perusahaan pengiriman: seorang analis menyunting laporan biaya."
+  },
+  {
+    "concept": "collocations",
+    "format": "WHY",
+    "diff": 1150,
+    "prompt": "Kenapa \"Ten firms take part in the fair\", bukan \"Ten firms join part in the fair\"?",
+    "options": [
+      "Karena take part in adalah satu paket, sedangkan join langsung diikuti acaranya",
+      "Karena join dipakai untuk orang, sedangkan firms adalah tempat",
+      "Karena part di sini berarti suku cadang yang dibawa ke pameran"
+    ],
+    "answer": "Karena take part in adalah satu paket, sedangkan join langsung diikuti acaranya",
+    "why": "Ada dua cara yang rapi: \"Ten firms take part in the fair\" dan \"Ten firms join the fair\". Yang pertama memakai paket take part in, artinya ikut serta. \"Join part in\" mencampur keduanya, padahal kata kerja (verb) join sudah berarti ikut serta tanpa part in.",
+    "whyWrong": {
+      "Karena join dipakai untuk orang, sedangkan firms adalah tempat": "Join juga bisa bersubjek perusahaan, misalnya \"Ten firms join the fair\". Jadi jenis subjek tidak menghalanginya.",
+      "Karena part di sini berarti suku cadang yang dibawa ke pameran": "Part memang bisa berarti suku cadang, tetapi di kalimat ini firma-firma itu ikut dalam acara, bukan membawa barang."
+    },
+    "context": "Di kantor panitia pameran: dua penyunting memeriksa siaran pers."
+  },
+  {
+    "concept": "collocations",
+    "format": "WHY",
+    "diff": 1150,
+    "prompt": "Kenapa \"We have close ties with local suppliers\", bukan \"near ties with local suppliers\"?",
+    "options": [
+      "Karena close bisa berarti erat, sedangkan near biasanya tentang jarak",
+      "Karena ties berarti dasi, jadi close menggambarkan bentuknya",
+      "Karena near dipakai untuk benda tunggal (singular), sedangkan ties jamak (plural)"
+    ],
+    "answer": "Karena close bisa berarti erat, sedangkan near biasanya tentang jarak",
+    "why": "\"The bank is near the station\" berbicara tentang jarak. \"We have close ties\" berbicara tentang hubungan yang erat. Ties di sini berarti hubungan, dan kata sifat (adjective) yang lazim untuknya adalah close.",
+    "whyWrong": {
+      "Karena ties berarti dasi, jadi close menggambarkan bentuknya": "Ties memang bisa berarti dasi, tetapi \"ties with local suppliers\" di kalimat ini berarti hubungan dengan pemasok.",
+      "Karena near dipakai untuk benda tunggal (singular), sedangkan ties jamak (plural)": "Near tidak dibatasi jumlah benda, misalnya \"The hotels are near the station\". Bentuk jamak ties bukan penyebabnya."
+    },
+    "context": "Di perusahaan makanan: staf humas menyunting teks untuk situs web."
+  },
+  {
+    "concept": "collocations",
+    "format": "WHY",
+    "diff": 1200,
+    "prompt": "Kenapa \"pays\" pada \"The director pays a visit to the factory\" tidak menyebut soal uang?",
+    "options": [
+      "Karena pay a visit adalah satu paket yang artinya berkunjung",
+      "Karena visit di sini berarti tagihan dari pabrik",
+      "Karena pays di sini kata benda (noun), bukan kata kerja (verb)"
+    ],
+    "answer": "Karena pay a visit adalah satu paket yang artinya berkunjung",
+    "why": "Bandingkan \"The director pays the bill\" (ada uang yang keluar) dan \"The director pays a visit\" (direktur datang berkunjung). Kata kerja (verb) pay bisa kehilangan arti uangnya dalam pasangan tertentu, seperti juga \"pay attention\". Pasangan seperti ini disebut kolokasi (collocation).",
+    "whyWrong": {
+      "Karena visit di sini berarti tagihan dari pabrik": "Visit bukan tagihan. Tagihan dalam bahasa Inggris adalah bill.",
+      "Karena pays di sini kata benda (noun), bukan kata kerja (verb)": "Pays di sini kata kerja: ia berakhiran -s karena mengikuti subjek the director."
+    },
+    "context": "Di kantor pusat: seorang karyawan baru bertanya tentang kalimat di buletin."
+  },
+  {
+    "concept": "collocations",
+    "format": "WHY",
+    "diff": 1200,
+    "prompt": "Kenapa \"The agency fills the vacancy\", bukan \"The agency completes the vacancy\"?",
+    "options": [
+      "Karena vacancy adalah posisi kosong, dan fill berarti membuatnya terisi",
+      "Karena complete tidak bisa diikuti kata benda (noun)",
+      "Karena vacancy berarti liburan karyawan, dan fill berarti memperpanjangnya"
+    ],
+    "answer": "Karena vacancy adalah posisi kosong, dan fill berarti membuatnya terisi",
+    "why": "\"Complete a report\" berarti menyelesaikan laporan yang sedang dikerjakan. Vacancy berbeda: ia lowongan, yaitu posisi yang kosong. Yang kosong diisi, jadi kata kerja (verb) yang lazim adalah fill, seperti pada \"fill a position\".",
+    "whyWrong": {
+      "Karena complete tidak bisa diikuti kata benda (noun)": "Complete bisa diikuti kata benda, misalnya \"complete a report\" atau \"complete the project\".",
+      "Karena vacancy berarti liburan karyawan, dan fill berarti memperpanjangnya": "Kata untuk liburan adalah vacation, yang bentuknya mirip. Fill juga tidak berarti memperpanjang."
+    },
+    "context": "Di perusahaan perekrutan: seorang pelatih menjawab pertanyaan staf baru."
+  },
+  {
+    "concept": "collocations",
+    "format": "WHY",
+    "diff": 1250,
+    "prompt": "Make sering dipakai untuk hasil. Kenapa tetap \"Storms do damage to roofs\", bukan \"Storms make damage to roofs\"?",
+    "options": [
+      "Karena kaidah itu cuma kecenderungan, dan damage lazimnya berpasangan dengan do",
+      "Karena damage di sini kegiatan rutin yang dijadwalkan",
+      "Karena do di sini kata bantu untuk membuat kalimat negatif"
+    ],
+    "answer": "Karena kaidah itu cuma kecenderungan, dan damage lazimnya berpasangan dengan do",
+    "why": "Kaidah \"make untuk hasil, do untuk kegiatan\" membantu, misalnya \"make a list\" dan \"do the paperwork\", tetapi ada pasangan yang tidak mengikutinya. Kerusakan memang hasil, namun yang lazim adalah do damage (cause damage juga lazim). Karena itu kolokasi (collocation) dikenali sebagai paket.",
+    "whyWrong": {
+      "Karena damage di sini kegiatan rutin yang dijadwalkan": "Damage berarti kerusakan. Badai yang merusak atap bukan kegiatan rutin yang dijadwalkan.",
+      "Karena do di sini kata bantu untuk membuat kalimat negatif": "Kalimat itu positif dan tidak memuat not. Do di sini kata kerja (verb) utama dengan objek damage."
+    },
+    "context": "Di perusahaan asuransi: dua staf membahas kalimat di sebuah laporan."
+  },
+  {
+    "concept": "collocations",
+    "format": "ERROR",
+    "diff": 1000,
+    "prompt": "Mana bagian yang salah? \"Please make a seat in the waiting room, Mr. Grant.\"",
+    "options": [
+      "make",
+      "a seat",
+      "in the waiting room",
+      "Mr. Grant"
+    ],
+    "answer": "make",
+    "why": "Mr. Grant diminta duduk, bukan membuat kursi. Untuk arti duduk, paketnya adalah take a seat: \"Please take a seat in the waiting room.\" Kata kerja (verb) make membuat kalimat ini terdengar seperti menyuruh orang membuat kursi.",
+    "whyWrong": {
+      "a seat": "Sudah benar: seat adalah satu tempat duduk, jadi wajar memakai a.",
+      "in the waiting room": "Sudah benar: bagian ini menyebut tempatnya, dan in cocok untuk ruangan.",
+      "Mr. Grant": "Sudah benar: ini sapaan kepada orang yang diajak bicara."
+    },
+    "context": "Di kantor hukum: resepsionis menyambut seorang tamu."
+  },
+  {
+    "concept": "collocations",
+    "format": "ERROR",
+    "diff": 1050,
+    "prompt": "Mana bagian yang salah? \"Our accountants make the paperwork every Friday.\"",
+    "options": [
+      "make",
+      "Our accountants",
+      "the paperwork",
+      "every Friday"
+    ],
+    "answer": "make",
+    "why": "Paperwork adalah pekerjaan administrasi yang diselesaikan, bukan barang yang dihasilkan. Untuk pekerjaan seperti ini, kata kerja (verb) yang lazim adalah do: \"Our accountants do the paperwork every Friday.\"",
+    "whyWrong": {
+      "Our accountants": "Sudah benar: our diikuti kata benda (noun) jamak (plural) accountants sebagai subjek.",
+      "the paperwork": "Sudah benar: paperwork umumnya tak terhitung (uncountable), jadi wajar tanpa akhiran -s.",
+      "every Friday": "Sudah benar: every diikuti nama hari tunggal (singular) dan menyebut kebiasaan mingguan."
+    },
+    "context": "Di bagian keuangan: seorang manajer menjelaskan rutinitas timnya."
+  },
+  {
+    "concept": "collocations",
+    "format": "ERROR",
+    "diff": 1050,
+    "prompt": "Mana bagian yang salah? \"Trains on this line run at tall speed.\"",
+    "options": [
+      "tall",
+      "Trains",
+      "on this line",
+      "run at"
+    ],
+    "answer": "tall",
+    "why": "Tall dipakai untuk tinggi orang atau bangunan, misalnya \"a tall tower\". Kecepatan yang besar memakai kata sifat (adjective) high: \"Trains on this line run at high speed.\" Dalam bahasa Indonesia keduanya sama-sama \"tinggi\", jadi mudah tertukar.",
+    "whyWrong": {
+      "Trains": "Sudah benar: trains adalah kata benda (noun) jamak (plural) yang menjadi subjek.",
+      "on this line": "Sudah benar: jalur kereta lazim memakai on, dan this diikuti line yang tunggal (singular).",
+      "run at": "Sudah benar: run tanpa -s cocok dengan subjek trains, dan at lazim sebelum speed."
+    },
+    "context": "Di stasiun: sebuah brosur menjelaskan layanan kereta."
+  },
+  {
+    "concept": "collocations",
+    "format": "ERROR",
+    "diff": 1100,
+    "prompt": "Mana bagian yang salah? \"The warehouse pays careful records of every delivery.\"",
+    "options": [
+      "pays",
+      "The warehouse",
+      "careful records",
+      "of every delivery"
+    ],
+    "answer": "pays",
+    "why": "Yang dimaksud adalah gudang menyimpan catatan secara teratur. Untuk itu paketnya keep records: \"The warehouse keeps careful records of every delivery.\" Kata kerja (verb) pay cocok untuk uang atau \"pay attention\", bukan untuk catatan.",
+    "whyWrong": {
+      "The warehouse": "Sudah benar: the warehouse adalah subjek tunggal (singular), gudang yang sudah diketahui.",
+      "careful records": "Sudah benar: kata sifat (adjective) careful berdiri di depan kata benda (noun) records.",
+      "of every delivery": "Sudah benar: every diikuti kata benda tunggal delivery, dan of menyebut isi catatannya."
+    },
+    "context": "Di gudang: seorang auditor menulis catatan setelah kunjungan."
+  },
+  {
+    "concept": "collocations",
+    "format": "ERROR",
+    "diff": 1100,
+    "prompt": "Mana bagian yang salah? \"All hotel guests make free access to the gym.\"",
+    "options": [
+      "make",
+      "All hotel guests",
+      "free access",
+      "to the gym"
+    ],
+    "answer": "make",
+    "why": "Tamu tidak membuat akses; mereka memilikinya. Kata benda (noun) access lazimnya berpasangan dengan kata kerja (verb) have, lalu to: \"All hotel guests have free access to the gym.\"",
+    "whyWrong": {
+      "All hotel guests": "Sudah benar: all diikuti kata benda jamak (plural) guests, dan hotel menjelaskan jenis tamunya.",
+      "free access": "Sudah benar: free adalah kata sifat (adjective) di depan access, dan access umumnya tanpa a.",
+      "to the gym": "Sudah benar: access lazim diikuti to, lalu tempatnya."
+    },
+    "context": "Di hotel: seorang staf menyunting lembar informasi fasilitas."
+  },
+  {
+    "concept": "collocations",
+    "format": "ERROR",
+    "diff": 1100,
+    "prompt": "Mana bagian yang salah? \"The trade fair makes place in Berlin every year.\"",
+    "options": [
+      "makes",
+      "The trade fair",
+      "in Berlin",
+      "every year"
+    ],
+    "answer": "makes",
+    "why": "Pameran itu berlangsung di Berlin. Untuk arti berlangsung, paketnya adalah take place: \"The trade fair takes place in Berlin every year.\" Kata kerja (verb) make tidak lazim di depan place untuk arti ini.",
+    "whyWrong": {
+      "The trade fair": "Sudah benar: trade fair berarti pameran dagang, dan the menunjuk pameran tertentu.",
+      "in Berlin": "Sudah benar: nama kota lazim memakai in.",
+      "every year": "Sudah benar: every diikuti year yang tunggal (singular) dan cocok untuk acara tahunan."
+    },
+    "context": "Di kantor penyelenggara acara: seorang staf menulis pengumuman."
+  },
+  {
+    "concept": "collocations",
+    "format": "ERROR",
+    "diff": 1200,
+    "prompt": "Mana bagian yang salah? \"The hotel is heavily located near the central station.\"",
+    "options": [
+      "heavily",
+      "The hotel",
+      "is",
+      "near the central station"
+    ],
+    "answer": "heavily",
+    "why": "Heavily berarti dalam jumlah atau derajat besar, misalnya \"rely heavily on\". Letak hotel tidak punya derajat seperti itu. Kata keterangan (adverb) yang lazim di depan located adalah conveniently, artinya letaknya mudah dijangkau: \"The hotel is conveniently located near the central station.\"",
+    "whyWrong": {
+      "The hotel": "Sudah benar: the hotel adalah subjek tunggal (singular) yang jelas.",
+      "is": "Sudah benar: is cocok dengan subjek tunggal the hotel.",
+      "near the central station": "Sudah benar: near langsung diikuti tempat, tanpa to."
+    },
+    "context": "Di agen perjalanan: seorang staf menyunting deskripsi penginapan."
+  },
+  {
+    "concept": "collocations",
+    "format": "REWRITE",
+    "diff": 1000,
+    "prompt": "Mana kalimat yang benar? Posisi: manajer kantor puas dengan hasil kerja petugas kebersihan.",
+    "options": [
+      "The cleaning crew does a good job every night.",
+      "The cleaning crew says a good job every night.",
+      "The cleaning crew takes a good job every night."
+    ],
+    "answer": "The cleaning crew does a good job every night.",
+    "why": "Job adalah pekerjaan, dan pekerjaan dikerjakan. Jadi pasangan yang lazim adalah do a good job, artinya bekerja dengan baik. Kata kerja (verb) do menjadi does karena the cleaning crew dianggap satu kelompok.",
+    "whyWrong": {
+      "The cleaning crew takes a good job every night.": "\"take a job\" berarti menerima sebuah pekerjaan. Dengan every night, artinya menjadi menerima pekerjaan baru tiap malam, dan itu tidak cocok dengan posisi ini.",
+      "The cleaning crew says a good job every night.": "\"says\" berarti mengucapkan kata-kata, misalnya \"says hello\". Job adalah pekerjaan, bukan ucapan, jadi \"says a good job\" tidak bermakna di sini."
+    },
+    "context": "Di gedung perkantoran: manajer menulis pesan kepada perusahaan jasa."
+  },
+  {
+    "concept": "collocations",
+    "format": "REWRITE",
+    "diff": 1050,
+    "prompt": "Mana kalimat yang benar? Posisi: seorang konsultan membantu perusahaan kecil dengan sarannya.",
+    "options": [
+      "The consultant gives advice to small companies.",
+      "The consultant makes advice to small companies.",
+      "The consultant tells advice to small companies."
+    ],
+    "answer": "The consultant gives advice to small companies.",
+    "why": "Saran berpindah dari konsultan ke perusahaan, seperti sesuatu yang diberikan. Karena itu kata benda (noun) advice lazimnya memakai kata kerja (verb) give, lalu to dan penerimanya.",
+    "whyWrong": {
+      "The consultant makes advice to small companies.": "\"makes\" berarti membuat atau menghasilkan. Walau saran memang disusun, \"makes advice to\" tidak lazim dalam bahasa Inggris.",
+      "The consultant tells advice to small companies.": "\"tells\" biasanya diikuti orang yang diberi tahu, misalnya \"tells the client\". \"Tells advice\" tidak lazim walau saran disampaikan dengan kata-kata."
+    },
+    "context": "Di pusat bisnis: sebuah papan informasi memperkenalkan para ahli."
+  },
+  {
+    "concept": "collocations",
+    "format": "REWRITE",
+    "diff": 1100,
+    "prompt": "Mana kalimat yang benar? Posisi: dua kantor cabang rutin saling berkabar.",
+    "options": [
+      "The two offices keep in touch by email.",
+      "The two offices hold in touch by email.",
+      "The two offices save in touch by email."
+    ],
+    "answer": "The two offices keep in touch by email.",
+    "why": "\"In touch\" berarti saling terhubung, dan keep berarti mempertahankan keadaan itu. Jadi keep in touch berarti tetap berhubungan. Kata kerja (verb) keep bersama in touch adalah satu paket (stay in touch juga lazim).",
+    "whyWrong": {
+      "The two offices hold in touch by email.": "\"hold\" berarti memegang atau menyelenggarakan, misalnya \"hold a meeting\". \"Hold in touch\" tidak lazim untuk komunikasi rutin.",
+      "The two offices save in touch by email.": "\"save\" berarti menyimpan atau menghemat, misalnya \"save a file\". Surel memang bisa disimpan, tetapi \"save in touch\" tidak punya arti yang lazim."
+    },
+    "context": "Di perusahaan logistik: seorang staf menjelaskan cara kerja antarcabang."
+  },
+  {
+    "concept": "collocations",
+    "format": "REWRITE",
+    "diff": 1150,
+    "prompt": "Mana kalimat yang benar? Posisi: hotel bertindak tegas supaya gedungnya aman dari kebakaran.",
+    "options": [
+      "The hotel takes strict measures against fire.",
+      "The hotel makes strict measures against fire.",
+      "The hotel does strict measures against fire."
+    ],
+    "answer": "The hotel takes strict measures against fire.",
+    "why": "Measures di sini berarti tindakan, bukan ukuran. Kata kerja (verb) yang lazim untuk melakukan tindakan seperti ini adalah take, seperti juga pada \"take action\". Bentuknya takes karena the hotel tunggal (singular).",
+    "whyWrong": {
+      "The hotel makes strict measures against fire.": "\"makes\" berarti membuat, dan ia tidak lazim di depan measures dalam arti tindakan pencegahan.",
+      "The hotel does strict measures against fire.": "\"does\" memang untuk kegiatan seperti \"does the cleaning\", jadi terlihat menggoda, tetapi ia tidak lazim di depan measures."
+    },
+    "context": "Di hotel: seorang pengawas menulis laporan keselamatan."
+  },
+  {
+    "concept": "collocations",
+    "format": "REWRITE",
+    "diff": 1150,
+    "prompt": "Mana kalimat yang benar? Posisi: juru masak memanfaatkan sayuran dari petani sekitar.",
+    "options": [
+      "Our chefs make good use of local vegetables.",
+      "Our chefs do good use of local vegetables.",
+      "Our chefs take good use of local vegetables."
+    ],
+    "answer": "Our chefs make good use of local vegetables.",
+    "why": "\"Our chefs use vegetables\" berarti mereka memakainya; \"make good use of vegetables\" berarti mereka memanfaatkannya dengan baik. Paketnya make use of: use di sini kata benda (noun), dan kata kerjanya (verb) make.",
+    "whyWrong": {
+      "Our chefs do good use of local vegetables.": "\"do\" lazim untuk tugas, misalnya \"do the paperwork\". Di depan \"good use of\", do tidak lazim walau memasak adalah kegiatan.",
+      "Our chefs take good use of local vegetables.": "\"take\" menggoda karena ada paket \"take advantage of\", tetapi kata itu tidak bisa dipindahkan ke depan \"good use of\"."
+    },
+    "context": "Di restoran: pemilik menulis teks untuk halaman depan menu."
+  },
+  {
+    "concept": "collocations",
+    "format": "REWRITE",
+    "diff": 1200,
+    "prompt": "Mana kalimat yang benar? Posisi: suku cadang itu mudah ditemukan di banyak toko.",
+    "options": [
+      "These spare parts are widely available in local shops.",
+      "These spare parts are heavily available in local shops.",
+      "These spare parts are tightly available in local shops."
+    ],
+    "answer": "These spare parts are widely available in local shops.",
+    "why": "Mudah ditemukan di banyak tempat berarti tersebar luas. Karena itu kata sifat (adjective) available lazim diperkuat kata keterangan (adverb) widely, artinya secara luas.",
+    "whyWrong": {
+      "These spare parts are heavily available in local shops.": "\"heavily\" berarti dalam derajat besar, misalnya \"rely heavily on\". Terjemahan \"sangat\" membuatnya menggoda, tetapi ia tidak lazim di depan available.",
+      "These spare parts are tightly available in local shops.": "\"tightly\" berarti dengan kencang atau rapat, misalnya \"tightly closed\". Arti itu tidak cocok dengan barang yang mudah dibeli."
+    },
+    "context": "Di bengkel: seorang mekanik menulis surel kepada pelanggan."
+  },
+  {
+    "concept": "collocations",
+    "format": "TYPE",
+    "diff": 1000,
+    "prompt": "Ketik kata kerja (verb) berawalan c (5 huruf): Many commuters ____ the 7:15 train to the city every morning.",
+    "answer": "catch",
+    "why": "Catch a ball berarti menangkap bola; catch a train berarti naik kereta tepat pada jamnya, sebelum kereta itu berangkat. Untuk kereta, bus, dan pesawat yang punya jadwal, catch adalah kata kerja yang lazim. Bentuknya catch tanpa -es karena commuters jamak (plural).",
+    "context": "Di stasiun kota: seorang wartawan menulis tentang kebiasaan para penumpang."
+  },
+  {
+    "concept": "collocations",
+    "format": "TYPE",
+    "diff": 1050,
+    "prompt": "Ketik kata kerja (verb) berawalan w (3 huruf): Our designers often ____ awards for their work.",
+    "answer": "win",
+    "why": "Award adalah penghargaan yang diperebutkan, jadi pasangannya sama seperti lomba: win a race, win an award. Kata kerja win di sini berarti meraih karena dinilai terbaik. Bentuknya win tanpa -s karena designers jamak (plural).",
+    "context": "Di studio desain: direktur memperkenalkan timnya kepada klien."
+  },
+  {
+    "concept": "collocations",
+    "format": "TYPE",
+    "diff": 1100,
+    "prompt": "Ketik kata kerja (verb) berawalan r (5 huruf): Local shops ____ money for the city library every year.",
+    "answer": "raise",
+    "why": "Raise a hand berarti mengangkat tangan; raise money berarti mengumpulkan dana untuk suatu tujuan. Di sini tujuannya perpustakaan kota, terlihat dari for the city library. Rise mirip bentuknya, tetapi rise berarti naik dan umumnya tidak diikuti objek seperti money.",
+    "context": "Di balai kota: seorang petugas membaca buletin warga."
+  }
+]

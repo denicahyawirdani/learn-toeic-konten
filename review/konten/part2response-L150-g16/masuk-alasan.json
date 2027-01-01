@@ -1,0 +1,359 @@
+[
+  {
+    "n": 1,
+    "h": "adea5a931e6081f0",
+    "concept": "part2response",
+    "format": "LISTEN",
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "options": [
+      "Yes, it's the fourth stop.",
+      "The books are upstairs.",
+      "It stopped raining an hour ago."
+    ],
+    "answer": "Yes, it's the fourth stop.",
+    "why": "Pertanyaan yang diawali does ini adalah pertanyaan ya atau tidak (yes/no question). \"Yes\" memastikan bahwa busnya berhenti di perpustakaan kota, lalu \"it's the fourth stop\" menambahkan letaknya: halte keempat.",
+    "whyWrong": {
+      "The books are upstairs.": "Balasan ini berarti \"buku-bukunya ada di lantai atas\". Buku memang berkaitan dengan library (perpustakaan), tetapi yang ditanyakan adalah tempat berhenti bus.",
+      "It stopped raining an hour ago.": "Di sini stopped membicarakan hujan: \"hujannya berhenti satu jam yang lalu\". Kata stop memang terdengar mirip, tetapi perjalanan bus ini tidak disinggung."
+    },
+    "context": "Di halte pusat kota: seorang wisatawan berbicara dengan sopir.",
+    "say": "Does this bus stop at the city library?",
+    "part": 2
+  },
+  {
+    "n": 2,
+    "h": "e5083f4fde67f81a",
+    "concept": "part2response",
+    "format": "LISTEN",
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "options": [
+      "She likes it very much.",
+      "Just half a cup, please.",
+      "At the shop downtown."
+    ],
+    "answer": "Just half a cup, please.",
+    "why": "\"Would you like ...?\" menawarkan sesuatu dengan sopan: \"mau tambah teh?\". \"Just half a cup, please\" menerima tawaran itu dan menyebut banyaknya, yaitu setengah cangkir saja. Kata yes tidak perlu diucapkan karena please sudah menunjukkan bahwa ia mau.",
+    "whyWrong": {
+      "She likes it very much.": "Balasan ini membicarakan she (dia, perempuan), padahal yang ditawari adalah you (kamu). Likes (menyukai) juga menyebut kesukaan seseorang, bukan tanggapan atas tawaran saat ini.",
+      "At the shop downtown.": "Balasan ini menyebut tempat: \"di toko di pusat kota\". Itu cocok untuk pertanyaan dengan where (di mana), misalnya tempat membeli tehnya, sedangkan pembicara sedang menawarkan minuman."
+    },
+    "context": "Di ruang tamu sebuah kantor: tuan rumah berbicara dengan seorang klien.",
+    "say": "Would you like some more tea?",
+    "part": 2
+  },
+  {
+    "n": 3,
+    "h": "57583d7eedfa0494",
+    "concept": "part2response",
+    "format": "LISTEN",
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "options": [
+      "It takes twenty minutes.",
+      "The picture is on the wall.",
+      "Of course. Stand a little closer together."
+    ],
+    "answer": "Of course. Stand a little closer together.",
+    "why": "\"Can you ..., please?\" di sini adalah permintaan (request), bukan pertanyaan tentang kemampuan. \"Of course\" (tentu) menyanggupinya, lalu \"Stand a little closer together\" meminta mereka berdiri lebih rapat supaya bisa difoto.",
+    "whyWrong": {
+      "It takes twenty minutes.": "Di sini takes menyebut lamanya waktu: \"butuh dua puluh menit\". Itu cocok untuk pertanyaan dengan how long (berapa lama), sedangkan take our picture berarti memotret kami.",
+      "The picture is on the wall.": "Balasan ini berarti \"gambarnya ada di dinding\". Kata picture diulang, tetapi letak sebuah gambar tidak menanggapi orang yang minta difoto."
+    },
+    "context": "Di depan sebuah monumen: seorang wisatawan berbicara dengan orang yang lewat.",
+    "say": "Can you take our picture, please?",
+    "part": 2
+  },
+  {
+    "n": 4,
+    "h": "97e5cf3988d3dee8",
+    "concept": "part2response",
+    "format": "LISTEN",
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "options": [
+      "Yes, nobody pays on Mondays.",
+      "No, she isn't.",
+      "I'm free after lunch."
+    ],
+    "answer": "Yes, nobody pays on Mondays.",
+    "why": "\"Isn't it?\" di akhir kalimat adalah tag question (pertanyaan penegas, seperti \"kan?\"). Pembicara ingin memastikan bahwa masuk museum hari ini gratis. \"Yes, nobody pays on Mondays\" membenarkannya: pada hari Senin tidak ada yang membayar.",
+    "whyWrong": {
+      "No, she isn't.": "Yang dibicarakan adalah the museum, jadi kata ganti (pronoun) yang cocok adalah it. Balasan ini memakai she (dia, perempuan), sehingga yang dibicarakan adalah seorang perempuan, bukan museumnya.",
+      "I'm free after lunch.": "Di sini free berarti tidak sibuk: \"saya senggang sesudah makan siang\". Kata free di pertanyaannya berarti gratis, jadi biaya masuk museum tetap tidak dipastikan."
+    },
+    "context": "Di lobi hotel pada hari Senin: seorang tamu berbicara dengan resepsionis.",
+    "say": "The museum is free today, isn't it?",
+    "part": 2
+  },
+  {
+    "n": 5,
+    "h": "33e7cc1e03015cc8",
+    "concept": "part2response",
+    "format": "LISTEN",
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "options": [
+      "The waiter was friendly.",
+      "Okay, it's only ten minutes away.",
+      "He walks his dog every morning."
+    ],
+    "answer": "Okay, it's only ten minutes away.",
+    "why": "\"Let's ...\" (ayo ...) adalah ajakan (suggestion). \"Okay\" menyetujuinya, dan \"it's only ten minutes away\" memberi alasan yang mendukung: restorannya hanya sepuluh menit dari situ, jadi mudah dicapai dengan berjalan kaki.",
+    "whyWrong": {
+      "The waiter was friendly.": "Balasan ini berarti \"pelayannya ramah\", yaitu kesan tentang kunjungan yang sudah lewat. Pembicara sedang mengajak berjalan kaki malam ini, dan ajakan itu tidak ditanggapi.",
+      "He walks his dog every morning.": "Kata walk muncul lagi, tetapi di sini artinya mengajak anjing berjalan-jalan, dan pelakunya he (dia, laki-laki). Rencana makan malam nanti tidak disinggung."
+    },
+    "context": "Di lobi hotel pada sore hari: dua rekan kerja sedang dalam perjalanan dinas.",
+    "say": "Let's walk to the restaurant tonight.",
+    "part": 2
+  },
+  {
+    "n": 6,
+    "h": "981836c040bdbaac",
+    "concept": "part2response",
+    "format": "LISTEN",
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "options": [
+      "No, it leaves from platform two.",
+      "They used the side door.",
+      "Yes, I learned a lot about the software."
+    ],
+    "answer": "Yes, I learned a lot about the software.",
+    "why": "Pertanyaan yang diawali was ini menanyakan apakah pelatihan yang sudah lewat itu bermanfaat. \"Yes\" membenarkannya, dan \"I learned a lot about the software\" memberi buktinya: ia belajar banyak tentang perangkat lunak itu.",
+    "whyWrong": {
+      "No, it leaves from platform two.": "Balasan ini membicarakan kendaraan yang berangkat dari peron dua. Bunyi train (kereta) memang ada di dalam training (pelatihan), tetapi peron keberangkatan tidak menilai sebuah pelatihan.",
+      "They used the side door.": "Balasan ini berarti \"mereka memakai pintu samping\". Bunyi used mirip awal kata useful (bermanfaat), tetapi pintu yang dipakai orang lain tidak menilai pelatihannya."
+    },
+    "context": "Di kantor: seorang manajer berbicara dengan pegawai pada hari sesudah pelatihan.",
+    "say": "Was the training session useful?",
+    "part": 2
+  },
+  {
+    "n": 7,
+    "h": "e52cc03a9e9cc8a7",
+    "concept": "part2response",
+    "format": "LISTEN",
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "options": [
+      "Only in December, when we're busy.",
+      "It was a sunny day.",
+      "Yes, the printer works now."
+    ],
+    "answer": "Only in December, when we're busy.",
+    "why": "\"Do you?\" adalah tag question (pertanyaan penegas, seperti \"kan?\"). Penjawab tidak memakai yes atau no. \"Only in December\" berarti ia bekerja pada hari Minggu hanya di bulan Desember, saat ramai, jadi di bulan lain ia tidak bekerja pada hari itu.",
+    "whyWrong": {
+      "It was a sunny day.": "Bunyi sunny (cerah) mirip Sundays, tetapi balasan ini menceritakan cuaca pada hari yang sudah lewat. Jadwal kerja penjawab tidak disinggung.",
+      "Yes, the printer works now.": "Di sini works berarti berfungsi: \"ya, printernya sudah berfungsi\". Yang ingin dipastikan adalah kebiasaan kerja you (kamu), bukan keadaan sebuah mesin."
+    },
+    "context": "Di sebuah toko mainan: seorang pelanggan tetap mengobrol dengan pegawai.",
+    "say": "You don't work on Sundays, do you?",
+    "part": 2
+  },
+  {
+    "n": 8,
+    "h": "5348045b4296ae53",
+    "concept": "part2response",
+    "format": "LISTEN",
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "options": [
+      "The chairs are from Italy.",
+      "Go ahead. I'm just leaving.",
+      "I didn't hear the news."
+    ],
+    "answer": "Go ahead. I'm just leaving.",
+    "why": "\"Do you mind if I ...?\" meminta izin dengan sopan: \"apakah kamu keberatan kalau saya duduk di sini?\". \"Go ahead\" (silakan) memberi izin itu, dan \"I'm just leaving\" menambahkan bahwa penjawab sendiri akan segera pergi.",
+    "whyWrong": {
+      "The chairs are from Italy.": "Balasan ini menyebut asal kursi, yaitu Italia. Kursi berkaitan dengan sit (duduk), tetapi pembicara meminta izin, bukan menanyakan dari mana kursinya berasal.",
+      "I didn't hear the news.": "Kata hear (mendengar) sama bunyinya dengan here (di sini). Balasan ini berarti \"saya tidak mendengar beritanya\", jadi permintaan izin itu tidak ditanggapi."
+    },
+    "context": "Di kafe yang ramai: seorang pengunjung mendekati sebuah meja.",
+    "say": "Do you mind if I sit here?",
+    "part": 2
+  },
+  {
+    "n": 9,
+    "h": "215a70b07b3e26b2",
+    "concept": "part2response",
+    "format": "LISTEN",
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "options": [
+      "He told a funny story.",
+      "Yes, I can hear you well.",
+      "Certainly. Please have a seat."
+    ],
+    "answer": "Certainly. Please have a seat.",
+    "why": "\"Could you ...?\" di sini adalah permintaan (request) yang sopan: tamu itu minta kedatangannya disampaikan kepada Mr. Lopez. \"Certainly\" (tentu) menyanggupinya, lalu \"Please have a seat\" mempersilakan tamu itu duduk sambil menunggu.",
+    "whyWrong": {
+      "He told a funny story.": "Told di sini berarti bercerita: \"dia menceritakan kisah lucu\". Kalimat ini membicarakan kejadian yang sudah lewat, sedangkan tamu itu meminta sesuatu dilakukan sekarang.",
+      "Yes, I can hear you well.": "Kata hear (mendengar) sama bunyinya dengan here (di sini). Balasan ini membicarakan suara yang terdengar jelas, sehingga permintaan tentang Mr. Lopez tidak ditanggapi."
+    },
+    "context": "Di meja resepsionis sebuah kantor: seorang tamu baru datang.",
+    "say": "Could you tell Mr. Lopez that I'm here?",
+    "part": 2
+  },
+  {
+    "n": 10,
+    "h": "4d1f8a4c4558f6b9",
+    "concept": "part2response",
+    "format": "LISTEN",
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "options": [
+      "The repair crew is still up there.",
+      "He works on the ninth floor.",
+      "Yes, she is."
+    ],
+    "answer": "The repair crew is still up there.",
+    "why": "Pertanyaan ini menanyakan apakah lift sudah berfungsi. Penjawab tidak berkata no, tetapi \"the repair crew is still up there\" berarti tim perbaikan masih ada di atas. Dari situ tersirat bahwa liftnya kemungkinan belum bisa dipakai.",
+    "whyWrong": {
+      "He works on the ninth floor.": "Di sini works berarti bekerja: \"dia bekerja di lantai sembilan\". Lantai memang berkaitan dengan lift, tetapi tempat kerja seseorang tidak menerangkan keadaan liftnya.",
+      "Yes, she is.": "Yang ditanyakan adalah the elevator (lift), sebuah benda, jadi kata ganti (pronoun) yang cocok adalah it. She menunjuk seorang perempuan, sehingga balasan ini tidak membicarakan lift itu."
+    },
+    "context": "Di lobi gedung kantor: seorang pegawai berbicara dengan petugas keamanan.",
+    "say": "Is the elevator working yet?",
+    "part": 2
+  },
+  {
+    "n": 11,
+    "h": "406a75f6f4beb9d0",
+    "concept": "part2response",
+    "format": "LISTEN",
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "options": [
+      "Yes, I'll be there on time.",
+      "Yes, she mailed them on Tuesday.",
+      "She's in the second row."
+    ],
+    "answer": "Yes, she mailed them on Tuesday.",
+    "why": "Ini pertanyaan negatif (negative question): \"bukankah Ms. Costa sudah mengirim undangannya?\". Yes mengikuti kenyataannya, yaitu undangan itu memang sudah dikirim. She merujuk pada Ms. Costa dan them merujuk pada the invitations.",
+    "whyWrong": {
+      "Yes, I'll be there on time.": "Balasan ini berarti \"ya, saya akan datang tepat waktu\". Itu cocok untuk orang yang sedang diundang, sedangkan yang ditanyakan adalah tindakan Ms. Costa.",
+      "She's in the second row.": "She memang bisa merujuk pada Ms. Costa, tetapi balasan ini menyebut tempat duduknya, yaitu baris kedua. Soal pengiriman undangan tidak disinggung."
+    },
+    "context": "Di kantor penyelenggara acara: dua panitia membahas persiapan.",
+    "say": "Didn't Ms. Costa send the invitations?",
+    "part": 2
+  },
+  {
+    "n": 12,
+    "h": "ca9a573f049303cb",
+    "concept": "part2response",
+    "format": "LISTEN",
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "options": [
+      "Yes, we should.",
+      "It's on the first floor.",
+      "Let's go with blue."
+    ],
+    "answer": "Let's go with blue.",
+    "why": "Kata or memberi dua pilihan, blue (biru) atau green (hijau), jadi tanggapannya perlu menunjukkan pilihan. \"Let's go with ...\" berarti \"kita pilih ... saja\", dan penjawab menyebut salah satu warna itu.",
+    "whyWrong": {
+      "Yes, we should.": "Pertanyaan ini menawarkan dua warna. \"Yes, we should\" (ya, sebaiknya begitu) cocok untuk pertanyaan ya atau tidak seperti \"Should we paint the lobby?\", dan di sini warna yang diinginkan tetap tidak diketahui.",
+      "It's on the first floor.": "Balasan ini menyebut letak: \"di lantai satu\". Itu cocok untuk \"Where is the lobby?\", sedangkan pembicara meminta pendapat tentang warna cat."
+    },
+    "context": "Di sebuah hotel: dua manajer membahas rencana renovasi.",
+    "say": "Should we paint the lobby blue or green?",
+    "part": 2
+  },
+  {
+    "n": 13,
+    "h": "8f3d5748c550f76e",
+    "concept": "part2response",
+    "format": "LISTEN",
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "options": [
+      "Maybe we should turn it off.",
+      "The boys are in the garden.",
+      "He's making lunch for everyone."
+    ],
+    "answer": "Maybe we should turn it off.",
+    "why": "Ini pernyataan (statement), bukan pertanyaan: AC mengeluarkan bunyi aneh. Tanggapan yang pas menanggapi masalah itu. \"Maybe we should turn it off\" mengusulkan supaya alat itu dimatikan, dan it merujuk pada the air conditioner.",
+    "whyWrong": {
+      "The boys are in the garden.": "Bunyi boys (anak laki-laki) mirip noise (bunyi, suara), tetapi balasan ini menyebut keberadaan beberapa anak di taman. Masalah pada AC tidak ditanggapi.",
+      "He's making lunch for everyone.": "Kata making muncul lagi, tetapi di sini artinya menyiapkan makan siang, dan pelakunya he (dia, laki-laki). Bunyi aneh dari AC tidak ditanggapi."
+    },
+    "context": "Di ruang rapat: dua rekan kerja sedang menyiapkan presentasi.",
+    "say": "The air conditioner is making a strange noise.",
+    "part": 2
+  },
+  {
+    "n": 14,
+    "h": "ac3f39b6a798adb6",
+    "concept": "part2response",
+    "format": "LISTEN",
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "options": [
+      "He wanted a window seat.",
+      "Thanks, but I have them on my phone.",
+      "Ten people went to the concert."
+    ],
+    "answer": "Thanks, but I have them on my phone.",
+    "why": "\"Do you want me to ...?\" adalah tawaran (offer): \"mau saya cetakkan tiketnya?\". \"Thanks, but ...\" menolaknya dengan sopan, dan \"I have them on my phone\" memberi alasannya: tiketnya sudah ada di ponsel. Them merujuk pada the tickets.",
+    "whyWrong": {
+      "He wanted a window seat.": "Balasan ini membicarakan he (dia, laki-laki) yang dulu menginginkan kursi dekat jendela. Kata want memang terdengar lagi, tetapi tawaran untuk mencetak tidak diterima maupun ditolak.",
+      "Ten people went to the concert.": "Balasan ini menyebut jumlah orang yang pergi ke konser. Konser memang berkaitan dengan tiket, tetapi pembicara menawarkan bantuan kepada penjawab, bukan menanyakan jumlah penonton."
+    },
+    "context": "Di kantor: seorang asisten berbicara dengan manajernya sebelum perjalanan.",
+    "say": "Do you want me to print the tickets?",
+    "part": 2
+  },
+  {
+    "n": 15,
+    "h": "9bed6dea133d59f7",
+    "concept": "part2response",
+    "format": "LISTEN",
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "options": [
+      "Yes, it was great fun.",
+      "He came in through the back door.",
+      "My parents are visiting from out of town."
+    ],
+    "answer": "My parents are visiting from out of town.",
+    "why": "\"Aren't you?\" adalah tag question (pertanyaan penegas, seperti \"kan?\"). Penjawab tidak berkata yes atau no. Ia menyebut bahwa orang tuanya sedang berkunjung dari luar kota, dan dari situ tersirat bahwa ia kemungkinan tidak bisa datang ke pesta.",
+    "whyWrong": {
+      "Yes, it was great fun.": "Was menunjukkan sesuatu yang sudah lewat: \"ya, itu sangat menyenangkan\". Pestanya baru akan berlangsung tonight (malam ini), jadi kesan seperti itu belum bisa diberikan.",
+      "He came in through the back door.": "Balasan ini berarti \"dia masuk lewat pintu belakang\". Came berkerabat dengan coming, tetapi pelakunya he (dia, laki-laki), sedangkan yang ditanya adalah rencana you (kamu)."
+    },
+    "context": "Di dapur kantor pada siang hari: dua rekan kerja sedang mengobrol.",
+    "say": "You're coming to the farewell party tonight, aren't you?",
+    "part": 2
+  },
+  {
+    "n": 16,
+    "h": "b26d0a2ca9d092e1",
+    "concept": "part2response",
+    "format": "LISTEN",
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "options": [
+      "The candidate flies home on Wednesday.",
+      "I'm thirsty, too.",
+      "They moved into a bigger apartment."
+    ],
+    "answer": "The candidate flies home on Wednesday.",
+    "why": "Pembicara minta wawancara dipindah ke hari Kamis. Penjawab tidak berkata no, tetapi menyebut bahwa kandidatnya pulang naik pesawat pada hari Rabu. Karena Rabu datang sebelum Kamis, tersirat bahwa pemindahan itu sulit dilakukan.",
+    "whyWrong": {
+      "I'm thirsty, too.": "Bunyi thirsty (haus) mirip Thursday (Kamis). Balasan ini berarti \"saya juga haus\", sehingga permintaan tentang jadwal wawancara tidak ditanggapi.",
+      "They moved into a bigger apartment.": "Di sini moved berarti pindah rumah: \"mereka pindah ke apartemen yang lebih besar\". Dalam pertanyaannya, move berarti mengubah jadwal, dan jadwal itu tidak disinggung."
+    },
+    "context": "Di bagian personalia: dua rekan kerja melihat kalender minggu ini.",
+    "say": "Can we move the interview to Thursday?",
+    "part": 2
+  },
+  {
+    "n": 17,
+    "h": "0ee6c6a5e97736ec",
+    "concept": "part2response",
+    "format": "LISTEN",
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "options": [
+      "We had plenty of room at our table.",
+      "Kevin was in there a minute ago.",
+      "The answer to that question is on page nine."
+    ],
+    "answer": "Kevin was in there a minute ago.",
+    "why": "Pernyataan (statement) ini menyampaikan masalah: kunci ruang perlengkapan tidak ketemu. \"In there\" merujuk pada ruang itu. Karena Kevin baru saja berada di sana, tersirat bahwa kuncinya mungkin ada padanya.",
+    "whyWrong": {
+      "We had plenty of room at our table.": "Di sini room berarti tempat yang lega: \"meja kami masih lega\". Dalam ucapan pembicara, room adalah ruangan, dan kunci yang hilang tidak ditanggapi.",
+      "The answer to that question is on page nine.": "Balasan ini menunjukkan halaman yang memuat jawaban sebuah pertanyaan. Key memang bisa juga berarti kunci jawaban, tetapi pembicara mencari kunci untuk membuka ruangan."
+    },
+    "context": "Di lorong kantor: seorang pegawai berbicara dengan rekannya.",
+    "say": "I can't find the key to the supply room.",
+    "part": 2
+  }
+]

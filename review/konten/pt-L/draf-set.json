@@ -1,0 +1,62 @@
+[
+  {
+    "concept": "pasttenses",
+    "format": "LISTEN",
+    "diff": 1100,
+    "prompt": "What was the woman doing when the truck came?",
+    "options": [
+      "She was having lunch.",
+      "She was counting the new chairs.",
+      "She was moving the old chairs.",
+      "She was waiting at the back gate."
+    ],
+    "answer": "She was having lunch.",
+    "why": "Wanita bertanya apakah kursi baru datang \"while I was having lunch\" (selama aku makan siang), dan pria menjawab \"Yes, the truck came at one.\" Jadi truk datang saat ia sedang makan siang. Was having adalah past continuous: was + bentuk -ing untuk kegiatan yang sedang berlangsung.",
+    "whyWrong": {
+      "She was counting the new chairs.": "Menghitung kursi baru akan dilakukan sesudah percakapan ini: \"I will count the new chairs now.\" Jadi itu bukan kegiatannya waktu truk datang.",
+      "She was moving the old chairs.": "Yang memindahkan kursi lama adalah pria itu, bukan wanita: \"I had moved them.\" Pekerjaan itu juga sudah selesai sehari sebelum truk datang (\"the day before\").",
+      "She was waiting at the back gate.": "Yang menunggu di luar gerbang adalah sopir, bukan wanita itu: \"the driver waited outside.\""
+    },
+    "listen": "l3:pt-kursi-lobi"
+  },
+  {
+    "concept": "pasttenses",
+    "format": "LISTEN",
+    "diff": 1180,
+    "prompt": "What happened before the truck arrived?",
+    "options": [
+      "The guard locked the back gate.",
+      "The guard opened the gate for the driver.",
+      "The man carried chairs to the lobby.",
+      "The driver talked to the woman."
+    ],
+    "answer": "The guard locked the back gate.",
+    "why": "Pria berkata truk datang pukul satu, \"but the guard had already locked the back gate.\" Had locked adalah past perfect, yaitu had + bentuk ketiga (past participle), yang menandai kejadian lebih dulu. Jadi gerbang dikunci dulu, baru truk datang.",
+    "whyWrong": {
+      "The guard opened the gate for the driver.": "Penjaga membuka gerbang sesudah sopir menunggu di luar: \"I found the guard, and he opened the gate.\" Saat itu truk sudah datang.",
+      "The man carried chairs to the lobby.": "Kursi dibawa ke lobi sesudah gerbang dibuka: \"Then we carried the new chairs to the lobby.\" Kata then menunjukkan bahwa itu terjadi belakangan.",
+      "The driver talked to the woman.": "Percakapan ini tidak menyebut sopir berbicara dengan wanita itu. Ia bahkan menanyakan kedatangan kursi kepada pria, karena waktu itu ia sedang makan siang."
+    },
+    "listen": "l3:pt-kursi-lobi"
+  },
+  {
+    "concept": "pasttenses",
+    "format": "LISTEN",
+    "diff": 1220,
+    "prompt": "Where were the old chairs when the truck came?",
+    "options": [
+      "In the storage room",
+      "In the lobby",
+      "Outside the back gate",
+      "On the truck"
+    ],
+    "answer": "In the storage room",
+    "why": "Tentang kursi lama, pria berkata \"I had moved them to the storage room the day before.\" Had moved adalah past perfect, yaitu had + bentuk ketiga (past participle), dan the day before berarti sehari sebelumnya. Jadi waktu truk datang, kursi lama sudah ada di gudang.",
+    "whyWrong": {
+      "In the lobby": "Yang dibawa ke lobi adalah kursi baru, bukan kursi lama: \"we carried the new chairs to the lobby.\"",
+      "Outside the back gate": "Yang menunggu di luar gerbang adalah sopir, bukan kursi lama: \"the driver waited outside.\"",
+      "On the truck": "Truk itu datang membawa kursi baru. Percakapan ini tidak menyebut kursi lama dinaikkan ke truk."
+    },
+    "listen": "l3:pt-kursi-lobi"
+  }
+]

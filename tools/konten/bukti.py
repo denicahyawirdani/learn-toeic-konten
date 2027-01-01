@@ -4,15 +4,17 @@ Yang diminta per jenis (semua berkas berpasangan harus di folder yang sama):
 - Soal baru: hash di `*.tinjau.json` (sejalan) dan `*.alasan.json` (akurat), dengan `h` yang lolos di `hasil*.json` dan `alasan*.json`.
   Sama untuk Soal lama yang bidang intinya berubah, yang Bacaan/Set Dengar/Adegannya berubah, atau yang pensiunnya dibatalkan.
 - Soal lama yang hanya berubah di why, whyWrong, context (ubah_soal): hash di `*.alasan.json` dengan `h` yang lolos di `alasan*.json`.
+- Soal lama yang `concept`-nya berubah (ubah_tag): hash (id, Konsep sekarang, isi tanpa kunci) di `*.tag.json` dengan `h` yang disetujui di
+  semua `hasil-tag*.json` folder itu; juga berlaku bila Soalnya pensiun. Perubahan why, whyWrong, atau context bersamanya tetap butuh bukti alasan.
 - Konsep dan Entri Kata: teks di paket sama dengan entri `bahan.json` yang distempel, dengan `h` yang beres di `temuan.json`.
 - Bacaan, Set Dengar, Adegan: hash di `*.tinjau.json` (bahan), dengan Soal yang merujuknya lolos tinjauan buta di folder itu.
 Pensiun dan credits tidak butuh bukti.
 BATAS: yang dibuktikan adalah adanya jejak yang cocok dengan isi paket, bukan bahwa jejak itu ditulis peninjau sungguhan.
 """
 import glob, itertools, os, random
-from aturan import JENIS_BAHAN, UBAH_SOAL, bahan_terkait, indeks_bahan, muat_json, pensiun_kah, sidik, sidik_bahan, sidik_buta
+from aturan import JENIS_BAHAN, UBAH_SOAL, bahan_terkait, indeks_bahan, muat_json, pensiun_kah, sidik, sidik_bahan, sidik_buta, sidik_tag
 from tambah import BIDANG
-from tinjau import nilai, salah_temuan
+from tinjau import nilai, nilai_tag, salah_temuan
 
 AKAR = "review/konten"
 RUJUK = "lihat konten-inti/referensi/peninjau-ai.md"
@@ -51,9 +53,9 @@ def salah_bentuk(it, q):
     beda = sorted(b for b in set(it) | set(k) if b not in ("options", "part") and (b not in it or b not in k or it[b] != k[b]))
     return f"bidang {beda or ['options', 'part']} kosong atau tidak ikut ditulis ke paket, jadi buktinya tidak bisa dicocokkan; hapus bidang itu dari draf"
 
-def _daftar(folder, pola):
-    """Semua objek dari berkas daftar yang cocok pola di satu folder."""
-    return [o for p in sorted(glob.glob(os.path.join(glob.escape(folder), pola))) if ".json." not in os.path.basename(p)
+def _daftar(folder, pola, kecuali=" "):
+    """Semua objek dari berkas daftar yang cocok pola di satu folder, selain yang namanya diawali `kecuali`."""
+    return [o for p in sorted(glob.glob(os.path.join(glob.escape(folder), pola))) if ".json." not in os.path.basename(p) and not os.path.basename(p).startswith(kecuali)
             for x in [muat_json(p)] if isinstance(x, list) for o in x if isinstance(o, dict)]
 
 def _per_h(objek):
@@ -65,9 +67,9 @@ class Folder:
     """Stempel dan hasil peninjau di satu folder review."""
     def __init__(self, path):
         self.path = path
-        self.stempel = {k: set() for k in ("sejalan", "akurat", "bahan", "penjelasan", "berat")}
+        self.stempel = {k: set() for k in ("sejalan", "akurat", "bahan", "penjelasan", "berat", "tag", "ditolak")}
         self.entri = []   # (jenis, entri bahan.json yang distempel lewat tinjauan penjelasan)
-        for akhiran, kunci in ((".tinjau.json", ("sejalan", "bahan", "penjelasan", "berat")), (".alasan.json", ("akurat",))):
+        for akhiran, kunci in ((".tinjau.json", ("sejalan", "bahan", "penjelasan", "berat")), (".alasan.json", ("akurat",)), (".tag.json", ("tag", "ditolak"))):
             for p in sorted(glob.glob(os.path.join(glob.escape(path), "*" + akhiran))):
                 s = muat_json(p)
                 if not isinstance(s, dict): continue
@@ -76,7 +78,8 @@ class Folder:
                 sumber = p[:-len(akhiran)]
                 b = muat_json(sumber) if s.get("penjelasan") and os.path.exists(sumber) else None
                 if isinstance(b, dict): self.entri += [(j, x) for j in ("concepts", "ubah_konsep") for x in b.get(j) or [] if sidik_bahan(j, x) in self.stempel["penjelasan"]]
-        self.hasil, self.alasan, self.temuan = _per_h(_daftar(path, "hasil*.json")), _per_h(_daftar(path, "alasan*.json")), _per_h(_daftar(path, "temuan.json"))
+        self.hasil, self.alasan, self.temuan = _per_h(_daftar(path, "hasil*.json", "hasil-tag")), _per_h(_daftar(path, "alasan*.json")), _per_h(_daftar(path, "temuan.json"))
+        self.hasil_tag = _per_h(_daftar(path, "hasil-tag*.json"))
         self.berat = {str(t.get("h")) for t in _daftar(path, "temuan*.json") if t.get("tingkat") == "berat"} | self.stempel["berat"]
 
     def salah_buta(self, it, idx):
@@ -90,6 +93,12 @@ class Folder:
         if h not in self.alasan: return f"tidak ada hasil peninjau dengan h {h} di alasan*.json"
         return next((f"akurat bukan true untuk h {h}. {o.get('catatan') or ''}" for o in self.alasan[h] if o.get("akurat") is not True), None)
 
+    def salah_tag(self, konsep, s):
+        h = s[:16]
+        if s in self.stempel["ditolak"]: return f"h {h} pernah ditolak peninjau tag"
+        if h not in self.hasil_tag: return f"tidak ada hasil peninjau dengan h {h} di hasil-tag*.json"
+        return next((m for o in self.hasil_tag[h] for m in [nilai_tag(o, konsep)] if m), None)
+
     def salah_penjelasan(self, jenis, x):
         h = sidik_bahan(jenis, x)[:16]
         if h in self.berat: return f"h {h} punya temuan berat"
@@ -97,7 +106,7 @@ class Folder:
         return next((f"h {h}: {m}" for t in self.temuan[h] for m in [salah_temuan(t)] if m), None)
 
 def muat_folder(akar=AKAR):
-    berkas = [p for a in ("tinjau", "alasan") for p in glob.glob(f"{akar}/**/*.{a}.json", recursive=True)]
+    berkas = [p for a in ("tinjau", "alasan", "tag") for p in glob.glob(f"{akar}/**/*.{a}.json", recursive=True)]
     return [Folder(p) for p in sorted({os.path.dirname(p) for p in berkas})]
 
 class Bukti:
@@ -116,13 +125,22 @@ class Bukti:
             if ok: break
         return ok, masalah
 
-    def soal(self, q, lama, penuh):
-        """(masalah, folder tinjauan buta) satu Soal bank. penuh: butuh tinjauan buta dan alasan, bukan alasan saja."""
-        bank = {k: v for k, v in q.items() if k not in ("retired", "status")}   # bentuk ubah_soal (aturan.butir_ubah)
-        if len(bank.get("answers") or []) == 1: bank["answer"] = bank.pop("answers")[0]
-        ubah, m_ubah = self.cari([bank], "akurat", "salah_alasan")
+    def tag(self, q):
+        """(terbukti, masalah pasangan): Konsep Soal ini yang sekarang disetujui peninjau tag."""
+        s = sidik_tag(q, q["concept"], self.idx)
+        masalah = {f.path: f.salah_tag(q["concept"], s) for f in self.folder if s in f.stempel["tag"]}
+        return None in masalah.values(), [f"berstempel di {p}, tetapi {m}" for p, m in masalah.items() if m]
+
+    def soal(self, q, lama, penuh, konsep=()):
+        """(masalah, folder tinjauan buta) satu Soal bank. penuh: butuh tinjauan buta dan alasan, bukan alasan saja.
+        konsep: Konsep lain yang boleh tercatat di stempelnya, hanya untuk Soal yang pindah Konsep dengan bukti tag."""
+        versi = [q] + [{**q, "concept": c} for c in konsep if c != q["concept"]]
+        bank = [{k: v for k, v in x.items() if k not in ("retired", "status")} for x in versi]   # bentuk ubah_soal (aturan.butir_ubah)
+        for b in bank:
+            if len(b.get("answers") or []) == 1: b["answer"] = b.pop("answers")[0]
+        ubah, m_ubah = self.cari(bank, "akurat", "salah_alasan")
         if not penuh: return ([] if ubah else [self.pesan("alasan", m_ubah)]), []
-        draf = list(kandidat(q, lama))
+        draf = [it for x in versi for it in kandidat(x, lama)]
         buta, m_buta = self.cari(draf, "sejalan", "salah_buta")
         alasan, m_alasan = self.cari(draf, "akurat", "salah_alasan")
         if ubah and not buta:
@@ -185,16 +203,21 @@ def periksa(d, dasar, new):
     bukti = Bukti(muat_folder(), idx)
     errs, lama = [], {q["id"]: q for q in dasar["bank"]}
     beda = {(j, x["id"]) for j in JENIS_BAHAN for x in new.get(j) or []}
+    semua_konsep = [c["id"] for c in d["concepts"]]
     perujuk = {}   # (jenis, id) bahan yang berubah -> folder tempat Soal perujuknya lolos tinjauan buta
     for q in d["bank"]:
-        if pensiun_kah(q): continue
         o = lama.get(q["id"])
+        pindah = bool(o) and q.get("concept") != o.get("concept")
+        if pensiun_kah(q) and not pindah: continue
         try: kena = {(j, x["id"]) for j, x in bahan_terkait(q, idx)} & beda
         except ValueError as e: errs.append(f"Soal {q['id']}: {e}"); continue
         berubah = {k for k in set(q) | set(o or {}) if q.get(k) != (o or {}).get(k)} - {"retired", "status"}
         if o and not pensiun_kah(o) and not kena and not berubah: continue
-        penuh = not o or pensiun_kah(o) or bool(kena) or bool(berubah - set(UBAH_SOAL))
-        m, buta = bukti.soal(q, o or {}, penuh)
+        sah, m_tag = bukti.tag(q)
+        if pindah and not sah: errs.append(f"Soal {q['id']}: concept berubah dari {o.get('concept')} ke {q.get('concept')} " + bukti.pesan("tag", m_tag) + "; pindahkan lewat ubah_tag")
+        if pensiun_kah(q) or o and not pensiun_kah(o) and not kena and berubah == {"concept"}: continue
+        penuh = not o or pensiun_kah(o) or bool(kena) or bool(berubah - {"concept", *UBAH_SOAL})
+        m, buta = bukti.soal(q, o or {}, penuh, semua_konsep if sah else ())   # stempel lain bisa dibuat sebelum Soalnya pindah Konsep
         errs += [f"Soal {q['id']}{'' if o else ' (baru)'}: {x}" for x in m]
         for k in kena: perujuk.setdefault(k, set()).update(f.path for f in buta)
     for j, nama in JENIS_BAHAN.items():

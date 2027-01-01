@@ -1,0 +1,407 @@
+[
+  {
+    "n": 1,
+    "h": "c851c358a31428f3",
+    "format": "WHY",
+    "prompt": "Kenapa \"The hotel has a beautiful garden\" memakai beautiful, bukan beautifully?",
+    "context": "Di brosur wisata: seorang penulis menggambarkan sebuah hotel di tepi danau.",
+    "options": [
+      "Karena kata itu menerangkan kata benda (noun) garden",
+      "Karena kata itu menerangkan kata kerja (verb) has",
+      "Karena kata itu menjadi subjek (subject) kalimat"
+    ]
+  },
+  {
+    "n": 2,
+    "h": "9d46075954bd1836",
+    "format": "WHY",
+    "prompt": "Kenapa \"The driver parks the bus carefully\" memakai carefully, bukan careful?",
+    "context": "Di terminal: seorang pengawas menilai pekerjaan sopir.",
+    "options": [
+      "Karena kata itu menerangkan kata benda (noun) bus",
+      "Karena kata itu menerangkan kata benda (noun) driver",
+      "Karena kata itu menerangkan kata kerja (verb) parks"
+    ]
+  },
+  {
+    "n": 3,
+    "h": "444eb632dfc31407",
+    "format": "WHY",
+    "prompt": "Kenapa \"The delivery is late\" memakai delivery, bukan deliver?",
+    "context": "Di gudang: seorang petugas melapor kepada atasannya pada pagi hari.",
+    "options": [
+      "Karena kata itu menerangkan kata sifat (adjective) late",
+      "Karena setelah The dibutuhkan kata benda (noun) sebagai subjek (subject)",
+      "Karena setelah The dibutuhkan kata kerja (verb)"
+    ]
+  },
+  {
+    "n": 4,
+    "h": "057794e80c0b31e2",
+    "format": "WHY",
+    "prompt": "Kenapa \"The new hotel is comfortable\" memakai comfortable, bukan comfortably?",
+    "context": "Di situs ulasan: seorang tamu menulis komentar sesudah menginap.",
+    "options": [
+      "Karena setelah is, kata itu memberi sifat pada subjek (subject) The new hotel",
+      "Karena kata itu adalah kata keterangan (adverb) cara setelah is",
+      "Karena kata itu menerangkan kata sifat (adjective) new"
+    ]
+  },
+  {
+    "n": 5,
+    "h": "ac3c4b733f24f746",
+    "format": "WHY",
+    "prompt": "Kenapa \"Please simplify the instructions\" memakai simplify, bukan simple?",
+    "context": "Di kantor pusat: seorang editor memberi catatan pada buku panduan.",
+    "options": [
+      "Karena setelah Please, kalimat perintah (imperative) butuh kata kerja (verb)",
+      "Karena kata itu menerangkan kata benda (noun) instructions",
+      "Karena kata itu adalah subjek (subject) kalimat"
+    ]
+  },
+  {
+    "n": 6,
+    "h": "1cf6a751c7af276f",
+    "format": "WHY",
+    "prompt": "Kenapa \"We shorten the meeting on Fridays\" memakai shorten, bukan short?",
+    "context": "Di ruang rapat: seorang ketua tim menjelaskan kebiasaan timnya.",
+    "options": [
+      "Karena kata itu menerangkan kata benda (noun) meeting",
+      "Karena We jamak (plural), jadi katanya diberi -en",
+      "Karena setelah subjek (subject) We, kalimat ini butuh kata kerja (verb)"
+    ]
+  },
+  {
+    "n": 7,
+    "h": "b6c954c930c6a2b6",
+    "format": "WHY",
+    "prompt": "Kenapa \"The test is extremely difficult\" memakai extremely, bukan extreme?",
+    "context": "Di pusat pelatihan: dua peserta berbicara tentang ujian sertifikat.",
+    "options": [
+      "Karena kata itu adalah kata benda (noun) setelah is",
+      "Karena kata itu menerangkan kata benda (noun) test",
+      "Karena kata itu menerangkan kata sifat (adjective) difficult"
+    ]
+  },
+  {
+    "n": 8,
+    "h": "b89d4e915c167f3d",
+    "format": "WHY",
+    "prompt": "Kenapa \"a costly repair\" benar, padahal costly berakhiran -ly?",
+    "context": "Di bengkel: seorang pemilik armada membaca rincian biaya.",
+    "options": [
+      "Karena costly adalah kata sifat (adjective) walau berakhiran -ly",
+      "Karena kata keterangan (adverb) cara bisa langsung menerangkan repair",
+      "Karena repair di sini adalah kata kerja (verb)"
+    ]
+  },
+  {
+    "n": 9,
+    "h": "bbd0b6f135dc49cf",
+    "format": "WHY",
+    "prompt": "Kenapa \"Ms. Reed is an accountant\" memakai accountant, bukan accounting?",
+    "context": "Di acara perkenalan pegawai: seorang pembawa acara menyebut para tamu.",
+    "options": [
+      "Karena yang disebut setelah is an adalah kata benda (noun) untuk orang",
+      "Karena accounting adalah bentuk jamak (plural)",
+      "Karena setelah an dibutuhkan kata sifat (adjective) tanpa kata lain"
+    ]
+  },
+  {
+    "n": 10,
+    "h": "1edd7c10103700a2",
+    "format": "WHY",
+    "prompt": "Kenapa \"We make a decision every Monday\" memakai decision, bukan decide?",
+    "context": "Di ruang direksi: seorang sekretaris menjelaskan jadwal kerja mingguan.",
+    "options": [
+      "Karena setelah a dibutuhkan kata benda (noun) sebagai objek (object) make",
+      "Karena setelah make dibutuhkan kata keterangan (adverb)",
+      "Karena kata itu adalah kata kerja (verb) kedua setelah make"
+    ]
+  },
+  {
+    "n": 11,
+    "h": "568532af59602d80",
+    "format": "WHY",
+    "prompt": "Kenapa \"The manager organizes the files\" memakai organizes, bukan organization?",
+    "context": "Di ruang arsip: seorang pegawai menjelaskan pembagian tugas.",
+    "options": [
+      "Karena kata itu menerangkan kata benda (noun) manager",
+      "Karena setelah The manager, kalimat ini butuh kata kerja (verb)",
+      "Karena files jamak (plural), jadi kata sebelumnya diberi -s"
+    ]
+  },
+  {
+    "n": 12,
+    "h": "7c2efe3445e0b491",
+    "format": "WHY",
+    "prompt": "Kenapa \"The clerk quickly opens the box\" benar, walau quickly berdiri sebelum opens?",
+    "context": "Di ruang surat: seorang pegawai menceritakan kebiasaan rekannya.",
+    "options": [
+      "Karena quickly adalah subjek (subject) dari opens",
+      "Karena quickly adalah kata sifat (adjective) untuk clerk",
+      "Karena kata keterangan (adverb) cara bisa berdiri sebelum kata kerja (verb) yang diterangkannya"
+    ]
+  },
+  {
+    "n": 13,
+    "h": "6b09e0265b0b1c1f",
+    "format": "WHY",
+    "prompt": "Kenapa \"The bank gives a quick response\" memakai response, bukan respond?",
+    "context": "Di forum pelanggan: seseorang menilai layanan sebuah bank.",
+    "options": [
+      "Karena setelah a quick dibutuhkan kata benda (noun)",
+      "Karena quick menerangkan kata kerja (verb) di belakangnya",
+      "Karena kata setelah quick adalah kata sifat (adjective) kedua"
+    ]
+  },
+  {
+    "n": 14,
+    "h": "e3d2a9c67f25e967",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"The city has a wonderfully museum.\"",
+    "context": "Di kantor pariwisata: seorang pemandu menulis papan informasi.",
+    "options": [
+      "wonderfully",
+      "The city",
+      "has",
+      "museum"
+    ]
+  },
+  {
+    "n": 15,
+    "h": "f48085ce248c5aab",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"The new clerk is very politely.\"",
+    "context": "Di toko buku: seorang pelanggan menulis kesan tentang pegawai.",
+    "options": [
+      "politely",
+      "The new clerk",
+      "is",
+      "very"
+    ]
+  },
+  {
+    "n": 16,
+    "h": "a6499725cb642e50",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"The announce is on the second page.\"",
+    "context": "Di kantor redaksi: seorang editor menunjukkan letak sebuah tulisan.",
+    "options": [
+      "announce",
+      "is",
+      "on",
+      "the second page"
+    ]
+  },
+  {
+    "n": 17,
+    "h": "4e5fc16bd53d3b64",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"The cook prepares the meals careful.\"",
+    "context": "Di dapur restoran: seorang pengawas menulis laporan harian.",
+    "options": [
+      "careful",
+      "The cook",
+      "prepares",
+      "the meals"
+    ]
+  },
+  {
+    "n": 18,
+    "h": "f8d96200840a905f",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"The two managers discussion the budget every Monday.\"",
+    "context": "Di kantor cabang: seorang asisten menjelaskan jadwal rutin.",
+    "options": [
+      "discussion",
+      "The two managers",
+      "the budget",
+      "every Monday"
+    ]
+  },
+  {
+    "n": 19,
+    "h": "118756206847b034",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"The workers strength the old bridge every year.\"",
+    "context": "Di dinas pekerjaan umum: seorang insinyur menjelaskan perawatan rutin.",
+    "options": [
+      "strength",
+      "The workers",
+      "the old bridge",
+      "every year"
+    ]
+  },
+  {
+    "n": 20,
+    "h": "6f9540df8eacffca",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"The website gives a completely list of our branches.\"",
+    "context": "Di bagian pemasaran: seorang pegawai menjelaskan isi halaman perusahaan.",
+    "options": [
+      "completely",
+      "The website",
+      "gives",
+      "our branches"
+    ]
+  },
+  {
+    "n": 21,
+    "h": "8cc51d1f221b048e",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"The director has total confident in her team.\"",
+    "context": "Di wawancara majalah bisnis: seorang wartawan menulis tentang pemimpin perusahaan.",
+    "options": [
+      "confident",
+      "The director",
+      "total",
+      "in her team"
+    ]
+  },
+  {
+    "n": 22,
+    "h": "45ad56221c3f8f81",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"The office is surprising quiet on Mondays.\"",
+    "context": "Di pesan singkat: seorang pegawai bercerita tentang suasana kantornya yang sepi.",
+    "options": [
+      "surprising",
+      "The office",
+      "quiet",
+      "on Mondays"
+    ]
+  },
+  {
+    "n": 23,
+    "h": "821142d2e02d73a1",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: resepsionis itu menjawab telepon dengan sopan.",
+    "context": "Di lobi gedung: seorang tamu memperhatikan petugas di meja depan.",
+    "options": [
+      "The receptionist answers the phone politely.",
+      "The receptionist answers the phone polite.",
+      "The receptionist answers the phone politeness."
+    ]
+  },
+  {
+    "n": 24,
+    "h": "4e65c80802265d8f",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: toko itu menjual alat yang berguna.",
+    "context": "Di pasar perkakas: seorang pedagang memperkenalkan toko tetangganya.",
+    "options": [
+      "The shop sells usefully tools.",
+      "The shop sells use tools.",
+      "The shop sells useful tools."
+    ]
+  },
+  {
+    "n": 25,
+    "h": "32f813531596d600",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: kebersihan dapur itu penting.",
+    "context": "Di sekolah memasak: seorang pengajar membuka pelajaran pertama.",
+    "options": [
+      "The cleanly of the kitchen is important.",
+      "The clean of the kitchen is important.",
+      "The cleanliness of the kitchen is important."
+    ]
+  },
+  {
+    "n": 26,
+    "h": "094882c3b7416261",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: para teknisi membuat layar lebih terang setiap pagi.",
+    "context": "Di ruang pameran elektronik: seorang pengawas menjelaskan persiapan harian.",
+    "options": [
+      "The technicians brighten the screens every morning.",
+      "The technicians bright the screens every morning.",
+      "The technicians brightness the screens every morning."
+    ]
+  },
+  {
+    "n": 27,
+    "h": "ab7ffd9f28e7d54c",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: restoran itu terkenal di kota ini.",
+    "context": "Di dalam taksi: seorang sopir menunjukkan tempat makan kepada penumpang.",
+    "options": [
+      "The restaurant is famously in this city.",
+      "The restaurant is fame in this city.",
+      "The restaurant is famous in this city."
+    ]
+  },
+  {
+    "n": 28,
+    "h": "a586e80435bf3833",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: perusahaan itu punya layanan pengiriman yang andal.",
+    "context": "Di pameran dagang: dua pembeli membandingkan pemasok.",
+    "options": [
+      "The company has a reliably delivery service.",
+      "The company has a rely delivery service.",
+      "The company has a reliable delivery service."
+    ]
+  },
+  {
+    "n": 29,
+    "h": "3767d1542a5c6e8c",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: bank itu mengenali nasabah lewat tanda tangan mereka.",
+    "context": "Di pelatihan pegawai: seorang pengajar menjelaskan prosedur di loket.",
+    "options": [
+      "The bank identifies customers by their signatures.",
+      "The bank identity customers by their signatures.",
+      "The bank identification customers by their signatures."
+    ]
+  },
+  {
+    "n": 30,
+    "h": "208e148efd907aa7",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: museum itu sepenuhnya gratis.",
+    "context": "Di halte: seorang warga memberi informasi kepada turis.",
+    "options": [
+      "The museum is completely free.",
+      "The museum is completely freedom.",
+      "The museum is complete free."
+    ]
+  },
+  {
+    "n": 31,
+    "h": "221c42ca1bbac323",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: manajer baru itu seorang pemikir yang kreatif.",
+    "context": "Di buletin kantor: seorang penulis memperkenalkan pimpinan.",
+    "options": [
+      "The new manager is a creative think.",
+      "The new manager is a creative thinker.",
+      "The new manager is a creatively thinker."
+    ]
+  },
+  {
+    "n": 32,
+    "h": "d364472958ed81df",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: kedatangan turis penting bagi toko setempat.",
+    "context": "Di rapat pedagang: seorang ketua membahas musim liburan.",
+    "options": [
+      "The arrive of the tourists is important for local shops.",
+      "The arrival of the tourists is importance for local shops.",
+      "The arrival of the tourists is important for local shops."
+    ]
+  },
+  {
+    "n": 33,
+    "h": "c613eb7047ec6f53",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: biro itu khusus menangani perjalanan bisnis.",
+    "context": "Di pertemuan bisnis: seorang konsultan memperkenalkan mitranya.",
+    "options": [
+      "The agency specializes in business travel.",
+      "The agency special in business travel.",
+      "The agency specialist in business travel."
+    ]
+  }
+]
