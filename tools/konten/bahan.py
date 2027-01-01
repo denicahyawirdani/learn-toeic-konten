@@ -192,7 +192,10 @@ def cek_ubah(u, k, err):
         sebab = "tujuan lama Konsep ini melanggar aturan V" if cek_v_konsep(tj, tj) else "tujuan lama Konsep ini tidak menjelaskan nomor V yang kamu pakai"
         err(f"ubah_konsep {i}: {sebab}, jadi `tujuan` harus ikut ditulis ulang di entri ini walaupun kamu hanya mengubah {', '.join(sorted(set(u) & set(UBAH)))}; pelanggaran di atas bisa berasal dari tujuan lama")
     if "ringkas" in u:
-        miss = [x for x in u.get("kunci", lama.get("kunci", [])) if x.lower() not in (lama["name"] + " " + u["ringkas"]).lower()]
+        src = (lama["name"] + " " + u["ringkas"]).lower()
+        dasar = lambda t: " ".join(re.sub(r"(ies|es|s|ing|ed)$", "", w) for w in re.sub(r"[^a-z0-9]+", " ", t).split())
+        # sama seperti validator: tiap padanan "a / b" harus ada di name atau ringkas; tanda baca dan akhiran diabaikan
+        miss = [x.strip() for k in u.get("kunci", lama.get("kunci", [])) for x in k.split(" / ") if x.strip().lower() not in src and f" {dasar(x.strip().lower())} " not in f" {dasar(src)} "]
         if miss: err(f"ubah_konsep {i}: ringkas harus memuat kata kunci {miss} (aturan validator)")
 
 def cek_dict(e, k, err):
