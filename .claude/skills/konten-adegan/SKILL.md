@@ -1,6 +1,6 @@
 ---
 name: konten-adegan
-description: Dipakai bersama konten-inti saat AI membuat Adegan baru (gambar kisi warna 32x20) beserta Soal gambar (Part 1) dan audionya. Tidak untuk Soal dengar tanpa gambar.
+description: Dipakai bersama konten-inti saat AI membuat Adegan baru (gambar kisi warna 32x20) beserta Soal gambar (Part 1) dan audionya, atau menulis Soal latihan bergambar (field scene) untuk Konsep part1photo. Tidak untuk Soal dengar tanpa gambar.
 ---
 
 # Konten adegan (gambar Part 1)
@@ -32,3 +32,13 @@ Tiket ≤ 3 Adegan × (1 Set Dengar Part 1 + 2 Soal) = 6 Soal LISTEN. `bahan.jso
 `bahan.py bahan.json --tulis`, `tambah.py draf.json --tulis` (tanpa `--bahan`), lalu audio (`tools/konten/audio.sh`; pernyataan pilihan dibacakan sebagai Narrator) dan `periksa.sh --audio`. Lihat aturan audio di `konten-dengar`.
 
 Catatan peninjau Part 1 **wajib** diawali `LIHAT: ` lalu deskripsi gambar; hasil yang tidak begitu dianggap belum ditinjau dan putarannya dibuang (peninjau baru). Mengubah gambar (palet, `rows`) membatalkan stempel buta dan alasan semua Soal Adegan itu: tinjau ulang dengan peninjau baru yang membuka PNG baru, lalu tulis ulang ke paket dari `packs/` bersih bila Adegan lama sudah telanjur ditulis.
+
+## Soal latihan bergambar (field `scene`, spek #90)
+Selain Set Dengar untuk Simulasi, sebuah Adegan boleh dipakai Soal **latihan Konsep** `part1photo` lewat field `scene` pada Soal (nilai: id Adegan, mis. `scene:kurir`). Soal ini bukan Set Dengar: tanpa `listen`, tanpa `reading`, tanpa audio, dan tampil di latihan serta Pretest, bukan di Simulasi Listening.
+- **Jumlah:** 4 sampai 6 Soal per Adegan; `content-tool validate` memberi PERINGATAN di luar itu. Pakai ulang 18 Adegan yang ada sebelum membuat yang baru.
+- **Pertanyaan merujuk ke gambar**, bukan menjelaskannya: jangan menulis `Foto: ...` atau menyebut isi gambar di `prompt` (itu membocorkan jawaban dan membuat gambar tak perlu dilihat). Contoh: `What is the man doing? (Apa yang sedang dilakukan pria itu?)`, `Where are the boxes? (Di mana kotak-kotak itu?)`, `Which word describes the picture? (Kata mana yang cocok dengan gambar?)`.
+- **Variasikan hal yang ditanyakan** per Adegan: orang, benda, posisi (preposisi), kegiatan (kata kerja -ing). Tidak ada dua Soal dengan pertanyaan yang sama untuk satu Adegan.
+- **Jawaban harus bisa dibuktikan dari gambar 32x20 yang sama** (lihat PNG-nya dengan alat baca gambar). Yang tidak terlihat jelas di gambar tidak dijadikan kunci.
+- `context` tetap wajib (Soal mode belajar); `why` dan `whyWrong` menyebut bagian gambar yang relevan.
+- Soal teks lama `part1photo:uN` yang digantikan dipensiunkan (`retired`), bukan dihapus.
+- Peninjau buta: peninjau membuka PNG, menjawab tanpa kunci; jawabannya harus sama dengan kunci.

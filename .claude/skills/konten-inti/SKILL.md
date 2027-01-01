@@ -95,6 +95,10 @@ Untuk Soal lama yang isinya benar tetapi `concept`-nya salah (mis. "The quality 
 - Bila ragu soal akurasi tata bahasa, buang butirnya. Jangan menyederhanakan sampai salah.
 - Jangan menyalin soal ujian berhak cipta (mis. ETS) dalam bentuk apa pun.
 
+## Cara pemilik produk menemukan cacat (dan tidak boleh terulang)
+
+Pemilik produk menguji di HP dan mengirim tangkapan layar. Cacat yang pernah lolos ke sana adalah cacat yang bisa dilihat di layar, bukan cacat tata bahasa: kata kunci yang berupa kata sehari-hari (Pelajar bisa mengetik "will rencana" dan lolos), dua perintah menulis di satu layar, dan dua tombol mirip. Sebelum PR, baca ulang tiap Konten dari sisi Pelajar yang berniat lolos dengan usaha paling kecil: apa yang akan ia ketik untuk melewati tugas ini tanpa paham? Bila jawabannya "daftar kata kunci", kata kunci itu belum cukup.
+
 ## Belajar dari temuan
 
 Setiap kali peninjau AI atau validator menemukan pola kesalahan baru, tambahkan satu baris ke [referensi/jebakan-ambigu.md](referensi/jebakan-ambigu.md) di PR yang sama.
