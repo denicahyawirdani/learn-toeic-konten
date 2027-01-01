@@ -1,0 +1,40 @@
+[
+  {
+    "concept": "simplepresent",
+    "format": "WHY",
+    "diff": 1050,
+    "prompt": "Kenapa pertanyaan \"Does she work here?\" dijawab \"Yes, she does\" atau \"No, she doesn't\"?",
+    "options": [
+      "Karena jawaban pendek mengulang kata kerja bantu (auxiliary verb) dari pertanyaan, yaitu does; untuk No dipakai doesn't (does + not)",
+      "Karena does dan doesn't adalah dua kata kerja yang berbeda",
+      "Karena jawaban pendek selalu memakai bentuk lampau"
+    ],
+    "answer": "Karena jawaban pendek mengulang kata kerja bantu (auxiliary verb) dari pertanyaan, yaitu does; untuk No dipakai doesn't (does + not)",
+    "why": "Jawaban pendek tidak mengulang kata kerja utama (work), hanya kata kerja bantu (auxiliary verb). Yes: does. No: doesn't (does + not).",
+    "whyWrong": {
+      "Karena does dan doesn't adalah dua kata kerja yang berbeda": "Does dan doesn't kata kerja bantu yang sama; doesn't hanya does ditambah not.",
+      "Karena jawaban pendek selalu memakai bentuk lampau": "Pertanyaannya bentuk kini (Does), jadi jawabannya tetap bentuk kini."
+    },
+    "context": "Di meja informasi: staf menjawab pertanyaan pengunjung tentang layanan."
+  },
+  {
+    "concept": "past",
+    "format": "MCQ",
+    "diff": 1000,
+    "prompt": "Did Mr. Ito work on Fridays last year? Yes, he ____.",
+    "options": [
+      "did",
+      "does",
+      "do",
+      "was"
+    ],
+    "answer": "did",
+    "why": "Jawaban pendek mengulang kata kerja bantu (auxiliary verb) pertanyaan. Pertanyaannya memakai Did (lampau), jadi jawabannya Yes, he did.",
+    "whyWrong": {
+      "does": "Does adalah bentuk kini untuk he; pertanyaannya tentang tahun lalu (lampau), jadi bantunya harus did.",
+      "do": "Do adalah bentuk kini untuk I, you, we, they, jadi tidak cocok untuk he dan juga tidak untuk waktu lampau.",
+      "was": "Was adalah bentuk lampau dari be dan tidak mengulang bantu Did; jawaban pendek untuk pertanyaan Did memakai did."
+    },
+    "context": "Di bagian SDM: staf membandingkan jadwal kerja lama dan baru."
+  }
+]

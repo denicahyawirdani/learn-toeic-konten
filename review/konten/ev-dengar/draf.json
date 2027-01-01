@@ -1,0 +1,211 @@
+[
+  {
+    "concept": "past",
+    "format": "LISTEN",
+    "diff": 960,
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "options": [
+      "Yes, I did, around noon.",
+      "Yes, she does, every day.",
+      "Yes, she did, around noon."
+    ],
+    "why": "Pertanyaan diawali Did dan ada penanda lampau yesterday, jadi jawaban singkatnya she did (lampau), bukan does.",
+    "whyWrong": {
+      "Yes, she does, every day.": "Does dan every day menyatakan kebiasaan sekarang. Pertanyaan menanyakan kejadian kemarin, jadi harus did.",
+      "Yes, I did, around noon.": "Jawaban memakai I did. Yang ditanyakan Ms. Wong yang menelepon, jadi subjek jawaban she."
+    },
+    "say": "Did Ms. Wong call you yesterday?",
+    "context": "Di kantor: seorang atasan menanyakan apakah klien sudah menghubungi stafnya.",
+    "answer": "Yes, she did, around noon."
+  },
+  {
+    "concept": "past",
+    "format": "LISTEN",
+    "diff": 1020,
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "options": [
+      "No, it didn't. It came a day late.",
+      "No, it doesn't. It comes a day late.",
+      "Yes, it did. It came a day late."
+    ],
+    "why": "Did dijawab it did atau it didn't. Kalimat berikutnya (came a day late, datang terlambat sehari) menunjukkan tidak tepat waktu, jadi didn't.",
+    "whyWrong": {
+      "No, it doesn't. It comes a day late.": "Jawaban memakai doesn't dan comes (kini). Pertanyaan menanyakan kejadian yang sudah lewat, jadi harus didn't.",
+      "Yes, it did. It came a day late.": "Yes, it did berarti tepat waktu, padahal kalimat berikutnya bilang terlambat. Isinya bertentangan."
+    },
+    "say": "Did the shipment arrive on time?",
+    "context": "Di gudang: seorang staf bertanya tentang kiriman barang yang ditunggu.",
+    "answer": "No, it didn't. It came a day late."
+  },
+  {
+    "concept": "past",
+    "format": "LISTEN",
+    "diff": 1090,
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "options": [
+      "Yes, he did, last Friday.",
+      "At ten o'clock in the main hall.",
+      "He was at a client meeting."
+    ],
+    "why": "Why meminta alasan, dan didn't menandai kejadian lampau (last Friday). He was at a client meeting adalah alasan lampau yang masuk akal.",
+    "whyWrong": {
+      "Yes, he did, last Friday.": "Pertanyaan Why tidak dijawab dengan Yes atau No. Isinya juga bertentangan: pertanyaan bilang ia tidak hadir.",
+      "At ten o'clock in the main hall.": "Ini jawaban untuk What time atau Where, bukan alasan."
+    },
+    "say": "Why didn't Mr. Ito attend the training last Friday?",
+    "context": "Di kantor: seorang koordinator pelatihan memeriksa daftar hadir.",
+    "answer": "He was at a client meeting."
+  },
+  {
+    "concept": "past",
+    "format": "LISTEN",
+    "diff": 1060,
+    "prompt": "Dengarkan, lalu pilih kalimat yang kamu dengar.",
+    "options": [
+      "She didn't sign the contract.",
+      "She doesn't sign the contract.",
+      "They don't sign the contract."
+    ],
+    "why": "Didn't menandai kejadian lampau (tidak menandatangani), dan bisa dipakai untuk semua subjek. Doesn't dan don't menandai kebiasaan sekarang.",
+    "whyWrong": {
+      "She doesn't sign the contract.": "Kalimat ini memakai doesn't (kini). Yang terdengar didn't (lampau).",
+      "They don't sign the contract.": "Kalimat ini memakai they don't (kini, jamak). Yang terdengar she didn't."
+    },
+    "say": "She didn't sign the contract.",
+    "context": "Di kantor hukum: seorang asisten melaporkan keadaan sebuah kontrak.",
+    "answer": "She didn't sign the contract."
+  },
+  {
+    "concept": "simplepresent",
+    "format": "LISTEN",
+    "diff": 900,
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "options": [
+      "Yes, he does, every morning.",
+      "Yes, I do, every morning.",
+      "It leaves from Platform Two."
+    ],
+    "why": "Pertanyaan diawali Does dan subjeknya satu orang (Mr. Evans), jadi jawaban singkat yang cocok memakai he does.",
+    "whyWrong": {
+      "Yes, I do, every morning.": "Jawaban memakai I do. Pertanyaan menanyakan Mr. Evans, bukan pembicara sendiri, jadi subjek jawaban harus he.",
+      "It leaves from Platform Two.": "Ini menyebut tempat. Pertanyaan Does ... ? meminta Yes atau No, bukan lokasi peron."
+    },
+    "say": "Does Mr. Evans take the early train?",
+    "context": "Di kantor: seorang rekan bertanya tentang kebiasaan berangkat kerja rekan lain.",
+    "answer": "Yes, he does, every morning."
+  },
+  {
+    "concept": "simplepresent",
+    "format": "LISTEN",
+    "diff": 920,
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "options": [
+      "Yes, we did, at noon.",
+      "Yes, they do, at noon.",
+      "Yes, she does, at noon."
+    ],
+    "why": "Pertanyaan diawali Do dan subjeknya jamak (your coworkers), jadi jawaban singkatnya they do.",
+    "whyWrong": {
+      "Yes, she does, at noon.": "Jawaban memakai she does. Subjek pertanyaan jamak (coworkers), bukan satu orang perempuan.",
+      "Yes, we did, at noon.": "Jawaban memakai did, bentuk lampau. Pertanyaan memakai Do (kebiasaan sekarang), jadi kalanya tidak cocok."
+    },
+    "say": "Do your coworkers eat lunch together?",
+    "context": "Di pantry kantor: seorang karyawan baru menanyakan kebiasaan makan siang tim.",
+    "answer": "Yes, they do, at noon."
+  },
+  {
+    "concept": "simplepresent",
+    "format": "LISTEN",
+    "diff": 970,
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "options": [
+      "No, I don't. I leave at five.",
+      "No, he doesn't. He leaves at five.",
+      "Yes, he does. He leaves at five."
+    ],
+    "why": "Does dijawab dengan he does atau he doesn't. Kalimat sesudahnya (leaves at five, pulang jam lima) menunjukkan Tom tidak lembur, jadi doesn't yang cocok.",
+    "whyWrong": {
+      "Yes, he does. He leaves at five.": "Yes, he does berarti Tom lembur, padahal kalimat berikutnya bilang ia pulang jam lima. Isi jawabannya saling bertentangan.",
+      "No, I don't. I leave at five.": "Jawaban memakai I don't. Pertanyaan menanyakan Tom, jadi subjeknya harus he."
+    },
+    "say": "Does Tom ever work late?",
+    "context": "Di lorong kantor: seorang manajer menanyakan jam kerja anggota timnya.",
+    "answer": "No, he doesn't. He leaves at five."
+  },
+  {
+    "concept": "simplepresent",
+    "format": "LISTEN",
+    "diff": 990,
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "options": [
+      "No, he doesn't. Parking is free.",
+      "No, they don't. Parking is free.",
+      "Yes, they do. Parking is free."
+    ],
+    "why": "Subjek jamak (the visitors) dengan Do dijawab they do atau they don't. Parking is free berarti tidak perlu pass, jadi they don't.",
+    "whyWrong": {
+      "No, he doesn't. Parking is free.": "Jawaban memakai he doesn't. Subjek pertanyaan jamak (visitors), jadi jawabannya they, bukan he.",
+      "Yes, they do. Parking is free.": "Yes, they do berarti perlu pass, tetapi kalimat berikutnya bilang parkir gratis. Isi jawabannya bertentangan."
+    },
+    "say": "Do the visitors need a parking pass?",
+    "context": "Di resepsionis gedung: seorang staf menanyakan aturan parkir untuk tamu.",
+    "answer": "No, they don't. Parking is free."
+  },
+  {
+    "concept": "simplepresent",
+    "format": "LISTEN",
+    "diff": 1040,
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "options": [
+      "At ten o'clock sharp.",
+      "She works in the Boston office.",
+      "Yes, she does, every week."
+    ],
+    "why": "Why meminta alasan. Ms. Lopez bekerja di kantor Boston adalah alasan yang masuk akal kenapa ia tidak datang. Doesn't di pertanyaan hanya menandai bentuk negatif untuk satu orang (she).",
+    "whyWrong": {
+      "Yes, she does, every week.": "Pertanyaan Why tidak dijawab dengan Yes atau No. Isinya juga bertentangan: pertanyaan bilang ia tidak datang.",
+      "At ten o'clock sharp.": "Ini jawaban untuk pertanyaan What time (jam), bukan alasan."
+    },
+    "say": "Why doesn't Ms. Lopez come to the weekly meetings?",
+    "context": "Di ruang rapat: seorang rekan baru heran melihat satu kursi selalu kosong.",
+    "answer": "She works in the Boston office."
+  },
+  {
+    "concept": "simplepresent",
+    "format": "LISTEN",
+    "diff": 1030,
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "options": [
+      "No, I don't. It opens at nine.",
+      "Yes, it does. It is closed on weekends.",
+      "No, it doesn't. It is closed on weekends."
+    ],
+    "why": "Subjek it dengan Does dijawab it does atau it doesn't. Kalimat berikutnya bilang kafe tutup di akhir pekan, jadi doesn't yang cocok.",
+    "whyWrong": {
+      "Yes, it does. It is closed on weekends.": "Yes, it does berarti kafe buka, tetapi kalimat berikutnya bilang tutup. Isinya bertentangan.",
+      "No, I don't. It opens at nine.": "Jawaban memakai I don't. Pertanyaan menanyakan kafe (it), bukan pembicara."
+    },
+    "say": "Does the cafe on the first floor open on Sundays?",
+    "context": "Di lobi gedung: seorang tamu menanyakan jam buka kafe.",
+    "answer": "No, it doesn't. It is closed on weekends."
+  },
+  {
+    "concept": "simplepresent",
+    "format": "LISTEN",
+    "diff": 1080,
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "options": [
+      "The office is on the second floor.",
+      "No, I don't eat lunch.",
+      "That's right. He usually eats at the park."
+    ],
+    "why": "Kalimat itu pernyataan tentang Mr. Alvarez (doesn't, karena satu orang). Tanggapan yang pas menyetujui dan menambah keterangan tentang dia, he usually eats at the park.",
+    "whyWrong": {
+      "No, I don't eat lunch.": "Jawaban memakai I don't, padahal yang dibicarakan Mr. Alvarez, bukan pembicara.",
+      "The office is on the second floor.": "Ini menyebut lokasi kantor, tidak menanggapi soal makan siang."
+    },
+    "say": "Mr. Alvarez doesn't eat lunch in the office.",
+    "context": "Di kantor: dua rekan membicarakan kebiasaan seorang kolega.",
+    "answer": "That's right. He usually eats at the park."
+  }
+]

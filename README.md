@@ -42,9 +42,9 @@ _Dibuat otomatis oleh `python3 tools/konten/katalog.py --tulis`; jangan diedit t
 
 | Jenis | Soal | Sumber |
 |---|---|---|
-| Soal teks mandiri (latihan Konsep: grammar, kosakata, kenapa, cari kesalahan, susun, ketik) | 6430 | tanpa sumber, tiap Soal berdiri sendiri |
+| Soal teks mandiri (latihan Konsep: grammar, kosakata, kenapa, cari kesalahan, susun, ketik) | 6670 | tanpa sumber, tiap Soal berdiri sendiri |
 | Soal gambar (Part 1) | 24 | 18 Adegan (gambar kisi warna), 18 Set Dengar |
-| Soal dengar tanya-jawab (Part 2) | 617 | audio per Soal (TTS) |
+| Soal dengar tanya-jawab (Part 2) | 694 | audio per Soal (TTS) |
 | Soal dengar percakapan (Part 3) | 129 | 43 Set Dengar |
 | Soal dengar monolog (Part 4) | 87 | 29 Set Dengar |
 | Soal bacaan isian teks rumpang (Part 6) | 48 | 12 Bacaan |
@@ -56,13 +56,13 @@ Jenis Bacaan: email 12, announcement 6, memo 5, notice 5, letter 5, review 3, sc
 
 | Format | Bentuk | Soal |
 |---|---|---|
-| `MCQ` | pilihan ganda (Clue→Function→Reason) | 4016 |
-| `WHY` | "kenapa?" (pilih alasan) | 932 |
-| `ERROR` | cari kesalahan | 667 |
-| `TYPE` | ketik jawaban | 344 |
-| `REWRITE` | susun atau parafrase kalimat | 681 |
-| `LISTEN` | dengar (pembeda atau dikte) | 857 |
-| | **Total** | **7497** |
+| `MCQ` | pilihan ganda (Clue→Function→Reason) | 4124 |
+| `WHY` | "kenapa?" (pilih alasan) | 987 |
+| `ERROR` | cari kesalahan | 693 |
+| `TYPE` | ketik jawaban | 346 |
+| `REWRITE` | susun atau parafrase kalimat | 730 |
+| `LISTEN` | dengar (pembeda atau dikte) | 934 |
+| | **Total** | **7814** |
 
 Selain Soal: 66 Bacaan, 90 Set Dengar, 18 Adegan, 46 Konsep.
 
@@ -72,9 +72,9 @@ Selain Soal: 66 Bacaan, 90 Set Dengar, 18 Adegan, 46 Konsep.
 |---|---|---|---|---|---|---|---|---|
 | Dasar kata benda | Bentuk jamak (plural) (`plural`) | 150 | 53 | 18 | 16 | 29 | 13 | 21 |
 | Dasar kata benda | Artikel (article): a / an / the (`articles`) | 150 | 85 | 15 | 28 | 0 | 10 | 12 |
-| Dasar kalimat | Kata kerja to be (am / is / are) (`tobe`) | 144 | 84 | 18 | 13 | 0 | 19 | 10 |
-| Dasar kalimat | Waktu sekarang (simple present) (`simplepresent`) | 149 | 88 | 17 | 15 | 3 | 14 | 12 |
-| Waktu kejadian | Waktu lampau (simple past) (`past`) | 119 | 36 | 11 | 8 | 28 | 5 | 31 |
+| Dasar kalimat | Kata kerja to be (am / is / are) (`tobe`) | 169 | 90 | 23 | 15 | 0 | 23 | 18 |
+| Dasar kalimat | Waktu sekarang (simple present) (`simplepresent`) | 252 | 124 | 35 | 23 | 3 | 30 | 37 |
+| Waktu kejadian | Waktu lampau (simple past) (`past`) | 206 | 67 | 29 | 17 | 28 | 22 | 43 |
 | Waktu kejadian | Masa depan (future) dengan will (`future`) | 150 | 90 | 17 | 16 | 3 | 12 | 12 |
 | Grammar TOEIC (Part 5) | Jenis kata (parts of speech) (`wordforms`) | 150 | 94 | 16 | 15 | 0 | 13 | 12 |
 | Grammar TOEIC (Part 5) | Kata depan (preposition): under, below, beneath (`prepositions`) | 150 | 92 | 16 | 18 | 0 | 12 | 12 |
@@ -82,17 +82,17 @@ Selain Soal: 66 Bacaan, 90 Set Dengar, 18 Adegan, 46 Konsep.
 | Grammar TOEIC (Part 5) | Perbandingan dan kata keterangan (comparison and adverbs) (`comparison`) | 150 | 66 | 19 | 19 | 16 | 18 | 12 |
 | Grammar TOEIC (Part 5) | Kata sambung (conjunction) (`conjunctions`) | 150 | 76 | 18 | 18 | 11 | 15 | 12 |
 | Dasar kalimat | Kata ganti (pronoun) (`pronouns`) | 148 | 78 | 19 | 16 | 8 | 15 | 12 |
-| Grammar TOEIC (Part 5) | Kata kerja bantu modal (modal verb) (`modals`) | 150 | 76 | 18 | 15 | 12 | 17 | 12 |
+| Grammar TOEIC (Part 5) | Kata kerja bantu modal (modal verb) (`modals`) | 198 | 89 | 24 | 19 | 12 | 24 | 30 |
 | Grammar TOEIC (Part 5) | Gerund dan infinitive (kata kerja -ing dan to + kata kerja) (`gerundinf`) | 150 | 69 | 24 | 18 | 10 | 17 | 12 |
 | Grammar TOEIC (Part 5) | Pola kata kerja (verb pattern) (`verbpatterns`) | 150 | 79 | 17 | 16 | 10 | 16 | 12 |
-| Grammar TOEIC (Part 5) | Kalimat bersyarat (conditional sentence) (`conditionals`) | 150 | 68 | 20 | 19 | 13 | 18 | 12 |
+| Grammar TOEIC (Part 5) | Kalimat bersyarat (conditional sentence) (`conditionals`) | 184 | 76 | 26 | 21 | 13 | 22 | 26 |
 | Grammar TOEIC (Part 5) | Klausa relatif (relative clause) (`relclauses`) | 152 | 72 | 20 | 18 | 11 | 19 | 12 |
 | Dasar kalimat | Kesesuaian subjek-kata kerja (subject-verb agreement) (`agreement`) | 155 | 85 | 18 | 17 | 7 | 16 | 12 |
 | Kosakata TOEIC | Kosakata dan parafrase (vocabulary and paraphrase) (`paraphrase`) | 425 | 205 | 7 | 0 | 6 | 9 | 198 |
 | Tense | Present perfect dan present continuous (present perfect and present continuous) (`perfecttense`) | 150 | 75 | 20 | 18 | 11 | 14 | 12 |
 | Kata kerja | Kata kerja frasa (phrasal verb) (`phrasalverbs`) | 150 | 73 | 17 | 17 | 12 | 19 | 12 |
 | Kosakata | Kolokasi (collocation) (`collocations`) | 150 | 81 | 16 | 19 | 7 | 15 | 12 |
-| Kosakata | Kosakata perjalanan dan hotel (travel and hotel vocabulary) (`vocab_travel`) | 124 | 54 | 15 | 10 | 8 | 11 | 26 |
+| Kosakata | Kosakata perjalanan dan hotel (travel and hotel vocabulary) (`vocab_travel`) | 144 | 68 | 17 | 11 | 10 | 12 | 26 |
 | Kata kerja | Partisipel (participle) (`participles`) | 154 | 69 | 22 | 20 | 11 | 18 | 14 |
 | Kalimat | Kalimat tidak langsung (reported speech) (`reported`) | 154 | 73 | 22 | 19 | 8 | 18 | 14 |
 | Kosakata | Kosakata tempat kerja (workplace vocabulary) (`vocab_workplace`) | 150 | 81 | 18 | 14 | 11 | 14 | 12 |

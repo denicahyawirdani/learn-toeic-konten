@@ -1,0 +1,38 @@
+[
+  {
+    "concept": "past",
+    "format": "REWRITE",
+    "diff": 1000,
+    "prompt": "Mana kalimat yang benar? Posisi: kamu bertanya apakah Mr. Lee sudah menelepon klien kemarin.",
+    "options": [
+      "Did Mr. Lee call the client yesterday?",
+      "Did Mr. Lee called the client yesterday?",
+      "Does Mr. Lee call the client yesterday?"
+    ],
+    "answer": "Did Mr. Lee call the client yesterday?",
+    "why": "Pertanyaan tentang kejadian lampau memakai Did di depan, dan kata kerja tetap bentuk dasar call.",
+    "whyWrong": {
+      "Did Mr. Lee called the client yesterday?": "Did sudah membawa tanda lampau, jadi called salah; harus call.",
+      "Does Mr. Lee call the client yesterday?": "Does untuk kebiasaan kini; yesterday menunjukkan lampau, jadi Did."
+    },
+    "context": "Di pusat layanan: supervisor memeriksa catatan telepon kemarin."
+  },
+  {
+    "concept": "simplepresent",
+    "format": "REWRITE",
+    "diff": 1000,
+    "prompt": "Mana kalimat yang benar? Posisi: kamu menjelaskan bahwa mesin fotokopi baru tidak mencetak berwarna.",
+    "options": [
+      "The new copier doesn't print in color.",
+      "The new copier don't print in color.",
+      "The new copier doesn't prints in color."
+    ],
+    "answer": "The new copier doesn't print in color.",
+    "why": "Subjek tunggal (the new copier) memakai doesn't, dan kata kerja tetap bentuk dasar print.",
+    "whyWrong": {
+      "The new copier don't print in color.": "The new copier satu mesin (tunggal), jadi doesn't, bukan don't.",
+      "The new copier doesn't prints in color.": "Doesn't sudah membawa tanda tunggal (setara he/she/it), jadi prints dengan -s salah; harus print."
+    },
+    "context": "Di ruang percetakan: staf menjelaskan batasan mesin baru kepada rekan kerja."
+  }
+]
