@@ -71,12 +71,12 @@ Selain Soal: 66 Bacaan, 90 Set Dengar, 18 Adegan, 46 Konsep.
 | Bab | Konsep (`id`) | Soal | MCQ | WHY | ERROR | TYPE | REWRITE | LISTEN |
 |---|---|---|---|---|---|---|---|---|
 | Dasar kata benda | Bentuk jamak (plural) (`plural`) | 150 | 53 | 18 | 16 | 29 | 13 | 21 |
-| Dasar kata benda | Artikel (article): a / an / the (`articles`) | 150 | 85 | 15 | 28 | 0 | 10 | 12 |
+| Dasar kata benda | Artikel (article): a / an / the (`articles`) | 151 | 85 | 15 | 29 | 0 | 10 | 12 |
 | Dasar kalimat | Kata kerja to be (am / is / are) (`tobe`) | 169 | 90 | 23 | 15 | 0 | 23 | 18 |
 | Dasar kalimat | Waktu sekarang (simple present) (`simplepresent`) | 252 | 124 | 35 | 23 | 3 | 30 | 37 |
 | Waktu kejadian | Waktu lampau (simple past) (`past`) | 206 | 67 | 29 | 17 | 28 | 22 | 43 |
 | Waktu kejadian | Masa depan (future) dengan will (`future`) | 150 | 90 | 17 | 16 | 3 | 12 | 12 |
-| Grammar TOEIC (Part 5) | Jenis kata (parts of speech) (`wordforms`) | 150 | 94 | 16 | 15 | 0 | 13 | 12 |
+| Grammar TOEIC (Part 5) | Jenis kata (parts of speech) (`wordforms`) | 151 | 95 | 16 | 15 | 0 | 13 | 12 |
 | Grammar TOEIC (Part 5) | Kata depan (preposition): under, below, beneath (`prepositions`) | 150 | 92 | 16 | 18 | 0 | 12 | 12 |
 | Grammar TOEIC (Part 5) | Kalimat pasif (passive voice) (`passive`) | 150 | 91 | 18 | 14 | 3 | 12 | 12 |
 | Grammar TOEIC (Part 5) | Perbandingan dan kata keterangan (comparison and adverbs) (`comparison`) | 150 | 66 | 19 | 19 | 16 | 18 | 12 |
@@ -92,7 +92,7 @@ Selain Soal: 66 Bacaan, 90 Set Dengar, 18 Adegan, 46 Konsep.
 | Tense | Present perfect dan present continuous (present perfect and present continuous) (`perfecttense`) | 150 | 75 | 20 | 18 | 11 | 14 | 12 |
 | Kata kerja | Kata kerja frasa (phrasal verb) (`phrasalverbs`) | 150 | 73 | 17 | 17 | 12 | 19 | 12 |
 | Kosakata | Kolokasi (collocation) (`collocations`) | 150 | 81 | 16 | 19 | 7 | 15 | 12 |
-| Kosakata | Kosakata perjalanan dan hotel (travel and hotel vocabulary) (`vocab_travel`) | 153 | 71 | 19 | 12 | 11 | 14 | 26 |
+| Kosakata | Kosakata perjalanan dan hotel (travel and hotel vocabulary) (`vocab_travel`) | 151 | 70 | 19 | 11 | 11 | 14 | 26 |
 | Kata kerja | Partisipel (participle) (`participles`) | 154 | 69 | 22 | 20 | 11 | 18 | 14 |
 | Kalimat | Kalimat tidak langsung (reported speech) (`reported`) | 154 | 73 | 22 | 19 | 8 | 18 | 14 |
 | Kosakata | Kosakata tempat kerja (workplace vocabulary) (`vocab_workplace`) | 150 | 81 | 18 | 14 | 11 | 14 | 12 |
