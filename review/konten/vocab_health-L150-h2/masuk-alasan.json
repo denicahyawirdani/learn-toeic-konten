@@ -1,0 +1,42 @@
+[
+  {
+    "n": 1,
+    "h": "0c4510bf527362c2",
+    "concept": "vocab_health",
+    "format": "LISTEN",
+    "prompt": "Dengarkan, lalu pilih kalimat yang kamu dengar.",
+    "options": [
+      "The musician is in the next room.",
+      "The physician is in the next room."
+    ],
+    "answer": "The physician is in the next room.",
+    "why": "Kata sesudah the dimulai dengan bunyi f, yaitu physician; huruf ph di sini dibaca f. Physician berarti dokter, yaitu orang yang memeriksa dan mengobati orang sakit.",
+    "whyWrong": {
+      "The musician is in the next room.": "Musician (pemusik) dimulai dengan bunyi m, dan bunyi itu tidak terdengar di awal kata ini. Kalimat ini membicarakan orang yang bermain musik."
+    },
+    "say": "The physician is in the next room.",
+    "part": 2,
+    "context": "Di sebuah gedung: seorang petugas berbicara kepada tamu."
+  },
+  {
+    "n": 2,
+    "h": "7fcf32950d8e5b8a",
+    "concept": "vocab_health",
+    "format": "LISTEN",
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "options": [
+      "His flight is at six.",
+      "The covers are in the box.",
+      "No, he's back at work today."
+    ],
+    "answer": "No, he's back at work today.",
+    "why": "Recovering from the flu berarti sedang dalam pemulihan dari flu. \"No, he's back at work today.\" (Tidak, hari ini dia sudah kembali bekerja) menjawab bahwa masa pemulihan itu sudah selesai.",
+    "whyWrong": {
+      "His flight is at six.": "Artinya \"Penerbangannya pukul enam.\" Bunyi awal flight mirip dengan flu, tetapi kalimat ini menyebut jadwal terbang. Yang ditanyakan adalah keadaan kesehatan Mr. Lane.",
+      "The covers are in the box.": "Artinya \"Penutupnya ada di dalam kotak.\" Covers (penutup) terdengar mirip dengan bagian kata recovering (dalam pemulihan), tetapi kalimat ini menyebut letak barang, bukan kesehatan seseorang."
+    },
+    "say": "Is Mr. Lane still recovering from the flu?",
+    "part": 2,
+    "context": "Di kantor: dua karyawan membicarakan seorang rekan mereka."
+  }
+]

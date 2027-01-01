@@ -42,9 +42,9 @@ _Dibuat otomatis oleh `python3 tools/konten/katalog.py --tulis`; jangan diedit t
 
 | Jenis | Soal | Sumber |
 |---|---|---|
-| Soal teks mandiri (latihan Konsep: grammar, kosakata, kenapa, cari kesalahan, susun, ketik) | 6414 | tanpa sumber, tiap Soal berdiri sendiri |
+| Soal teks mandiri (latihan Konsep: grammar, kosakata, kenapa, cari kesalahan, susun, ketik) | 6430 | tanpa sumber, tiap Soal berdiri sendiri |
 | Soal gambar (Part 1) | 24 | 18 Adegan (gambar kisi warna), 18 Set Dengar |
-| Soal dengar tanya-jawab (Part 2) | 593 | audio per Soal (TTS) |
+| Soal dengar tanya-jawab (Part 2) | 617 | audio per Soal (TTS) |
 | Soal dengar percakapan (Part 3) | 129 | 43 Set Dengar |
 | Soal dengar monolog (Part 4) | 87 | 29 Set Dengar |
 | Soal bacaan isian teks rumpang (Part 6) | 48 | 12 Bacaan |
@@ -56,13 +56,13 @@ Jenis Bacaan: email 12, announcement 6, memo 5, notice 5, letter 5, review 3, sc
 
 | Format | Bentuk | Soal |
 |---|---|---|
-| `MCQ` | pilihan ganda (Clue→Function→Reason) | 4011 |
-| `WHY` | "kenapa?" (pilih alasan) | 929 |
-| `ERROR` | cari kesalahan | 663 |
-| `TYPE` | ketik jawaban | 342 |
-| `REWRITE` | susun atau parafrase kalimat | 679 |
-| `LISTEN` | dengar (pembeda atau dikte) | 833 |
-| | **Total** | **7457** |
+| `MCQ` | pilihan ganda (Clue→Function→Reason) | 4016 |
+| `WHY` | "kenapa?" (pilih alasan) | 932 |
+| `ERROR` | cari kesalahan | 667 |
+| `TYPE` | ketik jawaban | 344 |
+| `REWRITE` | susun atau parafrase kalimat | 681 |
+| `LISTEN` | dengar (pembeda atau dikte) | 857 |
+| | **Total** | **7497** |
 
 Selain Soal: 66 Bacaan, 90 Set Dengar, 18 Adegan, 46 Konsep.
 
@@ -93,8 +93,8 @@ Selain Soal: 66 Bacaan, 90 Set Dengar, 18 Adegan, 46 Konsep.
 | Kata kerja | Kata kerja frasa (phrasal verb) (`phrasalverbs`) | 150 | 73 | 17 | 17 | 12 | 19 | 12 |
 | Kosakata | Kolokasi (collocation) (`collocations`) | 150 | 81 | 16 | 19 | 7 | 15 | 12 |
 | Kosakata | Kosakata perjalanan dan hotel (travel and hotel vocabulary) (`vocab_travel`) | 124 | 54 | 15 | 10 | 8 | 11 | 26 |
-| Kata kerja | Partisipel (participle) (`participles`) | 146 | 67 | 21 | 19 | 10 | 17 | 12 |
-| Kalimat | Kalimat tidak langsung (reported speech) (`reported`) | 147 | 71 | 21 | 18 | 8 | 17 | 12 |
+| Kata kerja | Partisipel (participle) (`participles`) | 154 | 69 | 22 | 20 | 11 | 18 | 14 |
+| Kalimat | Kalimat tidak langsung (reported speech) (`reported`) | 154 | 73 | 22 | 19 | 8 | 18 | 14 |
 | Kosakata | Kosakata tempat kerja (workplace vocabulary) (`vocab_workplace`) | 150 | 81 | 18 | 14 | 11 | 14 | 12 |
 | Kosakata | Kosakata bisnis dan keuangan (business and finance vocabulary) (`vocab_business`) | 150 | 86 | 16 | 12 | 13 | 11 | 12 |
 | Kosakata TOEIC (Part 5) | Keluarga kata (word families) (`wordfamily`) | 515 | 515 | 0 | 0 | 0 | 0 | 0 |
@@ -104,7 +104,7 @@ Selain Soal: 66 Bacaan, 90 Set Dengar, 18 Adegan, 46 Konsep.
 | Dasar kata benda | Kata benda terhitung dan tak terhitung (countable and uncountable nouns) (`countability`) | 150 | 67 | 25 | 22 | 6 | 18 | 12 |
 | Kosakata | Kosakata surat-menyurat dan perlengkapan kantor (office and correspondence vocabulary) (`vocab_office`) | 150 | 74 | 24 | 14 | 10 | 16 | 12 |
 | Kosakata | Kosakata belanja dan layanan pelanggan (shopping and customer service vocabulary) (`vocab_shopping`) | 150 | 77 | 21 | 15 | 8 | 17 | 12 |
-| Strategi TOEIC (Part 1-7) | Memilih tanggapan yang tepat (question and response, Part 2) (`part2response`) | 135 | 40 | 20 | 0 | 0 | 0 | 75 |
+| Strategi TOEIC (Part 1-7) | Memilih tanggapan yang tepat (question and response, Part 2) (`part2response`) | 151 | 40 | 20 | 0 | 0 | 0 | 91 |
 | Strategi TOEIC (Part 1-7) | Jenis pertanyaan TOEIC: gagasan utama, rincian, simpulan (main idea, detail, inference) (`questiontypes`) | 150 | 97 | 41 | 0 | 0 | 0 | 12 |
 | Strategi TOEIC (Part 1-7) | Kosakata foto dan posisi benda (photograph vocabulary) (`part1photo`) | 150 | 82 | 22 | 13 | 3 | 18 | 12 |
 | Dasar kata benda | Kata jumlah (quantifiers): much, many, few, little (`quantifiers`) | 150 | 74 | 25 | 16 | 6 | 17 | 12 |
@@ -114,8 +114,8 @@ Selain Soal: 66 Bacaan, 90 Set Dengar, 18 Adegan, 46 Konsep.
 | Waktu kejadian | Dua kejadian di masa lalu (past continuous and past perfect) (`pasttenses`) | 150 | 72 | 25 | 18 | 4 | 19 | 12 |
 | Kosakata | Kosakata teknologi dan gangguan alat (technology and troubleshooting vocabulary) (`vocab_technology`) | 150 | 82 | 23 | 10 | 9 | 14 | 12 |
 | Kosakata | Kosakata restoran dan makan (dining and restaurant vocabulary) (`vocab_dining`) | 150 | 76 | 24 | 13 | 8 | 17 | 12 |
-| Kosakata | Kosakata pemasaran dan promosi (marketing vocabulary) (`vocab_marketing`) | 149 | 73 | 24 | 12 | 10 | 18 | 12 |
-| Kosakata | Kosakata kesehatan dan janji temu (health and appointment vocabulary) (`vocab_health`) | 149 | 80 | 19 | 11 | 11 | 16 | 12 |
+| Kosakata | Kosakata pemasaran dan promosi (marketing vocabulary) (`vocab_marketing`) | 154 | 73 | 25 | 13 | 11 | 18 | 14 |
+| Kosakata | Kosakata kesehatan dan janji temu (health and appointment vocabulary) (`vocab_health`) | 153 | 81 | 19 | 12 | 11 | 16 | 14 |
 
 ### Insight (buku bacaan, tanpa soal)
 

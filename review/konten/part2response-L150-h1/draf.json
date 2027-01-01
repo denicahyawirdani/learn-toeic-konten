@@ -1,0 +1,322 @@
+[
+  {
+    "concept": "part2response",
+    "format": "LISTEN",
+    "diff": 1000,
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "options": [
+      "Every quarter of an hour.",
+      "Number sixteen, across the street.",
+      "Yes, the harbor is beautiful."
+    ],
+    "answer": "Number sixteen, across the street.",
+    "why": "Which bus (bus yang mana) meminta satu pilihan dari beberapa bus. \"Number sixteen, across the street.\" (nomor enam belas, di seberang jalan) menyebut nomor busnya dan tempat menunggunya.",
+    "whyWrong": {
+      "Every quarter of an hour.": "Every quarter of an hour (setiap lima belas menit) menyebut seberapa sering bus lewat. Itu cocok untuk pertanyaan dengan how often, sedangkan di sini yang diminta adalah bus yang mana.",
+      "Yes, the harbor is beautiful.": "Kata harbor (pelabuhan) diulang, tetapi kalimat ini memuji pelabuhannya. Pertanyaan dengan which juga tidak dijawab dengan yes, dan busnya tetap tidak diketahui."
+    },
+    "say": "Which bus goes to the harbor?",
+    "part": 2,
+    "context": "Di sebuah halte: seorang wisatawan bertanya kepada warga setempat."
+  },
+  {
+    "concept": "part2response",
+    "format": "LISTEN",
+    "diff": 1010,
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "options": [
+      "Too short, but wonderful.",
+      "In the middle of October.",
+      "Two tickets to Madrid, please."
+    ],
+    "answer": "Too short, but wonderful.",
+    "why": "How was (bagaimana) meminta kesan tentang sesuatu yang sudah lewat. \"Too short, but wonderful.\" (terlalu singkat, tetapi menyenangkan) memberi penilaian tentang perjalanannya. Bagian it was boleh dihilangkan karena sudah jelas.",
+    "whyWrong": {
+      "In the middle of October.": "In the middle of October (pertengahan Oktober) menyebut waktu perjalanan. Itu cocok untuk pertanyaan dengan when, sedangkan di sini yang diminta adalah kesan.",
+      "Two tickets to Madrid, please.": "Madrid diulang, tetapi ini ucapan orang yang membeli tiket: \"dua tiket ke Madrid\". Rekan yang bertanya bukan penjual tiket, dan kesan tentang perjalanannya tidak disebut."
+    },
+    "say": "How was your trip to Madrid?",
+    "part": 2,
+    "context": "Di kantor pada hari Senin: dua rekan kerja bertemu lagi setelah libur."
+  },
+  {
+    "concept": "part2response",
+    "format": "LISTEN",
+    "diff": 1040,
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "options": [
+      "It's chocolate with strawberries.",
+      "At four in the afternoon.",
+      "I'm not sure. Maybe Daniel."
+    ],
+    "answer": "I'm not sure. Maybe Daniel.",
+    "why": "Who (siapa) adalah kata tanya (question word) yang meminta orang. \"I'm not sure. Maybe Daniel.\" (saya tidak yakin, mungkin Daniel) mengakui bahwa penjawab belum pasti tahu, lalu tetap menyebut satu orang.",
+    "whyWrong": {
+      "It's chocolate with strawberries.": "Kalimat ini menerangkan rasa kuenya: cokelat dengan stroberi. Itu cocok untuk \"What kind of cake is it?\", sedangkan orang yang mengambil kue tidak disebut.",
+      "At four in the afternoon.": "At four in the afternoon (pukul empat sore) menyebut waktu. Itu cocok untuk pertanyaan dengan when atau what time, sedangkan who meminta orang."
+    },
+    "say": "Who is picking up the birthday cake?",
+    "part": 2,
+    "context": "Di kantor: dua rekan menyiapkan pesta kecil untuk teman mereka."
+  },
+  {
+    "concept": "part2response",
+    "format": "LISTEN",
+    "diff": 1060,
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "options": [
+      "Actually, I walked.",
+      "Yes, I came on Sunday.",
+      "The train has ten cars."
+    ],
+    "answer": "Actually, I walked.",
+    "why": "Pertanyaan dengan or (atau) menawarkan dua pilihan: kereta atau mobil. \"Actually, I walked.\" (sebenarnya, saya jalan kaki) menyebut cara ketiga. Tanggapan di luar dua pilihan itu tetap menjawab karena cara datangnya menjadi jelas.",
+    "whyWrong": {
+      "Yes, I came on Sunday.": "Yes tidak memilih antara kereta dan mobil. Selebihnya, kalimat ini menyebut hari kedatangan (Minggu), padahal yang ditanyakan adalah caranya datang.",
+      "The train has ten cars.": "Di sini cars berarti gerbong: \"kereta itu punya sepuluh gerbong\". Train dan car terdengar lagi, tetapi cara penjawab datang tidak disebut."
+    },
+    "say": "Did you come by train or by car?",
+    "part": 2,
+    "context": "Di lobi sebuah gedung: seorang tamu disambut oleh tuan rumahnya."
+  },
+  {
+    "concept": "part2response",
+    "format": "LISTEN",
+    "diff": 1085,
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "options": [
+      "Yes, the floor is still wet.",
+      "Ask Mr. Hughes at the information desk.",
+      "About forty lawyers."
+    ],
+    "answer": "Ask Mr. Hughes at the information desk.",
+    "why": "Which floor (lantai berapa) meminta lantai sebuah kantor hukum. \"Ask Mr. Hughes at the information desk.\" (tanyakan kepada Pak Hughes di meja informasi) tidak menyebut lantainya, tetapi menunjuk orang yang mungkin tahu. Ini tanggapan tidak langsung yang wajar.",
+    "whyWrong": {
+      "Yes, the floor is still wet.": "Di sini floor berarti permukaan lantai: \"ya, lantainya masih basah\". Dalam pertanyaannya, floor berarti tingkat gedung, dan letak kantornya tidak ditanggapi.",
+      "About forty lawyers.": "About forty lawyers (sekitar empat puluh pengacara) memang berhubungan dengan law firm (kantor hukum). Namun itu jumlah orang, cocok untuk pertanyaan dengan how many, bukan letak kantor."
+    },
+    "say": "Which floor is the law firm on?",
+    "part": 2,
+    "context": "Di lobi gedung perkantoran: seorang pengunjung bertanya kepada petugas kebersihan."
+  },
+  {
+    "concept": "part2response",
+    "format": "LISTEN",
+    "diff": 1090,
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "options": [
+      "The meeting ended at four.",
+      "She's a famous painter.",
+      "That might be too bright."
+    ],
+    "answer": "That might be too bright.",
+    "why": "What about (bagaimana kalau) dipakai untuk mengajukan usul. \"That might be too bright.\" (itu mungkin terlalu terang) menanggapi usul warna kuning dengan keberatan yang halus. That merujuk pada usul tersebut.",
+    "whyWrong": {
+      "The meeting ended at four.": "Kata meeting diulang, tetapi kalimat ini memberi tahu jam selesainya sebuah rapat. Usul tentang warna ruangan tidak diterima maupun ditolak.",
+      "She's a famous painter.": "Painter (pelukis) berkerabat dengan painting. Namun kalimat ini bercerita tentang seorang perempuan yang tidak disebut pembicara, jadi usul tentang ruangan tidak ditanggapi."
+    },
+    "say": "What about painting the meeting room yellow?",
+    "part": 2,
+    "context": "Di kantor yang sedang direnovasi: dua rekan membahas ruang rapat."
+  },
+  {
+    "concept": "part2response",
+    "format": "LISTEN",
+    "diff": 1100,
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "options": [
+      "Yes, it was very relaxing.",
+      "I haven't picked the dates yet.",
+      "At a small hotel by the sea."
+    ],
+    "answer": "I haven't picked the dates yet.",
+    "why": "When (kapan) adalah kata tanya (question word) yang meminta waktu. \"I haven't picked the dates yet.\" (saya belum memilih tanggalnya) tidak menyebut tanggal, tetapi menjelaskan bahwa waktunya belum ditentukan. Jadi pertanyaannya tetap ditanggapi.",
+    "whyWrong": {
+      "Yes, it was very relaxing.": "Yes tidak cocok untuk pertanyaan dengan when. Was juga membicarakan liburan yang sudah lewat, sedangkan waktu liburan tahun ini tidak disinggung.",
+      "At a small hotel by the sea.": "At a small hotel by the sea (di hotel kecil di tepi laut) menyebut tempat menginap. Itu cocok untuk pertanyaan dengan where, sedangkan di sini yang diminta adalah waktu."
+    },
+    "say": "When is your vacation this year?",
+    "part": 2,
+    "context": "Di ruang istirahat: dua rekan kerja mengobrol sambil minum teh."
+  },
+  {
+    "concept": "part2response",
+    "format": "LISTEN",
+    "diff": 1105,
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "options": [
+      "No, she moved to the Berlin office.",
+      "Yes, he works very hard.",
+      "No, the walk was too long."
+    ],
+    "answer": "No, she moved to the Berlin office.",
+    "why": "Ini pertanyaan negatif (negative question): \"Bukankah Bu Fischer masih bekerja di sini?\" Dalam bahasa Inggris, no mengikuti kenyataannya: ia tidak bekerja di sini lagi. Bagian she moved to the Berlin office (ia pindah ke kantor Berlin) menjelaskan alasannya.",
+    "whyWrong": {
+      "Yes, he works very hard.": "He (dia, laki-laki) tidak cocok dengan Ms. Fischer, yang dirujuk dengan she. Kalimat ini juga menilai kerajinan seseorang, bukan apakah Bu Fischer masih bekerja di sana.",
+      "No, the walk was too long.": "Bunyi walk (jalan kaki) mirip work (bekerja). Kalimat ini berkata bahwa jalan kakinya terlalu jauh, sehingga keadaan Bu Fischer tidak ditanggapi."
+    },
+    "say": "Doesn't Ms. Fischer work here anymore?",
+    "part": 2,
+    "context": "Di meja resepsionis: seorang tamu lama berbicara dengan staf."
+  },
+  {
+    "concept": "part2response",
+    "format": "LISTEN",
+    "diff": 1110,
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "options": [
+      "Yes, I'm back from my trip.",
+      "My laptop and two books.",
+      "It was a gift from my sister."
+    ],
+    "answer": "It was a gift from my sister.",
+    "why": "Where (di mana) meminta tempat membeli. \"It was a gift from my sister.\" (itu hadiah dari saudara perempuan saya) menyiratkan bahwa penjawab tidak membelinya sendiri, jadi ia tidak menyebut nama toko.",
+    "whyWrong": {
+      "Yes, I'm back from my trip.": "Back di sini berarti sudah kembali: \"ya, saya sudah pulang dari perjalanan\". Bunyinya mirip awal kata backpack (tas punggung), tetapi asal tas itu tidak disinggung.",
+      "My laptop and two books.": "My laptop and two books (laptop saya dan dua buku) menyebut barang-barang. Itu cocok untuk \"What's in your backpack?\", sedangkan di sini yang ditanyakan adalah tempat membelinya."
+    },
+    "say": "Where did you buy that backpack?",
+    "part": 2,
+    "context": "Di stasiun: dua teman menunggu kereta."
+  },
+  {
+    "concept": "part2response",
+    "format": "LISTEN",
+    "diff": 1130,
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "options": [
+      "It's in the main hall.",
+      "Most people choose a dark suit.",
+      "She won the award twice."
+    ],
+    "answer": "Most people choose a dark suit.",
+    "why": "What should I wear (sebaiknya saya memakai apa) meminta saran pakaian. \"Most people choose a dark suit.\" (kebanyakan orang memilih setelan gelap) menceritakan kebiasaan tamu lain. Dari situ tersirat saran untuk memakai setelan gelap juga.",
+    "whyWrong": {
+      "It's in the main hall.": "It's in the main hall (di aula utama) menyebut tempat acara. Itu cocok untuk pertanyaan dengan where, sedangkan di sini pembicara meminta saran pakaian.",
+      "She won the award twice.": "Kata award (penghargaan) diulang, tetapi kalimat ini bercerita bahwa seorang perempuan pernah menang dua kali. Saran pakaian tidak diberikan."
+    },
+    "say": "What should I wear to the award ceremony?",
+    "part": 2,
+    "context": "Di kantor: seorang pegawai baru berbicara dengan rekannya tentang acara besok."
+  },
+  {
+    "concept": "part2response",
+    "format": "LISTEN",
+    "diff": 1150,
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "options": [
+      "I'm afraid you've just missed it.",
+      "From the north pier.",
+      "He left his coat on the chair."
+    ],
+    "answer": "I'm afraid you've just missed it.",
+    "why": "When (kapan) meminta waktu keberangkatan. \"I'm afraid you've just missed it.\" (maaf, Anda baru saja ketinggalan) tidak menyebut jam, tetapi menyampaikan hal yang lebih penting: feri terakhir sudah berangkat. It merujuk pada feri itu.",
+    "whyWrong": {
+      "From the north pier.": "From the north pier (dari dermaga utara) menyebut tempat berangkat. Itu cocok untuk pertanyaan dengan where, sedangkan di sini yang diminta adalah waktu.",
+      "He left his coat on the chair.": "Left berkerabat dengan leave, tetapi di sini berarti meninggalkan barang: \"dia meninggalkan mantelnya di kursi\". Keberangkatan feri tidak ditanggapi."
+    },
+    "say": "When does the last ferry leave tonight?",
+    "part": 2,
+    "context": "Di pelabuhan pada malam hari: seorang penumpang berbicara dengan petugas."
+  },
+  {
+    "concept": "part2response",
+    "format": "LISTEN",
+    "diff": 1165,
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "options": [
+      "Turn left after the bank.",
+      "With hot water and soap.",
+      "I did them yesterday."
+    ],
+    "answer": "I did them yesterday.",
+    "why": "Whose turn (giliran siapa) menanyakan giliran seseorang. \"I did them yesterday.\" (saya sudah mencucinya kemarin) menyiratkan bahwa hari ini giliran orang lain. Did menggantikan washed, dan them merujuk pada piring-piring.",
+    "whyWrong": {
+      "Turn left after the bank.": "Di sini turn berarti berbelok: \"belok kiri setelah bank\". Dalam pertanyaannya, turn berarti giliran, jadi petunjuk jalan ini tidak menanggapi.",
+      "With hot water and soap.": "With hot water and soap (dengan air panas dan sabun) menyebut cara mencuci. Itu cocok untuk pertanyaan dengan how, sedangkan di sini yang ditanyakan adalah giliran seseorang."
+    },
+    "say": "Whose turn is it to wash the dishes?",
+    "part": 2,
+    "context": "Di dapur kantor setelah makan siang: dua rekan kerja melihat piring kotor."
+  },
+  {
+    "concept": "part2response",
+    "format": "LISTEN",
+    "diff": 1180,
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "options": [
+      "Yes, we had a great time.",
+      "The grass is still wet from the rain.",
+      "Soup and grilled fish."
+    ],
+    "answer": "The grass is still wet from the rain.",
+    "why": "Pertanyaan dengan or (atau) memberi dua tempat: kebun atau ruang makan. \"The grass is still wet from the rain.\" (rumputnya masih basah karena hujan) menyebut masalah di kebun. Dari situ tersirat bahwa makan siangnya lebih cocok di ruang makan.",
+    "whyWrong": {
+      "Yes, we had a great time.": "Yes tidak memilih salah satu tempat. Had juga membicarakan acara yang sudah lewat (\"kami bersenang-senang\"), padahal makan siangnya belum dimulai.",
+      "Soup and grilled fish.": "Soup and grilled fish (sup dan ikan bakar) menyebut makanan. Itu cocok untuk \"What are we having for lunch?\", sedangkan di sini yang ditanyakan adalah tempat."
+    },
+    "say": "Are we having lunch in the garden or in the dining room?",
+    "part": 2,
+    "context": "Di sebuah penginapan: dua tamu dari rombongan yang sama berbicara sebelum makan siang."
+  },
+  {
+    "concept": "part2response",
+    "format": "LISTEN",
+    "diff": 1205,
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "options": [
+      "You can have it if you like.",
+      "Yes, they're going by bus.",
+      "It hardly rains in the desert."
+    ],
+    "answer": "You can have it if you like.",
+    "why": "Ini pertanyaan negatif (negative question): \"Kamu tidak akan memakan hidangan penutupmu?\" Penjawab tidak berkata yes atau no. Dengan menawarkan makanannya, \"You can have it if you like.\" (kamu boleh mengambilnya kalau mau), ia menyiratkan bahwa ia tidak akan memakannya.",
+    "whyWrong": {
+      "Yes, they're going by bus.": "They (mereka) tidak cocok karena yang ditanya adalah you (kamu). Going di sini juga berarti bepergian naik bus, sehingga hidangan penutupnya tidak disinggung.",
+      "It hardly rains in the desert.": "Desert (gurun) mirip dessert (hidangan penutup) dalam tulisan dan bunyi. Kalimat ini berkata bahwa di gurun jarang hujan, jadi makanannya tidak ditanggapi."
+    },
+    "say": "Aren't you going to eat your dessert?",
+    "part": 2,
+    "context": "Di sebuah restoran: dua teman hampir selesai makan malam."
+  },
+  {
+    "concept": "part2response",
+    "format": "LISTEN",
+    "diff": 1220,
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "options": [
+      "Yes, he took the morning train.",
+      "It's about two meters long.",
+      "There's a large group in the other room."
+    ],
+    "answer": "There's a large group in the other room.",
+    "why": "\"What's taking the waiter so long?\" berarti \"Kenapa pelayannya lama sekali?\" \"There's a large group in the other room.\" (ada rombongan besar di ruangan lain) tidak memakai because, tetapi menyiratkan sebabnya: pelayan itu kemungkinan sedang sibuk melayani mereka.",
+    "whyWrong": {
+      "Yes, he took the morning train.": "Took berkerabat dengan taking, tetapi di sini berarti naik kereta: \"ya, dia naik kereta pagi\". Yes juga tidak cocok untuk pertanyaan dengan what, dan sebab pelayannya lama tidak dijelaskan.",
+      "It's about two meters long.": "Di sini long menyatakan ukuran: panjangnya sekitar dua meter. Dalam pertanyaannya, so long berarti begitu lama, jadi ukuran benda tidak menanggapi."
+    },
+    "say": "What's taking the waiter so long?",
+    "part": 2,
+    "context": "Di sebuah restoran: dua teman sudah duduk cukup lama di meja mereka."
+  },
+  {
+    "concept": "part2response",
+    "format": "LISTEN",
+    "diff": 1235,
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "options": [
+      "For almost two weeks.",
+      "My neighbor loves animals.",
+      "It's black with white feet."
+    ],
+    "answer": "My neighbor loves animals.",
+    "why": "Who (siapa) adalah kata tanya (question word) yang meminta orang. \"My neighbor loves animals.\" (tetangga saya suka sekali binatang) tidak berkata langsung siapa yang memberi makan kucing itu, tetapi menyiratkan bahwa tetangganya yang akan melakukannya.",
+    "whyWrong": {
+      "For almost two weeks.": "For almost two weeks (selama hampir dua minggu) menyebut lamanya perjalanan. Itu cocok untuk pertanyaan dengan how long, sedangkan who meminta orang.",
+      "It's black with white feet.": "Kalimat ini menggambarkan rupa kucingnya: hitam dengan kaki putih. Feet (kaki) juga mirip bunyinya dengan feed (memberi makan), tetapi tidak ada orang yang disebut."
+    },
+    "say": "Who will feed your cat during your trip?",
+    "part": 2,
+    "context": "Di kantor sehari sebelum libur panjang: dua rekan kerja mengobrol."
+  }
+]
