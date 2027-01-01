@@ -43,3 +43,11 @@ Buang butir yang mengandung pola ini kecuali pilihan lainnya dibuat jelas salah.
 - Deskripsi foto yang menyebut 'pagar' dan kalimat dengan `gate` membuat pengecoh bisa dibela; samakan kosakata gambar dengan kalimat.
 - Pasangan 'pilih kalimat yang kamu dengar' hanya sah bila kedua pilihan benar secara tata bahasa dan kunci ditentukan oleh `say`; peninjau buta harus memilih lewat `say`.
 - Part 2: balasan yang diawali `Yes` bisa tetap tidak menjawab; pastikan pengecoh tidak terbaca sebagai jawaban tidak langsung yang sopan.
+
+## Temuan dari peninjauan Insight (2026-12)
+- Insight: tulis istilah tata bahasa Indonesia dengan padanan Inggris pada pemakaian pertamanya, termasuk label peran `marks` (objek, pelengkap, keterangan, pewatas) sebelum dipakai; peninjau buta paling sering menemukan ini.
+- Insight: jangan menyebut deretan bentuk kata kerja (send, sent, sent) walau dalam kalimat; itu tabel V1/V2/V3 yang dilarang. Tunjukkan beda bentuk lewat dua kalimat contoh.
+- Insight: tempat atau waktu sesudah be ditandai `a` di seluruh buku (S-V-A); keadaan seperti `on sale`, `out of order`, `on leave` ditandai `c`. Jelaskan bahwa bagian ini tidak bisa dilepas.
+- Insight: tandai frasa nomina utuh pada `marks`; jangan menandai artikel atau angka sendirian sebagai subjek atau objek.
+- Insight: terjemahan "akan sedang" dan "akan sudah" tidak alami; pakai "pukul 3 besok dia sedang ..." dan "saat ..., sudah ...".
+- Insight: klaim "kata kerja X selalu butuh objek/tempat" hampir selalu punya pengecualian (finish, place an order); tulis "umumnya".
