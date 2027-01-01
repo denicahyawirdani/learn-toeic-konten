@@ -1,0 +1,402 @@
+[
+  {
+    "concept": "contextwords",
+    "format": "MCQ",
+    "diff": 1175,
+    "prompt": "\"We value your opinion. Your comments help us a lot, so please write to us again.\" The word \"value\" is closest in meaning to",
+    "options": [
+      "consider important",
+      "put a price on",
+      "disagree with"
+    ],
+    "answer": "consider important",
+    "why": "Komentar pelanggan disebut sangat membantu, dan mereka diminta menulis lagi. Jadi value di sini berarti menghargai, yaitu menganggap penting (consider important).",
+    "whyWrong": {
+      "put a price on": "Value bisa berarti menaksir harga, misalnya menaksir harga sebuah rumah. Pendapat pelanggan di sini tidak dijual; pendapat itu disebut membantu.",
+      "disagree with": "Disagree with berarti tidak setuju dengan. Teks ini menyebut komentar pelanggan membantu dan meminta mereka menulis lagi, jadi tidak ada tanda penolakan."
+    },
+    "context": "Di perusahaan penerbangan: seorang staf membalas ulasan penumpang."
+  },
+  {
+    "concept": "contextwords",
+    "format": "MCQ",
+    "diff": 990,
+    "prompt": "\"The bank has a branch in every large city. Each one has about ten clerks.\" The word \"branch\" is closest in meaning to",
+    "options": [
+      "local office",
+      "part of a tree",
+      "cash machine"
+    ],
+    "answer": "local office",
+    "why": "Tempat itu ada di setiap kota besar dan punya sekitar sepuluh pegawai. Jadi branch berarti kantor cabang, sama dengan local office (kantor setempat).",
+    "whyWrong": {
+      "part of a tree": "Branch bisa berarti cabang pohon. Tetapi cabang pohon tidak punya sepuluh pegawai, dan yang memilikinya di sini adalah bank.",
+      "cash machine": "Mesin tunai memang milik bank dan ada di banyak kota. Tetapi sebuah mesin tidak mempekerjakan sekitar sepuluh pegawai, dan branch tidak berarti mesin."
+    },
+    "context": "Di kantor pusat bank: seorang pegawai menulis profil perusahaan."
+  },
+  {
+    "concept": "contextwords",
+    "format": "WHY",
+    "diff": 1160,
+    "prompt": "\"The company releases a new phone every September. Stores sell it on the same day.\" The word \"releases\" is closest in meaning to \"makes available\". Kenapa?",
+    "options": [
+      "Karena pada hari yang sama telepon itu sudah dijual di toko",
+      "Karena telepon itu dilepaskan dari tangan pembeli",
+      "Karena perusahaan itu berhenti membuat telepon pada bulan September"
+    ],
+    "answer": "Karena pada hari yang sama telepon itu sudah dijual di toko",
+    "why": "Release bisa berarti melepaskan, misalnya melepaskan burung, atau meluncurkan produk. Di sini bendanya telepon baru, dan toko menjualnya pada hari itu juga. Jadi releases berarti meluncurkan, yaitu membuatnya tersedia (makes available).",
+    "whyWrong": {
+      "Karena telepon itu dilepaskan dari tangan pembeli": "Melepaskan memang salah satu arti release. Tetapi pelaku di kalimat ini adalah perusahaan, dan yang diceritakan adalah penjualan produk baru, bukan genggaman seseorang.",
+      "Karena perusahaan itu berhenti membuat telepon pada bulan September": "Teksnya menyebut a new phone every September, artinya setiap September ada telepon baru. Itu kebalikan dari berhenti membuat telepon."
+    },
+    "context": "Di majalah teknologi: seorang penulis memeriksa artikelnya."
+  },
+  {
+    "concept": "contextwords",
+    "format": "MCQ",
+    "diff": 1090,
+    "prompt": "\"The elevator gets a regular check. A technician comes on the first day of every month.\" The word \"regular\" is closest in meaning to",
+    "options": [
+      "routine",
+      "medium-sized",
+      "sudden"
+    ],
+    "answer": "routine",
+    "why": "Teknisi datang pada tanggal yang sama setiap bulan. Pemeriksaan yang berulang pada waktu tetap disebut rutin, jadi regular dekat artinya dengan routine.",
+    "whyWrong": {
+      "medium-sized": "Regular bisa berarti ukuran biasa atau sedang, misalnya \"a regular coffee\". Yang diterangkan di sini adalah pemeriksaan, dan kalimat kedua menyebut jadwalnya, bukan ukurannya.",
+      "sudden": "Sudden berarti mendadak. Kedatangan pada hari pertama setiap bulan sudah bisa diketahui sebelumnya, jadi tidak mendadak."
+    },
+    "context": "Di apartemen: pengelola menjawab pertanyaan penghuni."
+  },
+  {
+    "concept": "contextwords",
+    "format": "MCQ",
+    "diff": 1195,
+    "prompt": "\"Please extend my room reservation. I need the room for two more nights.\" The word \"extend\" is closest in meaning to",
+    "options": [
+      "make longer",
+      "offer",
+      "cancel"
+    ],
+    "answer": "make longer",
+    "why": "Tamu ini membutuhkan kamar dua malam lagi. Jadi masa pemesanannya diminta bertambah panjang, yaitu make longer. Extend di sini berarti memperpanjang.",
+    "whyWrong": {
+      "offer": "Extend bisa berarti menyampaikan atau memberi, misalnya \"extend an invitation\". Di sini tamunya sudah punya pemesanan dan meminta tambahan dua malam, bukan menawarkan sesuatu.",
+      "cancel": "Cancel berarti membatalkan. Tamu yang masih membutuhkan kamar dua malam lagi tidak ingin pemesanannya batal."
+    },
+    "context": "Di hotel: seorang tamu mengirim pesan kepada penerima tamu."
+  },
+  {
+    "concept": "contextwords",
+    "format": "MCQ",
+    "diff": 1120,
+    "prompt": "Di kalimat mana kata \"issue\" berarti masalah?",
+    "options": [
+      "Noise is a serious issue in our open office.",
+      "The May issue has an article about our hotel.",
+      "Most banks issue cards to new customers."
+    ],
+    "answer": "Noise is a serious issue in our open office.",
+    "why": "Noise (kebisingan) mengganggu orang bekerja, dan serious menerangkan seberapa berat gangguannya. Jadi issue di sini berarti masalah.",
+    "whyWrong": {
+      "The May issue has an article about our hotel.": "May dan article (artikel) menunjukkan bahwa yang dibicarakan majalah atau koran. Issue di sini berarti edisi, yaitu edisi bulan Mei.",
+      "Most banks issue cards to new customers.": "Di sini issue adalah kata kerja (verb) dengan arti mengeluarkan atau menerbitkan: bank menerbitkan kartu. Kartu untuk pelanggan baru bukan masalah."
+    },
+    "context": "Di kursus bahasa untuk pegawai: peserta membandingkan tiga kalimat."
+  },
+  {
+    "concept": "contextwords",
+    "format": "WHY",
+    "diff": 1150,
+    "prompt": "\"'Net price' is a common term in our invoices. It means the price without tax.\" Kenapa term di sini berarti istilah, bukan jangka waktu?",
+    "options": [
+      "Karena kalimat kedua menerangkan arti 'net price'",
+      "Karena sebuah faktur tidak pernah memuat jangka waktu",
+      "Karena common hanya bisa menerangkan kata benda yang berarti istilah"
+    ],
+    "answer": "Karena kalimat kedua menerangkan arti 'net price'",
+    "why": "It means (artinya) dipakai untuk menjelaskan makna sebuah kata atau ungkapan. Yang dijelaskan adalah 'net price', dan ungkapan itulah yang disebut term. Jadi term berarti istilah.",
+    "whyWrong": {
+      "Karena sebuah faktur tidak pernah memuat jangka waktu": "Faktur sering memuat jangka waktu, misalnya batas hari pembayaran. Jadi pernyataan \"tidak pernah\" itu tidak benar.",
+      "Karena common hanya bisa menerangkan kata benda yang berarti istilah": "Common (umum) bisa menerangkan banyak kata benda (noun), misalnya \"a common problem\". Kata itu sendiri tidak menunjukkan bahwa term berarti istilah."
+    },
+    "context": "Di bagian keuangan: seorang pegawai lama melatih pegawai baru."
+  },
+  {
+    "concept": "contextwords",
+    "format": "MCQ",
+    "diff": 1165,
+    "prompt": "Di kalimat mana kata \"figure\" berarti angka?",
+    "options": [
+      "The sales figure for May is on page two.",
+      "She is a famous figure in the banking world.",
+      "The figure on the wall looks like a horse."
+    ],
+    "answer": "The sales figure for May is on page two.",
+    "why": "Sales figure adalah hasil penjualan yang ditulis dalam laporan, yaitu sebuah angka. Kata sales (penjualan) dan nama bulan memberi petunjuknya.",
+    "whyWrong": {
+      "She is a famous figure in the banking world.": "Famous (terkenal) menerangkan orang, dan subjek (subject) kalimatnya she. Figure di sini berarti tokoh. Dunia perbankan memang dekat dengan angka, tetapi yang dibicarakan orangnya.",
+      "The figure on the wall looks like a horse.": "Bentuk di dinding ini mirip kuda, jadi figure di sini berarti gambar atau sosok yang terlihat. Tidak ada jumlah yang disebut."
+    },
+    "context": "Di ruang belajar kantor: seorang pelatih menulis contoh di papan."
+  },
+  {
+    "concept": "contextwords",
+    "format": "MCQ",
+    "diff": 1020,
+    "prompt": "\"The hotel has an outstanding view of the sea. Guests love it and often take photos from the lobby.\" The word \"outstanding\" is closest in meaning to",
+    "options": [
+      "excellent",
+      "unpaid",
+      "unfinished"
+    ],
+    "answer": "excellent",
+    "why": "Tamu menyukai pemandangannya dan sering memotretnya. Jadi outstanding di sini memuji: luar biasa bagus, sama dengan excellent.",
+    "whyWrong": {
+      "unpaid": "Outstanding bisa berarti belum dibayar bila menerangkan tagihan. Pemandangan laut bukan tagihan, dan tamu di teks ini memotretnya karena suka.",
+      "unfinished": "Outstanding bisa berarti belum selesai bila menerangkan pekerjaan. Pemandangan bukan pekerjaan yang perlu diselesaikan, jadi arti itu tidak masuk akal."
+    },
+    "context": "Di agen perjalanan: seorang pegawai membaca surel dari rekannya."
+  },
+  {
+    "concept": "contextwords",
+    "format": "MCQ",
+    "diff": 1030,
+    "prompt": "\"The cover of the catalog is too dark. Customers do not notice the catalog on the shelf.\" The word \"cover\" is closest in meaning to",
+    "options": [
+      "outside page",
+      "insurance",
+      "price list"
+    ],
+    "answer": "outside page",
+    "why": "Yang terlihat saat katalog ada di rak adalah bagian luarnya. Bagian itu terlalu gelap, sehingga katalognya tidak diperhatikan. Jadi cover berarti sampul, yaitu outside page (halaman luar).",
+    "whyWrong": {
+      "insurance": "Cover bisa berarti perlindungan asuransi (insurance). Asuransi tidak punya warna gelap, dan yang dibicarakan di sini adalah katalog di rak.",
+      "price list": "Katalog memang sering memuat daftar harga. Tetapi daftar harga umumnya ada di dalam katalog, bukan sesuatu yang menutupi katalog di rak."
+    },
+    "context": "Di bagian pemasaran: seorang perancang menerima masukan dari toko."
+  },
+  {
+    "concept": "contextwords",
+    "format": "MCQ",
+    "diff": 1040,
+    "prompt": "The parking lot is full by eight every morning and cannot hold more cars. ____, many employees now leave their cars at home and come by bus.",
+    "options": [
+      "As a result",
+      "However",
+      "For example",
+      "Otherwise"
+    ],
+    "answer": "As a result",
+    "why": "Tempat parkir cepat penuh, dan akibatnya banyak pegawai memilih bus. As a result (akibatnya) menandai hubungan sebab dan akibat itu.",
+    "whyWrong": {
+      "However": "However (namun) menandai hal yang berlawanan. Kedua kalimat di sini tidak saling berlawanan; keduanya menggambarkan keadaan parkir dan kebiasaan pegawai.",
+      "For example": "For example (misalnya) memberi contoh. Pegawai yang naik bus bukan contoh dari tempat parkir yang penuh.",
+      "Otherwise": "Otherwise (kalau tidak) menyebut apa yang terjadi bila suatu syarat tidak terpenuhi. Kalimat pertama menyebut keadaan setiap pagi, bukan syarat atau saran."
+    },
+    "context": "Di kawasan industri: seorang manajer menulis laporan tentang transportasi."
+  },
+  {
+    "concept": "contextwords",
+    "format": "WHY",
+    "diff": 1130,
+    "prompt": "\"We do not print the tickets. Instead, we send them by email.\" Kenapa dipakai Instead, bukan For example?",
+    "options": [
+      "Karena pengiriman lewat surel menggantikan tiket cetak",
+      "Karena pengiriman lewat surel adalah salah satu contoh tiket cetak",
+      "Karena surel itu dikirim sesudah semua tiketnya selesai dicetak"
+    ],
+    "answer": "Karena pengiriman lewat surel menggantikan tiket cetak",
+    "why": "Kalimat pertama menyebut cara yang tidak dipakai, lalu kalimat kedua menyebut cara yang menggantikannya. Untuk pengganti seperti ini dipakai instead (sebagai gantinya). For example (misalnya) dipakai bila kalimat kedua memberi contoh.",
+    "whyWrong": {
+      "Karena pengiriman lewat surel adalah salah satu contoh tiket cetak": "Tiket yang dikirim lewat surel justru tidak dicetak oleh pengirimnya. Bila hubungannya memang contoh, for example (misalnya) yang cocok, bukan instead.",
+      "Karena surel itu dikirim sesudah semua tiketnya selesai dicetak": "Kalimat pertama mengatakan tiketnya tidak dicetak, jadi tidak ada urutan cetak lalu kirim."
+    },
+    "context": "Di kantor penyelenggara konser: seorang staf menjawab pertanyaan pembeli."
+  },
+  {
+    "concept": "contextwords",
+    "format": "WHY",
+    "diff": 1095,
+    "prompt": "\"The conference center has ten meeting rooms. In addition, it has a restaurant and two shops.\" Kenapa dipakai In addition, bukan Therefore?",
+    "options": [
+      "Karena restoran dan toko menambah daftar fasilitas gedung itu",
+      "Karena restoran dan toko itu menggantikan sepuluh ruang rapat yang lama",
+      "Karena sepuluh ruang rapat adalah sebab adanya restoran"
+    ],
+    "answer": "Karena restoran dan toko menambah daftar fasilitas gedung itu",
+    "why": "Kedua kalimat menyebut hal yang dimiliki gedung yang sama. Kalimat kedua hanya menambah daftar, jadi dipakai in addition (selain itu). Therefore (oleh karena itu) dipakai bila kalimat kedua adalah akibat dari kalimat pertama.",
+    "whyWrong": {
+      "Karena restoran dan toko itu menggantikan sepuluh ruang rapat yang lama": "Teks ini tidak menyebut ruang rapat yang hilang. Bila satu hal menggantikan hal lain, penghubung yang cocok adalah instead (sebagai gantinya).",
+      "Karena sepuluh ruang rapat adalah sebab adanya restoran": "Bila hubungannya sebab dan akibat, therefore (oleh karena itu) yang cocok. Teks ini hanya menyebut fasilitas satu per satu, tanpa menyatakan sebab."
+    },
+    "context": "Di pusat konferensi: bagian pemasaran menulis teks situs web."
+  },
+  {
+    "concept": "contextwords",
+    "format": "MCQ",
+    "diff": 1205,
+    "prompt": "The package is small. ____, it is very heavy, so please use a cart.",
+    "options": [
+      "However",
+      "Therefore",
+      "As a result",
+      "For example"
+    ],
+    "answer": "However",
+    "why": "Paket kecil biasanya diduga ringan, tetapi yang ini sangat berat. Isi itu berlawanan dengan dugaan, jadi however (namun) cocok. Saran memakai kereta dorong (cart) adalah akibat dari beratnya dan sudah dihubungkan oleh so.",
+    "whyWrong": {
+      "Therefore": "Therefore (oleh karena itu) memperkenalkan akibat. Ukuran yang kecil bukan sebab sebuah paket menjadi berat. Hubungan akibat di kalimat ini ada pada so, sesudah kata heavy.",
+      "As a result": "As a result (akibatnya) terasa dekat karena ada saran di akhir kalimat. Tetapi yang langsung mengikutinya adalah berat paket, dan berat itu bukan akibat dari ukuran yang kecil.",
+      "For example": "For example (misalnya) memberi contoh. Paket yang berat bukan contoh dari paket yang kecil; kedua sifat itu justru terasa berlawanan."
+    },
+    "context": "Di ruang surat kantor: seorang petugas meninggalkan catatan untuk rekannya."
+  },
+  {
+    "concept": "contextwords",
+    "format": "MCQ",
+    "diff": 1240,
+    "prompt": "\"The museum gets no money from the city. Therefore, ____\" Bagian mana yang paling cocok?",
+    "options": [
+      "it depends on ticket sales.",
+      "it is next to the city hall.",
+      "the city pays for all its costs."
+    ],
+    "answer": "it depends on ticket sales.",
+    "why": "Therefore (oleh karena itu) membuka akibat. Karena tidak mendapat uang dari kota, museum itu perlu sumber lain, yaitu penjualan tiket. Hubungan sebab dan akibatnya jelas.",
+    "whyWrong": {
+      "it is next to the city hall.": "Letak di sebelah balai kota bukan akibat dari tidak adanya uang dari kota. Kata city memang muncul lagi, tetapi hubungan sebab dan akibatnya tidak ada.",
+      "the city pays for all its costs.": "Isi ini bertentangan dengan kalimat pertama, yang mengatakan museum tidak mendapat uang dari kota. Sesuatu yang bertentangan tidak bisa menjadi akibatnya."
+    },
+    "context": "Di museum: seorang staf menulis surat untuk calon penyumbang."
+  },
+  {
+    "concept": "contextwords",
+    "format": "MCQ",
+    "diff": 1050,
+    "prompt": "\"There are two coffee machines and a refrigerator in the staff kitchen. It is broken, so please do not keep food in it.\" Kata \"It\" merujuk ke apa?",
+    "options": [
+      "the refrigerator",
+      "the coffee machines",
+      "the staff kitchen"
+    ],
+    "answer": "the refrigerator",
+    "why": "It umumnya merujuk ke satu benda, dan benda itu biasanya dipakai untuk menyimpan makanan. Refrigerator (kulkas) cocok dengan kedua petunjuk itu.",
+    "whyWrong": {
+      "the coffee machines": "Coffee machines lebih dari satu, sehingga umumnya dirujuk dengan they, bukan it. Mesin kopi juga bukan tempat menyimpan makanan.",
+      "the staff kitchen": "Dapur memang hanya satu dan disebut paling dekat dengan it. Tetapi broken (rusak) lebih cocok untuk alat daripada untuk sebuah ruangan."
+    },
+    "context": "Di kantor: seorang pegawai menempel pesan di pintu dapur."
+  },
+  {
+    "concept": "contextwords",
+    "format": "WHY",
+    "diff": 1145,
+    "prompt": "\"The hotel lends umbrellas to its guests on rainy days. They return them to the front desk in the evening.\" Kenapa They merujuk ke the guests, bukan the umbrellas?",
+    "options": [
+      "Karena yang bisa mengembalikan barang pinjaman adalah orang",
+      "Karena they hanya dipakai untuk orang, bukan untuk benda",
+      "Karena hotel itu hanya meminjamkan satu payung"
+    ],
+    "answer": "Karena yang bisa mengembalikan barang pinjaman adalah orang",
+    "why": "Guests dan umbrellas sama-sama lebih dari satu. Lihat kata kerja (verb) return (mengembalikan): pelakunya perlu orang, yaitu tamu. Payung adalah barang yang dikembalikan, dan sudah ditunjuk oleh them.",
+    "whyWrong": {
+      "Karena they hanya dipakai untuk orang, bukan untuk benda": "They juga dipakai untuk benda yang lebih dari satu, misalnya \"The rooms are new. They are quiet.\" Jadi payung gugur karena maknanya, bukan karena berupa benda.",
+      "Karena hotel itu hanya meminjamkan satu payung": "Umbrellas berakhiran -s, jadi payungnya lebih dari satu. Karena jumlahnya cocok dengan they, artinya yang perlu dipakai untuk memilih."
+    },
+    "context": "Di hotel: seorang pelatih menjelaskan layanan kepada pegawai baru."
+  },
+  {
+    "concept": "contextwords",
+    "format": "MCQ",
+    "diff": 1230,
+    "prompt": "\"The restaurant gives free coffee to customers when their food is late. This makes them happy, and most of them come back.\" Kata \"This\" merujuk ke apa?",
+    "options": [
+      "pemberian kopi gratis kepada pelanggan",
+      "makanan yang terlambat datang ke meja",
+      "para pelanggan yang datang lagi ke restoran"
+    ],
+    "answer": "pemberian kopi gratis kepada pelanggan",
+    "why": "Tanyakan apa yang membuat pelanggan senang dan mau kembali. Jawabannya tindakan restoran di kalimat pertama, yaitu memberi kopi gratis. This di sini merujuk ke tindakan itu.",
+    "whyWrong": {
+      "makanan yang terlambat datang ke meja": "Makanan yang terlambat disebut paling dekat dengan this, sehingga terlihat menggoda. Tetapi keterlambatan biasanya membuat pelanggan kesal, bukan senang.",
+      "para pelanggan yang datang lagi ke restoran": "Pelanggan adalah orang yang menjadi senang, dan mereka sudah ditunjuk oleh them. This menunjuk ke hal yang menyebabkan rasa senang itu."
+    },
+    "context": "Di seminar usaha: seorang pembicara menceritakan sebuah restoran."
+  },
+  {
+    "concept": "contextwords",
+    "format": "MCQ",
+    "diff": 1060,
+    "prompt": "\"Our store has a new delivery service. [1] Therefore, please write your phone number on the order form.\" Kalimat mana yang paling cocok untuk [1]?",
+    "options": [
+      "The driver calls you before each visit.",
+      "The store sells shoes and bags.",
+      "The driver has a new blue truck."
+    ],
+    "answer": "The driver calls you before each visit.",
+    "why": "Therefore (oleh karena itu) menandai akibat dari kalimat sebelumnya. Nomor telepon dibutuhkan karena sopir menelepon dulu sebelum datang.",
+    "whyWrong": {
+      "The store sells shoes and bags.": "Barang yang dijual toko tidak menjelaskan kenapa nomor telepon dibutuhkan. Topik tokonya cocok, tetapi hubungan sebab dan akibatnya tidak ada.",
+      "The driver has a new blue truck.": "Truk baru memang berkaitan dengan pengiriman, tetapi warna atau umurnya bukan alasan untuk meminta nomor telepon pelanggan."
+    },
+    "context": "Di toko sepatu: seorang pegawai menulis informasi untuk pembeli."
+  },
+  {
+    "concept": "contextwords",
+    "format": "MCQ",
+    "diff": 1105,
+    "prompt": "\"Please send us the application form by Friday. [1] We need both for our records.\" Kalimat mana yang paling cocok untuk [1]?",
+    "options": [
+      "Please also send a copy of your passport.",
+      "The form is on our website.",
+      "Friday is the last day of the month."
+    ],
+    "answer": "Please also send a copy of your passport.",
+    "why": "Both berarti keduanya, jadi perlu ada dua hal. Formulir sudah disebut di kalimat pertama, dan salinan paspor menjadi hal yang kedua.",
+    "whyWrong": {
+      "The form is on our website.": "Kalimat ini masih membicarakan benda yang sama, yaitu formulir. Both (keduanya) membutuhkan benda kedua, dan situs web bukan sesuatu yang dikirim pelamar.",
+      "Friday is the last day of the month.": "Kalimat ini hanya menerangkan hari Jumat. Kantor tidak menyimpan hari sebagai arsip, sehingga both tetap kekurangan dokumen kedua."
+    },
+    "context": "Di bagian kepegawaian: seorang staf menulis surel kepada pelamar."
+  },
+  {
+    "concept": "contextwords",
+    "format": "MCQ",
+    "diff": 1250,
+    "prompt": "\"Our city has two airports. [1] The small one is only for private planes.\" Kalimat mana yang paling cocok untuk [1]?",
+    "options": [
+      "The large one has flights to forty countries.",
+      "Both of them are only for private planes.",
+      "The city is famous for its long beaches."
+    ],
+    "answer": "The large one has flights to forty countries.",
+    "why": "The small one berarti bandara yang kecil, jadi teks ini membandingkan dua bandara. Kalimat tentang the large one (bandara yang besar) melengkapi pasangannya: satu untuk penerbangan umum, satu untuk pesawat pribadi.",
+    "whyWrong": {
+      "Both of them are only for private planes.": "Bila keduanya hanya untuk pesawat pribadi, kalimat berikutnya tidak perlu menyebut bandara kecil secara khusus. Kata only di sana menandakan bahwa bandara lainnya berbeda.",
+      "The city is famous for its long beaches.": "Pantai kota itu tidak berkaitan dengan dua bandara yang sedang dibandingkan. Kalimat berikutnya langsung membahas salah satu bandara, sehingga urutannya terputus."
+    },
+    "context": "Di kantor pariwisata: seorang penulis menyusun buku panduan kota."
+  },
+  {
+    "concept": "contextwords",
+    "format": "WHY",
+    "diff": 1185,
+    "prompt": "\"The seminar is free, and the hall is small. [1] In this way, you are sure of a seat.\" Kenapa \"Please arrive before nine.\" cocok untuk [1]?",
+    "options": [
+      "Karena datang lebih awal adalah cara untuk mendapat tempat duduk",
+      "Karena in this way menunjukkan jalan menuju aula itu",
+      "Karena aula yang kecil punya cukup kursi untuk semua orang"
+    ],
+    "answer": "Karena datang lebih awal adalah cara untuk mendapat tempat duduk",
+    "why": "In this way (dengan cara ini) merujuk ke sebuah cara yang sudah disebut. Aulanya kecil, jadi datang sebelum pukul sembilan adalah cara yang membuat pembaca pasti mendapat kursi.",
+    "whyWrong": {
+      "Karena in this way menunjukkan jalan menuju aula itu": "Way memang bisa berarti jalan, tetapi in this way di sini berarti dengan cara ini. Teksnya membicarakan kepastian mendapat kursi, bukan rute ke aula.",
+      "Karena aula yang kecil punya cukup kursi untuk semua orang": "Aula kecil dan acara gratis justru menandakan kursinya bisa cepat habis, jadi belum tentu cukup untuk semua orang."
+    },
+    "context": "Di pusat pelatihan: panitia menulis undangan seminar."
+  }
+]

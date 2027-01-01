@@ -1,0 +1,230 @@
+[
+ {
+  "concept": "reported",
+  "format": "LISTEN",
+  "diff": 980,
+  "prompt": "Dengarkan, lalu pilih kalimat yang kamu dengar.",
+  "say": "She said that the office was closed.",
+  "part": 2,
+  "options": [
+   "She said that the office was closed.",
+   "She said that the office is closed."
+  ],
+  "answer": "She said that the office was closed.",
+  "context": "Dua rekan kerja membicarakan pesan dari seorang pegawai.",
+  "why": "Sesudah the office terdengar was. Dalam kalimat tidak langsung (reported speech), kata kerja (verb) biasanya mundur ke bentuk lampau (simple past) sesudah said, jadi ucapan \"The office is closed\" dilaporkan dengan was.",
+  "whyWrong": {
+   "She said that the office is closed.": "Pilihan ini memuat is, kata pendek dengan vokal i. Setelah the office, yang terdengar di rekaman adalah kata dengan bunyi w, jadi pilihan ini tidak cocok dengan yang diucapkan."
+  }
+ },
+ {
+  "concept": "reported",
+  "format": "LISTEN",
+  "diff": 1050,
+  "prompt": "Dengarkan, lalu pilih kalimat yang kamu dengar.",
+  "say": "Mr. Park said that he would sign the contract.",
+  "part": 2,
+  "options": [
+   "Mr. Park said that we would sign the contract.",
+   "Mr. Park said that he would sign the contract."
+  ],
+  "answer": "Mr. Park said that he would sign the contract.",
+  "context": "Di kantor, seorang staf menyampaikan hasil percakapannya dengan Mr. Park.",
+  "why": "Sesudah that terdengar he. Kata ganti (pronoun) dalam kalimat tidak langsung (reported speech) mengikuti sudut pandang pelapor, jadi I dalam ucapan Mr. Park menjadi he. Artinya, menurut Mr. Park, ia sendiri yang akan menandatangani kontrak itu.",
+  "whyWrong": {
+   "Mr. Park said that we would sign the contract.": "We berarti kami atau kita, jadi pelapor ikut menandatangani. Kata we dimulai dengan bunyi w, padahal bunyi pertama sesudah that adalah h."
+  }
+ },
+ {
+  "concept": "reported",
+  "format": "LISTEN",
+  "diff": 1060,
+  "prompt": "Dengarkan, lalu pilih kalimat yang kamu dengar.",
+  "say": "The guest asked if breakfast was ready.",
+  "part": 2,
+  "options": [
+   "The guest asked if breakfast was ready.",
+   "The guest asked when breakfast was ready."
+  ],
+  "answer": "The guest asked if breakfast was ready.",
+  "context": "Di hotel, seorang pegawai melaporkan pertanyaan tamu kepada rekannya.",
+  "why": "Sesudah asked terdengar if (apakah). Pertanyaan yang jawabannya ya atau tidak dilaporkan dengan ask + if, jadi tamu itu bertanya, \"Is breakfast ready?\"",
+  "whyWrong": {
+   "The guest asked when breakfast was ready.": "When berarti kapan, jadi yang dilaporkan adalah pertanyaan tentang waktu. Kalimatnya benar, tetapi bunyi w dari when tidak terdengar sesudah asked."
+  }
+ },
+ {
+  "concept": "reported",
+  "format": "LISTEN",
+  "diff": 1130,
+  "prompt": "Dengarkan, lalu pilih kalimat yang kamu dengar.",
+  "say": "The manager told us to start at nine.",
+  "part": 2,
+  "options": [
+   "The manager told us we start at nine.",
+   "The manager told us to start at nine."
+  ],
+  "answer": "The manager told us to start at nine.",
+  "context": "Dua pegawai toko membicarakan jadwal besok.",
+  "why": "Sesudah told us terdengar to. Pola tell + orang + to + kata kerja (verb) bentuk dasar (base form) melaporkan perintah atau arahan. Jadi manajer berkata kira-kira, \"Start at nine.\"",
+  "whyWrong": {
+   "The manager told us we start at nine.": "Pola tell + orang + klausa (clause, bagian kalimat dengan subjek dan kata kerja) ini melaporkan informasi tentang jadwal, bukan arahan. Bunyi we tidak terdengar di antara us dan start."
+  }
+ },
+ {
+  "concept": "reported",
+  "format": "LISTEN",
+  "diff": 1090,
+  "prompt": "Dengarkan, lalu pilih kalimat yang kamu dengar.",
+  "say": "The driver said that he could park there.",
+  "part": 2,
+  "options": [
+   "The driver said that he could park there.",
+   "The driver said that he can park there."
+  ],
+  "answer": "The driver said that he could park there.",
+  "context": "Di depan gedung, dua petugas membicarakan sebuah mobil pengantar barang.",
+  "why": "Sesudah he terdengar could. Dalam kalimat tidak langsung (reported speech), can biasanya mundur menjadi could sesudah said. Ucapan sopirnya kira-kira, \"I can park here.\"",
+  "whyWrong": {
+   "The driver said that he can park there.": "Pilihan ini memuat can, yang berakhir dengan bunyi n. Kata yang terdengar sebelum park berakhir dengan bunyi d, jadi pilihan ini tidak cocok dengan rekaman."
+  }
+ },
+ {
+  "concept": "reported",
+  "format": "LISTEN",
+  "diff": 1190,
+  "prompt": "Dengarkan, lalu pilih kalimat yang kamu dengar.",
+  "say": "Lisa said that she had locked the door.",
+  "part": 2,
+  "options": [
+   "Lisa said that she locked the door.",
+   "Lisa said that she had locked the door."
+  ],
+  "answer": "Lisa said that she had locked the door.",
+  "context": "Pada malam hari, dua pegawai membicarakan gudang kantor.",
+  "why": "Di antara she dan locked terdengar had. Had + locked adalah lampau sempurna (past perfect), bentuk yang menunjukkan bahwa pintu itu dikunci sebelum Lisa berbicara. Ucapannya kira-kira, \"I locked the door.\"",
+  "whyWrong": {
+   "Lisa said that she locked the door.": "Pilihan ini membuat locked langsung mengikuti she. Di rekaman ada satu kata tambahan di antara she dan locked, jadi urutan katanya tidak cocok."
+  }
+ },
+ {
+  "concept": "reported",
+  "format": "LISTEN",
+  "diff": 960,
+  "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+  "say": "What did the technician say about the printer?",
+  "part": 2,
+  "options": [
+   "He said that it was broken.",
+   "It's next to the stairs.",
+   "Yes, I printed ten pages."
+  ],
+  "answer": "He said that it was broken.",
+  "context": "Di kantor, dua staf berdiri di dekat meja kerja.",
+  "why": "Pembicara menanyakan ucapan teknisi tentang printer. Jawabannya melaporkan ucapan itu dengan said that. It menunjuk pada printer, dan is dalam ucapan aslinya mundur menjadi was. Ini disebut kalimat tidak langsung (reported speech).",
+  "whyWrong": {
+   "It's next to the stairs.": "Balasan ini menyebut letak benda, yaitu di sebelah tangga. Yang ditanyakan adalah ucapan teknisi, bukan tempat printernya.",
+   "Yes, I printed ten pages.": "Pertanyaan dengan what tidak dijawab dengan yes. Printed mirip bunyi printer, tetapi jumlah halaman yang dicetak tidak menyampaikan ucapan teknisi."
+  }
+ },
+ {
+  "concept": "reported",
+  "format": "LISTEN",
+  "diff": 1020,
+  "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+  "say": "Did Ms. Grant say when she would arrive?",
+  "part": 2,
+  "options": [
+   "No, I came here by bus.",
+   "Yes, she said around noon.",
+   "At the main entrance."
+  ],
+  "answer": "Yes, she said around noon.",
+  "context": "Di kantor, dua staf menyiapkan kunjungan seorang tamu.",
+  "why": "Pertanyaan ini berarti \"Apakah Ms. Grant mengatakan kapan ia akan tiba?\" When she would arrive adalah pertanyaan tidak langsung (indirect question), jadi urutannya subjek (subject) lalu would. Jawabannya melaporkan waktu yang disebut Ms. Grant, yaitu sekitar tengah hari.",
+  "whyWrong": {
+   "No, I came here by bus.": "Balasan ini tentang kendaraan yang dipakai penjawab sendiri. Subjeknya I, sedangkan yang ditanyakan adalah ucapan Ms. Grant.",
+   "At the main entrance.": "Balasan ini menyebut tempat, yaitu pintu masuk utama. Kata when dalam pertanyaannya berkaitan dengan waktu."
+  }
+ },
+ {
+  "concept": "reported",
+  "format": "LISTEN",
+  "diff": 1140,
+  "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+  "say": "What did the client ask you?",
+  "part": 2,
+  "options": [
+   "At half past three.",
+   "The clients are from Canada.",
+   "If we could deliver on Sunday."
+  ],
+  "answer": "If we could deliver on Sunday.",
+  "context": "Di kantor penjualan, dua rekan berbicara sesudah sebuah rapat.",
+  "why": "Yang diminta adalah isi pertanyaan klien. Jawaban lengkapnya \"The client asked if we could deliver on Sunday\", tetapi dalam percakapan bagian awalnya boleh dihilangkan. If di sini berarti apakah, dan pertanyaan aslinya kira-kira, \"Can you deliver on Sunday?\"",
+  "whyWrong": {
+   "At half past three.": "Balasan ini menyebut jam. Pertanyaannya memakai what (apa), bukan when (kapan), jadi jam tidak menyampaikan isi pertanyaan klien.",
+   "The clients are from Canada.": "Kata client terdengar lagi, tetapi balasan ini menyebut asal para klien. Isi pertanyaan yang mereka ajukan tidak disebut."
+  }
+ },
+ {
+  "concept": "reported",
+  "format": "LISTEN",
+  "diff": 1100,
+  "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+  "say": "The manager told me that the meeting was canceled.",
+  "part": 2,
+  "options": [
+   "Did she tell you the reason?",
+   "Yes, the candles are new.",
+   "The chair is very comfortable."
+  ],
+  "answer": "Did she tell you the reason?",
+  "context": "Di lorong kantor, dua rekan kerja bertemu pada pagi hari.",
+  "why": "Pembicara melaporkan ucapan manajer dengan pola tell + orang + that. Penjawab menanggapi kabar pembatalan rapat itu dengan bertanya apakah manajer memberi tahu alasannya. She menunjuk pada manajer, jadi balasannya menyambung.",
+  "whyWrong": {
+   "Yes, the candles are new.": "Balasan ini membicarakan lilin yang baru. Bunyi candles mirip canceled, tetapi lilin tidak berkaitan dengan kabar dari manajer.",
+   "The chair is very comfortable.": "Balasan ini menilai kenyamanan sebuah kursi. Kabar tentang rapat yang dibatalkan tidak ditanggapi."
+  }
+ },
+ {
+  "concept": "reported",
+  "format": "LISTEN",
+  "diff": 1210,
+  "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+  "say": "Who told you that the store was closing?",
+  "part": 2,
+  "options": [
+   "It's close to the station.",
+   "There was a sign on the door.",
+   "Yes, I bought two books."
+  ],
+  "answer": "There was a sign on the door.",
+  "context": "Di jalan, dua tetangga membicarakan sebuah toko buku.",
+  "why": "Pembicara menanyakan sumber kabar bahwa toko itu akan tutup. Penjawab berkata ada tulisan pemberitahuan di pintu. Tersirat bahwa ia tahu dari tulisan itu, bukan dari seseorang. Ini tanggapan tidak langsung (indirect response) yang tetap menjawab.",
+  "whyWrong": {
+   "It's close to the station.": "Di sini close berarti dekat, jadi balasan ini menyebut letak suatu tempat. Bunyinya mirip closing, tetapi sumber kabarnya tidak disebut.",
+   "Yes, I bought two books.": "Pertanyaan dengan who tidak dijawab dengan yes. Balasan ini tentang pembelian buku, bukan tentang asal kabar penutupan toko."
+  }
+ },
+ {
+  "concept": "reported",
+  "format": "LISTEN",
+  "diff": 1080,
+  "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+  "say": "What did Mr. Ellis ask us to do?",
+  "part": 2,
+  "options": [
+   "Yes, he's our new director.",
+   "The task was very easy.",
+   "To send the report by Friday."
+  ],
+  "answer": "To send the report by Friday.",
+  "context": "Di kantor, dua anggota tim kembali ke meja mereka.",
+  "why": "Pertanyaan ini memakai pola ask + orang + to + kata kerja (verb) bentuk dasar (base form), yaitu melaporkan permintaan. Jawabannya menyebut tugas yang diminta: mengirim laporan paling lambat hari Jumat.",
+  "whyWrong": {
+   "Yes, he's our new director.": "Pertanyaan dengan what tidak dijawab dengan yes. Balasan ini menyebut jabatan seseorang, bukan tugas untuk tim.",
+   "The task was very easy.": "Balasan ini menilai sebuah tugas sebagai mudah, tetapi tidak menyebut tugas apa yang diminta Mr. Ellis."
+  }
+ }
+]

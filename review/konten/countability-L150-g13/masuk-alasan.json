@@ -1,0 +1,61 @@
+[
+  {
+    "n": 1,
+    "h": "a6eef25840deff52",
+    "concept": "countability",
+    "format": "LISTEN",
+    "prompt": "Dengarkan, lalu pilih kalimat yang kamu dengar.",
+    "options": [
+      "I have a piece of advice for you.",
+      "I have some advice for you."
+    ],
+    "answer": "I have a piece of advice for you.",
+    "why": "Yang terdengar adalah a piece of. Advice (nasihat) adalah kata benda tak terhitung (uncountable noun), jadi untuk menyebut satu nasihat dipakai satuan a piece of, bukan langsung an advice.",
+    "whyWrong": {
+      "I have some advice for you.": "Some advice juga benar, karena some bisa dipakai di depan kata benda tak terhitung (uncountable noun). Artinya sejumlah nasihat, tanpa menyebut jumlahnya. Namun, kata some tidak terdengar di ucapan itu."
+    },
+    "say": "I have a piece of advice for you.",
+    "part": 2,
+    "context": "Di ruang istirahat: seorang pegawai senior berbicara kepada pegawai baru."
+  },
+  {
+    "n": 2,
+    "h": "b687234ac60b4cdf",
+    "concept": "countability",
+    "format": "LISTEN",
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "options": [
+      "Yes, two letters and a small box.",
+      "The mail truck is white.",
+      "It is five minutes by car."
+    ],
+    "answer": "Yes, two letters and a small box.",
+    "why": "Mail (kiriman pos) adalah kata benda tak terhitung (uncountable noun), jadi dipakai is there any mail, tanpa -s. Isinya bisa disebut dengan kata benda terhitung (countable noun), misalnya two letters (dua surat) dan a small box (satu kotak kecil). Tanggapan ini berkata ya, lalu menyebut kirimannya.",
+    "whyWrong": {
+      "The mail truck is white.": "Mail terulang, tetapi mail truck adalah truk pos. Kalimat ini menyebut warna truknya, bukan ada atau tidaknya kiriman untuk penanya.",
+      "It is five minutes by car.": "Kalimat ini menyebut lama perjalanan dengan mobil. Kata minutes memang bentuk jamak (plural), tetapi yang dihitung adalah waktu, padahal penanya membahas kiriman."
+    },
+    "say": "Is there any mail for me?",
+    "part": 2,
+    "context": "Di meja depan kantor: seorang pegawai baru kembali dari perjalanan dinas."
+  },
+  {
+    "n": 3,
+    "h": "734a6e0e2d54025a",
+    "concept": "countability",
+    "format": "LISTEN",
+    "prompt": "Dengarkan, lalu pilih kalimat yang kamu dengar.",
+    "options": [
+      "The light in this office is very good.",
+      "The lights in this office are very good."
+    ],
+    "answer": "The light in this office is very good.",
+    "why": "Ada dua petunjuk bunyi: light tanpa -s dan is. Di sini light berarti cahaya, yaitu kata benda tak terhitung (uncountable noun), jadi pasangannya kata kerja tunggal (singular verb) is.",
+    "whyWrong": {
+      "The lights in this office are very good.": "Lights dengan -s berarti lampu-lampu, yaitu bentuk jamak (plural) dari kata benda terhitung (countable noun), jadi pasangannya are. Kalimatnya benar, tetapi bunyi -s dan are tidak ada di ucapan itu."
+    },
+    "say": "The light in this office is very good.",
+    "part": 2,
+    "context": "Di sebuah gedung: seorang pegawai menunjukkan ruangan kepada seorang tamu."
+  }
+]

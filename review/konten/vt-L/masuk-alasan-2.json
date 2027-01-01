@@ -1,0 +1,161 @@
+[
+  {
+    "n": 1,
+    "h": "44d6324beec7d88e",
+    "concept": "vocab_technology",
+    "format": "LISTEN",
+    "prompt": "What does the woman want to do?",
+    "options": [
+      "Put a file on a website",
+      "Copy a file from a website",
+      "Print a sales report",
+      "Change her password"
+    ],
+    "answer": "Put a file on a website",
+    "why": "Wanita itu berkata \"I cannot upload my sales report to the company website.\" Upload berarti mengunggah, yaitu menyalin berkas dari komputer ke situs web. Put a file on a website menyatakan hal yang sama dengan kata lain.",
+    "whyWrong": {
+      "Copy a file from a website": "Ini arti download (mengunduh), yaitu mengambil berkas dari internet. Berkas yang dibicarakan adalah \"my sales report\", laporan milik wanita itu sendiri, dan ia tidak menyebut ingin mengambil berkas dari situs web.",
+      "Print a sales report": "Print berarti mencetak di kertas. Laporan penjualan (sales report) memang disebut, jadi pilihan ini menggoda, tetapi percakapan ini tidak menyebut printer, kertas, atau kegiatan mencetak.",
+      "Change her password": "Password (kata sandi) memang disebut, tetapi wanita itu berkata \"my password is correct\". Kata sandinya sudah benar, dan ia tidak meminta menggantinya."
+    },
+    "transkrip": [
+      "Man: Hello, this is the technology desk.",
+      "Woman: Hi. I cannot upload my sales report to the company website. The website works, and my password is correct, but I see an error message.",
+      "Man: What does the message say?",
+      "Woman: It says that my browser is an old version.",
+      "Man: That is the problem. The website is not compatible with old browsers. Please update your browser first.",
+      "Woman: Can I do that without a technician?",
+      "Man: Yes, it is easy, and it takes about five minutes. Then restart your computer and upload the report again.",
+      "Woman: Great. My meeting is at two o'clock, so I have enough time."
+    ]
+  },
+  {
+    "n": 2,
+    "h": "65453f3dc70f3c1b",
+    "concept": "vocab_technology",
+    "format": "LISTEN",
+    "prompt": "What is the problem?",
+    "options": [
+      "Her browser is out of date",
+      "The company website is down",
+      "Her password is wrong",
+      "Her computer does not turn on"
+    ],
+    "answer": "Her browser is out of date",
+    "why": "Wanita itu membaca pesannya: \"my browser is an old version\", lalu pria itu berkata \"That is the problem.\" Browser (peramban) adalah program untuk membuka situs web. Out of date berarti sudah usang atau versinya lama, jadi artinya sama dengan an old version.",
+    "whyWrong": {
+      "The company website is down": "Down untuk situs web berarti tidak bisa dibuka. Pilihan ini menggoda karena ada pesan kesalahan, tetapi wanita itu berkata \"The website works\", jadi situsnya berfungsi.",
+      "Her password is wrong": "Kata sandi (password) yang salah sering membuat orang gagal masuk, tetapi wanita itu berkata \"my password is correct\", artinya kata sandinya benar.",
+      "Her computer does not turn on": "Komputernya menyala, karena wanita itu bisa melihat pesan di layar: \"I see an error message.\""
+    },
+    "transkrip": [
+      "Man: Hello, this is the technology desk.",
+      "Woman: Hi. I cannot upload my sales report to the company website. The website works, and my password is correct, but I see an error message.",
+      "Man: What does the message say?",
+      "Woman: It says that my browser is an old version.",
+      "Man: That is the problem. The website is not compatible with old browsers. Please update your browser first.",
+      "Woman: Can I do that without a technician?",
+      "Man: Yes, it is easy, and it takes about five minutes. Then restart your computer and upload the report again.",
+      "Woman: Great. My meeting is at two o'clock, so I have enough time."
+    ]
+  },
+  {
+    "n": 3,
+    "h": "cb90144eea56de9b",
+    "concept": "vocab_technology",
+    "format": "LISTEN",
+    "prompt": "What does the man tell the woman to do?",
+    "options": [
+      "Turn her computer off and on again",
+      "Wait for a technician",
+      "Buy a new computer",
+      "Delete the sales report"
+    ],
+    "answer": "Turn her computer off and on again",
+    "why": "Pria itu berkata \"Then restart your computer.\" Restart berarti menyalakan ulang, yaitu mematikan komputer lalu menyalakannya lagi. Turn her computer off and on again menjelaskan tindakan yang sama.",
+    "whyWrong": {
+      "Wait for a technician": "Technician (teknisi) memang disebut, tetapi saat wanita itu bertanya \"Can I do that without a technician?\", pria itu menjawab \"Yes, it is easy\". Jadi ia tidak disuruh menunggu teknisi.",
+      "Buy a new computer": "Kata old memang terdengar, tetapi dalam \"old browsers\" kata itu menerangkan browser (peramban, program untuk membuka situs web), bukan komputernya. Pria itu tidak menyebut membeli apa pun.",
+      "Delete the sales report": "Delete berarti menghapus. Pria itu berkata \"upload the report again\", jadi laporannya masih dipakai dan tidak dihapus."
+    },
+    "transkrip": [
+      "Man: Hello, this is the technology desk.",
+      "Woman: Hi. I cannot upload my sales report to the company website. The website works, and my password is correct, but I see an error message.",
+      "Man: What does the message say?",
+      "Woman: It says that my browser is an old version.",
+      "Man: That is the problem. The website is not compatible with old browsers. Please update your browser first.",
+      "Woman: Can I do that without a technician?",
+      "Man: Yes, it is easy, and it takes about five minutes. Then restart your computer and upload the report again.",
+      "Woman: Great. My meeting is at two o'clock, so I have enough time."
+    ]
+  },
+  {
+    "n": 4,
+    "h": "dfa2aa39dae5cfd2",
+    "concept": "vocab_technology",
+    "format": "LISTEN",
+    "prompt": "What is true about the main server?",
+    "options": [
+      "It gets regular care",
+      "It has a malfunction",
+      "It is a new machine",
+      "It controls the printers"
+    ],
+    "answer": "It gets regular care",
+    "why": "Pembicara berkata \"we have maintenance on the main server\" dan \"We do this work every month\". Maintenance (perawatan) adalah pekerjaan supaya mesin tetap baik. Karena dilakukan tiap bulan, server (komputer yang melayani komputer lain) itu mendapat perawatan rutin, yaitu regular care.",
+    "whyWrong": {
+      "It has a malfunction": "Malfunction berarti kegagalan fungsi. Orang mudah mengira maintenance (perawatan) dilakukan karena ada kerusakan, tetapi pembicara berkata \"The server is not broken.\"",
+      "It is a new machine": "Pembicara menyebut \"the main server\". Main berarti utama, bukan baru, dan pengumuman ini tidak mengatakan bahwa server itu baru dibeli atau baru dipasang.",
+      "It controls the printers": "Printer memang disebut, tetapi pembicara berkata \"The office phones and the printers are not on this server\", jadi printer tidak terhubung ke server itu."
+    },
+    "transkrip": [
+      "Speaker: Good afternoon, everyone. This is a message from the technology department. Tonight, from nine o'clock to midnight, we have maintenance on the main server. The server is not broken. We do this work every month, so the server stays in good condition. During the maintenance, you cannot access email or the shared folders. Do you want to work tonight? Please download your files to your laptop before nine. The office phones and the printers are not on this server, so you can use them as usual. Thank you."
+    ]
+  },
+  {
+    "n": 5,
+    "h": "755d9f9a454267d2",
+    "concept": "vocab_technology",
+    "format": "LISTEN",
+    "prompt": "What can employees not do at ten o'clock tonight?",
+    "options": [
+      "Open the shared folders",
+      "Print a document",
+      "Use the office phones",
+      "Work on their laptops"
+    ],
+    "answer": "Open the shared folders",
+    "why": "Perawatan berlangsung \"from nine o'clock to midnight\", jadi pukul sepuluh malam masih termasuk. Selama itu \"you cannot access email or the shared folders\". Access di sini kata kerja (verb) yang berarti membuka atau memakai, jadi folder bersama tidak bisa dibuka.",
+    "whyWrong": {
+      "Print a document": "Printer kantor tidak terpengaruh. Pembicara berkata printer \"are not on this server, so you can use them as usual\", jadi mencetak tetap bisa.",
+      "Use the office phones": "Telepon kantor tidak terhubung ke server itu. Pembicara berkata \"you can use them as usual\", jadi telepon tetap bisa dipakai.",
+      "Work on their laptops": "Laptop justru disarankan untuk bekerja malam itu: \"Please download your files to your laptop before nine.\" Jadi bekerja di laptop tetap bisa."
+    },
+    "transkrip": [
+      "Speaker: Good afternoon, everyone. This is a message from the technology department. Tonight, from nine o'clock to midnight, we have maintenance on the main server. The server is not broken. We do this work every month, so the server stays in good condition. During the maintenance, you cannot access email or the shared folders. Do you want to work tonight? Please download your files to your laptop before nine. The office phones and the printers are not on this server, so you can use them as usual. Thank you."
+    ]
+  },
+  {
+    "n": 6,
+    "h": "e5d1d86a4cae29c3",
+    "concept": "vocab_technology",
+    "format": "LISTEN",
+    "prompt": "What does the speaker tell people to do if they want to work tonight?",
+    "options": [
+      "Copy their files to their laptops",
+      "Move their files to the server",
+      "Restart their computers at nine",
+      "Come to the office at midnight"
+    ],
+    "answer": "Copy their files to their laptops",
+    "why": "Sesudah bertanya \"Do you want to work tonight?\", pembicara berkata \"Please download your files to your laptop before nine.\" Download berarti mengunduh, yaitu menyalin berkas dari server ke komputer sendiri. Itu sama dengan copy their files to their laptops.",
+    "whyWrong": {
+      "Move their files to the server": "Server memang disebut, tetapi pada malam itu \"you cannot access email or the shared folders\" selama perawatan. Pembicara tidak meminta orang menaruh berkas di server.",
+      "Restart their computers at nine": "Restart berarti menyalakan ulang. Pukul sembilan memang disebut, yaitu saat perawatan dimulai (\"from nine o'clock to midnight\"), tetapi pembicara tidak meminta orang menyalakan ulang komputer.",
+      "Come to the office at midnight": "Midnight (tengah malam) disebut sebagai waktu selesainya perawatan: \"from nine o'clock to midnight\". Pembicara tidak meminta orang datang ke kantor pada jam itu."
+    },
+    "transkrip": [
+      "Speaker: Good afternoon, everyone. This is a message from the technology department. Tonight, from nine o'clock to midnight, we have maintenance on the main server. The server is not broken. We do this work every month, so the server stays in good condition. During the maintenance, you cannot access email or the shared folders. Do you want to work tonight? Please download your files to your laptop before nine. The office phones and the printers are not on this server, so you can use them as usual. Thank you."
+    ]
+  }
+]

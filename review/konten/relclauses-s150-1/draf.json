@@ -1,0 +1,921 @@
+[
+  {
+    "concept": "relclauses",
+    "format": "MCQ",
+    "diff": 1000,
+    "prompt": "The train tickets ____ are on the desk belong to Mr. Cho.",
+    "options": [
+      "that",
+      "who",
+      "whose",
+      "where"
+    ],
+    "answer": "that",
+    "why": "Bandingkan \"The tickets are on the desk.\" dengan \"the tickets that are on the desk\": \"that\" menempati tempat \"the tickets\" sebagai subjek (subject) dari \"are\". Kata ganti relatif (relative pronoun) ini bisa menerangkan benda di klausa (clause) tanpa koma.",
+    "whyWrong": {
+      "who": "\"Who\" menerangkan orang, sedangkan \"train tickets\" adalah benda.",
+      "whose": "\"Whose\" menyatakan milik dan diikuti kata benda (noun), padahal sesudah titik kosong langsung ada kata kerja (verb) \"are\".",
+      "where": "\"Where\" menggantikan keterangan tempat, sehingga \"are on the desk\" akan kehilangan subjek (subject)."
+    },
+    "context": "Meja sekretaris: seorang staf menata barang untuk perjalanan dinas besok."
+  },
+  {
+    "concept": "relclauses",
+    "format": "MCQ",
+    "diff": 1050,
+    "prompt": "The receptionist ____ greeted us at the entrance speaks four languages.",
+    "options": [
+      "that",
+      "which",
+      "whose",
+      "whom"
+    ],
+    "answer": "that",
+    "why": "Sesudah titik kosong langsung ada kata kerja (verb) \"greeted\", jadi yang dibutuhkan adalah kata ganti relatif (relative pronoun) yang berperan sebagai subjek (subject). Di klausa (clause) tanpa koma, \"that\" bisa menerangkan orang maupun benda, termasuk \"the receptionist\".",
+    "whyWrong": {
+      "which": "\"Which\" menerangkan benda atau hal, sedangkan \"the receptionist\" adalah orang.",
+      "whose": "\"Whose\" menuntut kata benda (noun) sesudahnya, seperti \"whose desk\"; di sini yang mengikuti adalah kata kerja (verb) \"greeted\".",
+      "whom": "\"Whom\" berperan sebagai objek (object), padahal di sini tidak ada subjek (subject) lain di depan \"greeted\"."
+    },
+    "context": "Lobi gedung perkantoran: dua tamu membicarakan sambutan yang mereka terima."
+  },
+  {
+    "concept": "relclauses",
+    "format": "MCQ",
+    "diff": 1100,
+    "prompt": "The café ____ our interns recommend serves excellent soup.",
+    "options": [
+      "which",
+      "where",
+      "who",
+      "whose"
+    ],
+    "answer": "which",
+    "why": "Uji dengan kalimat terpisah: \"Our interns recommend the café.\" Kata \"the café\" adalah objek (object) dari \"recommend\", jadi klausanya (clause) butuh kata ganti relatif (relative pronoun) untuk benda. Walaupun kafe adalah tempat, yang menentukan pilihan adalah perannya di dalam klausa.",
+    "whyWrong": {
+      "where": "\"Where\" cocok bila klausanya (clause) sudah lengkap, seperti \"we eat lunch\"; di sini \"recommend\" masih kekurangan objek (object).",
+      "who": "\"Who\" menerangkan orang, sedangkan \"the café\" bukan orang.",
+      "whose": "\"Whose interns\" sudah berisi penanda milik, jadi tidak bisa ditambah \"our\" di depan \"interns\"."
+    },
+    "context": "Jam istirahat: karyawan mencari tempat makan siang di sekitar kantor."
+  },
+  {
+    "concept": "relclauses",
+    "format": "MCQ",
+    "diff": 1075,
+    "prompt": "The printers ____ on the second floor belong to the design team.",
+    "options": [
+      "that are",
+      "that is",
+      "who are",
+      "where are"
+    ],
+    "answer": "that are",
+    "why": "\"That\" di sini mewakili \"the printers\". Karena \"the printers\" jamak (plural), kata kerja (verb) be di dalam klausa relatif (relative clause) mengikuti jumlah itu: \"the printers are on the second floor\".",
+    "whyWrong": {
+      "that is": "\"Is\" berpasangan dengan benda tunggal (singular), padahal \"printers\" memakai akhiran -s dan jumlahnya lebih dari satu.",
+      "who are": "\"Who\" menerangkan orang, sedangkan \"printers\" adalah mesin.",
+      "where are": "\"Where\" tidak bisa menjadi subjek (subject) dari \"are\"; ia menggantikan keterangan tempat."
+    },
+    "context": "Pindahan kantor: petugas mendata peralatan di setiap lantai."
+  },
+  {
+    "concept": "relclauses",
+    "format": "MCQ",
+    "diff": 1100,
+    "prompt": "Everything ____ the consultant suggested was useful.",
+    "options": [
+      "that",
+      "what",
+      "who",
+      "whose"
+    ],
+    "answer": "that",
+    "why": "Kalimat terpisahnya: \"The consultant suggested everything.\" Jadi klausanya (clause) butuh kata ganti relatif (relative pronoun) yang mewakili \"everything\" sebagai objek (object) dari \"suggested\". Sesudah kata seperti \"everything\" dan \"something\", pilihan yang lazim adalah \"that\".",
+    "whyWrong": {
+      "what": "\"What\" sudah berarti \"hal yang\", jadi \"everything what\" menyebut halnya dua kali.",
+      "who": "\"Who\" menerangkan orang, sedangkan \"everything\" di sini berarti saran-saran.",
+      "whose": "\"Whose\" menyatakan milik dan tidak bisa diikuti \"the\" seperti pada \"the consultant\"."
+    },
+    "context": "Rapat evaluasi: kepala bagian menanggapi kunjungan seorang konsultan."
+  },
+  {
+    "concept": "relclauses",
+    "format": "MCQ",
+    "diff": 1100,
+    "prompt": "The suitcase ____ at the airport has a blue tag.",
+    "options": [
+      "we found",
+      "we found it",
+      "which found",
+      "whose we found"
+    ],
+    "answer": "we found",
+    "why": "Kalimat terpisahnya: \"We found the suitcase at the airport.\" Bila kata yang diterangkan (antecedent) menjadi objek (object) di klausa (clause) tanpa koma, kata ganti relatif (relative pronoun) boleh dibuang, sehingga \"the suitcase\" langsung diikuti subjek (subject) \"we\" dan kata kerjanya (verb).",
+    "whyWrong": {
+      "we found it": "\"It\" menunjuk koper yang sama dengan \"the suitcase\", sehingga objek (object) dari \"found\" disebut dua kali.",
+      "which found": "Di sini \"which\" menjadi subjek (subject), seolah-olah koper itu yang menemukan sesuatu.",
+      "whose we found": "\"Whose\" diikuti kata benda (noun) yang dimiliki, bukan kata ganti (pronoun) seperti \"we\"."
+    },
+    "context": "Loket barang hilang: petugas mencocokkan ciri sebuah barang dengan laporan."
+  },
+  {
+    "concept": "relclauses",
+    "format": "MCQ",
+    "diff": 1075,
+    "prompt": "The ladder on ____ the painter stood was very old.",
+    "options": [
+      "which",
+      "that",
+      "who",
+      "whose"
+    ],
+    "answer": "which",
+    "why": "Kalimat terpisahnya: \"The painter stood on the ladder.\" Kata depan (preposition) \"on\" dipindahkan ke depan klausa (clause), dan sesudah kata depan dipakai kata ganti relatif (relative pronoun) untuk benda, yaitu \"which\".",
+    "whyWrong": {
+      "that": "\"That\" sebagai kata ganti relatif (relative pronoun) tidak ditaruh tepat sesudah kata depan (preposition) seperti \"on\".",
+      "who": "\"Who\" menerangkan orang, sedangkan \"the ladder\" adalah alat.",
+      "whose": "\"Whose\" langsung diikuti benda yang dimiliki tanpa \"the\"; di sini ada \"the painter\"."
+    },
+    "context": "Lokasi renovasi: mandor menulis catatan keselamatan kerja."
+  },
+  {
+    "concept": "relclauses",
+    "format": "MCQ",
+    "diff": 1175,
+    "prompt": "The flight from Osaka arrived two hours late, ____ made us miss the opening speech.",
+    "options": [
+      "which",
+      "that",
+      "what",
+      "who"
+    ],
+    "answer": "which",
+    "why": "Yang membuat kami terlambat bukan \"Osaka\" atau \"the flight\" saja, melainkan seluruh kejadian \"arrived two hours late\". Sesudah koma, \"which\" bisa merujuk ke seluruh isi klausa (clause) di depannya dan menjadi subjek (subject) dari \"made\".",
+    "whyWrong": {
+      "that": "Sesudah koma dalam klausa relatif tambahan (non-defining relative clause), \"that\" umumnya tidak dipakai.",
+      "what": "\"What\" berarti \"hal yang\" dan tidak menyambung ke kalimat di depan koma.",
+      "who": "\"Who\" merujuk ke orang, padahal di depan koma yang dibicarakan adalah sebuah kejadian."
+    },
+    "context": "Konferensi di luar negeri: seorang peserta menulis surel kepada panitia."
+  },
+  {
+    "concept": "relclauses",
+    "format": "MCQ",
+    "diff": 1100,
+    "prompt": "Zenith Motors, ____ first factory was in Detroit, now sells cars in thirty countries.",
+    "options": [
+      "whose",
+      "which",
+      "that",
+      "where"
+    ],
+    "answer": "whose",
+    "why": "Bandingkan \"Its first factory was in Detroit.\" Kata \"its\" (milik perusahaan itu) diganti \"whose\", lalu langsung diikuti kata benda (noun) \"first factory\". \"Whose\" bisa dipakai untuk pemilik berupa orang maupun perusahaan.",
+    "whyWrong": {
+      "which": "Sesudah titik kosong ada \"first factory was\", jadi klausa (clause) itu sudah punya subjek (subject); \"which\" tidak punya peran di sana.",
+      "that": "\"That\" umumnya tidak dipakai di klausa (clause) yang diapit koma, dan ia tidak menyatakan milik.",
+      "where": "\"Where\" menggantikan keterangan tempat seperti \"in the town\". Di sini \"Zenith Motors\" adalah nama perusahaan, dan \"first factory was in Detroit\" tidak kekurangan keterangan tempat."
+    },
+    "context": "Pameran otomotif: pemandu membacakan sejarah singkat sebuah merek."
+  },
+  {
+    "concept": "relclauses",
+    "format": "MCQ",
+    "diff": 1050,
+    "prompt": "The manager who ____ the night shift lives near the plant.",
+    "options": [
+      "runs",
+      "she runs",
+      "running",
+      "to run"
+    ],
+    "answer": "runs",
+    "why": "\"Who\" sudah menjadi subjek (subject) di dalam klausa relatif (relative clause), jadi sesudahnya tinggal kata kerja (verb) yang cocok dengan \"the manager\": \"the manager runs the night shift\".",
+    "whyWrong": {
+      "she runs": "\"She\" menunjuk orang yang sama dengan \"who\", sehingga klausa (clause) itu punya dua subjek (subject).",
+      "running": "Bentuk -ing tanpa kata kerja (verb) be tidak bisa menjadi kata kerja utama sesudah \"who\".",
+      "to run": "\"To\" + bentuk dasar (base form) tidak bisa menjadi kata kerja (verb) utama sesudah \"who\"."
+    },
+    "context": "Pabrik: petugas personalia mencocokkan alamat para karyawan."
+  },
+  {
+    "concept": "relclauses",
+    "format": "MCQ",
+    "diff": 1100,
+    "prompt": "The town ____ the two rivers meet is popular with tourists.",
+    "options": [
+      "where",
+      "which",
+      "who",
+      "whose"
+    ],
+    "answer": "where",
+    "why": "\"The two rivers meet\" sudah lengkap: ada subjek (subject) dan kata kerja (verb), tanpa objek (object) yang kurang. Yang belum ada adalah tempatnya (\"in the town\"), dan itu diisi kata keterangan relatif (relative adverb) \"where\".",
+    "whyWrong": {
+      "which": "\"Which\" harus menjadi subjek (subject) atau objek (object), tetapi di \"the two rivers meet\" tidak ada peran yang kosong untuknya.",
+      "who": "\"Who\" menerangkan orang, sedangkan \"the town\" bukan orang.",
+      "whose": "\"Whose\" langsung diikuti benda yang dimiliki; \"whose the two rivers\" bukan susunan yang mungkin."
+    },
+    "context": "Biro perjalanan: penulis brosur menyusun teks tentang tujuan wisata."
+  },
+  {
+    "concept": "relclauses",
+    "format": "MCQ",
+    "diff": 1150,
+    "prompt": "Professor Lind, ____ we invited last spring, now works in Geneva.",
+    "options": [
+      "whom",
+      "that",
+      "which",
+      "whose"
+    ],
+    "answer": "whom",
+    "why": "Kalimat terpisahnya: \"We invited Professor Lind.\" Jadi kata ganti relatif (relative pronoun) ini mewakili orang dan berperan sebagai objek (object) dari \"invited\", karena subjeknya (subject) sudah \"we\". Bentuk resmi untuk peran itu adalah \"whom\", dan boleh dipakai di klausa (clause) yang diapit koma.",
+    "whyWrong": {
+      "that": "Klausa (clause) ini diapit koma, dan di klausa relatif tambahan (non-defining relative clause) \"that\" umumnya tidak dipakai.",
+      "which": "\"Which\" menerangkan benda atau hal, sedangkan Professor Lind adalah orang.",
+      "whose": "\"Whose\" diikuti benda yang dimiliki; \"whose we\" tidak menyebut benda apa pun."
+    },
+    "context": "Panitia seminar: anggota tim memperbarui daftar pembicara tahun lalu."
+  },
+  {
+    "concept": "relclauses",
+    "format": "MCQ",
+    "diff": 1150,
+    "prompt": "The project ____ Mr. Tan talked about starts in April.",
+    "options": [
+      "that",
+      "where",
+      "what",
+      "whose"
+    ],
+    "answer": "that",
+    "why": "Kalimat terpisahnya: \"Mr. Tan talked about the project.\" Kata depan (preposition) \"about\" tetap di ujung klausa (clause) dan masih menunggu objek (object); \"that\" mewakili \"the project\" untuk peran itu. Karena \"about\" tidak berada tepat di depannya, \"that\" boleh dipakai.",
+    "whyWrong": {
+      "where": "\"Where\" tidak bisa menjadi objek (object) dari kata depan (preposition) \"about\" di ujung klausa (clause) ini.",
+      "what": "\"What\" sudah berarti \"hal yang\", jadi tidak bisa menempel sesudah kata benda (noun) \"the project\".",
+      "whose": "\"Whose Mr. Tan\" tidak mungkin, karena nama orang itu bukan benda milik \"the project\"."
+    },
+    "context": "Pantri kantor: dua rekan membahas isi rapat pagi tadi."
+  },
+  {
+    "concept": "relclauses",
+    "format": "ERROR",
+    "diff": 1075,
+    "prompt": "Mana bagian yang salah? \"The brochure that the printer delivered it yesterday has several mistakes.\"",
+    "options": [
+      "it",
+      "that",
+      "delivered",
+      "several mistakes"
+    ],
+    "answer": "it",
+    "why": "Kalimat terpisahnya: \"The printer delivered the brochure.\" Di dalam klausa relatif (relative clause), \"that\" sudah mewakili \"the brochure\" sebagai objek (object) dari \"delivered\", jadi \"it\" menyebut benda yang sama dua kali dan harus dibuang.",
+    "whyWrong": {
+      "that": "\"That\" menyambungkan \"the brochure\" dengan klausa (clause) yang menerangkannya; bagian ini sesuai untuk benda.",
+      "delivered": "\"Delivered\" adalah kata kerja (verb) lampau yang cocok dengan \"yesterday\".",
+      "several mistakes": "\"Several\" cocok dengan kata benda (noun) jamak (plural) \"mistakes\"."
+    },
+    "context": "Bagian promosi: staf memeriksa barang cetakan yang baru datang."
+  },
+  {
+    "concept": "relclauses",
+    "format": "ERROR",
+    "diff": 1050,
+    "prompt": "Mana bagian yang salah? \"The technician who he repaired our scanner works downstairs.\"",
+    "options": [
+      "he",
+      "who",
+      "repaired",
+      "works"
+    ],
+    "answer": "he",
+    "why": "\"Who\" sudah menjadi subjek (subject) dari \"repaired\". Kata \"he\" menunjuk teknisi yang sama, sehingga klausa (clause) itu punya dua subjek; buang \"he\".",
+    "whyWrong": {
+      "who": "\"Who\" cocok karena \"the technician\" adalah orang.",
+      "repaired": "\"Repaired\" adalah kata kerja (verb) klausa (clause) ini dan bentuk lampaunya (past form) wajar untuk pekerjaan yang sudah selesai.",
+      "works": "\"Works\" cocok dengan \"the technician\" yang tunggal (singular)."
+    },
+    "context": "Ruang fotokopi: karyawan menanyakan siapa yang menangani mesin."
+  },
+  {
+    "concept": "relclauses",
+    "format": "ERROR",
+    "diff": 1125,
+    "prompt": "Mana bagian yang salah? \"The drawer in that we keep the contracts is locked.\"",
+    "options": [
+      "that",
+      "in",
+      "keep",
+      "is locked"
+    ],
+    "answer": "that",
+    "why": "Kalimat terpisahnya: \"We keep the contracts in the drawer.\" Kata depan (preposition) \"in\" pindah ke depan klausa (clause), dan sesudah kata depan kata ganti relatif (relative pronoun) untuk benda adalah \"which\": \"the drawer in which we keep the contracts\".",
+    "whyWrong": {
+      "in": "\"In\" memang diperlukan, karena kontrak itu disimpan di dalam laci.",
+      "keep": "\"Keep\" cocok dengan subjek (subject) \"we\".",
+      "is locked": "\"Is\" cocok dengan \"the drawer\" yang tunggal (singular)."
+    },
+    "context": "Ruang arsip: pegawai baru bertanya tentang lemari dokumen."
+  },
+  {
+    "concept": "relclauses",
+    "format": "ERROR",
+    "diff": 1075,
+    "prompt": "Mana bagian yang salah? \"The Riverside Museum, that has a small café, opens at nine.\"",
+    "options": [
+      "that",
+      "has",
+      "a small café",
+      "opens"
+    ],
+    "answer": "that",
+    "why": "\"The Riverside Museum\" sudah jelas menunjuk satu tempat, jadi klausa (clause) di antara dua koma adalah keterangan tambahan. Di klausa relatif tambahan (non-defining relative clause) seperti ini dipakai \"which\" untuk benda atau hal.",
+    "whyWrong": {
+      "has": "\"Has\" cocok dengan \"the Riverside Museum\" yang tunggal (singular).",
+      "a small café": "\"A\" cocok di depan \"small café\" yang tunggal (singular).",
+      "opens": "\"Opens\" adalah kata kerja (verb) utama kalimat dan cocok dengan nama museum itu."
+    },
+    "context": "Meja informasi wisata: petugas menyunting teks untuk selebaran."
+  },
+  {
+    "concept": "relclauses",
+    "format": "ERROR",
+    "diff": 1150,
+    "prompt": "Mana bagian yang salah? \"The printer who's ink ran out is on the second floor.\"",
+    "options": [
+      "who's",
+      "ink",
+      "ran out",
+      "is on"
+    ],
+    "answer": "who's",
+    "why": "\"Who's\" adalah bentuk singkat (contraction) dari \"who is\", padahal maksudnya \"its ink\" (tinta printer itu). Untuk menyatakan milik di dalam klausa relatif (relative clause) dipakai \"whose\", yang ditulis tanpa apostrof dan langsung diikuti kata benda (noun).",
+    "whyWrong": {
+      "ink": "\"Ink\" adalah benda yang dibicarakan di klausa (clause) ini dan tidak perlu akhiran apa pun.",
+      "ran out": "\"Ran out\" berarti habis, dan bentuk lampaunya (past form) wajar di sini.",
+      "is on": "\"Is\" cocok dengan \"the printer\" yang tunggal (singular)."
+    },
+    "context": "Bagian teknologi informasi: staf menulis laporan tentang peralatan."
+  },
+  {
+    "concept": "relclauses",
+    "format": "ERROR",
+    "diff": 1100,
+    "prompt": "Mana bagian yang salah? \"The cafeteria where sells fresh bread opens at seven.\"",
+    "options": [
+      "where",
+      "sells",
+      "fresh bread",
+      "opens"
+    ],
+    "answer": "where",
+    "why": "Bandingkan \"The cafeteria sells fresh bread.\" Kata kerja (verb) \"sells\" masih butuh subjek (subject) di dalam klausanya (clause), dan \"where\" tidak bisa mengisi peran itu. Yang dibutuhkan adalah kata ganti relatif (relative pronoun) untuk benda, seperti \"which\".",
+    "whyWrong": {
+      "sells": "\"Sells\" cocok dengan \"the cafeteria\" yang tunggal (singular).",
+      "fresh bread": "\"Bread\" umumnya tidak dihitung satuan, jadi tidak perlu \"a\" atau akhiran -s.",
+      "opens": "\"Opens\" adalah kata kerja (verb) utama untuk \"the cafeteria\"."
+    },
+    "context": "Buku panduan karyawan: penyunting memeriksa halaman fasilitas gedung."
+  },
+  {
+    "concept": "relclauses",
+    "format": "ERROR",
+    "diff": 1175,
+    "prompt": "Mana bagian yang salah? \"The hotel where our director recommended is near the airport.\"",
+    "options": [
+      "where",
+      "our director",
+      "recommended",
+      "near the airport"
+    ],
+    "answer": "where",
+    "why": "Kalimat terpisahnya: \"Our director recommended the hotel.\" Jadi \"recommended\" masih menunggu objek (object), dan \"where\" tidak bisa menjadi objek. Yang dibutuhkan adalah kata ganti relatif (relative pronoun), misalnya \"which\".",
+    "whyWrong": {
+      "our director": "\"Our director\" adalah subjek (subject) dari \"recommended\", jadi bagian ini diperlukan.",
+      "recommended": "\"Recommended\" adalah kata kerja (verb) klausa (clause) ini, dan bentuk lampaunya (past form) wajar.",
+      "near the airport": "\"Near\" langsung diikuti tempat tanpa kata depan (preposition) lain, jadi susunannya sudah wajar."
+    },
+    "context": "Rencana perjalanan dinas: asisten menulis surel kepada tamu perusahaan."
+  },
+  {
+    "concept": "relclauses",
+    "format": "ERROR",
+    "diff": 1150,
+    "prompt": "Mana bagian yang salah? \"The studio which we record our advertisements is downtown.\"",
+    "options": [
+      "which",
+      "we record",
+      "our advertisements",
+      "is"
+    ],
+    "answer": "which",
+    "why": "\"We record our advertisements\" sudah lengkap: subjeknya (subject) \"we\" dan objeknya (object) \"our advertisements\". Yang belum disebut adalah tempatnya, jadi dipakai kata keterangan relatif (relative adverb) \"where\" (sama dengan \"in which\").",
+    "whyWrong": {
+      "we record": "\"Record\" cocok dengan subjek (subject) \"we\".",
+      "our advertisements": "\"Our advertisements\" adalah objek (object) dari \"record\" dan bentuknya jamak (plural) secara wajar.",
+      "is": "\"Is\" cocok dengan \"the studio\" yang tunggal (singular)."
+    },
+    "context": "Biro iklan: manajer proyek menjelaskan jadwal kerja kepada klien."
+  },
+  {
+    "concept": "relclauses",
+    "format": "ERROR",
+    "diff": 1050,
+    "prompt": "Mana bagian yang salah? \"The discount what the store offered attracted many shoppers.\"",
+    "options": [
+      "what",
+      "the store",
+      "attracted",
+      "many shoppers"
+    ],
+    "answer": "what",
+    "why": "\"What\" berarti \"hal yang\", jadi tidak bisa dipasang sesudah kata benda (noun) \"the discount\" yang sudah menyebut halnya. Untuk menerangkan kata benda dipakai kata ganti relatif (relative pronoun) seperti \"that\" atau \"which\".",
+    "whyWrong": {
+      "the store": "\"The store\" adalah subjek (subject) dari \"offered\", jadi bagian ini diperlukan.",
+      "attracted": "\"Attracted\" adalah kata kerja (verb) utama untuk \"the discount\".",
+      "many shoppers": "\"Many\" cocok dengan kata benda (noun) jamak (plural) \"shoppers\"."
+    },
+    "context": "Rapat penjualan: supervisor toko membahas hasil akhir pekan."
+  },
+  {
+    "concept": "relclauses",
+    "format": "ERROR",
+    "diff": 1200,
+    "prompt": "Mana bagian yang salah? \"The museum hired three interpreters, two of who speak Thai.\"",
+    "options": [
+      "who",
+      "hired",
+      "three interpreters",
+      "speak"
+    ],
+    "answer": "who",
+    "why": "Sesudah kata depan (preposition) \"of\", kata ganti relatif (relative pronoun) untuk orang memakai bentuk \"whom\": \"two of whom speak Thai\". Subjek (subject) dari \"speak\" adalah seluruh frasa \"two of whom\", bukan kata ganti (pronoun) itu sendirian.",
+    "whyWrong": {
+      "hired": "\"Hired\" adalah kata kerja (verb) utama kalimat dan cocok dengan \"the museum\".",
+      "three interpreters": "\"Three\" cocok dengan kata benda (noun) jamak (plural) \"interpreters\".",
+      "speak": "\"Speak\" cocok dengan \"two\" yang berjumlah lebih dari satu."
+    },
+    "context": "Museum kota: bagian personalia menulis berita untuk buletin."
+  },
+  {
+    "concept": "relclauses",
+    "format": "REWRITE",
+    "diff": 1000,
+    "prompt": "Mana kalimat yang benar? Posisi: memberi tahu tamu tentang staf di meja depan.",
+    "options": [
+      "The assistants who are at the front desk speak Korean.",
+      "The assistants who is at the front desk speak Korean.",
+      "The assistants who they are at the front desk speak Korean."
+    ],
+    "answer": "The assistants who are at the front desk speak Korean.",
+    "why": "\"Who\" mewakili \"the assistants\" yang jamak (plural), jadi kata kerja (verb) be di dalam klausa (clause) adalah \"are\", seperti pada \"The assistants are at the front desk.\"",
+    "whyWrong": {
+      "The assistants who is at the front desk speak Korean.": "\"Is\" berpasangan dengan satu orang, padahal \"assistants\" lebih dari satu.",
+      "The assistants who they are at the front desk speak Korean.": "\"They\" menunjuk orang yang sama dengan \"who\", sehingga klausa (clause) itu punya dua subjek (subject)."
+    },
+    "context": "Lobi hotel: petugas menyambut rombongan yang baru tiba."
+  },
+  {
+    "concept": "relclauses",
+    "format": "REWRITE",
+    "diff": 1050,
+    "prompt": "Mana kalimat yang benar? Posisi: menjelaskan tempat tinggal seorang penjaga.",
+    "options": [
+      "The guard who works at night lives near the factory.",
+      "The guard works at night lives near the factory.",
+      "The guard who he works at night lives near the factory."
+    ],
+    "answer": "The guard who works at night lives near the factory.",
+    "why": "Kalimat ini punya dua kata kerja (verb), \"works\" dan \"lives\". \"Who\" menjadi subjek (subject) dari \"works\" sehingga \"who works at night\" menerangkan \"the guard\", dan \"lives\" tetap menjadi kata kerja utama.",
+    "whyWrong": {
+      "The guard works at night lives near the factory.": "\"Works\" dan \"lives\" berebut satu subjek (subject) tanpa kata penyambung, jadi susunan kalimatnya pecah.",
+      "The guard who he works at night lives near the factory.": "\"He\" mengulang orang yang sudah diwakili \"who\", sehingga \"works\" punya dua subjek (subject)."
+    },
+    "context": "Pabrik: petugas keamanan menyusun jadwal antar-jemput."
+  },
+  {
+    "concept": "relclauses",
+    "format": "REWRITE",
+    "diff": 1125,
+    "prompt": "Gabungkan kalimat: \"The contract is on the desk. Ms. Ito signed it this morning.\"",
+    "options": [
+      "The contract that Ms. Ito signed this morning is on the desk.",
+      "The contract that Ms. Ito signed it this morning is on the desk.",
+      "The contract is on the desk that Ms. Ito signed this morning."
+    ],
+    "answer": "The contract that Ms. Ito signed this morning is on the desk.",
+    "why": "Yang ditandatangani adalah kontraknya, jadi klausa (clause) \"that Ms. Ito signed this morning\" diletakkan tepat sesudah \"the contract\". \"That\" sudah menggantikan \"it\", sehingga \"it\" tidak muncul lagi.",
+    "whyWrong": {
+      "The contract that Ms. Ito signed it this morning is on the desk.": "\"It\" mengulang objek (object) yang sudah diwakili \"that\".",
+      "The contract is on the desk that Ms. Ito signed this morning.": "Di sini klausa relatif (relative clause) menempel pada \"the desk\", sehingga artinya meja itu yang ditandatangani."
+    },
+    "context": "Kantor hukum: asisten merapikan catatan tentang sebuah dokumen."
+  },
+  {
+    "concept": "relclauses",
+    "format": "REWRITE",
+    "diff": 1125,
+    "prompt": "Gabungkan kalimat: \"We moved into an office. Its windows face the river.\"",
+    "options": [
+      "We moved into an office whose windows face the river.",
+      "We moved into an office which windows face the river.",
+      "We moved into an office whose its windows face the river."
+    ],
+    "answer": "We moved into an office whose windows face the river.",
+    "why": "\"Its windows\" berarti jendela milik kantor itu. \"Whose\" menggantikan \"its\" sekaligus menyambungkan kedua kalimat, dan bisa dipakai untuk benda, bukan orang saja.",
+    "whyWrong": {
+      "We moved into an office which windows face the river.": "\"Which\" tidak menyatakan milik, sehingga hubungan antara kantor dan \"windows\" hilang.",
+      "We moved into an office whose its windows face the river.": "\"Its\" juga menyatakan milik, jadi penanda miliknya tertulis dua kali."
+    },
+    "context": "Kantor baru: seorang karyawan bercerita kepada rekan dari cabang lain."
+  },
+  {
+    "concept": "relclauses",
+    "format": "REWRITE",
+    "diff": 1100,
+    "prompt": "Mana kalimat yang benar? Posisi: menceritakan kejadian yang dialami Mr. Silva.",
+    "options": [
+      "Mr. Silva, whose flight was late, missed the opening speech.",
+      "Mr. Silva, who flight was late, missed the opening speech.",
+      "Mr. Silva, whose flight was late missed the opening speech."
+    ],
+    "answer": "Mr. Silva, whose flight was late, missed the opening speech.",
+    "why": "Bandingkan \"His flight was late.\" \"Whose\" menggantikan \"his\" di depan kata benda (noun) \"flight\". Karena Mr. Silva sudah jelas orangnya, keterangan itu diapit dua koma.",
+    "whyWrong": {
+      "Mr. Silva, who flight was late, missed the opening speech.": "\"Who\" tidak menyatakan milik, jadi tidak bisa langsung berada di depan kata benda (noun) \"flight\".",
+      "Mr. Silva, whose flight was late missed the opening speech.": "Keterangan tambahan ini dibuka dengan koma tetapi tidak ditutup sesudah \"late\"."
+    },
+    "context": "Konferensi tahunan: panitia mencatat kehadiran para peserta."
+  },
+  {
+    "concept": "relclauses",
+    "format": "REWRITE",
+    "diff": 1150,
+    "prompt": "Mana kalimat yang benar? Posisi: memperkenalkan bank rekanan perusahaan.",
+    "options": [
+      "The bank with which we work has branches across Asia.",
+      "The bank with that we work has branches across Asia.",
+      "The bank with which we work with has branches across Asia."
+    ],
+    "answer": "The bank with which we work has branches across Asia.",
+    "why": "Kalimat terpisahnya: \"We work with the bank.\" Kata depan (preposition) \"with\" dipindahkan ke depan klausa (clause) dan diikuti \"which\" untuk benda atau lembaga; karena sudah pindah, \"with\" tidak ditulis lagi di belakang.",
+    "whyWrong": {
+      "The bank with that we work has branches across Asia.": "\"That\" sebagai kata ganti relatif (relative pronoun) tidak ditaruh tepat sesudah kata depan (preposition) \"with\".",
+      "The bank with which we work with has branches across Asia.": "\"With\" tertulis dua kali, di depan dan di ujung klausa (clause), padahal cukup sekali."
+    },
+    "context": "Rapat dengan pemasok: bagian keuangan menjelaskan cara pembayaran."
+  },
+  {
+    "concept": "relclauses",
+    "format": "REWRITE",
+    "diff": 1150,
+    "prompt": "Mana kalimat yang benar? Posisi: menerangkan ruangan untuk pelatihan.",
+    "options": [
+      "The hall where we hold our training sessions seats eighty people.",
+      "The hall which we hold our training sessions seats eighty people.",
+      "The hall in where we hold our training sessions seats eighty people."
+    ],
+    "answer": "The hall where we hold our training sessions seats eighty people.",
+    "why": "\"We hold our training sessions\" sudah punya subjek (subject) dan objek (object); yang kurang adalah tempatnya. \"Where\" mengisi keterangan tempat itu, dan artinya sudah mencakup \"in which\".",
+    "whyWrong": {
+      "The hall which we hold our training sessions seats eighty people.": "\"Which\" tidak mendapat peran, karena \"hold\" sudah punya objek (object) \"our training sessions\".",
+      "The hall in where we hold our training sessions seats eighty people.": "\"Where\" sudah mengandung makna \"in\", jadi kata depan (preposition) itu berlebihan."
+    },
+    "context": "Bagian personalia: koordinator menjawab pertanyaan tentang fasilitas."
+  },
+  {
+    "concept": "relclauses",
+    "format": "REWRITE",
+    "diff": 1175,
+    "prompt": "Mana kalimat yang benar? Posisi: bercerita tentang seorang investor yang ditemui kemarin.",
+    "options": [
+      "The investor we had lunch with yesterday runs three hotels.",
+      "The investor we had lunch with him yesterday runs three hotels.",
+      "The investor with that we had lunch yesterday runs three hotels."
+    ],
+    "answer": "The investor we had lunch with yesterday runs three hotels.",
+    "why": "Kalimat terpisahnya: \"We had lunch with the investor.\" Karena \"the investor\" adalah objek (object) dari kata depan (preposition) \"with\" di klausa (clause) tanpa koma, kata ganti relatif (relative pronoun) boleh dibuang dan \"with\" tetap di ujung klausa.",
+    "whyWrong": {
+      "The investor we had lunch with him yesterday runs three hotels.": "\"Him\" menunjuk orang yang sama dengan \"the investor\", sehingga objek (object) dari \"with\" disebut dua kali.",
+      "The investor with that we had lunch yesterday runs three hotels.": "\"That\" sebagai kata ganti relatif (relative pronoun) tidak bisa berada tepat sesudah \"with\"."
+    },
+    "context": "Perjalanan bisnis: direktur melapor singkat kepada timnya."
+  },
+  {
+    "concept": "relclauses",
+    "format": "REWRITE",
+    "diff": 1050,
+    "prompt": "Mana kalimat yang benar? Posisi: memberi tahu lokasi kerja seorang insinyur.",
+    "options": [
+      "The engineer who tests the pumps works in Building C.",
+      "The engineer who tests the pumps he works in Building C.",
+      "The engineer which tests the pumps works in Building C."
+    ],
+    "answer": "The engineer who tests the pumps works in Building C.",
+    "why": "\"The engineer\" adalah subjek (subject) dari kata kerja (verb) utama \"works\", sedangkan \"who tests the pumps\" menerangkan insinyur yang mana. Sesudah klausa (clause) itu selesai, kalimat langsung lanjut ke \"works\".",
+    "whyWrong": {
+      "The engineer who tests the pumps he works in Building C.": "\"He\" mengulang \"the engineer\", sehingga \"works\" punya dua subjek (subject).",
+      "The engineer which tests the pumps works in Building C.": "\"Which\" menerangkan benda atau hal, sedangkan \"the engineer\" adalah orang."
+    },
+    "context": "Kompleks pabrik: resepsionis mengarahkan seorang tamu."
+  },
+  {
+    "concept": "relclauses",
+    "format": "REWRITE",
+    "diff": 1225,
+    "prompt": "Mana kalimat yang benar? Posisi: melaporkan kiriman kursi yang datang.",
+    "options": [
+      "We received twenty chairs, five of which were broken.",
+      "We received twenty chairs, five of them were broken.",
+      "We received twenty chairs, five of that were broken."
+    ],
+    "answer": "We received twenty chairs, five of which were broken.",
+    "why": "Bagian sesudah koma tidak berdiri sendiri; ia menerangkan \"twenty chairs\". Sesudah kata depan (preposition) \"of\", kata ganti relatif (relative pronoun) untuk benda adalah \"which\", dan kata itu sekaligus menyambungkan kedua bagian.",
+    "whyWrong": {
+      "We received twenty chairs, five of them were broken.": "\"Five of them were broken\" adalah kalimat utuh, dan dua kalimat utuh umumnya tidak cukup disambung dengan koma saja.",
+      "We received twenty chairs, five of that were broken.": "Sebagai kata ganti relatif (relative pronoun), \"that\" umumnya tidak dipakai tepat sesudah kata depan (preposition) seperti \"of\"."
+    },
+    "context": "Gudang: petugas penerimaan barang menulis laporan kepada pemasok."
+  },
+  {
+    "concept": "relclauses",
+    "format": "TYPE",
+    "diff": 1100,
+    "prompt": "Ketik kata ganti relatif (relative pronoun) yang tepat: The bookstore to ____ we sent the catalogs closes on Mondays. (satu kata)",
+    "answer": "which",
+    "why": "Kalimat terpisahnya: \"We sent the catalogs to the bookstore.\" Kata depan (preposition) \"to\" pindah ke depan klausa (clause), dan sesudah kata depan dipakai \"which\" untuk benda atau tempat usaha; \"that\" tidak bisa di posisi ini.",
+    "context": "Penerbit: staf pemasaran mencatat pengiriman minggu lalu."
+  },
+  {
+    "concept": "relclauses",
+    "format": "TYPE",
+    "diff": 1100,
+    "prompt": "Ketik kata ganti relatif (relative pronoun) yang tepat: The magazine ____ cover shows our new car sells well in Japan. (satu kata)",
+    "answer": "whose",
+    "why": "Bandingkan \"Its cover shows our new car.\" Kata \"its\" menyatakan sampul milik majalah itu. Di klausa relatif (relative clause), \"its\" diganti \"whose\", lalu langsung diikuti kata benda (noun) \"cover\".",
+    "context": "Bagian humas: staf mengumpulkan liputan media tentang produk perusahaan."
+  },
+  {
+    "concept": "relclauses",
+    "format": "TYPE",
+    "diff": 1075,
+    "prompt": "Ketik kata ganti relatif (relative pronoun) yang tepat: The three trainees with ____ I ate lunch start work today. (satu kata)",
+    "answer": "whom",
+    "why": "Kalimat terpisahnya: \"I ate lunch with the three trainees.\" Kata depan (preposition) \"with\" pindah ke depan klausa (clause), dan sesudah kata depan kata ganti relatif (relative pronoun) untuk orang memakai bentuk objek (object), yaitu \"whom\".",
+    "context": "Kantin perusahaan: seorang supervisor berbicara tentang karyawan baru."
+  },
+  {
+    "concept": "relclauses",
+    "format": "WHY",
+    "diff": 1075,
+    "prompt": "Kenapa pada \"The report that Ana wrote is long.\" tidak ada \"it\" sesudah \"wrote\"?",
+    "options": [
+      "Karena \"that\" sudah mewakili \"the report\" sebagai objek (object) dari \"wrote\"",
+      "Karena \"wrote\" adalah kata kerja (verb) yang tidak bisa diikuti objek (object)",
+      "Karena \"it\" dipakai untuk orang, bukan untuk laporan"
+    ],
+    "answer": "Karena \"that\" sudah mewakili \"the report\" sebagai objek (object) dari \"wrote\"",
+    "why": "Bandingkan \"Ana wrote it.\" dengan \"the report that Ana wrote\". Di kalimat pertama objeknya (object) \"it\"; di klausa relatif (relative clause), tempat itu sudah diambil \"that\". Bila \"it\" ditulis lagi, laporan yang sama disebut dua kali.",
+    "whyWrong": {
+      "Karena \"wrote\" adalah kata kerja (verb) yang tidak bisa diikuti objek (object)": "\"Wrote\" umumnya bisa diikuti hasil tulisan, misalnya \"Ana wrote a letter.\"",
+      "Karena \"it\" dipakai untuk orang, bukan untuk laporan": "\"It\" justru lazim menunjuk benda, misalnya \"The report is long. It has ninety pages.\""
+    },
+    "context": "Kelas bahasa Inggris kantor: peserta membahas kalimat di papan tulis."
+  },
+  {
+    "concept": "relclauses",
+    "format": "WHY",
+    "diff": 1100,
+    "prompt": "Kenapa \"that\" boleh dibuang dari \"The chair that I bought is heavy.\" tetapi tidak dari \"The chair that has wheels is heavy.\"?",
+    "options": [
+      "Karena di kalimat pertama klausanya (clause) sudah punya subjek (subject) \"I\", sedangkan di kalimat kedua \"that\" sendiri subjeknya",
+      "Karena \"bought\" berbentuk lampau, sedangkan \"has\" berbentuk kini",
+      "Karena \"wheels\" berbentuk jamak (plural), sedangkan \"I\" berbentuk tunggal (singular)"
+    ],
+    "answer": "Karena di kalimat pertama klausanya (clause) sudah punya subjek (subject) \"I\", sedangkan di kalimat kedua \"that\" sendiri subjeknya",
+    "why": "\"I bought\" tetap punya pelaku walaupun \"that\" dibuang: \"The chair I bought is heavy.\" Sebaliknya, \"The chair has wheels is heavy\" membuat \"has\" dan \"is\" berebut satu subjek (subject). Jadi kata ganti relatif (relative pronoun) yang berperan sebagai objek (object) boleh dibuang di klausa (clause) tanpa koma, yang berperan sebagai subjek tidak.",
+    "whyWrong": {
+      "Karena \"bought\" berbentuk lampau, sedangkan \"has\" berbentuk kini": "Waktu kejadian tidak berpengaruh; \"The chair I use is heavy\" juga wajar walaupun \"use\" berbentuk kini.",
+      "Karena \"wheels\" berbentuk jamak (plural), sedangkan \"I\" berbentuk tunggal (singular)": "Jumlah benda tidak berpengaruh; \"The chairs I bought are heavy\" juga wajar walaupun \"chairs\" jamak (plural)."
+    },
+    "context": "Toko perabot kantor: dua penyunting membaca ulang teks katalog."
+  },
+  {
+    "concept": "relclauses",
+    "format": "WHY",
+    "diff": 1150,
+    "prompt": "Kenapa dipakai \"which\" dan bukan \"where\" pada \"The hotel which we chose has a gym.\"?",
+    "options": [
+      "Karena \"chose\" masih memerlukan objek (object), dan \"which\" mengisi peran itu",
+      "Karena \"the hotel\" bukan nama tempat, jadi \"where\" tidak bisa menerangkannya",
+      "Karena \"where\" adalah kata tanya (question word) dan tidak bisa berada di tengah kalimat"
+    ],
+    "answer": "Karena \"chose\" masih memerlukan objek (object), dan \"which\" mengisi peran itu",
+    "why": "Kalimat terpisahnya: \"We chose the hotel.\" Hotel di sini adalah hal yang dipilih, bukan tempat terjadinya sesuatu. Bandingkan \"the hotel where we stayed\": \"stayed\" tidak menunggu objek (object), jadi yang disambungkan adalah keterangan tempat.",
+    "whyWrong": {
+      "Karena \"the hotel\" bukan nama tempat, jadi \"where\" tidak bisa menerangkannya": "Hotel adalah tempat, dan \"the hotel where we stayed\" adalah susunan yang wajar.",
+      "Karena \"where\" adalah kata tanya (question word) dan tidak bisa berada di tengah kalimat": "\"Where\" lazim berada di tengah kalimat, misalnya \"the office where I work\"."
+    },
+    "context": "Bagian perjalanan dinas: dua staf membahas kalimat di sebuah ulasan."
+  },
+  {
+    "concept": "relclauses",
+    "format": "WHY",
+    "diff": 1100,
+    "prompt": "Kenapa dipakai \"whose\" dan bukan \"who's\" pada \"The designer whose logo won the prize works here.\"?",
+    "options": [
+      "Karena \"logo\" adalah sesuatu yang dimiliki si perancang, sedangkan \"who's\" berarti \"who is\"",
+      "Karena \"who's\" dipakai untuk benda, sedangkan \"whose\" dipakai untuk orang",
+      "Karena \"whose\" adalah bentuk singkat (contraction) yang lebih resmi dari \"who has\""
+    ],
+    "answer": "Karena \"logo\" adalah sesuatu yang dimiliki si perancang, sedangkan \"who's\" berarti \"who is\"",
+    "why": "\"His logo won the prize\" menunjukkan hubungan milik, dan di klausa relatif (relative clause) \"his\" diganti \"whose\". \"Who's\" terdengar sama, tetapi bila dibuka menjadi \"who is logo won the prize\", kalimatnya tidak bermakna.",
+    "whyWrong": {
+      "Karena \"who's\" dipakai untuk benda, sedangkan \"whose\" dipakai untuk orang": "\"Who's\" memuat \"who\" yang menunjuk orang, jadi pembagian orang dan benda ini keliru.",
+      "Karena \"whose\" adalah bentuk singkat (contraction) yang lebih resmi dari \"who has\"": "\"Whose\" adalah satu kata utuh tanpa apostrof; ia tidak dibentuk dari penyingkatan kata lain."
+    },
+    "context": "Studio desain: penyunting memeriksa teks untuk situs web perusahaan."
+  },
+  {
+    "concept": "relclauses",
+    "format": "WHY",
+    "diff": 1175,
+    "prompt": "Kenapa \"in which\" pada \"The room in which we met was cold.\" bisa diganti \"where\"?",
+    "options": [
+      "Karena keduanya menyatakan tempat terjadinya \"we met\"",
+      "Karena \"which\" dan \"where\" berarti sama di kalimat mana pun",
+      "Karena \"met\" memerlukan objek (object) berupa benda"
+    ],
+    "answer": "Karena keduanya menyatakan tempat terjadinya \"we met\"",
+    "why": "Kalimat terpisahnya: \"We met in the room.\" Bagian \"in the room\" adalah keterangan tempat. Bagian itu bisa disambungkan dengan \"in which\" (lebih resmi) atau dengan satu kata \"where\" yang maknanya sudah mencakup \"in\".",
+    "whyWrong": {
+      "Karena \"which\" dan \"where\" berarti sama di kalimat mana pun": "Pada \"the room which we painted\", \"which\" adalah objek (object) dari \"painted\" dan tidak bisa ditukar begitu saja.",
+      "Karena \"met\" memerlukan objek (object) berupa benda": "\"We met\" sudah lengkap tanpa objek (object), dan benda sesudahnya bukan tuntutan kata kerja (verb) ini."
+    },
+    "context": "Pelatihan menulis laporan: instruktur menunjukkan dua gaya kalimat."
+  },
+  {
+    "concept": "relclauses",
+    "format": "WHY",
+    "diff": 1175,
+    "prompt": "Kenapa \"who runs our lab\" diapit koma pada \"Ms. Park, who runs our lab, is away today.\"?",
+    "options": [
+      "Karena nama \"Ms. Park\" sudah menunjuk orang tertentu, jadi klausa (clause) itu keterangan tambahan",
+      "Karena \"who\" umumnya memerlukan koma di depannya, siapa pun orangnya",
+      "Karena kalimat itu punya dua kata kerja (verb), \"runs\" dan \"is\""
+    ],
+    "answer": "Karena nama \"Ms. Park\" sudah menunjuk orang tertentu, jadi klausa (clause) itu keterangan tambahan",
+    "why": "Bandingkan \"The woman who runs our lab is away.\" Tanpa klausa (clause) itu, kita tidak tahu wanita yang mana, jadi tidak ada koma. \"Ms. Park\" sudah jelas orangnya; klausanya bisa dilepas tanpa mengaburkan siapa yang dimaksud. Inilah klausa relatif tambahan (non-defining relative clause).",
+    "whyWrong": {
+      "Karena \"who\" umumnya memerlukan koma di depannya, siapa pun orangnya": "\"The clerk who helped me is new\" ditulis tanpa koma walaupun memakai \"who\".",
+      "Karena kalimat itu punya dua kata kerja (verb), \"runs\" dan \"is\"": "\"The man who runs the shop is away\" juga punya dua kata kerja (verb) tetapi ditulis tanpa koma."
+    },
+    "context": "Laboratorium: staf menulis balasan otomatis untuk surel yang masuk."
+  },
+  {
+    "concept": "relclauses",
+    "format": "WHY",
+    "diff": 1075,
+    "prompt": "Kenapa dipakai \"who\" dan bukan \"whom\" pada \"The guest who arrived late missed dinner.\"?",
+    "options": [
+      "Karena kata itu menjadi subjek (subject) dari \"arrived\"",
+      "Karena \"the guest\" tunggal (singular), sedangkan \"whom\" dipakai untuk jamak (plural)",
+      "Karena \"whom\" dipakai untuk benda, bukan untuk orang"
+    ],
+    "answer": "Karena kata itu menjadi subjek (subject) dari \"arrived\"",
+    "why": "Bandingkan \"He arrived late.\" dengan \"We invited him.\" Bentuk \"who\" sejalan dengan \"he\" (pelaku), sedangkan \"whom\" sejalan dengan \"him\" (yang dikenai). Tamu itulah yang datang, jadi bentuknya \"who\".",
+    "whyWrong": {
+      "Karena \"the guest\" tunggal (singular), sedangkan \"whom\" dipakai untuk jamak (plural)": "\"Whom\" tidak bergantung pada jumlah; \"the guest whom we invited\" memakai \"whom\" untuk satu orang.",
+      "Karena \"whom\" dipakai untuk benda, bukan untuk orang": "\"Whom\" menunjuk orang, misalnya \"the client to whom I wrote\"."
+    },
+    "context": "Restoran hotel: pelayan baru belajar menulis catatan harian."
+  },
+  {
+    "concept": "relclauses",
+    "format": "WHY",
+    "diff": 1050,
+    "prompt": "Kenapa dipakai \"are\" dan bukan \"is\" pada \"The keys that are on the table belong to Mr. Cho.\"?",
+    "options": [
+      "Karena \"that\" mewakili \"the keys\", yang berbentuk jamak (plural)",
+      "Karena \"the table\" berada tepat sesudah kata kerja (verb) itu",
+      "Karena \"that\" umumnya diikuti \"are\", berapa pun jumlah bendanya"
+    ],
+    "answer": "Karena \"that\" mewakili \"the keys\", yang berbentuk jamak (plural)",
+    "why": "\"That\" bentuknya sama untuk satu benda maupun banyak benda, jadi lihat kata yang diterangkan (antecedent). \"The key that is on the table\" memakai \"is\"; \"the keys that are on the table\" memakai \"are\".",
+    "whyWrong": {
+      "Karena \"the table\" berada tepat sesudah kata kerja (verb) itu": "\"The table\" ikut kata depan (preposition) \"on\" sebagai keterangan tempat dan bentuknya pun tunggal (singular).",
+      "Karena \"that\" umumnya diikuti \"are\", berapa pun jumlah bendanya": "\"The box that is on the table\" memakai \"that\" bersama \"is\"."
+    },
+    "context": "Meja resepsionis: petugas menulis catatan untuk rekan giliran berikutnya."
+  },
+  {
+    "concept": "relclauses",
+    "format": "WHY",
+    "diff": 1075,
+    "prompt": "Kenapa \"The manager who approved the plan she resigned.\" salah?",
+    "options": [
+      "Karena \"the manager\" sudah menjadi subjek (subject) dari \"resigned\", jadi \"she\" mengulangnya",
+      "Karena \"who\" tidak bisa menerangkan \"the manager\"",
+      "Karena \"approved\" memerlukan kata depan (preposition) sebelum \"the plan\""
+    ],
+    "answer": "Karena \"the manager\" sudah menjadi subjek (subject) dari \"resigned\", jadi \"she\" mengulangnya",
+    "why": "Lepaskan klausa relatif (relative clause) itu: \"The manager she resigned.\" Terlihat ada dua subjek (subject) untuk satu kata kerja (verb). Bagian \"who approved the plan\" menyela di tengah; sesudahnya kalimat langsung lanjut: \"The manager who approved the plan resigned.\"",
+    "whyWrong": {
+      "Karena \"who\" tidak bisa menerangkan \"the manager\"": "\"Who\" menerangkan orang, dan manajer adalah orang, jadi pasangan ini wajar.",
+      "Karena \"approved\" memerlukan kata depan (preposition) sebelum \"the plan\"": "\"Approved\" bisa langsung diikuti hal yang disetujui, seperti \"approved the budget\"."
+    },
+    "context": "Bagian personalia: penyunting memeriksa rancangan pengumuman."
+  },
+  {
+    "concept": "relclauses",
+    "format": "WHY",
+    "diff": 1100,
+    "prompt": "Kenapa dipakai \"that\" dan bukan \"what\" pada \"The advice that he gave was useful.\"?",
+    "options": [
+      "Karena \"what\" sudah berarti \"hal yang\", jadi tidak bisa menerangkan kata benda (noun) \"the advice\"",
+      "Karena \"what\" adalah kata tanya (question word) yang khusus dipakai di awal pertanyaan",
+      "Karena \"gave\" memerlukan subjek (subject), dan \"that\" menjadi subjeknya"
+    ],
+    "answer": "Karena \"what\" sudah berarti \"hal yang\", jadi tidak bisa menerangkan kata benda (noun) \"the advice\"",
+    "why": "Bandingkan \"What he gave was useful.\" dengan \"The advice that he gave was useful.\" Pada kalimat pertama tidak ada kata benda (noun) di depan, karena \"what\" sudah memuatnya. Begitu ada \"the advice\", penyambungnya adalah kata ganti relatif (relative pronoun) seperti \"that\".",
+    "whyWrong": {
+      "Karena \"what\" adalah kata tanya (question word) yang khusus dipakai di awal pertanyaan": "\"What\" juga dipakai di luar pertanyaan, misalnya \"I know what he said.\"",
+      "Karena \"gave\" memerlukan subjek (subject), dan \"that\" menjadi subjeknya": "Subjek (subject) dari \"gave\" sudah ada, yaitu \"he\"."
+    },
+    "context": "Sesi bimbingan karyawan: peserta menulis ulasan singkat."
+  },
+  {
+    "concept": "relclauses",
+    "format": "WHY",
+    "diff": 1125,
+    "prompt": "Kenapa \"whose\" bisa dipakai pada \"The building whose roof leaks is empty.\"?",
+    "options": [
+      "Karena \"whose\" menyatakan hubungan milik untuk orang maupun benda",
+      "Karena \"whose\" di sini adalah bentuk lain dari \"who is\"",
+      "Karena \"whose\" menggantikan \"the building\" sebagai subjek (subject) dari \"leaks\""
+    ],
+    "answer": "Karena \"whose\" menyatakan hubungan milik untuk orang maupun benda",
+    "why": "Bandingkan \"His roof leaks.\" dan \"Its roof leaks.\" Keduanya menyatakan milik, dan di klausa relatif (relative clause) \"his\" maupun \"its\" sama-sama diganti \"whose\". Jadi \"the building whose roof leaks\" berarti bangunan yang atapnya bocor.",
+    "whyWrong": {
+      "Karena \"whose\" di sini adalah bentuk lain dari \"who is\"": "Bila dibuka menjadi \"the building who is roof leaks\", susunannya tidak bermakna.",
+      "Karena \"whose\" menggantikan \"the building\" sebagai subjek (subject) dari \"leaks\"": "Yang bocor adalah \"roof\", jadi subjek (subject) dari \"leaks\" bukan bangunannya."
+    },
+    "context": "Kantor properti: staf menyusun daftar gedung untuk calon penyewa."
+  },
+  {
+    "concept": "relclauses",
+    "format": "WHY",
+    "diff": 1100,
+    "prompt": "Kenapa \"The bus goes downtown stops here.\" salah?",
+    "options": [
+      "Karena \"goes\" tidak punya subjek (subject) sendiri yang menyambungkannya ke \"the bus\" sebagai keterangan",
+      "Karena \"goes\" seharusnya \"go\" untuk \"the bus\"",
+      "Karena \"downtown\" memerlukan \"to\" di depannya"
+    ],
+    "answer": "Karena \"goes\" tidak punya subjek (subject) sendiri yang menyambungkannya ke \"the bus\" sebagai keterangan",
+    "why": "Ada dua kata kerja (verb), \"goes\" dan \"stops\", tetapi baru satu subjek (subject), \"the bus\". Agar \"goes downtown\" menjadi keterangan, klausanya (clause) butuh kata ganti relatif (relative pronoun) sebagai subjek: \"The bus that goes downtown stops here.\"",
+    "whyWrong": {
+      "Karena \"goes\" seharusnya \"go\" untuk \"the bus\"": "\"The bus\" tunggal (singular), jadi akhiran -es pada \"goes\" sudah cocok.",
+      "Karena \"downtown\" memerlukan \"to\" di depannya": "\"Downtown\" di sini sudah berarti \"ke pusat kota\", seperti pada \"go downtown\"."
+    },
+    "context": "Halte di depan kantor: petugas menyunting tulisan untuk papan petunjuk."
+  },
+  {
+    "concept": "relclauses",
+    "format": "WHY",
+    "diff": 1200,
+    "prompt": "Kenapa dipakai \"whom\" dan bukan \"them\" pada \"We hired two clerks, both of whom are from Daegu.\"?",
+    "options": [
+      "Karena bagian sesudah koma harus disambungkan ke \"two clerks\", dan \"them\" tidak bisa menyambungkan",
+      "Karena \"them\" dipakai untuk benda, sedangkan \"clerks\" adalah orang",
+      "Karena \"both of\" tidak bisa diikuti kata ganti (pronoun) seperti \"them\""
+    ],
+    "answer": "Karena bagian sesudah koma harus disambungkan ke \"two clerks\", dan \"them\" tidak bisa menyambungkan",
+    "why": "\"Both of them are from Daegu.\" adalah kalimat yang berdiri sendiri, dan dua kalimat umumnya tidak cukup dipisah koma saja. \"Whom\" menggantikan \"them\" sekaligus menjadi penyambung, sehingga bagian itu berubah menjadi klausa relatif (relative clause).",
+    "whyWrong": {
+      "Karena \"them\" dipakai untuk benda, sedangkan \"clerks\" adalah orang": "\"Them\" lazim dipakai untuk orang juga, misalnya \"I met them yesterday.\"",
+      "Karena \"both of\" tidak bisa diikuti kata ganti (pronoun) seperti \"them\"": "\"Both of them\" adalah susunan yang wajar, misalnya \"Both of them speak English.\""
+    },
+    "context": "Bagian personalia: manajer menyunting laporan perekrutan bulanan."
+  },
+  {
+    "concept": "relclauses",
+    "format": "WHY",
+    "diff": 1175,
+    "prompt": "Kenapa \"The shop where I work at is closed.\" dianggap keliru dalam tulisan resmi?",
+    "options": [
+      "Karena \"where\" sudah memuat makna \"at\", jadi \"at\" di belakang berlebihan",
+      "Karena \"work\" tidak bisa disertai keterangan tempat",
+      "Karena \"the shop\" adalah benda, bukan tempat"
+    ],
+    "answer": "Karena \"where\" sudah memuat makna \"at\", jadi \"at\" di belakang berlebihan",
+    "why": "Bandingkan \"the shop at which I work\" dengan \"the shop where I work\". \"Where\" menggantikan \"at which\" sekaligus, sehingga kata depan (preposition) itu tidak perlu ditulis lagi di ujung klausa (clause).",
+    "whyWrong": {
+      "Karena \"work\" tidak bisa disertai keterangan tempat": "\"I work in a bank\" menunjukkan bahwa \"work\" biasa disertai tempat.",
+      "Karena \"the shop\" adalah benda, bukan tempat": "Toko adalah tempat orang bekerja dan berbelanja, jadi ia bisa diterangkan sebagai tempat."
+    },
+    "context": "Pusat perbelanjaan: karyawan menulis pengumuman untuk pelanggan."
+  }
+]

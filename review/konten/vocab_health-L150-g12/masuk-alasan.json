@@ -1,0 +1,63 @@
+[
+  {
+    "n": 1,
+    "h": "32e1246976df788f",
+    "concept": "vocab_health",
+    "format": "LISTEN",
+    "prompt": "Dengarkan, lalu pilih kalimat yang kamu dengar.",
+    "options": [
+      "Please read the description first.",
+      "Please read the prescription first."
+    ],
+    "answer": "Please read the prescription first.",
+    "why": "Kata yang terdengar dimulai dengan bunyi pr, yaitu prescription (resep obat). Prescription adalah catatan dari tenaga medis tentang obat yang boleh diambil, jadi catatan itulah yang harus dibaca dulu.",
+    "whyWrong": {
+      "Please read the description first.": "Description (keterangan atau gambaran) dimulai dengan bunyi d, dan bunyi itu tidak terdengar di sini. Kalimat ini membicarakan tulisan yang menjelaskan ciri sesuatu."
+    },
+    "context": "Di apotek: seorang pegawai berbicara kepada rekannya.",
+    "say": "Please read the prescription first.",
+    "part": 2
+  },
+  {
+    "n": 2,
+    "h": "cbd80be9ac689dec",
+    "concept": "vocab_health",
+    "format": "LISTEN",
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "options": [
+      "Yes, he is a serious student.",
+      "The insurance card is in my bag.",
+      "No, it's just a small cut."
+    ],
+    "answer": "No, it's just a small cut.",
+    "why": "Injury (cedera) adalah luka pada tubuh, dan serious di sini berarti parah. No, it's just a small cut (Tidak, itu sekadar luka gores kecil) menjawab bahwa cederanya tidak parah.",
+    "whyWrong": {
+      "Yes, he is a serious student.": "Artinya \"Ya, dia murid yang tekun.\" Kata serious terdengar lagi, tetapi di sini menggambarkan sifat seorang murid. Yang ditanyakan adalah keadaan sebuah injury (cedera).",
+      "The insurance card is in my bag.": "Artinya \"Kartu asuransinya ada di tas saya.\" Bunyi awal insurance dekat dengan injury (cedera), tetapi kalimat ini menyebutkan letak kartu dan tidak menjawab seberapa parah cederanya."
+    },
+    "context": "Di tempat kerja: dua karyawan membicarakan kecelakaan kecil di gudang.",
+    "say": "Is the injury serious?",
+    "part": 2
+  },
+  {
+    "n": 3,
+    "h": "b508ac34dc24c940",
+    "concept": "vocab_health",
+    "format": "LISTEN",
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "options": [
+      "Two tablets after dinner.",
+      "On the left side of the shelf.",
+      "It makes some people sleepy."
+    ],
+    "answer": "It makes some people sleepy.",
+    "why": "Side effects (efek samping) adalah akibat lain dari obat di luar tujuan utamanya, dan medication berarti obat. It makes some people sleepy (Obat ini membuat sebagian orang mengantuk) menyebutkan satu akibat seperti itu.",
+    "whyWrong": {
+      "Two tablets after dinner.": "Artinya \"Dua tablet sesudah makan malam.\" Ini menyebutkan jumlah dan waktu minum obat, jadi cocok untuk pertanyaan tentang cara memakainya. Yang ditanyakan adalah side effects (efek samping).",
+      "On the left side of the shelf.": "Artinya \"Di sisi kiri rak.\" Kata side terdengar lagi, tetapi di sini artinya sisi sebuah tempat. Pada side effects (efek samping), side berarti sampingan."
+    },
+    "context": "Di apotek: seorang pembeli bertanya kepada apoteker.",
+    "say": "What are the side effects of this medication?",
+    "part": 2
+  }
+]

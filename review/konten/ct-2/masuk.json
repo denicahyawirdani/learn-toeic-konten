@@ -1,0 +1,735 @@
+[
+  {
+    "n": 1,
+    "h": "6e47e463bced3a49",
+    "format": "MCQ",
+    "prompt": "Di kalimat \"The kitchen has six plates, a knife, and some rice.\", kata mana yang merupakan kata benda tak terhitung (uncountable noun)?",
+    "context": "Di restoran: seorang koki baru membaca daftar isi dapur.",
+    "options": [
+      "kitchen",
+      "rice",
+      "knife",
+      "plates"
+    ]
+  },
+  {
+    "n": 2,
+    "h": "37f4adfdefe0cfc4",
+    "format": "MCQ",
+    "prompt": "Di kalimat \"The store sells jewelry, bread, and hats.\", kata mana yang merupakan kata benda terhitung (countable noun)?",
+    "context": "Di pusat perbelanjaan: seorang pegawai menjelaskan isi tokonya kepada pengunjung.",
+    "options": [
+      "jewelry",
+      "hats",
+      "bread"
+    ]
+  },
+  {
+    "n": 3,
+    "h": "ac9c93924c2000f5",
+    "format": "MCQ",
+    "prompt": "The hotel needs new ____ for the lobby.",
+    "context": "Di hotel: manajer berbicara dengan bagian pembelian.",
+    "options": [
+      "furniture",
+      "furnitures",
+      "chair"
+    ]
+  },
+  {
+    "n": 4,
+    "h": "3d7bb05f6b237deb",
+    "format": "MCQ",
+    "prompt": "The ____ is bad near the airport.",
+    "context": "Di taksi: pengemudi berbicara dengan penumpang yang membawa koper.",
+    "options": [
+      "traffics",
+      "cars",
+      "traffic"
+    ]
+  },
+  {
+    "n": 5,
+    "h": "265a1a4880970267",
+    "format": "MCQ",
+    "prompt": "Each guest gets a ____ of water.",
+    "context": "Di ruang seminar: panitia menyiapkan meja untuk para tamu.",
+    "options": [
+      "bottles",
+      "bottle",
+      "slice"
+    ]
+  },
+  {
+    "n": 6,
+    "h": "e509dc0d63eb26b8",
+    "format": "MCQ",
+    "prompt": "The secretary needs a ____ of paper for a short note.",
+    "context": "Di kantor hukum: telepon berdering dan seorang pegawai ingin mencatat pesan.",
+    "options": [
+      "sheets",
+      "cup",
+      "sheet"
+    ]
+  },
+  {
+    "n": 7,
+    "h": "5e90af6d61879aae",
+    "format": "MCQ",
+    "prompt": "The passenger has some ____ in the taxi.",
+    "context": "Di depan stasiun: seorang petugas membantu orang yang baru turun dari kereta.",
+    "options": [
+      "baggage",
+      "suitcase",
+      "baggages"
+    ]
+  },
+  {
+    "n": 8,
+    "h": "4fc7801a77602625",
+    "format": "MCQ",
+    "prompt": "The news from the main office ____ good.",
+    "context": "Di kantor cabang: seorang pegawai menutup telepon lalu menoleh ke rekannya.",
+    "options": [
+      "are",
+      "is",
+      "am"
+    ]
+  },
+  {
+    "n": 9,
+    "h": "66ed9b5a6ed54ecc",
+    "format": "MCQ",
+    "prompt": "The worker needs ____ for the new wall.",
+    "context": "Di lokasi proyek: seorang mandor menelepon toko bangunan.",
+    "options": [
+      "cements",
+      "cement",
+      "a cement"
+    ]
+  },
+  {
+    "n": 10,
+    "h": "763158d670fda1e5",
+    "format": "MCQ",
+    "prompt": "There are some ____ in the drawer.",
+    "context": "Di kantor asuransi: pegawai baru bertanya letak perlengkapan.",
+    "options": [
+      "envelopes",
+      "mail",
+      "envelope",
+      "stationery"
+    ]
+  },
+  {
+    "n": 11,
+    "h": "1f4b60d186b84c7b",
+    "format": "WHY",
+    "prompt": "Kenapa \"a coin\" benar, tetapi \"a money\" salah?",
+    "context": "Di bank: seorang petugas magang membandingkan dua catatan di bukunya.",
+    "options": [
+      "Karena uang jumlahnya lebih dari satu, jadi bentuknya two money",
+      "Karena coin dihitung satu per satu, sedangkan money menamai uang secara umum",
+      "Karena money harus memakai an, bukan a"
+    ]
+  },
+  {
+    "n": 12,
+    "h": "58f2a062c292955a",
+    "format": "WHY",
+    "prompt": "Seorang tamu membawa empat koper. Kenapa kalimatnya \"The luggage is heavy.\", bukan \"The luggage are heavy.\"?",
+    "context": "Di hotel: dua petugas penerima tamu membicarakan catatan tentang barang bawaan.",
+    "options": [
+      "Karena luggage menamai semua kopernya sebagai satu kumpulan yang tak terhitung",
+      "Karena pemilik kopernya hanya satu orang",
+      "Karena luggage berarti satu koper saja"
+    ]
+  },
+  {
+    "n": 13,
+    "h": "2b7d9904d7401524",
+    "format": "WHY",
+    "prompt": "Kenapa di \"two cups of tea\" akhiran -s ada di cups, bukan di tea?",
+    "context": "Di kantin kantor: seorang pegawai menulis pesanan minuman untuk rapat.",
+    "options": [
+      "Karena akhiran -s dipasang di kata yang letaknya tepat sesudah angka",
+      "Karena yang dihitung cangkirnya, sedangkan tea di sini tak terhitung",
+      "Karena tea tidak pernah bisa diberi -s dalam arti apa pun"
+    ]
+  },
+  {
+    "n": 14,
+    "h": "673d4193cf1e779a",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"The manager buys some furnitures for the office.\"",
+    "context": "Di perusahaan perangkat lunak: seorang staf membaca ulang laporan belanja.",
+    "options": [
+      "for the office",
+      "buys",
+      "furnitures",
+      "The manager"
+    ]
+  },
+  {
+    "n": 15,
+    "h": "f07bd7519cbecfa7",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"The teacher has an advice for the new students.\"",
+    "context": "Di pusat kursus: seorang staf memeriksa catatan harian sebelum mengirimnya.",
+    "options": [
+      "The teacher",
+      "an advice",
+      "for the new students",
+      "has"
+    ]
+  },
+  {
+    "n": 16,
+    "h": "fdf817737326b085",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"The waiter brings three bottle of water to the table.\"",
+    "context": "Di restoran: penyelia membaca catatan pelayanan makan siang.",
+    "options": [
+      "The waiter",
+      "three bottle",
+      "to the table",
+      "of water"
+    ]
+  },
+  {
+    "n": 17,
+    "h": "ab816b36ae27b0a1",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: perangkat lunak di laptop itu baru.",
+    "context": "Di ruang teknisi: seorang pegawai mengambil komputernya.",
+    "options": [
+      "The software on the laptop is new.",
+      "The softwares on the laptop are new.",
+      "The software on the laptop are new."
+    ]
+  },
+  {
+    "n": 18,
+    "h": "fc54bb062aa23706",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: petugas itu memerlukan bantuan.",
+    "context": "Di kantor pos: antrean di meja layanan sudah panjang.",
+    "options": [
+      "The clerk needs some helps.",
+      "The clerk needs a help.",
+      "The clerk needs some help."
+    ]
+  },
+  {
+    "n": 19,
+    "h": "96ad9b170ed4c9b9",
+    "format": "MCQ",
+    "prompt": "The cashier has a new ____ at the airport.",
+    "context": "Di kafe dekat terminal: dua teman lama saling bertukar kabar.",
+    "options": [
+      "work",
+      "jobs",
+      "job"
+    ]
+  },
+  {
+    "n": 20,
+    "h": "298db6375c3f03a7",
+    "format": "MCQ",
+    "prompt": "The mechanic has ____ to do this afternoon.",
+    "context": "Di bengkel: seorang pelanggan bertanya apakah mobilnya bisa diperiksa hari ini.",
+    "options": [
+      "a work",
+      "work",
+      "works",
+      "job"
+    ]
+  },
+  {
+    "n": 21,
+    "h": "8bc26d31f8442700",
+    "format": "MCQ",
+    "prompt": "The hotel has five ____ of clothing from this guest.",
+    "context": "Di bagian binatu hotel: seorang petugas mengisi formulir.",
+    "options": [
+      "cups",
+      "item",
+      "items",
+      "loaves"
+    ]
+  },
+  {
+    "n": 22,
+    "h": "43d66b60de6e7b21",
+    "format": "MCQ",
+    "prompt": "The chef needs three ____ of bread for the breakfast table.",
+    "context": "Di dapur hotel: persiapan untuk besok pagi baru dimulai.",
+    "options": [
+      "loaves",
+      "loaf",
+      "sheets",
+      "bottles"
+    ]
+  },
+  {
+    "n": 23,
+    "h": "fb1a817a451404df",
+    "format": "MCQ",
+    "prompt": "Is there ____ mail for Ms. Lee?",
+    "context": "Di meja resepsionis: seorang asisten datang mengambil kiriman untuk atasannya.",
+    "options": [
+      "a",
+      "any",
+      "two"
+    ]
+  },
+  {
+    "n": 24,
+    "h": "3b3b3af8b569fa54",
+    "format": "MCQ",
+    "prompt": "There isn't any new ____ in the store this week.",
+    "context": "Di toserba: seorang pelanggan tetap bertanya kepada petugas toko.",
+    "options": [
+      "merchandise",
+      "jackets",
+      "merchandises"
+    ]
+  },
+  {
+    "n": 25,
+    "h": "cdd512d1e7915ac3",
+    "format": "MCQ",
+    "prompt": "The ____ are in the hall.",
+    "context": "Di pusat konferensi: panitia menjawab pertanyaan petugas kebersihan.",
+    "options": [
+      "chair",
+      "furniture",
+      "chairs",
+      "equipment"
+    ]
+  },
+  {
+    "n": 26,
+    "h": "44096069203a71bf",
+    "format": "MCQ",
+    "prompt": "The machinery in the factory ____ old.",
+    "context": "Di kawasan industri: seorang insinyur menjelaskan kondisi pabrik kepada calon pembeli.",
+    "options": [
+      "be",
+      "is",
+      "are"
+    ]
+  },
+  {
+    "n": 27,
+    "h": "493951ffe9411fdf",
+    "format": "MCQ",
+    "prompt": "The visitor has a ____ about the tour.",
+    "context": "Di museum: pemandu melihat seseorang mengangkat tangan.",
+    "options": [
+      "feedback",
+      "questions",
+      "question",
+      "information"
+    ]
+  },
+  {
+    "n": 28,
+    "h": "6a8c529c9b473a01",
+    "format": "MCQ",
+    "prompt": "The new clerk gets useful ____ from the manager.",
+    "context": "Di perusahaan ekspor: rapat mingguan antara atasan dan stafnya baru selesai.",
+    "options": [
+      "feedbacks",
+      "comment",
+      "feedback",
+      "suggestion"
+    ]
+  },
+  {
+    "n": 29,
+    "h": "d2b7478fd0115d0e",
+    "format": "MCQ",
+    "prompt": "The clinic has ____ new equipment.",
+    "context": "Di pertemuan kota: seorang dokter bercerita tentang tempat kerjanya.",
+    "options": [
+      "three",
+      "a",
+      "some",
+      "these"
+    ]
+  },
+  {
+    "n": 30,
+    "h": "130bf998cbf34fea",
+    "format": "MCQ",
+    "prompt": "The travel agent gives the tourists ____.",
+    "context": "Di agen perjalanan: rombongan akan berangkat besok pagi.",
+    "options": [
+      "useful informations",
+      "useful information",
+      "a useful information"
+    ]
+  },
+  {
+    "n": 31,
+    "h": "92e5071dad086fd9",
+    "format": "MCQ",
+    "prompt": "Two bottles of milk ____ on the counter.",
+    "context": "Di kafe: pemilik menanyakan persediaan kepada pegawainya.",
+    "options": [
+      "are",
+      "is",
+      "am"
+    ]
+  },
+  {
+    "n": 32,
+    "h": "b9c4c1bec2fdf746",
+    "format": "MCQ",
+    "prompt": "The guest wants a ____ from the hotel store.",
+    "context": "Di toko di dalam hotel: seorang petugas mencari hadiah untuk pembeli.",
+    "options": [
+      "clothing",
+      "jewelry",
+      "hats",
+      "jacket"
+    ]
+  },
+  {
+    "n": 33,
+    "h": "a4db62e773f40884",
+    "format": "WHY",
+    "prompt": "Artinya mirip, tetapi kenapa \"a suggestion\" benar dan \"an advice\" salah?",
+    "context": "Di ruang pelatihan: seorang peserta mengangkat tangan sesudah membaca contoh di papan.",
+    "options": [
+      "Karena advice diawali huruf vokal, jadi tidak boleh memakai an",
+      "Karena advice adalah bentuk jamak dari suggestion",
+      "Karena suggestion terhitung, sedangkan advice tak terhitung"
+    ]
+  },
+  {
+    "n": 34,
+    "h": "350d24039ef0ada9",
+    "format": "WHY",
+    "prompt": "Kenapa \"The goods are in the warehouse.\" memakai are, tetapi \"The merchandise is in the warehouse.\" memakai is?",
+    "context": "Di perusahaan logistik: dua pegawai membandingkan dua laporan harian.",
+    "options": [
+      "Karena goods berarti banyak barang, sedangkan merchandise berarti satu barang",
+      "Karena goods tak terhitung, sedangkan merchandise terhitung",
+      "Karena goods berbentuk jamak, sedangkan merchandise tak terhitung"
+    ]
+  },
+  {
+    "n": 35,
+    "h": "b955f875339fd26e",
+    "format": "WHY",
+    "prompt": "Kenapa chairs memakai -s di \"There aren't any chairs in the room.\", tetapi furniture tanpa -s di \"There isn't any furniture in the room.\"?",
+    "context": "Di gedung kantor yang baru disewa: dua staf memeriksa ruangan dan membaca catatan pemilik.",
+    "options": [
+      "Karena any hanya bisa diikuti kata jamak, jadi kalimat kedua sebenarnya salah",
+      "Karena di kalimat kedua hanya satu perabot yang tidak ada",
+      "Karena sesudah any kata terhitung berbentuk jamak, sedangkan kata tak terhitung tetap tanpa -s"
+    ]
+  },
+  {
+    "n": 36,
+    "h": "be15227c854792b7",
+    "format": "WHY",
+    "prompt": "News berakhir -s. Kenapa kalimatnya \"The news is on page two.\", bukan \"The news are on page two.\"?",
+    "context": "Di kantor majalah: seorang penulis magang bertanya kepada editornya.",
+    "options": [
+      "Karena beritanya hanya satu",
+      "Karena is mengikuti page, yang berbentuk tunggal",
+      "Karena -s di news bukan penanda jamak, dan news tak terhitung"
+    ]
+  },
+  {
+    "n": 37,
+    "h": "bf9dc3b7110cb4de",
+    "format": "WHY",
+    "prompt": "Coffee sering tak terhitung (uncountable). Kenapa \"two coffees\" bisa benar saat memesan di kafe?",
+    "context": "Di kafe bandara: seorang pelayan baru mendengarkan pesanan lalu melihat buku panduannya.",
+    "options": [
+      "Karena yang dimaksud dua cangkir kopi, jadi pesanannya bisa dihitung",
+      "Karena semua kata tak terhitung boleh diberi -s bila ada angka di depannya",
+      "Karena kopi terbuat dari banyak biji yang bisa dihitung"
+    ]
+  },
+  {
+    "n": 38,
+    "h": "73125857eaec27e1",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"The driver puts two luggages in the van.\"",
+    "context": "Di hotel: petugas antar-jemput menulis laporan singkat.",
+    "options": [
+      "two luggages",
+      "puts",
+      "in the van",
+      "The driver"
+    ]
+  },
+  {
+    "n": 39,
+    "h": "a9b788eec7e5122a",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"The bank sends some informations to the clients.\"",
+    "context": "Di kantor pusat: seorang editor memeriksa kalimat untuk brosur.",
+    "options": [
+      "some informations",
+      "sends",
+      "to the clients",
+      "The bank"
+    ]
+  },
+  {
+    "n": 40,
+    "h": "301db1639f9eebf8",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"The secretary needs five sheets of papers for the report.\"",
+    "context": "Di kantor akuntan: seorang staf memeriksa daftar kebutuhan.",
+    "options": [
+      "needs",
+      "for the report",
+      "papers",
+      "five sheets"
+    ]
+  },
+  {
+    "n": 41,
+    "h": "4b2518a2064339dc",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"The hospital has a new equipment in room five.\"",
+    "context": "Di rumah sakit: bagian humas memeriksa kalimat untuk papan pengumuman.",
+    "options": [
+      "has",
+      "The hospital",
+      "in room five",
+      "a new equipment"
+    ]
+  },
+  {
+    "n": 42,
+    "h": "80985e6d94fb279f",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: tamu itu ingin tiga gelas air.",
+    "context": "Di restoran hotel: seorang pelayan menyampaikan pesanan ke dapur.",
+    "options": [
+      "The guest wants three glass of water.",
+      "The guest wants three glasses of waters.",
+      "The guest wants three glasses of water."
+    ]
+  },
+  {
+    "n": 43,
+    "h": "838b73b4cff9f434",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: tidak ada perabot kantor di toko itu.",
+    "context": "Di pusat perbelanjaan: petugas informasi menjawab pertanyaan seorang pengunjung.",
+    "options": [
+      "There isn't any office furniture in the store.",
+      "There aren't any office furnitures in the store.",
+      "There isn't an office furniture in the store."
+    ]
+  },
+  {
+    "n": 44,
+    "h": "87cd20296400630d",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: dua mesin di pabrik itu berisik.",
+    "context": "Di kantor pabrik: seorang penyelia menelepon bagian pemeliharaan.",
+    "options": [
+      "Two machineries in the factory are noisy.",
+      "Two machine in the factory are noisy.",
+      "Two machines in the factory are noisy."
+    ]
+  },
+  {
+    "n": 45,
+    "h": "8e9af05b061370ab",
+    "format": "TYPE",
+    "prompt": "Isi dengan is atau are: The furniture in the lobby ____ new.",
+    "context": "Di hotel yang baru direnovasi: manajer menyambut tamu dari kantor pusat."
+  },
+  {
+    "n": 46,
+    "h": "296ab527e6047935",
+    "format": "MCQ",
+    "prompt": "The lawyer gives the new clerk two ____.",
+    "context": "Di kantor hukum: percakapan di hari pertama kerja.",
+    "options": [
+      "pieces of advices",
+      "piece of advice",
+      "advices",
+      "pieces of advice"
+    ]
+  },
+  {
+    "n": 47,
+    "h": "452c18efd96c8d93",
+    "format": "MCQ",
+    "prompt": "The new ____ is expensive, but the old tools are cheap.",
+    "context": "Di pabrik mebel: bagian keuangan membahas daftar pembelian.",
+    "options": [
+      "machineries",
+      "machinery",
+      "equipments",
+      "machines"
+    ]
+  },
+  {
+    "n": 48,
+    "h": "8c3028874b6cf583",
+    "format": "MCQ",
+    "prompt": "The bank is next to a ____.",
+    "context": "Di pinggir jalan: seorang turis bertanya arah kepada petugas keamanan.",
+    "options": [
+      "furniture stores",
+      "furniture",
+      "stationery",
+      "furniture store"
+    ]
+  },
+  {
+    "n": 49,
+    "h": "2a851f6bbf193f62",
+    "format": "MCQ",
+    "prompt": "The information about the new flights ____ on the second page.",
+    "context": "Di meja layanan maskapai: seorang petugas menunjuk brosur di depannya.",
+    "options": [
+      "are",
+      "be",
+      "is"
+    ]
+  },
+  {
+    "n": 50,
+    "h": "bf980ea45271c13e",
+    "format": "MCQ",
+    "prompt": "Is there any ____ in the new office?",
+    "context": "Di gedung sewaan: calon penyewa berbicara dengan agen lewat telepon.",
+    "options": [
+      "chairs",
+      "furniture",
+      "furnitures"
+    ]
+  },
+  {
+    "n": 51,
+    "h": "6fb1ef19d67e99e8",
+    "format": "MCQ",
+    "prompt": "The company makes doors from ____ and steel.",
+    "context": "Di pameran bahan bangunan: seorang staf penjualan menjelaskan produknya.",
+    "options": [
+      "a glass",
+      "glasses",
+      "glass"
+    ]
+  },
+  {
+    "n": 52,
+    "h": "776845a998f18052",
+    "format": "MCQ",
+    "prompt": "The engineer has two suggestions and some ____ for the team.",
+    "context": "Di kantor proyek: ketua tim membuka rapat dengan tamu dari luar.",
+    "options": [
+      "advice",
+      "advices",
+      "question",
+      "idea"
+    ]
+  },
+  {
+    "n": 53,
+    "h": "1931a9336828e5c9",
+    "format": "MCQ",
+    "prompt": "One piece of luggage ____ in the bus, and two pieces are in the lobby.",
+    "context": "Di depan hotel: pemandu wisata menghitung barang rombongan sebelum berangkat.",
+    "options": [
+      "be",
+      "are",
+      "is"
+    ]
+  },
+  {
+    "n": 54,
+    "h": "44a812cc0d26113a",
+    "format": "WHY",
+    "prompt": "Furniture tak terhitung (uncountable). Kenapa \"a piece of furniture\" tetap memakai a?",
+    "context": "Di perusahaan pindahan: seorang pegawai baru membaca contoh isian formulir.",
+    "options": [
+      "Karena piece berarti pecahan, jadi perabotnya sudah tidak utuh",
+      "Karena a menghitung piece, satuan yang terhitung",
+      "Karena furniture menjadi terhitung sesudah of"
+    ]
+  },
+  {
+    "n": 55,
+    "h": "adaf187a327d1266",
+    "format": "WHY",
+    "prompt": "Kenapa \"The chef has experience in hotels.\" tanpa an, tetapi \"The dinner is a special experience.\" memakai a?",
+    "context": "Di restoran hotel: bagian promosi memeriksa dua kalimat untuk brosur.",
+    "options": [
+      "Karena yang pertama pengalaman kerja secara umum, sedangkan yang kedua satu kejadian yang dialami",
+      "Karena kata sifat di depan experience membuatnya selalu terhitung",
+      "Karena a menghitung special, bukan experience"
+    ]
+  },
+  {
+    "n": 56,
+    "h": "96db07c911c486f9",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"The factory has some new machineries, two trucks, and a large office.\"",
+    "context": "Di kawasan industri: seorang staf memeriksa teks untuk situs perusahaan.",
+    "options": [
+      "some new machineries",
+      "has",
+      "a large office",
+      "two trucks"
+    ]
+  },
+  {
+    "n": 57,
+    "h": "93ea5e64f5c2cd16",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"The traveler has a map, some mail, and a cash in the bag.\"",
+    "context": "Di bandara: petugas keamanan membaca ulang laporannya.",
+    "options": [
+      "some mail",
+      "in the bag",
+      "a map",
+      "a cash"
+    ]
+  },
+  {
+    "n": 58,
+    "h": "916ec5b28c735c2a",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: informasi di dua laporan itu sudah lama.",
+    "context": "Di kantor konsultan: seorang analis berbicara dengan ketua timnya.",
+    "options": [
+      "The information in the two reports is old.",
+      "The information in the two reports are old.",
+      "The informations in the two reports are old."
+    ]
+  },
+  {
+    "n": 59,
+    "h": "1c3b9db6461b146b",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: petugas keamanan itu punya dua pekerjaan, di bank dan di hotel.",
+    "context": "Di ruang istirahat pegawai: dua rekan membicarakan jadwal temannya.",
+    "options": [
+      "The guard has two works, at a bank and at a hotel.",
+      "The guard has two jobs, at a bank and at a hotel.",
+      "The guard has two job, at a bank and at a hotel."
+    ]
+  },
+  {
+    "n": 60,
+    "h": "fdbf5506a0955133",
+    "format": "TYPE",
+    "prompt": "Isi dengan is atau are: The news about the two hotels ____ bad.",
+    "context": "Di kantor investasi: seorang manajer membaca pesan dari rekannya."
+  }
+]

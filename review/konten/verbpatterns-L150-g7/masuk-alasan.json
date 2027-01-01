@@ -1,0 +1,242 @@
+[
+  {
+    "n": 1,
+    "h": "45d146ff0e6c7972",
+    "concept": "verbpatterns",
+    "format": "LISTEN",
+    "prompt": "Dengarkan, lalu pilih kalimat yang kamu dengar.",
+    "say": "Mr. Park wants us to leave early.",
+    "part": 2,
+    "options": [
+      "Mr. Park wants us to leave early.",
+      "Mr. Park wants to leave early."
+    ],
+    "answer": "Mr. Park wants us to leave early.",
+    "context": "Di kantor, dua rekan kerja membicarakan rencana sore ini.",
+    "why": "Di antara wants dan to leave terdengar us. Polanya want + objek (object, orang yang dikenai) + to + kata kerja dasar (base form). Karena ada us, yang diminta pulang lebih awal adalah kami, bukan Mr. Park sendiri.",
+    "whyWrong": {
+      "Mr. Park wants to leave early.": "Kalimat ini benar, tetapi sesudah wants langsung ada to leave, jadi Mr. Park sendiri yang ingin pulang lebih awal. Bunyi wants yang langsung disusul to tidak terdengar di kalimat yang diucapkan."
+    }
+  },
+  {
+    "n": 2,
+    "h": "cdcf694373bf5c6b",
+    "concept": "verbpatterns",
+    "format": "LISTEN",
+    "prompt": "Dengarkan, lalu pilih kalimat yang kamu dengar.",
+    "say": "Ms. Diaz is looking for the new contract.",
+    "part": 2,
+    "options": [
+      "Ms. Diaz is looking at the new contract.",
+      "Ms. Diaz is looking for the new contract."
+    ],
+    "answer": "Ms. Diaz is looking for the new contract.",
+    "context": "Di ruang kerja, seorang staf menjelaskan kegiatan rekannya.",
+    "why": "Kata kecil sesudah looking adalah for. Look for berarti mencari, jadi Ms. Diaz sedang mencari kontraknya. Preposisi (preposition, kata kecil seperti for dan at) sesudah kata kerja (verb) ini ikut menentukan artinya.",
+    "whyWrong": {
+      "Ms. Diaz is looking at the new contract.": "Look at berarti melihat atau memperhatikan, jadi di sini kontraknya sudah ada di depan Ms. Diaz. Kalimatnya benar, tetapi bunyi at tidak terdengar sesudah looking."
+    }
+  },
+  {
+    "n": 3,
+    "h": "0d2e913ac50e08a7",
+    "concept": "verbpatterns",
+    "format": "LISTEN",
+    "prompt": "Dengarkan, lalu pilih kalimat yang kamu dengar.",
+    "say": "The teacher let us stay longer.",
+    "part": 2,
+    "options": [
+      "The teacher let us stay longer.",
+      "The teacher made us stay longer."
+    ],
+    "answer": "The teacher let us stay longer.",
+    "context": "Seorang peserta kursus bercerita tentang kelasnya kemarin.",
+    "why": "Kata kerja (verb) yang terdengar sesudah teacher adalah let, artinya membiarkan atau mengizinkan. Polanya let + objek (object) + kata kerja dasar (base form): us, lalu stay tanpa to.",
+    "whyWrong": {
+      "The teacher made us stay longer.": "Made us stay berarti guru itu menyuruh atau memaksa kami tinggal. Susunannya juga benar karena make diikuti us dan stay tanpa to, tetapi kata made tidak terdengar."
+    }
+  },
+  {
+    "n": 4,
+    "h": "f43f9e8cef7fc1b6",
+    "concept": "verbpatterns",
+    "format": "LISTEN",
+    "prompt": "Dengarkan, lalu pilih kalimat yang kamu dengar.",
+    "say": "I'll have the technician fix the printer.",
+    "part": 2,
+    "options": [
+      "I'll ask the technician to fix the printer.",
+      "I'll have the technician fix the printer."
+    ],
+    "answer": "I'll have the technician fix the printer.",
+    "context": "Di kantor, seorang pegawai menanggapi keluhan rekannya.",
+    "why": "Yang terdengar have the technician fix, tanpa to di depan fix. Have di sini berarti menyuruh atau mengatur agar seseorang melakukan sesuatu. Polanya have + orang + kata kerja dasar (base form).",
+    "whyWrong": {
+      "I'll ask the technician to fix the printer.": "Ask memakai pola orang + to + kata kerja dasar (base form), jadi to fix di sini benar. Namun, kata ask dan to tidak terdengar di kalimat yang diucapkan."
+    }
+  },
+  {
+    "n": 5,
+    "h": "2c07725fb4112948",
+    "concept": "verbpatterns",
+    "format": "LISTEN",
+    "prompt": "Dengarkan, lalu pilih kalimat yang kamu dengar.",
+    "say": "The hotel's prices will rise in June.",
+    "part": 2,
+    "options": [
+      "The hotel's prices will rise in June.",
+      "The hotel will raise its prices in June."
+    ],
+    "answer": "The hotel's prices will rise in June.",
+    "context": "Dua staf agen perjalanan membahas sebuah hotel.",
+    "why": "Yang terdengar prices will rise, lalu langsung in June. Rise (naik) adalah kata kerja intransitif (intransitive verb), yaitu kata kerja yang tidak diikuti objek (object). Jadi harga menjadi subjek (subject), yaitu hal yang naik.",
+    "whyWrong": {
+      "The hotel will raise its prices in June.": "Raise (menaikkan) adalah kata kerja transitif (transitive verb), jadi diikuti objek (object), yaitu its prices. Kalimatnya benar, tetapi bunyi raise dan kata its tidak terdengar."
+    }
+  },
+  {
+    "n": 6,
+    "h": "d690b486b29d8602",
+    "concept": "verbpatterns",
+    "format": "LISTEN",
+    "prompt": "Dengarkan, lalu pilih kalimat yang kamu dengar.",
+    "say": "The two companies agreed on the plan.",
+    "part": 2,
+    "options": [
+      "The two companies agreed with the plan.",
+      "The two companies agreed on the plan."
+    ],
+    "answer": "The two companies agreed on the plan.",
+    "context": "Seorang pegawai bercerita tentang hasil sebuah rapat.",
+    "why": "Sesudah agreed terdengar on. Agree on berarti mencapai kesepakatan bersama tentang sesuatu, jadi kedua perusahaan menyepakati rencana itu. Preposisi (preposition) yang mengikuti kata kerja (verb) agree mengubah artinya.",
+    "whyWrong": {
+      "The two companies agreed with the plan.": "Agree with the plan berarti menganggap rencana itu baik atau sependapat dengannya. Kalimat ini wajar, tetapi kata with tidak terdengar sesudah agreed."
+    }
+  },
+  {
+    "n": 7,
+    "h": "7a6eb9c0cd78ca06",
+    "concept": "verbpatterns",
+    "format": "LISTEN",
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "say": "What makes the machine stop?",
+    "part": 2,
+    "options": [
+      "It makes plastic cups.",
+      "At the next bus stop.",
+      "The red button on the side."
+    ],
+    "answer": "The red button on the side.",
+    "context": "Di pabrik: seorang pegawai baru bertanya kepada rekannya.",
+    "why": "Pertanyaannya: apa yang membuat mesin itu berhenti? Polanya make + objek (object) + kata kerja dasar (base form): makes the machine stop. Tombol merah di sampingnya adalah hal yang bisa menghentikan mesin, jadi balasan ini menjawab what.",
+    "whyWrong": {
+      "It makes plastic cups.": "Di sini makes berarti memproduksi: mesin itu membuat gelas plastik. Yang ditanyakan adalah penyebab mesin berhenti, bukan hasil produksinya.",
+      "At the next bus stop.": "Balasan ini menyebut tempat, yaitu halte bus berikutnya. Kata stop memang terdengar lagi, tetapi di sini artinya halte, bukan berhenti."
+    }
+  },
+  {
+    "n": 8,
+    "h": "e7a919614f5abf68",
+    "concept": "verbpatterns",
+    "format": "LISTEN",
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "say": "Who are you waiting for?",
+    "part": 2,
+    "options": [
+      "A client from Osaka.",
+      "For about twenty minutes.",
+      "Next to the elevator."
+    ],
+    "answer": "A client from Osaka.",
+    "context": "Di lobi kantor: seorang resepsionis berbicara dengan seorang pegawai.",
+    "why": "Wait for berarti menunggu seseorang atau sesuatu. Di pertanyaan ini for tetap berada di akhir, dan who menanyakan orangnya. \"A client from Osaka\" (seorang klien dari Osaka) menyebut orang yang ditunggu.",
+    "whyWrong": {
+      "For about twenty minutes.": "Di sini for menunjukkan lamanya waktu, yaitu sekitar dua puluh menit. Balasan ini cocok untuk how long, bukan untuk who.",
+      "Next to the elevator.": "Balasan ini menyebut tempat, yaitu di sebelah lift. Tempat menjawab where, sedangkan pertanyaannya memakai who."
+    }
+  },
+  {
+    "n": 9,
+    "h": "fdc3dcc50b8ef1fe",
+    "concept": "verbpatterns",
+    "format": "LISTEN",
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "say": "Does the room price depend on the season?",
+    "part": 2,
+    "options": [
+      "No, he's an independent engineer.",
+      "Yes, it's higher in summer.",
+      "Yes, the soup is too salty."
+    ],
+    "answer": "Yes, it's higher in summer.",
+    "context": "Seorang calon tamu berbicara lewat telepon dengan pegawai hotel.",
+    "why": "Depend on berarti bergantung pada; on adalah preposisi (preposition) yang menyertai depend. Ditanyakan apakah harga kamar bergantung pada musim. \"It's higher in summer\" (lebih tinggi pada musim panas) menunjukkan bahwa harganya berubah menurut musim.",
+    "whyWrong": {
+      "No, he's an independent engineer.": "Balasan ini membicarakan pekerjaan seorang laki-laki: insinyur mandiri. Bunyi independent mirip depend, tetapi harga kamar tidak disinggung.",
+      "Yes, the soup is too salty.": "Balasan ini menilai rasa sup yang terlalu asin. Season memang bisa berarti membumbui, tetapi di pertanyaan ini artinya musim, dan yang dibahas harga kamar."
+    }
+  },
+  {
+    "n": 10,
+    "h": "30d5a591b126f549",
+    "concept": "verbpatterns",
+    "format": "LISTEN",
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "say": "Does your boss let you work from home?",
+    "part": 2,
+    "options": [
+      "Yes, her home is very big.",
+      "It's a short walk from the station.",
+      "Only on Fridays."
+    ],
+    "answer": "Only on Fridays.",
+    "context": "Saat makan siang: dua teman membicarakan pekerjaan mereka.",
+    "why": "Let you work berarti mengizinkan kamu bekerja; sesudah let ada objek (object) you, lalu kata kerja dasar (base form) work tanpa to. \"Only on Fridays\" berarti hanya pada hari Jumat, jadi izinnya ada tetapi terbatas.",
+    "whyWrong": {
+      "Yes, her home is very big.": "Balasan ini menggambarkan ukuran rumah bos itu. Kata home diulang, tetapi soal izin bekerja tidak ditanggapi walaupun kalimatnya diawali yes.",
+      "It's a short walk from the station.": "Balasan ini menyebut jarak suatu tempat dari stasiun. Bunyi walk mirip work, tetapi izin dari bos tidak disinggung."
+    }
+  },
+  {
+    "n": 11,
+    "h": "75e1ef4020a2a06f",
+    "concept": "verbpatterns",
+    "format": "LISTEN",
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "say": "Can you remind me to lock the storeroom?",
+    "part": 2,
+    "options": [
+      "Sure, I'll send you a message at five.",
+      "Yes, the lock is made of steel.",
+      "The store sells books and maps."
+    ],
+    "answer": "Sure, I'll send you a message at five.",
+    "context": "Di toko pada siang hari: dua pegawai sedang berbicara.",
+    "why": "Remind me to lock berarti mengingatkan saya untuk mengunci. Polanya remind + objek (object) + to + kata kerja dasar (base form). Penjawab setuju dan menyebut caranya: ia akan mengirim pesan pada pukul lima.",
+    "whyWrong": {
+      "Yes, the lock is made of steel.": "Di sini lock adalah kata benda (noun) yang berarti kunci atau gembok, dan balasan ini menyebut bahannya, yaitu baja. Permintaan untuk mengingatkan tidak ditanggapi.",
+      "The store sells books and maps.": "Balasan ini menyebut barang yang dijual sebuah toko. Bunyi store ada di dalam storeroom (gudang), tetapi permintaannya tentang mengingatkan seseorang."
+    }
+  },
+  {
+    "n": 12,
+    "h": "c790f481173f3a93",
+    "concept": "verbpatterns",
+    "format": "LISTEN",
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "say": "What do you usually discuss with the director?",
+    "part": 2,
+    "options": [
+      "About an hour, I think.",
+      "The budget for each project.",
+      "In the small meeting room."
+    ],
+    "answer": "The budget for each project.",
+    "context": "Di kantor: seorang pegawai baru berbicara dengan ketua timnya.",
+    "why": "Discuss (membahas) langsung diikuti hal yang dibahas tanpa about, dan what menanyakan hal itu. \"The budget for each project\" (anggaran tiap proyek) menyebut topik pembahasannya. Discuss adalah kata kerja transitif (transitive verb), yaitu kata kerja yang diikuti objek (object).",
+    "whyWrong": {
+      "About an hour, I think.": "Di sini about berarti sekitar, jadi balasan ini menyebut lamanya waktu, yaitu sekitar satu jam. Lama waktu menjawab how long, bukan what.",
+      "In the small meeting room.": "Balasan ini menyebut tempat, yaitu ruang rapat kecil. Tempat menjawab where, sedangkan yang ditanyakan adalah topiknya."
+    }
+  }
+]

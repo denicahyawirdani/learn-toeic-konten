@@ -1,0 +1,2454 @@
+{
+ "insight": [
+  {
+   "id": "frasa-klausa",
+   "title": "Frasa dan klausa (phrases and clauses)",
+   "topics": [
+    {
+     "id": "phrase-vs-clause",
+     "title": "Frasa dan klausa (phrases and clauses)",
+     "practice": "linkingwords",
+     "parts": [
+      5,
+      6
+     ],
+     "pages": [
+      {
+       "heading": "Dua potongan yang mirip",
+       "body": [
+        "Bandingkan \"the new manager\" dengan \"The new manager arrived.\" Yang pertama baru menyebut seseorang: manajer baru. Kamu masih menunggu, manajer baru itu kenapa? Yang kedua sudah memberi kabar: manajer baru itu tiba.",
+        "Potongan pertama disebut **frasa (phrase)**: beberapa kata yang bekerja sebagai satu kelompok, tetapi belum memberi kabar. Potongan kedua disebut **klausa (clause)**: kelompok kata yang sudah berisi pelaku dan tindakannya.",
+        "Hampir semua kalimat bahasa Inggris disusun dari dua bahan ini. Begitu kamu bisa membedakannya, kalimat yang panjang pun terlihat sebagai beberapa potongan kecil."
+       ],
+       "examples": [
+        {
+         "en": "The new manager arrived.",
+         "id": "Manajer baru itu tiba.",
+         "note": "\"The new manager\" saja adalah frasa. Setelah ditambah \"arrived\", jadilah klausa."
+        },
+        {
+         "en": "The meeting room is empty.",
+         "id": "Ruang rapat itu kosong.",
+         "note": "\"The meeting room\" hanya menyebut ruangan. Dengan \"is empty\", kita tahu keadaannya."
+        }
+       ]
+      },
+      {
+       "heading": "Pelaku dan tindakannya",
+       "body": [
+        "Untuk mengenali klausa, cari dua hal. Yang pertama adalah siapa atau apa yang dibicarakan. Bagian ini disebut **subjek (subject)**. Gampangnya, anggap saja ini \"pelakunya\".",
+        "Yang kedua adalah kata kerja yang menyatakan apa yang dilakukan atau dialami si pelaku. Bagian ini disebut **predikat (verb)**. Gampangnya, ini \"tindakannya\". Di buku ini, predikat ditulis (verb), karena isinya kata kerja yang menjadi inti klausa.",
+        "Tindakan di sini tidak harus berupa gerakan. Kata is, are, was, dan were juga berperan sebagai predikat, karena menghubungkan pelaku dengan keadaannya.",
+        "Di contoh, bagian lain juga diberi label. **Objek (object)** adalah sasaran tindakan. **Pelengkap (complement)** menyebut keadaan atau identitas pelaku setelah is, are, dan sejenisnya. **Keterangan (adverbial)** memberi tahu waktu, tempat, atau cara. Jangan tertukar dengan kata keterangan (adverb): adverb adalah jenis kata, sedangkan adverbial adalah tugas di kalimat, yang bisa diisi satu kata atau satu frasa. Untuk sekarang, cukup kenali namanya."
+       ],
+       "examples": [
+        {
+         "en": "Our supplier called this morning.",
+         "id": "Pemasok kita menelepon tadi pagi.",
+         "note": "Siapa yang dibicarakan? Our supplier. Apa yang dilakukannya? Called.",
+         "marks": [
+          {
+           "text": "Our supplier",
+           "role": "s"
+          },
+          {
+           "text": "called",
+           "role": "v"
+          },
+          {
+           "text": "this morning",
+           "role": "a"
+          }
+         ]
+        },
+        {
+         "en": "The invoices are ready.",
+         "id": "Faktur-faktur itu sudah siap.",
+         "note": "Tidak ada gerakan, tetapi \"are\" tetap menjadi predikatnya. \"ready\" adalah pelengkap, yaitu keadaan fakturnya.",
+         "marks": [
+          {
+           "text": "The invoices",
+           "role": "s"
+          },
+          {
+           "text": "are",
+           "role": "v"
+          },
+          {
+           "text": "ready",
+           "role": "c"
+          }
+         ]
+        },
+        {
+         "en": "She will send the contract tomorrow.",
+         "id": "Dia akan mengirim kontrak itu besok.",
+         "note": "Predikat bisa lebih dari satu kata: \"will send\" dihitung sebagai satu predikat. \"the contract\" adalah objek, \"tomorrow\" keterangan.",
+         "marks": [
+          {
+           "text": "She",
+           "role": "s"
+          },
+          {
+           "text": "will send",
+           "role": "v"
+          },
+          {
+           "text": "the contract",
+           "role": "o"
+          },
+          {
+           "text": "tomorrow",
+           "role": "a"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "heading": "Frasa: kelompok kata tanpa subjek dan predikat",
+       "body": [
+        "Frasa umumnya tidak punya pasangan subjek dan predikat di dalamnya. Ia hanya mengisi satu tempat di kalimat, misalnya sebagai pelaku, keterangan waktu, atau keterangan tempat.",
+        "Panjangnya tidak menentukan. \"The annual meeting of all regional sales managers\" terdiri dari delapan kata, tetapi tetap frasa: kita belum tahu ada apa dengan rapat itu.",
+        "Karena mengisi satu tempat, satu frasa umumnya bisa kamu ganti dengan satu kata. \"The annual meeting of all regional sales managers\" bisa diganti dengan \"it\"."
+       ],
+       "examples": [
+        {
+         "en": "The annual meeting of all regional sales managers starts at nine.",
+         "id": "Rapat tahunan semua manajer penjualan wilayah dimulai pukul sembilan.",
+         "note": "Delapan kata pertama adalah satu frasa yang menjadi pelaku. Tindakannya baru muncul di \"starts\".",
+         "marks": [
+          {
+           "text": "The annual meeting of all regional sales managers",
+           "role": "s"
+          },
+          {
+           "text": "starts",
+           "role": "v"
+          },
+          {
+           "text": "at nine",
+           "role": "a"
+          }
+         ]
+        },
+        {
+         "en": "It starts at nine.",
+         "id": "(Rapat) itu dimulai pukul sembilan.",
+         "note": "Frasa panjang tadi cukup diganti dengan satu kata: It.",
+         "marks": [
+          {
+           "text": "It",
+           "role": "s"
+          },
+          {
+           "text": "starts",
+           "role": "v"
+          },
+          {
+           "text": "at nine",
+           "role": "a"
+          }
+         ]
+        },
+        {
+         "en": "We met the client in the hotel lobby.",
+         "id": "Kami menemui klien itu di lobi hotel.",
+         "note": "\"in the hotel lobby\" adalah frasa yang memberi tahu tempat.",
+         "marks": [
+          {
+           "text": "We",
+           "role": "s"
+          },
+          {
+           "text": "met",
+           "role": "v"
+          },
+          {
+           "text": "the client",
+           "role": "o"
+          },
+          {
+           "text": "in the hotel lobby",
+           "role": "a"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "heading": "Klausa: ada pelaku, ada tindakan",
+       "body": [
+        "Klausa punya subjek dan predikat. Dua kata pun sudah cukup: \"Prices rose.\" Sebaliknya, delapan kata tanpa pasangan itu belum menjadi klausa.",
+        "Satu kalimat bisa berisi satu klausa, bisa juga lebih. Cara menghitungnya: hitung pasangan pelaku dan tindakannya. Dua pasangan umumnya berarti dua klausa. Kata yang menyambung keduanya, misalnya kata hubung (conjunction) so, diberi label **penghubung (connector)** di contoh.",
+        "Ada satu pengecualian yang sering kamu temui, yaitu kalimat perintah. Di \"Please sign the form\" pelakunya tidak ditulis, tetapi semua orang paham bahwa yang dimaksud adalah \"you\". Jadi, ini tetap klausa."
+       ],
+       "examples": [
+        {
+         "en": "Prices rose.",
+         "id": "Harga naik.",
+         "note": "Hanya dua kata, tetapi pasangannya lengkap.",
+         "marks": [
+          {
+           "text": "Prices",
+           "role": "s"
+          },
+          {
+           "text": "rose",
+           "role": "v"
+          }
+         ]
+        },
+        {
+         "en": "The flight was late, so we missed the meeting.",
+         "id": "Penerbangannya terlambat, jadi kami ketinggalan rapat.",
+         "note": "Ada dua pasangan: the flight + was, lalu we + missed. Jadi, ada dua klausa.",
+         "marks": [
+          {
+           "text": "The flight",
+           "role": "s"
+          },
+          {
+           "text": "was",
+           "role": "v"
+          },
+          {
+           "text": "late",
+           "role": "c"
+          },
+          {
+           "text": "so",
+           "role": "conj"
+          },
+          {
+           "text": "we",
+           "role": "s"
+          },
+          {
+           "text": "missed",
+           "role": "v"
+          },
+          {
+           "text": "the meeting",
+           "role": "o"
+          }
+         ]
+        },
+        {
+         "en": "Please sign the form.",
+         "id": "Tolong tanda tangani formulir itu.",
+         "note": "Pelakunya (you) tidak ditulis karena ini permintaan.",
+         "marks": [
+          {
+           "text": "sign",
+           "role": "v"
+          },
+          {
+           "text": "the form",
+           "role": "o"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "heading": "Kenapa bedanya penting",
+       "body": [
+        "Beberapa kata dalam bahasa Inggris memilih teman di belakangnya. Kata depan (preposition) seperti because of, during, dan despite umumnya diikuti frasa. Kata hubung (conjunction) seperti because, while, dan although umumnya diikuti klausa.",
+        "Artinya bisa hampir sama. \"Because of the rain\" dan \"because it rained\" sama-sama memberi alasan. Yang membedakan adalah bentuk di belakangnya: \"the rain\" itu frasa, sedangkan \"it rained\" itu klausa.",
+        "Ada juga kata yang bisa keduanya, misalnya after dan before: \"after lunch\" (frasa) dan \"after we ate\" (klausa).",
+        "Pola ini sering muncul di Part 5 TOEIC, yaitu bagian melengkapi kalimat. Jadi, saat ragu, lihat bagian sesudahnya: ada pasangan pelaku dan tindakan, atau tidak?"
+       ],
+       "examples": [
+        {
+         "en": "The event was canceled because of the rain.",
+         "id": "Acara itu dibatalkan karena hujan.",
+         "note": "Setelah \"because of\" hanya ada frasa: the rain.",
+         "marks": [
+          {
+           "text": "The event",
+           "role": "s"
+          },
+          {
+           "text": "was canceled",
+           "role": "v"
+          },
+          {
+           "text": "because of the rain",
+           "role": "a"
+          }
+         ]
+        },
+        {
+         "en": "The event was canceled because it rained.",
+         "id": "Acara itu dibatalkan karena hujan turun.",
+         "note": "Setelah \"because\" ada pelaku (it) dan tindakan (rained).",
+         "marks": [
+          {
+           "text": "The event",
+           "role": "s"
+          },
+          {
+           "text": "was canceled",
+           "role": "v"
+          },
+          {
+           "text": "because",
+           "role": "conj"
+          },
+          {
+           "text": "it",
+           "role": "s"
+          },
+          {
+           "text": "rained",
+           "role": "v"
+          }
+         ]
+        },
+        {
+         "en": "Please turn off your phone during the presentation.",
+         "id": "Tolong matikan ponselmu selama presentasi.",
+         "note": "\"during\" diikuti frasa: the presentation.",
+         "marks": [
+          {
+           "text": "turn off",
+           "role": "v"
+          },
+          {
+           "text": "your phone",
+           "role": "o"
+          },
+          {
+           "text": "during the presentation",
+           "role": "a"
+          }
+         ]
+        },
+        {
+         "en": "Please turn off your phone while she is speaking.",
+         "id": "Tolong matikan ponselmu sementara dia sedang berbicara.",
+         "note": "\"while\" di sini diikuti klausa: she + is speaking.",
+         "marks": [
+          {
+           "text": "turn off",
+           "role": "v"
+          },
+          {
+           "text": "your phone",
+           "role": "o"
+          },
+          {
+           "text": "while",
+           "role": "conj"
+          },
+          {
+           "text": "she",
+           "role": "s"
+          },
+          {
+           "text": "is speaking",
+           "role": "v"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "heading": "Jebakan: is dan are yang tertinggal",
+       "body": [
+        "Dalam bahasa Indonesia, \"Laporan itu siap\" sudah menjadi kalimat utuh tanpa kata kerja. Karena itu, pelajar Indonesia mudah menulis \"The report ready\".",
+        "Dalam bahasa Inggris, potongan itu belum menjadi klausa, karena predikatnya tidak ada. Kita perlu menambahkan is: \"The report is ready.\"",
+        "Hal yang sama terjadi pada tempat dan pekerjaan. \"Mereka di lobi\" menjadi \"They are in the lobby\", bukan \"They in the lobby\"."
+       ],
+       "examples": [
+        {
+         "en": "The report is ready.",
+         "id": "Laporan itu siap.",
+         "note": "\"is\" tidak terasa dalam terjemahannya, tetapi tanpa kata ini kalimatnya belum lengkap.",
+         "marks": [
+          {
+           "text": "The report",
+           "role": "s"
+          },
+          {
+           "text": "is",
+           "role": "v"
+          },
+          {
+           "text": "ready",
+           "role": "c"
+          }
+         ]
+        },
+        {
+         "en": "They are in the lobby.",
+         "id": "Mereka di lobi.",
+         "note": "\"are\" menjadi predikatnya, walaupun tidak diterjemahkan.",
+         "marks": [
+          {
+           "text": "They",
+           "role": "s"
+          },
+          {
+           "text": "are",
+           "role": "v"
+          },
+          {
+           "text": "in the lobby",
+           "role": "a"
+          }
+         ]
+        },
+        {
+         "en": "My brother is an accountant.",
+         "id": "Saudara laki-laki saya akuntan.",
+         "note": "Untuk pekerjaan pun, predikat \"is\" tetap diperlukan.",
+         "marks": [
+          {
+           "text": "My brother",
+           "role": "s"
+          },
+          {
+           "text": "is",
+           "role": "v"
+          },
+          {
+           "text": "an accountant",
+           "role": "c"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "heading": "Jebakan: ada kata kerja, tetapi bukan predikat",
+       "body": [
+        "\"The employees working in the warehouse\" terlihat seperti punya tindakan. Tetapi bentuk -ing yang berdiri sendiri, tanpa is, are, was, atau were, umumnya belum bisa menjadi predikat. Artinya baru \"karyawan yang bekerja di gudang\", jadi ini masih frasa.",
+        "Begitu juga to + bentuk dasar (base form), misalnya \"to meet the client\". Artinya \"untuk menemui klien\", dan pelakunya belum disebut. Di buku ini kita menyebutnya frasa.",
+        "Catatan kecil: di contoh kedua, bagian -ing diberi label **pewatas (modifier)**, yaitu bagian yang menjelaskan suatu kata benda (noun)."
+       ],
+       "examples": [
+        {
+         "en": "The employees are working in the warehouse.",
+         "id": "Para karyawan sedang bekerja di gudang.",
+         "note": "Dengan \"are\" di depan working, barulah ada predikat.",
+         "marks": [
+          {
+           "text": "The employees",
+           "role": "s"
+          },
+          {
+           "text": "are working",
+           "role": "v"
+          },
+          {
+           "text": "in the warehouse",
+           "role": "a"
+          }
+         ]
+        },
+        {
+         "en": "The employees working in the warehouse need new gloves.",
+         "id": "Karyawan yang bekerja di gudang memerlukan sarung tangan baru.",
+         "note": "Predikatnya adalah \"need\". Bagian \"working in the warehouse\" hanya menjelaskan karyawan yang mana.",
+         "marks": [
+          {
+           "text": "The employees",
+           "role": "s"
+          },
+          {
+           "text": "working in the warehouse",
+           "role": "m"
+          },
+          {
+           "text": "need",
+           "role": "v"
+          },
+          {
+           "text": "new gloves",
+           "role": "o"
+          }
+         ]
+        },
+        {
+         "en": "She flew to Singapore to meet the client.",
+         "id": "Dia terbang ke Singapura untuk menemui klien itu.",
+         "note": "Predikatnya adalah \"flew\". \"to meet the client\" hanya memberi tahu tujuannya.",
+         "marks": [
+          {
+           "text": "She",
+           "role": "s"
+          },
+          {
+           "text": "flew",
+           "role": "v"
+          },
+          {
+           "text": "to Singapore",
+           "role": "a"
+          },
+          {
+           "text": "to meet the client",
+           "role": "a"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "heading": "Ringkasan",
+       "body": [
+        "**Frasa (phrase)** adalah kelompok kata yang umumnya tidak punya pasangan subjek (subject) dan predikat (verb). Tugasnya mengisi satu tempat di kalimat.",
+        "**Klausa (clause)** punya subjek dan predikat, sependek apa pun. Pada kalimat perintah, subjek \"you\" umumnya tidak ditulis.",
+        "Saat membaca, tanyakan dua hal: siapa atau apa yang dibicarakan, dan mana kata kerja yang menjadi predikatnya? Kalau keduanya ada, itu klausa. Ingat juga bahwa bentuk -ing sendirian dan to + bentuk dasar belum menjadi predikat."
+       ],
+       "examples": [
+        {
+         "en": "After the training session, the participants received a certificate.",
+         "id": "Setelah sesi pelatihan, para peserta menerima sertifikat.",
+         "note": "\"After the training session\" adalah frasa. Klausanya dimulai dari \"the participants\".",
+         "marks": [
+          {
+           "text": "After the training session",
+           "role": "a"
+          },
+          {
+           "text": "the participants",
+           "role": "s"
+          },
+          {
+           "text": "received",
+           "role": "v"
+          },
+          {
+           "text": "a certificate",
+           "role": "o"
+          }
+         ]
+        },
+        {
+         "en": "After the session ended, the participants received a certificate.",
+         "id": "Setelah sesi itu berakhir, para peserta menerima sertifikat.",
+         "note": "Sekarang ada dua klausa. Kata \"after\" memang bisa diikuti frasa maupun klausa.",
+         "marks": [
+          {
+           "text": "After",
+           "role": "conj"
+          },
+          {
+           "text": "the session",
+           "role": "s"
+          },
+          {
+           "text": "ended",
+           "role": "v"
+          },
+          {
+           "text": "the participants",
+           "role": "s"
+          },
+          {
+           "text": "received",
+           "role": "v"
+          },
+          {
+           "text": "a certificate",
+           "role": "o"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "phrase-types",
+     "title": "Jenis frasa (types of phrases)",
+     "practice": "wordorder",
+     "parts": [
+      5,
+      7
+     ],
+     "pages": [
+      {
+       "heading": "Setiap frasa punya inti",
+       "body": [
+        "Bandingkan \"a very careful driver\" dengan \"very careful\". Keduanya kelompok kata, tetapi yang pertama menyebut orang, sedangkan yang kedua menyebut sifat.",
+        "Bedanya ada pada kata terpentingnya. Di \"a very careful driver\", kata terpentingnya adalah driver, sebuah kata benda (noun). Di \"very careful\", kata terpentingnya adalah careful, sebuah kata sifat (adjective). Kata terpenting ini disebut **inti (head)**.",
+        "Frasa (phrase), yaitu kelompok kata yang umumnya tanpa pasangan pelaku dan tindakan, punya beberapa jenis, dan ada lima yang paling sering kamu temui. Empat di antaranya diberi nama menurut intinya: frasa benda (noun phrase), frasa kata kerja (verb phrase), frasa sifat (adjective phrase), dan frasa keterangan (adverb phrase). Yang kelima, frasa depan (prepositional phrase), dikenali dari kata depan (preposition) yang membukanya. Kita lihat satu per satu."
+       ],
+       "examples": [
+        {
+         "en": "Mr. Tan is a very careful driver.",
+         "id": "Pak Tan adalah sopir yang sangat hati-hati.",
+         "note": "Inti dari \"a very careful driver\" adalah driver, jadi ini frasa benda."
+        },
+        {
+         "en": "Mr. Tan is very careful.",
+         "id": "Pak Tan sangat hati-hati.",
+         "note": "Inti dari \"very careful\" adalah careful, jadi ini frasa sifat."
+        }
+       ]
+      },
+      {
+       "heading": "Frasa benda (noun phrase)",
+       "body": [
+        "**Frasa benda (noun phrase)** berinti kata benda. Di depannya bisa ada kata sandang (article) seperti a dan the, kata sifat kepunyaan (possessive adjective) seperti our, jumlah, dan kata sifat. Di belakangnya bisa ada penjelasan tambahan.",
+        "Urutan yang umum adalah: a/the/our + kata sifat + kata benda. Contohnya \"our new office\".",
+        "Frasa benda sering menjadi pelaku dalam kalimat, yang disebut subjek (subject). Ia juga sering menjadi sasaran tindakan, yang disebut objek (object). Kata kerja di antara keduanya disebut predikat (verb)."
+       ],
+       "examples": [
+        {
+         "en": "Our new office has a large meeting room.",
+         "id": "Kantor baru kami punya ruang rapat yang besar.",
+         "note": "Ada dua frasa benda, dengan inti office dan room. Yang pertama pelaku, yang kedua objek.",
+         "marks": [
+          {
+           "text": "Our new office",
+           "role": "s"
+          },
+          {
+           "text": "has",
+           "role": "v"
+          },
+          {
+           "text": "a large meeting room",
+           "role": "o"
+          }
+         ]
+        },
+        {
+         "en": "Three experienced engineers inspected the bridge.",
+         "id": "Tiga insinyur berpengalaman memeriksa jembatan itu.",
+         "note": "Jumlah (three) dan kata sifat (experienced) berada di depan inti engineers.",
+         "marks": [
+          {
+           "text": "Three experienced engineers",
+           "role": "s"
+          },
+          {
+           "text": "inspected",
+           "role": "v"
+          },
+          {
+           "text": "the bridge",
+           "role": "o"
+          }
+         ]
+        },
+        {
+         "en": "The price of the ticket includes breakfast.",
+         "id": "Harga tiket itu sudah termasuk sarapan.",
+         "note": "Intinya adalah price. \"of the ticket\" menjelaskan harga apa.",
+         "marks": [
+          {
+           "text": "The price of the ticket",
+           "role": "s"
+          },
+          {
+           "text": "includes",
+           "role": "v"
+          },
+          {
+           "text": "breakfast",
+           "role": "o"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "heading": "Frasa kata kerja (verb phrase)",
+       "body": [
+        "**Frasa kata kerja (verb phrase)** berinti kata kerja utama (main verb), dengan atau tanpa **kata kerja bantu (auxiliary verb)** di depannya. Contoh kata kerja bantu adalah will, can, must, dan has.",
+        "Kata kerja bantu memberi tahu hal seperti waktu, kemungkinan, atau keharusan, sedangkan kata kerja utama di ujungnya membawa makna. Di \"will arrive\", kata will memberi tahu bahwa ini nanti, dan arrive memberi tahu apa yang terjadi.",
+        "Seluruh kelompok itu dibaca sebagai satu tindakan. Tugasnya di kalimat adalah menjadi predikat, yaitu bagian yang menyatakan apa yang dilakukan atau dialami si pelaku. Sebagian buku juga memasukkan kata-kata sesudahnya ke dalam frasa kata kerja, tetapi di sini kita hanya menghitung kata kerjanya.",
+        "Karena kata kerja bantu tidak wajib ada, satu kata pun bisa mengisi tempat ini. Di \"The package arrived\", isinya hanya arrived. Di \"The package is here\", isinya hanya is, yang kali ini menjadi kata kerja utama."
+       ],
+       "examples": [
+        {
+         "en": "The package will arrive on Friday.",
+         "id": "Paket itu akan tiba pada hari Jumat.",
+         "note": "Dua kata, satu tindakan: will arrive.",
+         "marks": [
+          {
+           "text": "The package",
+           "role": "s"
+          },
+          {
+           "text": "will arrive",
+           "role": "v"
+          },
+          {
+           "text": "on Friday",
+           "role": "a"
+          }
+         ]
+        },
+        {
+         "en": "The elevator has been repaired.",
+         "id": "Lift itu sudah diperbaiki.",
+         "note": "Kata kerja bantunya dua (has been), dan intinya repaired.",
+         "marks": [
+          {
+           "text": "The elevator",
+           "role": "s"
+          },
+          {
+           "text": "has been repaired",
+           "role": "v"
+          }
+         ]
+        },
+        {
+         "en": "Visitors must wear a badge.",
+         "id": "Pengunjung harus memakai tanda pengenal.",
+         "note": "\"must\" menyatakan keharusan, dan \"wear\" adalah tindakannya.",
+         "marks": [
+          {
+           "text": "Visitors",
+           "role": "s"
+          },
+          {
+           "text": "must wear",
+           "role": "v"
+          },
+          {
+           "text": "a badge",
+           "role": "o"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "heading": "Frasa sifat (adjective phrase)",
+       "body": [
+        "**Frasa sifat (adjective phrase)** berinti kata sifat. Kata penguat (intensifier) seperti very, quite, atau extremely bisa ditambahkan di depannya, misalnya \"very helpful\".",
+        "Ia menerangkan orang atau benda. Tempatnya umumnya ada dua: di depan kata benda (\"a very helpful guide\"), atau setelah is, are, was, dan sejenisnya (\"The guide was very helpful\"). Di tempat kedua ini, ia menjadi pelengkap (complement), yaitu bagian yang menyebut keadaan pelaku.",
+        "Beberapa kata sifat juga diikuti kelompok kata lain, misalnya \"responsible for the budget\" dan \"familiar with the software\". Seluruhnya tetap satu frasa sifat, karena intinya responsible dan familiar."
+       ],
+       "examples": [
+        {
+         "en": "The instructions were quite clear.",
+         "id": "Petunjuknya cukup jelas.",
+         "note": "\"quite clear\" menerangkan the instructions.",
+         "marks": [
+          {
+           "text": "The instructions",
+           "role": "s"
+          },
+          {
+           "text": "were",
+           "role": "v"
+          },
+          {
+           "text": "quite clear",
+           "role": "c"
+          }
+         ]
+        },
+        {
+         "en": "We need a very reliable supplier.",
+         "id": "Kita memerlukan pemasok yang sangat andal.",
+         "note": "\"very reliable\" berada di dalam frasa benda yang lebih besar, di depan supplier.",
+         "marks": [
+          {
+           "text": "We",
+           "role": "s"
+          },
+          {
+           "text": "need",
+           "role": "v"
+          },
+          {
+           "text": "a very reliable supplier",
+           "role": "o"
+          }
+         ]
+        },
+        {
+         "en": "Ms. Lee is responsible for the budget.",
+         "id": "Bu Lee bertanggung jawab atas anggaran.",
+         "note": "Intinya responsible. \"for the budget\" melengkapi artinya.",
+         "marks": [
+          {
+           "text": "Ms. Lee",
+           "role": "s"
+          },
+          {
+           "text": "is",
+           "role": "v"
+          },
+          {
+           "text": "responsible for the budget",
+           "role": "c"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "heading": "Frasa keterangan (adverb phrase)",
+       "body": [
+        "**Frasa keterangan (adverb phrase)** berinti kata keterangan (adverb), yang banyak di antaranya berakhiran -ly. Contohnya \"very quickly\" dan \"more carefully\".",
+        "Bandingkan dengan frasa sifat. \"Very careful\" menerangkan orang atau benda, sedangkan \"very carefully\" umumnya menerangkan cara suatu tindakan dilakukan. Di kalimat, bagian yang memberi tahu cara, waktu, atau tempat disebut keterangan (adverbial).",
+        "Tidak semuanya berakhiran -ly. \"Quite often\" dan \"very soon\" juga frasa keterangan, karena often dan soon adalah kata keterangan."
+       ],
+       "examples": [
+        {
+         "en": "The technician checked the machine very carefully.",
+         "id": "Teknisi itu memeriksa mesin tersebut dengan sangat teliti.",
+         "note": "\"very carefully\" menerangkan cara memeriksanya.",
+         "marks": [
+          {
+           "text": "The technician",
+           "role": "s"
+          },
+          {
+           "text": "checked",
+           "role": "v"
+          },
+          {
+           "text": "the machine",
+           "role": "o"
+          },
+          {
+           "text": "very carefully",
+           "role": "a"
+          }
+         ]
+        },
+        {
+         "en": "The new system works surprisingly well.",
+         "id": "Sistem baru itu bekerja dengan baik, di luar dugaan.",
+         "note": "Intinya \"well\" (dengan baik). \"surprisingly\" menambahkan makna di luar dugaan.",
+         "marks": [
+          {
+           "text": "The new system",
+           "role": "s"
+          },
+          {
+           "text": "works",
+           "role": "v"
+          },
+          {
+           "text": "surprisingly well",
+           "role": "a"
+          }
+         ]
+        },
+        {
+         "en": "The results will be available very soon.",
+         "id": "Hasilnya akan segera tersedia.",
+         "note": "\"very soon\" memberi tahu kapan.",
+         "marks": [
+          {
+           "text": "The results",
+           "role": "s"
+          },
+          {
+           "text": "will be",
+           "role": "v"
+          },
+          {
+           "text": "available",
+           "role": "c"
+          },
+          {
+           "text": "very soon",
+           "role": "a"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "heading": "Frasa depan (prepositional phrase)",
+       "body": [
+        "**Frasa depan (prepositional phrase)** dimulai dengan kata depan (preposition), lalu umumnya diikuti frasa benda: in + the lobby, before + the deadline, with + our partners.",
+        "Tugasnya ada dua. Pertama, memberi keterangan waktu, tempat, atau cara: \"We met in the lobby.\" Kedua, menjelaskan kata benda tepat di depannya: \"the sofa in the lobby\", artinya sofa yang ada di lobi. Bagian yang menjelaskan kata benda seperti ini disebut pewatas (modifier). Untuk membedakan keduanya, lihat artinya: \"before the deadline\" di contoh pertama memberi tahu kapan kami menandatangani, bukan kontrak yang mana.",
+        "Frasa depan sangat sering muncul di teks TOEIC dan sering membuat kalimat tampak panjang. Kabar baiknya, inti kalimat umumnya tetap terbaca kalau frasa depannya kamu lewati dulu. Pengecualiannya antara lain frasa depan tepat setelah is atau are, seperti \"Ms. Lee is in the lobby\": di sini frasa depannya justru kabar utamanya."
+       ],
+       "examples": [
+        {
+         "en": "We signed the contract before the deadline.",
+         "id": "Kami menandatangani kontrak itu sebelum tenggat.",
+         "note": "\"before the deadline\" memberi keterangan waktu.",
+         "marks": [
+          {
+           "text": "We",
+           "role": "s"
+          },
+          {
+           "text": "signed",
+           "role": "v"
+          },
+          {
+           "text": "the contract",
+           "role": "o"
+          },
+          {
+           "text": "before the deadline",
+           "role": "a"
+          }
+         ]
+        },
+        {
+         "en": "The sofa in the lobby is new.",
+         "id": "Sofa di lobi itu baru.",
+         "note": "\"in the lobby\" menjelaskan sofa yang mana. Kalimat intinya: The sofa is new.",
+         "marks": [
+          {
+           "text": "The sofa",
+           "role": "s"
+          },
+          {
+           "text": "in the lobby",
+           "role": "m"
+          },
+          {
+           "text": "is",
+           "role": "v"
+          },
+          {
+           "text": "new",
+           "role": "c"
+          }
+         ]
+        },
+        {
+         "en": "The manager of the hotel greeted the guests at the entrance.",
+         "id": "Manajer hotel itu menyambut para tamu di pintu masuk.",
+         "note": "Ada dua frasa depan dengan tugas berbeda: yang pertama menjelaskan manager, yang kedua memberi tahu tempat.",
+         "marks": [
+          {
+           "text": "The manager",
+           "role": "s"
+          },
+          {
+           "text": "of the hotel",
+           "role": "m"
+          },
+          {
+           "text": "greeted",
+           "role": "v"
+          },
+          {
+           "text": "the guests",
+           "role": "o"
+          },
+          {
+           "text": "at the entrance",
+           "role": "a"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "heading": "Jebakan: urutan yang terbalik",
+       "body": [
+        "Dalam bahasa Indonesia, kata yang diterangkan umumnya ada di depan: \"kantor baru\", \"laporan penjualan\". Dalam bahasa Inggris, inti frasa benda umumnya berada di ujung kanan, sesudah kata sifat dan kata benda yang menerangkannya: \"new office\", \"sales report\".",
+        "Karena itu, untuk memahami \"the monthly sales report\", mulailah dari ujung kanan: report (laporan), lalu sales (penjualan), lalu monthly (bulanan). Hasilnya \"laporan penjualan bulanan\".",
+        "Frasa depan yang menjelaskan kata benda berbeda. Ia berada di belakang kata benda itu, mirip bahasa Indonesia: \"the report on the desk\" berarti \"laporan di atas meja\". Intinya report, yang berada sebelum kata depan on."
+       ],
+       "examples": [
+        {
+         "en": "The monthly sales report is ready.",
+         "id": "Laporan penjualan bulanan itu sudah siap.",
+         "note": "Inti frasanya adalah report, kata terakhir sebelum \"is\".",
+         "marks": [
+          {
+           "text": "The monthly sales report",
+           "role": "s"
+          },
+          {
+           "text": "is",
+           "role": "v"
+          },
+          {
+           "text": "ready",
+           "role": "c"
+          }
+         ]
+        },
+        {
+         "en": "Our customer service team answers every email.",
+         "id": "Tim layanan pelanggan kami menjawab setiap email.",
+         "note": "Mulai dari team (tim), lalu service (layanan), lalu customer (pelanggan).",
+         "marks": [
+          {
+           "text": "Our customer service team",
+           "role": "s"
+          },
+          {
+           "text": "answers",
+           "role": "v"
+          },
+          {
+           "text": "every email",
+           "role": "o"
+          }
+         ]
+        },
+        {
+         "en": "The report on the desk is confidential.",
+         "id": "Laporan di atas meja itu bersifat rahasia.",
+         "note": "Intinya tetap report, bukan desk. Yang rahasia adalah laporannya.",
+         "marks": [
+          {
+           "text": "The report",
+           "role": "s"
+          },
+          {
+           "text": "on the desk",
+           "role": "m"
+          },
+          {
+           "text": "is",
+           "role": "v"
+          },
+          {
+           "text": "confidential",
+           "role": "c"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "heading": "Ringkasan",
+       "body": [
+        "Lihat intinya untuk mengenali jenis frasa. **Frasa benda (noun phrase)** berinti kata benda: \"our new office\". **Frasa kata kerja (verb phrase)** berinti kata kerja utama, dengan atau tanpa kata kerja bantu: \"will arrive\" atau \"is\" saja. **Frasa sifat (adjective phrase)** berinti kata sifat: \"very helpful\". **Frasa keterangan (adverb phrase)** berinti kata keterangan: \"very carefully\".",
+        "**Frasa depan (prepositional phrase)** dikenali dari kata pertamanya, yaitu kata depan: \"in the lobby\".",
+        "Frasa bisa berada di dalam frasa lain. Saat membaca, tangkap dulu kelompoknya, baru lihat kata-kata di dalamnya."
+       ],
+       "examples": [
+        {
+         "en": "The new assistant was working very quietly in the meeting room.",
+         "id": "Asisten baru itu sedang bekerja dengan sangat tenang di ruang rapat.",
+         "note": "Secara berurutan: frasa benda, frasa kata kerja, frasa keterangan, lalu frasa depan.",
+         "marks": [
+          {
+           "text": "The new assistant",
+           "role": "s"
+          },
+          {
+           "text": "was working",
+           "role": "v"
+          },
+          {
+           "text": "very quietly",
+           "role": "a"
+          },
+          {
+           "text": "in the meeting room",
+           "role": "a"
+          }
+         ]
+        },
+        {
+         "en": "The delivery fee is quite reasonable.",
+         "id": "Biaya pengirimannya cukup wajar.",
+         "note": "Frasa benda, frasa kata kerja \"is\" (kata kerja utama saja, tanpa kata kerja bantu), lalu frasa sifat \"quite reasonable\".",
+         "marks": [
+          {
+           "text": "The delivery fee",
+           "role": "s"
+          },
+          {
+           "text": "is",
+           "role": "v"
+          },
+          {
+           "text": "quite reasonable",
+           "role": "c"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "clause-types",
+     "title": "Klausa induk dan klausa anak (independent and dependent clauses)",
+     "practice": "conjunctions",
+     "parts": [
+      5,
+      6,
+      7
+     ],
+     "pages": [
+      {
+       "heading": "Satu kata yang mengubah segalanya",
+       "body": [
+        "Bandingkan \"The store closed early.\" dengan \"because the store closed early\". Yang pertama sudah selesai, dan kamu bisa berhenti di situ. Yang kedua menggantung: karena toko tutup lebih awal, lalu apa?",
+        "Padahal keduanya sama-sama klausa (clause). Masing-masing punya pelaku, yaitu subjek (subject): the store. Masing-masing juga punya tindakannya, yaitu predikat (verb): closed. Yang membuatnya berbeda hanya satu kata, because.",
+        "Klausa yang bisa berdiri sendiri disebut **klausa induk (independent clause)**. Klausa yang masih butuh teman disebut **klausa anak (dependent clause)**."
+       ],
+       "examples": [
+        {
+         "en": "The store closed early.",
+         "id": "Toko itu tutup lebih awal.",
+         "note": "Klausa induk: sudah selesai sebagai kalimat.",
+         "marks": [
+          {
+           "text": "The store",
+           "role": "s"
+          },
+          {
+           "text": "closed",
+           "role": "v"
+          },
+          {
+           "text": "early",
+           "role": "a"
+          }
+         ]
+        },
+        {
+         "en": "We went home because the store closed early.",
+         "id": "Kami pulang karena toko itu tutup lebih awal.",
+         "note": "Klausa anak \"because the store closed early\" menempel pada klausa induk \"We went home\".",
+         "marks": [
+          {
+           "text": "We",
+           "role": "s"
+          },
+          {
+           "text": "went",
+           "role": "v"
+          },
+          {
+           "text": "home",
+           "role": "a"
+          },
+          {
+           "text": "because",
+           "role": "conj"
+          },
+          {
+           "text": "the store",
+           "role": "s"
+          },
+          {
+           "text": "closed",
+           "role": "v"
+          },
+          {
+           "text": "early",
+           "role": "a"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "heading": "Klausa induk (independent clause)",
+       "body": [
+        "Klausa induk membawa pesan utama kalimat. Kalau semua bagian lain kamu buang, ia tetap menjadi kalimat yang utuh.",
+        "Setiap kalimat tulis yang lengkap umumnya punya setidaknya satu klausa induk. Karena itu, saat bertemu kalimat panjang, klausa induklah yang pertama perlu kamu temukan.",
+        "Cara mengenalinya: punya subjek dan predikat, dan di depannya tidak ada kata seperti because, although, when, atau if."
+       ],
+       "examples": [
+        {
+         "en": "The company hired ten new employees.",
+         "id": "Perusahaan itu merekrut sepuluh karyawan baru.",
+         "note": "Satu klausa induk, satu kalimat utuh.",
+         "marks": [
+          {
+           "text": "The company",
+           "role": "s"
+          },
+          {
+           "text": "hired",
+           "role": "v"
+          },
+          {
+           "text": "ten new employees",
+           "role": "o"
+          }
+         ]
+        },
+        {
+         "en": "When sales increased, the company hired ten new employees.",
+         "id": "Ketika penjualan meningkat, perusahaan itu merekrut sepuluh karyawan baru.",
+         "note": "Buang bagian sebelum koma, dan pesan utamanya tetap utuh.",
+         "marks": [
+          {
+           "text": "When",
+           "role": "conj"
+          },
+          {
+           "text": "sales",
+           "role": "s"
+          },
+          {
+           "text": "increased",
+           "role": "v"
+          },
+          {
+           "text": "the company",
+           "role": "s"
+          },
+          {
+           "text": "hired",
+           "role": "v"
+          },
+          {
+           "text": "ten new employees",
+           "role": "o"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "heading": "Klausa anak dan kata pembukanya",
+       "body": [
+        "Klausa anak umumnya dibuka oleh kata yang menempelkannya ke klausa induk. Kata seperti ini disebut **kata hubung bertingkat (subordinating conjunction)**. Disebut bertingkat karena kedudukan klausa anak berada di bawah klausa induk.",
+        "Kata pembuka itu juga memberi tahu hubungan maknanya. Because memberi alasan. Although menyatakan pertentangan (meskipun). When, before, dan while menyatakan waktu. If menyatakan syarat.",
+        "Jadi, kata pembuka memberimu petunjuk awal tentang isi klausanya. Tetapi, sebagian kata punya lebih dari satu makna. Misalnya, while bisa berarti \"sementara\" atau \"sedangkan\". Karena itu, baca juga isinya."
+       ],
+       "examples": [
+        {
+         "en": "The flight was delayed because the weather turned bad.",
+         "id": "Penerbangan itu ditunda karena cuaca memburuk.",
+         "note": "because: alasan.",
+         "marks": [
+          {
+           "text": "The flight",
+           "role": "s"
+          },
+          {
+           "text": "was delayed",
+           "role": "v"
+          },
+          {
+           "text": "because",
+           "role": "conj"
+          },
+          {
+           "text": "the weather",
+           "role": "s"
+          },
+          {
+           "text": "turned",
+           "role": "v"
+          },
+          {
+           "text": "bad",
+           "role": "c"
+          }
+         ]
+        },
+        {
+         "en": "Although the hotel is small, it offers excellent service.",
+         "id": "Meskipun hotel itu kecil, layanannya sangat baik.",
+         "note": "Although: pertentangan. Hotelnya kecil, tetapi layanannya hebat.",
+         "marks": [
+          {
+           "text": "Although",
+           "role": "conj"
+          },
+          {
+           "text": "the hotel",
+           "role": "s"
+          },
+          {
+           "text": "is",
+           "role": "v"
+          },
+          {
+           "text": "small",
+           "role": "c"
+          },
+          {
+           "text": "it",
+           "role": "s"
+          },
+          {
+           "text": "offers",
+           "role": "v"
+          },
+          {
+           "text": "excellent service",
+           "role": "o"
+          }
+         ]
+        },
+        {
+         "en": "Please call me when the documents arrive.",
+         "id": "Tolong telepon saya ketika dokumen-dokumen itu tiba.",
+         "note": "when: waktu. Pelaku \"you\" pada bagian permintaan tidak ditulis.",
+         "marks": [
+          {
+           "text": "call",
+           "role": "v"
+          },
+          {
+           "text": "me",
+           "role": "o"
+          },
+          {
+           "text": "when",
+           "role": "conj"
+          },
+          {
+           "text": "the documents",
+           "role": "s"
+          },
+          {
+           "text": "arrive",
+           "role": "v"
+          }
+         ]
+        },
+        {
+         "en": "If you need help, contact the front desk.",
+         "id": "Jika kamu memerlukan bantuan, hubungi meja resepsionis.",
+         "note": "If: syarat.",
+         "marks": [
+          {
+           "text": "If",
+           "role": "conj"
+          },
+          {
+           "text": "you",
+           "role": "s"
+          },
+          {
+           "text": "need",
+           "role": "v"
+          },
+          {
+           "text": "help",
+           "role": "o"
+          },
+          {
+           "text": "contact",
+           "role": "v"
+          },
+          {
+           "text": "the front desk",
+           "role": "o"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "heading": "Di depan atau di belakang?",
+       "body": [
+        "Klausa anak seperti ini umumnya bisa diletakkan sebelum atau sesudah klausa induk. Artinya tetap sama, hanya penekanannya yang sedikit bergeser.",
+        "Yang berubah adalah komanya. Kalau klausa anak berada di depan, beri koma sebelum klausa induk dimulai. Kalau klausa anak berada di belakang, umumnya tidak perlu koma.",
+        "Koma itu juga membantumu membaca. Kalau kalimat dibuka dengan When, If, atau Although, klausa induknya umumnya mulai setelah koma."
+       ],
+       "examples": [
+        {
+         "en": "If the printer breaks down, call the help desk.",
+         "id": "Jika printer itu rusak, hubungi tim bantuan teknis.",
+         "note": "Klausa anak di depan, jadi ada koma.",
+         "marks": [
+          {
+           "text": "If",
+           "role": "conj"
+          },
+          {
+           "text": "the printer",
+           "role": "s"
+          },
+          {
+           "text": "breaks down",
+           "role": "v"
+          },
+          {
+           "text": "call",
+           "role": "v"
+          },
+          {
+           "text": "the help desk",
+           "role": "o"
+          }
+         ]
+        },
+        {
+         "en": "Call the help desk if the printer breaks down.",
+         "id": "Hubungi tim bantuan teknis jika printer itu rusak.",
+         "note": "Klausa anak di belakang, jadi tanpa koma. Artinya sama.",
+         "marks": [
+          {
+           "text": "Call",
+           "role": "v"
+          },
+          {
+           "text": "the help desk",
+           "role": "o"
+          },
+          {
+           "text": "if",
+           "role": "conj"
+          },
+          {
+           "text": "the printer",
+           "role": "s"
+          },
+          {
+           "text": "breaks down",
+           "role": "v"
+          }
+         ]
+        },
+        {
+         "en": "Before you leave, please lock the door.",
+         "id": "Sebelum kamu pergi, tolong kunci pintunya.",
+         "note": "Setelah koma barulah pesan utamanya: lock the door.",
+         "marks": [
+          {
+           "text": "Before",
+           "role": "conj"
+          },
+          {
+           "text": "you",
+           "role": "s"
+          },
+          {
+           "text": "leave",
+           "role": "v"
+          },
+          {
+           "text": "lock",
+           "role": "v"
+          },
+          {
+           "text": "the door",
+           "role": "o"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "heading": "Kalimat sederhana dan kalimat majemuk",
+       "body": [
+        "Kalimat dengan satu klausa induk, tanpa klausa anak, disebut **kalimat sederhana (simple sentence)**. Di pelajaran bahasa Indonesia, namanya kalimat tunggal. Sederhana di sini bukan berarti pendek. Kalimatnya boleh panjang karena banyak frasa, asalkan klausanya satu.",
+        "Dua klausa induk yang digabung disebut **kalimat majemuk (compound sentence)**. Penyambungnya umumnya and, but, or, atau so, dengan koma di depannya. Kata seperti ini disebut **kata hubung setara (coordinating conjunction)**.",
+        "Di pelajaran bahasa Indonesia, istilah \"majemuk\" juga mencakup kalimat bertingkat. Di sini artinya lebih sempit: klausa-klausa induk yang setara, sama kuat. Kalau dipisahkan di kata hubungnya, masing-masing tetap bisa menjadi kalimat sendiri."
+       ],
+       "examples": [
+        {
+         "en": "The sales team in Surabaya met three new clients last week.",
+         "id": "Tim penjualan di Surabaya menemui tiga klien baru minggu lalu.",
+         "note": "Cukup panjang, tetapi pasangan pelaku dan tindakannya hanya satu. Ini kalimat sederhana.",
+         "marks": [
+          {
+           "text": "The sales team",
+           "role": "s"
+          },
+          {
+           "text": "in Surabaya",
+           "role": "m"
+          },
+          {
+           "text": "met",
+           "role": "v"
+          },
+          {
+           "text": "three new clients",
+           "role": "o"
+          },
+          {
+           "text": "last week",
+           "role": "a"
+          }
+         ]
+        },
+        {
+         "en": "The price is high, but the quality remains excellent.",
+         "id": "Harganya tinggi, tetapi kualitasnya tetap sangat baik.",
+         "note": "Kalimat majemuk: dua klausa induk disambung dengan \"but\".",
+         "marks": [
+          {
+           "text": "The price",
+           "role": "s"
+          },
+          {
+           "text": "is",
+           "role": "v"
+          },
+          {
+           "text": "high",
+           "role": "c"
+          },
+          {
+           "text": "but",
+           "role": "conj"
+          },
+          {
+           "text": "the quality",
+           "role": "s"
+          },
+          {
+           "text": "remains",
+           "role": "v"
+          },
+          {
+           "text": "excellent",
+           "role": "c"
+          }
+         ]
+        },
+        {
+         "en": "We finished the project early, so the client gave us a bonus.",
+         "id": "Kami menyelesaikan proyek itu lebih awal, jadi klien memberi kami bonus.",
+         "note": "Kedua sisi \"so\" bisa berdiri sendiri.",
+         "marks": [
+          {
+           "text": "We",
+           "role": "s"
+          },
+          {
+           "text": "finished",
+           "role": "v"
+          },
+          {
+           "text": "the project",
+           "role": "o"
+          },
+          {
+           "text": "early",
+           "role": "a"
+          },
+          {
+           "text": "so",
+           "role": "conj"
+          },
+          {
+           "text": "the client",
+           "role": "s"
+          },
+          {
+           "text": "gave",
+           "role": "v"
+          },
+          {
+           "text": "us a bonus",
+           "role": "o"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "heading": "Kalimat kompleks (complex sentence)",
+       "body": [
+        "Kalimat yang berisi satu klausa induk dan setidaknya satu klausa anak disebut **kalimat kompleks (complex sentence)**.",
+        "Di sini kedua sisinya tidak sama kuat. Klausa induk membawa pesan utama, sedangkan klausa anak memberi latar: alasan, waktu, syarat, atau pertentangan.",
+        "Bandingkan dengan kalimat majemuk. \"It was late, so we left\" menyambung dua klausa induk. \"We left because it was late\" menyampaikan kabar yang sama, tetapi alasannya kini menjadi klausa anak."
+       ],
+       "examples": [
+        {
+         "en": "We left because it was late.",
+         "id": "Kami pergi karena sudah larut.",
+         "note": "Pesan utamanya \"We left\". Alasannya menjadi klausa anak.",
+         "marks": [
+          {
+           "text": "We",
+           "role": "s"
+          },
+          {
+           "text": "left",
+           "role": "v"
+          },
+          {
+           "text": "because",
+           "role": "conj"
+          },
+          {
+           "text": "it",
+           "role": "s"
+          },
+          {
+           "text": "was",
+           "role": "v"
+          },
+          {
+           "text": "late",
+           "role": "c"
+          }
+         ]
+        },
+        {
+         "en": "Although the training was long, most employees enjoyed it.",
+         "id": "Meskipun pelatihannya lama, sebagian besar karyawan menikmatinya.",
+         "note": "Klausa induknya adalah bagian setelah koma.",
+         "marks": [
+          {
+           "text": "Although",
+           "role": "conj"
+          },
+          {
+           "text": "the training",
+           "role": "s"
+          },
+          {
+           "text": "was",
+           "role": "v"
+          },
+          {
+           "text": "long",
+           "role": "c"
+          },
+          {
+           "text": "most employees",
+           "role": "s"
+          },
+          {
+           "text": "enjoyed",
+           "role": "v"
+          },
+          {
+           "text": "it",
+           "role": "o"
+          }
+         ]
+        },
+        {
+         "en": "You will receive a full refund if you cancel before Friday.",
+         "id": "Kamu akan menerima pengembalian uang penuh jika membatalkan sebelum hari Jumat.",
+         "note": "Pesan utamanya soal pengembalian uang, dan \"if\" membuka syaratnya.",
+         "marks": [
+          {
+           "text": "You",
+           "role": "s"
+          },
+          {
+           "text": "will receive",
+           "role": "v"
+          },
+          {
+           "text": "a full refund",
+           "role": "o"
+          },
+          {
+           "text": "if",
+           "role": "conj"
+          },
+          {
+           "text": "you",
+           "role": "s"
+          },
+          {
+           "text": "cancel",
+           "role": "v"
+          },
+          {
+           "text": "before Friday",
+           "role": "a"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "heading": "Jebakan: dua kata hubung sekaligus",
+       "body": [
+        "Dalam bahasa Indonesia, kita biasa berkata \"Meskipun mahal, tetapi bagus\" atau \"Karena hujan, maka acaranya ditunda\". Ada dua kata hubung untuk satu hubungan, dan telinga kita menerimanya.",
+        "Dalam bahasa Inggris, satu hubungan umumnya cukup ditandai satu kata hubung. \"Although it is expensive, but it is good\" umumnya dianggap salah. Pilih salah satu: pakai although saja, atau pakai but saja. Beberapa pasangan memang boleh dipakai, misalnya if ... then, either ... or, both ... and, dan not only ... but also.",
+        "Hal yang sama berlaku untuk because dan so. \"Because it rained, so we stayed inside\" perlu dikurangi satu kata hubungnya. Jadi, \"maka\" dalam \"Karena hujan, maka ...\" tidak perlu diterjemahkan menjadi so."
+       ],
+       "examples": [
+        {
+         "en": "Although it costs a lot, the software is useful.",
+         "id": "Meskipun mahal, perangkat lunak itu berguna.",
+         "note": "Cukup \"Although\", tanpa \"but\" setelah koma.",
+         "marks": [
+          {
+           "text": "Although",
+           "role": "conj"
+          },
+          {
+           "text": "it",
+           "role": "s"
+          },
+          {
+           "text": "costs",
+           "role": "v"
+          },
+          {
+           "text": "a lot",
+           "role": "o"
+          },
+          {
+           "text": "the software",
+           "role": "s"
+          },
+          {
+           "text": "is",
+           "role": "v"
+          },
+          {
+           "text": "useful",
+           "role": "c"
+          }
+         ]
+        },
+        {
+         "en": "The software costs a lot, but it is useful.",
+         "id": "Perangkat lunak itu mahal, tetapi berguna.",
+         "note": "Cukup \"but\", tanpa \"although\" di depan.",
+         "marks": [
+          {
+           "text": "The software",
+           "role": "s"
+          },
+          {
+           "text": "costs",
+           "role": "v"
+          },
+          {
+           "text": "a lot",
+           "role": "o"
+          },
+          {
+           "text": "but",
+           "role": "conj"
+          },
+          {
+           "text": "it",
+           "role": "s"
+          },
+          {
+           "text": "is",
+           "role": "v"
+          },
+          {
+           "text": "useful",
+           "role": "c"
+          }
+         ]
+        },
+        {
+         "en": "Because the road was closed, the driver arrived late.",
+         "id": "Karena jalannya ditutup, sopir itu datang terlambat.",
+         "note": "Cukup \"Because\". Walaupun dalam bahasa Indonesia kita bisa menambahkan \"maka\", bahasa Inggrisnya tidak memerlukan so.",
+         "marks": [
+          {
+           "text": "Because",
+           "role": "conj"
+          },
+          {
+           "text": "the road",
+           "role": "s"
+          },
+          {
+           "text": "was closed",
+           "role": "v"
+          },
+          {
+           "text": "the driver",
+           "role": "s"
+          },
+          {
+           "text": "arrived",
+           "role": "v"
+          },
+          {
+           "text": "late",
+           "role": "a"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "heading": "Ringkasan",
+       "body": [
+        "**Klausa induk (independent clause)** bisa berdiri sendiri. **Klausa anak (dependent clause)** punya subjek dan predikat juga, tetapi masih bergantung pada klausa induk.",
+        "Kata seperti because, although, when, dan if membuka klausa anak dan memberi tahu hubungannya. Kalau klausa anak seperti ini berada di depan, beri koma sesudahnya.",
+        "Satu klausa induk membentuk kalimat sederhana. Dua klausa induk membentuk kalimat majemuk. Klausa induk ditambah klausa anak membentuk kalimat kompleks. Masih ada jenis klausa anak lain yang menjelaskan kata benda, dan itu dibahas di Bahasan berikutnya: klausa relatif (relative clause)."
+       ],
+       "examples": [
+        {
+         "en": "The office opens at eight.",
+         "id": "Kantor itu buka pukul delapan.",
+         "note": "Kalimat sederhana: satu klausa induk.",
+         "marks": [
+          {
+           "text": "The office",
+           "role": "s"
+          },
+          {
+           "text": "opens",
+           "role": "v"
+          },
+          {
+           "text": "at eight",
+           "role": "a"
+          }
+         ]
+        },
+        {
+         "en": "The office opens at eight, but the café stays closed until nine.",
+         "id": "Kantor itu buka pukul delapan, tetapi kafenya tetap tutup sampai pukul sembilan.",
+         "note": "Kalimat majemuk: dua klausa induk.",
+         "marks": [
+          {
+           "text": "The office",
+           "role": "s"
+          },
+          {
+           "text": "opens",
+           "role": "v"
+          },
+          {
+           "text": "at eight",
+           "role": "a"
+          },
+          {
+           "text": "but",
+           "role": "conj"
+          },
+          {
+           "text": "the café",
+           "role": "s"
+          },
+          {
+           "text": "stays",
+           "role": "v"
+          },
+          {
+           "text": "closed",
+           "role": "c"
+          },
+          {
+           "text": "until nine",
+           "role": "a"
+          }
+         ]
+        },
+        {
+         "en": "When the office opens, the guard checks every visitor.",
+         "id": "Ketika kantor itu buka, petugas keamanan memeriksa setiap pengunjung.",
+         "note": "Kalimat kompleks: klausa anak, lalu klausa induk.",
+         "marks": [
+          {
+           "text": "When",
+           "role": "conj"
+          },
+          {
+           "text": "the office",
+           "role": "s"
+          },
+          {
+           "text": "opens",
+           "role": "v"
+          },
+          {
+           "text": "the guard",
+           "role": "s"
+          },
+          {
+           "text": "checks",
+           "role": "v"
+          },
+          {
+           "text": "every visitor",
+           "role": "o"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "relative-clauses",
+     "title": "Klausa relatif (relative clauses)",
+     "practice": "relclauses",
+     "parts": [
+      5,
+      6,
+      7
+     ],
+     "pages": [
+      {
+       "heading": "Teknisi yang mana?",
+       "body": [
+        "Bandingkan \"The technician is here.\" dengan \"The technician who fixed the printer is here.\" Kalimat pertama belum tentu cukup, karena teknisinya bisa siapa saja. Kalimat kedua memberi tahu teknisi yang mana: yang memperbaiki printer.",
+        "Bagian \"who fixed the printer\" punya pelaku, yaitu subjek (subject): who. Kata who di sini adalah **kata ganti relatif (relative pronoun)**, yang menggantikan the technician. Bagian itu juga punya tindakannya, yaitu predikat (verb): fixed. Jadi, ia sebuah klausa (clause). Tugasnya menjelaskan kata benda (noun) di depannya. Bagian yang menjelaskan kata lain seperti ini disebut **pewatas (modifier)**. Jadi, klausa kecil ini berada di dalam kelompok kata yang lebih besar, yaitu \"the technician who fixed the printer\".",
+        "Klausa seperti ini disebut **klausa relatif (relative clause)**. Dalam bahasa Indonesia, padanannya umumnya memakai kata \"yang\"."
+       ],
+       "examples": [
+        {
+         "en": "The technician is here.",
+         "id": "Teknisi itu ada di sini.",
+         "note": "Teknisi yang mana? Belum dijelaskan.",
+         "marks": [
+          {
+           "text": "The technician",
+           "role": "s"
+          },
+          {
+           "text": "is",
+           "role": "v"
+          },
+          {
+           "text": "here",
+           "role": "a"
+          }
+         ]
+        },
+        {
+         "en": "The technician who fixed the printer is here.",
+         "id": "Teknisi yang memperbaiki printer itu ada di sini.",
+         "note": "\"who fixed the printer\" menjelaskan the technician.",
+         "marks": [
+          {
+           "text": "The technician",
+           "role": "s"
+          },
+          {
+           "text": "who fixed the printer",
+           "role": "m"
+          },
+          {
+           "text": "is",
+           "role": "v"
+          },
+          {
+           "text": "here",
+           "role": "a"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "heading": "Dua kalimat menjadi satu",
+       "body": [
+        "Klausa relatif lahir dari dua kalimat yang membicarakan hal yang sama. Misalnya \"I met the woman.\" dan \"She manages this branch.\" Kata she dan the woman menunjuk orang yang sama.",
+        "Ganti she dengan who, lalu tempelkan ke belakang the woman: \"I met the woman who manages this branch.\" Karena who sudah menggantikan she, kata she tidak ditulis lagi.",
+        "Perhatikan tempatnya. Klausa relatif umumnya berada tepat di belakang kata benda yang dijelaskannya, walaupun itu berarti ia berada di tengah kalimat."
+       ],
+       "examples": [
+        {
+         "en": "I met the woman who manages this branch.",
+         "id": "Saya bertemu dengan perempuan yang mengelola cabang ini.",
+         "note": "Klausa relatif berada di akhir, karena the woman juga di akhir.",
+         "marks": [
+          {
+           "text": "I",
+           "role": "s"
+          },
+          {
+           "text": "met",
+           "role": "v"
+          },
+          {
+           "text": "the woman",
+           "role": "o"
+          },
+          {
+           "text": "who manages this branch",
+           "role": "m"
+          }
+         ]
+        },
+        {
+         "en": "The woman who manages this branch speaks Japanese.",
+         "id": "Perempuan yang mengelola cabang ini bisa berbahasa Jepang.",
+         "note": "Klausa relatif kini di tengah, karena the woman berada di depan.",
+         "marks": [
+          {
+           "text": "The woman",
+           "role": "s"
+          },
+          {
+           "text": "who manages this branch",
+           "role": "m"
+          },
+          {
+           "text": "speaks",
+           "role": "v"
+          },
+          {
+           "text": "Japanese",
+           "role": "o"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "heading": "Who, which, dan that",
+       "body": [
+        "Pilihan kata pembukanya mengikuti kata benda di depannya. **Who** umumnya untuk orang. **Which** untuk benda, hewan, atau gagasan. **That** bisa untuk benda, dan bisa juga untuk orang.",
+        "Ketiganya sering diterjemahkan menjadi \"yang\". Bedanya, bahasa Indonesia memakai satu kata untuk semuanya, sedangkan bahasa Inggris melihat dulu: ini orang atau bukan?",
+        "Ketiganya termasuk **kata ganti relatif (relative pronoun)**: masing-masing menggantikan kata benda, sekaligus menyambungkan klausanya."
+       ],
+       "examples": [
+        {
+         "en": "Employees who arrive early can park near the entrance.",
+         "id": "Karyawan yang datang lebih awal bisa parkir di dekat pintu masuk.",
+         "note": "employees adalah orang, jadi memakai who.",
+         "marks": [
+          {
+           "text": "Employees",
+           "role": "s"
+          },
+          {
+           "text": "who arrive early",
+           "role": "m"
+          },
+          {
+           "text": "can park",
+           "role": "v"
+          },
+          {
+           "text": "near the entrance",
+           "role": "a"
+          }
+         ]
+        },
+        {
+         "en": "We need a printer which can print in color.",
+         "id": "Kita memerlukan printer yang bisa mencetak berwarna.",
+         "note": "printer adalah benda, jadi memakai which.",
+         "marks": [
+          {
+           "text": "We",
+           "role": "s"
+          },
+          {
+           "text": "need",
+           "role": "v"
+          },
+          {
+           "text": "a printer",
+           "role": "o"
+          },
+          {
+           "text": "which can print in color",
+           "role": "m"
+          }
+         ]
+        },
+        {
+         "en": "The train that goes to the airport leaves at six.",
+         "id": "Kereta yang menuju bandara berangkat pukul enam.",
+         "note": "that untuk benda juga wajar, dan sangat umum.",
+         "marks": [
+          {
+           "text": "The train",
+           "role": "s"
+          },
+          {
+           "text": "that goes to the airport",
+           "role": "m"
+          },
+          {
+           "text": "leaves",
+           "role": "v"
+          },
+          {
+           "text": "at six",
+           "role": "a"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "heading": "Saat who, which, atau that bisa hilang",
+       "body": [
+        "Bandingkan \"the email that arrived today\" dengan \"the email that you sent\". Di frasa pertama, that menjadi pelaku: email itu yang tiba. Di frasa kedua, pelakunya adalah you, sedangkan that menggantikan benda yang dikirim.",
+        "Kalau sesudah who, which, atau that sudah ada pelaku lain seperti you, we, atau the manager, kata pembuka itu umumnya boleh dihilangkan, asalkan klausanya tidak diapit koma: \"the email you sent\". Terjemahannya tetap memakai \"yang\".",
+        "Kalau sesudahnya langsung kata kerja, seperti \"that arrived\", kata pembukanya umumnya harus tetap ada, karena dialah pelakunya.",
+        "Ini berguna saat membaca. Kalau kamu melihat kata benda yang langsung diikuti pelaku baru, kemungkinan ada \"yang\" yang tidak ditulis di antaranya."
+       ],
+       "examples": [
+        {
+         "en": "The email that arrived today is from our supplier.",
+         "id": "Email yang tiba hari ini berasal dari pemasok kita.",
+         "note": "that adalah pelaku dari arrived, jadi tidak dihilangkan.",
+         "marks": [
+          {
+           "text": "The email",
+           "role": "s"
+          },
+          {
+           "text": "that arrived today",
+           "role": "m"
+          },
+          {
+           "text": "is",
+           "role": "v"
+          },
+          {
+           "text": "from our supplier",
+           "role": "a"
+          }
+         ]
+        },
+        {
+         "en": "The email that you sent was very clear.",
+         "id": "Email yang kamu kirim sangat jelas.",
+         "note": "Pelaku di dalam klausanya adalah you.",
+         "marks": [
+          {
+           "text": "The email",
+           "role": "s"
+          },
+          {
+           "text": "that you sent",
+           "role": "m"
+          },
+          {
+           "text": "was",
+           "role": "v"
+          },
+          {
+           "text": "very clear",
+           "role": "c"
+          }
+         ]
+        },
+        {
+         "en": "The email you sent was very clear.",
+         "id": "Email yang kamu kirim sangat jelas.",
+         "note": "that dihilangkan. Artinya tidak berubah.",
+         "marks": [
+          {
+           "text": "The email",
+           "role": "s"
+          },
+          {
+           "text": "you sent",
+           "role": "m"
+          },
+          {
+           "text": "was",
+           "role": "v"
+          },
+          {
+           "text": "very clear",
+           "role": "c"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "heading": "Dengan koma atau tanpa koma",
+       "body": [
+        "Tanpa koma, klausa relatif menentukan yang mana. \"The employees who passed the test\" berarti hanya karyawan yang lulus tes, bukan semuanya.",
+        "Dengan koma, klausa relatif hanya menambahkan info. Di \"Ms. Rivera, who joined us in May\", orangnya sudah jelas dari namanya. Bagian di antara koma bisa dilepas, dan kita tetap tahu siapa yang dimaksud.",
+        "Untuk versi berkoma, pakailah who untuk orang dan which untuk benda. That umumnya tidak dipakai setelah koma seperti ini."
+       ],
+       "examples": [
+        {
+         "en": "The employees who passed the test will receive a certificate.",
+         "id": "Karyawan yang lulus tes akan menerima sertifikat.",
+         "note": "Tanpa koma: hanya mereka yang lulus.",
+         "marks": [
+          {
+           "text": "The employees",
+           "role": "s"
+          },
+          {
+           "text": "who passed the test",
+           "role": "m"
+          },
+          {
+           "text": "will receive",
+           "role": "v"
+          },
+          {
+           "text": "a certificate",
+           "role": "o"
+          }
+         ]
+        },
+        {
+         "en": "Ms. Rivera, who joined us in May, will lead the project.",
+         "id": "Bu Rivera, yang bergabung dengan kita pada bulan Mei, akan memimpin proyek itu.",
+         "note": "Dengan koma: info tambahan tentang orang yang sudah jelas.",
+         "marks": [
+          {
+           "text": "Ms. Rivera",
+           "role": "s"
+          },
+          {
+           "text": "who joined us in May",
+           "role": "m"
+          },
+          {
+           "text": "will lead",
+           "role": "v"
+          },
+          {
+           "text": "the project",
+           "role": "o"
+          }
+         ]
+        },
+        {
+         "en": "Our main office, which opened in 1998, is in Bandung.",
+         "id": "Kantor utama kami, yang dibuka pada tahun 1998, berada di Bandung.",
+         "note": "Benda dan berkoma, jadi memakai which.",
+         "marks": [
+          {
+           "text": "Our main office",
+           "role": "s"
+          },
+          {
+           "text": "which opened in 1998",
+           "role": "m"
+          },
+          {
+           "text": "is",
+           "role": "v"
+          },
+          {
+           "text": "in Bandung",
+           "role": "a"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "heading": "Jebakan: tergoda oleh kata \"yang\"",
+       "body": [
+        "**Jebakan 1: menyebut bendanya dua kali.** \"The report that I sent it\" salah, karena that sudah menggantikan laporannya. Cukup \"the report that I sent\".",
+        "**Jebakan 2: menerjemahkan \"yang\" + kata sifat (adjective) kata demi kata.** Contohnya \"employees who sick\". Potongan ini salah, karena klausa relatif tetap memerlukan predikat.",
+        "Untuk jebakan 2, ada dua cara yang benar. Cara yang paling ringkas adalah menaruh kata sifatnya di depan kata benda: \"sick employees\". Cara lainnya adalah memakai klausa relatif yang lengkap dengan are: \"employees who are sick\". Untuk satu kata sifat saja, cara pertama umumnya lebih wajar, misalnya \"a large office\" untuk \"kantor yang besar\"."
+       ],
+       "examples": [
+        {
+         "en": "The report that I sent has three pages.",
+         "id": "Laporan yang saya kirim terdiri dari tiga halaman.",
+         "note": "Tidak ada \"it\" setelah sent.",
+         "marks": [
+          {
+           "text": "The report",
+           "role": "s"
+          },
+          {
+           "text": "that I sent",
+           "role": "m"
+          },
+          {
+           "text": "has",
+           "role": "v"
+          },
+          {
+           "text": "three pages",
+           "role": "o"
+          }
+         ]
+        },
+        {
+         "en": "They rented a large office.",
+         "id": "Mereka menyewa kantor yang besar.",
+         "note": "\"yang besar\" cukup menjadi large di depan office.",
+         "marks": [
+          {
+           "text": "They",
+           "role": "s"
+          },
+          {
+           "text": "rented",
+           "role": "v"
+          },
+          {
+           "text": "a large office",
+           "role": "o"
+          }
+         ]
+        },
+        {
+         "en": "Sick employees should stay home.",
+         "id": "Karyawan yang sakit sebaiknya tetap di rumah.",
+         "note": "Cara pertama: sick di depan employees, tanpa who.",
+         "marks": [
+          {
+           "text": "Sick employees",
+           "role": "s"
+          },
+          {
+           "text": "should stay",
+           "role": "v"
+          },
+          {
+           "text": "home",
+           "role": "a"
+          }
+         ]
+        },
+        {
+         "en": "Employees who are sick should stay home.",
+         "id": "Karyawan yang sakit sebaiknya tetap di rumah.",
+         "note": "Cara kedua: klausa relatif lengkap dengan \"are\". Artinya sama.",
+         "marks": [
+          {
+           "text": "Employees",
+           "role": "s"
+          },
+          {
+           "text": "who are sick",
+           "role": "m"
+          },
+          {
+           "text": "should stay",
+           "role": "v"
+          },
+          {
+           "text": "home",
+           "role": "a"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "heading": "Membaca: lepaskan dulu klausanya",
+       "body": [
+        "Klausa relatif di tengah kalimat memisahkan pelaku dari tindakannya. Akibatnya ada dua kata kerja, dan kamu bisa bingung memilih mana yang utama.",
+        "Caranya: temukan who, which, atau that, lalu lepaskan klausanya sampai habis. Yang tersisa adalah kalimat intinya. Dari \"The customers who bought the old model want a refund\", tersisa \"The customers want a refund\".",
+        "Predikat klausa induk (independent clause) umumnya menyesuaikan diri dengan pelaku yang asli, bukan dengan kata benda terdekat. Di \"The manager who trains the new employees is on leave\", kata is mengikuti the manager, bukan employees."
+       ],
+       "examples": [
+        {
+         "en": "The customers who bought the old model want a refund.",
+         "id": "Para pelanggan yang membeli model lama itu ingin uang mereka kembali.",
+         "note": "Inti: The customers want a refund.",
+         "marks": [
+          {
+           "text": "The customers",
+           "role": "s"
+          },
+          {
+           "text": "who bought the old model",
+           "role": "m"
+          },
+          {
+           "text": "want",
+           "role": "v"
+          },
+          {
+           "text": "a refund",
+           "role": "o"
+          }
+         ]
+        },
+        {
+         "en": "The manager who trains the new employees is on leave.",
+         "id": "Manajer yang melatih karyawan-karyawan baru itu sedang cuti.",
+         "note": "Memakai is, karena yang cuti adalah satu manajer.",
+         "marks": [
+          {
+           "text": "The manager",
+           "role": "s"
+          },
+          {
+           "text": "who trains the new employees",
+           "role": "m"
+          },
+          {
+           "text": "is",
+           "role": "v"
+          },
+          {
+           "text": "on leave",
+           "role": "c"
+          }
+         ]
+        },
+        {
+         "en": "The machines that we ordered last month have arrived.",
+         "id": "Mesin-mesin yang kita pesan bulan lalu sudah tiba.",
+         "note": "Memakai have, karena pelakunya the machines (jamak, plural), bukan kata lain di dekat kata kerjanya.",
+         "marks": [
+          {
+           "text": "The machines",
+           "role": "s"
+          },
+          {
+           "text": "that we ordered last month",
+           "role": "m"
+          },
+          {
+           "text": "have arrived",
+           "role": "v"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "heading": "Ringkasan",
+       "body": [
+        "**Klausa relatif (relative clause)** menjelaskan kata benda dan umumnya berada tepat di belakangnya. Who untuk orang, which untuk benda, dan that bisa untuk keduanya.",
+        "Pada klausa tanpa koma, klausanya menentukan yang mana, dan kata pembukanya umumnya boleh hilang kalau sesudahnya sudah ada pelaku lain. Dengan koma, ia hanya info tambahan, dan that umumnya tidak dipakai.",
+        "Saat menulis, jangan ulangi bendanya dengan it atau them. Saat membaca, lepaskan dulu klausa relatifnya untuk menemukan kalimat inti."
+       ],
+       "examples": [
+        {
+         "en": "The company is looking for a designer who has five years of experience.",
+         "id": "Perusahaan itu sedang mencari desainer yang punya pengalaman lima tahun.",
+         "note": "Orang, jadi memakai who.",
+         "marks": [
+          {
+           "text": "The company",
+           "role": "s"
+          },
+          {
+           "text": "is looking for",
+           "role": "v"
+          },
+          {
+           "text": "a designer",
+           "role": "o"
+          },
+          {
+           "text": "who has five years of experience",
+           "role": "m"
+          }
+         ]
+        },
+        {
+         "en": "The hotel we booked is near the station.",
+         "id": "Hotel yang kita pesan dekat dengan stasiun.",
+         "note": "that dihilangkan, karena sudah ada pelaku we.",
+         "marks": [
+          {
+           "text": "The hotel",
+           "role": "s"
+          },
+          {
+           "text": "we booked",
+           "role": "m"
+          },
+          {
+           "text": "is",
+           "role": "v"
+          },
+          {
+           "text": "near the station",
+           "role": "a"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

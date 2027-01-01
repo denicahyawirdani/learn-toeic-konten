@@ -1,0 +1,804 @@
+[
+  {
+    "n": 1,
+    "h": "40b61689276e0541",
+    "concept": "vocab_travel",
+    "format": "MCQ",
+    "prompt": "I have two shirts and a jacket for the trip. Please put them in my ____.",
+    "options": [
+      "suitcase",
+      "pillow",
+      "ticket",
+      "lobby"
+    ],
+    "answer": "suitcase",
+    "why": "Kemeja dan jaket itu dibawa dalam perjalanan, jadi dibutuhkan wadah untuk pakaian. Suitcase adalah koper, tas besar untuk membawa pakaian saat bepergian.",
+    "whyWrong": {
+      "pillow": "Pillow adalah bantal, tempat meletakkan kepala saat tidur. Pakaian untuk perjalanan tidak dibawa dengan bantal.",
+      "ticket": "Ticket (tiket) memang dibawa saat bepergian, tetapi tiket adalah bukti untuk naik kendaraan. Jaket tidak bisa dimasukkan ke dalamnya.",
+      "lobby": "Lobby adalah ruang depan hotel atau gedung. Itu sebuah ruangan, bukan barang milik seseorang yang diisi pakaian."
+    },
+    "context": "Di apartemen: seorang konsultan bersiap untuk perjalanan kerja."
+  },
+  {
+    "n": 2,
+    "h": "e7ce3cda16fb25f3",
+    "concept": "vocab_travel",
+    "format": "MCQ",
+    "prompt": "The ____ at the front desk gives each hotel guest a room key.",
+    "options": [
+      "receptionist",
+      "pilot",
+      "passenger",
+      "tourist"
+    ],
+    "answer": "receptionist",
+    "why": "Petunjuknya at the front desk, yaitu meja depan hotel. Pegawai yang menyambut tamu dan memberikan kunci di meja itu disebut receptionist (resepsionis).",
+    "whyWrong": {
+      "pilot": "Pilot bekerja menerbangkan pesawat. Pekerjaannya tidak berada di meja depan hotel.",
+      "passenger": "Passenger (penumpang) adalah orang yang naik kendaraan. Orang ini tidak bertugas membagikan kunci kamar.",
+      "tourist": "Tourist (turis) adalah orang yang berwisata. Di hotel, turis biasanya menerima kunci, bukan membagikannya."
+    },
+    "context": "Di hotel dekat stasiun: seorang manajer menjelaskan tugas para pegawai."
+  },
+  {
+    "n": 3,
+    "h": "15fce5053f5f24e4",
+    "concept": "vocab_travel",
+    "format": "MCQ",
+    "prompt": "The train to Osaka leaves from ____ 6. Please wait there with your bags.",
+    "options": [
+      "platform",
+      "runway",
+      "fare",
+      "suitcase"
+    ],
+    "answer": "platform",
+    "why": "Yang dibicarakan adalah tempat menunggu kereta di stasiun. Tempat di samping rel itu disebut platform (peron), dan biasanya diberi nomor.",
+    "whyWrong": {
+      "runway": "Runway (landasan pacu) adalah jalur tempat pesawat lepas landas dan mendarat. Kereta tidak berangkat dari sana.",
+      "fare": "Fare adalah ongkos naik kendaraan. Ongkos bukan tempat, jadi orang tidak bisa menunggu di sana.",
+      "suitcase": "Suitcase (koper) adalah barang bawaan. Kereta tidak berangkat dari sebuah koper."
+    },
+    "context": "Di stasiun kota: seorang petugas menjawab pertanyaan rombongan."
+  },
+  {
+    "n": 4,
+    "h": "0743fb459903af55",
+    "concept": "vocab_travel",
+    "format": "MCQ",
+    "prompt": "Mr. Haddad walks around often on long flights, so he likes a seat on the ____, not by the window.",
+    "options": [
+      "aisle",
+      "runway",
+      "platform",
+      "ceiling"
+    ],
+    "answer": "aisle",
+    "why": "Kursi yang memudahkan orang berdiri dan berjalan terletak di sisi lorong. Lorong di antara deretan kursi disebut aisle.",
+    "whyWrong": {
+      "runway": "Runway (landasan pacu) ada di luar pesawat, tempat pesawat lepas landas. Kursi penumpang tidak terletak di sana.",
+      "platform": "Platform (peron) ada di stasiun kereta, bukan di dalam pesawat.",
+      "ceiling": "Ceiling adalah langit-langit, bagian atas sebuah ruangan. Kursi tidak dipasang di situ, dan letaknya tidak membuat orang mudah berjalan."
+    },
+    "context": "Di kantor pusat: seorang asisten memilih kursi pesawat untuk atasannya."
+  },
+  {
+    "n": 5,
+    "h": "9f441fa7d295aea6",
+    "concept": "vocab_travel",
+    "format": "MCQ",
+    "prompt": "Please exchange your dollars before you go to Japan. The shops there use a different ____.",
+    "options": [
+      "currency",
+      "passport",
+      "luggage",
+      "destination"
+    ],
+    "answer": "currency",
+    "why": "Petunjuknya exchange your dollars, yaitu menukar dolar. Jenis uang yang dipakai di sebuah negara disebut currency (mata uang).",
+    "whyWrong": {
+      "passport": "Passport (paspor) adalah buku identitas untuk masuk ke negara lain. Toko tidak memakainya untuk menggantikan dolar.",
+      "luggage": "Luggage adalah barang bawaan seperti koper. Menukar dolar tidak ada hubungannya dengan koper toko.",
+      "destination": "Destination adalah tempat yang dituju. Jepang memang tempat tujuannya, tetapi toko di sana tidak memakai tempat tujuan untuk berjual beli."
+    },
+    "context": "Di bagian perjalanan dinas: seorang staf memberi saran kepada rekannya."
+  },
+  {
+    "n": 6,
+    "h": "4e4ad878697107fd",
+    "concept": "vocab_travel",
+    "format": "MCQ",
+    "prompt": "The main road is closed for repairs, so drivers take a ____ through the next village.",
+    "options": [
+      "detour",
+      "toll",
+      "runway",
+      "souvenir"
+    ],
+    "answer": "detour",
+    "why": "Jalan utamanya ditutup, jadi sopir lewat desa sebelah. Jalan memutar yang dipakai karena jalan biasa tidak bisa dilewati disebut detour.",
+    "whyWrong": {
+      "toll": "Toll adalah biaya untuk memakai jalan atau jembatan. Biaya dibayar, bukan dilewati melalui sebuah desa.",
+      "runway": "Runway (landasan pacu) dipakai pesawat di bandara. Sopir mobil tidak melewatinya untuk menghindari jalan yang ditutup.",
+      "souvenir": "Souvenir adalah oleh-oleh dari perjalanan. Membeli oleh-oleh tidak menjawab masalah jalan yang ditutup."
+    },
+    "context": "Di perusahaan pengiriman: seorang pengawas menulis pesan kepada para sopir."
+  },
+  {
+    "n": 7,
+    "h": "e7e12be1851b636e",
+    "concept": "vocab_travel",
+    "format": "MCQ",
+    "prompt": "Every car stops at the tunnel entrance because drivers pay a ____ of four dollars to use the tunnel.",
+    "options": [
+      "toll",
+      "fare",
+      "tip",
+      "souvenir"
+    ],
+    "answer": "toll",
+    "why": "Uang itu dibayar supaya mobil boleh melewati terowongan. Biaya untuk memakai jalan, jembatan, atau terowongan tertentu disebut toll (tol).",
+    "whyWrong": {
+      "fare": "Fare juga uang dalam perjalanan, tetapi itu ongkos yang dibayar penumpang untuk naik bus, kereta, atau pesawat. Di sini sopir membawa mobil sendiri.",
+      "tip": "Tip adalah uang tambahan untuk orang yang melayani, misalnya pelayan. Di sini uangnya dibayar untuk memakai terowongan, bukan sebagai tanda terima kasih.",
+      "souvenir": "Souvenir (oleh-oleh) adalah barang kenangan dari sebuah tempat, bukan jenis pembayaran di terowongan."
+    },
+    "context": "Di mobil kantor: seorang sopir berbicara dengan rekan barunya."
+  },
+  {
+    "n": 8,
+    "h": "0dd97662619f29fb",
+    "concept": "vocab_travel",
+    "format": "MCQ",
+    "prompt": "Toronto and Vancouver are both in Canada, so this is a ____ flight.",
+    "options": [
+      "domestic",
+      "international",
+      "foreign",
+      "vacant"
+    ],
+    "answer": "domestic",
+    "why": "Kedua kotanya ada di satu negara, yaitu Kanada. Penerbangan di dalam satu negara disebut domestic (dalam negeri).",
+    "whyWrong": {
+      "international": "International dipakai bila penerbangannya menghubungkan dua negara atau lebih. Toronto dan Vancouver tidak berada di negara yang berbeda.",
+      "foreign": "Foreign berarti asing atau berasal dari negara lain. Kalimatnya justru menekankan bahwa kedua kota ada di Kanada.",
+      "vacant": "Vacant berarti kosong, misalnya kamar tanpa tamu. Letak kedua kota tidak memberi tahu apakah kursinya kosong."
+    },
+    "context": "Di agen perjalanan: seorang staf baru belajar mengelompokkan penerbangan."
+  },
+  {
+    "n": 9,
+    "h": "960d3d9d0b8efa65",
+    "concept": "vocab_travel",
+    "format": "MCQ",
+    "prompt": "This flight from Jakarta to Tokyo is ____. The plane does not land in any other city.",
+    "options": [
+      "nonstop",
+      "domestic",
+      "vacant",
+      "fragile"
+    ],
+    "answer": "nonstop",
+    "why": "Pesawatnya tidak mendarat di kota lain di tengah jalan. Penerbangan tanpa berhenti seperti itu disebut nonstop.",
+    "whyWrong": {
+      "domestic": "Domestic berarti dalam negeri. Jakarta dan Tokyo ada di dua negara yang berbeda, jadi kata itu bertentangan dengan kalimat pertama.",
+      "vacant": "Vacant berarti kosong atau tidak ditempati, biasanya untuk kamar atau kursi. Kalimat kedua membicarakan tempat mendarat, bukan jumlah penumpang.",
+      "fragile": "Fragile berarti mudah pecah, misalnya gelas. Kata ini tidak menerangkan jalur sebuah penerbangan."
+    },
+    "context": "Di ruang rapat: seorang manajer membandingkan dua penerbangan."
+  },
+  {
+    "n": 10,
+    "h": "f29c9f5e22c9f654",
+    "concept": "vocab_travel",
+    "format": "MCQ",
+    "prompt": "This white lighthouse is a famous ____ in our town. Visitors see it from every beach and take photos of it.",
+    "options": [
+      "landmark",
+      "souvenir",
+      "brochure",
+      "detour"
+    ],
+    "answer": "landmark",
+    "why": "Mercusuar (lighthouse) itu terkenal, mudah terlihat, dan sering difoto. Bangunan atau tempat terkenal yang menjadi penanda sebuah kota disebut landmark.",
+    "whyWrong": {
+      "souvenir": "Souvenir adalah oleh-oleh yang dibawa pulang. Mercusuar yang asli berdiri di tempatnya dan tidak dibawa pulang oleh pengunjung.",
+      "brochure": "Brochure (brosur) adalah lembaran berisi informasi. Fotonya bisa ada di brosur, tetapi mercusuarnya sendiri bukan lembaran.",
+      "detour": "Detour adalah jalan memutar karena jalan biasa tertutup. Sebuah mercusuar bukan jalan."
+    },
+    "context": "Di kantor pariwisata: seorang pegawai menulis teks untuk peta kota."
+  },
+  {
+    "n": 11,
+    "h": "577b0dfacfbf2de1",
+    "concept": "vocab_travel",
+    "format": "MCQ",
+    "prompt": "Please wear your seat belt now. There is ____ ahead, and the plane often moves up and down in this area.",
+    "options": [
+      "turbulence",
+      "luggage",
+      "immigration",
+      "sightseeing"
+    ],
+    "answer": "turbulence",
+    "why": "Pesawatnya bergerak naik turun, dan penumpang diminta memakai sabuk pengaman. Gerakan udara yang membuat pesawat berguncang disebut turbulence (turbulensi).",
+    "whyWrong": {
+      "luggage": "Luggage adalah barang bawaan penumpang. Koper tidak berada di udara di depan pesawat dan bukan alasan pesawatnya naik turun.",
+      "immigration": "Immigration (imigrasi) adalah tempat petugas memeriksa paspor di bandara. Bagian itu tidak dilewati di tengah penerbangan.",
+      "sightseeing": "Sightseeing adalah kegiatan melihat-lihat tempat wisata. Kegiatan itu tidak membuat pesawat bergerak naik turun."
+    },
+    "context": "Di dalam pesawat: seorang awak berbicara kepada penumpang."
+  },
+  {
+    "n": 12,
+    "h": "674ddc53dfc6f82f",
+    "concept": "vocab_travel",
+    "format": "MCQ",
+    "prompt": "Ms. Weiss lives in Germany, but she works ____ for six months every year. Her project is in Brazil.",
+    "options": [
+      "abroad",
+      "aboard",
+      "foreign",
+      "domestic"
+    ],
+    "answer": "abroad",
+    "why": "Rumahnya di Jerman dan proyeknya di Brasil, jadi ia bekerja di luar negeri. Abroad berarti di luar negeri dan bisa langsung dipakai sesudah works karena kata ini kata keterangan (adverb).",
+    "whyWrong": {
+      "aboard": "Aboard tampak mirip, tetapi artinya di dalam kapal, kereta, atau pesawat. Kalimat ini menyebut dua negara, bukan kendaraan.",
+      "foreign": "Foreign memang berhubungan dengan negara lain, tetapi ini kata sifat (adjective), misalnya a foreign company. Sesudah works dibutuhkan keterangan tempat.",
+      "domestic": "Domestic berarti dalam negeri, dan ini kata sifat (adjective). Artinya bertentangan dengan proyek di Brasil, dan bentuknya tidak menerangkan works."
+    },
+    "context": "Di perusahaan energi: seorang staf personalia memperkenalkan rekannya."
+  },
+  {
+    "n": 13,
+    "h": "04400f8f0bccddb1",
+    "concept": "vocab_travel",
+    "format": "MCQ",
+    "prompt": "Please meet our clients at the airport. The ____ of their plane is at 12:15, so be there by noon.",
+    "options": [
+      "arrival",
+      "arrive",
+      "departure",
+      "destination"
+    ],
+    "answer": "arrival",
+    "why": "Klien dijemput sesudah pesawatnya datang. Sesudah the dan sebelum of dibutuhkan kata benda (noun), dan arrival berarti kedatangan.",
+    "whyWrong": {
+      "arrive": "Artinya memang tentang datang, tetapi arrive adalah kata kerja (verb). Di antara the dan of tempatnya untuk nama sebuah hal, bukan tindakan.",
+      "departure": "Departure adalah keberangkatan. Klien yang pesawatnya pergi pada pukul 12.15 tidak perlu dijemput di bandara.",
+      "destination": "Destination adalah tempat yang dituju, misalnya sebuah kota. Pukul 12.15 adalah waktu, bukan tempat."
+    },
+    "context": "Di firma hukum: seorang sekretaris menulis pesan kepada sopir kantor."
+  },
+  {
+    "n": 14,
+    "h": "df44b8bbe00c7272",
+    "concept": "vocab_travel",
+    "format": "MCQ",
+    "prompt": "The ____ at our hotel gets theater tickets for guests and tells them about good restaurants.",
+    "options": [
+      "concierge",
+      "housekeeper",
+      "commuter",
+      "pilot"
+    ],
+    "answer": "concierge",
+    "why": "Pegawai hotel ini mengurus tiket pertunjukan dan memberi saran restoran. Petugas yang membantu tamu dengan keperluan seperti itu disebut concierge.",
+    "whyWrong": {
+      "housekeeper": "Housekeeper juga bisa bekerja di hotel, tetapi tugasnya membersihkan dan merapikan kamar. Tiket teater bukan bagian dari pekerjaan itu.",
+      "commuter": "Commuter adalah orang yang pergi pulang kerja setiap hari dari tempat yang cukup jauh. Kata ini tidak menamai pekerjaan di hotel.",
+      "pilot": "Pilot menerbangkan pesawat. Ia tidak bertugas di hotel untuk memberi saran restoran."
+    },
+    "context": "Di hotel bintang lima: seorang tamu lama bercerita kepada temannya."
+  },
+  {
+    "n": 15,
+    "h": "5deb6701e1855457",
+    "concept": "vocab_travel",
+    "format": "MCQ",
+    "prompt": "This bus takes a different ____ on Sundays, so it does not pass the museum.",
+    "options": [
+      "route",
+      "root",
+      "rate",
+      "fare"
+    ],
+    "answer": "route",
+    "why": "Busnya tidak melewati museum pada hari Minggu, jadi jalan yang dilaluinya berbeda. Jalan yang diikuti kendaraan dari satu tempat ke tempat lain disebut route (rute).",
+    "whyWrong": {
+      "root": "Root terdengar mirip, tetapi artinya akar, misalnya akar pohon. Bus tidak mengikuti akar.",
+      "rate": "Rate adalah tarif atau tingkat, misalnya tarif kamar per malam. Tarif yang berbeda tidak membuat bus melewati jalan lain.",
+      "fare": "Fare adalah ongkos yang dibayar penumpang. Ongkos tidak menentukan apakah bus melewati museum, dan bus tidak mengambil ongkos sebagai jalan."
+    },
+    "context": "Di halte depan museum: seorang petugas berbicara dengan pengunjung."
+  },
+  {
+    "n": 16,
+    "h": "2937e7ac05d834ab",
+    "concept": "vocab_travel",
+    "format": "MCQ",
+    "prompt": "Please ____ your room by eleven. The next guests arrive at noon.",
+    "options": [
+      "vacate",
+      "vacant",
+      "vacancy",
+      "vacation"
+    ],
+    "answer": "vacate",
+    "why": "Tamu berikutnya datang pukul dua belas, jadi kamarnya harus kosong sebelum itu. Sesudah please dibutuhkan kata kerja (verb), dan vacate berarti mengosongkan atau meninggalkan sebuah tempat.",
+    "whyWrong": {
+      "vacant": "Artinya kosong, tetapi vacant adalah kata sifat (adjective), seperti di a vacant room. Sesudah please dibutuhkan tindakan yang diminta.",
+      "vacancy": "Vacancy adalah kata benda (noun) untuk kamar yang kosong atau lowongan. Kata ini menamai sesuatu, sedangkan tempat ini meminta tindakan.",
+      "vacation": "Vacation tampak mirip, tetapi artinya liburan. Your room tidak bisa menjadi sasaran sebuah liburan."
+    },
+    "context": "Di hotel tepi pantai: sebuah kartu terletak di meja kamar."
+  },
+  {
+    "n": 17,
+    "h": "094261146f428241",
+    "concept": "vocab_travel",
+    "format": "MCQ",
+    "prompt": "This visa is ____ for two more years, so you do not need a new one for your trip in May.",
+    "options": [
+      "valid",
+      "validity",
+      "vacant",
+      "scenic"
+    ],
+    "answer": "valid",
+    "why": "Visanya masih bisa dipakai sampai dua tahun lagi. Dokumen yang masih berlaku disebut valid, dan sesudah is di sini dibutuhkan kata sifat (adjective).",
+    "whyWrong": {
+      "validity": "Artinya dekat, tetapi validity adalah kata benda (noun), yaitu keabsahan atau masa berlaku. Sebuah visa memiliki validity, bukan menjadi validity.",
+      "vacant": "Vacant berarti kosong dan biasanya dipakai untuk kamar atau kursi. Visa bukan tempat yang bisa ditempati.",
+      "scenic": "Scenic berarti berpemandangan indah, misalnya jalan di tepi laut. Kata ini tidak menerangkan jangka waktu sebuah dokumen."
+    },
+    "context": "Di biro perjalanan: seorang petugas membuka dokumen kliennya."
+  },
+  {
+    "n": 18,
+    "h": "ef2e37e1c48a3103",
+    "concept": "vocab_travel",
+    "format": "MCQ",
+    "prompt": "Please ____ this jewelry to the customs officer, and say how much it costs.",
+    "options": [
+      "declare",
+      "decline",
+      "depart",
+      "delay"
+    ],
+    "answer": "declare",
+    "why": "Barang itu disebutkan kepada petugas bea cukai beserta harganya. Menyatakan barang bawaan secara resmi kepada petugas disebut declare.",
+    "whyWrong": {
+      "decline": "Decline tampak mirip, tetapi artinya menolak, misalnya menolak undangan. Orang yang menolak tidak diminta menyebutkan harga perhiasannya.",
+      "depart": "Depart berarti berangkat. Kata kerja (verb) ini umumnya tidak diikuti barang seperti this jewelry.",
+      "delay": "Delay berarti menunda atau membuat terlambat. Perhiasan bukan jadwal yang bisa ditunda kepada petugas."
+    },
+    "context": "Di bandara: seorang pemandu berbicara dengan anggota rombongannya."
+  },
+  {
+    "n": 19,
+    "h": "5f9dc878dac53331",
+    "concept": "vocab_travel",
+    "format": "MCQ",
+    "prompt": "The hotel offers a one-day ____ to the island. The boat leaves in the morning and comes back in the evening.",
+    "options": [
+      "excursion",
+      "exclusion",
+      "destination",
+      "accommodation"
+    ],
+    "answer": "excursion",
+    "why": "Perjalanannya singkat: berangkat pagi dan kembali sore dengan rombongan hotel. Perjalanan pendek untuk bersenang-senang seperti itu disebut excursion (tamasya).",
+    "whyWrong": {
+      "exclusion": "Exclusion tampak mirip, tetapi artinya pengecualian. Pengecualian tidak berangkat dengan perahu ke sebuah pulau.",
+      "destination": "Destination adalah tempat yang dituju. Pulaunya bisa disebut begitu, tetapi yang berlangsung satu hari di sini adalah kegiatannya, bukan tempatnya.",
+      "accommodation": "Accommodation adalah tempat menginap. Perahunya kembali pada hari yang sama, jadi tidak ada yang menginap di pulau."
+    },
+    "context": "Di lobi resor: seorang tamu membaca papan kegiatan."
+  },
+  {
+    "n": 20,
+    "h": "817f3652639d92e0",
+    "concept": "vocab_travel",
+    "format": "MCQ",
+    "prompt": "The 7 a.m. train is full of ____. They ride from their homes to their offices in the city every weekday.",
+    "options": [
+      "commuters",
+      "commutes",
+      "tourists",
+      "receptionists"
+    ],
+    "answer": "commuters",
+    "why": "Orang-orang ini naik kereta dari rumah ke kantor setiap hari kerja. Orang yang rutin bepergian antara rumah dan tempat kerja disebut commuters (penglaju).",
+    "whyWrong": {
+      "commutes": "Akar katanya sama, tetapi sebagai kata benda (noun), commutes adalah perjalanannya. Kata They di kalimat kedua menunjuk orang.",
+      "tourists": "Tourists juga penumpang kereta, tetapi mereka bepergian untuk berwisata. Kalimat kedua menyebut kantor dan hari kerja.",
+      "receptionists": "Receptionists adalah pegawai meja depan. Sebagian mungkin naik kereta ini, tetapi kalimat kedua menerangkan kebiasaan perjalanannya, bukan pekerjaan di meja depan."
+    },
+    "context": "Di perusahaan kereta: seorang analis membaca data penumpang pagi."
+  },
+  {
+    "n": 21,
+    "h": "b66b80af8574a0e9",
+    "concept": "vocab_travel",
+    "format": "WHY",
+    "prompt": "Di sebuah penerbangan biasa, kenapa \"The pilot flies the plane.\" wajar, tetapi \"The passenger flies the plane.\" janggal?",
+    "options": [
+      "Karena pilot menjalankan pesawatnya, sedangkan passenger menumpang di dalamnya",
+      "Karena pilot menjual tiket, sedangkan passenger membeli tiket",
+      "Karena pilot dipakai untuk pesawat kecil, sedangkan passenger dipakai untuk pesawat besar"
+    ],
+    "answer": "Karena pilot menjalankan pesawatnya, sedangkan passenger menumpang di dalamnya",
+    "why": "Bandingkan perannya. Pilot bekerja di kokpit dan mengendalikan pesawat. Passenger (penumpang) duduk dan dibawa ke tempat tujuan. Karena itu flies the plane cocok untuk pilot.",
+    "whyWrong": {
+      "Karena pilot menjual tiket, sedangkan passenger membeli tiket": "Menjual tiket bukan arti pilot. Lagi pula, flies the plane berbicara tentang menerbangkan pesawat, bukan tentang jual beli tiket.",
+      "Karena pilot dipakai untuk pesawat kecil, sedangkan passenger dipakai untuk pesawat besar": "Ukuran pesawat tidak membedakan kedua kata itu. Pesawat kecil dan pesawat besar sama-sama bisa membawa pilot dan passenger."
+    },
+    "context": "Di kelas pelatihan maskapai: seorang peserta membandingkan dua kalimat."
+  },
+  {
+    "n": 22,
+    "h": "7c031d7429f94f96",
+    "concept": "vocab_travel",
+    "format": "WHY",
+    "prompt": "Kamu mengantar rekan yang mau terbang ke Manila siang ini. Kenapa kamu mengikuti tanda \"Departures\" di bandara, bukan \"Arrivals\"?",
+    "options": [
+      "Karena departure berarti keberangkatan, sedangkan arrival berarti kedatangan",
+      "Karena departure berarti penerbangan ke luar negeri, sedangkan arrival berarti penerbangan dalam negeri",
+      "Karena departure berarti tempat membeli tiket, sedangkan arrival berarti tempat mengambil koper"
+    ],
+    "answer": "Karena departure berarti keberangkatan, sedangkan arrival berarti kedatangan",
+    "why": "Rekanmu baru akan pergi dari bandara ini, jadi yang dicari adalah bagian keberangkatan. Departure adalah kata benda (noun) dari depart (berangkat). Arrival adalah kata benda dari arrive (tiba), jadi tanda itu cocok untuk menjemput orang.",
+    "whyWrong": {
+      "Karena departure berarti penerbangan ke luar negeri, sedangkan arrival berarti penerbangan dalam negeri": "Manila bisa berada di luar negeri bagimu, tetapi kedua kata ini tidak membedakan negara. Penerbangan dalam negeri juga memiliki departure dan arrival.",
+      "Karena departure berarti tempat membeli tiket, sedangkan arrival berarti tempat mengambil koper": "Kegiatan itu bisa saja dilakukan di dekat kedua tanda tersebut, tetapi bukan arti katanya. Tiket disebut ticket, dan koper disebut suitcase."
+    },
+    "context": "Di jalan menuju bandara: dua pegawai membaca tanda di atas jalan."
+  },
+  {
+    "n": 23,
+    "h": "28d84ae55937a40e",
+    "concept": "vocab_travel",
+    "format": "WHY",
+    "prompt": "Kamu tetap akan menginap di hotel itu minggu depan. Kenapa kamu menulis \"I want to confirm my reservation.\", bukan \"I want to cancel my reservation.\"?",
+    "options": [
+      "Karena confirm berarti memastikan, sedangkan cancel berarti membatalkan",
+      "Karena confirm berarti membayar, sedangkan cancel berarti meminta potongan harga",
+      "Karena confirm dipakai untuk satu malam, sedangkan cancel dipakai untuk beberapa malam"
+    ],
+    "answer": "Karena confirm berarti memastikan, sedangkan cancel berarti membatalkan",
+    "why": "Rencanamu tidak berubah, jadi kamu ingin hotel tahu bahwa pemesanannya tetap berlaku. Tindakan itu disebut confirm. Bila kamu menulis cancel, hotel bisa memberikan kamarnya kepada tamu lain.",
+    "whyWrong": {
+      "Karena confirm berarti membayar, sedangkan cancel berarti meminta potongan harga": "Kedua kata ini tidak menyebut uang. Membayar disebut pay, dan potongan harga disebut discount.",
+      "Karena confirm dipakai untuk satu malam, sedangkan cancel dipakai untuk beberapa malam": "Jumlah malam tidak membedakan keduanya. Pemesanan untuk satu malam atau tujuh malam sama-sama bisa memakai confirm atau cancel."
+    },
+    "context": "Di kantor cabang: seorang pegawai menulis surel kepada hotel."
+  },
+  {
+    "n": 24,
+    "h": "ac08c66736c869e8",
+    "concept": "vocab_travel",
+    "format": "WHY",
+    "prompt": "Di sebuah kotak ada tulisan \"FRAGILE\". Kenapa petugas bagasi meletakkannya pelan-pelan?",
+    "options": [
+      "Karena fragile berarti isinya mudah pecah",
+      "Karena fragile berarti isinya sangat berat",
+      "Karena fragile berarti kotaknya milik petugas bandara"
+    ],
+    "answer": "Karena fragile berarti isinya mudah pecah",
+    "why": "Tulisan fragile memberi tahu bahwa barang di dalamnya mudah pecah atau rusak, misalnya gelas atau vas. Karena itu kotaknya tidak dilempar atau ditindih barang berat.",
+    "whyWrong": {
+      "Karena fragile berarti isinya sangat berat": "Barang berat biasanya diberi tulisan heavy. Fragile tidak memberi tahu berat; sebuah gelas yang ringan pun bisa diberi tulisan ini.",
+      "Karena fragile berarti kotaknya milik petugas bandara": "Fragile tidak menyebut pemilik. Nama pemilik biasanya tertulis di label lain pada kotak."
+    },
+    "context": "Di ruang bagasi bandara: dua petugas memindahkan kiriman."
+  },
+  {
+    "n": 25,
+    "h": "21447b977a742b46",
+    "concept": "vocab_travel",
+    "format": "WHY",
+    "prompt": "Sebuah brosur menulis, \"Take the scenic road along the coast.\" Kenapa banyak wisatawan memilih jalan itu walau lebih jauh?",
+    "options": [
+      "Karena scenic berarti pemandangan di sepanjang jalan itu indah",
+      "Karena scenic berarti jalan itu paling cepat",
+      "Karena scenic berarti jalan itu tidak memungut biaya"
+    ],
+    "answer": "Karena scenic berarti pemandangan di sepanjang jalan itu indah",
+    "why": "Scenic adalah kata sifat (adjective) yang berarti berpemandangan indah. Along the coast berarti di sepanjang pantai, jadi wisatawan memilihnya untuk menikmati pemandangan, bukan untuk menghemat waktu.",
+    "whyWrong": {
+      "Karena scenic berarti jalan itu paling cepat": "Soalnya menyebut jalan itu lebih jauh, dan scenic tidak memberi tahu lama perjalanan. Jalan yang cepat bisa disebut fast.",
+      "Karena scenic berarti jalan itu tidak memungut biaya": "Scenic tidak berhubungan dengan uang. Tulisan yang memberi tahu bahwa jalan bebas biaya biasanya memakai toll-free atau no toll."
+    },
+    "context": "Di meja penyewaan mobil: sepasang tamu membuka brosur."
+  },
+  {
+    "n": 26,
+    "h": "2b0cdb1069f16fb3",
+    "concept": "vocab_travel",
+    "format": "WHY",
+    "prompt": "Sebuah kapal membawa penumpang selama tujuh malam dan berhenti di lima pulau. Kenapa brosurnya menulis \"a cruise\", bukan \"a ferry\"?",
+    "options": [
+      "Karena cruise adalah pelayaran wisata, sedangkan ferry adalah kapal penyeberangan",
+      "Karena cruise adalah perjalanan dengan pesawat, sedangkan ferry adalah perjalanan dengan kapal",
+      "Karena cruise adalah nama pelabuhan, sedangkan ferry adalah nama pulau"
+    ],
+    "answer": "Karena cruise adalah pelayaran wisata, sedangkan ferry adalah kapal penyeberangan",
+    "why": "Pada cruise, orang tinggal di kapal selama beberapa hari dan singgah di beberapa tempat untuk menikmati perjalanannya. Ferry biasanya membawa orang atau mobil dari satu sisi air ke sisi lain, sering kali dalam waktu singkat.",
+    "whyWrong": {
+      "Karena cruise adalah perjalanan dengan pesawat, sedangkan ferry adalah perjalanan dengan kapal": "Kalimat pertama menyebut sebuah kapal, jadi pesawat tidak cocok. Perjalanan dengan pesawat disebut flight.",
+      "Karena cruise adalah nama pelabuhan, sedangkan ferry adalah nama pulau": "Kedua kata itu bukan nama tempat. Pelabuhan disebut harbor atau port, dan pulau disebut island."
+    },
+    "context": "Di pameran wisata: seorang pengunjung membaca brosur di sebuah meja."
+  },
+  {
+    "n": 27,
+    "h": "bb4e2ed9052551e7",
+    "concept": "vocab_travel",
+    "format": "WHY",
+    "prompt": "Kenapa \"My manager travels abroad every month.\" tidak memakai to sebelum abroad?",
+    "options": [
+      "Karena abroad adalah kata keterangan (adverb) yang sudah berarti ke luar negeri",
+      "Karena abroad adalah nama sebuah negara",
+      "Karena kata to tidak dipakai sesudah travels"
+    ],
+    "answer": "Karena abroad adalah kata keterangan (adverb) yang sudah berarti ke luar negeri",
+    "why": "Bandingkan travels to Korea dan travels abroad. Korea adalah kata benda (noun), jadi arahnya ditunjukkan dengan to. Abroad adalah kata keterangan, dan arti \"ke\" atau \"di\" sudah termasuk di dalamnya. Pola yang sama terlihat di go home.",
+    "whyWrong": {
+      "Karena abroad adalah nama sebuah negara": "Abroad bukan nama negara. Lagi pula, nama negara sesudah travels justru umumnya memakai to, seperti travels to Korea.",
+      "Karena kata to tidak dipakai sesudah travels": "Travels to Korea adalah kalimat yang wajar, jadi travels bisa diikuti to. Penyebabnya bukan kata kerja (verb) ini."
+    },
+    "context": "Di kelas bahasa kantor: seorang peserta mencoret satu kata di catatannya."
+  },
+  {
+    "n": 28,
+    "h": "c88d58143b8145d6",
+    "concept": "vocab_travel",
+    "format": "WHY",
+    "prompt": "Kenapa \"The embassy gives visas to visitors.\" wajar, tetapi \"The airline gives visas to visitors.\" janggal?",
+    "options": [
+      "Karena visa adalah izin dari sebuah negara, dan embassy adalah kantor yang mewakili negara itu",
+      "Karena visa adalah tiket pesawat, dan embassy adalah tempat membeli tiket",
+      "Karena visa adalah kamar hotel, dan embassy adalah hotel untuk tamu asing"
+    ],
+    "answer": "Karena visa adalah izin dari sebuah negara, dan embassy adalah kantor yang mewakili negara itu",
+    "why": "Visa adalah izin resmi untuk masuk ke sebuah negara, jadi yang memberikannya adalah pihak negara itu. Embassy (kedutaan) mewakili negaranya di negara lain. Airline (maskapai) adalah perusahaan yang menerbangkan penumpang.",
+    "whyWrong": {
+      "Karena visa adalah tiket pesawat, dan embassy adalah tempat membeli tiket": "Tiket pesawat justru dijual oleh airline, jadi alasan ini akan membuat kalimat kedua wajar. Visa juga bukan tiket.",
+      "Karena visa adalah kamar hotel, dan embassy adalah hotel untuk tamu asing": "Visa berupa dokumen atau cap, bukan kamar. Embassy adalah kantor, dan orang yang datang ke sana biasanya mengurus dokumen, bukan menginap."
+    },
+    "context": "Di bagian perjalanan dinas: seorang staf baru mempelajari syarat perjalanan."
+  },
+  {
+    "n": 29,
+    "h": "e828e2e115cf6dc2",
+    "concept": "vocab_travel",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: kapal penyeberangan itu membawa penumpang ke pulau setiap pagi.",
+    "options": [
+      "The ferry takes passengers to the island every morning.",
+      "The shuttle bus takes passengers to the island every morning.",
+      "The ferry takes suitcases to the island every morning."
+    ],
+    "answer": "The ferry takes passengers to the island every morning.",
+    "why": "Kapal penyeberangan disebut ferry, dan penumpang disebut passengers. Keduanya ada di \"The ferry takes passengers to the island every morning.\"",
+    "whyWrong": {
+      "The shuttle bus takes passengers to the island every morning.": "Shuttle bus adalah bus antar-jemput yang berjalan di darat. Posisinya menyebut kapal.",
+      "The ferry takes suitcases to the island every morning.": "Suitcases adalah koper. Kalimat ini membicarakan barang yang dibawa, sedangkan posisinya menyebut orang yang menumpang."
+    },
+    "context": "Di kantor pelabuhan: seorang petugas menulis jawaban untuk pengunjung."
+  },
+  {
+    "n": 30,
+    "h": "3b84d3d4b83f0d82",
+    "concept": "vocab_travel",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: dari jendela kamar kami terlihat laut.",
+    "options": [
+      "Our room has a view of the sea.",
+      "Our room has a map of the sea.",
+      "Our room has a tour of the sea."
+    ],
+    "answer": "Our room has a view of the sea.",
+    "why": "Pemandangan yang terlihat dari sebuah tempat disebut view. A view of the sea berarti pemandangan ke arah laut.",
+    "whyWrong": {
+      "Our room has a map of the sea.": "Map adalah peta, gambar yang menunjukkan letak tempat. Kalimat ini berarti ada peta laut di kamar, bukan laut yang terlihat dari jendela.",
+      "Our room has a tour of the sea.": "Tour adalah perjalanan wisata. Sebuah kamar tidak memiliki perjalanan wisata, dan kalimat ini tidak membicarakan apa yang terlihat dari jendela."
+    },
+    "context": "Di hotel resor: seorang tamu menulis pesan kepada rekan kantornya."
+  },
+  {
+    "n": 31,
+    "h": "e3100e87191888b5",
+    "concept": "vocab_travel",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: nama kami tidak ada di daftar pemesanan hotel.",
+    "options": [
+      "Our reservation is not on the hotel's list.",
+      "Our destination is not on the hotel's list.",
+      "Our receptionist is not on the hotel's list."
+    ],
+    "answer": "Our reservation is not on the hotel's list.",
+    "why": "Pemesanan kamar disebut reservation. Yang tidak ada di daftar hotel adalah pemesanannya, jadi \"Our reservation is not on the hotel's list.\"",
+    "whyWrong": {
+      "Our destination is not on the hotel's list.": "Destination adalah tempat yang dituju. Kalimat ini membicarakan kota atau tempat tujuan, bukan kamar yang dipesan.",
+      "Our receptionist is not on the hotel's list.": "Receptionist adalah pegawai meja depan. Rombongan ini adalah tamu, dan masalahnya bukan pegawai yang hilang dari daftar."
+    },
+    "context": "Di meja depan hotel: rombongan kantor baru saja datang."
+  },
+  {
+    "n": 32,
+    "h": "20216be782d62b01",
+    "concept": "vocab_travel",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: kami menyewa mobil selama tiga hari di setiap perjalanan.",
+    "options": [
+      "We rent a car for three days on every trip.",
+      "We rental a car for three days on every trip.",
+      "We repair a car for three days on every trip."
+    ],
+    "answer": "We rent a car for three days on every trip.",
+    "why": "Sesudah we dibutuhkan kata kerja (verb), yaitu tindakan yang dilakukan. Rent berarti menyewa: memakai sesuatu untuk sementara dan membayarnya.",
+    "whyWrong": {
+      "We rental a car for three days on every trip.": "Akar katanya sama, tetapi rental biasanya kata benda (noun) atau dipakai di depan benda lain, seperti a rental car. Sesudah we di sini dibutuhkan tindakan.",
+      "We repair a car for three days on every trip.": "Repair berarti memperbaiki sesuatu yang rusak. Posisinya tidak menyebut kerusakan apa pun pada mobil."
+    },
+    "context": "Di bagian keuangan: seorang pegawai menjelaskan biaya perjalanan timnya."
+  },
+  {
+    "n": 33,
+    "h": "37dc6f112eb77b18",
+    "concept": "vocab_travel",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: tur pelabuhan tidak ada di dalam rencana perjalanan kami.",
+    "options": [
+      "Our itinerary does not include a harbor tour.",
+      "Our harbor tour does not include an itinerary.",
+      "Our itinerary includes a harbor tour."
+    ],
+    "answer": "Our itinerary does not include a harbor tour.",
+    "why": "Rencana perjalanan disebut itinerary. Yang tidak memuat adalah rencananya, dan yang tidak dimuat adalah tur pelabuhan (harbor tour). Karena itu itinerary menjadi subjek (subject), lalu harbor tour berada sesudah include.",
+    "whyWrong": {
+      "Our harbor tour does not include an itinerary.": "Kata-katanya sama, tetapi urutannya terbalik. Kalimat ini berarti turnya ada dan tidak dilengkapi rencana perjalanan.",
+      "Our itinerary includes a harbor tour.": "Includes tanpa does not berarti memuat. Kalimat ini mengatakan bahwa tur pelabuhan ada di rencana."
+    },
+    "context": "Di bus rombongan: seorang peserta bertanya tentang kegiatan sore."
+  },
+  {
+    "n": 34,
+    "h": "1b7769e2071bedea",
+    "concept": "vocab_travel",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"Two passenger are in the wrong seats.\"",
+    "options": [
+      "passenger",
+      "in",
+      "wrong",
+      "seats"
+    ],
+    "answer": "passenger",
+    "why": "Two berarti ada dua orang, jadi kata bendanya memakai bentuk jamak (plural): two passengers. Bentuk itu juga cocok dengan are. Kalimatnya menjadi \"Two passengers are in the wrong seats.\"",
+    "whyWrong": {
+      "in": "In the wrong seats berarti duduk di kursi yang salah. In wajar dipakai dengan seats di sini.",
+      "wrong": "Wrong adalah kata sifat (adjective) yang menerangkan seats. Letaknya di depan kata benda (noun) sudah benar.",
+      "seats": "Are in the wrong seats membicarakan lebih dari satu kursi, jadi seats dengan -s sudah benar."
+    },
+    "context": "Di gerbong kereta cepat: seorang petugas melapor kepada rekannya."
+  },
+  {
+    "n": 35,
+    "h": "8cfd94f3d74cb554",
+    "concept": "vocab_travel",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"The arrive of the ferry is at nine o'clock.\"",
+    "options": [
+      "arrive",
+      "ferry",
+      "is",
+      "at"
+    ],
+    "answer": "arrive",
+    "why": "Di antara the dan of dibutuhkan kata benda (noun), nama sebuah hal. Arrive adalah kata kerja (verb), yaitu tiba. Bentuk kata bendanya arrival (kedatangan): \"The arrival of the ferry is at nine o'clock.\"",
+    "whyWrong": {
+      "ferry": "Ferry (kapal penyeberangan) adalah kata benda (noun) yang wajar sesudah the. Bagian ini tidak bermasalah.",
+      "is": "Yang dibicarakan satu peristiwa, jadi is cocok sebagai kata kerja tunggal (singular).",
+      "at": "At dipakai di depan jam, seperti at nine o'clock. Bagian ini sudah benar."
+    },
+    "context": "Di kantor pelabuhan: seorang pegawai membaca pengumuman yang baru diketik."
+  },
+  {
+    "n": 36,
+    "h": "7194b31c16874d51",
+    "concept": "vocab_travel",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"Our tour guiding speaks Korean and English.\"",
+    "options": [
+      "guiding",
+      "speaks",
+      "Our",
+      "and"
+    ],
+    "answer": "guiding",
+    "why": "Yang berbicara dua bahasa adalah orang. Orang yang memandu wisata disebut guide, sebuah kata benda (noun). Guiding menyebut kegiatan memandu. Kalimatnya menjadi \"Our tour guide speaks Korean and English.\"",
+    "whyWrong": {
+      "speaks": "Subjek (subject) kalimat ini satu orang, jadi kata kerja (verb) speaks dengan -s sudah benar.",
+      "Our": "Our menunjukkan bahwa orang itu bekerja di tim kami. Letaknya di depan tour sudah wajar.",
+      "and": "And menghubungkan dua bahasa, Korean dan English. Bagian ini tidak bermasalah."
+    },
+    "context": "Di agen wisata: seorang staf menulis profil tim untuk situs web."
+  },
+  {
+    "n": 37,
+    "h": "0ac0217f8957ef11",
+    "concept": "vocab_travel",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"The road near the lake is very scenery in spring.\"",
+    "options": [
+      "scenery",
+      "near",
+      "in",
+      "road"
+    ],
+    "answer": "scenery",
+    "why": "Sesudah is very dibutuhkan kata sifat (adjective) yang menerangkan jalannya. Scenery adalah kata benda (noun), yaitu pemandangan. Kata sifatnya scenic: \"The road near the lake is very scenic in spring.\"",
+    "whyWrong": {
+      "near": "Near berarti dekat dan langsung diikuti tempatnya, the lake. Tidak perlu to di sini.",
+      "in": "In dipakai di depan nama musim, seperti in spring. Bagian ini sudah benar.",
+      "road": "Road adalah kata benda (noun) tunggal (singular), cocok dengan the dan is."
+    },
+    "context": "Di kantor majalah wisata: seorang editor membaca tulisan penulis baru."
+  },
+  {
+    "n": 38,
+    "h": "298a43f568962430",
+    "concept": "vocab_travel",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"The shuttle bus departure from the hotel every twenty minutes.\"",
+    "options": [
+      "departure",
+      "from",
+      "every",
+      "shuttle"
+    ],
+    "answer": "departure",
+    "why": "Kalimat ini belum memiliki kata kerja (verb). Departure adalah kata benda (noun), yaitu keberangkatan. Tindakannya depart, dan karena busnya satu, ditambah -s: \"The shuttle bus departs from the hotel every twenty minutes.\"",
+    "whyWrong": {
+      "from": "From menunjukkan tempat asal perjalanan, yaitu hotel. Bagian ini sudah benar.",
+      "every": "Every twenty minutes berarti setiap dua puluh menit. Every wajar dipakai dengan jarak waktu seperti ini.",
+      "shuttle": "Shuttle di depan bus menerangkan jenis busnya, yaitu bus antar-jemput. Susunan ini sudah benar."
+    },
+    "context": "Di hotel bandara: seorang pegawai menyiapkan tulisan untuk papan lobi."
+  },
+  {
+    "n": 39,
+    "h": "18c7fe1fd4347aad",
+    "concept": "vocab_travel",
+    "format": "TYPE",
+    "prompt": "Ketik satu kata benda (noun) Inggris yang berarti \"oleh-oleh\" (huruf pertama s, delapan huruf): I buy a small ____ in every city, usually a cup or a key ring.",
+    "answer": "souvenir",
+    "why": "Cangkir atau gantungan kunci dari sebuah kota dibeli sebagai kenangan dari perjalanan. Barang seperti itu disebut souvenir.",
+    "context": "Di ruang istirahat kantor: seorang pegawai menunjukkan rak di mejanya."
+  },
+  {
+    "n": 40,
+    "h": "181f09e9959724f6",
+    "concept": "vocab_travel",
+    "format": "TYPE",
+    "prompt": "Ketik satu kata benda (noun) Inggris yang berarti \"kedutaan\" (huruf pertama e, tujuh huruf): The Indonesian ____ in Tokyo gives new passports to Indonesian citizens.",
+    "answer": "embassy",
+    "why": "Kantor yang mewakili pemerintah sebuah negara di negara lain disebut embassy. Di sana warga negaranya bisa mengurus dokumen, misalnya paspor.",
+    "context": "Di surel perusahaan: seorang staf menjawab rekan yang kehilangan paspor."
+  },
+  {
+    "n": 41,
+    "h": "a18620d485bf7f55",
+    "concept": "vocab_travel",
+    "format": "TYPE",
+    "prompt": "Ketik satu kata benda (noun) Inggris yang berarti \"landasan pacu\" (huruf pertama r, enam huruf): Our plane is at the start of the ____ and is ready for takeoff.",
+    "answer": "runway",
+    "why": "Pesawatnya siap lepas landas dari ujung sebuah jalur. Jalur panjang tempat pesawat lepas landas dan mendarat disebut runway.",
+    "context": "Di menara bandara: dua petugas mengamati sebuah pesawat."
+  }
+]

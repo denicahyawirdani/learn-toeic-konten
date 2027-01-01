@@ -7,7 +7,7 @@ description: Dipakai bersama konten-inti saat AI membuat Konsep baru (termasuk k
 
 Ikuti alur `konten-inti`; skill ini mengisi langkah 1 dan 3. Satu tiket = satu Konsep baru, satu Konsep yang ditulis ulang, atau ≤ 10 Entri Kata dari satu Kelompok Pembeda.
 
-Di luar cakupan (berhenti dan laporkan): `vocab.json` (penjelasan istilah Kelas Kata, Peran Kata, dan bentuk kata), `kamus.json` besar dan `review/` (pipeline Kamus di repo app), `periksa` (latihan tulis berbasis regex), dan mengubah `id`, `prereq`, `kunci`, `name`, atau `bab` Konsep lama.
+Di luar cakupan (berhenti dan laporkan): `vocab.json` (penjelasan istilah Kelas Kata, Peran Kata, dan bentuk kata), `kamus.json` besar dan `review/` (pipeline Kamus di repo app), `periksa` (latihan tulis berbasis regex), dan mengubah `id`, `prereq`, `name`, atau `bab` Konsep lama. `kunci` Konsep lama diubah lewat `ubah_konsep` (kriteria di bawah, tinjauan penjelasan wajib).
 
 ## Konsep baru
 
@@ -19,9 +19,20 @@ Alat: `tools/konten/bahan.py` dengan kunci `concepts`. Konsep baru dirilis hanya
    Sumber luar yang dipakai dicatat lewat kunci `credits` di `bahan.json` yang sama (lihat [lisensi](../konten-inti/referensi/lisensi.md)); jalankan `kemiripan.py bahan.json sumber.txt`.
 4. **Periksa**: `bahan.py bahan.json` (tanpa `--tulis`) sampai tidak ada MASALAH.
 
+## Kata kunci (`kunci`) Ringkasan
+
+Pelajar harus menyebut minimal 2 kata kunci dalam ringkasannya, jadi kata kunci adalah bukti ia memahami **inti Konsep**. Kriteria:
+1. **Istilah Konsep, bukan kata sehari-hari.** Buruk: `rencana`, `janji`, `perkiraan`, `hasil`, `paket`, `arti`, `tipe`, `konteks`, `foto`. Baik: `will`, `masa depan`, `passive voice`, `kalimat pasif`, `to infinitive`.
+2. **Sulit muncul kebetulan** di kalimat tentang topik lain, dan **sulit dihindari** oleh penjelasan yang benar.
+3. **Padanan satu kelompok** ditulis `"jamak / plural"`: dihitung SATU kata kunci, terpenuhi bila salah satu padanan dipakai. Tiap padanan harus ada di `name` atau `ringkas`. Jangan menaruh padanan dua bahasa sebagai dua kata kunci terpisah, karena menyalin judul Konsep akan memenuhi dua.
+4. **Menyalin judul tidak boleh cukup**: validator menolak bila judul Konsep sendiri memenuhi 2 kata kunci. Nama-nama di judul digabung dalam satu kelompok; kata kunci lain berasal dari isi `ringkas`. Satu frasa juga tidak boleh memenuhi dua kata kunci (mis. `pronoun` di dalam `possessive pronoun`): validator menolaknya.
+5. 4 sampai 5 kata kunci; tiap kata kunci muncul di `name` atau `ringkas` (validator mengecek).
+Tinjauan penjelasan wajib untuk setiap perubahan `kunci`, termasuk temuan `berat` soal kata kunci terlalu sempit (frasa kaku) dan terlalu longgar. `lengkap.py` (bagian dari `periksa.sh` dan CI) menolak kata kunci kata sehari-hari tunggal (daftar `SEHARI`; tambahkan kata baru ke sana bila menemukannya), kata kunci yang termuat di kata kunci lain, dan Konsep dengan kurang dari 2 istilah. Tambahkan kata ke `SEHARI` itu bagian dari "Belajar dari temuan".
+Konsep yang punya `periksa` (kalimat contoh Inggris) memakai kalimat itu sebagai satu-satunya tugas di langkah Ringkasan; `kunci`-nya tetap diisi dengan kriteria yang sama.
+
 ## Menulis ulang Konsep lama
 
-Gunakan kunci `ubah_konsep` di `bahan.py`: hanya `tujuan`, `contoh`, `ringkas`, `hint`, `gram_ex`, `istilah` yang boleh diubah. `ringkas` tetap memuat semua `kunci` lama. `gram_ex` mengganti contoh Entri Grammar; mengubah `contoh` saja tidak menyentuh Entri Grammar, jadi isi `gram_ex` bila keduanya harus berubah. Jangan menambah atau menghapus Soal di tiket ini.
+Gunakan kunci `ubah_konsep` di `bahan.py`: hanya `tujuan`, `contoh`, `ringkas`, `hint`, `gram_ex`, `istilah`, `kunci` yang boleh diubah. `ringkas` tetap memuat semua `kunci` lama. `gram_ex` mengganti contoh Entri Grammar; mengubah `contoh` saja tidak menyentuh Entri Grammar, jadi isi `gram_ex` bila keduanya harus berubah. Jangan menambah atau menghapus Soal di tiket ini.
 
 ## Menulis `tujuan` (inti pekerjaan)
 
@@ -58,3 +69,11 @@ Peninjau tidak menjawab soal; ia **menilai penjelasan**. Tiap temuan membawa `h`
 - Stempel berlaku per entri dan hanya untuk teks yang `h`-nya ditinjau.
 
 Dalam uji skill ini putaran pertama menghasilkan puluhan temuan dan putaran kedua jauh lebih sedikit; satu putaran tidak cukup. Pernyataan yang ditandai ragu dan tidak bisa kamu pastikan dikeluarkan dari teks dan dilaporkan di PR.
+
+## Pelajaran dari Konsep baru (kurikulum)
+
+- `kunci` Konsep (kata yang harus dimuat ke Soal) harus muncul di `name` atau `ringkas` Konsep itu; validator menolak sebaliknya (mis. `kunci` berisi kata yang tidak ada di nama atau ringkasan).
+- Mengubah `bahan.json` Konsep (termasuk `kunci`) mengubah `h`, jadi peninjau penjelasan diulang; tulis `kunci` dari awal.
+- Tulis Konsep baru lebih dulu dan terpisah dari Soalnya; menulisnya dua kali ditolak ('id sudah ada'), jadi ulangi hanya `tambah.py` untuk Soal, bukan `bahan.py`.
+- Bab baru boleh bila Konsep tidak cocok di modul 1–11 (mis. 'Strategi TOEIC (Part 1-7)' untuk Part 1, strategi pertanyaan, tanggapan, konteks kata). Beri `bab` yang sama persis pada Konsep sesamanya.
+- Prasyarat dibuat serendah yang masuk akal supaya Belajar bisa menampilkan Konsep (app memerlukan ≥ 5 Soal tulisan tangan); `peta.py` menandai 'prasyarat belum cukup' sampai prasyaratnya cukup Soal.

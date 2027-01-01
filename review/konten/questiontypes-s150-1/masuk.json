@@ -1,0 +1,586 @@
+[
+  {
+    "n": 1,
+    "h": "f5ba2cc60615169c",
+    "format": "MCQ",
+    "prompt": "Pengumuman: \"Our cafeteria has a new menu this week. The cooks now make three vegetable dishes every day, and the fruit salad comes with yogurt. Lunch still starts at noon.\" What is the notice mainly about?",
+    "context": "Di sebuah pabrik: beberapa pegawai membaca kertas di dinding.",
+    "options": [
+      "A job for a cook",
+      "The start time of lunch",
+      "New food in the cafeteria",
+      "A fruit market in the city"
+    ]
+  },
+  {
+    "n": 2,
+    "h": "e3d3fb4ee476c29f",
+    "format": "MCQ",
+    "prompt": "Memo: \"Some visitors walk into our factory without a safety hat. The machines are big, and this is dangerous. The hats are on the shelf next to the main door. Please give one to every visitor.\" What is the main purpose of the memo?",
+    "context": "Di kantor pabrik: seorang pegawai membaca memo dari manajernya.",
+    "options": [
+      "To describe a new machine",
+      "To remind staff about visitor safety",
+      "To invite visitors to the factory",
+      "To sell hats to visitors"
+    ]
+  },
+  {
+    "n": 3,
+    "h": "e682b194e00a0fc5",
+    "format": "MCQ",
+    "prompt": "Pesan telepon: \"Hello, Mr. Lund. This is Dora from Bell Travel. Your train to Vienna leaves at 8:00, but the hotel breakfast starts at 8:30. There is another train at 10:15, and the ticket costs the same. Which train do you prefer?\" What is the main purpose of the message?",
+    "context": "Di kamar hotel: seorang tamu mendengarkan pesan suara.",
+    "options": [
+      "To describe a hotel breakfast",
+      "To ask for a payment",
+      "To offer a choice of trains",
+      "To cancel a trip to Vienna"
+    ]
+  },
+  {
+    "n": 4,
+    "h": "3b7fac19524e4a3b",
+    "format": "MCQ",
+    "prompt": "Artikel: \"The town of Elm had no train station until 2012. Its shops were quiet, and many young people moved to the city. Now trains stop there every hour. Visitors come on weekends, and three new hotels opened last year.\" What is the article mainly about?",
+    "context": "Di ruang tunggu: seorang penumpang membaca koran daerah.",
+    "options": [
+      "The effect of a train station on a town",
+      "The best hotels in Elm",
+      "The train timetable in Elm",
+      "Young people and their city jobs"
+    ]
+  },
+  {
+    "n": 5,
+    "h": "a3f800d3dc604faf",
+    "format": "MCQ",
+    "prompt": "Surel: \"Dear Ms. Ortega, The photos of your restaurant look wonderful, and our readers love stories about family businesses. The story is two pages long, and it goes to the printer on Thursday. One line is still empty. In what year did your father open the restaurant? Ivo Brandt, City Magazine\" What is the main purpose of the email?",
+    "context": "Di sebuah restoran: pemiliknya membuka surel dari kantor majalah.",
+    "options": [
+      "To invite readers to a restaurant",
+      "To praise some photos",
+      "To ask for a missing fact",
+      "To sell a magazine"
+    ]
+  },
+  {
+    "n": 6,
+    "h": "d4ce39679b7318a6",
+    "format": "WHY",
+    "prompt": "Dua pertanyaan tentang memo yang sama: (1) \"What is the memo mainly about?\" (2) \"What time does the meeting start?\" Kenapa cara mencari jawabannya berbeda?",
+    "context": "Di kelas persiapan TOEIC: dua peserta membandingkan lembar soal.",
+    "options": [
+      "Karena yang pertama menanyakan penulis memo, sedangkan yang kedua pembacanya",
+      "Karena yang pertama menanyakan kalimat terakhir, sedangkan yang kedua kalimat pertama",
+      "Karena yang pertama menanyakan pokok seluruh memo, sedangkan yang kedua satu keterangan"
+    ]
+  },
+  {
+    "n": 7,
+    "h": "7e6e4d432c5c51b2",
+    "format": "WHY",
+    "prompt": "Artikel: \"The Marina Hotel keeps bees on its roof. The bees make 50 kilos of honey a year. The hotel kitchen uses the honey at breakfast, and guests can buy a small jar at the front desk.\" Pertanyaannya: \"What is the article mainly about?\" Kenapa \"A hotel's honey project\" tepat, sedangkan \"The hotel business\" tidak?",
+    "context": "Di sebuah kafe: dua teman kerja membahas artikel majalah.",
+    "options": [
+      "Karena artikel itu mengajak pembaca membuka hotel baru",
+      "Karena kata hotel tidak muncul di dalam artikel itu",
+      "Karena artikel itu membahas satu kegiatan di satu hotel, bukan usaha hotel pada umumnya"
+    ]
+  },
+  {
+    "n": 8,
+    "h": "74181489731eb393",
+    "format": "MCQ",
+    "prompt": "Pesan: \"Hi team, Ms. Vance has the tickets for the show. Mr. Obi has the map, and Mr. Lutz has the keys to the van. See you at seven!\" Who has the tickets?",
+    "context": "Di depan kantor: sebuah tim bersiap berangkat bersama.",
+    "options": [
+      "Ms. Vance",
+      "Mr. Obi",
+      "Mr. Lutz"
+    ]
+  },
+  {
+    "n": 9,
+    "h": "bf49dd4ff9aa007f",
+    "format": "MCQ",
+    "prompt": "Jadwal: \"The factory tour starts at 10:00. The walk through the factory takes 30 minutes. Next, visitors watch a film. The film is 15 minutes long. Lunch is at 11:00.\" How long is the film?",
+    "context": "Di pintu masuk pabrik: seorang tamu melihat jadwal kunjungan.",
+    "options": [
+      "11 minutes",
+      "15 minutes",
+      "30 minutes",
+      "10 minutes"
+    ]
+  },
+  {
+    "n": 10,
+    "h": "0f4b85bc915867cc",
+    "format": "MCQ",
+    "prompt": "Percakapan: Man: \"The walk to the client's office takes forty minutes, and the rain is heavy.\" Woman: \"Let's take the subway. The station is behind this building.\" Man: \"Good idea. I have two tickets.\" What does the woman suggest?",
+    "context": "Di lobi kantor: dua pegawai bersiap menemui klien.",
+    "options": [
+      "A later meeting",
+      "A walk in the rain",
+      "A trip by subway",
+      "A visit to a different client"
+    ]
+  },
+  {
+    "n": 11,
+    "h": "cc07cc57794218c7",
+    "format": "MCQ",
+    "prompt": "Percakapan: Woman: \"These boxes are heavy, and my truck is on the next street.\" Man: \"I have a cart in my shop. You can use it.\" Woman: \"Thank you! I can bring it back in ten minutes.\" What does the man offer the woman?",
+    "context": "Di pinggir jalan: dua orang berbicara di depan sebuah toko.",
+    "options": [
+      "A truck",
+      "Some boxes",
+      "A cart",
+      "A job in his shop"
+    ]
+  },
+  {
+    "n": 12,
+    "h": "d043a41175a61d4f",
+    "format": "MCQ",
+    "prompt": "Pesan telepon: \"Hello, this is Mr. Baros from the third floor. The cleaning team came last night, and the floors look great. But my office door was open this morning, and my computer is in there. Please lock the door after your work.\" What does Mr. Baros ask the cleaning team to do?",
+    "context": "Di ruang petugas kebersihan: seorang pegawai memutar pesan suara.",
+    "options": [
+      "Come in the morning",
+      "Clean the floors again",
+      "Move his computer",
+      "Lock his office"
+    ]
+  },
+  {
+    "n": 13,
+    "h": "f0b0ba1e3271f3cb",
+    "format": "MCQ",
+    "prompt": "Papan harga: \"Station Parking. The first two hours: $3 for each hour. After that: $1 for each hour. Full day (over ten hours): $12.\" Catatan: \"Mr. Weiss parked here from 9 A.M. to 2 P.M.\" How much did Mr. Weiss pay?",
+    "context": "Di dekat stasiun: seorang petugas mencocokkan catatan parkir.",
+    "options": [
+      "$12",
+      "$9",
+      "$15",
+      "$5"
+    ]
+  },
+  {
+    "n": 14,
+    "h": "2620997680058c2c",
+    "format": "WHY",
+    "prompt": "Dua pertanyaan: (1) \"What is suggested about the hotel?\" (2) \"What does the man suggest?\" Keduanya memakai kata dari suggest. Kenapa cara menjawabnya berbeda?",
+    "context": "Di ruang belajar kantor: dua pegawai berlatih soal bersama.",
+    "options": [
+      "Karena yang pertama tentang masa depan, sedangkan yang kedua tentang masa lalu",
+      "Karena yang pertama meminta simpulan dari petunjuk, sedangkan yang kedua menanyakan usul seseorang",
+      "Karena yang pertama menanyakan harga hotel, sedangkan yang kedua menanyakan nama tamunya"
+    ]
+  },
+  {
+    "n": 15,
+    "h": "6b65ba969811cd59",
+    "format": "WHY",
+    "prompt": "Papan informasi: \"The bus to the port leaves at 3:15 every day. Today it is thirty minutes late. The ship leaves the port at 5:00.\" Pertanyaannya: \"What time does the bus leave today?\" Kenapa jawabannya 3:45, bukan 3:15?",
+    "context": "Di terminal: dua penumpang melihat papan di dekat loket.",
+    "options": [
+      "Karena 3:15 jam kapal berangkat, bukan jam bus",
+      "Karena perjalanan bus ke pelabuhan memakan waktu tiga puluh menit",
+      "Karena 3:15 jam yang biasa, dan hari ini ada keterlambatan tiga puluh menit"
+    ]
+  },
+  {
+    "n": 16,
+    "h": "ca81da96bd2ba74a",
+    "format": "MCQ",
+    "prompt": "Daftar ruang: \"Room A: 20 seats, no screen. Room B: 35 seats, one screen. Room C: 60 seats, one screen, closed on Tuesdays. Room D: 15 seats, two screens.\" Pesan: \"My class is on Tuesday. I have 30 students, and we watch a film together. Ms. Adler\" Where can Ms. Adler teach her class?",
+    "context": "Di pusat pelatihan: seorang petugas mengatur pemakaian ruang.",
+    "options": [
+      "In Room C",
+      "In Room B",
+      "In Room A",
+      "In Room D"
+    ]
+  },
+  {
+    "n": 17,
+    "h": "535b7ed36780700e",
+    "format": "MCQ",
+    "prompt": "Percakapan: Man: \"The tomatoes are $2 a kilo today.\" Woman: \"Great. I want one kilo of tomatoes and a bag of potatoes, please.\" Where most likely are the speakers?",
+    "context": "Suatu pagi: dua orang berbicara sebentar.",
+    "options": [
+      "At a library",
+      "At a bus station",
+      "At a bank",
+      "At a market"
+    ]
+  },
+  {
+    "n": 18,
+    "h": "90d1b6866756b38e",
+    "format": "MCQ",
+    "prompt": "Pengumuman lisan: \"Good morning, everyone, and welcome. Please put on your seat belts. Today we fly over the mountains, and we land in Geneva at 10:20.\" Who most likely is the speaker?",
+    "context": "Pada awal sebuah perjalanan: para penumpang mendengarkan pengeras suara.",
+    "options": [
+      "A bus driver",
+      "A mountain guide",
+      "A pilot",
+      "A weather reporter"
+    ]
+  },
+  {
+    "n": 19,
+    "h": "4045861f0158f239",
+    "format": "MCQ",
+    "prompt": "Obrolan: Greg (7:02): \"You are at your desk very early again, Mona. You were still here at nine last night too.\" Mona (7:03): \"I know. This report is very long.\" Greg (7:04): \"Please go home at five today!\" What is implied about Mona?",
+    "context": "Di kantor konsultan: dua rekan bertukar pesan singkat.",
+    "options": [
+      "She lives near the office.",
+      "She was late this morning.",
+      "She works long hours.",
+      "She started her job this week."
+    ]
+  },
+  {
+    "n": 20,
+    "h": "b5d771fae6d8ed63",
+    "format": "MCQ",
+    "prompt": "Papan di gedung konser: \"Rows A to F are for members. Rows G to P are for other guests. The doors open at 6:30 for members and at 7:00 for other guests.\" Tiket: \"Mr. Soto. Row C, Seat 8.\" What is suggested about Mr. Soto?",
+    "context": "Di gedung konser: seorang petugas pintu memeriksa tiket.",
+    "options": [
+      "He can go in at 6:30.",
+      "He plays music at the concert.",
+      "He has a seat in the back rows.",
+      "He bought eight tickets."
+    ]
+  },
+  {
+    "n": 21,
+    "h": "a92ea861da482b28",
+    "format": "MCQ",
+    "prompt": "Surel: \"Dear Mr. Haas, Your two boxes arrived together on Monday. In the first box, there was thick soft cloth around every glass, and the glasses were perfect. In the second box, there was no cloth, and ten glasses were in pieces. Our cafe opens on Saturday. Lena Roth\" What is implied about the second box?",
+    "context": "Di gudang toko gelas: seorang pegawai membaca surel dari pelanggan.",
+    "options": [
+      "It arrived after the first box.",
+      "Its packing was not good.",
+      "It had the wrong kind of glasses.",
+      "It was for a different cafe."
+    ]
+  },
+  {
+    "n": 22,
+    "h": "6d11e9457afcab96",
+    "format": "WHY",
+    "prompt": "Surel: \"Hi Tara, I am in Milan this week for the furniture show. My hotel room is small but clean. I leave the hotel at 8:50, and I walk to the show before it opens at nine. Ms. Dahl\" Pertanyaannya: \"What is suggested about Ms. Dahl?\" Kenapa \"Her hotel is near the show\" tepat, tetapi \"She speaks Italian\" tidak?",
+    "context": "Di kantor mebel: seorang staf menerima surel dari rekannya.",
+    "options": [
+      "Karena surel itu menyebut alamat hotel dan alamat pamerannya",
+      "Karena Milan bukan kota di Italia",
+      "Karena jam dan cara perginya disebut, sedangkan kemampuan bahasanya tidak disinggung"
+    ]
+  },
+  {
+    "n": 23,
+    "h": "e7179675501c2f53",
+    "format": "WHY",
+    "prompt": "Pertanyaan: \"Where does the woman most likely work?\" Kata where biasanya menanyakan rincian (detail). Kenapa pertanyaan ini tetap perlu disimpulkan?",
+    "context": "Di kelas bahasa Inggris: seorang peserta menandai kata penting di soal.",
+    "options": [
+      "Karena most likely memberi tanda bahwa tempatnya dicari dari petunjuk",
+      "Karena where di sini menanyakan alasan, bukan tempat",
+      "Karena work di sini berarti berfungsi, bukan bekerja"
+    ]
+  },
+  {
+    "n": 24,
+    "h": "041299407762ec81",
+    "format": "WHY",
+    "prompt": "Percakapan: Man: \"Table six wants the fish, but we have no more fish today.\" Woman: \"Tell them about the chicken. The cook has it ready now.\" Pertanyaannya: \"Where do the speakers most likely work?\" Kenapa \"In a restaurant\" tepat, sedangkan \"In a fish shop\" tidak?",
+    "context": "Suatu malam yang ramai: dua rekan kerja berbicara cepat.",
+    "options": [
+      "Karena fish di percakapan itu berarti nama seorang tamu",
+      "Karena mereka membahas harga ayam dan ikan per kilo",
+      "Karena mereka melayani sebuah meja dan menyebut makanan yang sudah dimasak"
+    ]
+  },
+  {
+    "n": 25,
+    "h": "2b3bebb85ee7a383",
+    "format": "MCQ",
+    "prompt": "Informasi kamar: \"In your room, you have two towels, a hair dryer, a small fridge, and a coffee machine.\" What is NOT mentioned?",
+    "context": "Di sebuah hotel: seorang tamu membaca kartu di atas meja.",
+    "options": [
+      "A television",
+      "A coffee machine",
+      "Towels",
+      "A fridge"
+    ]
+  },
+  {
+    "n": 26,
+    "h": "1cc1f7286c15e242",
+    "format": "MCQ",
+    "prompt": "Iklan: \"Quick Clean washes office windows. We work at night and on weekends. Our price is $50 for each floor, and we bring our own water.\" What is NOT mentioned about Quick Clean?",
+    "context": "Di kantor pengelola gedung: seorang pegawai membandingkan beberapa iklan.",
+    "options": [
+      "The cost of its service",
+      "The number of its workers",
+      "The kind of work it does",
+      "The time of its work"
+    ]
+  },
+  {
+    "n": 27,
+    "h": "ff1ca0802aaa5345",
+    "format": "MCQ",
+    "prompt": "Profil pembicara: \"Elif Kaya teaches history at a college in Ankara. She wrote four books about old bridges. Last year, she made a short film about ships. She lives with her husband and two sons.\" What is NOT mentioned about Ms. Kaya?",
+    "context": "Di sebuah konferensi: seorang peserta membaca buku acara.",
+    "options": [
+      "Her job",
+      "Her work as a writer",
+      "Her family",
+      "Her age"
+    ]
+  },
+  {
+    "n": 28,
+    "h": "c5f91445cb93e8c5",
+    "format": "MCQ",
+    "prompt": "Ulasan: \"The Pine Inn is quiet, and the view of the lake is beautiful. But our room was very small. The road to the inn has no lights, and it is only two meters wide, so please drive slowly.\" What is NOT mentioned as a problem?",
+    "context": "Di situs perjalanan: seorang calon tamu membaca pendapat orang lain.",
+    "options": [
+      "The size of the room",
+      "A narrow road",
+      "A dark road",
+      "Noise at the inn"
+    ]
+  },
+  {
+    "n": 29,
+    "h": "57bef16258574912",
+    "format": "MCQ",
+    "prompt": "Jadwal pelatihan: \"Day 1: Learn our computer system and meet your manager. Day 2: See the warehouse in the morning and answer customer emails in the afternoon. Day 3: Give a short talk about your first two days.\" What is NOT included in the training?",
+    "context": "Pada minggu pertama bekerja: seorang pegawai baru melihat jadwalnya.",
+    "options": [
+      "Practice with customer messages",
+      "A written test",
+      "A presentation",
+      "A visit to the warehouse"
+    ]
+  },
+  {
+    "n": 30,
+    "h": "e16f24f9951b7554",
+    "format": "MCQ",
+    "prompt": "Daftar layanan: \"Gold ticket: two bags, a hot meal, and a seat near the front. Silver ticket: one bag, a cold meal, and a seat near the back.\" Surel: \"Dear Mr. Pohl, Thank you! You bought one Silver ticket to Oslo.\" What is NOT included in Mr. Pohl's ticket?",
+    "context": "Di kantor maskapai: seorang petugas menjawab pertanyaan penumpang.",
+    "options": [
+      "A hot meal",
+      "A cold meal",
+      "A place for one bag",
+      "A seat near the back"
+    ]
+  },
+  {
+    "n": 31,
+    "h": "f3458608a5e2a836",
+    "format": "WHY",
+    "prompt": "Pertanyaan: \"What is NOT mentioned in the letter?\" Kenapa pilihan yang isinya ada di surat itu justru salah?",
+    "context": "Di perpustakaan: seorang peserta ujian mengulang latihan membacanya.",
+    "options": [
+      "Karena NOT meminta hal yang ditulis dua kali di surat itu",
+      "Karena NOT meminta hal yang tidak ditemukan di surat itu",
+      "Karena NOT meminta hal yang paling penting di surat itu"
+    ]
+  },
+  {
+    "n": 32,
+    "h": "0270088323404e78",
+    "format": "WHY",
+    "prompt": "Lowongan: \"We want a driver for our morning route. You start at 5 A.M. and finish at 11 A.M. The truck is new, and we pay for your work clothes. Write to Mr. Falk.\" Pertanyaannya: \"What is NOT mentioned about the job?\" Kenapa \"The driver's pay\" tepat, walaupun kata pay ada di lowongan itu?",
+    "context": "Di rumah: seorang pencari kerja membaca lowongan bersama temannya.",
+    "options": [
+      "Karena pay di sana tentang harga truk yang baru",
+      "Karena jam kerjanya juga tidak disebut di lowongan itu",
+      "Karena pay di sana tentang biaya pakaian kerja, bukan upah sopirnya"
+    ]
+  },
+  {
+    "n": 33,
+    "h": "c9b0a693555f8071",
+    "format": "MCQ",
+    "prompt": "Percakapan: Woman: \"The plants in the lobby are very dry.\" Man: \"Oh no, I forgot them yesterday. I can water them right now.\" What will the man probably do next?",
+    "context": "Di gedung kantor: dua pegawai bertemu di dekat pintu masuk.",
+    "options": [
+      "Give water to some plants",
+      "Buy new plants",
+      "Clean the lobby",
+      "Drink a glass of water"
+    ]
+  },
+  {
+    "n": 34,
+    "h": "613c72792f1d6747",
+    "format": "MCQ",
+    "prompt": "Percakapan: Man: \"Is this the room for the sales meeting?\" Woman: \"No, the meeting is in Room 30 now. It is upstairs, next to the kitchen.\" Man: \"Oh, thank you. It starts in two minutes!\" What will the man most likely do next?",
+    "context": "Di lorong kantor: dua orang berbicara di depan sebuah pintu.",
+    "options": [
+      "Go upstairs",
+      "Sit down in this room",
+      "Wait for thirty minutes",
+      "Make lunch in the kitchen"
+    ]
+  },
+  {
+    "n": 35,
+    "h": "0840d9e249f0701c",
+    "format": "MCQ",
+    "prompt": "Pengumuman lisan: \"Good evening, shoppers. Our store closes in fifteen minutes. Please bring your items to the front desk now, and have your cards or cash ready. Thank you, and see you tomorrow!\" What will the shoppers most likely do next?",
+    "context": "Di sebuah toko: suara petugas terdengar dari pengeras suara.",
+    "options": [
+      "Wait outside the store",
+      "Pay for their items",
+      "Return their items",
+      "Work at the front desk"
+    ]
+  },
+  {
+    "n": 36,
+    "h": "1ef2159cd578ceaf",
+    "format": "MCQ",
+    "prompt": "Obrolan: Zoe (4:05): \"The client did not like the red logo.\" Finn (4:06): \"I also made a blue one and a green one last week.\" Zoe (4:07): \"She loves green! Can you send it to me?\" Finn (4:08): \"Sure. One moment.\" What will Finn most likely do next?",
+    "context": "Di perusahaan desain: dua rekan bertukar pesan.",
+    "options": [
+      "Change the red logo",
+      "Meet the client",
+      "Draw a new logo",
+      "Send a logo to Zoe"
+    ]
+  },
+  {
+    "n": 37,
+    "h": "b6fbc36ef9d86ac5",
+    "format": "MCQ",
+    "prompt": "Percakapan: Woman: \"The museum tickets are $15 at the door.\" Man: \"They are only $10 on the website, but my phone is dead.\" Woman: \"I have my laptop in my bag. Give me a minute.\" What will the woman most likely do next?",
+    "context": "Di depan sebuah museum: dua rekan kerja sedang berlibur.",
+    "options": [
+      "Look for a different museum",
+      "Buy tickets online",
+      "Repair the man's phone",
+      "Pay at the museum door"
+    ]
+  },
+  {
+    "n": 38,
+    "h": "682ed077846c12b2",
+    "format": "MCQ",
+    "prompt": "Ucapan pemandu: \"This afternoon, we visit the hotel kitchen. Before that, I want to show you the dining room. But the lunch guests are still in there, so let's look at the new guest rooms first. Please follow me to the elevator.\" What will the group most likely do next?",
+    "context": "Pada hari pertama pelatihan: beberapa pegawai baru berkeliling hotel.",
+    "options": [
+      "See some guest rooms",
+      "Look at the dining room",
+      "Visit the kitchen",
+      "Have lunch with the guests"
+    ]
+  },
+  {
+    "n": 39,
+    "h": "a0ef0e4172871de7",
+    "format": "WHY",
+    "prompt": "Percakapan: Man: \"I sent the price list to Ms. Lim on Monday. Now she wants the photos too.\" Woman: \"They are on my computer. I can send them to her now.\" Pertanyaannya: \"What will the woman probably do next?\" Kenapa jawabannya \"Send some photos\", bukan \"Send a price list\"?",
+    "context": "Di kantor penjualan: dua rekan membahas permintaan pembeli.",
+    "options": [
+      "Karena daftar harganya sudah dikirim, dan them menggantikan foto-foto itu",
+      "Karena daftar harganya ada di komputer si perempuan",
+      "Karena Ms. Lim tidak suka harga di daftar itu"
+    ]
+  },
+  {
+    "n": 40,
+    "h": "051ce4c74661d493",
+    "format": "WHY",
+    "prompt": "Percakapan: Woman: \"I can carry these chairs to the hall.\" Man: \"Thanks, but the floor in the hall is still wet. Please wait until ten.\" Woman: \"OK. It is only nine now, so I can write the name cards.\" Pertanyaannya: \"What will the woman probably do next?\" Kenapa \"Write name cards\" tepat, bukan \"Carry chairs\"?",
+    "context": "Pagi hari sebelum sebuah acara: dua panitia menyiapkan tempat.",
+    "options": [
+      "Karena si laki-laki sudah membawa kursinya ke aula",
+      "Karena kartu nama itu diperlukan sebelum pukul sembilan",
+      "Karena aulanya belum bisa dipakai, jadi ia mengisi waktu dengan pekerjaan lain"
+    ]
+  },
+  {
+    "n": 41,
+    "h": "0c8d95cc1950242c",
+    "format": "MCQ",
+    "prompt": "Percakapan: Woman: \"Do you want to eat lunch outside?\" Man: \"The wind is very strong today.\" What does the man mean when he says, \"The wind is very strong today\"?",
+    "context": "Di kantor: dua rekan berbicara menjelang siang.",
+    "options": [
+      "He wants to eat inside.",
+      "He likes windy days.",
+      "He wants a strong drink.",
+      "He already had lunch."
+    ]
+  },
+  {
+    "n": 42,
+    "h": "469eed508c16d835",
+    "format": "MCQ",
+    "prompt": "Obrolan: Rita (11:20): \"How is the new worker on your team?\" Sam (11:21): \"She finished a week of work in two days.\" What does Sam mean when he writes, \"She finished a week of work in two days\"?",
+    "context": "Di perusahaan asuransi: dua kepala tim bertukar pesan.",
+    "options": [
+      "The new worker is fast.",
+      "The new worker started last week.",
+      "The new worker comes twice a week.",
+      "The new worker left the team."
+    ]
+  },
+  {
+    "n": 43,
+    "h": "1c5af1152059da59",
+    "format": "MCQ",
+    "prompt": "Percakapan: Man: \"I am sorry, I have a lot of questions about this contract. Are you busy?\" Woman: \"My next meeting is tomorrow.\" What does the woman mean when she says, \"My next meeting is tomorrow\"?",
+    "context": "Di ruang kerja: seorang pegawai mengetuk pintu rekannya.",
+    "options": [
+      "She wants to talk tomorrow.",
+      "She forgot about a meeting.",
+      "She did not read the contract.",
+      "She has time to talk now."
+    ]
+  },
+  {
+    "n": 44,
+    "h": "2d00d87f643eee43",
+    "format": "MCQ",
+    "prompt": "Percakapan: Woman: \"Carl says our table at the book fair is easy work for one person.\" Man: \"Carl was not there last year. We had a long line all day.\" What does the man mean when he says, \"Carl was not there last year\"?",
+    "context": "Di kantor penerbit: dua pegawai membagi tugas.",
+    "options": [
+      "Carl does not know how busy the table was.",
+      "Carl was on a trip last year.",
+      "Carl wants to go to the fair this year.",
+      "The book fair is new this year."
+    ]
+  },
+  {
+    "n": 45,
+    "h": "1e85f30af16af161",
+    "format": "WHY",
+    "prompt": "Percakapan: Man: \"Do you have this lamp in white?\" Woman: \"Our truck comes tomorrow morning.\" Pertanyaannya: \"What does the woman mean when she says, 'Our truck comes tomorrow morning'?\" Kenapa \"The white lamp is not in the store now\" tepat?",
+    "context": "Di toko perlengkapan rumah: seorang pembeli bertanya kepada penjaga toko.",
+    "options": [
+      "Karena ia meminta si laki-laki mengantar lampu itu besok",
+      "Karena ia menjawab pertanyaan tentang persediaan dengan waktu kedatangan barang",
+      "Karena ia menjelaskan bahwa truknya berwarna putih"
+    ]
+  },
+  {
+    "n": 46,
+    "h": "946c1d127406bdfe",
+    "format": "WHY",
+    "prompt": "Percakapan 1: Man: \"The tour ends at four. Can we see one more room?\" Woman: \"It is four o'clock.\" Percakapan 2: Man: \"The coffee break is at four. Can we stop now?\" Woman: \"It is four o'clock.\" Kenapa maksud \"It is four o'clock\" berbeda di kedua percakapan itu?",
+    "context": "Di kelas persiapan ujian: seorang pengajar menulis dua contoh di papan.",
+    "options": [
+      "Karena it berarti tur di percakapan pertama dan kopi di percakapan kedua",
+      "Karena kalimat itu menanggapi permintaan dan jadwal yang berbeda",
+      "Karena jam yang disebut si perempuan berbeda"
+    ]
+  }
+]

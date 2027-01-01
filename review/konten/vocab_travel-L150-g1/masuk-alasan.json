@@ -1,0 +1,532 @@
+[
+  {
+    "n": 1,
+    "h": "4eccc61421eecbf7",
+    "concept": "vocab_travel",
+    "format": "LISTEN",
+    "prompt": "Dengarkan, lalu pilih kalimat yang kamu dengar.",
+    "options": [
+      "The fee is five dollars.",
+      "The fare is five dollars."
+    ],
+    "answer": "The fare is five dollars.",
+    "why": "Yang terdengar adalah fare, dengan bunyi vokal \"e\" terbuka seperti pada kata Inggris hair (rambut). Fare berarti ongkos naik angkutan seperti bus, kereta, atau pesawat.",
+    "whyWrong": {
+      "The fee is five dollars.": "Fee berbunyi \"fii\", berbeda dari kata yang diucapkan sesudah the. Artinya biaya untuk suatu jasa atau pendaftaran, misalnya biaya mengubah tiket."
+    },
+    "context": "Di terminal: seorang petugas loket berbicara kepada pengunjung.",
+    "say": "The fare is five dollars.",
+    "part": 2
+  },
+  {
+    "n": 2,
+    "h": "4c298dac4a51f28a",
+    "concept": "vocab_travel",
+    "format": "LISTEN",
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "options": [
+      "The train is very fast.",
+      "Yes, nobody is sitting here.",
+      "Yes, I'm on vacation."
+    ],
+    "answer": "Yes, nobody is sitting here.",
+    "why": "Vacant berarti kosong, tidak ditempati. \"Nobody is sitting here\" berarti tidak ada orang yang duduk di situ, jadi tanggapan ini membenarkan bahwa kursinya kosong.",
+    "whyWrong": {
+      "The train is very fast.": "Ini menggambarkan kecepatan kereta. Yang ditanyakan adalah keadaan sebuah kursi.",
+      "Yes, I'm on vacation.": "Vacation (liburan) terdengar mirip vacant, tetapi artinya berbeda. Kalimat ini membahas liburan si pembicara, bukan kursi di sebelahnya."
+    },
+    "context": "Di kereta: seorang penumpang yang baru naik berbicara kepada penumpang lain.",
+    "say": "Is the seat next to you vacant?",
+    "part": 2
+  },
+  {
+    "n": 3,
+    "h": "ae95b18dc8abb5b2",
+    "concept": "vocab_travel",
+    "format": "LISTEN",
+    "prompt": "Dengarkan, lalu pilih kalimat yang kamu dengar.",
+    "options": [
+      "The departure hall is on the second floor.",
+      "The arrival hall is on the second floor."
+    ],
+    "answer": "The departure hall is on the second floor.",
+    "why": "Sesudah the terdengar departure, yang dimulai dengan bunyi d. Departure berarti keberangkatan, jadi departure hall adalah ruang untuk penumpang yang akan berangkat.",
+    "whyWrong": {
+      "The arrival hall is on the second floor.": "Arrival dimulai dengan bunyi vokal dan mengandung bunyi v, sedangkan kata yang diucapkan dimulai dengan bunyi d. Arrival berarti kedatangan, jadi arrival hall adalah ruang untuk penumpang yang baru tiba."
+    },
+    "context": "Di bandara: seorang petugas memberi petunjuk kepada penumpang.",
+    "say": "The departure hall is on the second floor.",
+    "part": 2
+  },
+  {
+    "n": 4,
+    "h": "8b229264699ba7f9",
+    "concept": "vocab_travel",
+    "format": "LISTEN",
+    "prompt": "Dengarkan, lalu pilih kalimat yang kamu dengar.",
+    "options": [
+      "The tour is in the old town.",
+      "The tourist is in the old town."
+    ],
+    "answer": "The tour is in the old town.",
+    "why": "Kata kedua yang terdengar adalah tour, tanpa bunyi \"ist\" di akhirnya. Tour berarti kunjungan berkeliling yang rutenya sudah diatur.",
+    "whyWrong": {
+      "The tourist is in the old town.": "Tourist mempunyai tambahan bunyi \"ist\" yang tidak diucapkan di sini. Artinya wisatawan, yaitu orang yang berkunjung."
+    },
+    "context": "Di pusat informasi wisata: seorang petugas berbicara lewat telepon.",
+    "say": "The tour is in the old town.",
+    "part": 2
+  },
+  {
+    "n": 5,
+    "h": "fbb8f7614e20e47e",
+    "concept": "vocab_travel",
+    "format": "LISTEN",
+    "prompt": "Dengarkan, lalu pilih kalimat yang kamu dengar.",
+    "options": [
+      "The visitors arrive from Seoul on Monday.",
+      "The visitors arrive in Seoul on Monday."
+    ],
+    "answer": "The visitors arrive in Seoul on Monday.",
+    "why": "Sesudah arrive terdengar in. Arrive in dipakai untuk tiba di kota atau negara, jadi Seoul adalah kota tujuan para tamu.",
+    "whyWrong": {
+      "The visitors arrive from Seoul on Monday.": "From dimulai dengan bunyi f, yang tidak terdengar sesudah arrive. Arrive from berarti tiba dari, jadi di kalimat ini Seoul adalah kota asal."
+    },
+    "context": "Di kantor: seorang manajer membicarakan jadwal tamu perusahaan.",
+    "say": "The visitors arrive in Seoul on Monday.",
+    "part": 2
+  },
+  {
+    "n": 6,
+    "h": "fe262b42499665ab",
+    "concept": "vocab_travel",
+    "format": "LISTEN",
+    "prompt": "Dengarkan, lalu pilih kalimat yang kamu dengar.",
+    "options": [
+      "Your luggage is in the hotel lobby.",
+      "Your package is in the hotel lobby."
+    ],
+    "answer": "Your luggage is in the hotel lobby.",
+    "why": "Kata kedua yang terdengar adalah luggage, dimulai dengan bunyi l. Luggage berarti koper dan tas bawaan. Kata benda tak terhitung (uncountable noun) ini berpasangan dengan is, walaupun kopernya banyak.",
+    "whyWrong": {
+      "Your package is in the hotel lobby.": "Package dimulai dengan bunyi p, sedangkan kata yang diucapkan sesudah your dimulai dengan bunyi l. Artinya paket, yaitu barang yang dikirim."
+    },
+    "context": "Di hotel: seorang pegawai berbicara kepada tamu.",
+    "say": "Your luggage is in the hotel lobby.",
+    "part": 2
+  },
+  {
+    "n": 7,
+    "h": "57e31c4f7815d1d1",
+    "concept": "vocab_travel",
+    "format": "LISTEN",
+    "prompt": "Dengarkan, lalu pilih kalimat yang kamu dengar.",
+    "options": [
+      "The museum offers group tours every morning.",
+      "The museum offers guided tours every morning."
+    ],
+    "answer": "The museum offers guided tours every morning.",
+    "why": "Sebelum tours terdengar guided, dua suku kata dengan akhir \"id\". Guided (dipandu) berfungsi sebagai kata sifat (adjective), jadi guided tours adalah tur yang dipimpin seorang pemandu.",
+    "whyWrong": {
+      "The museum offers group tours every morning.": "Group hanya satu suku kata dan berakhir dengan bunyi p, yang tidak terdengar sebelum tours. Group tours berarti tur untuk rombongan."
+    },
+    "context": "Di pusat informasi wisata: seorang petugas menjawab pengunjung.",
+    "say": "The museum offers guided tours every morning.",
+    "part": 2
+  },
+  {
+    "n": 8,
+    "h": "1717574161ec7d13",
+    "concept": "vocab_travel",
+    "format": "LISTEN",
+    "prompt": "Dengarkan, lalu pilih kalimat yang kamu dengar.",
+    "options": [
+      "Ms. Lopez commutes with her team every day.",
+      "Ms. Lopez communicates with her team every day."
+    ],
+    "answer": "Ms. Lopez commutes with her team every day.",
+    "why": "Kata kerja (verb) yang terdengar adalah commutes, dua suku kata. Commute berarti pergi dan pulang antara rumah dan tempat kerja secara rutin.",
+    "whyWrong": {
+      "Ms. Lopez communicates with her team every day.": "Communicates punya empat suku kata, lebih panjang daripada yang diucapkan. Artinya berkomunikasi, yaitu bertukar kabar atau informasi."
+    },
+    "context": "Di kantor: dua pegawai membicarakan rekan mereka.",
+    "say": "Ms. Lopez commutes with her team every day.",
+    "part": 2
+  },
+  {
+    "n": 9,
+    "h": "4f2a919b24b9cfe6",
+    "concept": "vocab_travel",
+    "format": "LISTEN",
+    "prompt": "Dengarkan, lalu pilih kalimat yang kamu dengar.",
+    "options": [
+      "The passengers have a short holiday in Rome.",
+      "The passengers have a short layover in Rome."
+    ],
+    "answer": "The passengers have a short layover in Rome.",
+    "why": "Sesudah short terdengar layover, dimulai dengan bunyi \"lei\". Layover berarti waktu singgah di antara dua penerbangan.",
+    "whyWrong": {
+      "The passengers have a short holiday in Rome.": "Holiday dimulai dengan bunyi h, sedangkan kata yang diucapkan sesudah short dimulai dengan bunyi l. Artinya liburan."
+    },
+    "context": "Di bandara: dua pegawai maskapai membicarakan sebuah rombongan.",
+    "say": "The passengers have a short layover in Rome.",
+    "part": 2
+  },
+  {
+    "n": 10,
+    "h": "6412d3c866e4f91d",
+    "concept": "vocab_travel",
+    "format": "LISTEN",
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "options": [
+      "At eleven in the morning.",
+      "The front desk is on the left.",
+      "Two nights, please."
+    ],
+    "answer": "At eleven in the morning.",
+    "why": "Check-out berarti waktu tamu meninggalkan kamar dan menyelesaikan urusannya dengan hotel. When menanyakan waktu, dan \"At eleven in the morning\" menyebut jamnya.",
+    "whyWrong": {
+      "The front desk is on the left.": "Ini menyebut letak meja depan hotel, jadi cocok untuk pertanyaan where (di mana). When menanyakan waktu.",
+      "Two nights, please.": "Ini menyebut lama menginap, seperti ucapan tamu yang memesan kamar. Pertanyaannya tentang waktu check-out (meninggalkan kamar), bukan jumlah malam."
+    },
+    "context": "Di hotel: seorang tamu bertanya kepada pegawai.",
+    "say": "When is check-out at this hotel?",
+    "part": 2
+  },
+  {
+    "n": 11,
+    "h": "ead306ac36a3111d",
+    "concept": "vocab_travel",
+    "format": "LISTEN",
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "options": [
+      "Yes, the street is very narrow.",
+      "No, it's a round-trip ticket.",
+      "It leaves from platform two."
+    ],
+    "answer": "No, it's a round-trip ticket.",
+    "why": "One-way berarti sekali jalan, yaitu hanya untuk pergi. Round-trip berarti pulang pergi, jadi tanggapan ini menjawab bahwa jenis tiketnya bukan sekali jalan.",
+    "whyWrong": {
+      "Yes, the street is very narrow.": "Artinya \"Ya, jalannya sempit sekali.\" One-way memang bisa dipakai untuk jalan satu arah, tetapi yang ditanyakan di sini adalah tiket.",
+      "It leaves from platform two.": "Ini menyebut peron tempat kereta berangkat. Letak peron tidak memberi tahu jenis tiketnya."
+    },
+    "context": "Di stasiun: seorang penumpang memperlihatkan tiketnya kepada petugas.",
+    "say": "Is this a one-way ticket?",
+    "part": 2
+  },
+  {
+    "n": 12,
+    "h": "f180b186810e7448",
+    "concept": "vocab_travel",
+    "format": "LISTEN",
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "options": [
+      "Yes, the flight is very short.",
+      "No, I have only one bag.",
+      "Yes, it's the small bus outside."
+    ],
+    "answer": "Yes, it's the small bus outside.",
+    "why": "Shuttle adalah kendaraan yang bolak-balik di antara dua tempat, misalnya hotel dan bandara. \"The small bus outside\" menunjukkan kendaraan itu.",
+    "whyWrong": {
+      "Yes, the flight is very short.": "Diawali yes, tetapi isinya tentang lama penerbangan. Flight (penerbangan) berhubungan dengan airport, sedangkan yang ditanyakan adalah kendaraan milik hotel.",
+      "No, I have only one bag.": "Ini menyebut jumlah tas si pembicara. Yang ditanyakan adalah shuttle (kendaraan antar-jemput) milik hotel, bukan barang bawaan."
+    },
+    "context": "Di lobi hotel: seorang tamu bertanya kepada pegawai.",
+    "say": "Does the hotel have a shuttle to the airport?",
+    "part": 2
+  },
+  {
+    "n": 13,
+    "h": "92a74910a277e09d",
+    "concept": "vocab_travel",
+    "format": "LISTEN",
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "options": [
+      "Yes, it's free for everyone here.",
+      "Yes, our guests are very kind.",
+      "Eggs, bread, and fruit."
+    ],
+    "answer": "Yes, it's free for everyone here.",
+    "why": "Complimentary berarti gratis, diberikan tanpa bayaran. Tanggapan ini memakai free, yang artinya sama, jadi pertanyaannya terjawab.",
+    "whyWrong": {
+      "Yes, our guests are very kind.": "Kalimat ini memuji para tamu. Complimentary memang mirip dengan compliment (pujian), tetapi yang ditanyakan adalah sarapan, bukan sifat tamu.",
+      "Eggs, bread, and fruit.": "Ini menyebut isi sarapan, jadi cocok untuk pertanyaan what (apa). Pertanyaan is breakfast complimentary menanyakan apakah tamu harus membayar."
+    },
+    "context": "Di hotel: seorang tamu bertanya kepada pegawai pada malam hari.",
+    "say": "Is breakfast complimentary for hotel guests?",
+    "part": 2
+  },
+  {
+    "n": 14,
+    "h": "bf0b3d4853043159",
+    "concept": "vocab_travel",
+    "format": "LISTEN",
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "options": [
+      "Two guests from Canada.",
+      "An indoor pool and a gym.",
+      "It's on Lake Street."
+    ],
+    "answer": "An indoor pool and a gym.",
+    "why": "Amenities berarti fasilitas yang disediakan untuk kenyamanan tamu. Kolam renang dalam ruangan (indoor pool) dan pusat kebugaran (gym) adalah contohnya.",
+    "whyWrong": {
+      "Two guests from Canada.": "Ini menyebut tamu, yaitu orang yang menginap. Amenities (fasilitas) adalah hal yang disediakan hotel, bukan orang.",
+      "It's on Lake Street.": "Ini menyebut alamat, jadi cocok untuk pertanyaan where (di mana). Penanya memakai what amenities, yaitu fasilitas apa."
+    },
+    "context": "Di telepon: seorang calon tamu bertanya kepada pegawai hotel.",
+    "say": "What amenities does this hotel have?",
+    "part": 2
+  },
+  {
+    "n": 15,
+    "h": "19e33b4d32a4f331",
+    "concept": "vocab_travel",
+    "format": "LISTEN",
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "options": [
+      "Yes, Madrid is a beautiful city.",
+      "My seat is by the window.",
+      "Yes, the new departure time is nine o'clock."
+    ],
+    "answer": "Yes, the new departure time is nine o'clock.",
+    "why": "Delayed berarti terlambat dari jadwal. Tanggapan ini membenarkannya dan memberi jam keberangkatan (departure time) yang baru.",
+    "whyWrong": {
+      "Yes, Madrid is a beautiful city.": "Kata Madrid terdengar lagi, tetapi isinya pendapat tentang kota itu. Keadaan penerbangannya tidak disinggung.",
+      "My seat is by the window.": "Ini menyebut letak kursi seseorang di pesawat. Delayed (terlambat) menyangkut jadwal, bukan tempat duduk."
+    },
+    "context": "Di bandara: seorang penumpang bertanya kepada petugas maskapai.",
+    "say": "Is the evening flight to Madrid delayed?",
+    "part": 2
+  },
+  {
+    "n": 16,
+    "h": "4f24d49b2bd865e1",
+    "concept": "vocab_travel",
+    "format": "LISTEN",
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "options": [
+      "Three hours, then I fly to Nairobi.",
+      "About nine hundred kilometers.",
+      "The airport in Istanbul is new."
+    ],
+    "answer": "Three hours, then I fly to Nairobi.",
+    "why": "Layover berarti waktu singgah di antara dua penerbangan. \"Three hours\" menyebut lamanya, dan \"then I fly to Nairobi\" menyebut penerbangan berikutnya.",
+    "whyWrong": {
+      "About nine hundred kilometers.": "Ini menyebut jarak. How long memang bisa menanyakan panjang, tetapi layover (waktu singgah) diukur dengan waktu, bukan kilometer.",
+      "The airport in Istanbul is new.": "Kata Istanbul terdengar lagi, tetapi kalimat ini menggambarkan bandaranya. Lama singgahnya tidak disebut."
+    },
+    "context": "Di pesawat: dua penumpang mengobrol.",
+    "say": "How long is your layover in Istanbul?",
+    "part": 2
+  },
+  {
+    "n": 17,
+    "h": "699a8687be25ca30",
+    "concept": "vocab_travel",
+    "format": "LISTEN",
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "options": [
+      "The customers are in the lobby.",
+      "Just past the baggage area.",
+      "Our local customs are very old."
+    ],
+    "answer": "Just past the baggage area.",
+    "why": "Customs berarti bea cukai, yaitu tempat barang bawaan diperiksa saat masuk ke suatu negara. Where menanyakan tempat, dan \"just past the baggage area\" berarti tepat sesudah area bagasi.",
+    "whyWrong": {
+      "The customers are in the lobby.": "Customers (pelanggan) terdengar mirip customs, tetapi artinya orang yang membeli. Tempat bea cukai tidak disebut.",
+      "Our local customs are very old.": "Di sini customs berarti adat atau kebiasaan. Kata itu bunyinya sama, tetapi yang ditanyakan adalah bagian bandara, dan kalimat ini tidak menyebut tempat."
+    },
+    "context": "Di bandara: seorang penumpang yang baru tiba bertanya kepada petugas.",
+    "say": "Where is customs in this airport?",
+    "part": 2
+  },
+  {
+    "n": 18,
+    "h": "c92c1f53dd169e1d",
+    "concept": "vocab_travel",
+    "format": "LISTEN",
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "options": [
+      "Yes, my vacation starts tonight.",
+      "No, I don't have a car.",
+      "Sorry, every room is full."
+    ],
+    "answer": "Sorry, every room is full.",
+    "why": "Vacancies berarti kamar yang masih kosong. \"Every room is full\" berarti semua kamar terisi, jadi pegawai menjawab bahwa tidak ada kamar untuk malam ini.",
+    "whyWrong": {
+      "Yes, my vacation starts tonight.": "Vacation (liburan) terdengar mirip vacancies, tetapi artinya berbeda. Kalimat ini membahas liburan si pembicara, bukan kamar hotel.",
+      "No, I don't have a car.": "Diawali no, tetapi isinya tentang mobil. Vacancies (kamar kosong) menyangkut kamar hotel, bukan kendaraan."
+    },
+    "context": "Di hotel: seorang pengunjung berbicara kepada pegawai di meja depan.",
+    "say": "Do you have any vacancies tonight?",
+    "part": 2
+  },
+  {
+    "n": 19,
+    "h": "b5cdf6e37777e1ae",
+    "concept": "vocab_travel",
+    "format": "LISTEN",
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "options": [
+      "No, you don't get your money back.",
+      "No, the plane is quite small.",
+      "Yes, the ticket office is downstairs."
+    ],
+    "answer": "No, you don't get your money back.",
+    "why": "Refundable berarti uangnya bisa dikembalikan. \"You don't get your money back\" berarti uangmu tidak kembali, jadi pertanyaannya dijawab dengan tidak.",
+    "whyWrong": {
+      "No, the plane is quite small.": "Kata plane terdengar lagi, tetapi isinya tentang ukuran pesawat. Refundable (uangnya bisa kembali) menyangkut pembayaran tiket.",
+      "Yes, the ticket office is downstairs.": "Ini menyebut letak kantor tiket. Diawali yes, tetapi aturan pengembalian uangnya tidak disinggung."
+    },
+    "context": "Di agen perjalanan: seorang pelanggan menunjuk tiket di layar.",
+    "say": "Is this plane ticket refundable?",
+    "part": 2
+  },
+  {
+    "n": 20,
+    "h": "1c1fb610c9371f95",
+    "concept": "vocab_travel",
+    "format": "LISTEN",
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "options": [
+      "On my desk, next to the phone.",
+      "A factory visit and dinner with a client.",
+      "Four people from our office."
+    ],
+    "answer": "A factory visit and dinner with a client.",
+    "why": "Itinerary berarti rencana perjalanan yang memuat jadwal dan kegiatan. What menanyakan isinya untuk hari Kamis, dan tanggapan ini menyebut dua kegiatan.",
+    "whyWrong": {
+      "On my desk, next to the phone.": "Ini menyebut letak sebuah benda, jadi cocok untuk pertanyaan where (di mana). What's on our itinerary menanyakan isi rencana, bukan tempat menyimpannya.",
+      "Four people from our office.": "Ini menyebut jumlah orang. Yang ditanyakan adalah isi itinerary (rencana perjalanan) pada hari tertentu, bukan pesertanya."
+    },
+    "context": "Dalam perjalanan bisnis: seorang pegawai bertanya kepada rekannya.",
+    "say": "What's on our itinerary for Thursday?",
+    "part": 2
+  },
+  {
+    "n": 21,
+    "h": "1679eca27615fa4a",
+    "concept": "vocab_travel",
+    "format": "LISTEN",
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "options": [
+      "The hotel is near the station.",
+      "About two trips a month.",
+      "My company does."
+    ],
+    "answer": "My company does.",
+    "why": "Accommodations berarti tempat menginap, misalnya hotel. Who menanyakan siapa yang membayar, dan \"My company does\" berarti perusahaan pembicara yang membayarnya.",
+    "whyWrong": {
+      "The hotel is near the station.": "Hotel memang contoh accommodations (tempat menginap), tetapi kalimat ini menyebut letaknya. Who menanyakan pihak yang membayar.",
+      "About two trips a month.": "Ini menyebut seberapa sering seseorang bepergian, jadi cocok untuk how often (seberapa sering). Kata trips terdengar lagi, tetapi pembayarnya tidak disebut."
+    },
+    "context": "Di sebuah konferensi: dua peserta mengobrol.",
+    "say": "Who pays for your accommodations on business trips?",
+    "part": 2
+  },
+  {
+    "n": 22,
+    "h": "9873858c4196fb3d",
+    "concept": "vocab_travel",
+    "format": "LISTEN",
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "options": [
+      "At carousel four, down the stairs.",
+      "Two large suitcases.",
+      "At six thirty in the evening."
+    ],
+    "answer": "At carousel four, down the stairs.",
+    "why": "Luggage berarti koper dan tas bawaan. Carousel adalah ban berputar tempat koper keluar di bandara, jadi tanggapan ini menyebut tempat mengambilnya.",
+    "whyWrong": {
+      "Two large suitcases.": "Suitcases (koper) memang termasuk luggage (barang bawaan), tetapi ini menyebut jumlah dan ukurannya. Where menanyakan tempat.",
+      "At six thirty in the evening.": "Ini menyebut jam, jadi cocok untuk pertanyaan when (kapan). Where menanyakan tempat."
+    },
+    "context": "Di bandara: seorang penumpang bertanya kepada petugas.",
+    "say": "Where do passengers pick up their luggage?",
+    "part": 2
+  },
+  {
+    "n": 23,
+    "h": "cdc769cd7fb7208c",
+    "concept": "vocab_travel",
+    "format": "LISTEN",
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "options": [
+      "Yes, the lobby is very clean.",
+      "Yes, for two nights, under the name Costa.",
+      "No, the restaurant is on the fifth floor."
+    ],
+    "answer": "Yes, for two nights, under the name Costa.",
+    "why": "Reservation berarti pemesanan tempat, di sini pemesanan kamar. Tamu membenarkannya, lalu menyebut lama menginap dan nama yang dipakai saat memesan.",
+    "whyWrong": {
+      "Yes, the lobby is very clean.": "Diawali yes, tetapi isinya pendapat tentang lobi. Pegawai menanyakan reservation (pemesanan) milik tamu.",
+      "No, the restaurant is on the fifth floor.": "Diawali no, tetapi isinya letak restoran. Pertanyaannya tentang ada atau tidaknya pemesanan atas nama tamu itu."
+    },
+    "context": "Di hotel: seorang pegawai menyambut tamu di meja depan.",
+    "say": "Do you have a reservation with us?",
+    "part": 2
+  },
+  {
+    "n": 24,
+    "h": "27ee06214df216b5",
+    "concept": "vocab_travel",
+    "format": "LISTEN",
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "options": [
+      "Yes, the second door on the left.",
+      "No, the black bag is mine.",
+      "Yes, it's thirty dollars."
+    ],
+    "answer": "Yes, it's thirty dollars.",
+    "why": "Fee berarti biaya untuk suatu layanan, di sini layanan membawa tas kedua. Tanggapan ini membenarkan adanya biaya itu dan menyebut jumlahnya.",
+    "whyWrong": {
+      "Yes, the second door on the left.": "Kata second terdengar lagi, tetapi ini petunjuk arah ke sebuah pintu. Fee (biaya) menyangkut uang.",
+      "No, the black bag is mine.": "Ini menyebut tas mana yang dimiliki pembicara. Kata bag terdengar lagi, tetapi extra fee (biaya tambahan) tidak ditanggapi."
+    },
+    "context": "Di bandara: seorang penumpang berbicara kepada petugas maskapai.",
+    "say": "Is there an extra fee for a second bag?",
+    "part": 2
+  },
+  {
+    "n": 25,
+    "h": "4b7900cc56a536d3",
+    "concept": "vocab_travel",
+    "format": "LISTEN",
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "options": [
+      "Wonderful! Is the new seat in business class?",
+      "Yes, my daughter is in second grade.",
+      "It's up on the top shelf."
+    ],
+    "answer": "Wonderful! Is the new seat in business class?",
+    "why": "Upgrade berarti kenaikan ke kelas yang lebih baik. Penumpang menyambut kabar itu dengan senang, lalu bertanya apakah kursi barunya di kelas bisnis.",
+    "whyWrong": {
+      "Yes, my daughter is in second grade.": "Grade terdengar seperti bagian akhir upgrade, tetapi di sini artinya tingkat kelas di sekolah. Kalimat ini membahas anak si pembicara, bukan penerbangannya.",
+      "It's up on the top shelf.": "Up terdengar seperti bagian awal upgrade, tetapi kalimat ini menyebut letak barang di rak paling atas. Kabar dari petugas tidak ditanggapi."
+    },
+    "context": "Di bandara: seorang petugas maskapai berbicara kepada penumpang.",
+    "say": "You have a free upgrade today, Mr. Kim.",
+    "part": 2
+  },
+  {
+    "n": 26,
+    "h": "edf5ee9e576af916",
+    "concept": "vocab_travel",
+    "format": "LISTEN",
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "options": [
+      "Yes, the training is on Monday.",
+      "The express one, because I'm late.",
+      "The local food is delicious."
+    ],
+    "answer": "The express one, because I'm late.",
+    "why": "Express train adalah kereta cepat yang berhenti di sedikit stasiun, sedangkan local train berhenti di lebih banyak stasiun. Penumpang memilih yang express karena sedang terlambat.",
+    "whyWrong": {
+      "Yes, the training is on Monday.": "Training (pelatihan) terdengar mirip train (kereta), tetapi artinya berbeda. Pertanyaan dengan or juga meminta satu pilihan, bukan yes.",
+      "The local food is delicious.": "Kata local terdengar lagi, tetapi di sini menerangkan makanan. Petugas menanyakan jenis kereta."
+    },
+    "context": "Di stasiun: seorang petugas loket melayani penumpang.",
+    "say": "Do you want the express train or the local one?",
+    "part": 2
+  }
+]

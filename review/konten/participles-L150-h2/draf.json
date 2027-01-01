@@ -1,0 +1,40 @@
+[
+  {
+    "concept": "participles",
+    "format": "LISTEN",
+    "diff": 1140,
+    "prompt": "Dengarkan, lalu pilih kalimat yang kamu dengar.",
+    "options": [
+      "The workers moved to the new office are from Canada.",
+      "The workers moving to the new office are from Canada."
+    ],
+    "answer": "The workers moving to the new office are from Canada.",
+    "why": "Sesudah workers terdengar moving, dengan bunyi -ing di akhir. Moving adalah partisipel sekarang (present participle, bentuk -ing) yang menerangkan the workers: para pekerja itu sendiri yang pindah ke kantor baru.",
+    "whyWrong": {
+      "The workers moved to the new office are from Canada.": "Moved punya satu suku kata dan berakhir dengan bunyi d, padahal bunyi itu tidak terdengar sesudah workers. Bentuk ini partisipel lampau (past participle, bentuk -ed atau bentuk ketiga), jadi artinya para pekerja yang dipindahkan oleh pihak lain."
+    },
+    "say": "The workers moving to the new office are from Canada.",
+    "part": 2,
+    "context": "Dua staf bagian personalia membicarakan para pekerja."
+  },
+  {
+    "concept": "participles",
+    "format": "LISTEN",
+    "diff": 1060,
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "options": [
+      "Not really, we rested twice.",
+      "Seven tourists from Japan.",
+      "Yes, the tires are new."
+    ],
+    "answer": "Not really, we rested twice.",
+    "why": "Tiring (melelahkan) adalah partisipel sekarang (present participle, bentuk -ing) yang menerangkan penyebab rasa lelah, yaitu tur kota itu. \"Not really, we rested twice.\" (Tidak terlalu, kami beristirahat dua kali) menjawab apakah tur itu melelahkan dan memberi alasannya.",
+    "whyWrong": {
+      "Seven tourists from Japan.": "Artinya \"Tujuh turis dari Jepang.\" Tourists terdengar dekat dengan tour, tetapi tanggapan ini menyebut jumlah dan asal orang. Yang ditanyakan adalah apakah turnya tiring (melelahkan).",
+      "Yes, the tires are new.": "Artinya \"Ya, bannya baru.\" Tires (ban) terdengar mirip dengan tiring (melelahkan), tetapi kalimat ini membicarakan bagian kendaraan, bukan tur kota."
+    },
+    "say": "Was the city tour tiring?",
+    "part": 2,
+    "context": "Senin pagi di kantor: dua rekan kerja mengobrol tentang akhir pekan."
+  }
+]

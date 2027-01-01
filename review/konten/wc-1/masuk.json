@@ -1,0 +1,189 @@
+[
+  {
+    "n": 1,
+    "h": "3f99825adbd47197",
+    "format": "MCQ",
+    "prompt": "Di kalimat \"The new manager is busy.\", kata mana yang merupakan kata benda (noun)?",
+    "context": "Di lobi kantor: seorang tamu menanyakan atasan yang baru.",
+    "options": [
+      "is",
+      "new",
+      "manager",
+      "busy"
+    ]
+  },
+  {
+    "n": 2,
+    "h": "a988522b4c50e5c1",
+    "format": "WHY",
+    "prompt": "Kenapa warehouse di kalimat \"The warehouse is large.\" disebut kata benda (noun)?",
+    "context": "Di perusahaan pengiriman: seorang pegawai menunjukkan bangunan kepada rekan barunya.",
+    "options": [
+      "Karena warehouse menjelaskan ukuran sesuatu",
+      "Karena warehouse ada di dekat awal kalimat",
+      "Karena warehouse menamai sebuah tempat"
+    ]
+  },
+  {
+    "n": 3,
+    "h": "3e3596b30efa584f",
+    "format": "MCQ",
+    "prompt": "Di kalimat \"The clients read the long contract.\", kata mana yang merupakan kata kerja (verb)?",
+    "context": "Di kantor hukum: dua orang duduk di ruang tunggu dengan setumpuk kertas.",
+    "options": [
+      "clients",
+      "long",
+      "read",
+      "contract"
+    ]
+  },
+  {
+    "n": 4,
+    "h": "4189f1f351b02b5d",
+    "format": "MCQ",
+    "prompt": "Di kalimat \"The rooms are clean.\", kata mana yang merupakan kata kerja (verb)?",
+    "context": "Di hotel: seorang penyelia berjalan di lorong lantai dua sebelum tamu datang.",
+    "options": [
+      "are",
+      "clean",
+      "rooms"
+    ]
+  },
+  {
+    "n": 5,
+    "h": "07b5c003fa195707",
+    "format": "MCQ",
+    "prompt": "Di kalimat \"The workers carry heavy boxes safely.\", kata mana yang merupakan kata sifat (adjective)?",
+    "context": "Di area bongkar muat: sebuah truk baru saja berhenti di depan pintu.",
+    "options": [
+      "safely",
+      "carry",
+      "heavy",
+      "boxes"
+    ]
+  },
+  {
+    "n": 6,
+    "h": "705a4f9df740182f",
+    "format": "WHY",
+    "prompt": "Di kalimat \"The machines are old.\", tidak ada kata benda sesudah old. Kenapa old tetap kata sifat (adjective)?",
+    "context": "Di pabrik: seorang teknisi menulis catatan tentang peralatan di lantai produksi.",
+    "options": [
+      "Karena old menyatakan tindakan yang dilakukan machines",
+      "Karena old menjelaskan bagaimana sebuah tindakan dilakukan",
+      "Karena old menjelaskan seperti apa machines, walau letaknya sesudah are"
+    ]
+  },
+  {
+    "n": 7,
+    "h": "c68f15e71f7c4b80",
+    "format": "MCQ",
+    "prompt": "Di kalimat \"The new guests speak loudly.\", kata mana yang merupakan kata keterangan (adverb)?",
+    "context": "Di restoran hotel: dua pelayan membicarakan meja di dekat jendela.",
+    "options": [
+      "speak",
+      "new",
+      "guests",
+      "loudly"
+    ]
+  },
+  {
+    "n": 8,
+    "h": "46d66e50011d92b5",
+    "format": "MCQ",
+    "prompt": "Di kalimat \"The friendly visitors arrive together.\", kata mana yang merupakan kata keterangan (adverb)?",
+    "context": "Di meja penerima tamu: seorang petugas menyiapkan kartu pengunjung.",
+    "options": [
+      "together",
+      "friendly",
+      "visitors",
+      "arrive"
+    ]
+  },
+  {
+    "n": 9,
+    "h": "0c108023f0be627e",
+    "format": "MCQ",
+    "prompt": "Di kalimat mana report menjadi kata kerja (verb)?",
+    "context": "Di pelatihan pegawai baru: pengajar menulis tiga kalimat di papan tulis.",
+    "options": [
+      "We report problems to the manager.",
+      "The managers read every report.",
+      "The report is on the desk."
+    ]
+  },
+  {
+    "n": 10,
+    "h": "5cdae0bc0c7e3ef9",
+    "format": "WHY",
+    "prompt": "Kenapa plan adalah kata benda (noun) di \"The plan is new.\", tetapi kata kerja (verb) di \"The managers plan the tour.\"?",
+    "context": "Di agen perjalanan: dua pegawai membandingkan dua kalimat di sebuah surel.",
+    "options": [
+      "Karena plan pertama menamai sesuatu, sedangkan plan kedua menyatakan tindakan para manajer",
+      "Karena plan pertama hanya satu, sedangkan plan kedua lebih dari satu",
+      "Karena plan pertama menjelaskan new, sedangkan plan kedua menjelaskan managers"
+    ]
+  },
+  {
+    "n": 11,
+    "h": "6f51c427c329799b",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: kami menjadwalkan wawancara setiap minggu.",
+    "context": "Di bagian personalia: seorang staf menjelaskan pekerjaan rutin timnya.",
+    "options": [
+      "We the schedule interviews every week.",
+      "We schedule interviews every week.",
+      "We are schedule interviews every week."
+    ]
+  },
+  {
+    "n": 12,
+    "h": "4eb2cb752730ca4e",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"The technicians inspect the machines careful.\"",
+    "context": "Di pabrik: seorang penyelia membaca ulang catatan kerja regunya.",
+    "options": [
+      "careful",
+      "The technicians",
+      "inspect",
+      "the machines"
+    ]
+  },
+  {
+    "n": 13,
+    "h": "8c87c389d52eda80",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"The guests want a quickly reply from the hotel.\"",
+    "context": "Di bagian reservasi: seorang pegawai memeriksa draf pesan untuk rekannya.",
+    "options": [
+      "quickly",
+      "The guests",
+      "want",
+      "from the hotel"
+    ]
+  },
+  {
+    "n": 14,
+    "h": "aeae7f70c8377a87",
+    "format": "WHY",
+    "prompt": "Kenapa \"The rules are clear.\" memakai clear, tetapi \"The managers explain the rules clearly.\" memakai clearly?",
+    "context": "Di ruang pelatihan: seorang peserta membandingkan dua kalimat di buku catatannya.",
+    "options": [
+      "Karena clear dipakai di kalimat pendek, sedangkan clearly dipakai di kalimat panjang",
+      "Karena clear menjelaskan rules, sedangkan clearly menjelaskan cara tindakan explain dilakukan",
+      "Karena clear dipakai untuk benda, sedangkan clearly dipakai untuk orang"
+    ]
+  },
+  {
+    "n": 15,
+    "h": "830c173e621d989d",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: para petugas itu cepat, dan mereka bekerja dengan hati-hati.",
+    "context": "Di bank: seorang kepala cabang menulis penilaian tentang timnya.",
+    "options": [
+      "The clerks are quickly, and they work carefully.",
+      "The clerks are quick, and they work careful.",
+      "The clerks are quick, and they work carefully."
+    ]
+  }
+]

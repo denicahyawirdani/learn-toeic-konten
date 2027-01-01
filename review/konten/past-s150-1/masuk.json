@@ -1,0 +1,402 @@
+[
+  {
+    "n": 1,
+    "h": "8ca0145694cf986b",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"The company buyed five new computers last month.\"",
+    "context": "Di bagian keuangan: seorang staf menulis catatan pembelian.",
+    "options": [
+      "buyed",
+      "The company",
+      "five new computers",
+      "last month"
+    ]
+  },
+  {
+    "n": 2,
+    "h": "8c270b22febacb57",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"The workers carryed the desks to the third floor yesterday.\"",
+    "context": "Di gedung kantor: pengawas mencatat pekerjaan pemindahan barang.",
+    "options": [
+      "carryed",
+      "The workers",
+      "the desks",
+      "to the third floor"
+    ]
+  },
+  {
+    "n": 3,
+    "h": "4b23b0d58bb063be",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"The technician stoped the machine an hour ago.\"",
+    "context": "Di pabrik: kepala regu membaca buku catatan mesin.",
+    "options": [
+      "stoped",
+      "The technician",
+      "the machine",
+      "an hour ago"
+    ]
+  },
+  {
+    "n": 4,
+    "h": "34821f5f313f2de2",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"Mr. Silva bring his laptop to the meeting last Monday.\"",
+    "context": "Di ruang rapat: sekretaris menyusun catatan pertemuan.",
+    "options": [
+      "bring",
+      "Mr. Silva",
+      "his laptop",
+      "to the meeting"
+    ]
+  },
+  {
+    "n": 5,
+    "h": "c68b082b68558435",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"The director visited our factory in yesterday.\"",
+    "context": "Di pabrik: petugas humas menulis berita singkat untuk situs perusahaan.",
+    "options": [
+      "in yesterday",
+      "The director",
+      "visited",
+      "our factory"
+    ]
+  },
+  {
+    "n": 6,
+    "h": "fe9d2c80b95d1560",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"Yesterday morning the visitor opened the door and go into the office.\"",
+    "context": "Di meja keamanan: petugas menulis laporan dari rekaman kamera.",
+    "options": [
+      "go",
+      "Yesterday morning",
+      "opened",
+      "the office"
+    ]
+  },
+  {
+    "n": 7,
+    "h": "4c3381b75a6fc08d",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"The speaker was nervous, but she speaked clearly and answered every question.\"",
+    "context": "Di aula konferensi: panitia menulis ulasan tentang sesi pagi.",
+    "options": [
+      "speaked",
+      "was",
+      "clearly",
+      "answered"
+    ]
+  },
+  {
+    "n": 8,
+    "h": "edb53de38c058ea5",
+    "format": "WHY",
+    "prompt": "Kenapa \"Did the manager sign the letter?\" memakai sign, bukan signed?",
+    "context": "Di ruang administrasi: dua staf membahas surat untuk klien.",
+    "options": [
+      "Karena waktu lampaunya sudah dibawa oleh did",
+      "Karena surat itu belum ditandatangani",
+      "Karena the manager berarti satu orang"
+    ]
+  },
+  {
+    "n": 9,
+    "h": "766f98c6283bc17f",
+    "format": "WHY",
+    "prompt": "Kenapa \"The bank didn't open yesterday.\" memakai didn't, bukan doesn't?",
+    "context": "Di depan bank: seorang nasabah bercerita kepada temannya.",
+    "options": [
+      "Karena yesterday menunjuk hari yang sudah lewat",
+      "Karena doesn't tidak bisa dipakai untuk the bank",
+      "Karena the bank berarti lebih dari satu bank"
+    ]
+  },
+  {
+    "n": 10,
+    "h": "2d5f75e4b4f8e5c7",
+    "format": "WHY",
+    "prompt": "Kenapa \"You were late this morning, Anna.\" memakai were, padahal yang terlambat satu orang?",
+    "context": "Di kantor cabang: seorang atasan berbicara kepada stafnya di pagi hari.",
+    "options": [
+      "Karena you berpasangan dengan were, baik untuk satu orang maupun beberapa orang",
+      "Karena this morning berarti beberapa pagi",
+      "Karena late memerlukan were"
+    ]
+  },
+  {
+    "n": 11,
+    "h": "779dec9b62abb876",
+    "format": "WHY",
+    "prompt": "Kenapa \"Were the guests hungry after the trip?\" memakai were, bukan did?",
+    "context": "Di lobi hotel: pemandu wisata berbicara dengan resepsionis.",
+    "options": [
+      "Karena did dipakai untuk satu orang saja",
+      "Karena hungry adalah kata sifat (adjective), dan kalimat ini tidak punya kata kerja (verb) lain",
+      "Karena did tidak bisa dipakai untuk waktu yang sudah lewat"
+    ]
+  },
+  {
+    "n": 12,
+    "h": "85686c7938a600e8",
+    "format": "WHY",
+    "prompt": "Kenapa kalimat \"We didn't had enough chairs.\" salah?",
+    "context": "Di ruang pelatihan: panitia membahas acara minggu lalu.",
+    "options": [
+      "Karena enough tidak boleh dipakai di kalimat negatif",
+      "Karena we memerlukan doesn't",
+      "Karena sesudah didn't, kata kerja (verb) kembali ke bentuk dasar (base form)"
+    ]
+  },
+  {
+    "n": 13,
+    "h": "967720c1a767d1a8",
+    "format": "WHY",
+    "prompt": "Kenapa \"Ms. Reed worked at this bank from 2015 to 2019.\" memakai worked, bukan works?",
+    "context": "Di bagian personalia: seorang staf membaca riwayat kerja pelamar.",
+    "options": [
+      "Karena masa kerjanya di bank itu sudah berakhir",
+      "Karena bekerja selama beberapa tahun adalah kebiasaan",
+      "Karena Ms. Reed adalah satu orang"
+    ]
+  },
+  {
+    "n": 14,
+    "h": "fcff6a14c3aaa209",
+    "format": "WHY",
+    "prompt": "Kenapa jawaban \"Yes, he was.\" tidak cocok untuk pertanyaan \"Did Mr. Park finish the report?\"",
+    "context": "Di ruang kerja: dua rekan berbicara tentang laporan bulanan.",
+    "options": [
+      "Karena laporan itu belum selesai",
+      "Karena pertanyaan yang dibuka dengan did dijawab singkat dengan did juga",
+      "Karena was tidak bisa dipakai untuk he"
+    ]
+  },
+  {
+    "n": 15,
+    "h": "3b24c42a20e93fcc",
+    "format": "WHY",
+    "prompt": "Kalimat \"Mr. Lopez put the keys on the desk.\" tidak memuat penanda waktu. Kenapa kita tetap tahu kejadiannya sudah lewat?",
+    "context": "Di meja resepsionis: seorang staf membaca pesan dari rekan kerjanya.",
+    "options": [
+      "Karena put tidak punya bentuk masa kini",
+      "Karena on the desk menunjukkan waktu lampau",
+      "Karena untuk kebiasaan, kata kerjanya (verb) akan memakai -s sesudah Mr. Lopez"
+    ]
+  },
+  {
+    "n": 16,
+    "h": "616e3e7e9b472341",
+    "format": "WHY",
+    "prompt": "Kenapa bentuk lampau (simple past) dari study ditulis studied, sedangkan bentuk lampau dari play ditulis played?",
+    "context": "Di ruang pelatihan: peserta kursus menulis laporan kegiatan dalam bahasa Inggris.",
+    "options": [
+      "Karena huruf sebelum y pada study adalah konsonan, sedangkan pada play adalah vokal",
+      "Karena study lebih panjang daripada play",
+      "Karena study tak beraturan (irregular), sedangkan play beraturan (regular)"
+    ]
+  },
+  {
+    "n": 17,
+    "h": "0a78b376b5922dc8",
+    "format": "WHY",
+    "prompt": "Kenapa pertanyaan \"What did the assistant do yesterday?\" memuat did dan do sekaligus?",
+    "context": "Di kantor pengacara: dua staf membahas pembagian tugas.",
+    "options": [
+      "Karena did untuk the assistant, sedangkan do untuk yesterday",
+      "Karena did menandai waktu lampau, sedangkan do adalah kata kerja (verb) utama yang berarti melakukan",
+      "Karena do diulang supaya pertanyaannya lebih sopan"
+    ]
+  },
+  {
+    "n": 18,
+    "h": "bf35a2257d2ee64a",
+    "format": "WHY",
+    "prompt": "Kenapa \"Mr. Cruz and his assistant were in Rome last week.\" memakai were, padahal assistant berarti satu orang?",
+    "context": "Di bagian perjalanan dinas: seorang staf memeriksa jadwal minggu lalu.",
+    "options": [
+      "Karena subjeknya (subject) dua orang yang digabungkan dengan and",
+      "Karena last week berisi beberapa hari",
+      "Karena Rome adalah kota di luar negeri"
+    ]
+  },
+  {
+    "n": 19,
+    "h": "c01c72fe3c024eb3",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: menanyakan apakah klien menerima paket kemarin.",
+    "context": "Di kantor pengiriman: petugas berbicara dengan rekannya lewat telepon.",
+    "options": [
+      "Does the client received the package yesterday?",
+      "Did the client receive the package yesterday?",
+      "Did the client received the package yesterday?"
+    ]
+  },
+  {
+    "n": 20,
+    "h": "b8ca89760fb3401c",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: pemasok tidak mengirimkan kursi minggu lalu.",
+    "context": "Di gudang: kepala gudang menulis laporan mingguan.",
+    "options": [
+      "The supplier not delivered the chairs last week.",
+      "The supplier didn't delivered the chairs last week.",
+      "The supplier didn't deliver the chairs last week."
+    ]
+  },
+  {
+    "n": 21,
+    "h": "b99e495dafe2cdae",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: menanyakan apakah kamar-kamarnya bersih kemarin.",
+    "context": "Di hotel: manajer berbicara dengan kepala bagian kebersihan.",
+    "options": [
+      "Did the rooms were clean yesterday?",
+      "Were the rooms clean yesterday?",
+      "Was the rooms clean yesterday?"
+    ]
+  },
+  {
+    "n": 22,
+    "h": "269c95a6da79e065",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: harga tiket tidak mahal tahun lalu.",
+    "context": "Di agen perjalanan: dua staf membandingkan harga lama dan harga baru.",
+    "options": [
+      "The tickets wasn't expensive last year.",
+      "The tickets didn't expensive last year.",
+      "The tickets weren't expensive last year."
+    ]
+  },
+  {
+    "n": 23,
+    "h": "cc0055a1fbbf3344",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: kemarin Mr. Han pergi ke bank dan tidak kembali ke kantor.",
+    "context": "Di kantor akuntan: resepsionis menjawab pertanyaan seorang tamu.",
+    "options": [
+      "Mr. Han went to the bank yesterday and didn't come back to the office.",
+      "Mr. Han went to the bank yesterday and didn't came back to the office.",
+      "Mr. Han goes to the bank yesterday and didn't come back to the office."
+    ]
+  },
+  {
+    "n": 24,
+    "h": "e9414d49a9a42091",
+    "format": "MCQ",
+    "prompt": "____ the new clerk arrive on time yesterday?",
+    "context": "Di toko buku: pemilik toko bertanya kepada manajernya.",
+    "options": [
+      "Is",
+      "Was",
+      "Did",
+      "Does"
+    ]
+  },
+  {
+    "n": 25,
+    "h": "f03155ae241719de",
+    "format": "MCQ",
+    "prompt": "The meeting room ____ empty an hour ago.",
+    "context": "Di gedung kantor: dua rekan mencari tempat untuk berdiskusi.",
+    "options": [
+      "was",
+      "are",
+      "is",
+      "were"
+    ]
+  },
+  {
+    "n": 26,
+    "h": "d223a61150824bd8",
+    "format": "MCQ",
+    "prompt": "My keys ____ on the desk when I left the office last night.",
+    "context": "Di ruang kerja: seorang staf berbicara dengan petugas keamanan.",
+    "options": [
+      "was",
+      "were",
+      "did",
+      "are"
+    ]
+  },
+  {
+    "n": 27,
+    "h": "ee9028e2ef49664a",
+    "format": "MCQ",
+    "prompt": "The printer ____ yesterday, so we used the one on the second floor.",
+    "context": "Di kantor desain: seorang staf menjelaskan masalah kepada teknisi.",
+    "options": [
+      "didn't worked",
+      "not worked",
+      "doesn't work",
+      "didn't work"
+    ]
+  },
+  {
+    "n": 28,
+    "h": "ef88242953d0ac82",
+    "format": "MCQ",
+    "prompt": "Did you ____ the contract last Friday?",
+    "context": "Di kantor properti: seorang agen berbicara dengan pembeli.",
+    "options": [
+      "signed",
+      "signing",
+      "signs",
+      "sign"
+    ]
+  },
+  {
+    "n": 29,
+    "h": "bc25baa9f489e8bc",
+    "format": "MCQ",
+    "prompt": "____ you at the conference in Berlin last month?",
+    "context": "Di acara makan malam bisnis: dua tamu baru saling berkenalan.",
+    "options": [
+      "Are",
+      "Were",
+      "Was",
+      "Did"
+    ]
+  },
+  {
+    "n": 30,
+    "h": "ccf5d5a52ee2b167",
+    "format": "MCQ",
+    "prompt": "\"Did the visitors like the tour?\" \"No, they ____.\"",
+    "context": "Di pabrik cokelat: manajer berbicara dengan pemandu tur.",
+    "options": [
+      "didn't",
+      "weren't",
+      "aren't",
+      "doesn't"
+    ]
+  },
+  {
+    "n": 31,
+    "h": "fa33b3a7682cf0ef",
+    "format": "MCQ",
+    "prompt": "I ____ hungry at noon, so I skipped lunch.",
+    "context": "Di kafetaria kantor: seorang staf bercerita kepada rekannya di sore hari.",
+    "options": [
+      "didn't",
+      "weren't",
+      "wasn't",
+      "don't"
+    ]
+  },
+  {
+    "n": 32,
+    "h": "6d5cd78b5e221d75",
+    "format": "MCQ",
+    "prompt": "The hotel ____ a swimming pool ten years ago, but now it has two.",
+    "context": "Di hotel tepi pantai: manajer bercerita kepada seorang wartawan.",
+    "options": [
+      "doesn't have",
+      "didn't had",
+      "wasn't have",
+      "didn't have"
+    ]
+  }
+]

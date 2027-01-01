@@ -1,0 +1,408 @@
+[
+ {
+  "concept": "vocab_health",
+  "format": "MCQ",
+  "diff": 930,
+  "prompt": "Ask the ____ about this medicine. She prepares the medicine for customers in this shop.",
+  "options": [
+   "surgeon",
+   "optician",
+   "pharmacist",
+   "veterinarian"
+  ],
+  "answer": "pharmacist",
+  "why": "Orang ini menyiapkan obat (prepares the medicine) untuk pembeli dan bisa ditanya soal obat. Ahli obat di apotek (pharmacy) disebut pharmacist (apoteker).",
+  "whyWrong": {
+   "surgeon": "Surgeon adalah dokter bedah. Ia melakukan operasi di rumah sakit, bukan menyiapkan obat untuk pembeli di toko.",
+   "optician": "Optician adalah ahli optik. Ia membantu orang soal kacamata, sedangkan pertanyaannya tentang obat.",
+   "veterinarian": "Veterinarian adalah dokter hewan. Pekerjaan utamanya merawat hewan, bukan menyiapkan obat untuk pembeli di toko."
+  },
+  "context": "Di pusat kota: seorang pegawai membantu tamu perusahaannya."
+ },
+ {
+  "concept": "vocab_health",
+  "format": "MCQ",
+  "diff": 944,
+  "prompt": "He has a serious injury. Call an ____ now. It can take him to the hospital.",
+  "options": [
+   "ambulance",
+   "elevator",
+   "optician",
+   "injection"
+  ],
+  "answer": "ambulance",
+  "why": "Orang itu cedera berat dan perlu dibawa (take him) ke rumah sakit. Kendaraan khusus untuk itu disebut ambulance (ambulans).",
+  "whyWrong": {
+   "elevator": "Elevator adalah lift. Lift hanya bergerak di dalam gedung, jadi tidak bisa membawa orang ke rumah sakit.",
+   "optician": "Optician adalah ahli optik yang menangani kacamata. Orang dengan cedera berat perlu dibawa ke rumah sakit, bukan dibuatkan kacamata.",
+   "injection": "Injection adalah suntikan. Suntikan bisa diberikan di rumah sakit, tetapi tidak bisa membawa orang ke sana."
+  },
+  "context": "Di gudang: seorang penyelia berbicara kepada petugas keamanan."
+ },
+ {
+  "concept": "vocab_health",
+  "format": "MCQ",
+  "diff": 957,
+  "prompt": "The dental ____ is on the second floor. Go there for your checkup.",
+  "options": [
+   "symptom",
+   "clinic",
+   "illness",
+   "prescription"
+  ],
+  "answer": "clinic",
+  "why": "Letaknya di lantai dua, dan orang pergi ke sana (go there) untuk diperiksa. Tempat pemeriksaan kesehatan seperti ini disebut clinic (klinik). Dental clinic berarti klinik gigi.",
+  "whyWrong": {
+   "symptom": "Symptom adalah gejala penyakit. Gejala ada pada orang yang sakit, bukan tempat di lantai dua.",
+   "illness": "Illness adalah penyakit. Penyakit bisa membuat orang butuh pemeriksaan, tetapi bukan tempat yang didatangi.",
+   "prescription": "Prescription adalah resep dokter, yaitu perintah tertulis tentang obat. Go there menunjuk ke tempat, bukan ke selembar kertas."
+  },
+  "context": "Di lobi gedung: seorang satpam menunjukkan arah."
+ },
+ {
+  "concept": "vocab_health",
+  "format": "TYPE",
+  "diff": 969,
+  "prompt": "Ketik kata benda jamak (plural noun) yang berarti \"sarung tangan\" (huruf awal g): For your safety, wear these ____ on your hands.",
+  "answer": "gloves",
+  "why": "Benda ini dipakai di tangan (on your hands), dan these menunjukkan jumlahnya lebih dari satu. Satu sarung tangan disebut glove, jadi bentuk jamaknya gloves.",
+  "context": "Di kebun kota: seorang penyelia membagikan perlengkapan kerja."
+ },
+ {
+  "concept": "vocab_health",
+  "format": "REWRITE",
+  "diff": 984,
+  "prompt": "Mana kalimat yang benar? Posisi: tamu itu sakit kepala.",
+  "options": [
+   "The guest has a headache.",
+   "The guest has a toothache.",
+   "The guest has a cough."
+  ],
+  "answer": "The guest has a headache.",
+  "why": "Sakit kepala disebut headache. Kata ini gabungan dari head (kepala) dan ache (rasa sakit).",
+  "whyWrong": {
+   "The guest has a toothache.": "Toothache berarti sakit gigi, karena tooth adalah gigi. Posisinya menyebut kepala.",
+   "The guest has a cough.": "Cough berarti batuk. Batuk bisa muncul bersama sakit kepala, tetapi posisinya hanya menyebut sakit kepala."
+  },
+  "context": "Di hotel: seorang petugas menelepon bagian layanan kamar."
+ },
+ {
+  "concept": "vocab_health",
+  "format": "MCQ",
+  "diff": 1002,
+  "prompt": "This medicine is easy to use. Swallow one ____ with a glass of water after breakfast.",
+  "options": [
+   "ointment",
+   "bandage",
+   "capsule",
+   "injection"
+  ],
+  "answer": "capsule",
+  "why": "Swallow berarti menelan, dan obat ini ditelan bersama air. Obat kecil yang ditelan utuh seperti ini disebut capsule (kapsul).",
+  "whyWrong": {
+   "ointment": "Ointment adalah salep. Salep dioleskan di kulit atau bagian tubuh tertentu, bukan ditelan dengan air.",
+   "bandage": "Bandage adalah perban. Perban dipasang untuk menutup luka, bukan ditelan sesudah sarapan.",
+   "injection": "Injection adalah suntikan. Obatnya masuk lewat jarum, jadi tidak ditelan dengan segelas air."
+  },
+  "context": "Di apotek: seorang petugas menerangkan cara memakai obat."
+ },
+ {
+  "concept": "vocab_health",
+  "format": "WHY",
+  "diff": 1018,
+  "prompt": "Di \"The dentist is available for a checkup at ten.\", kenapa dipakai available, bukan healthy?",
+  "options": [
+   "Karena available berarti sehat, sedangkan healthy berarti punya waktu untuk ditemui",
+   "Karena available berarti punya waktu untuk ditemui, sedangkan healthy berarti sehat",
+   "Karena available berarti berpengalaman, sedangkan healthy berarti ramah"
+  ],
+  "answer": "Karena available berarti punya waktu untuk ditemui, sedangkan healthy berarti sehat",
+  "why": "Kalimat ini menyebut jam, yaitu at ten, jadi yang dibahas adalah waktu dokter gigi itu. Orang yang bisa ditemui disebut available (tersedia). Healthy (sehat) menjelaskan keadaan tubuh.",
+  "whyWrong": {
+   "Karena available berarti sehat, sedangkan healthy berarti punya waktu untuk ditemui": "Artinya tertukar. Healthy berasal dari health (kesehatan), jadi healthy yang berarti sehat.",
+   "Karena available berarti berpengalaman, sedangkan healthy berarti ramah": "Berpengalaman disebut experienced, dan ramah disebut friendly. Kedua arti di alasan ini milik kata lain."
+  },
+  "context": "Di kantor cabang bank: seorang asisten membacakan pesan dari klinik."
+ },
+ {
+  "concept": "vocab_health",
+  "format": "ERROR",
+  "diff": 1034,
+  "prompt": "Mana bagian yang salah? \"The safety poster says this gas is very hazard.\"",
+  "options": [
+   "safety",
+   "says",
+   "hazard",
+   "gas"
+  ],
+  "answer": "hazard",
+  "why": "Sesudah is very di sini perlu kata sifat (adjective) yang menjelaskan gasnya. Hazard (bahaya) adalah kata benda (noun), jadi perlu diganti dengan kata sifatnya, hazardous (berbahaya): very hazardous.",
+  "whyWrong": {
+   "safety": "Safety berarti keselamatan. Safety poster adalah poster keselamatan, dan pasangan kata ini sudah lazim.",
+   "says": "Says dipakai untuk isi tulisan, seperti the poster says. Akhiran -s juga cocok karena posternya satu.",
+   "gas": "Gas adalah kata benda (noun) yang cocok sesudah this. Bagian ini menamai hal yang sedang dibahas."
+  },
+  "context": "Di pabrik kaca: seorang petugas memeriksa tulisan sebelum dicetak."
+ },
+ {
+  "concept": "vocab_health",
+  "format": "MCQ",
+  "diff": 1045,
+  "prompt": "It is not a serious injury, but my back is ____. It hurts when I sit.",
+  "options": [
+   "contagious",
+   "sore",
+   "allergic",
+   "healthy"
+  ],
+  "answer": "sore",
+  "why": "Punggungnya terasa sakit saat duduk (it hurts when I sit). Bagian tubuh yang terasa nyeri disebut sore (nyeri).",
+  "whyWrong": {
+   "contagious": "Contagious berarti menular, misalnya untuk flu. Punggung yang nyeri tidak berpindah ke orang lain.",
+   "allergic": "Allergic berarti punya alergi terhadap sesuatu. Yang dijelaskan di sini adalah punggung yang sakit saat duduk, bukan reaksi alergi.",
+   "healthy": "Healthy berarti sehat. Pembicara berkata punggungnya sakit saat duduk, jadi sehat tidak cocok dengan keluhannya."
+  },
+  "context": "Di kantor pusat panggilan: seorang pegawai meminta kursi yang lain."
+ },
+ {
+  "concept": "vocab_health",
+  "format": "MCQ",
+  "diff": 1057,
+  "prompt": "The ____ cleans my teeth and repairs a cavity in one visit.",
+  "options": [
+   "nurse",
+   "dentist",
+   "optician",
+   "receptionist"
+  ],
+  "answer": "dentist",
+  "why": "Orang ini membersihkan gigi (teeth) dan memperbaiki lubang gigi (cavity). Dokter yang merawat gigi disebut dentist (dokter gigi).",
+  "whyWrong": {
+   "nurse": "Nurse adalah perawat. Perawat bisa membantu di klinik gigi, tetapi memperbaiki lubang gigi umumnya bukan tugasnya.",
+   "optician": "Optician adalah ahli optik. Ia menangani kacamata, sedangkan kalimat ini tentang gigi.",
+   "receptionist": "Receptionist adalah resepsionis. Ia bisa mengatur jadwal kunjungan, tetapi tidak merawat gigi."
+  },
+  "context": "Di kantor travel: seorang pegawai menceritakan rencananya sore ini."
+ },
+ {
+  "concept": "vocab_health",
+  "format": "MCQ",
+  "diff": 1068,
+  "prompt": "The nurse uses a needle to give the ____. The medicine goes into my arm.",
+  "options": [
+   "injection",
+   "capsule",
+   "ointment",
+   "prescription"
+  ],
+  "answer": "injection",
+  "why": "Perawat memakai jarum (needle), dan obatnya masuk ke lengan. Cara memberi obat dengan jarum disebut injection (suntikan).",
+  "whyWrong": {
+   "capsule": "Capsule adalah kapsul. Obat ini umumnya ditelan, jadi tidak diberikan dengan jarum.",
+   "ointment": "Ointment adalah salep. Salep dioleskan di permukaan tubuh, bukan dimasukkan ke lengan dengan jarum.",
+   "prescription": "Prescription adalah resep dokter, yaitu perintah tertulis tentang obat. Kertas itu ditulis, bukan diberikan dengan jarum."
+  },
+  "context": "Di klinik perusahaan: seorang pegawai bercerita sesudah kunjungannya."
+ },
+ {
+  "concept": "vocab_health",
+  "format": "WHY",
+  "diff": 1079,
+  "prompt": "Di \"The surgeon talks to the nurse.\", kenapa dipakai surgeon, bukan surgery?",
+  "options": [
+   "Karena surgeon berarti operasi, sedangkan surgery berarti dokter bedah",
+   "Karena surgeon berarti apoteker, sedangkan surgery berarti apotek",
+   "Karena surgeon berarti dokter bedah, sedangkan surgery berarti operasi"
+  ],
+  "answer": "Karena surgeon berarti dokter bedah, sedangkan surgery berarti operasi",
+  "why": "Yang berbicara (talks) dengan perawat adalah orang. Surgeon adalah orangnya, yaitu dokter bedah. Surgery adalah tindakannya, yaitu operasi.",
+  "whyWrong": {
+   "Karena surgeon berarti operasi, sedangkan surgery berarti dokter bedah": "Artinya tertukar. Bila surgeon berarti operasi, kalimatnya menjadi \"operasi itu berbicara\", dan itu tidak masuk akal.",
+   "Karena surgeon berarti apoteker, sedangkan surgery berarti apotek": "Apoteker disebut pharmacist, dan apotek disebut pharmacy. Surgeon dan surgery berhubungan dengan operasi, bukan penjualan obat."
+  },
+  "context": "Di kelas pelatihan staf rumah sakit: peserta membahas contoh kalimat."
+ },
+ {
+  "concept": "vocab_health",
+  "format": "REWRITE",
+  "diff": 1090,
+  "prompt": "Mana kalimat yang benar? Posisi: kamu mau memastikan bahwa jadwal pemeriksaanmu tetap berlaku.",
+  "options": [
+   "I want to cancel my checkup.",
+   "I want to confirm my checkup.",
+   "I want to postpone my checkup."
+  ],
+  "answer": "I want to confirm my checkup.",
+  "why": "Memastikan disebut confirm. Jadi confirm my checkup berarti memastikan bahwa pemeriksaan itu tetap dilakukan sesuai jadwal.",
+  "whyWrong": {
+   "I want to cancel my checkup.": "Cancel berarti membatalkan. Pemeriksaannya jadi tidak dilakukan, padahal jadwalnya mau tetap dipakai.",
+   "I want to postpone my checkup.": "Postpone berarti menunda ke waktu yang lebih akhir. Jadwalnya jadi berubah, padahal posisinya menyebut jadwal yang tetap."
+  },
+  "context": "Di ruang kerja: seorang analis menelepon klinik saat istirahat."
+ },
+ {
+  "concept": "vocab_health",
+  "format": "MCQ",
+  "diff": 1099,
+  "prompt": "The safety officer ____ the machines every Monday and writes a report about any problems.",
+  "options": [
+   "injures",
+   "prescribes",
+   "reminds",
+   "inspects"
+  ],
+  "answer": "inspects",
+  "why": "Petugas ini melihat mesin setiap Senin dan melaporkan masalah yang ada. Memeriksa keadaan sesuatu dengan teliti disebut inspect (memeriksa).",
+  "whyWrong": {
+   "injures": "Injure berarti melukai, dan yang dilukai adalah orang atau bagian tubuh. Mesin bukan makhluk hidup, dan petugas ini justru menjaga keselamatan.",
+   "prescribes": "Prescribe berarti meresepkan obat. Petugas keselamatan bekerja dengan mesin di sini, bukan menulis resep dokter (prescription).",
+   "reminds": "Remind berarti mengingatkan, dan yang diingatkan adalah orang. Mesin tidak bisa diingatkan setiap Senin."
+  },
+  "context": "Di pabrik tekstil: seorang manajer menjelaskan jadwal mingguan."
+ },
+ {
+  "concept": "vocab_health",
+  "format": "MCQ",
+  "diff": 1110,
+  "prompt": "The physician looks at the test results and gives her ____: it is the flu, not an allergy.",
+  "options": [
+   "prescription",
+   "reminder",
+   "diagnosis",
+   "vaccine"
+  ],
+  "answer": "diagnosis",
+  "why": "Dokter melihat hasil tes, lalu menyebut penyakitnya, yaitu flu. Kesimpulan dokter tentang penyakit seseorang disebut diagnosis.",
+  "whyWrong": {
+   "prescription": "Prescription adalah resep dokter, yaitu perintah tertulis tentang obat. Sesudah titik dua yang disebut adalah nama penyakit, bukan nama obat.",
+   "reminder": "Reminder adalah pengingat, misalnya tentang jadwal. Kalimat ini berisi kesimpulan dari hasil tes, bukan pesan supaya tidak lupa.",
+   "vaccine": "Vaccine adalah vaksin yang membantu mencegah penyakit tertentu. Kalimat ini menyebut penyakit yang sedang dialami, bukan pemberian vaksin."
+  },
+  "context": "Di klinik bandara: seorang pramugari menunggu hasil pemeriksaannya."
+ },
+ {
+  "concept": "vocab_health",
+  "format": "TYPE",
+  "diff": 1120,
+  "prompt": "Ketik kata benda (noun) yang berarti \"asuransi\" (huruf awal i): My ____ pays for the surgery, so I do not need to pay the hospital.",
+  "answer": "insurance",
+  "why": "Biaya operasi (surgery) dibayar oleh pihak lain, bukan oleh pembicara. Perjanjian yang membayar biaya seperti ini disebut insurance (asuransi).",
+  "context": "Di bagian administrasi rumah sakit: seorang pengunjung menjawab pertanyaan petugas."
+ },
+ {
+  "concept": "vocab_health",
+  "format": "MCQ",
+  "diff": 1130,
+  "prompt": "This table shows the ____ of our health insurance: dental care, yes; glasses, no.",
+  "options": [
+   "illness",
+   "recovery",
+   "coverage",
+   "safety"
+  ],
+  "answer": "coverage",
+  "why": "Tabel itu menunjukkan apa yang ditanggung asuransi (dental care) dan apa yang tidak (glasses). Hal yang ditanggung asuransi disebut coverage (pertanggungan asuransi).",
+  "whyWrong": {
+   "illness": "Illness adalah penyakit. Asuransi bukan makhluk hidup yang bisa sakit, dan tabel ini berisi daftar layanan.",
+   "recovery": "Recovery adalah pemulihan, misalnya sesudah operasi. Daftar yes dan no di tabel ini tentang biaya yang ditanggung, bukan tentang orang yang pulih.",
+   "safety": "Safety adalah keselamatan. Perawatan gigi dan kacamata di tabel ini tidak menunjukkan aman atau tidaknya asuransi."
+  },
+  "context": "Di rapat staf: seorang manajer personalia menampilkan sebuah slide."
+ },
+ {
+  "concept": "vocab_health",
+  "format": "MCQ",
+  "diff": 1146,
+  "prompt": "Clean hands are important for the ____ of illness.",
+  "options": [
+   "prevent",
+   "preventable",
+   "prevention",
+   "prevents"
+  ],
+  "answer": "prevention",
+  "why": "Di antara the dan of perlu nama suatu hal, yaitu kata benda (noun). Kata benda untuk pencegahan adalah prevention, jadi the prevention of illness berarti pencegahan penyakit.",
+  "whyWrong": {
+   "prevent": "Prevent berarti mencegah dan merupakan kata kerja (verb). Di antara the dan of perlu kata benda (noun), bukan kata kerja.",
+   "preventable": "Preventable adalah kata sifat (adjective) yang berarti bisa dicegah. Kata ini menerangkan kata benda, misalnya a preventable illness, bukan berdiri di antara the dan of.",
+   "prevents": "Prevents adalah kata kerja (verb), misalnya di soap prevents illness. Kata kerja tidak cocok ditempatkan tepat sesudah the."
+  },
+  "context": "Di kantin pabrik: seorang petugas kebersihan memasang poster."
+ },
+ {
+  "concept": "vocab_health",
+  "format": "WHY",
+  "diff": 1160,
+  "prompt": "Di \"The insurance company sends her a reimbursement.\", kenapa dipakai reimbursement, bukan bill?",
+  "options": [
+   "Karena reimbursement berarti tagihan, sedangkan bill berarti penggantian biaya",
+   "Karena reimbursement berarti kartu anggota, sedangkan bill berarti surat rujukan",
+   "Karena reimbursement berarti penggantian biaya, sedangkan bill berarti tagihan"
+  ],
+  "answer": "Karena reimbursement berarti penggantian biaya, sedangkan bill berarti tagihan",
+  "why": "Bedanya ada di arah uangnya. Dengan reimbursement (penggantian biaya), ia menerima uang untuk biaya yang sudah ia bayar. Dengan bill (tagihan), ia diminta membayar.",
+  "whyWrong": {
+   "Karena reimbursement berarti tagihan, sedangkan bill berarti penggantian biaya": "Artinya tertukar. Bill adalah kertas atau pesan yang meminta pembayaran, jadi bill yang berarti tagihan.",
+   "Karena reimbursement berarti kartu anggota, sedangkan bill berarti surat rujukan": "Kartu anggota disebut membership card, dan surat rujukan disebut referral. Reimbursement dan bill sama-sama berhubungan dengan uang."
+  },
+  "context": "Di bagian keuangan: seorang pegawai magang membaca catatan pembayaran."
+ },
+ {
+  "concept": "vocab_health",
+  "format": "REWRITE",
+  "diff": 1175,
+  "prompt": "Mana kalimat yang benar? Posisi: salepnya dioleskan di kulit, dan kapsulnya ditelan.",
+  "options": [
+   "Put the capsule on your skin, and swallow the ointment.",
+   "Put the bandage on your skin, and swallow the capsule.",
+   "Put the ointment on your skin, and swallow the capsule."
+  ],
+  "answer": "Put the ointment on your skin, and swallow the capsule.",
+  "why": "Salep disebut ointment, dan kapsul disebut capsule. Put on your skin berarti mengoleskan atau menaruh di kulit, sedangkan swallow berarti menelan.",
+  "whyWrong": {
+   "Put the capsule on your skin, and swallow the ointment.": "Bendanya tertukar. Kalimat ini menyuruh menelan salep, padahal salep itu untuk dioleskan.",
+   "Put the bandage on your skin, and swallow the capsule.": "Bagian kapsulnya sudah cocok, tetapi bandage berarti perban, sedangkan posisinya menyebut salep."
+  },
+  "context": "Di apotek: seorang petugas menulis petunjuk untuk dua obat."
+ },
+ {
+  "concept": "vocab_health",
+  "format": "ERROR",
+  "diff": 1190,
+  "prompt": "Mana bagian yang salah? \"The nurse asks about two symptom, fever and cough.\"",
+  "options": [
+   "nurse",
+   "about",
+   "symptom",
+   "fever"
+  ],
+  "answer": "symptom",
+  "why": "Two berarti dua, jadi kata benda (noun) sesudahnya perlu bentuk jamak (plural). Symptom (gejala) perlu ditulis symptoms: two symptoms.",
+  "whyWrong": {
+   "nurse": "Nurse berarti perawat. Orangnya satu dan cocok dengan asks, jadi bagian ini tidak perlu diubah.",
+   "about": "Ask about berarti bertanya tentang sesuatu. Pasangan kata ini sudah lazim.",
+   "fever": "Fever berarti demam dan merupakan kata benda (noun). Demam memang bisa menjadi gejala penyakit, jadi bagian ini cocok."
+  },
+  "context": "Di klinik wisata: seorang editor memeriksa contoh percakapan."
+ },
+ {
+  "concept": "vocab_health",
+  "format": "MCQ",
+  "diff": 1210,
+  "prompt": "Her recovery is good, and she can go home. The hospital can ____ her this afternoon.",
+  "options": [
+   "injure",
+   "prescribe",
+   "discharge",
+   "evacuate"
+  ],
+  "answer": "discharge",
+  "why": "Pemulihannya baik dan ia boleh pulang (go home). Bila rumah sakit memulangkan orang yang dirawat, kegiatan itu disebut discharge (memulangkan).",
+  "whyWrong": {
+   "injure": "Injure berarti melukai. Rumah sakit membantu orang pulih, dan kabar ini tentang orang yang boleh pulang.",
+   "prescribe": "Prescribe berarti meresepkan, dan yang diresepkan adalah obat atau perawatan. Her adalah orang, jadi tidak cocok menjadi hal yang diresepkan.",
+   "evacuate": "Evacuate berarti memindahkan orang dari tempat berbahaya. Ia boleh pulang karena sudah membaik, bukan karena ada bahaya di rumah sakit."
+  },
+  "context": "Di kantor: seorang manajer membaca kabar tentang anggota timnya."
+ }
+]

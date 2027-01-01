@@ -1,0 +1,576 @@
+[
+  {
+    "n": 1,
+    "h": "f3d68cf1bb5838db",
+    "concept": "conjunctions",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"Both the receptionist or the porter speak Japanese.\"",
+    "options": [
+      "or",
+      "Both",
+      "the porter",
+      "speak Japanese"
+    ],
+    "answer": "or",
+    "why": "Bandingkan \"tea or coffee\" (pilih satu) dengan \"both tea and coffee\" (dua-duanya). Both sudah memberi tahu bahwa dua orang ini dihitung bersama, dan speak tanpa -s juga cocok untuk dua orang. Jadi di antara dua nama itu dipakai and. Both ... and adalah pasangan kata sambung (correlative conjunction).",
+    "whyWrong": {
+      "Both": "Both cocok dengan speak tanpa -s, karena kata kerja (verb) itu menandakan pelakunya dua orang.",
+      "the porter": "The porter adalah orang kedua yang disebut, dan bentuk tunggal (singular) dengan the di sini wajar.",
+      "speak Japanese": "Speak tanpa -s cocok karena pelakunya dua orang, bukan satu."
+    },
+    "context": "Di lobi hotel: manajer menjelaskan kemampuan bahasa timnya."
+  },
+  {
+    "n": 2,
+    "h": "81a2bdf224ab61a9",
+    "concept": "conjunctions",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"The clinic sends results either by email nor by post; both ways are free.\"",
+    "options": [
+      "nor",
+      "either",
+      "sends results",
+      "both ways are free"
+    ],
+    "answer": "nor",
+    "why": "Either membuka dua pilihan yang sama-sama tersedia, dan pasangannya adalah or: either by email or by post. Nor berpasangan dengan neither, yang artinya dua-duanya tidak. Akhir kalimat bilang kedua cara gratis, jadi maksudnya memang pilihan yang tersedia. Pasangan seperti ini disebut kata sambung berpasangan (correlative conjunction).",
+    "whyWrong": {
+      "either": "Either membuka dua pilihan yang tersedia, dan itu sejalan dengan akhir kalimat bahwa kedua cara gratis.",
+      "sends results": "The clinic adalah satu lembaga, jadi kata kerja (verb) sends memakai -s dengan benar.",
+      "both ways are free": "Both ways merujuk pada email dan pos; bentuk jamak (plural) ways cocok dengan are."
+    },
+    "context": "Di klinik perusahaan: petugas menjelaskan cara pengiriman hasil pemeriksaan."
+  },
+  {
+    "n": 3,
+    "h": "471c00da8f922c39",
+    "concept": "conjunctions",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"The hotel is near the station, moreover it offers free breakfast.\"",
+    "options": [
+      "moreover",
+      "is near",
+      "it offers",
+      "free breakfast"
+    ],
+    "answer": "moreover",
+    "why": "Bandingkan \"The hotel is near the station, and it offers free breakfast\" dengan kalimat ini. And bisa merekatkan dua klausa (clause) setelah koma, sedangkan moreover memberi makna \"selain itu\" tanpa merekatkan. Setelah koma dipakai and; moreover umumnya didahului titik koma atau titik dan diikuti koma. Moreover adalah adverbia penghubung (conjunctive adverb).",
+    "whyWrong": {
+      "is near": "The hotel tunggal (singular), jadi is cocok, dan near langsung diikuti tempat tanpa kata tambahan.",
+      "it offers": "It merujuk pada the hotel, dan offers memakai -s karena pelakunya satu.",
+      "free breakfast": "Free menerangkan breakfast dan letaknya sudah benar, yaitu di depan kata benda (noun)."
+    },
+    "context": "Di kantor agen perjalanan: seorang staf menulis keterangan tentang sebuah hotel."
+  },
+  {
+    "n": 4,
+    "h": "3a1a15e4a1988c7a",
+    "concept": "conjunctions",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"Please lock the door as soon you leave the office.\"",
+    "options": [
+      "as soon",
+      "Please lock",
+      "you leave",
+      "the office"
+    ],
+    "answer": "as soon",
+    "why": "As soon as berarti \"begitu\" atau \"segera setelah\", dan as muncul dua kali: as soon as you leave. Di kalimat ini as yang kedua hilang, sehingga you leave the office tidak tersambung. As soon as bekerja sebagai satu kata sambung (conjunction) yang diikuti pelaku dan kata kerja (verb).",
+    "whyWrong": {
+      "Please lock": "Permintaan sopan memang dibuat dengan please dan bentuk dasar (base form) seperti lock.",
+      "you leave": "You adalah pelakunya dan leave tanpa -s cocok dengan you.",
+      "the office": "The office adalah tempat yang ditinggalkan; leave bisa langsung diikuti tempat tanpa from."
+    },
+    "context": "Di pintu masuk kantor: manajer menulis pesan untuk karyawan yang pulang malam."
+  },
+  {
+    "n": 5,
+    "h": "90fb7463f0eb7b2a",
+    "concept": "conjunctions",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"Even the store is small, many tourists visit it every day.\"",
+    "options": [
+      "Even",
+      "is small",
+      "many tourists",
+      "visit it"
+    ],
+    "answer": "Even",
+    "why": "Even sendirian berarti \"bahkan\" dan menekankan satu kata, misalnya \"Even the manager likes it.\" Di sini ada dua fakta yang bertentangan: tokonya kecil, tetapi banyak turis datang. Untuk itu dipakai even though (meskipun), yang bisa membuka klausa (clause), yaitu bagian yang punya pelaku dan kata kerja (verb). Even though adalah kata sambung subordinatif (subordinating conjunction).",
+    "whyWrong": {
+      "is small": "The store tunggal (singular), jadi is cocok, dan small menerangkan ukuran toko itu.",
+      "many tourists": "Many diikuti bentuk jamak (plural) tourists, jadi bagian ini sudah benar.",
+      "visit it": "Visit tanpa -s cocok dengan tourists, dan it merujuk pada the store."
+    },
+    "context": "Di pusat kota: pemandu wisata bercerita tentang sebuah toko suvenir."
+  },
+  {
+    "n": 6,
+    "h": "ffd2cc6033ed8609",
+    "concept": "conjunctions",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"Each guest room has a desk, a lamp, but a chair.\"",
+    "options": [
+      "but",
+      "Each guest room",
+      "has a desk",
+      "a lamp"
+    ],
+    "answer": "but",
+    "why": "Kalimat ini menyebut tiga benda yang sama-sama ada di kamar. Untuk menambahkan benda terakhir dipakai and: a desk, a lamp, and a chair. But dipakai kalau ada pertentangan, misalnya \"The room is small but clean.\" Keduanya adalah kata sambung koordinatif (coordinating conjunction), tetapi maknanya berbeda.",
+    "whyWrong": {
+      "Each guest room": "Each diikuti bentuk tunggal (singular) room, jadi bagian ini sudah benar.",
+      "has a desk": "Has cocok dengan each guest room yang dihitung satu per satu.",
+      "a lamp": "Lamp adalah satu benda dan diawali bunyi konsonan (consonant), jadi artikel (article) a cocok."
+    },
+    "context": "Di hotel: petugas membaca keterangan perabot kamar tamu."
+  },
+  {
+    "n": 7,
+    "h": "580ad611f133c9e1",
+    "concept": "conjunctions",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"Please wait in the lobby until that the guide arrives.\"",
+    "options": [
+      "until that",
+      "Please wait",
+      "in the lobby",
+      "arrives"
+    ],
+    "answer": "until that",
+    "why": "Until sudah bisa langsung diikuti pelaku dan kata kerja (verb): until the guide arrives. Kata that di belakangnya berlebih. Godaannya datang dari bahasa Indonesia \"sampai bahwa\" atau dari so that, tetapi until tidak memakai pola itu. Until di sini adalah kata sambung (conjunction) waktu.",
+    "whyWrong": {
+      "Please wait": "Permintaan sopan dibuat dengan please dan bentuk dasar (base form) seperti wait.",
+      "in the lobby": "In cocok untuk berada di dalam ruangan seperti lobi.",
+      "arrives": "The guide tunggal (singular), jadi arrives memakai -s dengan benar."
+    },
+    "context": "Di hotel: panitia tur memberi petunjuk kepada rombongan tamu."
+  },
+  {
+    "n": 8,
+    "h": "0e724b994d00eeff",
+    "concept": "conjunctions",
+    "format": "WHY",
+    "prompt": "Kenapa while di \"The café closes at six, while the restaurant closes at ten\" berarti \"sedangkan\", bukan \"selama\"?",
+    "options": [
+      "Karena dua fakta yang berbeda dibandingkan, bukan dua kegiatan yang berjalan bersamaan",
+      "Karena while di tengah kalimat berarti \"sedangkan\", dan di awal kalimat berarti \"selama\"",
+      "Karena closes memakai -s, sehingga while tidak bisa menunjukkan waktu"
+    ],
+    "answer": "Karena dua fakta yang berbeda dibandingkan, bukan dua kegiatan yang berjalan bersamaan",
+    "why": "Bandingkan \"I read while I wait\" (dua kegiatan bersamaan) dengan kalimat ini. Jam tutup enam dan sepuluh adalah dua fakta yang dibedakan, jadi while terasa seperti \"sedangkan\". Kata sambung (conjunction) yang sama bisa punya dua makna, dan isi kalimatnya yang menentukan.",
+    "whyWrong": {
+      "Karena while di tengah kalimat berarti \"sedangkan\", dan di awal kalimat berarti \"selama\"": "Letak tidak menentukan arti: di \"I read while I wait\", while ada di tengah tetapi berarti \"selama\".",
+      "Karena closes memakai -s, sehingga while tidak bisa menunjukkan waktu": "Akhiran -s muncul karena pelakunya tunggal (singular); akhiran itu tidak mengubah arti while."
+    },
+    "context": "Di hotel: seorang tamu membaca papan jam buka."
+  },
+  {
+    "n": 9,
+    "h": "d8fb0c41a5dc492a",
+    "concept": "conjunctions",
+    "format": "WHY",
+    "prompt": "Kenapa since di \"Since the office is closed on Sundays, we meet online\" berarti \"karena\", bukan \"sejak\"?",
+    "options": [
+      "Karena bagian sesudah since memberi alasan, bukan titik awal waktu",
+      "Karena since di awal kalimat tidak bisa berarti \"sejak\"",
+      "Karena Sundays berbentuk jamak (plural)"
+    ],
+    "answer": "Karena bagian sesudah since memberi alasan, bukan titik awal waktu",
+    "why": "Bandingkan \"since Monday\" (sejak Senin, ada titik awal) dengan \"since the office is closed\" (karena kantor tutup). Kantor yang tutup tiap Minggu adalah kebiasaan yang menjelaskan kenapa rapatnya daring. Di sini since adalah kata sambung (conjunction) sebab, mirip because.",
+    "whyWrong": {
+      "Karena since di awal kalimat tidak bisa berarti \"sejak\"": "Letak di awal tidak menghalangi arti waktu; \"Since Monday, the café has been closed\" juga diawali since dan berarti \"sejak\".",
+      "Karena Sundays berbentuk jamak (plural)": "Bentuk jamak Sundays menunjukkan kebiasaan tiap Minggu; bentuk itu tidak mengatur arti since."
+    },
+    "context": "Di kantor: seorang karyawan baru bertanya tentang rapat akhir pekan."
+  },
+  {
+    "n": 10,
+    "h": "b3a2e49b2ede32e2",
+    "concept": "conjunctions",
+    "format": "WHY",
+    "prompt": "Kenapa \"Because the lobby is noisy, we use the meeting room\" memakai koma, tetapi \"We use the meeting room because the lobby is noisy\" tidak?",
+    "options": [
+      "Karena klausa (clause) dengan because diletakkan di depan pada kalimat pertama",
+      "Karena kalimat pertama lebih panjang daripada kalimat kedua",
+      "Karena because di kalimat pertama berarti \"meskipun\""
+    ],
+    "answer": "Karena klausa (clause) dengan because diletakkan di depan pada kalimat pertama",
+    "why": "Isi kedua kalimat sama; yang berubah urutannya. Kalau bagian because datang duluan, koma memberi tahu pembaca di mana kalimat utamanya mulai. Kalau bagian itu di belakang, because sendiri sudah menjadi batasnya, jadi umumnya tanpa koma. Bagian because ini disebut klausa bawahan (subordinate clause).",
+    "whyWrong": {
+      "Karena kalimat pertama lebih panjang daripada kalimat kedua": "Kata-kata di kedua kalimat sama banyak, jadi panjang tidak bisa menjelaskan bedanya.",
+      "Karena because di kalimat pertama berarti \"meskipun\"": "Arti because di kedua kalimat sama, yaitu memberi sebab; lobi yang bising adalah alasan memakai ruang rapat."
+    },
+    "context": "Di kelas menulis surel kantor: peserta membandingkan dua kalimat."
+  },
+  {
+    "n": 11,
+    "h": "0f847aa9c49f0e83",
+    "concept": "conjunctions",
+    "format": "WHY",
+    "prompt": "Kenapa \"Both Ms. Lee and Mr. Tan work here\" memakai and, bukan or?",
+    "options": [
+      "Karena both menyatakan dua orang itu bersama-sama, bukan salah satunya",
+      "Karena nama orang tidak bisa dihubungkan dengan or",
+      "Karena or dipakai di kalimat tanya, bukan di kalimat berita"
+    ],
+    "answer": "Karena both menyatakan dua orang itu bersama-sama, bukan salah satunya",
+    "why": "Both berarti \"dua-duanya\", dan and menggabungkan. Or menawarkan pilihan, jadi bertabrakan dengan both. Kalau maksudnya salah satu, pembukanya either: either Ms. Lee or Mr. Tan. Both ... and adalah kata sambung berpasangan (correlative conjunction).",
+    "whyWrong": {
+      "Karena nama orang tidak bisa dihubungkan dengan or": "Nama orang bisa dihubungkan dengan or, misalnya \"Ask Ms. Lee or Mr. Tan.\"",
+      "Karena or dipakai di kalimat tanya, bukan di kalimat berita": "Or juga muncul di kalimat berita, misalnya \"You pay now or later.\""
+    },
+    "context": "Di meja resepsionis: seorang tamu menanyakan dua karyawan."
+  },
+  {
+    "n": 12,
+    "h": "156b03e7f7573cce",
+    "concept": "conjunctions",
+    "format": "WHY",
+    "prompt": "Kenapa \"The room has neither a window nor a fan\" benar, sedangkan \"The room does not have neither a window nor a fan\" salah?",
+    "options": [
+      "Karena neither sudah membawa arti \"tidak\", jadi not membuat penyangkalan ganda",
+      "Karena the room adalah benda, jadi kalimatnya tidak boleh memakai does",
+      "Karena neither diletakkan di awal kalimat, bukan di tengah"
+    ],
+    "answer": "Karena neither sudah membawa arti \"tidak\", jadi not membuat penyangkalan ganda",
+    "why": "Neither ... nor berarti \"tidak A dan tidak B\". Arti \"tidak\" sudah ada di dalam neither, jadi kata kerja (verb) cukup berbentuk positif: has. Kalau mau memakai not, pasangannya either ... or: \"does not have either a window or a fan.\" Dua penanda \"tidak\" untuk satu maksud disebut penyangkalan ganda (double negative).",
+    "whyWrong": {
+      "Karena the room adalah benda, jadi kalimatnya tidak boleh memakai does": "Benda juga memakai does; \"The room does not have a window\" adalah kalimat yang benar.",
+      "Karena neither diletakkan di awal kalimat, bukan di tengah": "Kalimat pertama di soal menaruh neither di tengah, dan kalimat itu dinyatakan benar."
+    },
+    "context": "Di kantor sewa: seorang calon penyewa menulis catatan tentang sebuah ruangan."
+  },
+  {
+    "n": 13,
+    "h": "b36a3659bf5749a9",
+    "concept": "conjunctions",
+    "format": "WHY",
+    "prompt": "Kenapa \"The machine does not start unless you press the green button\" memakai unless, bukan if?",
+    "options": [
+      "Karena menekan tombol adalah satu-satunya keadaan yang membuat mesin menyala",
+      "Karena if tidak bisa dipakai setelah kalimat yang memuat not",
+      "Karena press adalah tindakan orang, sedangkan if dipakai untuk benda"
+    ],
+    "answer": "Karena menekan tombol adalah satu-satunya keadaan yang membuat mesin menyala",
+    "why": "Unless berarti \"kecuali jika\": mesin diam, kecuali kamu menekan tombolnya. Dengan if, artinya terbalik: \"mesin tidak menyala jika kamu menekan tombol\", seolah-olah tombol itu mematikannya. Unless adalah kata sambung (conjunction) syarat yang maknanya dekat dengan if ... not.",
+    "whyWrong": {
+      "Karena if tidak bisa dipakai setelah kalimat yang memuat not": "If bisa mengikuti kalimat dengan not, misalnya \"The machine does not start if the door is open.\"",
+      "Karena press adalah tindakan orang, sedangkan if dipakai untuk benda": "If bisa diikuti orang maupun benda, misalnya \"if you press\" dan \"if the light is red.\""
+    },
+    "context": "Di pabrik: pelatih memperagakan alat baru kepada operator."
+  },
+  {
+    "n": 14,
+    "h": "5319fa97bd029713",
+    "concept": "conjunctions",
+    "format": "WHY",
+    "prompt": "Kenapa \"The gym is free; moreover, it opens at six every morning\" memakai moreover, bukan however?",
+    "options": [
+      "Karena kalimat kedua menambah satu kelebihan lagi, bukan membantah yang pertama",
+      "Karena however tidak bisa ditulis setelah titik koma",
+      "Karena moreover dipakai untuk menyebut akibat dari kalimat pertama"
+    ],
+    "answer": "Karena kalimat kedua menambah satu kelebihan lagi, bukan membantah yang pertama",
+    "why": "Gratis adalah hal baik, dan buka sejak pukul enam juga hal baik; keduanya searah. Moreover berarti \"selain itu\", cocok untuk menambah. However berarti \"namun\", cocok kalau arahnya berbalik, misalnya \"The gym is free; however, it is very small.\" Keduanya adalah adverbia penghubung (conjunctive adverb).",
+    "whyWrong": {
+      "Karena however tidak bisa ditulis setelah titik koma": "However justru sering ditulis setelah titik koma, jadi tanda baca bukan pembedanya.",
+      "Karena moreover dipakai untuk menyebut akibat dari kalimat pertama": "Buka pukul enam bukan akibat dari gratis; penghubung akibat contohnya therefore."
+    },
+    "context": "Di kantor baru: bagian personalia memperkenalkan fasilitas gedung."
+  },
+  {
+    "n": 15,
+    "h": "0a7d918126482151",
+    "concept": "conjunctions",
+    "format": "WHY",
+    "prompt": "Kenapa \"Although the hotel is old. It is very clean.\" salah?",
+    "options": [
+      "Karena bagian yang dibuka although belum menjadi kalimat utuh, jadi titiknya memutus kalimat",
+      "Karena although tidak boleh dipakai di awal kalimat",
+      "Karena old dan clean tidak bertentangan, jadi harus memakai because"
+    ],
+    "answer": "Karena bagian yang dibuka although belum menjadi kalimat utuh, jadi titiknya memutus kalimat",
+    "why": "Coba baca \"Meskipun hotel itu tua.\" lalu berhenti: pembaca masih menunggu kelanjutannya. Although membuat bagian itu bergantung pada kalimat utama, jadi keduanya disambung koma: \"Although the hotel is old, it is very clean.\" Bagian yang bergantung ini disebut klausa bawahan (subordinate clause).",
+    "whyWrong": {
+      "Karena although tidak boleh dipakai di awal kalimat": "Although boleh membuka kalimat, dan letak di awal itu sangat umum.",
+      "Karena old dan clean tidak bertentangan, jadi harus memakai because": "Hotel tua sering dikira kurang terawat, jadi bersih adalah hal yang di luar dugaan; umur tua juga bukan sebab kebersihannya."
+    },
+    "context": "Di kantor agen perjalanan: penyunting memeriksa ulasan hotel."
+  },
+  {
+    "n": 16,
+    "h": "9a8b9c06dd93906d",
+    "concept": "conjunctions",
+    "format": "WHY",
+    "prompt": "Kenapa \"We label each box so that the driver finds it easily\" memakai so that, bukan because?",
+    "options": [
+      "Karena bagian sesudahnya adalah tujuan memberi label, bukan penyebabnya",
+      "Karena because tidak bisa diikuti orang seperti the driver",
+      "Karena each box tunggal (singular), sedangkan because dipakai untuk benda jamak (plural)"
+    ],
+    "answer": "Karena bagian sesudahnya adalah tujuan memberi label, bukan penyebabnya",
+    "why": "Tanya dulu: untuk apa kotaknya diberi label? Supaya sopir mudah menemukannya. Itu tujuan, dan so that berarti \"supaya\". Because menjawab pertanyaan lain, yaitu apa yang menyebabkan kita memberi label, misalnya \"because the boxes look the same.\" So that adalah kata sambung (conjunction) tujuan.",
+    "whyWrong": {
+      "Karena because tidak bisa diikuti orang seperti the driver": "Because bisa diikuti orang, misalnya \"because the driver is new.\"",
+      "Karena each box tunggal (singular), sedangkan because dipakai untuk benda jamak (plural)": "Jumlah benda tidak memengaruhi because; kata itu bisa dipakai untuk satu benda maupun banyak benda."
+    },
+    "context": "Di gudang: kepala regu menjelaskan cara menyiapkan kiriman."
+  },
+  {
+    "n": 17,
+    "h": "1781c2021ff02568",
+    "concept": "conjunctions",
+    "format": "WHY",
+    "prompt": "Kenapa \"The guard stays in the building until the last employee leaves\" memakai until, bukan because?",
+    "options": [
+      "Karena kepergian karyawan terakhir adalah batas akhir penjaga berada di sana",
+      "Karena leaves memakai -s, dan because tidak bisa diikuti kata kerja (verb) berakhiran -s",
+      "Karena because hanya bisa ditulis di awal kalimat"
+    ],
+    "answer": "Karena kepergian karyawan terakhir adalah batas akhir penjaga berada di sana",
+    "why": "Until berarti \"sampai\": penjaga terus berada di gedung, lalu berhenti saat karyawan terakhir pulang. Because akan menjadikan kepulangan itu alasan penjaga tinggal, padahal ia tinggal justru selama masih ada orang. Until di sini adalah kata sambung (conjunction) waktu.",
+    "whyWrong": {
+      "Karena leaves memakai -s, dan because tidak bisa diikuti kata kerja (verb) berakhiran -s": "Because bisa diikuti kata kerja (verb) berakhiran -s, misalnya \"because he leaves early.\"",
+      "Karena because hanya bisa ditulis di awal kalimat": "Because sering ditulis di tengah, misalnya \"We stay inside because it is hot.\""
+    },
+    "context": "Di gedung kantor: pengelola menjelaskan jam kerja petugas keamanan."
+  },
+  {
+    "n": 18,
+    "h": "0e7a0150b2c9d529",
+    "concept": "conjunctions",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: pengunjung tanpa kartu pengenal tidak masuk ke laboratorium.",
+    "options": [
+      "Visitors do not enter the lab unless they wear a badge.",
+      "Visitors do not enter the lab unless they do not wear a badge.",
+      "Visitors do not enter the lab unless wear they a badge."
+    ],
+    "answer": "Visitors do not enter the lab unless they wear a badge.",
+    "why": "Unless sudah berarti \"kecuali jika\", jadi bagian sesudahnya ditulis positif: they wear a badge. Hasilnya: tidak masuk, kecuali memakai kartu. Unless adalah kata sambung (conjunction) syarat, dan urutan sesudahnya tetap pelaku lalu kata kerja (verb).",
+    "whyWrong": {
+      "Visitors do not enter the lab unless they do not wear a badge.": "Do not di sini membalik maksudnya: yang boleh masuk malah orang yang tidak memakai kartu.",
+      "Visitors do not enter the lab unless wear they a badge.": "Urutan wear they terbalik; dalam bagian ini pelaku they harus muncul sebelum kata kerja (verb) wear."
+    },
+    "context": "Di laboratorium: petugas menulis aturan untuk tamu."
+  },
+  {
+    "n": 19,
+    "h": "4418da5099ec83fe",
+    "concept": "conjunctions",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: jalan utama ditutup, dan akibatnya bus datang terlambat.",
+    "options": [
+      "The main road is closed; consequently, the buses arrive late.",
+      "The main road is closed, consequently the buses arrive late.",
+      "The main road is closed consequently; the buses arrive late."
+    ],
+    "answer": "The main road is closed; consequently, the buses arrive late.",
+    "why": "Consequently berarti \"akibatnya\". Kata ini memberi hubungan makna, tetapi tidak merekatkan dua klausa (clause), jadi di depannya ada titik koma dan di belakangnya koma. Polanya sama dengan therefore. Kelompok ini disebut adverbia penghubung (conjunctive adverb).",
+    "whyWrong": {
+      "The main road is closed, consequently the buses arrive late.": "Koma saja terlalu lemah untuk memisahkan dua kalimat utuh yang tidak punya kata sambung (conjunction); kesalahan ini disebut comma splice.",
+      "The main road is closed consequently; the buses arrive late.": "Titik komanya salah tempat: kata akibat menempel pada penutupan jalan, bukan pada keterlambatan bus."
+    },
+    "context": "Di terminal: petugas menulis pengumuman untuk penumpang."
+  },
+  {
+    "n": 20,
+    "h": "828f9f85e7ff3c05",
+    "concept": "conjunctions",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: kafe itu menjual kopi dan juga roti lapis.",
+    "options": [
+      "The café sells not only coffee but also sandwiches.",
+      "The café sells not only coffee or also sandwiches.",
+      "The café sells not only coffee nor sandwiches."
+    ],
+    "answer": "The café sells not only coffee but also sandwiches.",
+    "why": "Not only ... but also berarti \"tidak hanya ... tetapi juga\". Bagian pertama membuka, dan but also menutup dengan tambahan yang ditekankan. Kedua benda yang dijual mendapat posisi yang sejajar: coffee dan sandwiches. Ini kata sambung berpasangan (correlative conjunction).",
+    "whyWrong": {
+      "The café sells not only coffee or also sandwiches.": "Or menawarkan pilihan, sedangkan not only memberi tanda bahwa akan ada tambahan.",
+      "The café sells not only coffee nor sandwiches.": "Nor berpasangan dengan neither dan menyangkal, padahal roti lapisnya memang dijual."
+    },
+    "context": "Di gedung kantor: seorang karyawan menceritakan kafe di lantai bawah."
+  },
+  {
+    "n": 21,
+    "h": "116aabf6becdb2c5",
+    "concept": "conjunctions",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: anggota memakai pusat kebugaran secara gratis, dengan syarat punya kartu.",
+    "options": [
+      "Members use the gym for free as long as they have a card.",
+      "Members use the gym for free as long they have a card.",
+      "Members use the gym for free as long as have they a card."
+    ],
+    "answer": "Members use the gym for free as long as they have a card.",
+    "why": "Bandingkan \"as long as the table\" (sepanjang meja itu, soal ukuran) dengan \"as long as they have a card\" (asalkan mereka punya kartu, soal syarat). Di kedua contoh, long diapit dua as: satu di depan, satu di belakang. Untuk menyatakan syarat, sesudah as yang kedua ada pelaku dan kata kerja (verb): they have. Di sini as long as bekerja sebagai satu kata sambung (conjunction) syarat.",
+    "whyWrong": {
+      "Members use the gym for free as long they have a card.": "Ungkapan syarat ini terdiri dari tiga kata, sedangkan di sini hanya ada dua (as long). Karena itu they have a card tidak tersambung ke bagian depan kalimat.",
+      "Members use the gym for free as long as have they a card.": "Urutan have they terbalik; pelaku they harus muncul sebelum kata kerja (verb) have."
+    },
+    "context": "Di pusat kebugaran: petugas menjelaskan aturan keanggotaan."
+  },
+  {
+    "n": 22,
+    "h": "53c9a20d1b27c3ac",
+    "concept": "conjunctions",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: Ruang A punya proyektor, sedangkan Ruang B punya papan tulis.",
+    "options": [
+      "Room A has a projector, whereas Room B has a whiteboard.",
+      "Room A has a projector, whereas but Room B has a whiteboard.",
+      "Room A has a projector whereas, Room B has a whiteboard."
+    ],
+    "answer": "Room A has a projector, whereas Room B has a whiteboard.",
+    "why": "Whereas berarti \"sedangkan\" dan membandingkan dua fakta yang berbeda. Kata ini merekatkan kedua bagian menjadi satu kalimat, jadi cukup koma di depannya dan tidak perlu penghubung kedua. Whereas adalah kata sambung subordinatif (subordinating conjunction).",
+    "whyWrong": {
+      "Room A has a projector, whereas but Room B has a whiteboard.": "But menambah penghubung kedua untuk satu pertentangan yang sama, jadi berlebih.",
+      "Room A has a projector whereas, Room B has a whiteboard.": "Komanya salah tempat: tanda itu memisahkan penghubung dari bagian Room B yang seharusnya dibukanya."
+    },
+    "context": "Di kantor: asisten menjelaskan perlengkapan dua ruang rapat."
+  },
+  {
+    "n": 23,
+    "h": "97b84aa8a4f28cb3",
+    "concept": "conjunctions",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: kafe penuh, jadi kami makan di kantor.",
+    "options": [
+      "Since the café is full, we eat in the office.",
+      "Since the café is full, so we eat in the office.",
+      "Since the café is full. We eat in the office."
+    ],
+    "answer": "Since the café is full, we eat in the office.",
+    "why": "Since di sini berarti \"karena\" dan sudah menunjukkan hubungan sebab-akibat. Satu hubungan cukup satu penghubung, jadi bagian utama langsung mulai dengan we. Dalam bahasa Indonesia \"karena ..., jadi ...\" terdengar biasa, tetapi dalam bahasa Inggris tidak. Since adalah kata sambung subordinatif (subordinating conjunction).",
+    "whyWrong": {
+      "Since the café is full, so we eat in the office.": "So mengulang hubungan sebab-akibat yang sudah ditunjukkan di awal kalimat, jadi penghubungnya dobel.",
+      "Since the café is full. We eat in the office.": "Titik memutus bagian pertama menjadi kalimat yang menggantung; pembaca masih menunggu kelanjutannya."
+    },
+    "context": "Di jam makan siang: seorang rekan menjelaskan tempat makan hari ini."
+  },
+  {
+    "n": 24,
+    "h": "f6e2d82c81409203",
+    "concept": "conjunctions",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: lampu dimatikan dulu, baru kamu keluar dari ruangan.",
+    "options": [
+      "Please turn off the lights before you leave the room.",
+      "Please turn off the lights before leave you the room.",
+      "Please turn off the lights before you are leave the room."
+    ],
+    "answer": "Please turn off the lights before you leave the room.",
+    "why": "Before berarti \"sebelum\" dan langsung diikuti pelaku lalu kata kerja (verb): you leave. Urutannya sama seperti kalimat biasa, tanpa kata tambahan. Before di sini adalah kata sambung (conjunction) waktu.",
+    "whyWrong": {
+      "Please turn off the lights before leave you the room.": "Urutan leave you terbalik; pelaku you harus muncul sebelum kata kerja (verb) leave.",
+      "Please turn off the lights before you are leave the room.": "Are berlebih di sini; leave sudah menjadi kata kerja (verb) dan tidak perlu ditemani are."
+    },
+    "context": "Di ruang rapat: pengelola gedung menempel pesan di dekat pintu."
+  },
+  {
+    "n": 25,
+    "h": "23e898111e69f335",
+    "concept": "conjunctions",
+    "format": "TYPE",
+    "prompt": "Ketik satu kata yang tepat: The store sells both food ____ drinks. (tiga huruf)",
+    "answer": "and",
+    "why": "Both berarti \"dua-duanya\", jadi kata di antara food dan drinks harus menggabungkan: both food and drinks. Kalau maksudnya pilih salah satu, pembukanya either dan pasangannya or. Both ... and adalah kata sambung berpasangan (correlative conjunction).",
+    "context": "Di stasiun: seorang petugas menjelaskan isi sebuah toko."
+  },
+  {
+    "n": 26,
+    "h": "1763bf62d92c2543",
+    "concept": "conjunctions",
+    "format": "TYPE",
+    "prompt": "Ketik satu kata sambung (conjunction) yang tepat: The main office is large, ____ the branch office is small. (membandingkan dua fakta; huruf awal w, tujuh huruf)",
+    "answer": "whereas",
+    "why": "Dua fakta ini dibandingkan: kantor pusat besar, kantor cabang kecil. Whereas berarti \"sedangkan\" dan menyambung keduanya dengan koma di depannya. While juga bisa berarti sama, tetapi hurufnya lima. Whereas adalah kata sambung subordinatif (subordinating conjunction).",
+    "context": "Di kantor pusat: seorang manajer memperkenalkan dua gedung kepada tamu."
+  },
+  {
+    "n": 27,
+    "h": "f5c29c786fd01192",
+    "concept": "conjunctions",
+    "format": "MCQ",
+    "prompt": "Please save the file now; ____, you lose your changes.",
+    "options": [
+      "otherwise",
+      "moreover",
+      "although",
+      "similarly"
+    ],
+    "answer": "otherwise",
+    "why": "Otherwise berarti \"kalau tidak\". Kalimat pertama meminta sesuatu, dan kalimat kedua menyebut kerugian bila permintaan itu diabaikan. Karena letaknya setelah titik koma dan diikuti koma, yang cocok adalah adverbia penghubung (conjunctive adverb) dengan makna itu.",
+    "whyWrong": {
+      "moreover": "Moreover berarti \"selain itu\" dan menambah hal yang searah; kehilangan perubahan bukan tambahan untuk menyimpan berkas.",
+      "although": "Although adalah kata sambung subordinatif (subordinating conjunction) yang langsung diikuti klausa (clause), bukan koma setelah titik koma.",
+      "similarly": "Similarly berarti \"begitu pula\" dan membandingkan dua hal yang mirip; menyimpan dan kehilangan justru berlawanan."
+    },
+    "context": "Di ruang pelatihan komputer: instruktur memberi arahan kepada peserta."
+  },
+  {
+    "n": 28,
+    "h": "a61a0b2af07dca59",
+    "concept": "conjunctions",
+    "format": "MCQ",
+    "prompt": "The café is noisy and expensive; ____, it is full every evening.",
+    "options": [
+      "nevertheless",
+      "therefore",
+      "unless",
+      "for example"
+    ],
+    "answer": "nevertheless",
+    "why": "Bising dan mahal biasanya membuat orang enggan datang, tetapi kafenya justru penuh. Nevertheless berarti \"meskipun begitu\" dan menandai hasil yang di luar dugaan. Kata ini adverbia penghubung (conjunctive adverb), sehingga cocok di antara titik koma dan koma.",
+    "whyWrong": {
+      "therefore": "Therefore berarti \"oleh karena itu\"; bising dan mahal bukan alasan yang wajar untuk kafe yang penuh.",
+      "unless": "Unless adalah kata sambung (conjunction) syarat yang langsung diikuti klausa (clause), jadi tidak cocok dengan koma sesudah titik kosong.",
+      "for example": "For example memberi contoh; kafe yang penuh bukan contoh dari bising atau mahal."
+    },
+    "context": "Di gedung perkantoran: dua karyawan membicarakan kafe di seberang jalan."
+  },
+  {
+    "n": 29,
+    "h": "937e2eb692cb9d0a",
+    "concept": "conjunctions",
+    "format": "MCQ",
+    "prompt": "Keep an umbrella at your desk ____ it rains in the afternoon.",
+    "options": [
+      "in case",
+      "although",
+      "so that",
+      "or"
+    ],
+    "answer": "in case",
+    "why": "In case berarti \"untuk berjaga-jaga kalau\". Payungnya disiapkan dulu, sebelum tahu akan hujan atau tidak. In case bekerja sebagai kata sambung (conjunction), jadi langsung diikuti pelaku dan kata kerja (verb): it rains.",
+    "whyWrong": {
+      "although": "Although berarti \"meskipun\"; hujan tidak bertentangan dengan menyimpan payung.",
+      "so that": "So that berarti \"supaya\"; menyimpan payung tidak bertujuan membuat hujan turun.",
+      "or": "Or menawarkan pilihan atau akibat bila saran diabaikan; hujan tidak turun gara-gara payungnya tidak disimpan."
+    },
+    "context": "Di kantor: seorang rekan memberi saran kepada karyawan baru."
+  },
+  {
+    "n": 30,
+    "h": "448084c5c3d1149c",
+    "concept": "conjunctions",
+    "format": "MCQ",
+    "prompt": "The bank opens at nine ____ closes at four.",
+    "options": [
+      "and",
+      "or",
+      "because",
+      "if"
+    ],
+    "answer": "and",
+    "why": "Buka pukul sembilan dan tutup pukul empat sama-sama dilakukan bank itu dalam sehari. And menambahkan kegiatan kedua untuk pelaku yang sama, jadi the bank tidak perlu diulang. And adalah kata sambung koordinatif (coordinating conjunction).",
+    "whyWrong": {
+      "or": "Or menawarkan pilihan; bank itu tidak memilih antara buka dan tutup, keduanya terjadi.",
+      "because": "Because memberi sebab dan diikuti pelaku; setelah titik kosong langsung closes, tanpa pelaku.",
+      "if": "If menyatakan syarat dan diikuti pelaku; di sini closes muncul tanpa pelaku."
+    },
+    "context": "Di depan bank: seorang petugas menjawab pertanyaan nasabah."
+  }
+]

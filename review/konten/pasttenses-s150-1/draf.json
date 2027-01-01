@@ -1,0 +1,864 @@
+[
+  {
+    "concept": "pasttenses",
+    "format": "MCQ",
+    "diff": 1000,
+    "prompt": "At noon yesterday, the guests ____ in the hotel garden. They came in for lunch at one.",
+    "options": [
+      "were walking",
+      "was walking",
+      "are walking",
+      "walk"
+    ],
+    "answer": "were walking",
+    "why": "Pukul dua belas siang kemarin para tamu sudah mulai berjalan-jalan dan belum selesai, karena mereka baru masuk pukul satu. Kegiatan yang sedang berlangsung pada satu saat di masa lalu memakai was atau were + bentuk -ing, yang disebut past continuous. Guests berarti lebih dari satu tamu, jadi dipakai were.",
+    "whyWrong": {
+      "was walking": "Was dipasangkan dengan satu orang atau benda, sedangkan guests berarti lebih dari satu tamu.",
+      "are walking": "Are walking menceritakan kegiatan yang berlangsung sekarang, padahal ada yesterday (kemarin).",
+      "walk": "Walk menceritakan kebiasaan di masa sekarang. Kalimat ini membicarakan satu saat kemarin siang."
+    },
+    "context": "Di meja resepsionis hotel: dua pegawai membicarakan kegiatan para tamu."
+  },
+  {
+    "concept": "pasttenses",
+    "format": "MCQ",
+    "diff": 985,
+    "prompt": "The photographer ____ her camera when the rain began.",
+    "options": [
+      "was cleaning",
+      "were cleaning",
+      "is cleaning",
+      "cleans"
+    ],
+    "answer": "was cleaning",
+    "why": "Bayangkan membersihkan kamera sebagai garis panjang dan mulainya hujan sebagai titik di tengah garis itu. Garisnya memakai was + bentuk -ing (past continuous), titiknya memakai began. Photographer di sini satu orang, jadi dipakai was.",
+    "whyWrong": {
+      "were cleaning": "Were dipasangkan dengan lebih dari satu orang atau dengan you. The photographer di sini satu orang, terlihat juga dari kata her.",
+      "is cleaning": "Is cleaning berarti sedang berlangsung sekarang. Began menunjukkan bahwa ceritanya sudah lampau.",
+      "cleans": "Cleans menyatakan kebiasaan di masa sekarang, sehingga tidak cocok dengan began yang sudah lampau."
+    },
+    "context": "Di lokasi pemotretan produk: seorang asisten bercerita tentang cuaca."
+  },
+  {
+    "concept": "pasttenses",
+    "format": "MCQ",
+    "diff": 1040,
+    "prompt": "The machines ____ running when the inspector arrived yesterday, so the factory was quiet.",
+    "options": [
+      "were not",
+      "was not",
+      "are not",
+      "did not"
+    ],
+    "answer": "were not",
+    "why": "Pabrik itu sepi karena mesinnya sedang tidak berjalan waktu pemeriksa datang. Bentuk negatif untuk kegiatan yang sedang berlangsung di masa lalu adalah was not atau were not + bentuk -ing (past continuous). Machines lebih dari satu mesin, jadi dipakai were not.",
+    "whyWrong": {
+      "was not": "Was not dipasangkan dengan satu benda, sedangkan machines berarti lebih dari satu mesin.",
+      "are not": "Are not running berarti tidak berjalan sekarang, padahal pemeriksa datang kemarin (yesterday).",
+      "did not": "Did not diikuti bentuk dasar (base form), yaitu run. Di kalimat ini yang tertulis adalah running."
+    },
+    "context": "Di pabrik kemasan: seorang kepala regu menceritakan kunjungan pemeriksa."
+  },
+  {
+    "concept": "pasttenses",
+    "format": "MCQ",
+    "diff": 1045,
+    "prompt": "____ the technicians working on the server when you came in yesterday?",
+    "options": [
+      "Were",
+      "Was",
+      "Did",
+      "Are"
+    ],
+    "answer": "Were",
+    "why": "Pertanyaan ini menanyakan apakah suatu kegiatan sedang berlangsung waktu kamu masuk kemarin. Untuk bertanya dengan past continuous (was/were + bentuk -ing), was atau were dipindah ke depan subjek (subject, orang yang dibicarakan). Technicians lebih dari satu orang, jadi dipakai were.",
+    "whyWrong": {
+      "Was": "Was dipasangkan dengan satu orang, sedangkan technicians berarti lebih dari satu teknisi.",
+      "Did": "Did dipasangkan dengan bentuk dasar (base form), yaitu work, sedangkan di sini tertulis working.",
+      "Are": "Are menanyakan kegiatan yang berlangsung sekarang, padahal waktunya kemarin (yesterday)."
+    },
+    "context": "Di ruang server: seorang manajer bertanya kepada pegawai yang datang pagi."
+  },
+  {
+    "concept": "pasttenses",
+    "format": "MCQ",
+    "diff": 1050,
+    "prompt": "What ____ you doing when the power went out last night?",
+    "options": [
+      "were",
+      "did",
+      "was",
+      "are"
+    ],
+    "answer": "were",
+    "why": "Yang ditanyakan adalah kegiatan yang sedang berlangsung saat listrik padam tadi malam. Susunannya was atau were + bentuk -ing (past continuous). You dipasangkan dengan were, baik untuk satu orang maupun lebih.",
+    "whyWrong": {
+      "did": "Did diikuti bentuk dasar (base form), misalnya What did you do. Di sini kata sesudah you adalah doing.",
+      "was": "Was dipakai untuk I, he, she, it, dan satu benda. Untuk you, was bukan pasangannya dalam bahasa Inggris baku.",
+      "are": "Are doing menanyakan kegiatan sekarang, sedangkan last night menunjuk ke tadi malam."
+    },
+    "context": "Di kantor pagi hari: dua rekan membicarakan listrik yang padam."
+  },
+  {
+    "concept": "pasttenses",
+    "format": "MCQ",
+    "diff": 1035,
+    "prompt": "Apa arti kalimat \"The waiter had cleared the table when I got back.\"?",
+    "options": [
+      "Meja sudah selesai dibereskan sebelum aku kembali",
+      "Pelayan masih membereskan meja saat aku kembali",
+      "Pelayan baru membereskan meja sesudah aku kembali"
+    ],
+    "answer": "Meja sudah selesai dibereskan sebelum aku kembali",
+    "why": "Had cleared menandai kejadian yang lebih dulu, sedangkan got back adalah titik patokannya. Jadi meja dibereskan dulu, baru aku kembali. Susunan had + bentuk ketiga (past participle) ini disebut past perfect.",
+    "whyWrong": {
+      "Pelayan masih membereskan meja saat aku kembali": "Arti ini butuh was clearing, yaitu kegiatan yang sedang berlangsung. Di kalimat ini tertulis had cleared.",
+      "Pelayan baru membereskan meja sesudah aku kembali": "Urutan ini terbalik. Kata yang menempel pada had adalah cleared, bukan got back."
+    },
+    "context": "Di restoran hotel: seorang tamu bercerita tentang mejanya."
+  },
+  {
+    "concept": "pasttenses",
+    "format": "MCQ",
+    "diff": 1010,
+    "prompt": "The baker had ____ fifty cakes before the café opened.",
+    "options": [
+      "made",
+      "make",
+      "making",
+      "makes"
+    ],
+    "answer": "made",
+    "why": "Kue dibuat dulu, baru kafe dibuka. Kejadian yang lebih dulu ditandai had, dan sesudah had dipakai bentuk ketiga (past participle). Bentuk ketiga dari make adalah made.",
+    "whyWrong": {
+      "make": "Make adalah bentuk dasar (base form), yang dipakai antara lain sesudah did, bukan sesudah had seperti di sini.",
+      "making": "Making adalah bentuk -ing. Bentuk ini umumnya didahului be, misalnya was making, sedangkan di sini hanya ada had.",
+      "makes": "Makes dipakai untuk kebiasaan masa sekarang dengan he, she, atau it, dan tidak dipasang sesudah had."
+    },
+    "context": "Di kafe dekat kantor: pemilik bercerita tentang hari pembukaan."
+  },
+  {
+    "concept": "pasttenses",
+    "format": "MCQ",
+    "diff": 1110,
+    "prompt": "The guest did not pay in cash because he ____ his wallet in the taxi.",
+    "options": [
+      "had left",
+      "has left",
+      "leaves",
+      "is leaving"
+    ],
+    "answer": "had left",
+    "why": "Dompetnya tertinggal di taksi dulu, baru kemudian tamu itu tidak bisa membayar tunai. Kejadian yang lebih dulu, yang menjadi sebabnya, ditandai had + bentuk ketiga (past participle). Susunan ini disebut past perfect.",
+    "whyWrong": {
+      "has left": "Has left dilihat dari sekarang, sedangkan cerita ini sudah lampau, terlihat dari did not pay.",
+      "leaves": "Leaves menyatakan kebiasaan masa sekarang. Kalimat ini menceritakan satu kejadian yang sudah lewat.",
+      "is leaving": "Is leaving berarti sedang berlangsung sekarang, padahal did not pay menempatkan ceritanya di masa lalu."
+    },
+    "context": "Di kasir restoran: seorang pegawai menjelaskan kejadian semalam."
+  },
+  {
+    "concept": "pasttenses",
+    "format": "MCQ",
+    "diff": 1100,
+    "prompt": "While Mr. Tan ____ on the phone, his assistants were packing the samples.",
+    "options": [
+      "was talking",
+      "were talking",
+      "is talking",
+      "has talked"
+    ],
+    "answer": "was talking",
+    "why": "Dua kegiatan ini berjalan bersamaan di masa lalu, dan keduanya memakai was/were + bentuk -ing (past continuous). Bentuknya mengikuti subjek (subject) masing-masing: Mr. Tan satu orang, jadi was, sedangkan assistants lebih dari satu orang, jadi were.",
+    "whyWrong": {
+      "were talking": "Were di bagian kedua kalimat mengikuti assistants. Bagian ini membicarakan Mr. Tan, yaitu satu orang.",
+      "is talking": "Is talking berarti sedang berlangsung sekarang, padahal were packing menunjukkan masa lalu.",
+      "has talked": "Has talked dilihat dari sekarang, sehingga tidak cocok dengan were packing yang sudah lampau."
+    },
+    "context": "Di ruang sampel: seorang pegawai menceritakan persiapan pameran."
+  },
+  {
+    "concept": "pasttenses",
+    "format": "MCQ",
+    "diff": 1130,
+    "prompt": "The buses ____ yet when the tour guide got to the parking lot yesterday.",
+    "options": [
+      "had not arrived",
+      "have not arrived",
+      "has not arrived",
+      "are not arriving"
+    ],
+    "answer": "had not arrived",
+    "why": "Waktu pemandu sampai di tempat parkir kemarin, bus-busnya belum datang. Belum terjadi sampai satu titik di masa lalu dinyatakan dengan had not + bentuk ketiga (past participle), yaitu bentuk negatif past perfect. Yet memperkuat arti belum.",
+    "whyWrong": {
+      "have not arrived": "Have not arrived berarti belum datang sampai sekarang, sedangkan patokan di kalimat ini adalah kemarin.",
+      "has not arrived": "Has dipasangkan dengan satu benda dan dilihat dari sekarang. Buses lebih dari satu, dan ceritanya terjadi kemarin.",
+      "are not arriving": "Are not arriving membicarakan masa sekarang atau rencana, bukan keadaan kemarin."
+    },
+    "context": "Di kantor agen wisata: seorang pegawai melaporkan jadwal rombongan."
+  },
+  {
+    "concept": "pasttenses",
+    "format": "MCQ",
+    "diff": 1095,
+    "prompt": "____ the accountant was reading the invoices, her computer stopped.",
+    "options": [
+      "While",
+      "During",
+      "Then"
+    ],
+    "answer": "While",
+    "why": "Komputer berhenti di tengah kegiatan membaca faktur. While (selama, sementara) menghubungkan kegiatan yang sedang berlangsung, was reading, dengan kejadian pendek di tengahnya, stopped.",
+    "whyWrong": {
+      "During": "During juga berarti selama, jadi menggoda. Tetapi during diikuti kata benda (noun), misalnya during the meeting, sedangkan di sini yang mengikuti adalah kalimat dengan was reading.",
+      "Then": "Then berarti lalu, dan biasanya dipakai pada kejadian berikutnya. Then tidak bisa menyambungkan dua bagian kalimat ini yang hanya dipisah koma."
+    },
+    "context": "Di bagian keuangan: seorang rekan menjelaskan pekerjaan yang tertunda."
+  },
+  {
+    "concept": "pasttenses",
+    "format": "MCQ",
+    "diff": 1080,
+    "prompt": "It ____ hard when we left the airport, so the taxi drove slowly.",
+    "options": [
+      "was raining",
+      "were raining",
+      "is raining",
+      "rains"
+    ],
+    "answer": "was raining",
+    "why": "Hujan sudah turun dan belum berhenti waktu kami keluar dari bandara, sehingga taksinya melaju pelan. Hal yang sedang berlangsung pada satu saat di masa lalu memakai was/were + bentuk -ing (past continuous). It dipasangkan dengan was.",
+    "whyWrong": {
+      "were raining": "Were dipasangkan dengan you, we, they, atau lebih dari satu benda, bukan dengan it.",
+      "is raining": "Is raining berarti hujan turun sekarang, padahal left dan drove menceritakan masa lalu.",
+      "rains": "Rains menyatakan kebiasaan masa sekarang, sedangkan ini satu perjalanan yang sudah lewat."
+    },
+    "context": "Di lobi kantor cabang: seorang tamu menjelaskan perjalanannya."
+  },
+  {
+    "concept": "pasttenses",
+    "format": "MCQ",
+    "diff": 1090,
+    "prompt": "The director had many questions yesterday because she ____ the report before the meeting.",
+    "options": [
+      "had studied",
+      "has studied",
+      "studies",
+      "is studying"
+    ],
+    "answer": "had studied",
+    "why": "Direktur mempelajari laporannya dulu, baru rapat berlangsung kemarin. Kejadian yang lebih dulu ditandai had + bentuk ketiga (past participle), yang disebut past perfect. Had yang pertama, di had many questions, artinya punya; had di bagian ini adalah penanda urutan.",
+    "whyWrong": {
+      "has studied": "Has studied dilihat dari sekarang, sedangkan rapat dan pertanyaannya terjadi kemarin.",
+      "studies": "Studies berarti kebiasaan masa sekarang. Kalimat ini membicarakan satu laporan sebelum rapat kemarin.",
+      "is studying": "Is studying berarti sedang berlangsung sekarang, padahal waktunya sebelum rapat kemarin."
+    },
+    "context": "Di depan ruang rapat: dua staf membicarakan jalannya diskusi."
+  },
+  {
+    "concept": "pasttenses",
+    "format": "MCQ",
+    "diff": 1140,
+    "prompt": "By eight o'clock last night, the volunteers ____ all the chairs to the hall.",
+    "options": [
+      "had carried",
+      "have carried",
+      "carry",
+      "are carrying"
+    ],
+    "answer": "had carried",
+    "why": "By eight o'clock last night berarti paling lambat pukul delapan tadi malam. Pada titik itu, membawa kursi sudah selesai. Hal yang sudah selesai sebelum satu titik di masa lalu memakai had + bentuk ketiga (past participle), yaitu past perfect.",
+    "whyWrong": {
+      "have carried": "Have carried dilihat dari sekarang, sedangkan patokan di sini adalah pukul delapan tadi malam.",
+      "carry": "Carry menyatakan kebiasaan masa sekarang, padahal ada last night (tadi malam).",
+      "are carrying": "Are carrying berarti sedang berlangsung sekarang, bukan tadi malam."
+    },
+    "context": "Di aula perusahaan: panitia melaporkan persiapan acara."
+  },
+  {
+    "concept": "pasttenses",
+    "format": "MCQ",
+    "diff": 1150,
+    "prompt": "The bakery ____ out of bread by the time we got there last Saturday.",
+    "options": [
+      "had run",
+      "has run",
+      "runs",
+      "is running"
+    ],
+    "answer": "had run",
+    "why": "Run out of berarti kehabisan. Toko itu kehabisan roti dulu, baru kami sampai. Kejadian yang sudah terjadi sebelum titik by the time di masa lalu memakai had + bentuk ketiga (past participle). Bentuk ketiga dari run adalah run, sama dengan bentuk dasarnya (base form).",
+    "whyWrong": {
+      "has run": "Has run dilihat dari sekarang, sedangkan kami datang Sabtu lalu (last Saturday).",
+      "runs": "Runs menyatakan kebiasaan masa sekarang. Kalimat ini tentang satu kejadian Sabtu lalu.",
+      "is running": "Is running berarti sedang berlangsung sekarang, padahal got there sudah lampau."
+    },
+    "context": "Di ruang istirahat kantor: seorang pegawai menjelaskan isi meja sarapan."
+  },
+  {
+    "concept": "pasttenses",
+    "format": "MCQ",
+    "diff": 1085,
+    "prompt": "The new clerk was late yesterday because he had ____ the wrong train.",
+    "options": [
+      "taken",
+      "took",
+      "take",
+      "taking"
+    ],
+    "answer": "taken",
+    "why": "Ia naik kereta yang salah dulu, akibatnya ia terlambat. Kejadian yang lebih dulu memakai had, dan kata kerja (verb) sesudahnya memakai bentuk ketiga (past participle). Bentuk ketiga dari take adalah taken.",
+    "whyWrong": {
+      "took": "Took adalah bentuk lampau (simple past) yang berdiri sendiri, misalnya He took the train. Bentuk ini tidak dipasang sesudah had.",
+      "take": "Take adalah bentuk dasar (base form), yang dipakai antara lain sesudah did, bukan sesudah had seperti di sini.",
+      "taking": "Taking umumnya didahului be, misalnya was taking. Yang ada di depannya di sini hanya had."
+    },
+    "context": "Di bagian administrasi: seorang rekan menjelaskan keterlambatan pegawai baru."
+  },
+  {
+    "concept": "pasttenses",
+    "format": "MCQ",
+    "diff": 1125,
+    "prompt": "When I met Ms. Cruz in 2020, she ____ at a bank. She left the bank a year later.",
+    "options": [
+      "was working",
+      "has worked",
+      "is working",
+      "works"
+    ],
+    "answer": "was working",
+    "why": "Pada saat aku bertemu Ms. Cruz, ia sudah bekerja di bank dan belum berhenti, karena ia baru keluar setahun kemudian. Kegiatan yang sedang berlangsung pada satu saat di masa lalu memakai was/were + bentuk -ing (past continuous).",
+    "whyWrong": {
+      "has worked": "Has worked dilihat dari sekarang, sedangkan patokan kalimat ini adalah pertemuan pada tahun 2020.",
+      "is working": "Is working berarti ia bekerja di sana sekarang, padahal kalimat kedua menyebut ia sudah keluar.",
+      "works": "Works berarti ia bekerja di sana pada masa sekarang, padahal left menunjukkan ia sudah keluar."
+    },
+    "context": "Di acara temu bisnis: seorang peserta memperkenalkan kenalannya."
+  },
+  {
+    "concept": "pasttenses",
+    "format": "MCQ",
+    "diff": 1205,
+    "prompt": "Mr. Kim was tired at lunch yesterday because he ____ boxes all morning.",
+    "options": [
+      "had been carrying",
+      "has been carrying",
+      "is carrying",
+      "carries"
+    ],
+    "answer": "had been carrying",
+    "why": "Sepanjang pagi ia mengangkat kotak, dan akibatnya terasa saat makan siang kemarin. Kegiatan yang berjalan selama suatu waktu sampai satu titik di masa lalu bisa dinyatakan dengan had been + bentuk -ing, yang disebut past perfect continuous.",
+    "whyWrong": {
+      "has been carrying": "All morning membuat bentuk ini menggoda. Tetapi has been carrying dihitung sampai sekarang, sedangkan rasa lelahnya terjadi kemarin.",
+      "is carrying": "Is carrying berarti sedang berlangsung sekarang, padahal was tired sudah lampau.",
+      "carries": "Carries menyatakan kebiasaan masa sekarang, bukan kegiatan satu pagi kemarin."
+    },
+    "context": "Di gudang: seorang pengawas menjelaskan keadaan pekerjanya."
+  },
+  {
+    "concept": "pasttenses",
+    "format": "MCQ",
+    "diff": 1195,
+    "prompt": "When we first visited this building in 2010, it ____ to a small family business.",
+    "options": [
+      "belonged",
+      "was belonging",
+      "belongs",
+      "has belonged"
+    ],
+    "answer": "belonged",
+    "why": "Belong to berarti dimiliki oleh. Ini keadaan, bukan kegiatan yang bisa dilihat berjalan. Kata kerja keadaan (stative verb) umumnya tidak memakai bentuk -ing, jadi keadaan pada tahun 2010 cukup memakai bentuk lampau (simple past).",
+    "whyWrong": {
+      "was belonging": "Ada kejadian lain (visited), jadi bentuk -ing terlihat cocok. Tetapi belong menyatakan kepemilikan, yaitu keadaan, dan umumnya tidak dipakai dalam bentuk -ing.",
+      "belongs": "Belongs membicarakan pemilik di masa sekarang, sedangkan patokannya tahun 2010.",
+      "has belonged": "Has belonged dilihat dari sekarang, sehingga tidak cocok dengan patokan kunjungan pertama pada tahun 2010."
+    },
+    "context": "Di depan gedung kantor: seorang pegawai lama menceritakan sejarah gedung itu."
+  },
+  {
+    "concept": "pasttenses",
+    "format": "MCQ",
+    "diff": 1215,
+    "prompt": "Kalimat mana yang paling wajar berarti kami duduk dulu, baru pidatonya mulai?",
+    "options": [
+      "When we sat down, the speech began.",
+      "When we sat down, the speech had begun.",
+      "When the speech began, we had not sat down yet."
+    ],
+    "answer": "When we sat down, the speech began.",
+    "why": "Dua kejadian ini sama-sama memakai bentuk lampau biasa (simple past), jadi umumnya dipahami berurutan: duduk, lalu pidato mulai. Tidak ada had yang memindahkan salah satunya ke waktu yang lebih awal.",
+    "whyWrong": {
+      "When we sat down, the speech had begun.": "Had menempel pada begun, jadi pidatonya sudah mulai sebelum kami duduk. Urutannya terbalik dari yang diminta.",
+      "When the speech began, we had not sat down yet.": "Had not sat down yet berarti kami belum duduk waktu pidato mulai. Itu bertentangan dengan urutan yang diminta."
+    },
+    "context": "Di aula konferensi: seorang peserta bercerita tentang acara pembukaan."
+  },
+  {
+    "concept": "pasttenses",
+    "format": "MCQ",
+    "diff": 1225,
+    "prompt": "How many emails ____ you received before the meeting started yesterday?",
+    "options": [
+      "had",
+      "have",
+      "did",
+      "were"
+    ],
+    "answer": "had",
+    "why": "Yang ditanyakan adalah jumlah surel yang sudah masuk sebelum rapat mulai kemarin. Received di sini adalah bentuk ketiga (past participle), dan patokannya satu titik di masa lalu, jadi kata bantunya (auxiliary) had. Untuk bertanya, had dipindah ke depan you.",
+    "whyWrong": {
+      "have": "Have received dihitung sampai sekarang, sedangkan batas waktunya adalah mulainya rapat kemarin.",
+      "did": "Did diikuti bentuk dasar (base form), yaitu receive. Di kalimat ini yang tertulis adalah received.",
+      "were": "Were tidak cocok di sini, karena you adalah orang yang menerima surel. Were yang diikuti bentuk -ing pun membutuhkan receiving."
+    },
+    "context": "Di meja layanan pelanggan: seorang pengawas bertanya kepada stafnya."
+  },
+  {
+    "concept": "pasttenses",
+    "format": "MCQ",
+    "diff": 1240,
+    "prompt": "The team ____ on the design for six weeks before the client finally accepted it last May.",
+    "options": [
+      "had been working",
+      "has been working",
+      "is working",
+      "works"
+    ],
+    "answer": "had been working",
+    "why": "Enam minggu pekerjaan itu berjalan sampai satu titik di masa lalu, yaitu saat klien menerimanya bulan Mei lalu. Lamanya kegiatan sampai titik lampau bisa dinyatakan dengan had been + bentuk -ing (past perfect continuous).",
+    "whyWrong": {
+      "has been working": "For six weeks membuat bentuk ini menggoda, tetapi has been working dihitung sampai sekarang. Di sini titik akhirnya adalah Mei lalu.",
+      "is working": "Is working berarti sedang berlangsung sekarang, padahal accepted menunjukkan desainnya sudah diterima.",
+      "works": "Works menyatakan kebiasaan masa sekarang, sehingga tidak cocok dengan pekerjaan yang berakhir Mei lalu."
+    },
+    "context": "Di studio desain: seorang manajer menceritakan sebuah proyek."
+  },
+  {
+    "concept": "pasttenses",
+    "format": "MCQ",
+    "diff": 1185,
+    "prompt": "The store ____ empty when we walked past at nine last night, because the last customers had left at eight.",
+    "options": [
+      "was",
+      "is",
+      "has been",
+      "were"
+    ],
+    "answer": "was",
+    "why": "Empty (kosong) adalah keadaan pada pukul sembilan tadi malam, bukan kejadian yang mendahului titik itu. Keadaan pada satu saat di masa lalu cukup memakai was. Yang terjadi lebih dulu adalah perginya pelanggan, dan itulah yang memakai had left.",
+    "whyWrong": {
+      "is": "Is membicarakan keadaan sekarang, sedangkan waktunya tadi malam (last night).",
+      "has been": "Has been dihitung sampai sekarang, padahal yang diceritakan adalah satu saat tadi malam.",
+      "were": "Were dipasangkan dengan lebih dari satu benda. Customers memang jamak (plural), tetapi bagian ini membicarakan the store, yaitu satu toko."
+    },
+    "context": "Di pusat belanja: seorang petugas menceritakan keadaan malam sebelumnya."
+  },
+  {
+    "concept": "pasttenses",
+    "format": "WHY",
+    "diff": 1020,
+    "prompt": "Kenapa \"I was reading the contract when the lawyer came in.\" memakai was, bukan am?",
+    "options": [
+      "Karena kegiatan membaca itu berlangsung di masa lalu, saat pengacara masuk",
+      "Karena I dianggap lebih dari satu orang di kalimat yang memakai when",
+      "Karena kegiatan membaca itu masih berlangsung sampai sekarang"
+    ],
+    "answer": "Karena kegiatan membaca itu berlangsung di masa lalu, saat pengacara masuk",
+    "why": "Bandingkan I am reading (aku sedang membaca sekarang) dan I was reading (aku sedang membaca waktu itu). Came in menempatkan ceritanya di masa lalu, jadi dipakai was + bentuk -ing, yang disebut past continuous.",
+    "whyWrong": {
+      "Karena I dianggap lebih dari satu orang di kalimat yang memakai when": "I berarti satu orang, yaitu yang berbicara. Kata when tidak mengubah jumlah orangnya.",
+      "Karena kegiatan membaca itu masih berlangsung sampai sekarang": "Kalau masih berlangsung sekarang, justru am reading yang cocok. Kalimat ini bercerita tentang saat pengacara masuk."
+    },
+    "context": "Di kantor hukum: seorang asisten bertanya tentang kalimat di catatannya."
+  },
+  {
+    "concept": "pasttenses",
+    "format": "WHY",
+    "diff": 1055,
+    "prompt": "Kenapa \"The manager had returned\" dan \"The managers had returned\" sama-sama memakai had?",
+    "options": [
+      "Karena bentuk had tidak berubah menurut jumlah orangnya",
+      "Karena managers di kalimat kedua tetap berarti satu orang",
+      "Karena had dan has boleh saling ditukar tanpa mengubah arti"
+    ],
+    "answer": "Karena bentuk had tidak berubah menurut jumlah orangnya",
+    "why": "Has dan have berganti menurut orangnya: she has, they have. Had tidak begitu: she had returned, they had returned. Kata bantu (auxiliary) had pada past perfect (had + bentuk ketiga, past participle) sama untuk satu orang maupun lebih.",
+    "whyWrong": {
+      "Karena managers di kalimat kedua tetap berarti satu orang": "Akhiran -s pada managers menunjukkan lebih dari satu manajer, jadi alasan ini tidak cocok dengan kalimatnya.",
+      "Karena had dan has boleh saling ditukar tanpa mengubah arti": "Has returned dilihat dari sekarang, sedangkan had returned dilihat dari satu titik di masa lalu. Artinya berbeda."
+    },
+    "context": "Di kelas bahasa Inggris kantor: dua peserta membandingkan catatan."
+  },
+  {
+    "concept": "pasttenses",
+    "format": "WHY",
+    "diff": 1100,
+    "prompt": "Kenapa \"The lamps were not working when the guests arrived.\" memakai were not, bukan did not?",
+    "options": [
+      "Karena kata sesudahnya, working, berbentuk -ing dan dipasangkan dengan was atau were",
+      "Karena lampu-lampu itu baru rusak sesudah para tamu tiba",
+      "Karena did not umumnya dipakai untuk kejadian di masa sekarang"
+    ],
+    "answer": "Karena kata sesudahnya, working, berbentuk -ing dan dipasangkan dengan was atau were",
+    "why": "Bandingkan were not working dan did not work. Bentuk -ing dipasangkan dengan be, yaitu was atau were di masa lalu; susunan ini disebut past continuous. Did not dipasangkan dengan bentuk dasar (base form), yaitu work.",
+    "whyWrong": {
+      "Karena lampu-lampu itu baru rusak sesudah para tamu tiba": "Were not working berarti lampunya sudah dalam keadaan tidak menyala saat tamu tiba, bukan sesudahnya.",
+      "Karena did not umumnya dipakai untuk kejadian di masa sekarang": "Did adalah bentuk lampau dari do, jadi did not justru membicarakan masa lalu. Bukan soal waktu yang membedakannya di sini."
+    },
+    "context": "Di ruang perjamuan hotel: seorang pegawai membaca laporan kejadian."
+  },
+  {
+    "concept": "pasttenses",
+    "format": "WHY",
+    "diff": 1120,
+    "prompt": "Kenapa \"Mina was hungry at the meeting because she had not eaten breakfast.\" memakai had, bukan has?",
+    "options": [
+      "Karena belum sarapan itu dilihat dari saat rapat, yang sudah lampau",
+      "Karena Mina masih belum makan sampai kalimat itu diucapkan",
+      "Karena had di kalimat itu berarti Mina memiliki sarapan"
+    ],
+    "answer": "Karena belum sarapan itu dilihat dari saat rapat, yang sudah lampau",
+    "why": "Mina tidak sarapan dulu, lalu ia lapar saat rapat. Patokannya adalah was hungry, satu saat di masa lalu, jadi hal yang mendahuluinya memakai had not + bentuk ketiga (past participle). Has not eaten dilihat dari sekarang.",
+    "whyWrong": {
+      "Karena Mina masih belum makan sampai kalimat itu diucapkan": "Kalimat ini hanya bercerita tentang saat rapat. Keadaan yang dihitung sampai sekarang justru biasanya memakai has.",
+      "Karena had di kalimat itu berarti Mina memiliki sarapan": "Had bisa berarti punya, tetapi di sini had diikuti not eaten, jadi bukan soal memiliki."
+    },
+    "context": "Di ruang rapat: seorang pegawai membaca cerita pendek di buku latihan."
+  },
+  {
+    "concept": "pasttenses",
+    "format": "WHY",
+    "diff": 1135,
+    "prompt": "Kenapa \"By the time the store opened, thirty people were standing outside.\" memakai were standing?",
+    "options": [
+      "Karena saat toko dibuka, orang-orang itu sedang berdiri di luar",
+      "Karena orang-orang itu baru mulai berdiri di luar sesudah toko dibuka",
+      "Karena orang-orang itu sudah pergi sebelum toko dibuka"
+    ],
+    "answer": "Karena saat toko dibuka, orang-orang itu sedang berdiri di luar",
+    "why": "By the time sering diikuti had + bentuk ketiga (past participle) di bagian lainnya, tetapi itu bukan satu-satunya pilihan. Di sini berdirinya belum selesai saat toko dibuka. Kegiatan yang sedang berlangsung pada titik itu memakai were + bentuk -ing (past continuous).",
+    "whyWrong": {
+      "Karena orang-orang itu baru mulai berdiri di luar sesudah toko dibuka": "By the time berarti pada saat itu keadaannya sudah ada. Mulai sesudah toko dibuka tidak cocok dengan artinya.",
+      "Karena orang-orang itu sudah pergi sebelum toko dibuka": "Were standing berarti mereka masih ada di sana saat pintu dibuka, bukan sudah pergi."
+    },
+    "context": "Di toko elektronik: seorang manajer menceritakan hari pertama diskon."
+  },
+  {
+    "concept": "pasttenses",
+    "format": "WHY",
+    "diff": 1160,
+    "prompt": "Kenapa \"The ferry was leaving when we reached the harbor.\" berbeda arti dari \"The ferry had left when we reached the harbor.\"?",
+    "options": [
+      "Karena was leaving berarti kapal sedang mulai pergi, sedangkan had left berarti kapal sudah tidak ada",
+      "Karena was leaving berarti kapal sudah lama pergi, sedangkan had left berarti kapal belum berangkat",
+      "Karena was leaving menceritakan masa sekarang, sedangkan had left menceritakan masa lalu"
+    ],
+    "answer": "Karena was leaving berarti kapal sedang mulai pergi, sedangkan had left berarti kapal sudah tidak ada",
+    "why": "Dengan was leaving (past continuous, was + bentuk -ing), kami masih bisa melihat kapal itu bergerak pergi. Dengan had left (past perfect, had + bentuk ketiga atau past participle), kapal itu sudah pergi sebelum kami sampai.",
+    "whyWrong": {
+      "Karena was leaving berarti kapal sudah lama pergi, sedangkan had left berarti kapal belum berangkat": "Artinya terbalik. Bentuk -ing menunjukkan hal yang sedang berlangsung, dan had menunjukkan hal yang sudah terjadi lebih dulu.",
+      "Karena was leaving menceritakan masa sekarang, sedangkan had left menceritakan masa lalu": "Was adalah bentuk lampau, jadi kedua kalimat sama-sama bercerita tentang masa lalu. Bedanya bukan di situ."
+    },
+    "context": "Di pelabuhan: dua pegawai membandingkan dua laporan perjalanan."
+  },
+  {
+    "concept": "pasttenses",
+    "format": "WHY",
+    "diff": 1165,
+    "prompt": "Kenapa \"Before the tour started, the guide had counted the visitors.\" sama artinya dengan \"The guide had counted the visitors before the tour started.\"?",
+    "options": [
+      "Karena had tetap menempel pada kejadian yang sama, walau letak kedua bagiannya ditukar",
+      "Karena kejadian yang ditulis di awal kalimat umumnya terjadi lebih dulu",
+      "Karena menghitung pengunjung dan mulainya tur terjadi pada saat yang sama"
+    ],
+    "answer": "Karena had tetap menempel pada kejadian yang sama, walau letak kedua bagiannya ditukar",
+    "why": "Di dua kalimat itu had menempel pada counted, jadi menghitung pengunjung terjadi lebih dulu. Before juga tetap menempel pada mulainya tur. Urutan kejadian dibaca dari had dan before, bukan dari bagian mana yang ditulis di depan.",
+    "whyWrong": {
+      "Karena kejadian yang ditulis di awal kalimat umumnya terjadi lebih dulu": "Kalimat pertama diawali mulainya tur, padahal tur bukan kejadian yang lebih dulu. Letak di awal kalimat tidak menentukan urutannya.",
+      "Karena menghitung pengunjung dan mulainya tur terjadi pada saat yang sama": "Before berarti sebelum, jadi kedua kejadian itu tidak bersamaan."
+    },
+    "context": "Di museum: seorang pemandu baru membaca dua versi laporan."
+  },
+  {
+    "concept": "pasttenses",
+    "format": "WHY",
+    "diff": 1220,
+    "prompt": "Kenapa \"The pilot had been flying for ten years when she joined the airline.\" memakai had been flying, bukan has been flying?",
+    "options": [
+      "Karena sepuluh tahun itu dihitung sampai ia bergabung, yaitu titik di masa lalu",
+      "Karena sepuluh tahun itu dihitung sejak ia bergabung dengan maskapai",
+      "Karena has been flying hanya cocok untuk lebih dari satu pilot"
+    ],
+    "answer": "Karena sepuluh tahun itu dihitung sampai ia bergabung, yaitu titik di masa lalu",
+    "why": "Joined menunjukkan titik di masa lalu, dan sepuluh tahun terbang itu berjalan sampai titik tersebut. Karena itu dipakai had been + bentuk -ing (past perfect continuous). Has been flying akan menghitung lamanya sampai sekarang.",
+    "whyWrong": {
+      "Karena sepuluh tahun itu dihitung sejak ia bergabung dengan maskapai": "Hitungan sejak ia bergabung biasanya memakai since she joined. Di kalimat ini tertulis when she joined.",
+      "Karena has been flying hanya cocok untuk lebih dari satu pilot": "Has justru dipasangkan dengan satu orang, seperti she has. Jumlah pilot bukan pembedanya."
+    },
+    "context": "Di kantor maskapai: seorang staf menyusun profil pegawai."
+  },
+  {
+    "concept": "pasttenses",
+    "format": "WHY",
+    "diff": 1230,
+    "prompt": "Kenapa had di \"The visitors had lunch before the tour began.\" bukan penanda past perfect?",
+    "options": [
+      "Karena sesudah had ada lunch, yaitu kata benda (noun), bukan kata kerja (verb)",
+      "Karena makan siang itu terjadi sesudah tur dimulai",
+      "Karena had di kalimat itu menceritakan kebiasaan di masa sekarang"
+    ],
+    "answer": "Karena sesudah had ada lunch, yaitu kata benda (noun), bukan kata kerja (verb)",
+    "why": "Bandingkan had lunch (makan siang) dan had eaten lunch (sudah makan siang). Penanda past perfect diikuti bentuk ketiga (past participle), seperti eaten. Di had lunch, had adalah kata kerja utamanya sendiri, yaitu bentuk lampau (simple past) dari have. Urutannya sudah jelas dari before.",
+    "whyWrong": {
+      "Karena makan siang itu terjadi sesudah tur dimulai": "Before the tour began berarti makan siangnya terjadi sebelum tur, jadi alasan ini bertentangan dengan kalimatnya.",
+      "Karena had di kalimat itu menceritakan kebiasaan di masa sekarang": "Kebiasaan masa sekarang untuk visitors memakai have. Had dan began sama-sama menceritakan masa lalu."
+    },
+    "context": "Di pusat informasi wisata: seorang pegawai memeriksa ringkasan acara."
+  },
+  {
+    "concept": "pasttenses",
+    "format": "ERROR",
+    "diff": 1030,
+    "prompt": "Mana bagian yang salah? \"When the lights went out, we watching a training video.\"",
+    "options": [
+      "we watching",
+      "When the lights",
+      "went out",
+      "a training video"
+    ],
+    "answer": "we watching",
+    "why": "Bentuk -ing seperti watching tidak bisa menjadi kata kerja (verb) utama sendirian. Untuk kegiatan yang sedang berlangsung saat lampu padam, dibutuhkan be di depannya: we were watching a training video. Susunan ini disebut past continuous.",
+    "whyWrong": {
+      "When the lights": "When the lights sudah tepat: when menghubungkan padamnya lampu dengan kegiatan di bagian lain kalimat.",
+      "went out": "Went out berarti padam dan memakai bentuk lampau (simple past), cocok untuk kejadian pendek yang sudah lewat.",
+      "a training video": "A training video berarti sebuah video pelatihan. A cocok karena videonya satu."
+    },
+    "context": "Di ruang pelatihan: seorang peserta menulis laporan singkat."
+  },
+  {
+    "concept": "pasttenses",
+    "format": "ERROR",
+    "diff": 1080,
+    "prompt": "Mana bagian yang salah? \"The receptionist had already spoke to the guests when the bus arrived.\"",
+    "options": [
+      "had already spoke",
+      "The receptionist",
+      "to the guests",
+      "when the bus arrived"
+    ],
+    "answer": "had already spoke",
+    "why": "Sesudah had dipakai bentuk ketiga (past participle). Dari speak, bentuk itu adalah spoken, jadi yang benar had already spoken. Spoke adalah bentuk lampau (simple past), yang berdiri tanpa had.",
+    "whyWrong": {
+      "The receptionist": "The receptionist sudah tepat sebagai orang yang dibicarakan. Had bisa dipakai untuk satu orang.",
+      "to the guests": "Speak to berarti berbicara kepada, jadi to the guests sudah tepat.",
+      "when the bus arrived": "Arrived adalah bentuk lampau (simple past) dan menjadi titik patokan waktu, jadi bagian ini sudah tepat."
+    },
+    "context": "Di meja depan hotel: seorang pegawai menulis catatan serah terima."
+  },
+  {
+    "concept": "pasttenses",
+    "format": "ERROR",
+    "diff": 1115,
+    "prompt": "Mana bagian yang salah? \"Last Monday, the driver was waiting outside when the visitors come out of the hotel.\"",
+    "options": [
+      "come out",
+      "Last Monday",
+      "was waiting",
+      "of the hotel"
+    ],
+    "answer": "come out",
+    "why": "Last Monday (Senin lalu) menempatkan seluruh cerita di masa lalu. Keluarnya para tamu adalah kejadian pendek di tengah kegiatan menunggu, jadi dipakai bentuk lampau (simple past) came out. Come adalah bentuk dasar (base form).",
+    "whyWrong": {
+      "Last Monday": "Last Monday sudah tepat untuk menyebut Senin yang lalu, dan cocok dengan was waiting.",
+      "was waiting": "Was waiting sudah tepat: the driver satu orang, dan ia sedang menunggu pada saat itu.",
+      "of the hotel": "Of the hotel melanjutkan out, sehingga artinya keluar dari hotel. Bagian ini sudah tepat."
+    },
+    "context": "Di kantor transportasi: seorang petugas mencatat penjemputan."
+  },
+  {
+    "concept": "pasttenses",
+    "format": "ERROR",
+    "diff": 1130,
+    "prompt": "Mana bagian yang salah? \"By the time we reached the museum yesterday, the tour has begun.\"",
+    "options": [
+      "has begun",
+      "By the time",
+      "we reached",
+      "the tour"
+    ],
+    "answer": "has begun",
+    "why": "Patokannya adalah saat kami sampai di museum kemarin, dan tur sudah mulai sebelum itu. Kejadian sebelum titik di masa lalu memakai had begun (past perfect, had + bentuk ketiga atau past participle). Has begun dilihat dari sekarang.",
+    "whyWrong": {
+      "By the time": "By the time sudah tepat: artinya pada saat suatu hal terjadi, hal lain sudah terjadi.",
+      "we reached": "Reached adalah bentuk lampau (simple past), cocok dengan yesterday sebagai titik patokan.",
+      "the tour": "The tour sudah tepat sebagai hal yang mulai, dan jumlahnya satu."
+    },
+    "context": "Di depan museum: seorang pegawai menceritakan acara kunjungan."
+  },
+  {
+    "concept": "pasttenses",
+    "format": "ERROR",
+    "diff": 1150,
+    "prompt": "Mana bagian yang salah? \"The manager had never saw the new factory before she visited it in May.\"",
+    "options": [
+      "had never saw",
+      "The manager",
+      "before she visited",
+      "in May"
+    ],
+    "answer": "had never saw",
+    "why": "Never boleh berada di antara had dan kata kerja (verb), tetapi kata kerjanya tetap memakai bentuk ketiga (past participle). Dari see, bentuk itu adalah seen, jadi yang benar had never seen. Saw adalah bentuk lampau (simple past).",
+    "whyWrong": {
+      "The manager": "The manager sudah tepat sebagai orang yang dibicarakan, dan cocok dengan she di bagian kedua.",
+      "before she visited": "Visited adalah bentuk lampau (simple past) untuk titik patokannya, dan before menjelaskan urutannya. Bagian ini sudah tepat.",
+      "in May": "In dipakai di depan nama bulan, jadi in May sudah tepat."
+    },
+    "context": "Di kantor pusat: seorang asisten menyusun laporan kunjungan."
+  },
+  {
+    "concept": "pasttenses",
+    "format": "ERROR",
+    "diff": 1210,
+    "prompt": "Mana bagian yang salah? \"When Ms. Park left the company in 2019, she had worked there since ten years.\"",
+    "options": [
+      "since ten years",
+      "left the company",
+      "in 2019",
+      "she had worked"
+    ],
+    "answer": "since ten years",
+    "why": "Ten years adalah lamanya waktu, dan lamanya waktu memakai for: for ten years. Since dipakai untuk titik mulai, misalnya since 2009. Had worked sendiri sudah tepat, karena lamanya dihitung sampai ia keluar pada tahun 2019.",
+    "whyWrong": {
+      "left the company": "Left adalah bentuk lampau (simple past) dari leave, cocok untuk kejadian pada tahun 2019.",
+      "in 2019": "In dipakai di depan tahun, jadi in 2019 sudah tepat.",
+      "she had worked": "Had worked menandai pekerjaan yang sudah berjalan sebelum titik di masa lalu, yaitu saat ia keluar. Bagian ini sudah tepat."
+    },
+    "context": "Di bagian personalia: seorang staf menulis riwayat kerja."
+  },
+  {
+    "concept": "pasttenses",
+    "format": "REWRITE",
+    "diff": 1015,
+    "prompt": "Mana kalimat yang benar? Posisi: kemarin para pegawai sedang rapat waktu alarm berbunyi.",
+    "options": [
+      "The employees were having a meeting when the alarm rang.",
+      "The employees are having a meeting when the alarm rang.",
+      "The employees were have a meeting when the alarm rang."
+    ],
+    "answer": "The employees were having a meeting when the alarm rang.",
+    "why": "Rapatnya sedang berlangsung, lalu alarm berbunyi di tengahnya. Kegiatan yang sedang berlangsung di masa lalu memakai were + bentuk -ing (past continuous), dan kejadian pendeknya memakai rang.",
+    "whyWrong": {
+      "The employees are having a meeting when the alarm rang.": "Are having berarti rapatnya berlangsung sekarang, sedangkan rang sudah lampau. Dua waktunya bertabrakan.",
+      "The employees were have a meeting when the alarm rang.": "Have adalah bentuk dasar (base form). Sesudah were, bentuk dasar tidak bisa langsung dipasang untuk kegiatan yang sedang berlangsung."
+    },
+    "context": "Di kantor asuransi: seorang pegawai menceritakan kejadian kemarin."
+  },
+  {
+    "concept": "pasttenses",
+    "format": "REWRITE",
+    "diff": 1070,
+    "prompt": "Mana kalimat yang benar? Posisi: waktu kami sampai di hotel tadi malam, lift sedang tidak berfungsi.",
+    "options": [
+      "The elevator was not working when we got to the hotel last night.",
+      "The elevator did not working when we got to the hotel last night.",
+      "The elevator was not work when we got to the hotel last night."
+    ],
+    "answer": "The elevator was not working when we got to the hotel last night.",
+    "why": "Keadaan tidak berfungsi itu sedang berlangsung saat kami sampai. Bentuk negatifnya was not + bentuk -ing (past continuous). The elevator satu benda, jadi dipakai was.",
+    "whyWrong": {
+      "The elevator did not working when we got to the hotel last night.": "Did not diikuti bentuk dasar (base form), yaitu work, bukan working.",
+      "The elevator was not work when we got to the hotel last night.": "Work di sini masih bentuk dasar (base form). Bentuk itu tidak dipasang langsung sesudah was not."
+    },
+    "context": "Di lobi hotel: seorang tamu menjelaskan keluhannya."
+  },
+  {
+    "concept": "pasttenses",
+    "format": "REWRITE",
+    "diff": 1105,
+    "prompt": "Mana kalimat yang benar? Posisi: kamu bertanya apakah hujan sedang turun waktu rekanmu keluar dari kantor kemarin.",
+    "options": [
+      "Was it raining when you left the office yesterday?",
+      "Did it raining when you left the office yesterday?",
+      "Was it rain when you left the office yesterday?"
+    ],
+    "answer": "Was it raining when you left the office yesterday?",
+    "why": "Yang ditanyakan adalah hal yang sedang berlangsung pada satu saat kemarin. Pernyataannya it was raining (past continuous, was + bentuk -ing), lalu was dipindah ke depan it untuk bertanya.",
+    "whyWrong": {
+      "Did it raining when you left the office yesterday?": "Did dipasangkan dengan bentuk dasar (base form), yaitu rain. Di sini yang tertulis raining.",
+      "Was it rain when you left the office yesterday?": "Rain di sini tidak berakhiran -ing, sehingga was it rain tidak membentuk pertanyaan tentang hujan yang sedang turun."
+    },
+    "context": "Di ruang istirahat: dua rekan membicarakan perjalanan pulang."
+  },
+  {
+    "concept": "pasttenses",
+    "format": "REWRITE",
+    "diff": 1140,
+    "prompt": "Mana kalimat yang benar? Posisi: kemarin para petugas belum menerima paketnya ketika manajer bertanya.",
+    "options": [
+      "The clerks had not received the package when the manager asked about it.",
+      "The clerks have not received the package when the manager asked about it.",
+      "The clerks had not receive the package when the manager asked about it."
+    ],
+    "answer": "The clerks had not received the package when the manager asked about it.",
+    "why": "Belum menerima sampai saat manajer bertanya kemarin dinyatakan dengan had not + bentuk ketiga (past participle). Ini bentuk negatif past perfect, karena patokannya satu titik di masa lalu.",
+    "whyWrong": {
+      "The clerks have not received the package when the manager asked about it.": "Have not received dihitung sampai sekarang, sedangkan asked menunjuk ke satu saat kemarin.",
+      "The clerks had not receive the package when the manager asked about it.": "Receive adalah bentuk dasar (base form), yang dipakai sesudah did not, bukan sesudah had not."
+    },
+    "context": "Di ruang surat: seorang petugas melaporkan kiriman."
+  },
+  {
+    "concept": "pasttenses",
+    "format": "REWRITE",
+    "diff": 1180,
+    "prompt": "Mana kalimat yang benar? Posisi: film sudah mulai dulu, lalu kami menemukan kursi kami.",
+    "options": [
+      "The film had already started when we found our seats.",
+      "We had already found our seats when the film started.",
+      "The film started after we had found our seats."
+    ],
+    "answer": "The film had already started when we found our seats.",
+    "why": "Ketiga kalimat ini sama-sama tersusun rapi, jadi pembedanya adalah urutan. Had menempel pada started, artinya film mulai lebih dulu, lalu kami menemukan kursi. Susunan had + bentuk ketiga (past participle) ini disebut past perfect.",
+    "whyWrong": {
+      "We had already found our seats when the film started.": "Had menempel pada found, jadi di kalimat ini kami menemukan kursi dulu. Itu kebalikan dari posisinya.",
+      "The film started after we had found our seats.": "After we had found our seats berarti kursinya ditemukan dulu, baru film mulai. Itu tidak cocok dengan posisinya."
+    },
+    "context": "Di bioskop: dua rekan kantor bercerita tentang acara bersama."
+  },
+  {
+    "concept": "pasttenses",
+    "format": "REWRITE",
+    "diff": 1245,
+    "prompt": "Mana kalimat yang benar? Posisi: kamu bertanya berapa lama rekanmu sudah menunggu saat taksi datang kemarin.",
+    "options": [
+      "How long had you been waiting when the taxi came yesterday?",
+      "How long have you been waiting when the taxi came yesterday?",
+      "How long had you waiting when the taxi came yesterday?"
+    ],
+    "answer": "How long had you been waiting when the taxi came yesterday?",
+    "why": "Lamanya menunggu dihitung sampai taksi datang, yaitu satu titik di masa lalu. Karena itu dipakai had been + bentuk -ing (past perfect continuous). Untuk bertanya, had dipindah ke depan you, sedangkan been waiting tetap di belakangnya.",
+    "whyWrong": {
+      "How long have you been waiting when the taxi came yesterday?": "Have you been waiting menghitung lamanya sampai sekarang, padahal came dan yesterday menunjuk ke kemarin.",
+      "How long had you waiting when the taxi came yesterday?": "Waiting adalah bentuk -ing, dan bentuk itu tidak bisa langsung mengikuti had tanpa kata be di antaranya."
+    },
+    "context": "Di pintu masuk kantor: dua pegawai membicarakan perjalanan kemarin."
+  },
+  {
+    "concept": "pasttenses",
+    "format": "TYPE",
+    "diff": 1065,
+    "prompt": "Tulis bentuk yang tepat dari kata dalam kurung: The package came late because the customer had ____ the wrong address. (give)",
+    "answer": "given",
+    "why": "Alamat yang salah diberikan dulu, akibatnya paket datang terlambat. Kejadian yang lebih dulu memakai had, dan sesudah had dipakai bentuk ketiga (past participle). Dari give, bentuk itu adalah given, bukan gave (bentuk lampau, simple past).",
+    "context": "Di perusahaan pengiriman: seorang petugas menjelaskan keterlambatan."
+  },
+  {
+    "concept": "pasttenses",
+    "format": "TYPE",
+    "diff": 1025,
+    "prompt": "Tulis bentuk yang tepat dari kata dalam kurung: Two workers were ____ the sofa when the truck arrived. (carry)",
+    "answer": "carrying",
+    "why": "Mengangkat sofa sedang berlangsung waktu truk datang. Sesudah were, kegiatan yang sedang berlangsung memakai bentuk -ing: carry menjadi carrying, dan huruf y tetap ada. Susunan were + bentuk -ing ini disebut past continuous.",
+    "context": "Di toko mebel: seorang pengawas menceritakan pengiriman."
+  }
+]

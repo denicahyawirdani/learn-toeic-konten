@@ -1,0 +1,415 @@
+[
+  {
+    "n": 1,
+    "h": "60f10cf31ffad5b7",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: petugas gudang itu tidak bekerja pada hari Minggu.",
+    "context": "Di gudang: kepala regu menempelkan jadwal kerja di papan.",
+    "options": [
+      "The warehouse clerk doesn't work on Sundays.",
+      "The warehouse clerk doesn't works on Sundays.",
+      "The warehouse clerk don't work on Sundays."
+    ]
+  },
+  {
+    "n": 2,
+    "h": "0f5beeb08865bcec",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: para tamu hotel tidak membayar parkir.",
+    "context": "Di meja resepsionis: petugas baru membaca lembar informasi hotel.",
+    "options": [
+      "The hotel guests doesn't pay for parking.",
+      "The hotel guests don't pays for parking.",
+      "The hotel guests don't pay for parking."
+    ]
+  },
+  {
+    "n": 3,
+    "h": "19ceb998fd318dd7",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: kamu bertanya apakah pemasok itu mengirim barang setiap hari.",
+    "context": "Di dapur restoran: koki kepala menelepon bagian pembelian.",
+    "options": [
+      "Do the supplier deliver every day?",
+      "Does the supplier deliver every day?",
+      "Does the supplier delivers every day?"
+    ]
+  },
+  {
+    "n": 4,
+    "h": "b6b51e3ce4812f53",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: sistem ini tidak punya tombol cetak.",
+    "context": "Di ruang IT: seorang pengguna melaporkan masalah pada aplikasi baru.",
+    "options": [
+      "The system doesn't have a print button.",
+      "The system don't have a print button.",
+      "The system doesn't has a print button."
+    ]
+  },
+  {
+    "n": 5,
+    "h": "74458752dadc356a",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: kamu bertanya kapan gudang itu buka.",
+    "context": "Di kantor ekspedisi: sopir truk menyusun rute untuk minggu depan.",
+    "options": [
+      "When does the warehouse open?",
+      "When the warehouse opens?",
+      "When does the warehouse opens?"
+    ]
+  },
+  {
+    "n": 6,
+    "h": "7d9043be6e561ae6",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: petugas keamanan biasanya tidak memeriksa tas kecil.",
+    "context": "Di pintu masuk gedung perkantoran: seorang pengunjung membaca aturan keamanan.",
+    "options": [
+      "The guards don't inspect usually small bags.",
+      "The guards usually don't inspects small bags.",
+      "The guards don't usually inspect small bags."
+    ]
+  },
+  {
+    "n": 7,
+    "h": "8b58f1956901627a",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: alat pemindai baru itu tidak berfungsi dengan baik.",
+    "context": "Di ruang fotokopi: dua karyawan mencoba peralatan yang baru datang.",
+    "options": [
+      "The new scanner doesn't works well.",
+      "The new scanner isn't work well.",
+      "The new scanner doesn't work well."
+    ]
+  },
+  {
+    "n": 8,
+    "h": "984b2babc4438205",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: perancang dan editor itu tidak berbagi ruang kerja.",
+    "context": "Di kantor penerbit: bagian umum memperbarui denah ruangan.",
+    "options": [
+      "The designer and the editor don't share an office.",
+      "The designer and the editor doesn't share an office.",
+      "The designer and the editor don't shares an office."
+    ]
+  },
+  {
+    "n": 9,
+    "h": "801982c2e6993abd",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: cabang kami tidak berbisnis pada hari libur nasional.",
+    "context": "Di kantor cabang: manajer menyiapkan pengumuman untuk pelanggan.",
+    "options": [
+      "Our branch doesn't do business on public holidays.",
+      "Our branch doesn't business on public holidays.",
+      "Our branch doesn't does business on public holidays."
+    ]
+  },
+  {
+    "n": 10,
+    "h": "8687f4245bcfd38b",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: kamu bertanya apakah para peserta pelatihan selalu memakai tanda pengenal.",
+    "context": "Di pabrik: petugas keselamatan berbicara dengan koordinator pelatihan.",
+    "options": [
+      "Do the trainees always wear a badge?",
+      "Do always the trainees wear a badge?",
+      "Do the trainees always wears a badge?"
+    ]
+  },
+  {
+    "n": 11,
+    "h": "c4cb1a2f28873f9c",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: kantor cabang itu tidak ramai pada pagi hari.",
+    "context": "Di bank: seorang petugas memberi saran kepada nasabah lewat telepon.",
+    "options": [
+      "The branch doesn't is busy in the morning.",
+      "The branch isn't busy in the morning.",
+      "The branch doesn't busy in the morning."
+    ]
+  },
+  {
+    "n": 12,
+    "h": "a93fe4efc01de53e",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: manajer itu berbicara bahasa Jepang, tetapi para asistennya tidak.",
+    "context": "Di ruang rapat: tim menyiapkan kunjungan tamu dari Osaka.",
+    "options": [
+      "The manager speaks Japanese, but her assistants aren't.",
+      "The manager speaks Japanese, but her assistants doesn't.",
+      "The manager speaks Japanese, but her assistants don't."
+    ]
+  },
+  {
+    "n": 13,
+    "h": "ee8c1daf53c4de71",
+    "format": "WHY",
+    "prompt": "Kenapa \"The driver doesn't start before six\" memakai doesn't, bukan don't?",
+    "context": "Di terminal bus: pengawas menjelaskan jam kerja kepada karyawan baru.",
+    "options": [
+      "Karena the driver adalah satu orang, sama dengan he atau she",
+      "Karena kalimatnya menyebut jam",
+      "Karena start adalah kata kerja (verb) yang pendek"
+    ]
+  },
+  {
+    "n": 14,
+    "h": "ef50566827182f39",
+    "format": "WHY",
+    "prompt": "Kenapa \"The engineers don't work at night\" memakai don't, bukan doesn't?",
+    "context": "Di pabrik: manajer operasional menyusun giliran kerja.",
+    "options": [
+      "Karena work tidak punya bentuk berakhiran -s",
+      "Karena the engineers lebih dari satu orang, sama dengan they",
+      "Karena kejadiannya berlangsung pada malam hari"
+    ]
+  },
+  {
+    "n": 15,
+    "h": "e1983137831e8cdc",
+    "format": "WHY",
+    "prompt": "Kenapa \"The bank closes at four every day\" memakai closes, bukan closed?",
+    "context": "Di lobi: seorang tamu bertanya tentang layanan di sekitar hotel.",
+    "options": [
+      "Karena bank itu sudah tutup kemarin",
+      "Karena the bank berjumlah lebih dari satu",
+      "Karena kalimat itu menyatakan jadwal yang berulang"
+    ]
+  },
+  {
+    "n": 16,
+    "h": "6072b4c0eccabb99",
+    "format": "WHY",
+    "prompt": "Kenapa \"The shop doesn't sell maps\" memakai sell, bukan sells?",
+    "context": "Di bandara: seorang wisatawan bertanya di meja informasi.",
+    "options": [
+      "Karena tanda -s untuk the shop sudah ada di doesn't",
+      "Karena the shop dianggap jamak (plural)",
+      "Karena maps adalah kata benda (noun) jamak (plural)"
+    ]
+  },
+  {
+    "n": 17,
+    "h": "f44c9825f14cfeeb",
+    "format": "WHY",
+    "prompt": "Kenapa \"Do the new printers use less ink?\" memakai Do, bukan Does?",
+    "context": "Di toko peralatan kantor: seorang pembeli membandingkan beberapa model.",
+    "options": [
+      "Karena less ink adalah jumlah yang sedikit",
+      "Karena -s pada printers menandakan jamak (plural), sama dengan they",
+      "Karena new membuat pertanyaannya lebih sopan"
+    ]
+  },
+  {
+    "n": 18,
+    "h": "4d9ebc2721f4782a",
+    "format": "WHY",
+    "prompt": "Kenapa \"The manager and the secretary arrive early\" memakai arrive, bukan arrives?",
+    "context": "Di kantor: petugas kebersihan bertanya siapa yang datang lebih dulu.",
+    "options": [
+      "Karena dua orang yang digabung dengan and sama dengan they",
+      "Karena early membuat kata kerjanya (verb) kembali ke bentuk dasar (base form)",
+      "Karena kata kerja (verb) mengikuti the secretary yang paling dekat"
+    ]
+  },
+  {
+    "n": 19,
+    "h": "21940f1ebb3de382",
+    "format": "WHY",
+    "prompt": "Kenapa \"The clerk doesn't have a key\" memakai have, padahal kalimat positifnya \"The clerk has a key\"?",
+    "context": "Di gudang arsip: seorang staf mencari cara membuka lemari dokumen.",
+    "options": [
+      "Karena have menandakan kejadian yang sudah lewat",
+      "Karena sesudah doesn't kata kerja (verb) memakai bentuk dasar (base form)",
+      "Karena petugasnya lebih dari satu dalam kalimat negatif"
+    ]
+  },
+  {
+    "n": 20,
+    "h": "45e0932b450b086d",
+    "format": "WHY",
+    "prompt": "Kenapa usually ada sesudah are di \"The rooms are usually quiet\", tetapi sebelum leave di \"The guests usually leave early\"?",
+    "context": "Di hotel: manajer membaca ulasan yang ditulis para tamu.",
+    "options": [
+      "Karena quiet lebih penting daripada early",
+      "Karena rooms adalah benda, sedangkan guests adalah orang",
+      "Karena usually umumnya ada sesudah be, tetapi sebelum kata kerja utama (main verb) lain"
+    ]
+  },
+  {
+    "n": 21,
+    "h": "a3e32ec524201680",
+    "format": "WHY",
+    "prompt": "Kenapa \"The scanner isn't expensive\" memakai isn't, tetapi \"The scanner doesn't work\" memakai doesn't?",
+    "context": "Di rapat pembelian: tim membahas alat yang sedang dicoba.",
+    "options": [
+      "Karena kalimat pertama tunggal (singular), sedangkan kalimat kedua jamak (plural)",
+      "Karena expensive adalah kata sifat (adjective), sedangkan work adalah kata kerja (verb)",
+      "Karena isn't lebih sopan daripada doesn't"
+    ]
+  },
+  {
+    "n": 22,
+    "h": "26ecdbd5df6b59d9",
+    "format": "WHY",
+    "prompt": "Kenapa ada does dan do sekaligus di \"What does the technician do on Mondays?\"?",
+    "context": "Di bengkel perusahaan: karyawan magang mempelajari pembagian tugas.",
+    "options": [
+      "Karena does untuk the technician dan do untuk Mondays",
+      "Karena do mengulang does supaya pertanyaannya lebih tegas",
+      "Karena does adalah kata bantu (auxiliary), sedangkan do adalah kata kerja utama (main verb)"
+    ]
+  },
+  {
+    "n": 23,
+    "h": "8ae0309c91c5b5ca",
+    "format": "WHY",
+    "prompt": "Kenapa \"My colleagues drive to work, but my manager doesn't\" memakai doesn't, bukan don't?",
+    "context": "Di kantin kantor: dua karyawan mengobrol tentang perjalanan pagi.",
+    "options": [
+      "Karena bagian sesudah but punya subjek (subject) sendiri, yaitu my manager",
+      "Karena doesn't mengikuti my colleagues di awal kalimat",
+      "Karena sesudah but bentuk negatifnya adalah doesn't"
+    ]
+  },
+  {
+    "n": 24,
+    "h": "94e4fb2264c65956",
+    "format": "WHY",
+    "prompt": "Kenapa try menjadi tries di \"She tries new software\", tetapi pay menjadi pays di \"She pays the bill\"?",
+    "context": "Di kelas bahasa Inggris kantor: peserta membaca contoh kalimat di layar.",
+    "options": [
+      "Karena software tunggal (singular), sedangkan bill jamak (plural)",
+      "Karena tries adalah bentuk lampau (simple past), sedangkan pays bentuk sekarang",
+      "Karena huruf sebelum y pada try adalah konsonan (consonant), sedangkan pada pay adalah vokal (vowel)"
+    ]
+  },
+  {
+    "n": 25,
+    "h": "753bbef0af42b3b2",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"The technician fixs the machines every week.\"",
+    "context": "Di ruang produksi: catatan perawatan ditempel di dinding.",
+    "options": [
+      "The technician",
+      "fixs",
+      "the machines",
+      "every week"
+    ]
+  },
+  {
+    "n": 26,
+    "h": "33422a8464a39177",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"The hotel haves a large parking area.\"",
+    "context": "Di agen perjalanan: seorang staf menulis keterangan untuk brosur.",
+    "options": [
+      "The hotel",
+      "haves",
+      "a large",
+      "parking area"
+    ]
+  },
+  {
+    "n": 27,
+    "h": "299027c2786c4a9a",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"The assistant gos to the post office every morning.\"",
+    "context": "Di kantor hukum: kepala bagian menulis daftar tugas harian.",
+    "options": [
+      "The assistant",
+      "gos",
+      "to the post office",
+      "every morning"
+    ]
+  },
+  {
+    "n": 28,
+    "h": "7ba268be8437798a",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"The courier carrys small packages to our customers.\"",
+    "context": "Di perusahaan pengiriman: seorang staf menyusun profil layanan.",
+    "options": [
+      "The courier",
+      "carrys",
+      "small packages",
+      "to our customers"
+    ]
+  },
+  {
+    "n": 29,
+    "h": "fd8753eafca577fc",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"The guards lock always the main doors at midnight.\"",
+    "context": "Di gedung perkantoran: pengelola menulis panduan keamanan.",
+    "options": [
+      "The guards",
+      "lock always",
+      "the main doors",
+      "at midnight"
+    ]
+  },
+  {
+    "n": 30,
+    "h": "4c29554bec2d92eb",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"The sales team meets every Mondays in the small conference room.\"",
+    "context": "Di kantor: sekretaris memesan ruangan untuk beberapa tim.",
+    "options": [
+      "The sales team",
+      "meets",
+      "every Mondays",
+      "in the small conference room"
+    ]
+  },
+  {
+    "n": 31,
+    "h": "54d5de78d76ce955",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"The company paies its suppliers at the end of each month.\"",
+    "context": "Di bagian keuangan: karyawan baru membaca ringkasan prosedur.",
+    "options": [
+      "The company",
+      "paies",
+      "its suppliers",
+      "at the end of each month"
+    ]
+  },
+  {
+    "n": 32,
+    "h": "80f2f1691cebbadb",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"The old printer make's a loud noise in the morning.\"",
+    "context": "Di ruang administrasi: seorang staf menulis laporan kerusakan.",
+    "options": [
+      "The old printer",
+      "make's",
+      "a loud noise",
+      "in the morning"
+    ]
+  },
+  {
+    "n": 33,
+    "h": "8845e9619f7be441",
+    "format": "TYPE",
+    "prompt": "Ketik satu kata: bentuk simple present (waktu sekarang) dari kata kerja (verb) rely yang tepat. \"The restaurant ____ on local farms for fresh vegetables.\"",
+    "context": "Di majalah bisnis: seorang penulis menyusun artikel tentang usaha kuliner."
+  },
+  {
+    "n": 34,
+    "h": "2542ce3b6160528b",
+    "format": "TYPE",
+    "prompt": "Ketik satu kata (huruf awal d) untuk melengkapi jawaban singkat. \"Does the museum sell postcards?\" \"Yes, it ____.\"",
+    "context": "Di meja informasi: seorang wisatawan bertanya kepada petugas."
+  },
+  {
+    "n": 35,
+    "h": "92893804c5bbc5fe",
+    "format": "TYPE",
+    "prompt": "Ketik satu kata kerja (verb), 2 huruf, supaya kalimat ini berarti pabrik itu tidak berbisnis dengan perusahaan asing. \"The factory doesn't ____ business with foreign companies.\"",
+    "context": "Di pameran dagang: seorang pengunjung bertanya tentang sebuah pabrik."
+  }
+]

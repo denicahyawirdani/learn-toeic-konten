@@ -1,0 +1,215 @@
+[
+  {
+    "n": 1,
+    "h": "da4e655a54dd8e03",
+    "concept": "quantifiers",
+    "format": "LISTEN",
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "say": "How many chairs are in the meeting room?",
+    "part": 2,
+    "options": [
+      "Only a few.",
+      "Only a little.",
+      "Only on Mondays."
+    ],
+    "answer": "Only a few.",
+    "why": "How many menanyakan jumlah benda yang bisa dihitung satu per satu. Yang ditanyakan adalah chairs (kursi), kata benda (noun) jamak (plural). \"Only a few\" berarti hanya beberapa, dan a few memang dipakai untuk kata benda jamak, jadi jawabannya pas: hanya beberapa kursi.",
+    "whyWrong": {
+      "Only a little.": "Artinya memang mirip, hanya sedikit, jadi terdengar menggoda. Tetapi a little dipakai untuk kata benda (noun) tak terhitung (uncountable), seperti water (air). Chairs (kursi) bisa dihitung, jadi yang dipakai a few.",
+      "Only on Mondays.": "\"Hanya pada hari Senin\" menjawab pertanyaan tentang waktu (when). Yang ditanyakan how many, yaitu berapa jumlah kursinya."
+    },
+    "context": "Di kantor: dua rekan menyiapkan ruang rapat."
+  },
+  {
+    "n": 2,
+    "h": "f89929cc175e12b0",
+    "concept": "quantifiers",
+    "format": "LISTEN",
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "say": "How much water does this machine use?",
+    "part": 2,
+    "options": [
+      "Not much, only two liters a day.",
+      "Not many, only two machines.",
+      "Not today, it's closed."
+    ],
+    "answer": "Not much, only two liters a day.",
+    "why": "How much menanyakan banyaknya sesuatu yang tak terhitung (uncountable), di sini water (air). Jawabannya \"Not much\" (tidak banyak), lalu diperjelas dengan takaran: dua liter sehari. Water sendiri tidak dihitung, yang dihitung adalah liternya.",
+    "whyWrong": {
+      "Not many, only two machines.": "Many dipakai untuk kata benda (noun) jamak (plural), dan jawaban ini menghitung mesin. Kata machine memang terdengar di pertanyaan, tetapi yang ditanyakan adalah banyaknya air yang dipakai satu mesin.",
+      "Not today, it's closed.": "\"Tidak hari ini, sedang tutup\" cocok untuk pertanyaan apakah sebuah tempat buka. Pertanyaan ini meminta banyaknya air, dan jawaban ini tidak menyebut jumlah apa pun."
+    },
+    "context": "Di pabrik: seorang pengunjung melihat sebuah mesin pencuci botol."
+  },
+  {
+    "n": 3,
+    "h": "caa5dcd3547ba870",
+    "concept": "quantifiers",
+    "format": "LISTEN",
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "say": "Do we have any batteries for the camera?",
+    "part": 2,
+    "options": [
+      "Yes, there are a few in the cabinet.",
+      "Yes, there is a little in the cabinet.",
+      "No, there are some on the shelf."
+    ],
+    "answer": "Yes, there are a few in the cabinet.",
+    "why": "Any di pertanyaan berarti kurang lebih \"apakah ada\". Batteries (baterai) adalah kata benda (noun) jamak (plural), jadi jawabannya memakai there are dan a few (beberapa). A few menekankan bahwa baterainya ada, sejalan dengan Yes.",
+    "whyWrong": {
+      "Yes, there is a little in the cabinet.": "Yes sudah menjawab pertanyaannya, tetapi \"there is a little\" dipakai untuk kata benda (noun) tak terhitung (uncountable), misalnya paint (cat). Baterai bisa dihitung, jadi bentuknya \"there are a few\".",
+      "No, there are some on the shelf.": "No berarti baterainya tidak ada, tetapi \"there are some\" (ada beberapa) berarti ada. Dua bagian jawaban ini bertentangan, jadi penanya tetap tidak tahu mana yang benar."
+    },
+    "context": "Di studio foto: seorang staf menyiapkan kamera untuk acara siang ini."
+  },
+  {
+    "n": 4,
+    "h": "21f7226b122587c8",
+    "concept": "quantifiers",
+    "format": "LISTEN",
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "say": "Does every room in the hotel have a balcony?",
+    "part": 2,
+    "options": [
+      "No, but most of them do.",
+      "Yes, but most of them don't.",
+      "Yes, every morning at nine."
+    ],
+    "answer": "No, but most of them do.",
+    "why": "Every room menanyakan apakah tiap kamar punya balkon, tanpa ada yang tertinggal. \"No, but most of them do\" berarti tidak semuanya, tetapi sebagian besar punya. No dan most sejalan, karena most (sebagian besar) masih menyisakan beberapa kamar tanpa balkon.",
+    "whyWrong": {
+      "Yes, but most of them don't.": "Yes berarti tiap kamar punya balkon, sedangkan \"most of them don't\" berarti sebagian besar kamar tidak punya. Keduanya tidak mungkin benar bersamaan. Karena yang ditanyakan every room, satu kamar tanpa balkon saja sudah membuat jawabannya No.",
+      "Yes, every morning at nine.": "Kata every terdengar lagi, tetapi di sini artinya \"setiap pagi pukul sembilan\", yaitu jadwal. Pertanyaannya tentang kamar mana yang punya balkon, bukan tentang waktu."
+    },
+    "context": "Di meja depan hotel: seorang tamu bertanya tentang kamar."
+  },
+  {
+    "n": 5,
+    "h": "a0837a8d525f5b47",
+    "concept": "quantifiers",
+    "format": "LISTEN",
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "say": "There is very little coffee in the kitchen.",
+    "part": 2,
+    "options": [
+      "I have a new bag in my office.",
+      "Good, so all the jars are full.",
+      "Yes, it's a very small kitchen."
+    ],
+    "answer": "I have a new bag in my office.",
+    "why": "\"Very little coffee\" berarti kopinya hampir habis. Little tanpa a menekankan bahwa jumlahnya kurang. Rekannya menanggapi kekurangan itu dengan menyebut kopi lain: ia punya satu kantong baru di ruangannya. Jawabannya tidak langsung, tetapi menyelesaikan masalahnya.",
+    "whyWrong": {
+      "Good, so all the jars are full.": "\"Semua stoplesnya penuh\" cocok bila kopinya banyak. Pembicara berkata very little, artinya kopinya sangat sedikit, jadi kesimpulan ini berlawanan dengan yang baru ia katakan.",
+      "Yes, it's a very small kitchen.": "Little memang bisa berarti kecil, misalnya \"a little box\". Tetapi di sini little berada di depan coffee, kata benda (noun) tak terhitung (uncountable), jadi artinya sedikit. Yang dibicarakan jumlah kopinya, bukan ukuran dapurnya."
+    },
+    "context": "Di kantor: dua rekan berbicara sebelum tamu datang."
+  },
+  {
+    "n": 6,
+    "h": "9ae85e72e704271a",
+    "concept": "quantifiers",
+    "format": "LISTEN",
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "say": "Which office has fewer employees, this one or the one in Osaka?",
+    "part": 2,
+    "options": [
+      "The one in Osaka. Only six people work there.",
+      "The one in Osaka. It has many more people.",
+      "Less than an hour by train."
+    ],
+    "answer": "The one in Osaka. Only six people work there.",
+    "why": "Fewer berarti lebih sedikit dan dipakai untuk kata benda (noun) jamak (plural) seperti employees (karyawan). Jawabannya harus menunjuk kantor yang karyawannya lebih sedikit. \"Only six people\" (hanya enam orang) mendukung pilihan Osaka.",
+    "whyWrong": {
+      "The one in Osaka. It has many more people.": "Awalnya sama-sama menunjuk Osaka, tetapi alasannya terbalik. \"Many more people\" berarti orangnya jauh lebih banyak, padahal yang dicari kantor dengan fewer employees, yaitu yang karyawannya lebih sedikit.",
+      "Less than an hour by train.": "Less terdengar dekat dengan fewer karena keduanya berarti lebih sedikit. Tetapi \"kurang dari satu jam naik kereta\" menjawab berapa lama perjalanannya (how long), bukan kantor mana (which office)."
+    },
+    "context": "Di kantor pusat: seorang tamu bertanya kepada manajer tentang dua kantor."
+  },
+  {
+    "n": 7,
+    "h": "658711f4dda87d1b",
+    "concept": "quantifiers",
+    "format": "LISTEN",
+    "prompt": "Where are most of the chairs?",
+    "options": [
+      "In the conference room",
+      "In the hallway",
+      "In the lobby",
+      "At the other hotel"
+    ],
+    "answer": "In the conference room",
+    "why": "Pria itu berkata, \"Most of the chairs are in the room now.\" Most berarti sebagian besar, dan \"the room\" menunjuk ke conference room yang baru ditanyakan wanita itu.",
+    "whyWrong": {
+      "In the hallway": "Lorong memang disebut, tetapi untuk sisanya: \"a few are still in the hallway\". A few berarti beberapa saja, sedangkan yang ditanyakan most, yaitu sebagian besar kursi.",
+      "In the lobby": "Lobi tidak disebut dalam percakapan. Kursinya ada di dua tempat: \"in the room\" dan \"in the hallway\".",
+      "At the other hotel": "Yang ada di hotel lain adalah proyektor: \"They are all at our other hotel\" diucapkan pria itu saat menjawab pertanyaan tentang projectors, bukan kursi."
+    },
+    "transkrip": [
+      "Woman: Good morning. My team has a meeting here at nine. Is the conference room ready?",
+      "Man: Almost. Most of the chairs are in the room now, but a few are still in the hallway.",
+      "Woman: All right. And do you have any projectors?",
+      "Man: I'm sorry, we have none in the building today. They are all at our other hotel.",
+      "Woman: That's fine. We have a small one with us. What about the drinks?",
+      "Man: There is a lot of tea, and each guest gets a bottle of water. But we have very little coffee this morning.",
+      "Woman: Then please bring some more coffee before ten. Many of my guests don't drink tea."
+    ]
+  },
+  {
+    "n": 8,
+    "h": "b1a3bcefc2d382d8",
+    "concept": "quantifiers",
+    "format": "LISTEN",
+    "prompt": "What does the man say about the projectors?",
+    "options": [
+      "The building doesn't have any today.",
+      "Only a few of them are in the building.",
+      "Each meeting room has one.",
+      "Most of them are very small."
+    ],
+    "answer": "The building doesn't have any today.",
+    "why": "Pria itu berkata, \"we have none in the building today\". None berarti tidak ada satu pun, jadi artinya sama dengan \"doesn't have any\" di pilihan ini. None sudah bermakna negatif sendiri, sedangkan any memerlukan kata negatif seperti doesn't.",
+    "whyWrong": {
+      "Only a few of them are in the building.": "\"Only a few\" berarti masih ada beberapa. Pria itu memakai none (tidak ada satu pun): \"we have none in the building today\".",
+      "Each meeting room has one.": "Each berarti tiap ruang rapat punya satu proyektor. Pria itu justru berkata, \"we have none in the building today\", jadi tidak ada ruang di gedung itu yang punya.",
+      "Most of them are very small.": "Kata small muncul saat wanita itu menyebut proyektor bawaannya: \"We have a small one with us.\" Pria itu tidak membahas ukuran proyektor hotel."
+    },
+    "transkrip": [
+      "Woman: Good morning. My team has a meeting here at nine. Is the conference room ready?",
+      "Man: Almost. Most of the chairs are in the room now, but a few are still in the hallway.",
+      "Woman: All right. And do you have any projectors?",
+      "Man: I'm sorry, we have none in the building today. They are all at our other hotel.",
+      "Woman: That's fine. We have a small one with us. What about the drinks?",
+      "Man: There is a lot of tea, and each guest gets a bottle of water. But we have very little coffee this morning.",
+      "Woman: Then please bring some more coffee before ten. Many of my guests don't drink tea."
+    ]
+  },
+  {
+    "n": 9,
+    "h": "e527cc7eb424cb5c",
+    "concept": "quantifiers",
+    "format": "LISTEN",
+    "prompt": "What does the hotel have only a small amount of this morning?",
+    "options": [
+      "Coffee",
+      "Tea",
+      "Water",
+      "Fruit juice"
+    ],
+    "answer": "Coffee",
+    "why": "Pria itu berkata, \"we have very little coffee this morning\". Very little berarti sangat sedikit, sama maknanya dengan \"only a small amount of\". Keduanya dipakai di sini karena coffee adalah kata benda (noun) tak terhitung (uncountable).",
+    "whyWrong": {
+      "Tea": "Teh justru banyak: \"There is a lot of tea.\" A lot of berarti banyak, kebalikan dari a small amount of.",
+      "Water": "Tentang air, pria itu berkata, \"each guest gets a bottle of water\". Each berarti tiap tamu mendapat satu botol, jadi airnya tidak disebut kurang.",
+      "Fruit juice": "Jus buah tidak disebut. Minuman yang dibahas pria itu hanya tea, water, dan coffee."
+    },
+    "transkrip": [
+      "Woman: Good morning. My team has a meeting here at nine. Is the conference room ready?",
+      "Man: Almost. Most of the chairs are in the room now, but a few are still in the hallway.",
+      "Woman: All right. And do you have any projectors?",
+      "Man: I'm sorry, we have none in the building today. They are all at our other hotel.",
+      "Woman: That's fine. We have a small one with us. What about the drinks?",
+      "Man: There is a lot of tea, and each guest gets a bottle of water. But we have very little coffee this morning.",
+      "Woman: Then please bring some more coffee before ten. Many of my guests don't drink tea."
+    ]
+  }
+]
