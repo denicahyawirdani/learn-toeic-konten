@@ -1,0 +1,428 @@
+[
+  {
+    "n": 1,
+    "h": "cb82f6066619d71a",
+    "concept": "compoundnouns",
+    "format": "MCQ",
+    "prompt": "The ____ is young, and she knows every street in the city.",
+    "options": [
+      "bus driver",
+      "driver bus",
+      "buses driver"
+    ],
+    "answer": "bus driver",
+    "why": "She menunjuk orang, jadi driver (sopir) menamai orangnya dan ada di kanan. Bus memberi tahu kendaraan yang ia kemudikan.",
+    "whyWrong": {
+      "driver bus": "Bus di kanan membuat gabungan ini terdengar seperti sejenis bus. Kata she dan knows (tahu) menunjukkan bahwa yang dibicarakan orang.",
+      "buses driver": "Bus di sini hanya menyebut jenis sopirnya, bukan menghitung kendaraan. Bentuk jamak (plural) buses tidak dibutuhkan di posisi itu."
+    },
+    "context": "Di halte: seorang penumpang memuji orang yang mengantarnya tiap pagi."
+  },
+  {
+    "n": 2,
+    "h": "a20455ff5ab9769b",
+    "concept": "compoundnouns",
+    "format": "MCQ",
+    "prompt": "Kalimat mana yang membicarakan sebuah toko?",
+    "options": [
+      "This is a flower shop.",
+      "This is a shop window.",
+      "This is a shop assistant."
+    ],
+    "answer": "This is a flower shop.",
+    "why": "Di \"flower shop\", kata paling kanan adalah shop (toko), jadi bendanya toko. Flower (bunga) menyebut apa yang dijual di sana.",
+    "whyWrong": {
+      "This is a shop window.": "Kata paling kanannya window, jadi bendanya jendela. Shop hanya memberi tahu jendela apa, yaitu jendela toko.",
+      "This is a shop assistant.": "Kata paling kanannya assistant, jadi yang dibicarakan orang, yaitu pegawai yang melayani di toko. Shop hanya menyebut tempat kerjanya."
+    },
+    "context": "Di kelas bahasa: seorang pengajar menunjukkan tiga foto."
+  },
+  {
+    "n": 3,
+    "h": "fdd2b9390940ce85",
+    "concept": "compoundnouns",
+    "format": "MCQ",
+    "prompt": "I pay with my ____ at the supermarket.",
+    "options": [
+      "bank card",
+      "card bank",
+      "banks card"
+    ],
+    "answer": "bank card",
+    "why": "Yang dipakai membayar adalah kartu, jadi card (kartu) ada di kanan. Bank di depannya memberi tahu kartu jenis apa.",
+    "whyWrong": {
+      "card bank": "Urutannya mengikuti \"kartu bank\" dalam bahasa Indonesia. Karena bank ada di kanan, gabungan ini terdengar seperti sejenis bank, padahal orang tidak membayar dengan sebuah bank.",
+      "banks card": "Bank di sini hanya menyebut jenis kartunya, bukan menghitung bank. Kata penjelas seperti ini umumnya tanpa -s."
+    },
+    "context": "Di antrean kasir: seorang pembeli menjawab pertanyaan temannya."
+  },
+  {
+    "n": 4,
+    "h": "640af4bf80ca4b4b",
+    "concept": "compoundnouns",
+    "format": "MCQ",
+    "prompt": "The ____ is on page three of the newspaper.",
+    "options": [
+      "market report",
+      "report market",
+      "markets report"
+    ],
+    "answer": "market report",
+    "why": "Yang dimuat di halaman tiga adalah laporan, jadi report (laporan) ada di kanan. Market (pasar) memberi tahu isi laporannya.",
+    "whyWrong": {
+      "report market": "Market di kanan membuat gabungan ini terdengar seperti sejenis pasar. Pasar tidak dimuat di halaman koran, sedangkan laporan tentang pasar bisa.",
+      "markets report": "Market di sini hanya menyebut isi laporannya, bukan menghitung pasar. Kata penjelas seperti ini umumnya tanpa -s."
+    },
+    "context": "Di ruang istirahat: seorang pedagang bertanya kepada rekannya."
+  },
+  {
+    "n": 5,
+    "h": "a7764a2631e3cce8",
+    "concept": "compoundnouns",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"The waiter has a menu dinner for the guests.\"",
+    "options": [
+      "a menu dinner",
+      "The waiter",
+      "has",
+      "for the guests"
+    ],
+    "answer": "a menu dinner",
+    "why": "Yang dibawa pelayan itu adalah menu, yaitu daftar makanan untuk makan malam. Bendanya menu, jadi menu diletakkan di kanan: \"a dinner menu\".",
+    "whyWrong": {
+      "The waiter": "The waiter menamai pelayan yang membawa menu itu. Bagian ini benar.",
+      "has": "Has cocok dengan the waiter, yang hanya satu orang. Bagian ini benar.",
+      "for the guests": "Guests memakai -s karena tamunya lebih dari satu, dan for berarti untuk. Bagian ini benar."
+    },
+    "context": "Di restoran hotel: seorang kepala pelayan memeriksa pesan rekannya."
+  },
+  {
+    "n": 6,
+    "h": "faee7b3250585bf1",
+    "concept": "compoundnouns",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: laporan anggaran itu pendek.",
+    "options": [
+      "The budget report is short.",
+      "The report budget is short.",
+      "The budgets report is short."
+    ],
+    "answer": "The budget report is short.",
+    "why": "Yang pendek adalah laporannya, jadi report ada di kanan. Budget (anggaran) memberi tahu isi laporannya, dan is dipakai karena laporannya satu.",
+    "whyWrong": {
+      "The report budget is short.": "Budget di kanan membuat kalimat ini membicarakan sejenis anggaran. Yang dimaksud pendek adalah laporannya, jadi report yang seharusnya di kanan.",
+      "The budgets report is short.": "Budget di sini hanya menyebut isi laporannya, bukan menghitung anggaran. Kata penjelas di depan seperti ini umumnya tanpa -s."
+    },
+    "context": "Di kantor yayasan: seorang bendahara mengirim pesan kepada ketuanya."
+  },
+  {
+    "n": 7,
+    "h": "65fa46daddb77eb6",
+    "concept": "compoundnouns",
+    "format": "WHY",
+    "prompt": "Kenapa \"kamera keamanan\" dalam bahasa Inggris adalah \"security camera\", bukan \"camera security\"?",
+    "options": [
+      "Karena bendanya kamera, jadi camera diletakkan di kanan",
+      "Karena security lebih panjang daripada camera",
+      "Karena camera tidak pernah menjadi kata pertama"
+    ],
+    "answer": "Karena bendanya kamera, jadi camera diletakkan di kanan",
+    "why": "Security (keamanan) menjawab \"kamera untuk apa?\", sedangkan camera menamai bendanya. Dalam gabungan dua kata benda (noun) bahasa Inggris, kata yang menamai bendanya umumnya di kanan.",
+    "whyWrong": {
+      "Karena security lebih panjang daripada camera": "Panjang kata tidak mengatur urutan. Contohnya \"job interview\": kata yang lebih panjang, interview, justru di belakang.",
+      "Karena camera tidak pernah menjadi kata pertama": "Camera bisa menjadi kata pertama bila ia menyebut jenisnya, misalnya \"a camera shop\" (toko kamera). Di sini camera menamai bendanya, jadi letaknya di belakang."
+    },
+    "context": "Di ruang pengawas gedung: seorang teknisi menulis label alat."
+  },
+  {
+    "n": 8,
+    "h": "f2e5e99590b8ac7e",
+    "concept": "compoundnouns",
+    "format": "MCQ",
+    "prompt": "Three ____ are in front of the office.",
+    "options": [
+      "company cars",
+      "companies car",
+      "cars company"
+    ],
+    "answer": "company cars",
+    "why": "Yang berjumlah tiga dan berada di depan kantor adalah mobil, jadi car ada di kanan dengan -s. Company menyebut mobil jenis apa, yaitu mobil yang disediakan perusahaan.",
+    "whyWrong": {
+      "companies car": "Three menghitung mobilnya, tetapi di sini company yang dibuat jamak (plural). Car yang menamai bendanya justru berbentuk untuk satu mobil.",
+      "cars company": "Company di kanan membuat gabungan ini menamai perusahaan, dan bentuknya hanya untuk satu. Itu tidak cocok dengan three dan are."
+    },
+    "context": "Di pos penjagaan: seorang satpam melapor lewat radio."
+  },
+  {
+    "n": 9,
+    "h": "eb4a7747970827e6",
+    "concept": "compoundnouns",
+    "format": "MCQ",
+    "prompt": "The room has ten ____ for the new workers.",
+    "options": [
+      "office desks",
+      "offices desks",
+      "office desk"
+    ],
+    "answer": "office desks",
+    "why": "Ten menghitung mejanya, jadi desk mendapat -s. Office tetap tanpa -s karena hanya menyebut jenis mejanya.",
+    "whyWrong": {
+      "offices desks": "Desks sudah menunjukkan bahwa mejanya banyak. Office tidak menghitung kantor di sini, jadi umumnya tidak ikut diberi -s.",
+      "office desk": "Desk tanpa -s hanya menunjuk satu meja. Sesudah ten dibutuhkan bentuk jamak (plural, lebih dari satu)."
+    },
+    "context": "Di lantai yang baru direnovasi: seorang manajer menunjukkan ruangan kepada tamu."
+  },
+  {
+    "n": 10,
+    "h": "46cbe3c808406389",
+    "concept": "compoundnouns",
+    "format": "MCQ",
+    "prompt": "There is ____ above the door.",
+    "options": [
+      "an exit sign",
+      "a exit sign",
+      "an exits sign"
+    ],
+    "answer": "an exit sign",
+    "why": "Sign (tanda) menamai bendanya, dan exit (pintu keluar) menyebut tanda apa. Karena kata tepat sesudahnya exit, yang diawali bunyi vokal, dipakai an.",
+    "whyWrong": {
+      "a exit sign": "Bendanya sign, yang tidak diawali bunyi vokal, jadi a terasa cocok. Tetapi a atau an mengikuti bunyi kata yang tepat sesudahnya, yaitu exit.",
+      "an exits sign": "An sudah tepat, tetapi exit hanya menyebut jenis tandanya. Kata penjelas seperti ini umumnya tanpa -s."
+    },
+    "context": "Di bioskop: seorang petugas membantu penonton di ruang yang gelap."
+  },
+  {
+    "n": 11,
+    "h": "3db9ba86901563fb",
+    "concept": "compoundnouns",
+    "format": "MCQ",
+    "prompt": "The ____ are at the main office every Monday.",
+    "options": [
+      "store managers",
+      "stores manager",
+      "managers store"
+    ],
+    "answer": "store managers",
+    "why": "Are menunjukkan lebih dari satu orang. Manager menamai orangnya, jadi ada di kanan dengan -s, sedangkan store menyebut tempat yang mereka kelola.",
+    "whyWrong": {
+      "stores manager": "Tokonya mungkin banyak, tetapi store di sini hanya menyebut jenis manajernya. Manager tanpa -s hanya menunjuk satu orang, jadi tidak cocok dengan are.",
+      "managers store": "Store di kanan membuat gabungan ini menamai sebuah toko. Satu toko tidak cocok dengan are, dan toko juga tidak datang ke kantor pusat."
+    },
+    "context": "Di kantor pusat: seorang resepsionis menjelaskan jadwal kunjungan."
+  },
+  {
+    "n": 12,
+    "h": "c3ef14611161da6c",
+    "concept": "compoundnouns",
+    "format": "MCQ",
+    "prompt": "Di papan toko tertulis \"Customer Service Desk\". Tempat apa itu?",
+    "options": [
+      "Meja untuk layanan pelanggan",
+      "Layanan untuk membeli meja",
+      "Pelanggan yang menunggu di meja"
+    ],
+    "answer": "Meja untuk layanan pelanggan",
+    "why": "Walau gabungannya tiga kata, bendanya tetap kata paling kanan: desk (meja). Customer service (layanan pelanggan) di depannya memberi tahu kegunaan meja itu.",
+    "whyWrong": {
+      "Layanan untuk membeli meja": "Service memang berarti layanan, tetapi letaknya di tengah, jadi ia ikut menyebut jenisnya. Kata paling kanan desk menamai tempatnya.",
+      "Pelanggan yang menunggu di meja": "Customer disebut paling depan, jadi mudah dikira pokoknya. Kata itu hanya menjelaskan service, sedangkan yang dinamai papan itu adalah desk."
+    },
+    "context": "Di toko elektronik: seorang pembeli mencari tempat bertanya."
+  },
+  {
+    "n": 13,
+    "h": "521183f9847d7a9f",
+    "concept": "compoundnouns",
+    "format": "WHY",
+    "prompt": "Kenapa \"a clothes store\" benar walau clothes memakai -s dan tokonya satu?",
+    "options": [
+      "Karena clothes berarti pakaian dan memang biasa ditulis dengan -s",
+      "Karena tokonya menjual lebih dari satu merek",
+      "Karena semua kata di depan store memakai -s"
+    ],
+    "answer": "Karena clothes berarti pakaian dan memang biasa ditulis dengan -s",
+    "why": "Kata di depan umumnya tanpa -s, misalnya \"toy store\". Clothes termasuk beberapa kata yang berbeda: untuk arti pakaian, bentuk yang lazim memang clothes. Jumlah tokonya terlihat dari a dan store.",
+    "whyWrong": {
+      "Karena tokonya menjual lebih dari satu merek": "Jumlah merek tidak memengaruhi bentuk katanya. Toko dengan satu merek pun tetap disebut \"a clothes store\".",
+      "Karena semua kata di depan store memakai -s": "Kebanyakan kata di depan store justru tanpa -s, misalnya \"shoe store\" dan \"toy store\". Clothes adalah salah satu kata yang berbeda dari pola itu."
+    },
+    "context": "Di pusat perbelanjaan: seorang pegawai memeriksa papan nama."
+  },
+  {
+    "n": 14,
+    "h": "ab1bec0e179917ed",
+    "concept": "compoundnouns",
+    "format": "WHY",
+    "prompt": "Kenapa \"a new office building\" memakai a, tetapi \"an empty office building\" memakai an?",
+    "options": [
+      "Karena kata tepat sesudahnya berbeda: new tidak diawali bunyi vokal, empty diawali bunyi vokal",
+      "Karena gedung yang kosong lebih dari satu",
+      "Karena office hanya dihitung di gabungan yang kedua"
+    ],
+    "answer": "Karena kata tepat sesudahnya berbeda: new tidak diawali bunyi vokal, empty diawali bunyi vokal",
+    "why": "Kedua gabungan sama-sama menamai satu building (gedung). Yang berbeda hanya kata tepat sesudah a atau an: new diawali bunyi n, empty diawali bunyi vokal e. Bunyi itulah yang menentukan pilihannya.",
+    "whyWrong": {
+      "Karena gedung yang kosong lebih dari satu": "An juga berarti satu, sama seperti a. Building tanpa -s menunjukkan bahwa gedungnya memang hanya satu.",
+      "Karena office hanya dihitung di gabungan yang kedua": "Office punya tugas yang sama di kedua gabungan, yaitu menyebut jenis gedungnya. Karena tidak langsung sesudah a atau an, bunyinya tidak menentukan pilihan itu."
+    },
+    "context": "Di kantor properti: dua agen menulis iklan gedung."
+  },
+  {
+    "n": 15,
+    "h": "64279b5d2f92cc67",
+    "concept": "compoundnouns",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"The guide has ten tickets museum for the group.\"",
+    "options": [
+      "ten tickets museum",
+      "The guide",
+      "has",
+      "for the group"
+    ],
+    "answer": "ten tickets museum",
+    "why": "Yang dibawa pemandu itu adalah sepuluh tiket, jadi tickets diletakkan di kanan. Museum menyebut tiket untuk apa: \"ten museum tickets\".",
+    "whyWrong": {
+      "The guide": "The guide menamai pemandu yang membawa tiket itu. Bagian ini benar.",
+      "has": "Has cocok dengan the guide, yang hanya satu orang. Bagian ini benar.",
+      "for the group": "The group menamai rombongan yang akan menerima tiketnya, dan for berarti untuk. Bagian ini benar."
+    },
+    "context": "Di kantor wisata: seorang pegawai membaca ulang catatannya."
+  },
+  {
+    "n": 16,
+    "h": "b862f3c1135cce7c",
+    "concept": "compoundnouns",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"The hotel has a office manager from Japan.\"",
+    "options": [
+      "a office manager",
+      "The hotel",
+      "has",
+      "from Japan"
+    ],
+    "answer": "a office manager",
+    "why": "Kata tepat sesudah a di sini adalah office, yang diawali bunyi vokal, jadi yang dipakai an: \"an office manager\". Manager memang diawali bunyi m, tetapi letaknya tidak langsung sesudahnya.",
+    "whyWrong": {
+      "The hotel": "The hotel menamai tempat orang itu bekerja. Bagian ini benar.",
+      "has": "Has cocok dengan the hotel yang hanya satu. Bagian ini benar.",
+      "from Japan": "From Japan menyebut asal orangnya, dan nama negara Japan ditulis tanpa the. Bagian ini benar."
+    },
+    "context": "Di bagian humas: seorang staf memeriksa berita pendek untuk situs web."
+  },
+  {
+    "n": 17,
+    "h": "445784c6a163db31",
+    "concept": "compoundnouns",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: tim penjualan itu kecil.",
+    "options": [
+      "The sales team is small.",
+      "The team sales is small.",
+      "The sales teams is small."
+    ],
+    "answer": "The sales team is small.",
+    "why": "Yang kecil adalah timnya, jadi team (tim) ada di kanan. Sales (penjualan) menyebut bidangnya dan biasa memakai -s. Karena timnya satu, kata kerjanya is.",
+    "whyWrong": {
+      "The team sales is small.": "Urutan ini menerjemahkan \"tim penjualan\" kata demi kata. Dalam gabungan bahasa Inggris, kata yang menamai bendanya umumnya di kanan, jadi team diletakkan sesudah sales.",
+      "The sales teams is small.": "Teams adalah bentuk jamak (plural, lebih dari satu), sedangkan kalimat yang dimaksud menyebut satu tim. Bentuk itu juga tidak cocok dengan is."
+    },
+    "context": "Di perusahaan rintisan: seorang pendiri menjawab pertanyaan investor."
+  },
+  {
+    "n": 18,
+    "h": "b0e7494b64371c49",
+    "concept": "compoundnouns",
+    "format": "MCQ",
+    "prompt": "She is a very ____ worker: she writes ten reports every day.",
+    "options": [
+      "productive",
+      "product",
+      "productively"
+    ],
+    "answer": "productive",
+    "why": "Menulis sepuluh laporan setiap hari berarti hasil kerjanya banyak. Productive (produktif) adalah kata sifat (adjective) yang menggambarkan pekerjanya, dan very menguatkannya.",
+    "whyWrong": {
+      "product": "Product adalah kata benda (noun) yang berarti produk. Ia bisa menyebut jenis, misalnya \"product catalog\", tetapi very di sini membutuhkan kata yang menggambarkan orangnya.",
+      "productively": "Productively adalah kata keterangan (adverb) yang menjelaskan cara bekerja, misalnya \"She works productively\". Di depan worker dibutuhkan kata yang menggambarkan orangnya."
+    },
+    "context": "Di rapat penilaian: seorang kepala bagian memuji bawahannya."
+  },
+  {
+    "n": 19,
+    "h": "dfecf0935e0f5828",
+    "concept": "compoundnouns",
+    "format": "MCQ",
+    "prompt": "The ____ of this country is strong, and many people have jobs.",
+    "options": [
+      "economy",
+      "economic",
+      "economical"
+    ],
+    "answer": "economy",
+    "why": "Sesudah the dan sebelum of dibutuhkan kata yang menamai sesuatu, dan hal itu sedang kuat. Economy (perekonomian) adalah kata benda (noun) yang mengisi posisi itu.",
+    "whyWrong": {
+      "economic": "Economic adalah kata sifat (adjective), jadi biasanya diikuti benda yang dijelaskannya, misalnya \"the economic report\". Di sini sesudah titik kosong langsung ada of.",
+      "economical": "Economical adalah kata sifat (adjective) yang berarti hemat, misalnya \"an economical car\". Posisi ini membutuhkan nama hal yang kuat, bukan gambaran tentang hematnya."
+    },
+    "context": "Di seminar bisnis: seorang pembicara membuka presentasinya."
+  },
+  {
+    "n": 20,
+    "h": "aba02a17f9b75279",
+    "concept": "compoundnouns",
+    "format": "WHY",
+    "prompt": "Kenapa \"peraturan keselamatan\" adalah \"safety regulations\", bukan \"safely regulations\"?",
+    "options": [
+      "Karena safety kata benda yang bisa menyebut bidangnya, sedangkan safely kata keterangan yang menjelaskan cara",
+      "Karena safely hanya dipakai untuk satu peraturan",
+      "Karena safely berarti berbahaya"
+    ],
+    "answer": "Karena safety kata benda yang bisa menyebut bidangnya, sedangkan safely kata keterangan yang menjelaskan cara",
+    "why": "Di depan regulations (peraturan) dibutuhkan kata yang menjawab \"peraturan tentang apa?\". Safety (keselamatan) adalah kata benda (noun), jadi bisa menyebut bidang itu. Safely (dengan aman) adalah kata keterangan (adverb), misalnya \"They drive safely\".",
+    "whyWrong": {
+      "Karena safely hanya dipakai untuk satu peraturan": "Bentuk safely tidak berubah menurut jumlah bendanya. Satu peraturan pun disebut \"a safety regulation\", karena yang dibutuhkan kata benda (noun).",
+      "Karena safely berarti berbahaya": "Safely berarti dengan aman, jadi artinya bukan berbahaya. Masalahnya ada pada tugasnya: kata ini menjelaskan cara melakukan sesuatu, bukan bidang peraturan."
+    },
+    "context": "Di perusahaan pelayaran: seorang penerjemah memeriksa judul dokumen."
+  },
+  {
+    "n": 21,
+    "h": "480733cdd28d6d32",
+    "concept": "compoundnouns",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"The workers have safely helmets for the visitors.\"",
+    "options": [
+      "safely helmets",
+      "The workers",
+      "have",
+      "the visitors"
+    ],
+    "answer": "safely helmets",
+    "why": "Helm itu dipakai untuk keselamatan, jadi di depan helmets dibutuhkan kata benda (noun) yang menyebut jenisnya, yaitu safety: \"safety helmets\". Safely adalah kata keterangan (adverb) yang menjelaskan cara melakukan sesuatu.",
+    "whyWrong": {
+      "The workers": "Workers memakai -s karena pekerjanya lebih dari satu, dan the menunjuk pekerja tertentu. Bagian ini benar.",
+      "have": "Have cocok dengan the workers yang lebih dari satu orang. Bagian ini benar.",
+      "the visitors": "The visitors menamai orang yang akan memakai helm itu. Bagian ini benar."
+    },
+    "context": "Di kantor proyek: seorang pengawas memeriksa pesan sebelum kunjungan."
+  },
+  {
+    "n": 22,
+    "h": "6a12ab11ecc6cc2b",
+    "concept": "compoundnouns",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: kedua manajer toko sepatu itu ada di kantor.",
+    "options": [
+      "The two shoe store managers are in the office.",
+      "The two shoes store managers are in the office.",
+      "The two shoe stores manager are in the office."
+    ],
+    "answer": "The two shoe store managers are in the office.",
+    "why": "Two menghitung orangnya, jadi managers ada di paling kanan dengan -s. Shoe store (toko sepatu) di depannya menyebut tempat yang mereka kelola, dan kedua kata itu tetap tanpa -s.",
+    "whyWrong": {
+      "The two shoes store managers are in the office.": "Managers sudah menunjukkan jumlah orangnya. Shoe hanya menyebut jenis tokonya, dan bentuk yang lazim di depan store adalah shoe tanpa -s.",
+      "The two shoe stores manager are in the office.": "Tanda -s dipasang di store, padahal yang berjumlah dua adalah manajernya. Manager sebagai kata yang menamai orangnya yang membutuhkan -s."
+    },
+    "context": "Di kantor pusat: seorang asisten menjawab telepon dari pemasok."
+  }
+]
