@@ -1,0 +1,214 @@
+[
+  {
+    "n": 1,
+    "h": "3cc1f836ce26bd65",
+    "concept": "countability",
+    "format": "LISTEN",
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "options": [
+      "Five pieces, all from our group.",
+      "It's in front of the hotel.",
+      "The driver is from Canada."
+    ],
+    "answer": "Five pieces, all from our group.",
+    "why": "How much menanyakan jumlah. Luggage (barang bawaan) adalah kata benda tak terhitung (uncountable noun), jadi jumlahnya disebut lewat satuan (unit): five pieces, singkatan dari five pieces of luggage. Tanggapan ini menyebut jumlah barang di mobil.",
+    "whyWrong": {
+      "It's in front of the hotel.": "Tanggapan ini memberi tempat, seolah pertanyaannya \"Where is the van?\". Kata van memang terdengar di pertanyaan, tetapi yang ditanyakan jumlah luggage (barang bawaan).",
+      "The driver is from Canada.": "Tanggapan ini memberi asal pengemudi. Pengemudi terasa dekat dengan kata van, tetapi jumlah barang bawaannya tetap belum disebut."
+    },
+    "context": "Di area parkir: dua petugas tur bersiap berangkat.",
+    "say": "How much luggage is in the van?",
+    "part": 2
+  },
+  {
+    "n": 2,
+    "h": "7da95498fd22cf6e",
+    "concept": "countability",
+    "format": "LISTEN",
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "options": [
+      "No, it's next to the elevator.",
+      "At nine in the morning.",
+      "The truck is very fast."
+    ],
+    "answer": "No, it's next to the elevator.",
+    "why": "Pertanyaannya menanyakan letak peralatan: di truk atau tidak. \"No, it's next to the elevator\" menjawab tidak, lalu memberi letak yang benar. Equipment (peralatan) adalah kata benda tak terhitung (uncountable noun), jadi pasangannya is dan it, walau alatnya bisa banyak.",
+    "whyWrong": {
+      "At nine in the morning.": "Tanggapan ini memberi jam, cocok untuk pertanyaan When. Di sini yang ditanyakan letak peralatan, bukan waktunya.",
+      "The truck is very fast.": "Kata truck diulang, jadi terdengar nyambung. Tetapi kalimat ini membahas kecepatan truk dan tidak memberi tahu letak peralatannya."
+    },
+    "context": "Di gedung kantor: dua pegawai menyiapkan lantai baru.",
+    "say": "Is the new equipment in the truck?",
+    "part": 2
+  },
+  {
+    "n": 3,
+    "h": "b91c036278479680",
+    "concept": "countability",
+    "format": "LISTEN",
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "options": [
+      "Just one piece: speak slowly.",
+      "The new guides are on the second bus.",
+      "It's a good price for two people."
+    ],
+    "answer": "Just one piece: speak slowly.",
+    "why": "Penanya meminta saran, dan \"speak slowly\" (bicaralah pelan-pelan) adalah sebuah saran. Advice (saran) adalah kata benda tak terhitung (uncountable noun), jadi satu saran disebut dengan satuan (unit): one piece of advice. Di tanggapan ini of advice tidak diulang karena sudah jelas dari pertanyaannya.",
+    "whyWrong": {
+      "The new guides are on the second bus.": "Kata new guides diulang, tetapi kalimat ini memberi tahu letak para pemandu. Tidak ada saran di dalamnya.",
+      "It's a good price for two people.": "Bunyi price mirip advice, jadi mudah tertukar. Artinya harga, sedangkan penanya meminta saran."
+    },
+    "context": "Di biro perjalanan: dua pegawai berbicara sebelum tur pagi.",
+    "say": "Do you have any advice for the new guides?",
+    "part": 2
+  },
+  {
+    "n": 4,
+    "h": "1779111575a61d4a",
+    "concept": "countability",
+    "format": "LISTEN",
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "options": [
+      "No, they're on the counter.",
+      "The drawer is made of wood.",
+      "At the end of the month."
+    ],
+    "answer": "No, they're on the counter.",
+    "why": "Pertanyaannya menanyakan letak gunting. \"No, they're on the counter\" menjawab tidak, lalu memberi letaknya. Scissors (gunting) umumnya berbentuk jamak (plural) walau alatnya satu, jadi pasangannya are dan they.",
+    "whyWrong": {
+      "The drawer is made of wood.": "Kata drawer diulang, tetapi kalimat ini membahas bahan lacinya. Letak gunting tetap tidak diketahui.",
+      "At the end of the month.": "Tanggapan ini memberi waktu, cocok untuk pertanyaan When. Yang ditanyakan di sini letak gunting."
+    },
+    "context": "Di toko bunga: seorang pegawai membungkus pesanan pelanggan.",
+    "say": "Are the scissors in the drawer?",
+    "part": 2
+  },
+  {
+    "n": 5,
+    "h": "31c1710273d603ee",
+    "concept": "countability",
+    "format": "LISTEN",
+    "prompt": "Dengarkan, lalu pilih kalimat yang kamu dengar.",
+    "options": [
+      "There is some glass on the floor near the window.",
+      "There is a glass on the floor near the window."
+    ],
+    "answer": "There is some glass on the floor near the window.",
+    "why": "Yang terdengar some glass, bukan a glass. Some glass berarti sejumlah kaca, misalnya pecahan kaca. Di makna ini glass adalah kata benda tak terhitung (uncountable noun), jadi dipakai some dan bukan a.",
+    "whyWrong": {
+      "There is a glass on the floor near the window.": "Bedanya satu kata kecil: di sini a, sedangkan yang terdengar some. A glass berarti sebuah gelas, yaitu kata benda terhitung (countable noun). Kalimatnya benar, tetapi artinya lain dan bukan yang diucapkan."
+    },
+    "context": "Di kafe: seorang pegawai berbicara dengan petugas kebersihan.",
+    "say": "There is some glass on the floor near the window.",
+    "part": 2
+  },
+  {
+    "n": 6,
+    "h": "8e2f7597b4537cc1",
+    "concept": "countability",
+    "format": "LISTEN",
+    "prompt": "Dengarkan, lalu pilih kalimat yang kamu dengar.",
+    "options": [
+      "The machinery at this bakery is expensive.",
+      "The machines at this bakery are expensive."
+    ],
+    "answer": "The machinery at this bakery is expensive.",
+    "why": "Ada dua petunjuk bunyi: machinery dan is. Machinery (mesin-mesin) menamai kumpulan mesin dan termasuk kata benda tak terhitung (uncountable noun), jadi tanpa -s penanda jamak (plural) dan kata kerjanya (verb) is.",
+    "whyWrong": {
+      "The machines at this bakery are expensive.": "Artinya hampir sama dan kalimatnya benar, tetapi yang terdengar machinery dan is. Machines adalah bentuk jamak (plural) dari machine, kata benda terhitung (countable noun), jadi pasangannya are."
+    },
+    "context": "Di toko roti: pemilik berbicara dengan seorang tamu.",
+    "say": "The machinery at this bakery is expensive.",
+    "part": 2
+  },
+  {
+    "n": 7,
+    "h": "017250efdb91cdbc",
+    "concept": "countability",
+    "format": "LISTEN",
+    "prompt": "How many pieces of furniture are still in the truck?",
+    "options": [
+      "Three",
+      "One",
+      "Two",
+      "Five"
+    ],
+    "answer": "Three",
+    "why": "Di truk ada \"a long table\" dan \"two chairs\". Furniture (perabot) menamai kumpulan yang mencakup meja dan kursi. Kata ini tak terhitung (uncountable), jadi yang dihitung satuannya (unit), yaitu piece: satu meja dan dua kursi berjumlah three pieces of furniture.",
+    "whyWrong": {
+      "One": "Satu itu baru mejanya, \"a long table\". Perempuan itu juga menyebut \"two chairs\", dan kursi termasuk furniture (perabot).",
+      "Two": "Dua itu baru kursinya, \"two chairs\". Meja di truk, \"a long table\", juga satu piece of furniture (satu perabot).",
+      "Five": "Lima didapat bila dua rak buku ikut dihitung. Padahal \"The two bookcases are by the window now\", jadi keduanya sudah tidak di truk."
+    },
+    "transkrip": [
+      "Woman: Good morning. The meeting room is almost ready. The two bookcases are by the window now.",
+      "Man: Great. Is there any more furniture in the truck?",
+      "Woman: Yes. There is a long table, and there are two chairs.",
+      "Man: OK. And the sound equipment? Is it here?",
+      "Woman: One microphone is on the shelf here. The other pieces are still at the warehouse.",
+      "Man: I see. What about the walls? The color is very dark.",
+      "Woman: The designer is in the lobby. She has two suggestions about the new color.",
+      "Man: Good. I want to hear those suggestions before lunch."
+    ]
+  },
+  {
+    "n": 8,
+    "h": "ef2285fc0116d026",
+    "concept": "countability",
+    "format": "LISTEN",
+    "prompt": "What is true about the sound equipment?",
+    "options": [
+      "One piece is in the room now.",
+      "All of it is in the truck.",
+      "It is by the window.",
+      "All of it is at the warehouse."
+    ],
+    "answer": "One piece is in the room now.",
+    "why": "Perempuan itu berkata \"One microphone is on the shelf here\". Mikrofon adalah satu bagian dari sound equipment (peralatan suara). Equipment tak terhitung (uncountable), jadi satu alat disebut dengan satuan (unit): one piece of equipment.",
+    "whyWrong": {
+      "All of it is in the truck.": "Untuk isi truk, perempuan itu menyebut \"a long table\" dan \"two chairs\". Keduanya perabot, dan tidak ada peralatan suara yang disebut di sana.",
+      "It is by the window.": "Yang ada di dekat jendela adalah rak buku: \"The two bookcases are by the window now\". Kalimat itu tidak membahas peralatan suara.",
+      "All of it is at the warehouse.": "Gudang memang disebut, tetapi kalimatnya \"The other pieces are still at the warehouse\". Kata other (yang lain) menandakan bahwa yang dibahas bukan semuanya."
+    },
+    "transkrip": [
+      "Woman: Good morning. The meeting room is almost ready. The two bookcases are by the window now.",
+      "Man: Great. Is there any more furniture in the truck?",
+      "Woman: Yes. There is a long table, and there are two chairs.",
+      "Man: OK. And the sound equipment? Is it here?",
+      "Woman: One microphone is on the shelf here. The other pieces are still at the warehouse.",
+      "Man: I see. What about the walls? The color is very dark.",
+      "Woman: The designer is in the lobby. She has two suggestions about the new color.",
+      "Man: Good. I want to hear those suggestions before lunch."
+    ]
+  },
+  {
+    "n": 9,
+    "h": "824c59f5d172301c",
+    "concept": "countability",
+    "format": "LISTEN",
+    "prompt": "What does the man want from the designer?",
+    "options": [
+      "Some advice about a color",
+      "A new piece of furniture",
+      "Some information about the truck",
+      "Two microphones"
+    ],
+    "answer": "Some advice about a color",
+    "why": "Laki-laki itu ingin mendengar \"those suggestions\", yaitu dua saran desainer tentang warna baru. Suggestion dan advice sama-sama berarti saran. Bedanya, suggestion terhitung (countable), jadi bisa \"two suggestions\", sedangkan advice tak terhitung (uncountable), jadi \"some advice\" tanpa -s.",
+    "whyWrong": {
+      "A new piece of furniture": "Perabot dibahas di awal percakapan, saat laki-laki itu bertanya \"Is there any more furniture in the truck?\". Permintaan perabot kepada desainer tidak disebut.",
+      "Some information about the truck": "Truk disebut saat membahas meja dan kursi, sebelum desainer dibicarakan. Tidak ada bagian percakapan yang menghubungkan truk dengan desainer.",
+      "Two microphones": "Mikrofon muncul di \"One microphone is on the shelf here\", jadi jumlahnya bukan dua. Kalimat itu juga tidak berkaitan dengan desainer."
+    },
+    "transkrip": [
+      "Woman: Good morning. The meeting room is almost ready. The two bookcases are by the window now.",
+      "Man: Great. Is there any more furniture in the truck?",
+      "Woman: Yes. There is a long table, and there are two chairs.",
+      "Man: OK. And the sound equipment? Is it here?",
+      "Woman: One microphone is on the shelf here. The other pieces are still at the warehouse.",
+      "Man: I see. What about the walls? The color is very dark.",
+      "Woman: The designer is in the lobby. She has two suggestions about the new color.",
+      "Man: Good. I want to hear those suggestions before lunch."
+    ]
+  }
+]

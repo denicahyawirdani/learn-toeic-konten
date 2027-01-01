@@ -1,0 +1,224 @@
+[
+  {
+    "n": 1,
+    "h": "21410e0b8114e7a5",
+    "concept": "vocab_health",
+    "format": "LISTEN",
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "options": [
+      "The pharmacist on the first floor.",
+      "Twice a day, after meals.",
+      "In a small white bottle."
+    ],
+    "answer": "The pharmacist on the first floor.",
+    "why": "Who menanyakan orang, dan yang ditanyakan adalah siapa yang menyiapkan obat (medication). Pharmacist berarti apoteker, yaitu orang yang pekerjaannya menyiapkan obat, jadi tanggapan ini menjawab dengan orang yang cocok.",
+    "whyWrong": {
+      "Twice a day, after meals.": "Kalimat ini terdengar seperti petunjuk minum obat, jadi temanya memang dekat. Namun, \"twice a day\" (dua kali sehari) menjawab seberapa sering, sedangkan who menanyakan orang.",
+      "In a small white bottle.": "Obat memang bisa disimpan di botol, tetapi \"in a small white bottle\" (di botol putih kecil) menyebut tempat. Who menanyakan orang yang menyiapkan obat itu."
+    },
+    "say": "Who prepares the medication at this clinic?",
+    "part": 2,
+    "context": "Di klinik: seorang karyawan baru bertanya kepada rekannya tentang pekerjaan di sana."
+  },
+  {
+    "n": 2,
+    "h": "d0a231510c017beb",
+    "concept": "vocab_health",
+    "format": "LISTEN",
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "options": [
+      "I'm busy that day. Can we reschedule?",
+      "It's a symptom of the flu.",
+      "The bandage is clean."
+    ],
+    "answer": "I'm busy that day. Can we reschedule?",
+    "why": "Penanya ingin tahu apakah hari Jumat cocok untuk pemeriksaan kesehatan (checkup). \"I'm busy that day\" berarti hari itu tidak cocok, lalu reschedule (menjadwalkan ulang) dipakai untuk meminta waktu lain.",
+    "whyWrong": {
+      "It's a symptom of the flu.": "Symptom berarti gejala, yaitu tanda sebuah penyakit. Kalimat ini masih bertema kesehatan, tetapi tidak memberi tahu apakah hari Jumat cocok.",
+      "The bandage is clean.": "Bandage berarti perban. Keadaan perban tidak menjawab pertanyaan tentang hari untuk pemeriksaan kesehatan (checkup)."
+    },
+    "say": "Is Friday good for your checkup?",
+    "part": 2,
+    "context": "Di telepon: petugas klinik berbicara dengan seorang karyawan tentang jadwal."
+  },
+  {
+    "n": 3,
+    "h": "5071e8945a6903a5",
+    "concept": "vocab_health",
+    "format": "LISTEN",
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "options": [
+      "No, I pay the dentist myself.",
+      "The dentist is next to the pharmacy.",
+      "Yes, the safety gloves are new."
+    ],
+    "answer": "No, I pay the dentist myself.",
+    "why": "Coverage berarti apa yang ditanggung asuransi (insurance). Penjawab berkata \"No\", lalu memberi tahu bahwa ia membayar dokter gigi (dentist) sendiri. Artinya, perawatan gigi (dental treatment) tidak termasuk tanggungan asuransinya.",
+    "whyWrong": {
+      "The dentist is next to the pharmacy.": "Kata dentist (dokter gigi) terdengar dekat dengan dental di pertanyaan, tetapi kalimat ini menyebut letak: di sebelah apotek (pharmacy). Yang ditanyakan adalah apa yang ditanggung asuransi.",
+      "Yes, the safety gloves are new.": "Awalan Yes terdengar cocok untuk pertanyaan ini, tetapi lanjutannya tentang sarung tangan keselamatan (safety gloves) yang baru. Itu tidak ada hubungannya dengan tanggungan asuransi."
+    },
+    "say": "Is dental treatment part of your insurance coverage?",
+    "part": 2,
+    "context": "Di ruang istirahat kantor: dua rekan kerja mengobrol tentang fasilitas karyawan."
+  },
+  {
+    "n": 4,
+    "h": "2522030006073cab",
+    "concept": "vocab_health",
+    "format": "LISTEN",
+    "prompt": "Who most likely is the woman?",
+    "options": [
+      "A pharmacist",
+      "A dentist",
+      "A bus driver",
+      "An insurance agent"
+    ],
+    "answer": "A pharmacist",
+    "why": "Wanita itu meminta resep dokter (prescription), menyerahkan obat dengan kalimat \"This is your medication\", dan menjelaskan cara meminumnya. Itu pekerjaan pharmacist, yaitu apoteker.",
+    "whyWrong": {
+      "A dentist": "Dentist berarti dokter gigi. Percakapan ini tentang demam dan sakit tenggorokan, dan wanita itu menyerahkan obat, bukan merawat gigi.",
+      "A bus driver": "Kata bus muncul di \"please take the bus home\", tetapi itu saran supaya pria itu tidak menyetir. Wanita itu sendiri melayani obat.",
+      "An insurance agent": "Asuransi (insurance) memang disebut, tetapi baru di akhir, saat membahas pembayaran. Sebelumnya wanita itu menyerahkan obat dan menjelaskan cara meminumnya, dan itu bukan tugas agen asuransi."
+    },
+    "transkrip": [
+      "Woman: Good afternoon. Do you have a prescription?",
+      "Man: Yes, here it is, from my physician. I have a fever and a sore throat.",
+      "Woman: Thank you. This is your medication. Take one pill twice a day, after meals.",
+      "Man: Is there anything else I should know?",
+      "Woman: Yes. Please don't drive today. This medication can make you dizzy, so please take the bus home.",
+      "Man: OK. Is it part of my insurance coverage?",
+      "Woman: I can look on the computer. Please show me your insurance card.",
+      "Man: Sure. It's in my bag."
+    ]
+  },
+  {
+    "n": 5,
+    "h": "47ba5597bf4c7b40",
+    "concept": "vocab_health",
+    "format": "LISTEN",
+    "prompt": "What are the man's symptoms?",
+    "options": [
+      "A high temperature and throat pain",
+      "A toothache and a cough",
+      "Back pain and a swollen ankle",
+      "Dry skin and a headache"
+    ],
+    "answer": "A high temperature and throat pain",
+    "why": "Pria itu berkata \"I have a fever and a sore throat\". Fever (demam) berarti suhu tubuh tinggi, jadi sama dengan \"a high temperature\". Sore throat (sakit tenggorokan) sama dengan \"throat pain\". Keduanya adalah symptom, yaitu gejala.",
+    "whyWrong": {
+      "A toothache and a cough": "Toothache berarti sakit gigi dan cough berarti batuk. Pria itu tidak menyebut keduanya; ia berkata \"a fever and a sore throat\".",
+      "Back pain and a swollen ankle": "Pilihan ini berarti sakit punggung dan pergelangan kaki yang bengkak. Pria itu berkata \"a fever and a sore throat\", jadi keluhannya demam dan sakit tenggorokan.",
+      "Dry skin and a headache": "Pilihan ini berarti kulit kering dan sakit kepala. Mungkin kamu teringat kata dizzy (pusing), tetapi itu efek yang bisa muncul dari obatnya, bukan keluhan yang disebut pria itu."
+    },
+    "transkrip": [
+      "Woman: Good afternoon. Do you have a prescription?",
+      "Man: Yes, here it is, from my physician. I have a fever and a sore throat.",
+      "Woman: Thank you. This is your medication. Take one pill twice a day, after meals.",
+      "Man: Is there anything else I should know?",
+      "Woman: Yes. Please don't drive today. This medication can make you dizzy, so please take the bus home.",
+      "Man: OK. Is it part of my insurance coverage?",
+      "Woman: I can look on the computer. Please show me your insurance card.",
+      "Man: Sure. It's in my bag."
+    ]
+  },
+  {
+    "n": 6,
+    "h": "a35b5bae1bc5cb93",
+    "concept": "vocab_health",
+    "format": "LISTEN",
+    "prompt": "What will the man probably do next?",
+    "options": [
+      "Show his insurance card",
+      "Drive his car home",
+      "Return to his physician",
+      "Cancel his insurance"
+    ],
+    "answer": "Show his insurance card",
+    "why": "Wanita itu meminta \"Please show me your insurance card\", lalu pria itu menjawab \"Sure. It's in my bag.\" Jadi, sesudah ini ia kemungkinan mengeluarkan kartu asuransi (insurance card) dan menunjukkannya.",
+    "whyWrong": {
+      "Drive his car home": "Wanita itu berkata \"Please don't drive today\" karena obatnya bisa membuat pusing (dizzy). Ia menyarankan naik bus.",
+      "Return to his physician": "Physician (dokter) disebut sebagai penulis resep yang sudah dibawa pria itu. Tidak ada permintaan supaya ia kembali ke sana.",
+      "Cancel his insurance": "Cancel berarti membatalkan. Pria itu justru bertanya apakah obatnya termasuk tanggungan asuransi (insurance), jadi ia ingin memakai asuransi itu."
+    },
+    "transkrip": [
+      "Woman: Good afternoon. Do you have a prescription?",
+      "Man: Yes, here it is, from my physician. I have a fever and a sore throat.",
+      "Woman: Thank you. This is your medication. Take one pill twice a day, after meals.",
+      "Man: Is there anything else I should know?",
+      "Woman: Yes. Please don't drive today. This medication can make you dizzy, so please take the bus home.",
+      "Man: OK. Is it part of my insurance coverage?",
+      "Woman: I can look on the computer. Please show me your insurance card.",
+      "Man: Sure. It's in my bag."
+    ]
+  },
+  {
+    "n": 7,
+    "h": "0b689c75c46cc4d4",
+    "concept": "vocab_health",
+    "format": "LISTEN",
+    "prompt": "What is the main purpose of the message?",
+    "options": [
+      "To move a checkup to another day",
+      "To explain a new prescription",
+      "To share blood test results",
+      "To sell health insurance"
+    ],
+    "answer": "To move a checkup to another day",
+    "why": "Pembicara berkata \"Please reschedule your checkup\" dan menawarkan hari Rabu dan Kamis. Reschedule berarti menjadwalkan ulang, jadi tujuan pesan ini adalah memindahkan pemeriksaan kesehatan (checkup) ke hari lain.",
+    "whyWrong": {
+      "To explain a new prescription": "Prescription berarti resep dokter. Obat memang disebut, tetapi sebagai daftar yang perlu dibawa, bukan resep baru yang dijelaskan.",
+      "To share blood test results": "Tes darah (blood test) disebut, tetapi tesnya baru akan dilakukan saat pemeriksaan nanti, jadi belum ada hasil yang bisa disampaikan.",
+      "To sell health insurance": "Kartu asuransi (insurance card) disebut sebagai barang yang perlu dibawa. Pembicara dari klinik itu tidak menawarkan asuransi."
+    },
+    "transkrip": [
+      "Speaker: Hello, Ms. Lopez. This is Anna from Riverside Clinic. Your checkup is on Monday at ten. I'm sorry, but the physician is sick, and the clinic is closed that day. Please reschedule your checkup. We have free times on Wednesday and Thursday morning. For your visit, please bring your insurance card and a list of your medications. We also have a blood test for you, so do not eat breakfast that morning. Water is fine. Please send us a message today. Thank you."
+    ]
+  },
+  {
+    "n": 8,
+    "h": "c08534da69428f59",
+    "concept": "vocab_health",
+    "format": "LISTEN",
+    "prompt": "What is the problem on Monday?",
+    "options": [
+      "The physician is ill.",
+      "A nurse has an injury.",
+      "The clinic has no medicine.",
+      "Ms. Lopez has a fever."
+    ],
+    "answer": "The physician is ill.",
+    "why": "Pembicara berkata \"the physician is sick, and the clinic is closed that day\". Sick dan ill sama-sama berarti sakit, jadi masalahnya adalah dokter (physician) sedang sakit.",
+    "whyWrong": {
+      "A nurse has an injury.": "Injury berarti cedera. Pesan itu tidak menyebut perawat (nurse) atau cedera; yang sakit adalah dokternya.",
+      "The clinic has no medicine.": "Klinik memang tutup pada hari Senin, tetapi sebab yang disebut adalah \"the physician is sick\", bukan obat (medicine) yang habis.",
+      "Ms. Lopez has a fever.": "Fever berarti demam. Yang sakit menurut pesan itu adalah dokternya, sedangkan keadaan Ms. Lopez tidak disebut."
+    },
+    "transkrip": [
+      "Speaker: Hello, Ms. Lopez. This is Anna from Riverside Clinic. Your checkup is on Monday at ten. I'm sorry, but the physician is sick, and the clinic is closed that day. Please reschedule your checkup. We have free times on Wednesday and Thursday morning. For your visit, please bring your insurance card and a list of your medications. We also have a blood test for you, so do not eat breakfast that morning. Water is fine. Please send us a message today. Thank you."
+    ]
+  },
+  {
+    "n": 9,
+    "h": "caab9d514b133e1e",
+    "concept": "vocab_health",
+    "format": "LISTEN",
+    "prompt": "What should Ms. Lopez bring to the clinic?",
+    "options": [
+      "The names of her medicines",
+      "A prescription from the pharmacist",
+      "The results of a blood test",
+      "A light breakfast"
+    ],
+    "answer": "The names of her medicines",
+    "why": "Pembicara meminta \"please bring your insurance card and a list of your medications\". Medications dan medicines sama-sama berarti obat, jadi daftar obat itu sama dengan nama-nama obat yang ia pakai.",
+    "whyWrong": {
+      "A prescription from the pharmacist": "Prescription berarti resep dokter, dan umumnya ditulis oleh dokter, bukan apoteker (pharmacist). Yang diminta pembicara adalah kartu asuransi dan daftar obat.",
+      "The results of a blood test": "Tes darah (blood test) baru dilakukan pada hari pemeriksaan itu, jadi hasilnya belum ada untuk dibawa.",
+      "A light breakfast": "Breakfast berarti sarapan. Kata ini muncul di \"do not eat breakfast that morning\", yaitu larangan makan pagi sebelum tes darah, bukan barang yang perlu dibawa."
+    },
+    "transkrip": [
+      "Speaker: Hello, Ms. Lopez. This is Anna from Riverside Clinic. Your checkup is on Monday at ten. I'm sorry, but the physician is sick, and the clinic is closed that day. Please reschedule your checkup. We have free times on Wednesday and Thursday morning. For your visit, please bring your insurance card and a list of your medications. We also have a blood test for you, so do not eat breakfast that morning. Water is fine. Please send us a message today. Thank you."
+    ]
+  }
+]

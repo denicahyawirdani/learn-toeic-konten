@@ -1,0 +1,65 @@
+[
+  {
+    "n": 1,
+    "h": "2f5e8a6cbe1d59cc",
+    "concept": "vocab_technology",
+    "format": "LISTEN",
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "options": [
+      "With your name and password.",
+      "The website has many photos.",
+      "It is next to the parking lot."
+    ],
+    "answer": "With your name and password.",
+    "why": "How do I log in menanyakan cara masuk ke situs web. Log in berarti masuk ke sistem, dan untuk itu orang biasanya memakai nama dan password (kata sandi). Tanggapan ini menyebutkan keduanya, jadi pertanyaannya terjawab.",
+    "whyWrong": {
+      "The website has many photos.": "Kata website terdengar lagi, jadi pilihan ini menggoda. Tetapi isinya tentang foto di situs web, sedangkan yang ditanyakan adalah cara log in (masuk ke sistem).",
+      "It is next to the parking lot.": "Ini menyebutkan letak sebuah tempat, jadi cocok untuk pertanyaan Where (di mana). Yang ditanyakan di sini adalah How (bagaimana), yaitu cara log in (masuk ke sistem)."
+    },
+    "say": "How do I log in to the staff website?",
+    "part": 2,
+    "context": "Di kantor: seorang pegawai baru bertanya kepada rekannya."
+  },
+  {
+    "n": 2,
+    "h": "bcc2f5731ce60eec",
+    "concept": "vocab_technology",
+    "format": "LISTEN",
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "options": [
+      "Let's ask a technician.",
+      "Yes, she works on Fridays.",
+      "The photos are very beautiful."
+    ],
+    "answer": "Let's ask a technician.",
+    "why": "This scanner does not work berarti alat pemindai (scanner) itu tidak berfungsi. Technician (teknisi) adalah orang yang menangani alat bermasalah, jadi mengajak bertanya kepada teknisi adalah tanggapan yang nyambung.",
+    "whyWrong": {
+      "Yes, she works on Fridays.": "Kata works terdengar mirip dengan work, tetapi artinya di sini bekerja, dan she menunjuk seorang perempuan. Yang dibicarakan adalah scanner (alat pemindai), dan untuk alat, work berarti berfungsi.",
+      "The photos are very beautiful.": "Foto memang bisa dipindai, jadi pilihan ini terasa dekat. Tetapi kalimat ini memuji foto dan tidak menanggapi kabar bahwa scanner (alat pemindai) itu tidak berfungsi."
+    },
+    "say": "This scanner does not work.",
+    "part": 2,
+    "context": "Di kantor: seorang pegawai berbicara kepada rekannya di dekat meja alat."
+  },
+  {
+    "n": 3,
+    "h": "90b40ee6b948e2a3",
+    "concept": "vocab_technology",
+    "format": "LISTEN",
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "options": [
+      "Sorry, I don't have access to it.",
+      "The chair is very soft.",
+      "The store is on Main Street."
+    ],
+    "answer": "Sorry, I don't have access to it.",
+    "why": "Pembicara meminta pendengar melakukan install (memasang) program di komputer manajer. Access (akses) adalah izin untuk masuk atau memakai sesuatu, dan it menunjuk komputer itu. Jadi tanggapan ini menolak dengan sopan dan memberi alasannya: ia tidak punya izin memakai komputer tersebut.",
+    "whyWrong": {
+      "The chair is very soft.": "Soft terdengar seperti awal kata software, tetapi artinya empuk. Kalimat ini membicarakan kursi, bukan permintaan untuk install (memasang) software (perangkat lunak).",
+      "The store is on Main Street.": "Store terdengar mirip dengan bagian akhir install, tetapi artinya toko. Letak toko tidak menjawab permintaan untuk install (memasang) program di komputer."
+    },
+    "say": "Can you install this software on the manager's computer?",
+    "part": 2,
+    "context": "Di kantor: seorang pegawai meminta bantuan kepada rekannya."
+  }
+]
