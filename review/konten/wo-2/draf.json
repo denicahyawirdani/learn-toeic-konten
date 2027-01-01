@@ -1,0 +1,1098 @@
+[
+  {
+    "concept": "wordorder",
+    "format": "MCQ",
+    "diff": 935,
+    "prompt": "____ the parcels every morning.",
+    "options": [
+      "The clerk receives",
+      "Receives the clerk",
+      "The clerk is receives"
+    ],
+    "answer": "The clerk receives",
+    "why": "Yang menerima paket adalah the clerk. Dalam kalimat pernyataan, pelakunya umumnya disebut dulu, lalu tindakannya: the clerk, receives. Pelaku ini disebut subjek (subject), dan receives adalah kata kerja (verb).",
+    "whyWrong": {
+      "Receives the clerk": "Tindakannya (receives) disebut sebelum pelakunya (the clerk). Dalam kalimat pernyataan seperti ini, pelaku atau subjek (subject) ada di depan kata kerja (verb).",
+      "The clerk is receives": "The clerk sudah ada di depan, tetapi is tidak dibutuhkan. Tindakannya sudah dinyatakan oleh receives, jadi receives langsung mengikuti the clerk."
+    },
+    "context": "Di kantor pos: seorang pegawai baru menanyakan pembagian tugas."
+  },
+  {
+    "concept": "wordorder",
+    "format": "MCQ",
+    "diff": 950,
+    "prompt": "Di kalimat \"The guests thank the receptionist at the front desk.\", bagian mana yang merupakan subjek (subject)?",
+    "options": [
+      "The guests",
+      "the receptionist",
+      "thank",
+      "at the front desk"
+    ],
+    "answer": "The guests",
+    "why": "Tanyakan: siapa yang berterima kasih? Jawabannya the guests, yang ada di depan kata kerja (verb) thank. Pelaku yang dibicarakan kalimat seperti ini disebut subjek (subject).",
+    "whyWrong": {
+      "the receptionist": "The receptionist adalah orang yang menerima ucapan terima kasih. Ia ada sesudah thank, jadi ia objek (object), bukan pelakunya.",
+      "thank": "Thank adalah tindakannya (berterima kasih), jadi ia kata kerja (verb). Yang dicari adalah siapa yang melakukan tindakan itu.",
+      "at the front desk": "At the front desk memberi tahu tempatnya, yaitu di meja depan. Sebuah tempat seperti ini bukan pelaku yang berterima kasih."
+    },
+    "context": "Di kelas bahasa untuk pegawai hotel: peserta menandai bagian-bagian kalimat."
+  },
+  {
+    "concept": "wordorder",
+    "format": "MCQ",
+    "diff": 1040,
+    "prompt": "Di kalimat \"Every Friday, the accountant prepares the invoices.\", bagian mana yang merupakan subjek (subject)?",
+    "options": [
+      "the accountant",
+      "Every Friday",
+      "the invoices",
+      "prepares"
+    ],
+    "answer": "the accountant",
+    "why": "Yang menyiapkan tagihan adalah the accountant, jadi itulah subjeknya (subject). Subjek tidak harus menjadi kata pertama: di sini waktunya, every Friday, disebut lebih dulu. Cari siapa yang melakukan prepares.",
+    "whyWrong": {
+      "Every Friday": "Every Friday memang ada paling depan, tetapi ia hanya memberi tahu kapan, yaitu setiap Jumat. Hari Jumat tidak menyiapkan tagihan.",
+      "the invoices": "The invoices adalah tagihan yang disiapkan. Benda yang dikenai tindakan dan ada sesudah prepares seperti ini disebut objek (object).",
+      "prepares": "Prepares adalah tindakannya (menyiapkan), yaitu kata kerja (verb). Pertanyaannya adalah siapa yang melakukannya."
+    },
+    "context": "Di bagian keuangan: seorang pelatih membahas kalimat dari jadwal kerja."
+  },
+  {
+    "concept": "wordorder",
+    "format": "MCQ",
+    "diff": 990,
+    "prompt": "The bus is slow, and the driver ____.",
+    "options": [
+      "informs the office",
+      "the office informs",
+      "is informs the office"
+    ],
+    "answer": "informs the office",
+    "why": "Pelakunya the driver, lalu tindakannya informs, lalu yang diberi tahu, the office. Susunan ini umum dalam kalimat pernyataan: subjek (subject), kata kerja (verb), objek (object).",
+    "whyWrong": {
+      "the office informs": "The office ada di depan informs, padahal pelakunya sudah disebut, yaitu the driver. Pihak yang diberi tahu ditaruh sesudah informs.",
+      "is informs the office": "The office sudah tepat ada di belakang, tetapi is berlebihan. Kata informs sendiri sudah menyatakan tindakan memberi tahu."
+    },
+    "context": "Di terminal: seorang petugas menjelaskan apa yang biasa terjadi saat jalan macet."
+  },
+  {
+    "concept": "wordorder",
+    "format": "MCQ",
+    "diff": 1140,
+    "prompt": "Di kalimat \"The supplier with the large truck delivers the fruit to the hotel.\", apa objek (object) dari kata kerja (verb) delivers?",
+    "options": [
+      "the fruit",
+      "the large truck",
+      "The supplier",
+      "the hotel"
+    ],
+    "answer": "the fruit",
+    "why": "Tanyakan: apa yang diantar? Jawabannya the fruit, dan ia langsung mengikuti delivers. Benda yang dikenai tindakan inilah objek (object) dari delivers.",
+    "whyWrong": {
+      "the large truck": "The large truck hanya bagian dari with the large truck, yaitu penjelas tentang pemasok yang mana. Truknya tidak diantar.",
+      "The supplier": "The supplier adalah pihak yang mengantar. Ia pelaku kalimat ini, yaitu subjek (subject), dan tempatnya di depan delivers.",
+      "the hotel": "The hotel ada sesudah to dan memberi tahu tujuannya. Yang dibawa ke sana adalah benda lain, yang disebut langsung sesudah delivers."
+    },
+    "context": "Di dapur hotel: dua pegawai membahas kalimat di catatan penerimaan barang."
+  },
+  {
+    "concept": "wordorder",
+    "format": "REWRITE",
+    "diff": 945,
+    "prompt": "Mana kalimat yang benar? Posisi: resepsionis itu menyapa para tamu.",
+    "options": [
+      "The receptionist greets the guests.",
+      "The guests greet the receptionist.",
+      "Greets the receptionist the guests."
+    ],
+    "answer": "The receptionist greets the guests.",
+    "why": "Yang menyapa adalah resepsionis, jadi the receptionist ada di depan greets sebagai subjek (subject). Yang disapa adalah para tamu, jadi the guests ada sesudah greets sebagai objek (object).",
+    "whyWrong": {
+      "The guests greet the receptionist.": "Susunan kalimat ini rapi, tetapi artinya para tamu yang menyapa resepsionis. Orang di depan greet adalah yang menyapa, jadi artinya terbalik dari posisi yang diminta.",
+      "Greets the receptionist the guests.": "Kalimat pernyataan ini dibuka dengan tindakannya, greets. Umumnya pelaku disebut dulu, jadi the receptionist perlu ada di depan greets."
+    },
+    "context": "Di lobi hotel: seorang pengawas menceritakan awal hari kerja."
+  },
+  {
+    "concept": "wordorder",
+    "format": "REWRITE",
+    "diff": 975,
+    "prompt": "Mana kalimat yang benar? Posisi: pabrik itu menghasilkan kertas.",
+    "options": [
+      "The factory produces paper.",
+      "The factory paper produces.",
+      "Produces the factory paper."
+    ],
+    "answer": "The factory produces paper.",
+    "why": "Pabriknya yang menghasilkan, jadi the factory disebut dulu. Sesudah itu tindakannya, produces, lalu benda yang dihasilkan, paper. Urutannya: subjek (subject), kata kerja (verb), objek (object).",
+    "whyWrong": {
+      "The factory paper produces.": "Paper adalah benda yang dihasilkan, tetapi di sini ia ada sebelum produces. Dalam kalimat pernyataan seperti ini, objek (object) ditaruh sesudah kata kerjanya (verb).",
+      "Produces the factory paper.": "Tindakannya disebut paling depan, sehingga the factory ada di belakang produces. Sebagai pelaku, the factory perlu ada di depan."
+    },
+    "context": "Di pameran industri: seorang pemandu memperkenalkan sebuah perusahaan."
+  },
+  {
+    "concept": "wordorder",
+    "format": "REWRITE",
+    "diff": 1055,
+    "prompt": "Mana kalimat yang benar? Posisi: kamu bertanya apakah petugas itu memeriksa dokumen.",
+    "options": [
+      "Does the officer inspect the documents?",
+      "Does inspect the officer the documents?",
+      "Inspects the officer the documents?"
+    ],
+    "answer": "Does the officer inspect the documents?",
+    "why": "Untuk bertanya, does ditaruh di depan pelakunya, the officer. Sesudah itu urutannya tetap seperti biasa: tindakannya (inspect), lalu yang diperiksa (the documents). Does di sini adalah kata kerja bantu (auxiliary verb).",
+    "whyWrong": {
+      "Does inspect the officer the documents?": "Does sudah ada di depan, tetapi inspect mendahului pelakunya. Sesudah does, sebut dulu the officer sebagai subjek (subject), baru inspect.",
+      "Inspects the officer the documents?": "Inspects dipindah ke depan untuk bertanya. Kata kerja (verb) tindakan seperti inspect umumnya tidak dipindah begitu; yang ditaruh di depan pelaku adalah does."
+    },
+    "context": "Di bandara: seorang penumpang ingin tahu prosedur di gerbang."
+  },
+  {
+    "concept": "wordorder",
+    "format": "REWRITE",
+    "diff": 1160,
+    "prompt": "Mana kalimat yang benar? Posisi: pemasok menyapa manajer, lalu manajer membaca tagihan.",
+    "options": [
+      "The supplier greets the manager, and the manager reads the invoice.",
+      "The manager greets the supplier, and the manager reads the invoice.",
+      "The supplier greets the manager, and the manager the invoice reads."
+    ],
+    "answer": "The supplier greets the manager, and the manager reads the invoice.",
+    "why": "Di tiap bagian, pelakunya disebut sebelum tindakannya. Pemasok yang menyapa: the supplier greets the manager. Lalu manajer yang membaca: the manager reads the invoice. Keduanya memakai urutan subjek (subject), kata kerja (verb), objek (object).",
+    "whyWrong": {
+      "The manager greets the supplier, and the manager reads the invoice.": "Bagian kedua sudah sesuai. Di bagian pertama, the manager ada di depan greets, jadi artinya manajer yang menyapa, padahal yang menyapa adalah pemasok.",
+      "The supplier greets the manager, and the manager the invoice reads.": "Bagian pertama sudah tepat. Di bagian kedua, the invoice ada sebelum reads, padahal ia benda yang dibaca. Objek (object) seperti ini ditaruh sesudah reads."
+    },
+    "context": "Di bagian pembelian: seorang staf menerangkan kebiasaan saat barang tiba kepada rekannya."
+  },
+  {
+    "concept": "wordorder",
+    "format": "WHY",
+    "diff": 965,
+    "prompt": "Kenapa susunan \"The guide the bags carries.\" salah untuk arti \"Pemandu itu membawa tas-tas itu\"?",
+    "options": [
+      "Karena objek (object) the bags ada sebelum carries",
+      "Karena subjek (subject) the guide ada di awal kalimat",
+      "Karena kalimat itu tidak punya kata kerja (verb)"
+    ],
+    "answer": "Karena objek (object) the bags ada sebelum carries",
+    "why": "Carries berarti membawa, dan yang dibawa adalah the bags. Benda yang dikenai tindakan disebut objek (object), dan dalam kalimat pernyataan seperti ini tempatnya sesudah kata kerjanya (verb): \"The guide carries the bags.\"",
+    "whyWrong": {
+      "Karena subjek (subject) the guide ada di awal kalimat": "The guide adalah orang yang membawa tas, dan pelaku memang umumnya disebut di awal. Bagian ini sudah benar.",
+      "Karena kalimat itu tidak punya kata kerja (verb)": "Kata yang menyatakan tindakannya ada, yaitu carries (membawa). Masalahnya bukan kata yang kurang, melainkan tempat katanya."
+    },
+    "context": "Di stasiun: seorang peserta pelatihan memeriksa kalimat temannya."
+  },
+  {
+    "concept": "wordorder",
+    "format": "WHY",
+    "diff": 1030,
+    "prompt": "Kenapa \"The passengers arrive.\" sudah menjadi kalimat lengkap walaupun tidak punya objek (object)?",
+    "options": [
+      "Karena arrive tidak dilakukan terhadap orang atau benda lain",
+      "Karena the passengers adalah objek (object) dari arrive",
+      "Karena kalimat pernyataan umumnya tidak memakai objek (object)"
+    ],
+    "answer": "Karena arrive tidak dilakukan terhadap orang atau benda lain",
+    "why": "Bandingkan dengan \"The guests buy a map.\" Saat orang membeli, ada barang yang dibeli, yaitu a map. Arrive (datang) berbeda: penumpang bisa datang tanpa ada sesuatu yang dikenai tindakan itu. Jadi subjek (subject) dan kata kerja (verb) sudah cukup.",
+    "whyWrong": {
+      "Karena the passengers adalah objek (object) dari arrive": "The passengers adalah orang yang datang, jadi mereka pelakunya. Tempatnya di depan arrive juga menunjukkan bahwa mereka subjek (subject).",
+      "Karena kalimat pernyataan umumnya tidak memakai objek (object)": "Banyak kalimat pernyataan memakainya, misalnya a map di \"The guests buy a map.\" Perlu tidaknya bergantung pada kata kerja (verb) yang dipakai."
+    },
+    "context": "Di kantor penyelenggara acara: dua rekan membahas kalimat pendek di jadwal."
+  },
+  {
+    "concept": "wordorder",
+    "format": "WHY",
+    "diff": 1090,
+    "prompt": "Kenapa the report menjadi subjek (subject) di \"The report is on the desk.\", tetapi menjadi objek (object) di \"The manager reads the report.\"?",
+    "options": [
+      "Karena di kalimat kedua the report adalah benda yang dibaca",
+      "Karena arti the report berubah di kalimat kedua",
+      "Karena kalimat pertama tidak punya kata kerja (verb)"
+    ],
+    "answer": "Karena di kalimat kedua the report adalah benda yang dibaca",
+    "why": "Di kalimat pertama, the report adalah hal yang dibicarakan, dan ia ada di depan is. Di kalimat kedua, yang dibicarakan adalah the manager, dan the report ada sesudah reads sebagai benda yang dibaca. Peran sebuah kata bergantung pada tempatnya di kalimat.",
+    "whyWrong": {
+      "Karena arti the report berubah di kalimat kedua": "The report berarti laporan di kedua kalimat. Yang berubah adalah tempat dan perannya, bukan artinya.",
+      "Karena kalimat pertama tidak punya kata kerja (verb)": "Kalimat pertama punya is, dan is termasuk kata kerja (verb) walaupun bukan tindakan. Jadi kedua kalimat sama-sama punya kata kerja."
+    },
+    "context": "Di ruang pelatihan: seorang pengajar menulis dua kalimat pendek di layar."
+  },
+  {
+    "concept": "wordorder",
+    "format": "MCQ",
+    "diff": 940,
+    "prompt": "The company has ____ in the city.",
+    "options": [
+      "a modern office",
+      "an office modern",
+      "modern an office"
+    ],
+    "answer": "a modern office",
+    "why": "Modern memberi tahu seperti apa kantornya. Kata sifat (adjective) seperti ini umumnya ada di depan kata benda (noun) yang dijelaskannya, dan a ditaruh sebelum keduanya: a, modern, office.",
+    "whyWrong": {
+      "an office modern": "Urutannya sama dengan bahasa Indonesia \"kantor modern\". Dalam bahasa Inggris, modern sebagai kata sifat (adjective) ditaruh di depan office.",
+      "modern an office": "Modern memang disebut sebelum office, tetapi an menyela di antara keduanya. Kata sandang (article) seperti a atau an ditaruh paling depan, sebelum modern."
+    },
+    "context": "Di pertemuan bisnis: seorang tamu memperkenalkan tempat kerjanya."
+  },
+  {
+    "concept": "wordorder",
+    "format": "MCQ",
+    "diff": 960,
+    "prompt": "The visitors wear ____ in the factory every day.",
+    "options": [
+      "clean helmets",
+      "helmets clean",
+      "helmets are clean"
+    ],
+    "answer": "clean helmets",
+    "why": "Clean menjelaskan helmets, yaitu helm yang bersih. Kata sifat (adjective) yang menempel langsung pada kata benda (noun) umumnya ada di depannya: clean, lalu helmets.",
+    "whyWrong": {
+      "helmets clean": "Ini urutan bahasa Indonesia, \"helm bersih\". Dalam bahasa Inggris, clean adalah penjelas helmets, jadi ia disebut lebih dulu.",
+      "helmets are clean": "\"The helmets are clean\" bisa menjadi kalimat sendiri. Di sini sudah ada wear sebagai kata kerja (verb), jadi sesudahnya cukup benda yang dipakai beserta penjelasnya, tanpa are."
+    },
+    "context": "Di pintu masuk pabrik: seorang petugas keselamatan memberi arahan."
+  },
+  {
+    "concept": "wordorder",
+    "format": "MCQ",
+    "diff": 1060,
+    "prompt": "The guests want two ____ to the airport.",
+    "options": [
+      "train tickets",
+      "tickets train",
+      "trains ticket"
+    ],
+    "answer": "train tickets",
+    "why": "Yang diinginkan adalah tiket, dan train memberi tahu tiket apa. Kalau dua kata benda (noun) digabung seperti ini, benda utamanya umumnya ada di belakang: train, lalu tickets.",
+    "whyWrong": {
+      "tickets train": "Urutannya mengikuti bahasa Indonesia \"tiket kereta\". Dalam bahasa Inggris, benda utamanya, tickets, ada di belakang, dan train sebagai penjelas ada di depan.",
+      "trains ticket": "Train sudah di depan, tetapi tanda jamaknya salah tempat. Yang ada dua adalah tiketnya, jadi -s ditaruh pada ticket, bukan pada train."
+    },
+    "context": "Di meja layanan tamu: seorang petugas menulis permintaan tamunya."
+  },
+  {
+    "concept": "wordorder",
+    "format": "MCQ",
+    "diff": 1045,
+    "prompt": "The secretary chooses ____ for the lobby.",
+    "options": [
+      "two small tables",
+      "small two tables",
+      "two tables small"
+    ],
+    "answer": "two small tables",
+    "why": "Jumlah umumnya disebut paling depan, lalu kata sifat (adjective), lalu kata benda (noun): two, small, tables. Jadi mejanya ada dua, dan ukurannya kecil.",
+    "whyWrong": {
+      "small two tables": "Small disebut sebelum two. Dalam bahasa Inggris, jumlah seperti two umumnya mendahului kata sifat (adjective) seperti small.",
+      "two tables small": "Two sudah tepat di depan, tetapi small ada di belakang tables seperti pada \"dua meja kecil\". Small menjelaskan tables, jadi ia ditaruh di depannya."
+    },
+    "context": "Di kantor pusat: seorang staf mengurus perabot untuk ruang tunggu."
+  },
+  {
+    "concept": "wordorder",
+    "format": "MCQ",
+    "diff": 1120,
+    "prompt": "The director has ____ for the team.",
+    "options": [
+      "something important",
+      "important something",
+      "something is important"
+    ],
+    "answer": "something important",
+    "why": "Biasanya kata sifat (adjective) ada di depan benda yang dijelaskannya, misalnya an important letter. Something (sesuatu) termasuk pengecualian: penjelasnya ada di belakang, jadi something important.",
+    "whyWrong": {
+      "important something": "Urutan ini cocok untuk kata benda (noun) biasa, seperti important letter. Something berbeda: kata sifatnya (adjective) disusulkan di belakang.",
+      "something is important": "Kalimat ini sudah punya kata kerja (verb) has. Sesudah has dibutuhkan hal yang dimiliki beserta penjelasnya, jadi is tidak perlu ditambahkan."
+    },
+    "context": "Di ruang rapat: seorang asisten meminta semua orang duduk."
+  },
+  {
+    "concept": "wordorder",
+    "format": "MCQ",
+    "diff": 1175,
+    "prompt": "The ____ is on the second floor.",
+    "options": [
+      "large new meeting room",
+      "meeting room large new",
+      "large meeting new room"
+    ],
+    "answer": "large new meeting room",
+    "why": "Benda utamanya adalah room, jadi ia ada paling belakang. Meeting menempel di depannya untuk memberi tahu ruangan apa. Large dan new, dua kata sifat (adjective), ditaruh di depan meeting room.",
+    "whyWrong": {
+      "meeting room large new": "Meeting room disebut dulu, lalu large dan new menyusul di belakang. Kedua kata sifat (adjective) itu menjelaskan ruangannya, jadi tempatnya di depan meeting room.",
+      "large meeting new room": "New menyela di antara meeting dan room, padahal keduanya satu sebutan untuk ruang rapat. New ditaruh di depan meeting room, bersama large."
+    },
+    "context": "Di gedung perkantoran: seorang petugas menunjukkan arah kepada pengunjung."
+  },
+  {
+    "concept": "wordorder",
+    "format": "REWRITE",
+    "diff": 955,
+    "prompt": "Mana kalimat yang benar? Posisi: mobil tua itu lambat.",
+    "options": [
+      "The old car is slow.",
+      "The car old is slow.",
+      "The old car slow is."
+    ],
+    "answer": "The old car is slow.",
+    "why": "Old menempel pada car, jadi ia ada di depannya: the old car. Slow juga kata sifat (adjective), tetapi ia dihubungkan lewat is, jadi ia ada sesudah is.",
+    "whyWrong": {
+      "The car old is slow.": "The car old mengikuti urutan \"mobil tua\". Dalam bahasa Inggris, old menjelaskan car dan ditaruh di depannya: the old car.",
+      "The old car slow is.": "The old car sudah tepat, tetapi is datang terlambat. Is menghubungkan the old car dengan slow, jadi is ada di antara keduanya."
+    },
+    "context": "Di garasi perusahaan: dua mekanik membicarakan kendaraan kantor."
+  },
+  {
+    "concept": "wordorder",
+    "format": "REWRITE",
+    "diff": 1000,
+    "prompt": "Mana kalimat yang benar? Posisi: para tamu menikmati taman kecil itu.",
+    "options": [
+      "The guests enjoy the small garden.",
+      "The guests enjoy the garden small.",
+      "The guests the small garden enjoy."
+    ],
+    "answer": "The guests enjoy the small garden.",
+    "why": "Yang dinikmati adalah the small garden, jadi seluruh bagian itu ada sesudah enjoy. Di dalamnya, small menjelaskan garden dan ditaruh di depannya, karena kata sifat (adjective) umumnya mendahului kata benda (noun).",
+    "whyWrong": {
+      "The guests enjoy the garden small.": "Small ada di belakang garden, seperti pada \"taman kecil\". Dalam bahasa Inggris, small ditaruh di antara the dan garden.",
+      "The guests the small garden enjoy.": "The small garden sudah tersusun benar, tetapi tempatnya di depan enjoy. Hal yang dinikmati adalah objek (object), dan di sini ia ada sesudah enjoy."
+    },
+    "context": "Di penginapan: seorang pemilik membaca komentar pengunjung."
+  },
+  {
+    "concept": "wordorder",
+    "format": "REWRITE",
+    "diff": 1190,
+    "prompt": "Mana kalimat yang benar? Posisi: pabrik lama itu membutuhkan mesin-mesin modern dan gudang yang besar.",
+    "options": [
+      "The old factory requires modern machines and a large warehouse.",
+      "The factory old requires modern machines and a large warehouse.",
+      "The old factory requires machines modern and a large warehouse."
+    ],
+    "answer": "The old factory requires modern machines and a large warehouse.",
+    "why": "Ada tiga pasangan di sini: old factory, modern machines, dan large warehouse. Di setiap pasangan, kata sifat (adjective) ada di depan kata benda (noun) yang dijelaskannya. A ditaruh sebelum large.",
+    "whyWrong": {
+      "The factory old requires modern machines and a large warehouse.": "Modern machines dan a large warehouse sudah tepat. Yang terbalik adalah the factory old: old menjelaskan factory, jadi ia ditaruh di depannya.",
+      "The old factory requires machines modern and a large warehouse.": "The old factory dan a large warehouse sudah tepat. Yang terbalik adalah machines modern: modern menjelaskan machines, jadi ia ditaruh di depannya."
+    },
+    "context": "Di rapat anggaran: seorang insinyur menyampaikan hasil kunjungannya."
+  },
+  {
+    "concept": "wordorder",
+    "format": "WHY",
+    "diff": 1100,
+    "prompt": "Kenapa \"laporan keselamatan\" menjadi \"a safety report\", bukan \"a report safety\"?",
+    "options": [
+      "Karena benda utamanya, report, ada di belakang",
+      "Karena benda utamanya adalah safety",
+      "Karena safety adalah kata kerja (verb)"
+    ],
+    "answer": "Karena benda utamanya, report, ada di belakang",
+    "why": "Yang dibicarakan adalah laporan, dan safety memberi tahu laporan tentang apa. Kalau dua kata benda (noun) digabung seperti ini, bahasa Inggris umumnya menaruh penjelasnya dulu (safety), lalu benda utamanya (report).",
+    "whyWrong": {
+      "Karena benda utamanya adalah safety": "Yang bisa dibaca dan disimpan adalah laporannya, jadi benda utamanya report. Safety hanya memberi tahu isinya, yaitu tentang keselamatan.",
+      "Karena safety adalah kata kerja (verb)": "Safety adalah nama hal, yaitu keselamatan, jadi ia kata benda (noun). Ia tidak menyatakan tindakan."
+    },
+    "context": "Di kantor pabrik: seorang penerjemah memeriksa judul dokumen."
+  },
+  {
+    "concept": "wordorder",
+    "format": "WHY",
+    "diff": 1150,
+    "prompt": "Kenapa new ada di depan catalog di \"a new catalog\", tetapi ada di belakangnya di \"The catalog is new.\"?",
+    "options": [
+      "Karena di contoh kedua new dihubungkan lewat is",
+      "Karena arti new berbeda di kedua contoh",
+      "Karena the membuat new pindah ke belakang"
+    ],
+    "answer": "Karena di contoh kedua new dihubungkan lewat is",
+    "why": "Di \"a new catalog\", new menempel langsung pada catalog, jadi ia ada di depannya. Di \"The catalog is new.\", ada is yang menghubungkan catalog dengan keadaannya, dan kata sifat (adjective) menyusul sesudah is. Kedua susunan itu benar.",
+    "whyWrong": {
+      "Karena arti new berbeda di kedua contoh": "New berarti baru di kedua contoh. Yang berbeda hanya cara new dihubungkan dengan catalog.",
+      "Karena the membuat new pindah ke belakang": "The tidak memindahkan kata sifat (adjective). Kita juga berkata \"the new catalog\", dengan new tetap di depan catalog."
+    },
+    "context": "Di percetakan: seorang editor menjawab pertanyaan pegawai magang."
+  },
+  {
+    "concept": "wordorder",
+    "format": "ERROR",
+    "diff": 1015,
+    "prompt": "Mana bagian yang salah? \"The engineer carries a toolbox heavy to the garage.\"",
+    "options": [
+      "a toolbox heavy",
+      "The engineer",
+      "carries",
+      "to the garage"
+    ],
+    "answer": "a toolbox heavy",
+    "why": "Heavy menjelaskan toolbox, yaitu kotak alat yang berat. Kata sifat (adjective) yang menempel pada kata benda (noun) umumnya ada di depannya, jadi susunannya \"a heavy toolbox\".",
+    "whyWrong": {
+      "The engineer": "The engineer adalah orang yang membawa, dan ia disebut di awal kalimat. Tempat ini tepat untuk subjek (subject).",
+      "carries": "Carries cocok dengan the engineer yang hanya satu orang, dan ia ada langsung sesudah pelakunya. Bagian ini benar.",
+      "to the garage": "To the garage memberi tahu tujuannya, yaitu ke garasi. Tujuan yang disebut di akhir kalimat seperti ini sudah benar."
+    },
+    "context": "Di perusahaan konstruksi: seorang mandor memeriksa catatan harian."
+  },
+  {
+    "concept": "wordorder",
+    "format": "ERROR",
+    "diff": 1110,
+    "prompt": "Mana bagian yang salah? \"The small shop sells maps city at the station.\"",
+    "options": [
+      "maps city",
+      "The small shop",
+      "sells",
+      "at the station"
+    ],
+    "answer": "maps city",
+    "why": "Yang dijual adalah peta, dan city memberi tahu peta apa. Bila dua kata benda (noun) digabung, benda utamanya umumnya ada di belakang, jadi susunannya \"city maps\".",
+    "whyWrong": {
+      "The small shop": "Small menjelaskan shop dan sudah ada di depannya. Susunan the, small, shop ini benar.",
+      "sells": "Sells cocok dengan the small shop yang hanya satu, dan ia ada sesudah pelakunya. Bagian ini benar.",
+      "at the station": "At the station berarti di stasiun. At sudah ada di depan nama tempatnya, dan keterangan tempat ini wajar di akhir kalimat."
+    },
+    "context": "Di pusat informasi wisata: seorang petugas membaca ulang brosur."
+  },
+  {
+    "concept": "wordorder",
+    "format": "MCQ",
+    "diff": 980,
+    "prompt": "The receptionist ____ polite.",
+    "options": [
+      "is always",
+      "always",
+      "always does"
+    ],
+    "answer": "is always",
+    "why": "Polite (sopan) adalah kata sifat (adjective), jadi butuh is untuk menghubungkannya dengan the receptionist. Always yang menyebut seberapa sering umumnya ada sesudah is: is, always, polite.",
+    "whyWrong": {
+      "always": "Tanpa is, kalimat ini tidak punya kata kerja (verb): \"The receptionist always polite.\" Bahasa Indonesia bisa berkata \"selalu sopan\", tetapi bahasa Inggris membutuhkan is.",
+      "always does": "Polite adalah kata sifat (adjective), yaitu sifat resepsionisnya. Yang menghubungkan the receptionist dengan sifat seperti ini adalah is, bukan does. Does biasanya menemani kata kerja (verb) lain, misalnya di \"does not wait\"."
+    },
+    "context": "Di hotel: seorang tamu menulis ulasan."
+  },
+  {
+    "concept": "wordorder",
+    "format": "MCQ",
+    "diff": 1020,
+    "prompt": "The guards ____ the visitors at night.",
+    "options": [
+      "usually greet",
+      "greet usually",
+      "are usually greet"
+    ],
+    "answer": "usually greet",
+    "why": "Usually (biasanya) menyebut seberapa sering. Kata keterangan frekuensi (adverb of frequency) seperti ini umumnya ada di depan kata kerja (verb) tindakan, jadi usually, lalu greet.",
+    "whyWrong": {
+      "greet usually": "Usually menyela di antara greet dan the visitors. Orang yang disapa perlu langsung mengikuti greet, jadi usually ditaruh di depan greet.",
+      "are usually greet": "Greet sudah menyatakan tindakan menyapa, jadi are berlebihan. Are dipakai bila yang menyusul adalah keadaan, misalnya \"are usually busy\"."
+    },
+    "context": "Di gedung perkantoran: seorang pengawas menerangkan kebiasaan tim malam."
+  },
+  {
+    "concept": "wordorder",
+    "format": "MCQ",
+    "diff": 1135,
+    "prompt": "The technician ____ the small machines.",
+    "options": [
+      "does not always inspect",
+      "does always not inspect",
+      "not always does inspect"
+    ],
+    "answer": "does not always inspect",
+    "why": "Artinya: kadang diperiksa, kadang tidak. Always umumnya ada sesudah does not dan di depan tindakannya: does not, always, inspect. Does di sini adalah kata kerja bantu (auxiliary verb).",
+    "whyWrong": {
+      "does always not inspect": "Always menyela di antara does dan not. Not umumnya langsung mengikuti does, baru sesudah itu always dan inspect.",
+      "not always does inspect": "Not ada di depan does. Dalam kalimat seperti ini, does disebut dulu sesudah the technician, baru not dan always."
+    },
+    "context": "Di bengkel pabrik: seorang manajer membahas jadwal perawatan."
+  },
+  {
+    "concept": "wordorder",
+    "format": "MCQ",
+    "diff": 1200,
+    "prompt": "____ the trains are slow.",
+    "options": [
+      "Sometimes",
+      "Never",
+      "Sometimes are"
+    ],
+    "answer": "Sometimes",
+    "why": "Sometimes (kadang-kadang) bisa ada di tengah kalimat dan juga bisa membuka kalimat: \"Sometimes the trains are slow.\" Sesudahnya, the trains are slow tetap memakai urutan biasa, yaitu subjek (subject) lalu are.",
+    "whyWrong": {
+      "Never": "Never bisa ada sesudah are: \"The trains are never slow.\" Ia umumnya tidak ditaruh begitu saja di depan the trains dalam kalimat pernyataan biasa.",
+      "Sometimes are": "Kalimat ini sudah punya are sesudah the trains. Kalau are ditambahkan lagi di depan, are menjadi dua: \"Sometimes are the trains are slow.\""
+    },
+    "context": "Di stasiun: seorang pegawai menjawab pertanyaan penumpang."
+  },
+  {
+    "concept": "wordorder",
+    "format": "MCQ",
+    "diff": 1120,
+    "prompt": "____ on time?",
+    "options": [
+      "Are the buses usually",
+      "Are usually the buses",
+      "Usually the are buses"
+    ],
+    "answer": "Are the buses usually",
+    "why": "Kalimat ini bertanya, jadi are pindah ke depan the buses. Usually (biasanya) tetap ada sesudah the buses dan di depan on time: \"Are the buses usually on time?\"",
+    "whyWrong": {
+      "Are usually the buses": "Are sudah di depan, tetapi usually menyela sebelum the buses. Dalam kalimat tanya seperti ini, are umumnya langsung diikuti subjeknya (subject), yaitu the buses.",
+      "Usually the are buses": "Are menyela di antara the dan buses, padahal the buses satu kesatuan. Untuk bertanya seperti ini, are ditaruh di depan the buses."
+    },
+    "context": "Di halte: seorang karyawan baru bertanya kepada rekannya."
+  },
+  {
+    "concept": "wordorder",
+    "format": "REWRITE",
+    "diff": 1010,
+    "prompt": "Mana kalimat yang benar? Posisi: kasir itu sering menghitung uang.",
+    "options": [
+      "The cashier often counts the money.",
+      "The cashier counts often the money.",
+      "The cashier is often counts the money."
+    ],
+    "answer": "The cashier often counts the money.",
+    "why": "Often (sering) menyebut seberapa sering. Kata keterangan frekuensi (adverb of frequency) ini ada di depan kata kerja (verb) counts, dan the money langsung mengikuti counts.",
+    "whyWrong": {
+      "The cashier counts often the money.": "Often memisahkan counts dari the money, yaitu benda yang dihitung. Often bisa ditaruh di depan counts supaya the money langsung mengikuti counts.",
+      "The cashier is often counts the money.": "Often sudah ada di depan counts, tetapi is berlebihan. Counts sendiri sudah menyatakan tindakan menghitung."
+    },
+    "context": "Di bank: seorang pengawas bercerita tentang timnya."
+  },
+  {
+    "concept": "wordorder",
+    "format": "REWRITE",
+    "diff": 1050,
+    "prompt": "Mana kalimat yang benar? Posisi: kantor itu tidak pernah kosong.",
+    "options": [
+      "The office is never empty.",
+      "The office is empty never.",
+      "The office never empty."
+    ],
+    "answer": "The office is never empty.",
+    "why": "Empty (kosong) menyatakan keadaan, jadi kalimat ini memakai is. Never (tidak pernah) umumnya ada sesudah is dan di depan keadaannya: is, never, empty.",
+    "whyWrong": {
+      "The office is empty never.": "Never ada paling belakang, sesudah empty. Dalam kalimat seperti ini, tempat never adalah di antara is dan empty.",
+      "The office never empty.": "Never empty mengikuti \"tidak pernah kosong\", tetapi kalimatnya kehilangan is. Empty di sini kata sifat (adjective), jadi perlu is untuk menghubungkannya dengan the office."
+    },
+    "context": "Di menara perkantoran: petugas kebersihan mengobrol dengan penjaga."
+  },
+  {
+    "concept": "wordorder",
+    "format": "REWRITE",
+    "diff": 1115,
+    "prompt": "Mana kalimat yang benar? Posisi: para tamu selalu bisa menikmati kolam renang.",
+    "options": [
+      "The guests can always enjoy the pool.",
+      "The guests can enjoy always the pool.",
+      "The guests enjoy can always the pool."
+    ],
+    "answer": "The guests can always enjoy the pool.",
+    "why": "Kalimat ini punya can (bisa) dan enjoy (menikmati). Can adalah kata kerja bantu (auxiliary verb), dan always umumnya ada di antara keduanya: can, always, enjoy. Sesudah itu the pool langsung mengikuti enjoy.",
+    "whyWrong": {
+      "The guests can enjoy always the pool.": "Always menyela di antara enjoy dan the pool. Hal yang dinikmati perlu langsung mengikuti enjoy, jadi always ditaruh sebelum enjoy.",
+      "The guests enjoy can always the pool.": "Enjoy disebut sebelum can. Kata kerja bantu (auxiliary verb) seperti can ada di depan kata kerja (verb) yang ditemaninya, jadi can dulu, baru enjoy."
+    },
+    "context": "Di hotel tepi pantai: seorang petugas menerangkan fasilitas."
+  },
+  {
+    "concept": "wordorder",
+    "format": "REWRITE",
+    "diff": 1090,
+    "prompt": "Mana kalimat yang benar? Posisi: kamu bertanya apakah direktur itu sering mengundang para pemasok.",
+    "options": [
+      "Does the director often invite the suppliers?",
+      "Does often the director invite the suppliers?",
+      "Does the director invite often the suppliers?"
+    ],
+    "answer": "Does the director often invite the suppliers?",
+    "why": "Does ditaruh di depan the director untuk bertanya. Often (sering) menyusul sesudah the director dan ada di depan tindakannya, invite. The suppliers, yaitu pihak yang diundang, langsung mengikuti invite.",
+    "whyWrong": {
+      "Does often the director invite the suppliers?": "Often menyela di antara does dan the director. Dalam kalimat tanya seperti ini, does umumnya langsung diikuti subjeknya (subject), baru often.",
+      "Does the director invite often the suppliers?": "Often memisahkan invite dari the suppliers, yaitu objeknya (object). Often bisa ditaruh di depan invite supaya keduanya tidak terpisah."
+    },
+    "context": "Di kantor cabang: seorang manajer menyiapkan acara tahunan."
+  },
+  {
+    "concept": "wordorder",
+    "format": "REWRITE",
+    "diff": 1170,
+    "prompt": "Mana kalimat yang benar? Posisi: kantor itu biasanya sibuk, dan para pegawainya sering memerlukan bantuan.",
+    "options": [
+      "The office is usually busy, and the clerks often require help.",
+      "The office is usually busy, and the clerks require often help.",
+      "The office usually busy, and the clerks often require help."
+    ],
+    "answer": "The office is usually busy, and the clerks often require help.",
+    "why": "Bagian pertama menyatakan keadaan dengan is, jadi usually ada sesudah is. Bagian kedua memakai kata kerja (verb) biasa, require, jadi often ada di depannya. Help langsung mengikuti require.",
+    "whyWrong": {
+      "The office is usually busy, and the clerks require often help.": "Bagian pertama sudah tepat. Di bagian kedua, often memisahkan require dari help, yaitu objeknya (object). Often ditaruh di depan require.",
+      "The office usually busy, and the clerks often require help.": "Bagian kedua sudah tepat. Bagian pertama tidak punya is, padahal busy adalah kata sifat (adjective) yang perlu dihubungkan dengan the office lewat is."
+    },
+    "context": "Di perusahaan jasa: seorang manajer meminta tambahan staf."
+  },
+  {
+    "concept": "wordorder",
+    "format": "WHY",
+    "diff": 1070,
+    "prompt": "Kenapa always ada di depan reads di \"The nurse always reads the list.\", tetapi sesudah is di \"The nurse is always careful.\"?",
+    "options": [
+      "Karena reads menyatakan tindakan, sedangkan is tidak",
+      "Karena always berarti hal lain di kalimat kedua",
+      "Karena the nurse bukan subjek (subject) di kalimat kedua"
+    ],
+    "answer": "Karena reads menyatakan tindakan, sedangkan is tidak",
+    "why": "Always umumnya ditaruh di depan kata kerja (verb) tindakan, seperti reads (membaca). Is hanya menghubungkan the nurse dengan sifatnya, careful, dan sesudah am, is, atau are itulah always umumnya ditaruh.",
+    "whyWrong": {
+      "Karena always berarti hal lain di kalimat kedua": "Always berarti selalu di kedua kalimat. Yang berbeda adalah kata kerja (verb) yang ditemaninya, yaitu reads dan is.",
+      "Karena the nurse bukan subjek (subject) di kalimat kedua": "The nurse adalah orang yang dibicarakan di kedua kalimat, dan ia ada di depan reads maupun di depan is. Jadi ia subjek (subject) di keduanya."
+    },
+    "context": "Di klinik: seorang pelatih membahas dua kalimat dari laporan."
+  },
+  {
+    "concept": "wordorder",
+    "format": "ERROR",
+    "diff": 1055,
+    "prompt": "Mana bagian yang salah? \"The workers carry always the bags to the rooms.\"",
+    "options": [
+      "carry always",
+      "The workers",
+      "the bags",
+      "to the rooms"
+    ],
+    "answer": "carry always",
+    "why": "Always menyela di antara carry dan the bags, padahal benda yang dibawa perlu langsung mengikuti carry. Kata keterangan frekuensi (adverb of frequency) seperti always umumnya ada di depan tindakannya: \"always carry the bags\".",
+    "whyWrong": {
+      "The workers": "The workers adalah orang-orang yang membawa tas, jadi mereka tepat disebut di awal kalimat sebagai subjek (subject).",
+      "the bags": "The sudah ada di depan bags, dan susunan dua kata ini benar. The bags adalah benda yang dibawa.",
+      "to the rooms": "To the rooms memberi tahu tujuannya, yaitu ke kamar-kamar. To sudah ada di depan nama tempatnya."
+    },
+    "context": "Di hotel: seorang penyelia memeriksa panduan kerja."
+  },
+  {
+    "concept": "wordorder",
+    "format": "ERROR",
+    "diff": 1105,
+    "prompt": "Mana bagian yang salah? \"The small office in the city is quiet never.\"",
+    "options": [
+      "is quiet never",
+      "The small office",
+      "in the city"
+    ],
+    "answer": "is quiet never",
+    "why": "Never (tidak pernah) umumnya ada langsung sesudah am, is, atau are, lalu keadaannya menyusul. Jadi susunannya \"is never quiet\", dengan never di depan quiet.",
+    "whyWrong": {
+      "The small office": "Small menjelaskan office dan sudah ada di depannya. Susunan the, small, office ini benar.",
+      "in the city": "In the city memberi tahu kantor yang mana, yaitu yang ada di kota. Penjelas dengan in seperti ini memang ada di belakang bendanya, office."
+    },
+    "context": "Di kantor pusat: seorang staf menjawab surel tentang ruang kerja."
+  },
+  {
+    "concept": "wordorder",
+    "format": "MCQ",
+    "diff": 1000,
+    "prompt": "The team meets ____.",
+    "options": [
+      "in the lobby on Fridays",
+      "the lobby in Fridays on",
+      "in lobby the on Fridays"
+    ],
+    "answer": "in the lobby on Fridays",
+    "why": "Tempatnya in the lobby dan waktunya on Fridays. In dan on ada di depan kata yang ditemaninya. Tempat biasanya disebut dulu, lalu waktu, walaupun urutan ini kebiasaan dan bukan aturan kaku.",
+    "whyWrong": {
+      "the lobby in Fridays on": "In ada di belakang the lobby dan on ada di belakang Fridays. Kata depan (preposition) seperti in dan on ditaruh di depan tempat atau waktunya: in the lobby, on Fridays.",
+      "in lobby the on Fridays": "The ada di belakang lobby. Kata sandang (article) the ditaruh di depan bendanya, jadi in, lalu the, lalu lobby."
+    },
+    "context": "Di perusahaan asuransi: seorang anggota lama memberi tahu anggota baru."
+  },
+  {
+    "concept": "wordorder",
+    "format": "MCQ",
+    "diff": 1060,
+    "prompt": "The courier puts ____ every afternoon.",
+    "options": [
+      "the mail on the desk",
+      "on the desk the mail",
+      "the mail the desk on"
+    ],
+    "answer": "the mail on the desk",
+    "why": "Put berarti menaruh, dan yang ditaruh adalah the mail. Benda ini langsung mengikuti puts sebagai objek (object), lalu tempatnya, on the desk, menyusul.",
+    "whyWrong": {
+      "on the desk the mail": "On the desk memisahkan puts dari the mail. Objek (object) yang pendek seperti the mail umumnya langsung mengikuti kata kerjanya (verb), baru tempatnya disebut.",
+      "the mail the desk on": "The mail sudah tepat sesudah puts, tetapi on ada di belakang the desk. On ditaruh di depan nama tempatnya: on the desk."
+    },
+    "context": "Di meja penerima tamu: seorang petugas menjelaskan kebiasaan sore hari."
+  },
+  {
+    "concept": "wordorder",
+    "format": "MCQ",
+    "diff": 1045,
+    "prompt": "Every evening, ____ in the garage.",
+    "options": [
+      "the mechanics wash the trucks",
+      "wash the mechanics the trucks",
+      "the mechanics the trucks wash"
+    ],
+    "answer": "the mechanics wash the trucks",
+    "why": "Waktunya, every evening, sudah disebut di depan. Bagian sesudahnya tetap memakai urutan biasa: pelaku (the mechanics), tindakan (wash), lalu yang dicuci (the trucks).",
+    "whyWrong": {
+      "wash the mechanics the trucks": "Wash disebut sebelum pelakunya. Walaupun waktu dipindah ke depan, subjek (subject) the mechanics tetap ada di depan wash.",
+      "the mechanics the trucks wash": "The trucks ada di depan wash, padahal truknya yang dicuci. Objek (object) seperti ini ditaruh sesudah kata kerjanya (verb)."
+    },
+    "context": "Di perusahaan angkutan: seorang manajer menerangkan pekerjaan rutin."
+  },
+  {
+    "concept": "wordorder",
+    "format": "MCQ",
+    "diff": 1110,
+    "prompt": "The team ____ every year.",
+    "options": [
+      "attends a conference in the city",
+      "attends in the city a conference",
+      "a conference attends in the city"
+    ],
+    "answer": "attends a conference in the city",
+    "why": "Attend berarti menghadiri, dan yang dihadiri adalah a conference. Objek (object) ini langsung mengikuti attends. Sesudah itu tempatnya, in the city, lalu waktunya, every year.",
+    "whyWrong": {
+      "attends in the city a conference": "In the city menyela di antara attends dan a conference. Objek (object) yang pendek seperti a conference umumnya langsung mengikuti attends.",
+      "a conference attends in the city": "A conference ada di depan attends, padahal ia acara yang dihadiri. Pelakunya sudah disebut, yaitu the team, jadi a conference ditaruh sesudah attends."
+    },
+    "context": "Di bagian humas: seorang pegawai menulis profil perusahaannya."
+  },
+  {
+    "concept": "wordorder",
+    "format": "MCQ",
+    "diff": 1140,
+    "prompt": "The mechanic ____ at the airport every night.",
+    "options": [
+      "inspects the small planes",
+      "the small planes inspects",
+      "inspects small the planes"
+    ],
+    "answer": "inspects the small planes",
+    "why": "Ada dua urutan yang perlu dijaga. Yang diperiksa ada sesudah inspects sebagai objek (object). Di dalam objek itu, small ada di depan planes karena small menjelaskan planes.",
+    "whyWrong": {
+      "the small planes inspects": "The small planes sudah tersusun benar, tetapi tempatnya di depan inspects. Benda yang diperiksa ditaruh sesudah tindakannya.",
+      "inspects small the planes": "Inspects sudah disebut dulu, tetapi small ada di depan the. Kata sandang (article) the ditaruh sebelum kata sifat (adjective): the small planes."
+    },
+    "context": "Di hanggar: seorang pengawas menulis pembagian tugas."
+  },
+  {
+    "concept": "wordorder",
+    "format": "REWRITE",
+    "diff": 1015,
+    "prompt": "Mana kalimat yang benar? Posisi: para pekerja membongkar muatan truk-truk itu di jalan setiap pagi.",
+    "options": [
+      "The workers unload the trucks on the street every morning.",
+      "The workers unload on the street the trucks every morning.",
+      "The workers unload the trucks the street on every morning."
+    ],
+    "answer": "The workers unload the trucks on the street every morning.",
+    "why": "Yang dibongkar muatannya adalah the trucks, jadi bagian itu langsung mengikuti unload sebagai objek (object). Tempatnya, on the street, dan waktunya, every morning, disebut sesudahnya.",
+    "whyWrong": {
+      "The workers unload on the street the trucks every morning.": "On the street menyela di antara unload dan the trucks. Objek (object) yang pendek seperti the trucks umumnya langsung mengikuti unload.",
+      "The workers unload the trucks the street on every morning.": "The trucks sudah tepat, tetapi on ada di belakang the street. On perlu ada di depan nama tempatnya: on the street."
+    },
+    "context": "Di kawasan industri: seorang petugas keamanan menulis laporan."
+  },
+  {
+    "concept": "wordorder",
+    "format": "REWRITE",
+    "diff": 1065,
+    "prompt": "Mana kalimat yang benar? Posisi: pada hari Senin, direktur menemui para pemasok.",
+    "options": [
+      "On Mondays, the director meets the suppliers.",
+      "On Mondays, meets the director the suppliers.",
+      "Mondays on, the director meets the suppliers."
+    ],
+    "answer": "On Mondays, the director meets the suppliers.",
+    "why": "Waktu boleh disebut di depan: on Mondays. Sesudah itu susunannya tetap biasa, yaitu subjek (subject) the director, kata kerja (verb) meets, lalu objek (object) the suppliers.",
+    "whyWrong": {
+      "On Mondays, meets the director the suppliers.": "On Mondays sudah tepat di depan, tetapi sesudahnya meets mendahului the director. Memindahkan waktu ke depan tidak mengubah urutan ini: pelakunya tetap sebelum tindakannya.",
+      "Mondays on, the director meets the suppliers.": "The director meets the suppliers sudah tepat, tetapi on ada di belakang Mondays. On ditaruh di depan nama harinya."
+    },
+    "context": "Di kantor pusat: seorang sekretaris menerangkan jadwal mingguan."
+  },
+  {
+    "concept": "wordorder",
+    "format": "REWRITE",
+    "diff": 1100,
+    "prompt": "Mana kalimat yang benar? Posisi: kamu bertanya apakah toko itu menjual koran di stasiun setiap hari.",
+    "options": [
+      "Does the shop sell newspapers at the station every day?",
+      "Does the shop sell at the station newspapers every day?",
+      "Does sell the shop newspapers at the station every day?"
+    ],
+    "answer": "Does the shop sell newspapers at the station every day?",
+    "why": "Does membuka kalimat tanya, lalu pelakunya, the shop, lalu sell. Yang dijual, newspapers, langsung mengikuti sell. Tempat (at the station) dan waktu (every day) ada di belakang.",
+    "whyWrong": {
+      "Does the shop sell at the station newspapers every day?": "At the station menyela di antara sell dan newspapers. Objek (object) yang pendek seperti newspapers umumnya langsung mengikuti sell.",
+      "Does sell the shop newspapers at the station every day?": "Sell mendahului the shop. Sesudah does, sebut dulu pelakunya sebagai subjek (subject), yaitu the shop, baru sell."
+    },
+    "context": "Di pusat kota: seorang pelancong bisnis bertanya kepada petugas."
+  },
+  {
+    "concept": "wordorder",
+    "format": "REWRITE",
+    "diff": 1180,
+    "prompt": "Mana kalimat yang benar? Posisi: petugas itu mengatur berkas-berkas lama di ruang bawah tanah setiap bulan.",
+    "options": [
+      "The clerk arranges the old files in the basement every month.",
+      "The clerk arranges in the basement the old files every month.",
+      "The clerk arranges the files old in the basement every month."
+    ],
+    "answer": "The clerk arranges the old files in the basement every month.",
+    "why": "Yang diatur adalah the old files, dan bagian ini langsung mengikuti arranges. Di dalamnya, old ada di depan files karena ia kata sifat (adjective). Tempat (in the basement) dan waktu (every month) menyusul.",
+    "whyWrong": {
+      "The clerk arranges in the basement the old files every month.": "The old files sudah tersusun benar, tetapi in the basement memisahkannya dari arranges. Objek (object) yang pendek umumnya langsung mengikuti kata kerjanya (verb).",
+      "The clerk arranges the files old in the basement every month.": "Tempat dan waktunya sudah tepat, tetapi the files old mengikuti urutan \"berkas lama\". Old menjelaskan files, jadi ia ditaruh di depannya."
+    },
+    "context": "Di bagian arsip: seorang kepala bagian menulis uraian tugas."
+  },
+  {
+    "concept": "wordorder",
+    "format": "WHY",
+    "diff": 1155,
+    "prompt": "Kenapa \"The manager inspects the factory every Tuesday.\" dan \"Every Tuesday, the manager inspects the factory.\" sama-sama benar?",
+    "options": [
+      "Karena keterangan waktu bisa ada di awal atau di akhir kalimat",
+      "Karena every Tuesday menjadi subjek (subject) di kalimat kedua",
+      "Karena semua kata di kalimat bahasa Inggris bebas dipindah"
+    ],
+    "answer": "Karena keterangan waktu bisa ada di awal atau di akhir kalimat",
+    "why": "Every Tuesday memberi tahu kapan. Keterangan waktu seperti ini cukup bebas: ia bisa menutup kalimat, bisa juga membukanya. Bagian intinya tidak berubah: the manager, inspects, the factory.",
+    "whyWrong": {
+      "Karena every Tuesday menjadi subjek (subject) di kalimat kedua": "Every Tuesday memang ada di depan, tetapi hari Selasa tidak memeriksa apa pun. Pelakunya tetap the manager di kedua kalimat.",
+      "Karena semua kata di kalimat bahasa Inggris bebas dipindah": "Kalau the manager dan the factory ditukar, artinya sudah berubah atau menjadi aneh. Yang bisa dipindah di sini hanya keterangan waktunya."
+    },
+    "context": "Di pabrik makanan: dua staf membandingkan dua versi pengumuman."
+  },
+  {
+    "concept": "wordorder",
+    "format": "ERROR",
+    "diff": 1095,
+    "prompt": "Mana bagian yang salah? \"The waiter serves in the garden coffee every evening.\"",
+    "options": [
+      "in the garden coffee",
+      "The waiter",
+      "serves",
+      "every evening"
+    ],
+    "answer": "in the garden coffee",
+    "why": "Yang disajikan adalah coffee, jadi coffee umumnya langsung mengikuti serves, baru tempatnya: \"serves coffee in the garden\". Di sini in the garden disebut sebelum coffee, sehingga objek (object) itu terpisah dari kata kerjanya (verb).",
+    "whyWrong": {
+      "The waiter": "The waiter adalah orang yang menyajikan, jadi ia tepat ada di awal kalimat sebagai subjek (subject).",
+      "serves": "Serves cocok dengan the waiter yang hanya satu orang, dan ia ada langsung sesudah pelakunya. Bagian ini benar.",
+      "every evening": "Every evening memberi tahu waktunya, yaitu setiap malam. Keterangan waktu wajar ada di akhir kalimat."
+    },
+    "context": "Di restoran: seorang manajer memeriksa teks untuk situs web."
+  },
+  {
+    "concept": "wordorder",
+    "format": "MCQ",
+    "diff": 1005,
+    "prompt": "The teller gives the customer ____.",
+    "options": [
+      "a receipt",
+      "to a receipt",
+      "a receipt to"
+    ],
+    "answer": "a receipt",
+    "why": "Give membawa penerima dan barang. Penerimanya, the customer, sudah disebut langsung sesudah gives. Jadi barangnya, a receipt, tinggal menyusul tanpa kata tambahan.",
+    "whyWrong": {
+      "to a receipt": "To dipakai di depan penerima, misalnya \"gives a receipt to the customer\". A receipt adalah barang yang diberikan, jadi to tidak dipakai di depannya.",
+      "a receipt to": "To di akhir tidak diikuti siapa pun. Penerimanya, the customer, sudah disebut sesudah gives, jadi to tidak dibutuhkan lagi."
+    },
+    "context": "Di bank: seorang pelatih memperagakan pelayanan di loket."
+  },
+  {
+    "concept": "wordorder",
+    "format": "MCQ",
+    "diff": 1015,
+    "prompt": "The supplier sends small samples ____.",
+    "options": [
+      "to the shops",
+      "the shops",
+      "the shops to"
+    ],
+    "answer": "to the shops",
+    "why": "Barangnya, small samples, sudah disebut dulu. Bila begitu, penerima dari send didahului to: \"to the shops\". Susunan lain yang sama artinya adalah \"sends the shops small samples\".",
+    "whyWrong": {
+      "the shops": "Barangnya disebut sebelum penerimanya, jadi perlu penghubung. Tanpa to, small samples dan the shops hanya berjajar tanpa jelas siapa yang menerima.",
+      "the shops to": "To sudah ada, tetapi letaknya di belakang the shops. To ditaruh di depan penerimanya."
+    },
+    "context": "Di perusahaan makanan ringan: seorang staf menerangkan cara promosi."
+  },
+  {
+    "concept": "wordorder",
+    "format": "MCQ",
+    "diff": 1075,
+    "prompt": "The bank gives ____.",
+    "options": [
+      "the new clients a small gift",
+      "a small gift the new clients",
+      "the new clients to a small gift"
+    ],
+    "answer": "the new clients a small gift",
+    "why": "Give (memberi) membawa penerima dan barang. Penerimanya disebut dulu, the new clients, lalu barangnya, a small gift, langsung menyusul. New dan small ada di depan kata benda (noun) yang dijelaskannya.",
+    "whyWrong": {
+      "a small gift the new clients": "Barangnya disebut dulu, tetapi penerimanya tidak didahului to. Susunan ini memerlukan to: \"a small gift to the new clients\".",
+      "the new clients to a small gift": "Penerimanya sudah disebut dulu, jadi barangnya menyusul tanpa to. To dipakai di depan penerima, sedangkan a small gift adalah barangnya."
+    },
+    "context": "Di kantor cabang: seorang pegawai membaca lembar promosi."
+  },
+  {
+    "concept": "wordorder",
+    "format": "MCQ",
+    "diff": 1145,
+    "prompt": "The guide explains ____.",
+    "options": [
+      "the rules to the tourists",
+      "the tourists the rules",
+      "to the rules the tourists"
+    ],
+    "answer": "the rules to the tourists",
+    "why": "Explain (menjelaskan) berbeda dari give dan send. Hal yang dijelaskan, the rules, disebut dulu, lalu pendengarnya didahului to: \"to the tourists\".",
+    "whyWrong": {
+      "the tourists the rules": "Susunan ini cocok untuk give, misalnya \"gives the tourists the rules\". Explain umumnya tidak memakai susunan itu: pendengarnya perlu to di depannya.",
+      "to the rules the tourists": "To menempel pada the rules, padahal aturan itu hal yang dijelaskan. To ditaruh di depan orang yang mendengarkan, yaitu the tourists."
+    },
+    "context": "Di museum: seorang pengelola menerangkan alur kunjungan."
+  },
+  {
+    "concept": "wordorder",
+    "format": "MCQ",
+    "diff": 1085,
+    "prompt": "The company buys lunch ____.",
+    "options": [
+      "for the interns",
+      "the interns",
+      "to the interns"
+    ],
+    "answer": "for the interns",
+    "why": "Lunch dibeli untuk para peserta magang. Pada buy (membeli), bila barangnya disebut dulu, penerimanya didahului for: \"buys lunch for the interns\".",
+    "whyWrong": {
+      "the interns": "Lunch sudah disebut dulu, jadi penerimanya butuh kata depan (preposition) di depannya. Tanpa for, \"buys lunch the interns\" tidak menunjukkan bahwa makanannya untuk mereka.",
+      "to the interns": "To dipakai di depan penerima pada give dan send, misalnya \"gives lunch to the interns\". Buy (membeli) memakai kata lain: bila barangnya disebut dulu, penerimanya didahului for, jadi \"buys lunch for the interns\"."
+    },
+    "context": "Di perusahaan teknologi: seorang staf personalia menyebut fasilitas."
+  },
+  {
+    "concept": "wordorder",
+    "format": "REWRITE",
+    "diff": 1050,
+    "prompt": "Mana kalimat yang benar? Posisi: perawat itu memberi tamu sebuah dokumen.",
+    "options": [
+      "The nurse gives the visitor a document.",
+      "The nurse gives a document the visitor.",
+      "The nurse gives the visitor to a document."
+    ],
+    "answer": "The nurse gives the visitor a document.",
+    "why": "Penerimanya, the visitor, disebut langsung sesudah gives, lalu barangnya, a document, menyusul tanpa to. Give memang bisa membawa penerima dan barang sekaligus seperti ini.",
+    "whyWrong": {
+      "The nurse gives a document the visitor.": "Barangnya (a document) disebut dulu, jadi penerimanya butuh to: \"gives a document to the visitor\". Tanpa to, susunan ini salah.",
+      "The nurse gives the visitor to a document.": "Karena ada to di depan a document, seolah-olah tamunya yang diberikan kepada dokumen. A document adalah barangnya, jadi ia menyusul the visitor tanpa to."
+    },
+    "context": "Di rumah sakit: seorang petugas menerangkan tugas di meja depan."
+  },
+  {
+    "concept": "wordorder",
+    "format": "REWRITE",
+    "diff": 1105,
+    "prompt": "Mana kalimat yang benar? Posisi: asisten itu mengirim jadwal kepada direktur.",
+    "options": [
+      "The assistant sends the schedule to the director.",
+      "The assistant sends to the schedule the director.",
+      "The assistant sends the schedule the director."
+    ],
+    "answer": "The assistant sends the schedule to the director.",
+    "why": "Barang yang dikirim, the schedule, disebut dulu dan langsung mengikuti sends. Penerimanya, the director, menyusul dengan to di depannya.",
+    "whyWrong": {
+      "The assistant sends to the schedule the director.": "To menempel pada the schedule, padahal jadwal itu hal yang dikirim. To ditaruh di depan orangnya, yaitu the director.",
+      "The assistant sends the schedule the director.": "The schedule sudah tepat sesudah sends, tetapi the director tidak didahului to. Bila hal yang dikirim disebut dulu, orangnya memerlukan to."
+    },
+    "context": "Di lantai eksekutif: seorang pegawai menceritakan rutinitas pagi."
+  },
+  {
+    "concept": "wordorder",
+    "format": "REWRITE",
+    "diff": 1165,
+    "prompt": "Mana kalimat yang benar? Posisi: toko itu selalu mengirimi para pelanggannya sebuah kartu.",
+    "options": [
+      "The shop always sends its customers a card.",
+      "The shop sends always its customers a card.",
+      "The shop always sends a card its customers."
+    ],
+    "answer": "The shop always sends its customers a card.",
+    "why": "Always ada di depan sends, karena kata keterangan frekuensi (adverb of frequency) umumnya mendahului tindakannya. Sesudah sends, penerimanya (its customers) disebut dulu, lalu barangnya (a card) menyusul tanpa to.",
+    "whyWrong": {
+      "The shop sends always its customers a card.": "Its customers a card sudah tersusun benar, tetapi always memisahkannya dari sends. Always ditaruh di depan sends.",
+      "The shop always sends a card its customers.": "Always sudah tepat, tetapi a card disebut sebelum its customers tanpa to. Pilihannya: penerima dulu tanpa to, atau barang dulu lalu \"to its customers\"."
+    },
+    "context": "Di butik: seorang pemilik menceritakan kebiasaan akhir tahun."
+  },
+  {
+    "concept": "wordorder",
+    "format": "REWRITE",
+    "diff": 1210,
+    "prompt": "Mana kalimat yang benar? Posisi: kamu bertanya apakah perusahaan itu membelikan para pekerja sepatu bot baru.",
+    "options": [
+      "Does the company buy the workers new boots?",
+      "Does the company buy new boots the workers?",
+      "Does the company buy the workers boots new?"
+    ],
+    "answer": "Does the company buy the workers new boots?",
+    "why": "Does dan the company membuka kalimat tanya, lalu buy. Penerimanya, the workers, disebut dulu, jadi barangnya, new boots, menyusul tanpa for. New ada di depan boots karena ia kata sifat (adjective).",
+    "whyWrong": {
+      "Does the company buy new boots the workers?": "New boots sudah tersusun benar, tetapi ia disebut sebelum the workers tanpa kata penghubung. Bila barangnya dulu, penerimanya butuh for: \"for the workers\".",
+      "Does the company buy the workers boots new?": "Penerima dan barangnya sudah berurutan dengan benar, tetapi boots new mengikuti urutan \"sepatu bot baru\". New ditaruh di depan boots."
+    },
+    "context": "Di proyek jembatan: seorang calon pegawai menanyakan perlengkapan kerja."
+  },
+  {
+    "concept": "wordorder",
+    "format": "WHY",
+    "diff": 1120,
+    "prompt": "Kenapa ada to di \"The clerk gives the key to the guest.\", tetapi tidak ada to di \"The clerk gives the guest the key.\"?",
+    "options": [
+      "Karena di kalimat kedua penerimanya disebut sebelum barangnya",
+      "Karena the guest menjadi subjek (subject) di kalimat kedua",
+      "Karena to hanya dipakai bila barangnya lebih dari satu"
+    ],
+    "answer": "Karena di kalimat kedua penerimanya disebut sebelum barangnya",
+    "why": "Penerimanya the guest dan barangnya the key. Bila barangnya disebut dulu, penerimanya didahului to. Bila penerimanya langsung mengikuti gives, to tidak dipakai. Arti kedua kalimat itu sama.",
+    "whyWrong": {
+      "Karena the guest menjadi subjek (subject) di kalimat kedua": "Subjek (subject) di sini adalah pelakunya. Yang memberikan kunci adalah the clerk di kedua kalimat, karena the clerk ada di depan gives. The guest tetap orang yang menerima.",
+      "Karena to hanya dipakai bila barangnya lebih dari satu": "The key hanya satu di kedua kalimat, tetapi kalimat pertama tetap memakai to. Jumlah barang tidak menentukan ada tidaknya to."
+    },
+    "context": "Di meja resepsionis: seorang pegawai magang mencatat dua contoh."
+  },
+  {
+    "concept": "wordorder",
+    "format": "ERROR",
+    "diff": 1185,
+    "prompt": "Mana bagian yang salah? \"The secretary sends the invoices the suppliers every month.\"",
+    "options": [
+      "the invoices the suppliers",
+      "The secretary",
+      "sends",
+      "every month"
+    ],
+    "answer": "the invoices the suppliers",
+    "why": "Barangnya (the invoices) disebut dulu, tetapi penerimanya (the suppliers) tidak didahului to. Bagian ini bisa menjadi \"the invoices to the suppliers\", atau urutannya ditukar menjadi \"the suppliers the invoices\".",
+    "whyWrong": {
+      "The secretary": "The secretary adalah orang yang mengirim, dan pelaku memang disebut di awal kalimat sebagai subjek (subject). Bagian ini benar.",
+      "sends": "Sends cocok dengan the secretary yang hanya satu orang, dan ia ada langsung sesudah pelakunya.",
+      "every month": "Every month memberi tahu seberapa rutin, yaitu setiap bulan. Keterangan waktu ini wajar ada di akhir kalimat."
+    },
+    "context": "Di bagian keuangan: seorang auditor membaca uraian kerja."
+  }
+]
