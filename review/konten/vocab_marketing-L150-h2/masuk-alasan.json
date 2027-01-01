@@ -1,0 +1,42 @@
+[
+  {
+    "n": 1,
+    "h": "f50b1fd6105b3c14",
+    "concept": "vocab_marketing",
+    "format": "LISTEN",
+    "prompt": "Dengarkan, lalu pilih kalimat yang kamu dengar.",
+    "options": [
+      "Her new campaign is very successful.",
+      "Her new company is very successful."
+    ],
+    "answer": "Her new campaign is very successful.",
+    "why": "Kata sesudah new terdengar sebagai campaign: dua suku kata, dengan tekanan di suku kedua (-paign). Campaign (kampanye) adalah rangkaian kegiatan untuk satu tujuan, misalnya mengiklankan produk, dan rangkaian kegiatan itu berhasil.",
+    "whyWrong": {
+      "Her new company is very successful.": "Company (perusahaan) punya tiga suku kata dengan tekanan di suku pertama, dan berakhir dengan bunyi i. Bunyi itu tidak terdengar sebelum is. Kalimat ini membicarakan sebuah badan usaha."
+    },
+    "say": "Her new campaign is very successful.",
+    "part": 2,
+    "context": "Dua karyawan membicarakan seorang rekan mereka."
+  },
+  {
+    "n": 2,
+    "h": "246c5b89754de1f3",
+    "concept": "vocab_marketing",
+    "format": "LISTEN",
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "options": [
+      "It's on the top shelf.",
+      "Yes, we sell hundreds every day.",
+      "A large screen and two cameras."
+    ],
+    "answer": "Yes, we sell hundreds every day.",
+    "why": "Demand (permintaan) adalah seberapa banyak orang ingin membeli sebuah produk. \"Yes, we sell hundreds every day.\" (Ya, kami menjual ratusan setiap hari) menjawab ya dan memberi buktinya: banyak orang membeli ponsel itu.",
+    "whyWrong": {
+      "It's on the top shelf.": "Artinya \"Ada di rak paling atas.\" High memang bisa berarti tinggi letaknya, tetapi di pertanyaan ini high menerangkan demand (permintaan), bukan letak ponsel.",
+      "A large screen and two cameras.": "Artinya \"Layar besar dan dua kamera.\" Tanggapan ini menyebut bagian dari ponsel. Yang ditanyakan adalah demand (permintaan), yaitu minat orang untuk membelinya."
+    },
+    "say": "Is demand for the new phone high?",
+    "part": 2,
+    "context": "Di toko elektronik: seorang manajer wilayah berbicara dengan kepala toko."
+  }
+]

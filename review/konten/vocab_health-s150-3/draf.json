@@ -1,0 +1,42 @@
+[
+ {
+  "concept": "vocab_health",
+  "format": "MCQ",
+  "diff": 985,
+  "prompt": "The guest has a leg injury and cannot walk. Please bring a ____. He can sit in it, and we can push him to his room.",
+  "options": [
+   "wheelchair",
+   "thermometer",
+   "helmet",
+   "vaccine"
+  ],
+  "answer": "wheelchair",
+  "why": "Tamu itu tidak bisa berjalan, jadi ia perlu sesuatu untuk diduduki dan didorong ke kamarnya. Benda itu adalah wheelchair (kursi roda): wheel berarti roda, dan chair berarti kursi.",
+  "whyWrong": {
+   "thermometer": "Thermometer berarti termometer, alat kecil untuk mengukur suhu. Orang tidak bisa duduk di alat ini.",
+   "helmet": "Helmet berarti helm, pelindung yang dipakai di kepala. Benda ini tidak cocok dengan sit in it (duduk di dalamnya).",
+   "vaccine": "Vaccine berarti vaksin, yaitu bahan yang membantu tubuh melawan penyakit tertentu. Vaksin tidak bisa diduduki atau didorong."
+  },
+  "context": "Di lobi hotel: seorang resepsionis menelepon rekannya."
+ },
+ {
+  "concept": "vocab_health",
+  "format": "ERROR",
+  "diff": 1115,
+  "prompt": "Mana bagian yang salah? \"The dental checkup is not painfully, and the dentist is very friendly.\"",
+  "options": [
+   "dental",
+   "painfully",
+   "dentist",
+   "friendly"
+  ],
+  "answer": "painfully",
+  "why": "Sesudah is not di sini perlu kata yang menjelaskan seperti apa pemeriksaannya, yaitu kata sifat (adjective): painful (menyakitkan). Painfully adalah kata keterangan (adverb), yang biasanya menjelaskan cara sesuatu terjadi. Jadi kalimatnya: The dental checkup is not painful.",
+  "whyWrong": {
+   "dental": "Dental (berkaitan dengan gigi) adalah kata sifat (adjective) yang menjelaskan checkup. Letaknya tepat sebelum kata benda (noun), jadi sudah benar.",
+   "dentist": "Dentist (dokter gigi) adalah nama orang yang bekerja di sana. Kata benda (noun) ini cocok sesudah the dan sebelum is.",
+   "friendly": "Friendly (ramah) berakhiran -ly, tetapi kata ini kata sifat (adjective), bukan kata keterangan (adverb). Karena itu very friendly cocok sesudah is."
+  },
+  "context": "Di kantor: seorang karyawan menulis ulasan tentang klinik."
+ }
+]

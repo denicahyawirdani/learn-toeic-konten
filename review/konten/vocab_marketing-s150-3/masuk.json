@@ -1,0 +1,34 @@
+[
+  {
+    "n": 1,
+    "h": "7feef9724f1bfc80",
+    "format": "TYPE",
+    "prompt": "Ketik satu kata benda (noun) Inggris yang berarti \"persentase\" (huruf awalnya p, huruf akhirnya e): In our survey, 90 of 100 guests like the new rooms. The ____ of happy guests is very high.",
+    "context": "Di kantor hotel: seorang staf membacakan hasil survei bulan ini."
+  },
+  {
+    "n": 2,
+    "h": "8df2139e7a6e7e1b",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"The bag in that store is a cheap imitate of our famous brand.\"",
+    "context": "Di kantor perusahaan tas: seorang manajer merek melaporkan temuannya dari sebuah toko.",
+    "options": [
+      "store",
+      "cheap",
+      "imitate",
+      "famous"
+    ]
+  },
+  {
+    "n": 3,
+    "h": "da14dcf41f7e563b",
+    "format": "WHY",
+    "prompt": "Kenapa \"This May, we launch the red lamp and discontinue the blue lamp.\" tidak berarti bahwa kedua lampu itu produk baru?",
+    "context": "Di ruang rapat perusahaan lampu: seorang manajer membacakan rencana produk.",
+    "options": [
+      "Karena launch berarti memperbaiki, jadi lampu merah adalah barang lama yang rusak",
+      "Karena discontinue berarti berhenti membuat atau menjual, jadi lampu biru sudah ada sebelumnya",
+      "Karena discontinue berarti menurunkan harga, jadi lampu biru sedang dijual murah"
+    ]
+  }
+]
