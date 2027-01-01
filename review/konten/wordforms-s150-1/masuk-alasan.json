@@ -1,0 +1,647 @@
+[
+  {
+    "n": 1,
+    "h": "a6c19701b9f43ab3",
+    "concept": "wordforms",
+    "format": "WHY",
+    "prompt": "Kenapa \"The hotel has a beautiful garden\" memakai beautiful, bukan beautifully?",
+    "options": [
+      "Karena kata itu menerangkan kata benda (noun) garden",
+      "Karena kata itu menerangkan kata kerja (verb) has",
+      "Karena kata itu menjadi subjek (subject) kalimat"
+    ],
+    "answer": "Karena kata itu menerangkan kata benda (noun) garden",
+    "why": "Bandingkan a beautiful garden (taman yang indah) dengan She sings beautifully (dia bernyanyi dengan indah). Yang pertama memberi sifat pada benda, yang kedua menjelaskan cara melakukan sesuatu. Garden adalah kata benda (noun), dan kata yang memberi sifat pada benda umumnya kata sifat (adjective): beautiful.",
+    "whyWrong": {
+      "Karena kata itu menerangkan kata kerja (verb) has": "Has memang kata kerja (verb), tetapi kalimat ini tidak bercerita tentang cara hotel memiliki sesuatu.",
+      "Karena kata itu menjadi subjek (subject) kalimat": "Subjek (subject) kalimat ini adalah The hotel, yang berdiri di awal sebelum has."
+    },
+    "context": "Di brosur wisata: seorang penulis menggambarkan sebuah hotel di tepi danau."
+  },
+  {
+    "n": 2,
+    "h": "94b31817dd926bfc",
+    "concept": "wordforms",
+    "format": "WHY",
+    "prompt": "Kenapa \"The driver parks the bus carefully\" memakai carefully, bukan careful?",
+    "options": [
+      "Karena kata itu menerangkan kata kerja (verb) parks",
+      "Karena kata itu menerangkan kata benda (noun) bus",
+      "Karena kata itu menerangkan kata benda (noun) driver"
+    ],
+    "answer": "Karena kata itu menerangkan kata kerja (verb) parks",
+    "why": "Bandingkan a careful driver (sopir yang hati-hati) dengan He parks carefully (dia memarkir dengan hati-hati). Di kalimat ini yang dijelaskan adalah cara memarkir, dan parks adalah kata kerja (verb). Kata yang menjelaskan cara seperti ini disebut kata keterangan (adverb): carefully.",
+    "whyWrong": {
+      "Karena kata itu menerangkan kata benda (noun) bus": "Kata yang memberi sifat pada bus umumnya berdiri tepat di depannya, seperti a big bus. Kalimat ini tidak menyebut sifat busnya.",
+      "Karena kata itu menerangkan kata benda (noun) driver": "Kata yang memberi sifat pada driver umumnya berdiri tepat di depannya, seperti a new driver. Di sini kata itu jauh di akhir kalimat dan berakhiran -ly."
+    },
+    "context": "Di terminal: seorang pengawas menilai pekerjaan sopir."
+  },
+  {
+    "n": 3,
+    "h": "7da1e0b80f849700",
+    "concept": "wordforms",
+    "format": "WHY",
+    "prompt": "Kenapa \"The delivery is late\" memakai delivery, bukan deliver?",
+    "options": [
+      "Karena setelah The dibutuhkan kata benda (noun) sebagai subjek (subject)",
+      "Karena setelah The dibutuhkan kata kerja (verb)",
+      "Karena kata itu menerangkan kata sifat (adjective) late"
+    ],
+    "answer": "Karena setelah The dibutuhkan kata benda (noun) sebagai subjek (subject)",
+    "why": "Bandingkan They deliver food (mereka mengantar makanan) dengan The delivery is late (kirimannya terlambat). Deliver menyebut tindakan, sedangkan delivery menamai kirimannya. Setelah The dan sebelum is kita butuh nama sesuatu, yaitu kata benda (noun): delivery.",
+    "whyWrong": {
+      "Karena setelah The dibutuhkan kata kerja (verb)": "The umumnya membuka nama orang atau benda, seperti the box. Kata kerja (verb) di kalimat ini adalah is.",
+      "Karena kata itu menerangkan kata sifat (adjective) late": "Late memberi tahu keadaan sesuatu yang disebut di awal kalimat. Delivery tidak memberi tahu seberapa terlambat."
+    },
+    "context": "Di gudang: seorang petugas melapor kepada atasannya pada pagi hari."
+  },
+  {
+    "n": 4,
+    "h": "4fe3d88a3bf6e143",
+    "concept": "wordforms",
+    "format": "WHY",
+    "prompt": "Kenapa \"The new hotel is comfortable\" memakai comfortable, bukan comfortably?",
+    "options": [
+      "Karena setelah is, kata itu memberi sifat pada subjek (subject) The new hotel",
+      "Karena kata itu menerangkan kata sifat (adjective) new",
+      "Karena kata itu adalah kata keterangan (adverb) cara setelah is"
+    ],
+    "answer": "Karena setelah is, kata itu memberi sifat pada subjek (subject) The new hotel",
+    "why": "Bandingkan The hotel is comfortable (hotelnya nyaman) dengan The guests sit comfortably (para tamu duduk dengan nyaman). Is menghubungkan hotel dengan sifatnya, sedangkan sit adalah tindakan yang punya cara. Untuk sifat setelah is dipakai kata sifat (adjective): comfortable.",
+    "whyWrong": {
+      "Karena kata itu menerangkan kata sifat (adjective) new": "New dan comfortable tidak saling menerangkan: hotel itu baru, dan is berdiri di antara kedua kata itu.",
+      "Karena kata itu adalah kata keterangan (adverb) cara setelah is": "Kata yang menyebut cara di pasangan ini adalah comfortably, padahal kalimatnya justru tidak memakai kata itu."
+    },
+    "context": "Di situs ulasan: seorang tamu menulis komentar sesudah menginap."
+  },
+  {
+    "n": 5,
+    "h": "9a182c58a359d442",
+    "concept": "wordforms",
+    "format": "WHY",
+    "prompt": "Kenapa \"Please simplify the instructions\" memakai simplify, bukan simple?",
+    "options": [
+      "Karena setelah Please, kalimat perintah (imperative) butuh kata kerja (verb)",
+      "Karena kata itu menerangkan kata benda (noun) instructions",
+      "Karena kata itu adalah subjek (subject) kalimat"
+    ],
+    "answer": "Karena setelah Please, kalimat perintah (imperative) butuh kata kerja (verb)",
+    "why": "Bandingkan The instructions are simple (petunjuknya sederhana) dengan Please simplify the instructions (tolong sederhanakan petunjuknya). Simple menyebut sifat, simplify menyebut tindakan. Kalimat perintah (imperative) meminta tindakan, jadi dibutuhkan kata kerja (verb). Akhiran -ify sering menandai kata jenis ini.",
+    "whyWrong": {
+      "Karena kata itu menerangkan kata benda (noun) instructions": "Kata yang memberi sifat pada instructions umumnya berdiri setelah the, seperti the long instructions. Di sini kata itu berdiri sebelum the.",
+      "Karena kata itu adalah subjek (subject) kalimat": "Kalimat ini tidak menuliskan subjek (subject). Orang yang diminta adalah you, yang memang tidak diucapkan."
+    },
+    "context": "Di kantor pusat: seorang editor memberi catatan pada buku panduan."
+  },
+  {
+    "n": 6,
+    "h": "e61e440ebb32d1e8",
+    "concept": "wordforms",
+    "format": "WHY",
+    "prompt": "Kenapa \"We shorten the meeting on Fridays\" memakai shorten, bukan short?",
+    "options": [
+      "Karena setelah subjek (subject) We, kalimat ini butuh kata kerja (verb)",
+      "Karena kata itu menerangkan kata benda (noun) meeting",
+      "Karena We jamak (plural), jadi katanya diberi -en"
+    ],
+    "answer": "Karena setelah subjek (subject) We, kalimat ini butuh kata kerja (verb)",
+    "why": "Bandingkan The meeting is short (rapatnya singkat) dengan We shorten the meeting (kami mempersingkat rapat). Short menyebut sifat, shorten menyebut tindakan yang kami lakukan. Tanpa shorten, kalimat ini tidak punya kata kerja (verb). Akhiran -en di sini berarti membuat jadi pendek.",
+    "whyWrong": {
+      "Karena kata itu menerangkan kata benda (noun) meeting": "Kata yang memberi sifat pada meeting umumnya berdiri tepat di depannya, seperti a long meeting. Di sini masih ada the di antara keduanya.",
+      "Karena We jamak (plural), jadi katanya diberi -en": "Akhiran -en di sini bukan penanda jumlah orang. Dengan she pun -en tetap ada: she shortens."
+    },
+    "context": "Di ruang rapat: seorang ketua tim menjelaskan kebiasaan timnya."
+  },
+  {
+    "n": 7,
+    "h": "f8d39bb3d1681e26",
+    "concept": "wordforms",
+    "format": "WHY",
+    "prompt": "Kenapa \"The test is extremely difficult\" memakai extremely, bukan extreme?",
+    "options": [
+      "Karena kata itu menerangkan kata sifat (adjective) difficult",
+      "Karena kata itu menerangkan kata benda (noun) test",
+      "Karena kata itu adalah kata benda (noun) setelah is"
+    ],
+    "answer": "Karena kata itu menerangkan kata sifat (adjective) difficult",
+    "why": "Bandingkan extreme weather (cuaca ekstrem) dengan extremely difficult (amat sulit). Weather adalah kata benda (noun), sedangkan difficult adalah kata sifat (adjective). Kata yang memberi tahu seberapa sulit sesuatu adalah kata keterangan (adverb): extremely.",
+    "whyWrong": {
+      "Karena kata itu menerangkan kata benda (noun) test": "Kata yang memberi sifat pada test umumnya kata sifat (adjective), seperti a long test. Extremely berakhiran -ly dan berarti amat, jadi an extremely test tidak benar.",
+      "Karena kata itu adalah kata benda (noun) setelah is": "Extremely tidak menamai orang, benda, atau hal. Akhiran -ly di sini juga bukan penanda nama benda."
+    },
+    "context": "Di pusat pelatihan: dua peserta berbicara tentang ujian sertifikat."
+  },
+  {
+    "n": 8,
+    "h": "6098e9e23b1289ab",
+    "concept": "wordforms",
+    "format": "WHY",
+    "prompt": "Kenapa \"a costly repair\" benar, padahal costly berakhiran -ly?",
+    "options": [
+      "Karena costly adalah kata sifat (adjective) walau berakhiran -ly",
+      "Karena kata keterangan (adverb) cara bisa langsung menerangkan repair",
+      "Karena repair di sini adalah kata kerja (verb)"
+    ],
+    "answer": "Karena costly adalah kata sifat (adjective) walau berakhiran -ly",
+    "why": "Bandingkan a costly repair (perbaikan yang mahal) dengan They work quickly (mereka bekerja dengan cepat). Akhiran -ly sering menandai kata keterangan (adverb), tetapi beberapa kata seperti costly, friendly, dan daily bisa memberi sifat pada benda. Repair di sini kata benda (noun), jadi kata sifat (adjective) costly cocok di depannya.",
+    "whyWrong": {
+      "Karena kata keterangan (adverb) cara bisa langsung menerangkan repair": "Repair di sini kata benda (noun), dan kata cara seperti quickly tidak cocok di depannya: a quickly repair tidak benar.",
+      "Karena repair di sini adalah kata kerja (verb)": "Repair memang bisa menyebut tindakan, tetapi setelah a di sini ia menamai sebuah pekerjaan perbaikan."
+    },
+    "context": "Di bengkel: seorang pemilik armada membaca rincian biaya."
+  },
+  {
+    "n": 9,
+    "h": "4d92d6a8ecd9becb",
+    "concept": "wordforms",
+    "format": "WHY",
+    "prompt": "Kenapa \"Ms. Reed is an accountant\" memakai accountant, bukan accounting?",
+    "options": [
+      "Karena yang disebut setelah is an adalah kata benda (noun) untuk orang",
+      "Karena setelah an dibutuhkan kata sifat (adjective) tanpa kata lain",
+      "Karena accounting adalah bentuk jamak (plural)"
+    ],
+    "answer": "Karena yang disebut setelah is an adalah kata benda (noun) untuk orang",
+    "why": "Accountant berarti akuntan (orangnya), accounting berarti akuntansi (bidangnya). Keduanya kata benda (noun), jadi melihat posisi saja belum cukup; artinya juga harus cocok. Ms. Reed adalah orang, maka dipakai accountant. Akhiran -ant di sini menandai pelaku, seperti assistant.",
+    "whyWrong": {
+      "Karena setelah an dibutuhkan kata sifat (adjective) tanpa kata lain": "An membuka nama satu orang atau benda. Kata sifat (adjective) saja, seperti an old, membuat kalimatnya terasa terputus.",
+      "Karena accounting adalah bentuk jamak (plural)": "Accounting tidak menandakan jumlah lebih dari satu. Ia menamai bidang pekerjaan, dan akhirannya -ing."
+    },
+    "context": "Di acara perkenalan pegawai: seorang pembawa acara menyebut para tamu."
+  },
+  {
+    "n": 10,
+    "h": "41d6dc76ef49db53",
+    "concept": "wordforms",
+    "format": "WHY",
+    "prompt": "Kenapa \"We make a decision every Monday\" memakai decision, bukan decide?",
+    "options": [
+      "Karena setelah a dibutuhkan kata benda (noun) sebagai objek (object) make",
+      "Karena setelah make dibutuhkan kata keterangan (adverb)",
+      "Karena kata itu adalah kata kerja (verb) kedua setelah make"
+    ],
+    "answer": "Karena setelah a dibutuhkan kata benda (noun) sebagai objek (object) make",
+    "why": "Bandingkan We decide every Monday (kami memutuskan setiap Senin) dengan We make a decision (kami membuat keputusan). Di kalimat pertama decide adalah tindakannya. Di kalimat kedua tindakannya sudah make, dan a membuka nama hal yang dibuat, yaitu kata benda (noun): decision.",
+    "whyWrong": {
+      "Karena setelah make dibutuhkan kata keterangan (adverb)": "Decision tidak menjelaskan cara membuat sesuatu. Kata cara umumnya berakhiran -ly, misalnya quickly.",
+      "Karena kata itu adalah kata kerja (verb) kedua setelah make": "Decision tidak bisa dipakai sebagai tindakan: we decision tidak benar. Tindakan di kalimat ini sudah disebut lewat make."
+    },
+    "context": "Di ruang direksi: seorang sekretaris menjelaskan jadwal kerja mingguan."
+  },
+  {
+    "n": 11,
+    "h": "6c1ec89a462ae8d2",
+    "concept": "wordforms",
+    "format": "WHY",
+    "prompt": "Kenapa \"The manager organizes the files\" memakai organizes, bukan organization?",
+    "options": [
+      "Karena setelah The manager, kalimat ini butuh kata kerja (verb)",
+      "Karena files jamak (plural), jadi kata sebelumnya diberi -s",
+      "Karena kata itu menerangkan kata benda (noun) manager"
+    ],
+    "answer": "Karena setelah The manager, kalimat ini butuh kata kerja (verb)",
+    "why": "Bandingkan The organization is big (organisasinya besar) dengan The manager organizes the files (manajer menata berkas). Organization menamai sesuatu, organizes menyebut tindakan. Di antara The manager dan the files belum ada tindakan, jadi dibutuhkan kata kerja (verb). Akhiran -ize menandainya, lalu -s mengikuti The manager.",
+    "whyWrong": {
+      "Karena files jamak (plural), jadi kata sebelumnya diberi -s": "Akhiran -s di organizes mengikuti The manager yang tunggal (singular). Bila file-nya satu pun, -s itu tetap ada.",
+      "Karena kata itu menerangkan kata benda (noun) manager": "Kata yang memberi sifat pada manager umumnya berdiri di depannya, seperti a good manager. Organizes berdiri di belakangnya dan tidak menyebut sifat."
+    },
+    "context": "Di ruang arsip: seorang pegawai menjelaskan pembagian tugas."
+  },
+  {
+    "n": 12,
+    "h": "8c0213fe66a5d3eb",
+    "concept": "wordforms",
+    "format": "WHY",
+    "prompt": "Kenapa \"The clerk quickly opens the box\" benar, walau quickly berdiri sebelum opens?",
+    "options": [
+      "Karena kata keterangan (adverb) cara bisa berdiri sebelum kata kerja (verb) yang diterangkannya",
+      "Karena quickly adalah kata sifat (adjective) untuk clerk",
+      "Karena quickly adalah subjek (subject) dari opens"
+    ],
+    "answer": "Karena kata keterangan (adverb) cara bisa berdiri sebelum kata kerja (verb) yang diterangkannya",
+    "why": "The clerk quickly opens the box dan The clerk opens the box quickly sama artinya: petugas membuka kotak dengan cepat. Yang dijelaskan tetap cara membuka, jadi bentuknya tetap kata keterangan (adverb): quickly. Tempatnya bisa di depan kata kerja (verb) atau di akhir kalimat.",
+    "whyWrong": {
+      "Karena quickly adalah kata sifat (adjective) untuk clerk": "Kata yang memberi sifat pada clerk umumnya berdiri di antara the dan clerk, seperti the new clerk. Quickly tidak berada di sana.",
+      "Karena quickly adalah subjek (subject) dari opens": "Yang membuka kotak adalah The clerk. Quickly bukan orang atau benda yang bisa membuka sesuatu."
+    },
+    "context": "Di ruang surat: seorang pegawai menceritakan kebiasaan rekannya."
+  },
+  {
+    "n": 13,
+    "h": "7732326a0b2f038a",
+    "concept": "wordforms",
+    "format": "WHY",
+    "prompt": "Kenapa \"The bank gives a quick response\" memakai response, bukan respond?",
+    "options": [
+      "Karena setelah a quick dibutuhkan kata benda (noun)",
+      "Karena quick menerangkan kata kerja (verb) di belakangnya",
+      "Karena kata setelah quick adalah kata sifat (adjective) kedua"
+    ],
+    "answer": "Karena setelah a quick dibutuhkan kata benda (noun)",
+    "why": "Bandingkan They respond quickly (mereka menanggapi dengan cepat) dengan a quick response (tanggapan yang cepat). A membuka nama suatu hal, dan quick memberi sifat pada hal itu. Karena itu kata sesudah quick adalah kata benda (noun): response.",
+    "whyWrong": {
+      "Karena quick menerangkan kata kerja (verb) di belakangnya": "Quick adalah kata sifat (adjective). Untuk menjelaskan cara melakukan tindakan, bentuk yang umum dipakai adalah quickly.",
+      "Karena kata setelah quick adalah kata sifat (adjective) kedua": "Response tidak menyebut sifat. Bila isinya hanya deretan sifat, a tidak punya hal yang dibukanya."
+    },
+    "context": "Di forum pelanggan: seseorang menilai layanan sebuah bank."
+  },
+  {
+    "n": 14,
+    "h": "35941ad93410eb6b",
+    "concept": "wordforms",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"The city has a wonderfully museum.\"",
+    "options": [
+      "wonderfully",
+      "The city",
+      "has",
+      "museum"
+    ],
+    "answer": "wonderfully",
+    "why": "Bandingkan a wonderful museum (museum yang bagus sekali) dengan She sings wonderfully (dia bernyanyi dengan bagus sekali). Museum adalah kata benda (noun), dan kata yang memberi sifat pada benda umumnya kata sifat (adjective): wonderful. Bentuk -ly di sini adalah kata keterangan (adverb), yang tidak cocok untuk memberi sifat pada benda.",
+    "whyWrong": {
+      "The city": "The city menamai tempat dan cocok menjadi subjek (subject) kalimat ini.",
+      "has": "Has adalah kata kerja (verb) yang cocok untuk The city yang tunggal (singular).",
+      "museum": "Museum adalah kata benda (noun) tunggal (singular), cocok dengan a di kalimat ini."
+    },
+    "context": "Di kantor pariwisata: seorang pemandu menulis papan informasi."
+  },
+  {
+    "n": 15,
+    "h": "8e236a1d2e8dec9b",
+    "concept": "wordforms",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"The new clerk is very politely.\"",
+    "options": [
+      "politely",
+      "The new clerk",
+      "is",
+      "very"
+    ],
+    "answer": "politely",
+    "why": "Bandingkan The clerk is polite (petugasnya sopan) dengan The clerk speaks politely (petugasnya berbicara dengan sopan). Setelah is, kita menyebut sifat orangnya, jadi dibutuhkan kata sifat (adjective): polite. Politely adalah kata keterangan (adverb), yang menjelaskan cara melakukan sesuatu.",
+    "whyWrong": {
+      "The new clerk": "New adalah kata sifat (adjective) dan berdiri tepat di depan kata benda (noun) clerk, jadi urutannya benar.",
+      "is": "Is cocok untuk The new clerk yang tunggal (singular).",
+      "very": "Very berarti sangat dan bisa menguatkan sifat, seperti very kind."
+    },
+    "context": "Di toko buku: seorang pelanggan menulis kesan tentang pegawai."
+  },
+  {
+    "n": 16,
+    "h": "2044a504a49659bd",
+    "concept": "wordforms",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"The announce is on the second page.\"",
+    "options": [
+      "announce",
+      "is",
+      "on",
+      "the second page"
+    ],
+    "answer": "announce",
+    "why": "Bandingkan They announce the winner (mereka mengumumkan pemenangnya) dengan The announcement is short (pengumumannya singkat). Setelah The dan sebelum is dibutuhkan nama sesuatu, yaitu kata benda (noun): announcement. Announce adalah kata kerja (verb), yang menyebut tindakan. Akhiran -ment sering membentuk nama hal dari tindakan.",
+    "whyWrong": {
+      "is": "Is adalah kata kerja (verb) yang cocok karena yang dibicarakan hanya satu hal.",
+      "on": "On cocok dipakai untuk sesuatu yang ada di halaman: on the page.",
+      "the second page": "Second memberi urutan pada kata benda (noun) page, dan page tunggal (singular) sudah tepat."
+    },
+    "context": "Di kantor redaksi: seorang editor menunjukkan letak sebuah tulisan."
+  },
+  {
+    "n": 17,
+    "h": "8c06b92c61c6595a",
+    "concept": "wordforms",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"The cook prepares the meals careful.\"",
+    "options": [
+      "careful",
+      "The cook",
+      "prepares",
+      "the meals"
+    ],
+    "answer": "careful",
+    "why": "Bandingkan a careful cook (juru masak yang hati-hati) dengan The cook works carefully (juru masak bekerja dengan hati-hati). Di sini yang dijelaskan adalah cara menyiapkan makanan, jadi dibutuhkan kata keterangan (adverb): carefully. Careful adalah kata sifat (adjective), yang memberi sifat pada orang atau benda.",
+    "whyWrong": {
+      "The cook": "Cook di sini kata benda (noun) yang berarti juru masak, dan cocok menjadi subjek (subject).",
+      "prepares": "Prepares memakai -s karena The cook tunggal (singular).",
+      "the meals": "The meals adalah kata benda (noun) jamak (plural) dan menjadi objek (object) prepares."
+    },
+    "context": "Di dapur restoran: seorang pengawas menulis laporan harian."
+  },
+  {
+    "n": 18,
+    "h": "ce74f4a3c431c223",
+    "concept": "wordforms",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"The two managers discussion the budget every Monday.\"",
+    "options": [
+      "discussion",
+      "The two managers",
+      "the budget",
+      "every Monday"
+    ],
+    "answer": "discussion",
+    "why": "Bandingkan The discussion is long (diskusinya panjang) dengan They discuss the budget (mereka membahas anggaran). Kalimat ini belum punya tindakan setelah The two managers, jadi dibutuhkan kata kerja (verb): discuss. Discussion adalah kata benda (noun), yang menamai kegiatannya.",
+    "whyWrong": {
+      "The two managers": "Managers memakai -s karena jumlahnya two, jadi bentuk jamak (plural) itu tepat.",
+      "the budget": "The budget adalah kata benda (noun) yang menyebut hal yang dibahas, jadi bentuknya tepat.",
+      "every Monday": "Every diikuti Monday tanpa -s, dan artinya setiap Senin."
+    },
+    "context": "Di kantor cabang: seorang asisten menjelaskan jadwal rutin."
+  },
+  {
+    "n": 19,
+    "h": "284e7e1f242cdf22",
+    "concept": "wordforms",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"The workers strength the old bridge every year.\"",
+    "options": [
+      "strength",
+      "The workers",
+      "the old bridge",
+      "every year"
+    ],
+    "answer": "strength",
+    "why": "Bandingkan The bridge has great strength (jembatan itu punya kekuatan besar) dengan The workers strengthen the bridge (para pekerja memperkuat jembatan). Strength adalah kata benda (noun), sedangkan setelah The workers dibutuhkan kata kerja (verb): strengthen. Akhiran -en di sini berarti membuat jadi kuat.",
+    "whyWrong": {
+      "The workers": "The workers menamai orang yang melakukan pekerjaan dan cocok menjadi subjek (subject).",
+      "the old bridge": "Old adalah kata sifat (adjective) dan berdiri tepat di depan kata benda (noun) bridge.",
+      "every year": "Every diikuti year tanpa -s, jadi bentuknya tepat."
+    },
+    "context": "Di dinas pekerjaan umum: seorang insinyur menjelaskan perawatan rutin."
+  },
+  {
+    "n": 20,
+    "h": "4aea3ffb0d90f0fe",
+    "concept": "wordforms",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"The website gives a completely list of our branches.\"",
+    "options": [
+      "completely",
+      "The website",
+      "gives",
+      "our branches"
+    ],
+    "answer": "completely",
+    "why": "Bandingkan a complete list (daftar yang lengkap) dengan completely empty (benar-benar kosong). List adalah kata benda (noun), jadi kata yang memberi sifat padanya adalah kata sifat (adjective): complete. Completely adalah kata keterangan (adverb), yang cocok menerangkan sifat atau tindakan.",
+    "whyWrong": {
+      "The website": "The website adalah kata benda (noun) dan cocok menjadi subjek (subject) kalimat ini.",
+      "gives": "Gives memakai -s karena The website tunggal (singular).",
+      "our branches": "Our diikuti kata benda (noun) jamak (plural) branches, dan bentuk itu tepat."
+    },
+    "context": "Di bagian pemasaran: seorang pegawai menjelaskan isi halaman perusahaan."
+  },
+  {
+    "n": 21,
+    "h": "95d7ee0f45da78b9",
+    "concept": "wordforms",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"The director has total confident in her team.\"",
+    "options": [
+      "confident",
+      "The director",
+      "total",
+      "in her team"
+    ],
+    "answer": "confident",
+    "why": "Bandingkan She is confident (dia yakin) dengan She has confidence (dia punya keyakinan). Setelah is kita menyebut sifat, tetapi setelah has kita menyebut hal yang dimiliki, yaitu kata benda (noun): confidence. Confident adalah kata sifat (adjective), jadi tidak bisa menjadi hal yang dimiliki.",
+    "whyWrong": {
+      "The director": "The director menamai orang dan cocok menjadi subjek (subject) kalimat ini.",
+      "total": "Total di sini kata sifat (adjective) yang berarti penuh, dan cocok untuk memberi sifat pada hal yang dimiliki.",
+      "in her team": "In adalah kata depan (preposition) yang biasa dipakai untuk menyebut pihak yang dipercaya."
+    },
+    "context": "Di wawancara majalah bisnis: seorang wartawan menulis tentang pemimpin perusahaan."
+  },
+  {
+    "n": 22,
+    "h": "d600276efd88b650",
+    "concept": "wordforms",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"The office is surprising quiet on Mondays.\"",
+    "options": [
+      "surprising",
+      "The office",
+      "quiet",
+      "on Mondays"
+    ],
+    "answer": "surprising",
+    "why": "Bandingkan a surprising result (hasil yang mengejutkan) dengan surprisingly quiet (ternyata sepi sekali). Quiet adalah kata sifat (adjective), dan kata yang menerangkannya adalah kata keterangan (adverb): surprisingly. Surprising sendiri kata sifat (adjective), yang umumnya memberi sifat pada benda.",
+    "whyWrong": {
+      "The office": "The office adalah kata benda (noun) dan cocok menjadi subjek (subject) kalimat ini.",
+      "quiet": "Quiet adalah kata sifat (adjective) yang memberi tahu keadaan kantor setelah is, jadi bentuknya tepat.",
+      "on Mondays": "On dipakai untuk hari, dan Mondays dengan -s berarti setiap Senin."
+    },
+    "context": "Di pesan singkat: seorang pegawai bercerita tentang suasana kantornya yang sepi."
+  },
+  {
+    "n": 23,
+    "h": "5b52078277198484",
+    "concept": "wordforms",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: resepsionis itu menjawab telepon dengan sopan.",
+    "options": [
+      "The receptionist answers the phone politely.",
+      "The receptionist answers the phone polite.",
+      "The receptionist answers the phone politeness."
+    ],
+    "answer": "The receptionist answers the phone politely.",
+    "why": "Bandingkan a polite receptionist (resepsionis yang sopan) dengan answers politely (menjawab dengan sopan). Yang dijelaskan di sini adalah cara menjawab, dan answers adalah kata kerja (verb). Karena itu dipakai kata keterangan (adverb): politely.",
+    "whyWrong": {
+      "The receptionist answers the phone polite.": "Polite adalah kata sifat (adjective), yang memberi sifat pada orang atau benda. Di akhir kalimat ini ia tidak bisa menyebut cara menjawab.",
+      "The receptionist answers the phone politeness.": "Politeness adalah kata benda (noun) yang berarti kesopanan. Setelah the phone, nama hal ini tidak punya tugas di kalimat."
+    },
+    "context": "Di lobi gedung: seorang tamu memperhatikan petugas di meja depan."
+  },
+  {
+    "n": 24,
+    "h": "f72de4e8982775f1",
+    "concept": "wordforms",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: toko itu menjual alat yang berguna.",
+    "options": [
+      "The shop sells useful tools.",
+      "The shop sells usefully tools.",
+      "The shop sells use tools."
+    ],
+    "answer": "The shop sells useful tools.",
+    "why": "Bandingkan We use tools (kami memakai alat) dengan useful tools (alat yang berguna). Tools adalah kata benda (noun), jadi kata yang memberi sifat padanya adalah kata sifat (adjective): useful. Akhiran -ful di sini berarti punya sifat itu.",
+    "whyWrong": {
+      "The shop sells usefully tools.": "Usefully adalah kata keterangan (adverb), yang menjelaskan cara melakukan tindakan. Ia tidak cocok memberi sifat pada kata benda (noun) tools.",
+      "The shop sells use tools.": "Use berarti memakai atau pemakaian. Diletakkan di depan tools, kata itu tidak menyatakan sifat alatnya."
+    },
+    "context": "Di pasar perkakas: seorang pedagang memperkenalkan toko tetangganya."
+  },
+  {
+    "n": 25,
+    "h": "caa70adf07d2e60f",
+    "concept": "wordforms",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: kebersihan dapur itu penting.",
+    "options": [
+      "The cleanliness of the kitchen is important.",
+      "The clean of the kitchen is important.",
+      "The cleanly of the kitchen is important."
+    ],
+    "answer": "The cleanliness of the kitchen is important.",
+    "why": "Bandingkan The kitchen is clean (dapurnya bersih) dengan The cleanliness of the kitchen (kebersihan dapur itu). Setelah The dan sebelum of dibutuhkan nama suatu hal, yaitu kata benda (noun): cleanliness. Akhiran -ness membentuk nama hal dari sebuah sifat.",
+    "whyWrong": {
+      "The clean of the kitchen is important.": "Clean di sini adalah kata sifat (adjective) atau kata kerja (verb). Di antara The dan of, kata itu tidak menamai suatu hal.",
+      "The cleanly of the kitchen is important.": "Cleanly adalah kata keterangan (adverb) yang berarti dengan bersih atau rapi. Setelah The kata ini tidak bisa menamai suatu hal."
+    },
+    "context": "Di sekolah memasak: seorang pengajar membuka pelajaran pertama."
+  },
+  {
+    "n": 26,
+    "h": "51ffdd982d8d5527",
+    "concept": "wordforms",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: para teknisi membuat layar lebih terang setiap pagi.",
+    "options": [
+      "The technicians brighten the screens every morning.",
+      "The technicians bright the screens every morning.",
+      "The technicians brightness the screens every morning."
+    ],
+    "answer": "The technicians brighten the screens every morning.",
+    "why": "Bandingkan The screens are bright (layarnya terang) dengan They brighten the screens (mereka membuat layar lebih terang). Setelah The technicians dibutuhkan tindakan, yaitu kata kerja (verb): brighten. Akhiran -en di sini berarti membuat jadi terang.",
+    "whyWrong": {
+      "The technicians bright the screens every morning.": "Bright adalah kata sifat (adjective) yang berarti terang. Ia tidak menyebut tindakan yang dilakukan para teknisi.",
+      "The technicians brightness the screens every morning.": "Brightness adalah kata benda (noun) yang berarti tingkat terang. Dengan kata ini kalimatnya tidak punya tindakan."
+    },
+    "context": "Di ruang pameran elektronik: seorang pengawas menjelaskan persiapan harian."
+  },
+  {
+    "n": 27,
+    "h": "6bf3a6c0422bfa2c",
+    "concept": "wordforms",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: restoran itu terkenal di kota ini.",
+    "options": [
+      "The restaurant is famous in this city.",
+      "The restaurant is fame in this city.",
+      "The restaurant is famously in this city."
+    ],
+    "answer": "The restaurant is famous in this city.",
+    "why": "Fame berarti ketenaran, famous berarti terkenal, famously berarti secara terkenal. Setelah is kita menyebut sifat restoran, bukan nama hal atau cara, jadi dipakai kata sifat (adjective): famous. Akhiran -ous sering menandai kata sifat.",
+    "whyWrong": {
+      "The restaurant is fame in this city.": "Fame adalah kata benda (noun). Kalimat ini jadi berarti restoran itu adalah ketenaran, dan itu tidak cocok dengan posisinya.",
+      "The restaurant is famously in this city.": "Famously adalah kata keterangan (adverb). Setelah is, kata ini tidak bisa menyatakan keadaan restoran yang dimaksud."
+    },
+    "context": "Di dalam taksi: seorang sopir menunjukkan tempat makan kepada penumpang."
+  },
+  {
+    "n": 28,
+    "h": "e14d8eb2308bdec8",
+    "concept": "wordforms",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: perusahaan itu punya layanan pengiriman yang andal.",
+    "options": [
+      "The company has a reliable delivery service.",
+      "The company has a reliably delivery service.",
+      "The company has a rely delivery service."
+    ],
+    "answer": "The company has a reliable delivery service.",
+    "why": "Bandingkan We rely on them (kami mengandalkan mereka) dengan a reliable service (layanan yang andal). Di antara a dan delivery service dibutuhkan kata yang memberi sifat pada layanan itu, yaitu kata sifat (adjective): reliable. Akhiran -able sering menandai kata sifat.",
+    "whyWrong": {
+      "The company has a reliably delivery service.": "Reliably adalah kata keterangan (adverb) yang berarti dengan andal. Ia menjelaskan cara, padahal delivery service adalah nama layanan.",
+      "The company has a rely delivery service.": "Rely adalah kata kerja (verb) yang berarti mengandalkan. Setelah a, tindakan tidak bisa memberi sifat pada layanan."
+    },
+    "context": "Di pameran dagang: dua pembeli membandingkan pemasok."
+  },
+  {
+    "n": 29,
+    "h": "898e9e337ee30f16",
+    "concept": "wordforms",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: bank itu mengenali nasabah lewat tanda tangan mereka.",
+    "options": [
+      "The bank identifies customers by their signatures.",
+      "The bank identification customers by their signatures.",
+      "The bank identity customers by their signatures."
+    ],
+    "answer": "The bank identifies customers by their signatures.",
+    "why": "Bandingkan Their identity is clear (identitas mereka jelas) dengan The bank identifies customers (bank mengenali nasabah). Di antara The bank dan customers dibutuhkan tindakan, yaitu kata kerja (verb): identifies. Akhiran -ify membentuk tindakan, lalu menjadi -ifies karena The bank tunggal (singular).",
+    "whyWrong": {
+      "The bank identification customers by their signatures.": "Identification adalah kata benda (noun) yang berarti pengenalan atau bukti diri. Kalimat ini jadi tidak punya tindakan.",
+      "The bank identity customers by their signatures.": "Identity adalah kata benda (noun) yang berarti identitas. Di belakang The bank, kata ini tidak menyebut apa yang dilakukan bank."
+    },
+    "context": "Di pelatihan pegawai: seorang pengajar menjelaskan prosedur di loket."
+  },
+  {
+    "n": 30,
+    "h": "a81d757f2df532c6",
+    "concept": "wordforms",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: museum itu sepenuhnya gratis.",
+    "options": [
+      "The museum is completely free.",
+      "The museum is complete free.",
+      "The museum is completely freedom."
+    ],
+    "answer": "The museum is completely free.",
+    "why": "Bandingkan a complete list (daftar lengkap) dengan completely free (sepenuhnya gratis). Setelah is ada kata sifat (adjective) free yang memberi sifat pada museum. Kata yang memberi tahu seberapa gratis adalah kata keterangan (adverb): completely.",
+    "whyWrong": {
+      "The museum is complete free.": "Complete adalah kata sifat (adjective) yang memberi sifat pada benda. Ia tidak bisa menerangkan kata sifat lain, free.",
+      "The museum is completely freedom.": "Freedom adalah kata benda (noun) yang berarti kebebasan. Kata ini menamai suatu hal, bukan menyebut sifat museum."
+    },
+    "context": "Di halte: seorang warga memberi informasi kepada turis."
+  },
+  {
+    "n": 31,
+    "h": "05c897b8989116fe",
+    "concept": "wordforms",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: manajer baru itu seorang pemikir yang kreatif.",
+    "options": [
+      "The new manager is a creative thinker.",
+      "The new manager is a creatively thinker.",
+      "The new manager is a creative think."
+    ],
+    "answer": "The new manager is a creative thinker.",
+    "why": "Kalimat ini punya dua posisi. Setelah a dibutuhkan nama orang, yaitu kata benda (noun): thinker (pemikir), dan akhiran -er menandai pelaku. Di depan thinker dibutuhkan kata yang memberi sifat padanya, yaitu kata sifat (adjective): creative.",
+    "whyWrong": {
+      "The new manager is a creatively thinker.": "Creatively adalah kata keterangan (adverb) yang berarti dengan kreatif. Ia menjelaskan cara, padahal thinker menamai orang.",
+      "The new manager is a creative think.": "Think adalah kata kerja (verb) yang berarti berpikir. Setelah a creative, kata ini tidak menamai orang."
+    },
+    "context": "Di buletin kantor: seorang penulis memperkenalkan pimpinan."
+  },
+  {
+    "n": 32,
+    "h": "0046381f6e02a5e2",
+    "concept": "wordforms",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: kedatangan turis penting bagi toko setempat.",
+    "options": [
+      "The arrival of the tourists is important for local shops.",
+      "The arrive of the tourists is important for local shops.",
+      "The arrival of the tourists is importance for local shops."
+    ],
+    "answer": "The arrival of the tourists is important for local shops.",
+    "why": "Ada dua posisi di sini. Di antara The dan of dibutuhkan nama suatu hal, yaitu kata benda (noun): arrival (kedatangan). Setelah is dibutuhkan sifat, yaitu kata sifat (adjective): important (penting). Akhiran -al di arrival membentuk nama hal dari tindakan arrive.",
+    "whyWrong": {
+      "The arrive of the tourists is important for local shops.": "Arrive adalah kata kerja (verb) yang berarti tiba. Di antara The dan of, kata ini tidak bisa menamai suatu hal.",
+      "The arrival of the tourists is importance for local shops.": "Importance adalah kata benda (noun) yang berarti pentingnya sesuatu. Setelah is di kalimat ini, kata itu tidak menyatakan sifat."
+    },
+    "context": "Di rapat pedagang: seorang ketua membahas musim liburan."
+  },
+  {
+    "n": 33,
+    "h": "4670753d2ab1aa99",
+    "concept": "wordforms",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: biro itu khusus menangani perjalanan bisnis.",
+    "options": [
+      "The agency specializes in business travel.",
+      "The agency specialist in business travel.",
+      "The agency special in business travel."
+    ],
+    "answer": "The agency specializes in business travel.",
+    "why": "Bandingkan a special ticket (tiket khusus) dengan The agency specializes in travel (biro itu mengkhususkan diri di bidang perjalanan). Setelah The agency dibutuhkan tindakan, yaitu kata kerja (verb): specializes. Akhiran -ize membentuk tindakan, dan -s mengikuti The agency yang tunggal (singular).",
+    "whyWrong": {
+      "The agency specialist in business travel.": "Specialist adalah kata benda (noun) yang berarti ahli. Dengan kata ini kalimatnya hanya berisi nama, tanpa tindakan.",
+      "The agency special in business travel.": "Special adalah kata sifat (adjective) yang berarti khusus. Tepat di belakang The agency tanpa kata lain, kalimatnya belum lengkap."
+    },
+    "context": "Di pertemuan bisnis: seorang konsultan memperkenalkan mitranya."
+  }
+]

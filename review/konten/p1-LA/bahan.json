@@ -1,0 +1,148 @@
+{
+  "scenes": [
+    {
+      "id": "scene:jabat-tangan",
+      "alt": "Seorang pria berbaju biru di kiri dan seorang wanita berbaju merah di kanan berdiri berhadapan dan berjabat tangan; di dinding di antara mereka tergantung sebuah gambar dua bunga (oranye dan merah) berbingkai cokelat.",
+      "w": 32,
+      "h": 20,
+      "palette": {
+        "f": "#9a9a9a",
+        "s": "#f1c27d",
+        "h": "#3b2a1a",
+        "n": "#2b2b3a",
+        "k": "#111111",
+        "r": "#d94a4a",
+        "b": "#2e6fd8",
+        "g": "#3aa655",
+        "t": "#7a4a14",
+        "y": "#c9922b",
+        "w": "#ffffff",
+        "o": "#e07a1f"
+      },
+      "rows": [
+        "...............kk...............",
+        ".............kk..kk.............",
+        "...........tttttttttt...........",
+        "...........twwowwrwwt...........",
+        "....hhhh...twoyoryrwt...yyyy....",
+        "....hsss...twwowwrwwt...sssy....",
+        "....hsss...twwgwwgwwt...sssy....",
+        ".....sss...tttttttttt...sssy....",
+        "....bbbb................rrry....",
+        "....bbbbbbbbbbssssrrrrrrrrry....",
+        "....bbbbb......ss......rrrry....",
+        "....bbbb................rrry....",
+        "....bbbb................rrrr....",
+        "....nnnn................nnnn....",
+        "....n..n................n..n....",
+        "....n..n................n..n....",
+        "....k..k................k..k....",
+        "ffffffffffffffffffffffffffffffff",
+        "ffffffffffffffffffffffffffffffff",
+        "ffffffffffffffffffffffffffffffff"
+      ]
+    },
+    {
+      "id": "scene:bangku-taman",
+      "alt": "Seorang pria berbaju oranye duduk di bangku kayu cokelat dan memegang koran yang terbuka di depannya; di sebelah kanan bangku ada sebuah pohon berdaun hijau.",
+      "w": 32,
+      "h": 20,
+      "palette": {
+        "s": "#f1c27d",
+        "h": "#3b2a1a",
+        "n": "#2b2b3a",
+        "k": "#111111",
+        "g": "#3aa655",
+        "t": "#7a4a14",
+        "w": "#ffffff",
+        "l": "#b8b8c0",
+        "m": "#6d6d7a",
+        "o": "#e07a1f",
+        "d": "#1e7a3a"
+      },
+      "rows": [
+        "................................",
+        "........................ddddd...",
+        "......................ddddddddd.",
+        "....hhhh.............ddddddddddd",
+        "....hsss...wwww.wwww.ddddddddddd",
+        "....hsss...wkkwlwkkw.ddddddddddd",
+        ".....sss...wwwwlwwww.ddddddddddd",
+        "....oooo...wmmwlwmmw.ddddddddddd",
+        ".tttoooooooswwwlwwww..ddddddddd.",
+        "..t.oooo...wmmwlwmmw.....ttt....",
+        ".tttooootttwwwwlwwww.....ttt....",
+        "..t.nnnnnnn.......t......ttt....",
+        "..t.nnnnnnn.......t......ttt....",
+        ".ttttttttnnttttttttt.....ttt....",
+        "..t......nn.......t......ttt....",
+        "..t......nn.......t......ttt....",
+        "..t......kkk......t......ttt....",
+        "gggggggggggggggggggggggggggggggg",
+        "gggggggggggggggggggggggggggggggg",
+        "gggggggggggggggggggggggggggggggg"
+      ]
+    },
+    {
+      "id": "scene:payung-mobil",
+      "alt": "Seorang wanita berbaju kuning berdiri di bawah hujan dan memegang payung merah yang terbuka; di sebelah kanannya ada sebuah mobil biru yang terparkir dengan pintu tertutup.",
+      "w": 32,
+      "h": 20,
+      "palette": {
+        "s": "#f1c27d",
+        "h": "#3b2a1a",
+        "n": "#2b2b3a",
+        "k": "#111111",
+        "r": "#d94a4a",
+        "b": "#2e6fd8",
+        "y": "#c9922b",
+        "q": "#7fc4f0",
+        "w": "#ffffff",
+        "m": "#6d6d7a",
+        "e": "#6a6a6a"
+      },
+      "rows": [
+        "................................",
+        ".....rrr.......q..............q.",
+        "...rrrrrrr.....q.......q......q.",
+        ".rrrrrrrrrrr...........q........",
+        "rrrrrrrrrrrrr......q............",
+        "r...r...k...r......q.......q....",
+        "...hhhh.k.....q............q....",
+        "...hssh.k.....q.................",
+        ".q.hssh.k..q.....bbbbbbbbb...q..",
+        ".q.hyyh.k..q....bwwwwbwwwwb..q..",
+        "...yyyyys.......bwwwwbwwwwb.....",
+        "...yyyy.........bwwwwbwwwwb.....",
+        "...yyyy.......bbbbbbbbbbbbbbbbb.",
+        "q..nnnn...q...rbbbbbbbbkkbbbbby.",
+        "q..n..n...q...bbkkkkbbbbbkkkkbb.",
+        "...n..n.......bbkmmkbbbbbkmmkbb.",
+        "...k..k.........kkkk.....kkkk...",
+        "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+        "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+        "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+      ]
+    }
+  ],
+  "listens": [
+    {
+      "id": "l1:jabat-tangan",
+      "part": 1,
+      "scene": "scene:jabat-tangan",
+      "lines": []
+    },
+    {
+      "id": "l1:bangku-taman",
+      "part": 1,
+      "scene": "scene:bangku-taman",
+      "lines": []
+    },
+    {
+      "id": "l1:payung-mobil",
+      "part": 1,
+      "scene": "scene:payung-mobil",
+      "lines": []
+    }
+  ]
+}

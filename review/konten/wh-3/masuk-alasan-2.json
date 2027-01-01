@@ -1,0 +1,314 @@
+[
+  {
+    "n": 1,
+    "h": "3ddde8ecfe7a9364",
+    "concept": "whquestions",
+    "format": "MCQ",
+    "prompt": "Where ____ the delivery trucks last night?",
+    "options": [
+      "were",
+      "was",
+      "are",
+      "did"
+    ],
+    "answer": "were",
+    "why": "Bandingkan \"The trucks were in the garage.\" dan \"Where were the trucks?\" Were cukup pindah ke depan the trucks, tanpa did. Bentuknya were karena truknya lebih dari satu dan last night (tadi malam) menunjukkan waktu lampau: \"Where were the delivery trucks last night?\"",
+    "whyWrong": {
+      "was": "Was memang menunjukkan waktu lampau, tetapi umumnya dipasangkan dengan satu orang atau satu benda, misalnya \"Where was the truck?\" Di sini the delivery trucks lebih dari satu.",
+      "are": "Are cocok untuk benda yang lebih dari satu, tetapi menunjukkan waktu sekarang. Last night (tadi malam) sudah lewat, jadi bentuk lampaunya yang dibutuhkan.",
+      "did": "Did membutuhkan kata kerja lain sesudah the delivery trucks, misalnya \"Where did the delivery trucks go last night?\" Di kalimat ini tidak ada kata kerja lain seperti go."
+    },
+    "context": "Di gudang: seorang penyelia bertanya kepada petugas keamanan."
+  },
+  {
+    "n": 2,
+    "h": "db9b5af72b2b6c69",
+    "concept": "whquestions",
+    "format": "TYPE",
+    "prompt": "Ketik satu kata, pilih antara is, was, atau were: \"How ____ the business trip last week?\" \"It went well.\"",
+    "answer": "was",
+    "why": "Last week (minggu lalu) menunjukkan waktu lampau, dan the business trip hanya satu perjalanan. Untuk satu hal di waktu lampau, bentuk be yang dipakai adalah was: \"How was the business trip last week?\" Is menunjukkan waktu sekarang, sedangkan were di sini tidak cocok karena umumnya dipakai untuk lebih dari satu benda atau orang.",
+    "context": "Di lift kantor: seorang manajer menyapa rekannya."
+  },
+  {
+    "n": 3,
+    "h": "4c603f2fc20a6782",
+    "concept": "whquestions",
+    "format": "TYPE",
+    "prompt": "Ketik satu kata tanya: \"____ did the courier go?\" \"To the warehouse.\"",
+    "answer": "Where",
+    "why": "Jawabannya, \"To the warehouse.\" (ke gudang), adalah tempat yang dituju. Kata tanya (question word) yang meminta tempat adalah where: \"Where did the courier go?\" Kalau yang diminta waktu, jawabannya akan seperti \"At noon.\" dan kata tanyanya when.",
+    "context": "Di meja resepsionis: dua pegawai membicarakan seorang kurir."
+  },
+  {
+    "n": 4,
+    "h": "fe5b3cd774a6097e",
+    "concept": "whquestions",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"Why did the client pay, by card or in cash?\"",
+    "options": [
+      "Why",
+      "did",
+      "pay",
+      "or"
+    ],
+    "answer": "Why",
+    "why": "Bagian akhir kalimat memberi dua pilihan, by card (dengan kartu) dan in cash (dengan uang tunai). Keduanya adalah cara membayar, bukan alasan. Kata tanya (question word) untuk cara adalah how: \"How did the client pay, by card or in cash?\"",
+    "whyWrong": {
+      "did": "Did membentuk pertanyaan tentang kejadian yang sudah lewat, dan letaknya sebelum the client sudah tepat. Bagian ini benar.",
+      "pay": "Pay memakai bentuk dasar (base form), yaitu bentuk seperti di kamus. Bentuk itu yang dibutuhkan karena waktu lampaunya sudah ditunjukkan did, jadi bagian ini benar.",
+      "or": "Or (atau) menghubungkan dua pilihan, by card dan in cash. Penanya memang meminta salah satunya, jadi bagian ini benar."
+    },
+    "context": "Di bagian keuangan: seorang staf mencatat pembayaran."
+  },
+  {
+    "n": 5,
+    "h": "1a40e75a9ce79f29",
+    "concept": "whquestions",
+    "format": "WHY",
+    "prompt": "Kenapa \"Who are the new trainees?\" memakai are, tetapi \"Who is the new trainer?\" memakai is?",
+    "options": [
+      "Karena the new trainees lebih dari satu orang, sedangkan the new trainer satu orang",
+      "Karena who umumnya diikuti are, dan is dipakai bila orangnya sudah dikenal",
+      "Karena are menunjukkan waktu lampau, sedangkan is menunjukkan waktu sekarang"
+    ],
+    "answer": "Karena the new trainees lebih dari satu orang, sedangkan the new trainer satu orang",
+    "why": "Ubah dulu menjadi kalimat biasa: \"The new trainees are Ben and Lisa.\" dan \"The new trainer is Ms. Roy.\" Bentuk are dan is mengikuti orang yang dibicarakan, yaitu subjek (subject). Akhiran -s di trainees menandakan lebih dari satu orang. Saat menjadi pertanyaan, are dan is pindah ke depan subjek, tetapi bentuknya tetap.",
+    "whyWrong": {
+      "Karena who umumnya diikuti are, dan is dipakai bila orangnya sudah dikenal": "Dikenal atau tidaknya seseorang tidak menentukan pilihan is atau are. Who bisa diikuti keduanya, dan bentuknya di sini mengikuti jumlah orang yang disebut sesudahnya.",
+      "Karena are menunjukkan waktu lampau, sedangkan is menunjukkan waktu sekarang": "Are dan is sama-sama menunjukkan waktu sekarang. Bentuk lampaunya adalah were dan was, dan keduanya tidak muncul di dua pertanyaan ini."
+    },
+    "context": "Di ruang pelatihan: seorang pegawai membaca daftar peserta."
+  },
+  {
+    "n": 6,
+    "h": "b887db139534bddc",
+    "concept": "whquestions",
+    "format": "MCQ",
+    "prompt": "When can the technician ____ the air conditioner?",
+    "options": [
+      "repair",
+      "repairs",
+      "repaired",
+      "to repair"
+    ],
+    "answer": "repair",
+    "why": "Bandingkan \"The technician can repair it.\" dan \"When can the technician repair it?\" Can hanya pindah ke depan the technician, sedangkan repair tidak berubah. Sesudah kata kerja bantu (auxiliary verb) seperti can, kata kerjanya memakai bentuk dasar (base form), yaitu bentuk seperti di kamus.",
+    "whyWrong": {
+      "repairs": "Akhiran -s menggoda karena the technician satu orang, seperti di \"The technician repairs machines.\" Namun di sini sudah ada can di depan the technician, dan kata kerja yang mengikuti can tidak diberi -s.",
+      "repaired": "Repaired adalah bentuk lampau, seperti di \"The technician repaired it yesterday.\" Pertanyaan ini memakai can untuk menanyakan kapan teknisinya bisa datang mengerjakan, dan can diikuti bentuk tanpa -ed.",
+      "to repair": "To muncul sesudah kata seperti want, misalnya \"want to repair\". Can berbeda: kata kerjanya langsung mengikuti tanpa to, seperti \"can repair\"."
+    },
+    "context": "Di telepon: manajer hotel berbicara dengan perusahaan servis."
+  },
+  {
+    "n": 7,
+    "h": "0c50d6cd6a8b1b47",
+    "concept": "whquestions",
+    "format": "MCQ",
+    "prompt": "\"Which seat did you reserve?\" \"____\"",
+    "options": [
+      "The one by the window.",
+      "Yes, I did.",
+      "Last night.",
+      "By phone."
+    ],
+    "answer": "The one by the window.",
+    "why": "Which seat meminta satu kursi tertentu dari beberapa kursi. \"The one by the window.\" (yang di dekat jendela) menunjuk kursi yang mana. The one di sini menggantikan the seat, supaya kata seat tidak diulang.",
+    "whyWrong": {
+      "Yes, I did.": "\"Yes, I did.\" cocok untuk pertanyaan ya atau tidak, misalnya \"Did you reserve a seat?\" Penanya di sini sudah menganggap kursinya dipesan dan ingin tahu kursi yang mana.",
+      "Last night.": "Last night (tadi malam) adalah waktu, jadi cocok untuk \"When did you reserve the seat?\" Jawaban itu tidak menunjukkan kursi mana yang dipesan.",
+      "By phone.": "By phone (lewat telepon) adalah cara memesan, jadi cocok untuk \"How did you reserve the seat?\" Kursi yang dipilih tetap belum diketahui."
+    },
+    "context": "Di stasiun: dua rekan kerja bersiap untuk perjalanan dinas."
+  },
+  {
+    "n": 8,
+    "h": "1b9e258ef55e32e3",
+    "concept": "whquestions",
+    "format": "MCQ",
+    "prompt": "Which bus ____ to the airport every morning?",
+    "options": [
+      "goes",
+      "go",
+      "going",
+      "does it go"
+    ],
+    "answer": "goes",
+    "why": "Bandingkan \"Bus 12 goes to the airport.\" dan \"Which bus goes to the airport?\" Which bus menempati tempat Bus 12, jadi which bus adalah subjek (subject), yaitu yang melakukan tindakannya. Karena itu susunannya seperti kalimat biasa dan tidak perlu does. Busnya satu dan ini kebiasaan, sehingga kata kerjanya goes.",
+    "whyWrong": {
+      "go": "Go cocok bila busnya lebih dari satu, misalnya \"Which buses go to the airport?\" Di sini which bus menyebut satu bus, jadi kata kerjanya memakai akhiran -es.",
+      "going": "Bentuk -ing seperti going membutuhkan is di depannya untuk menjadi kata kerja kalimat ini, misalnya \"Which bus is going to the airport?\" Di kalimat ini tidak ada is.",
+      "does it go": "Does it go menambahkan it sebagai pelaku, padahal pelakunya sudah ada, yaitu which bus. Akibatnya bus yang sama disebut dua kali dalam satu pertanyaan."
+    },
+    "context": "Di lobi hotel: seorang tamu bertanya kepada petugas."
+  },
+  {
+    "n": 9,
+    "h": "4e6ba7624ccb6515",
+    "concept": "whquestions",
+    "format": "TYPE",
+    "prompt": "Ubah kata write ke bentuk yang tepat, lalu ketik satu kata: \"Who ____ the sales report last week?\" \"Ms. Silva.\"",
+    "answer": "wrote",
+    "why": "Bandingkan \"Ms. Silva wrote the report.\" dan \"Who wrote the report?\" Who menempati tempat Ms. Silva, jadi who adalah subjek (subject), yaitu orang yang menulis. Dengan susunan seperti kalimat biasa, did tidak dibutuhkan, sehingga kata kerjanya sendiri yang menunjukkan waktu lampau. Bentuk lampau (simple past) dari write adalah wrote, sesuai dengan last week.",
+    "context": "Di rapat mingguan: seorang direktur memegang sebuah dokumen."
+  },
+  {
+    "n": 10,
+    "h": "2d5f718c91b939e1",
+    "concept": "whquestions",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: menanyakan waktu pembukaan kantor cabang yang baru.",
+    "options": [
+      "When will the new branch open?",
+      "When the new branch will open?",
+      "When will the new branch opens?"
+    ],
+    "answer": "When will the new branch open?",
+    "why": "Bandingkan \"The new branch will open in May.\" dan \"When will the new branch open?\" Will pindah ke depan the new branch, lalu when diletakkan paling depan. Open tetap memakai bentuk dasar (base form), yaitu bentuk seperti di kamus.",
+    "whyWrong": {
+      "When the new branch will open?": "Urutan ini mengikuti kalimat biasa, \"The new branch will open.\" Untuk pertanyaan langsung, will perlu ada di depan the new branch. Urutan the new branch will open baru cocok di pertanyaan tidak langsung (indirect question), misalnya \"Do you know when the new branch will open?\"",
+      "When will the new branch opens?": "Letak will sudah tepat, tetapi opens masih berakhiran -s. Kata kerja yang mengikuti will tidak diberi -s, walaupun the new branch hanya satu."
+    },
+    "context": "Di konferensi pers: seorang wartawan mengangkat tangan."
+  },
+  {
+    "n": 11,
+    "h": "a5650e210c46f767",
+    "concept": "whquestions",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: menanyakan lantai tempat Ms. Chen bekerja.",
+    "options": [
+      "Which floor does Ms. Chen work on?",
+      "Which does Ms. Chen work on floor?",
+      "Which floor does Ms. Chen works on?"
+    ],
+    "answer": "Which floor does Ms. Chen work on?",
+    "why": "Kalimat biasanya \"Ms. Chen works on the third floor.\" Lantainya yang ditanyakan, jadi which membawa kata benda (noun) floor ke depan: which floor. Sesudah itu susunannya does, Ms. Chen, lalu work tanpa -s. On boleh tertinggal di akhir karena berpasangan dengan floor: on the third floor.",
+    "whyWrong": {
+      "Which does Ms. Chen work on floor?": "Which dan floor terpisah di kalimat ini, padahal yang ditanyakan adalah lantai yang mana. Kata benda yang dibawa which perlu ikut ke depan bersamanya, menjadi which floor.",
+      "Which floor does Ms. Chen works on?": "Which floor dan does sudah di tempat yang tepat, tetapi works masih berakhiran -s. Tanda untuk satu orang sudah ada di does, jadi kata kerjanya kembali ke work."
+    },
+    "context": "Di lobi gedung: seorang kurir membawa paket untuk Ms. Chen."
+  },
+  {
+    "n": 12,
+    "h": "8e8034757a4402fd",
+    "concept": "whquestions",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"How many money did the visitor spend at the gift shop?\"",
+    "options": [
+      "How many",
+      "did",
+      "spend",
+      "at the gift shop"
+    ],
+    "answer": "How many",
+    "why": "Bandingkan \"ten coins\" dan \"some money\". Coins bisa dihitung satu per satu, tetapi orang umumnya tidak berkata \"ten money\". Untuk menanyakan banyaknya sesuatu yang tidak dihitung satu per satu, dipakai how much: \"How much money did the visitor spend at the gift shop?\"",
+    "whyWrong": {
+      "did": "Did membentuk pertanyaan tentang kejadian yang sudah lewat, dan letaknya sebelum the visitor sudah tepat. Bagian ini benar.",
+      "spend": "Spend berarti membelanjakan uang. Kata ini memakai bentuk dasar (base form), yaitu bentuk seperti di kamus, karena did sudah menunjukkan waktu lampau. Bagian ini benar.",
+      "at the gift shop": "At the gift shop (di toko suvenir) menyebut tempat uangnya dibelanjakan, dan at cocok untuk tempat seperti ini. Bagian ini benar."
+    },
+    "context": "Di bandara: seorang petugas survei berbicara dengan rekannya."
+  },
+  {
+    "n": 13,
+    "h": "fa5ba3a0b1334939",
+    "concept": "whquestions",
+    "format": "WHY",
+    "prompt": "Kenapa \"In the cafeteria, every day.\" cocok untuk menjawab \"Where does the manager eat lunch?\", tetapi tidak cocok untuk \"Where did the manager eat lunch yesterday?\"",
+    "options": [
+      "Karena does di sini menanyakan kebiasaan, sedangkan did menanyakan satu kejadian kemarin",
+      "Karena where dengan does menanyakan tempat, sedangkan where dengan did menanyakan waktu",
+      "Karena does dipakai untuk satu orang, sedangkan did dipakai untuk banyak orang"
+    ],
+    "answer": "Karena does di sini menanyakan kebiasaan, sedangkan did menanyakan satu kejadian kemarin",
+    "why": "Every day (setiap hari) menggambarkan kebiasaan. Pertanyaan pertama memakai does, yang di sini menanyakan apa yang rutin dilakukan manajer, jadi keduanya cocok. Pertanyaan kedua memakai did dan yesterday (kemarin), jadi yang diminta hanya tempat makan siang kemarin. Jawaban yang cocok misalnya \"In the cafeteria.\"",
+    "whyWrong": {
+      "Karena where dengan does menanyakan tempat, sedangkan where dengan did menanyakan waktu": "Where menanyakan tempat di kedua pertanyaan itu. Kata kerja bantunya (auxiliary verb), yaitu does dan did, hanya mengubah waktu kejadian yang dibicarakan, bukan jenis informasi yang diminta.",
+      "Karena does dipakai untuk satu orang, sedangkan did dipakai untuk banyak orang": "Did bisa dipakai untuk satu orang maupun banyak orang. Di kedua pertanyaan ini orangnya sama, yaitu the manager, jadi jumlah orang bukan pembedanya."
+    },
+    "context": "Di pantry kantor: dua pegawai baru berlatih tanya jawab."
+  },
+  {
+    "n": 14,
+    "h": "4bfae4c67e4ff3af",
+    "concept": "whquestions",
+    "format": "MCQ",
+    "prompt": "\"____ can the supplier deliver the parts?\" \"Within two days.\"",
+    "options": [
+      "How soon",
+      "How often",
+      "How far",
+      "How many"
+    ],
+    "answer": "How soon",
+    "why": "\"Within two days.\" berarti paling lama dua hari dari sekarang. Jawaban itu memberi tahu seberapa cepat barangnya bisa datang. Pertanyaan untuk itu adalah how soon (seberapa cepat, berapa lama lagi): \"How soon can the supplier deliver the parts?\"",
+    "whyWrong": {
+      "How often": "How often menanyakan seberapa sering sesuatu terjadi, dengan jawaban seperti \"Every two days.\" (setiap dua hari). Within two days menyebut batas waktu, bukan pengulangan.",
+      "How far": "How far menanyakan jarak, dengan jawaban seperti \"Up to fifty kilometers.\" Two days adalah ukuran waktu, bukan jarak.",
+      "How many": "How many menanyakan jumlah benda, dengan jawaban seperti \"Two hundred.\" Angka two di jawaban ini menghitung hari, bukan jumlah parts yang dikirim."
+    },
+    "context": "Di pabrik: seorang manajer produksi berbicara dengan bagian pembelian."
+  },
+  {
+    "n": 15,
+    "h": "aff6ffa703ab42c6",
+    "concept": "whquestions",
+    "format": "MCQ",
+    "prompt": "Could you tell me where ____ for the bus?",
+    "options": [
+      "the guests can wait",
+      "can the guests wait",
+      "the guests can waited",
+      "do the guests can wait"
+    ],
+    "answer": "the guests can wait",
+    "why": "Bandingkan \"Where can the guests wait for the bus?\" dan \"Could you tell me where the guests can wait for the bus?\" Di kalimat kedua, Could you tell me sudah menjadi pertanyaannya. Bagian sesudah where kembali ke urutan kalimat biasa: the guests dulu, lalu can, lalu wait. Bentuk ini disebut pertanyaan tidak langsung (indirect question).",
+    "whyWrong": {
+      "can the guests wait": "Urutan dengan can di depan the guests cocok untuk pertanyaan langsung, \"Where can the guests wait for the bus?\" Di sini kalimatnya sudah dibuka dengan Could you tell me, jadi can diletakkan sesudah the guests.",
+      "the guests can waited": "Letak can sudah sesuai untuk pertanyaan tidak langsung, tetapi waited berakhiran -ed. Kata kerja yang langsung mengikuti can di sini memakai bentuk dasar (base form), yaitu bentuk seperti di kamus: wait.",
+      "do the guests can wait": "Do dan can tidak dipakai bersama untuk satu kata kerja seperti ini, karena can sudah menjadi kata kerja bantunya (auxiliary verb). Selain itu, Could you tell me sudah membentuk pertanyaannya."
+    },
+    "context": "Di lobi hotel: seorang penyelenggara acara berbicara dengan petugas keamanan."
+  },
+  {
+    "n": 16,
+    "h": "949c5ce8d2a30546",
+    "concept": "whquestions",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: menanyakan pegawai yang tidak menerima undangan kemarin.",
+    "options": [
+      "Who didn't receive the invitation yesterday?",
+      "Who didn't received the invitation yesterday?",
+      "Who not received the invitation yesterday?"
+    ],
+    "answer": "Who didn't receive the invitation yesterday?",
+    "why": "Bandingkan \"Who received the invitation?\" dan \"Who didn't receive the invitation?\" Di kedua pertanyaan, who adalah subjek (subject), yaitu orang yang menerima atau tidak. Yang pertama tidak butuh did. Yang kedua mengandung not, sehingga did dipakai dalam bentuk didn't, lalu receive kembali ke bentuk dasar (base form), yaitu bentuk seperti di kamus.",
+    "whyWrong": {
+      "Who didn't received the invitation yesterday?": "Didn't sudah menunjukkan waktu lampau, tetapi received masih berakhiran -ed. Tanda lampau cukup sekali, jadi sesudah didn't kata kerjanya menjadi receive.",
+      "Who not received the invitation yesterday?": "Susunan ini mengikuti bahasa Indonesia (\"Siapa yang tidak menerima?\"). Dalam bahasa Inggris, not di kalimat ini perlu bergabung dengan did menjadi didn't, lalu diikuti receive."
+    },
+    "context": "Di bagian personalia: seorang penyelenggara acara memeriksa daftar nama."
+  },
+  {
+    "n": 17,
+    "h": "38c4d70cb723b744",
+    "concept": "whquestions",
+    "format": "WHY",
+    "prompt": "Kenapa \"How long is the table?\" dijawab \"Two meters.\", sedangkan \"How long is the workshop?\" dijawab \"Two hours.\"?",
+    "options": [
+      "Karena how long bisa menanyakan panjang benda atau lamanya kegiatan",
+      "Karena how long sebenarnya menanyakan jarak, dan jam dipakai bila jaraknya jauh",
+      "Karena is di kalimat pertama berarti sekarang, sedangkan is di kalimat kedua berarti lampau"
+    ],
+    "answer": "Karena how long bisa menanyakan panjang benda atau lamanya kegiatan",
+    "why": "Lihat apa yang diukur. Meja adalah benda, jadi how long menanyakan panjangnya, dan jawabannya memakai meter. Workshop (lokakarya) di sini adalah kegiatan, jadi how long menanyakan lamanya, dan jawabannya memakai jam. Kata long memang bisa berarti panjang atau lama, dan benda atau kegiatan yang dibicarakan menunjukkan arti yang dimaksud.",
+    "whyWrong": {
+      "Karena how long sebenarnya menanyakan jarak, dan jam dipakai bila jaraknya jauh": "Jarak umumnya ditanyakan dengan how far, misalnya \"How far is the hotel?\" Two hours di sini menjawab lamanya workshop, bukan jarak ke suatu tempat.",
+      "Karena is di kalimat pertama berarti sekarang, sedangkan is di kalimat kedua berarti lampau": "Is bukan bentuk lampau di kedua pertanyaan itu. Bentuk lampaunya adalah was, dan pilihan waktu tidak menentukan apakah jawabannya memakai meter atau jam."
+    },
+    "context": "Di pusat pelatihan: dua staf menyiapkan ruangan untuk sebuah acara."
+  }
+]

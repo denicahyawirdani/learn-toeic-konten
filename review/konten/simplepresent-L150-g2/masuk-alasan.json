@@ -1,0 +1,242 @@
+[
+  {
+    "n": 1,
+    "h": "5f69b5e419eb1965",
+    "concept": "simplepresent",
+    "format": "LISTEN",
+    "prompt": "Dengarkan, lalu pilih kalimat yang kamu dengar.",
+    "options": [
+      "My sisters teach English at a night school.",
+      "My sister teaches English at a night school."
+    ],
+    "answer": "My sister teaches English at a night school.",
+    "why": "Terdengar sister, lalu teaches dengan suku kata tambahan di akhir. My sister adalah subjek tunggal orang ketiga (third person singular), jadi kata kerjanya (verb) diberi -es. Artinya satu orang yang mengajar.",
+    "whyWrong": {
+      "My sisters teach English at a night school.": "Kalimat ini benar, tetapi my sisters berbentuk jamak (plural), jadi yang mengajar lebih dari satu orang. Kata kerjanya (verb) teach tanpa akhiran, dan bukan itu yang terdengar."
+    },
+    "say": "My sister teaches English at a night school.",
+    "part": 2,
+    "context": "Di sebuah acara: seorang tamu bercerita tentang keluarganya."
+  },
+  {
+    "n": 2,
+    "h": "afad1dffa6b81feb",
+    "concept": "simplepresent",
+    "format": "LISTEN",
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "options": [
+      "Yes, it does.",
+      "The store closes at nine.",
+      "Mostly kitchen tools."
+    ],
+    "answer": "Mostly kitchen tools.",
+    "why": "What does this store sell menanyakan barang yang biasa dijual toko itu. Jawabannya menyebut barang: kebanyakan alat dapur. Sesudah does, kata kerja (verb) sell tetap berbentuk dasar (base form), tanpa -s.",
+    "whyWrong": {
+      "Yes, it does.": "Jawaban ini cocok untuk pertanyaan yang diawali Does. Pertanyaan ini diawali What, jadi yang diminta adalah nama barang.",
+      "The store closes at nine.": "Kata store diulang, tetapi yang disebut adalah jam tutup. Barang dagangannya tidak disinggung."
+    },
+    "say": "What does this store sell?",
+    "part": 2,
+    "context": "Di sebuah jalan yang ramai: seorang turis bertanya kepada temannya."
+  },
+  {
+    "n": 3,
+    "h": "1efede0b3613fddd",
+    "concept": "simplepresent",
+    "format": "LISTEN",
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "options": [
+      "My shift starts at eight.",
+      "I usually take the bus to work.",
+      "Yes, I usually do."
+    ],
+    "answer": "My shift starts at eight.",
+    "why": "What time menanyakan jam, dan jawabannya menyebut jam delapan. Pertanyaannya memakai do karena pelakunya (subject) adalah you. Di jawaban, my shift adalah subjek tunggal orang ketiga (third person singular), jadi kata kerjanya (verb) starts.",
+    "whyWrong": {
+      "I usually take the bus to work.": "Usually dan work terdengar lagi, tetapi kalimat ini menyebut kendaraan. Itu cocok untuk pertanyaan How, bukan What time.",
+      "Yes, I usually do.": "Jawaban yes cocok untuk pertanyaan ya atau tidak. What time meminta keterangan waktu."
+    },
+    "say": "What time do you usually start work?",
+    "part": 2,
+    "context": "Di kantin pabrik: dua pegawai baru saja berkenalan."
+  },
+  {
+    "n": 4,
+    "h": "fd81c2978ab14e01",
+    "concept": "simplepresent",
+    "format": "LISTEN",
+    "prompt": "Dengarkan, lalu pilih kalimat yang kamu dengar.",
+    "options": [
+      "The bakery doesn't open on Sundays.",
+      "The bakery opens on Sundays."
+    ],
+    "answer": "The bakery doesn't open on Sundays.",
+    "why": "Sesudah bakery terdengar doesn't, lalu open. Ini bentuk negatif (negative): toko roti itu tidak buka pada hari Minggu. Sesudah doesn't, kata kerja (verb) open tetap berbentuk dasar (base form).",
+    "whyWrong": {
+      "The bakery opens on Sundays.": "Kalimat ini benar, tetapi artinya berlawanan dengan rekaman. Kata kerjanya (verb) opens berakhiran -s, sedangkan bunyi s di akhir open tidak terdengar."
+    },
+    "say": "The bakery doesn't open on Sundays.",
+    "part": 2,
+    "context": "Di depan sebuah toko roti: seorang warga berbicara dengan turis."
+  },
+  {
+    "n": 5,
+    "h": "275f16beffe0298e",
+    "concept": "simplepresent",
+    "format": "LISTEN",
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "options": [
+      "Yes, I do.",
+      "No, but she understands a little.",
+      "Yes, Spain is a beautiful country."
+    ],
+    "answer": "No, but she understands a little.",
+    "why": "Does menanyakan fakta tentang your manager. Penjawab berkata tidak, lalu menambahkan bahwa manajernya mengerti sedikit. She menggantikan your manager, jadi kata kerjanya (verb) memakai -s: understands.",
+    "whyWrong": {
+      "Yes, I do.": "I dan do merujuk pada penjawab sendiri. Yang ditanyakan adalah orang lain, yaitu manajernya.",
+      "Yes, Spain is a beautiful country.": "Spain berarti negara Spanyol. Kalimat ini memuji sebuah negara dan tidak membahas kemampuan berbahasa seseorang."
+    },
+    "say": "Does your manager speak Spanish?",
+    "part": 2,
+    "context": "Di kantor: seorang pegawai menyiapkan kunjungan tamu dari luar negeri."
+  },
+  {
+    "n": 6,
+    "h": "1ce9e11e460b9c1d",
+    "concept": "simplepresent",
+    "format": "LISTEN",
+    "prompt": "Dengarkan, lalu pilih kalimat yang kamu dengar.",
+    "options": [
+      "My neighbor doesn't eat meat.",
+      "My neighbors don't eat meat."
+    ],
+    "answer": "My neighbors don't eat meat.",
+    "why": "Terdengar neighbors dengan bunyi s di akhir, lalu don't. My neighbors berbentuk jamak (plural) dan bisa diganti they, jadi bentuk negatifnya (negative) memakai don't.",
+    "whyWrong": {
+      "My neighbor doesn't eat meat.": "Kalimat ini benar, tetapi hanya membahas satu tetangga, sehingga memakai doesn't. Suku kata tambahan pada doesn't tidak ada di rekaman."
+    },
+    "say": "My neighbors don't eat meat.",
+    "part": 2,
+    "context": "Di dapur: dua teman menyiapkan makan malam untuk tamu."
+  },
+  {
+    "n": 7,
+    "h": "dbacd06c7fced565",
+    "concept": "simplepresent",
+    "format": "LISTEN",
+    "prompt": "Dengarkan, lalu pilih kalimat yang kamu dengar.",
+    "options": [
+      "He often goes to the gym after work.",
+      "They often go to the gym after work."
+    ],
+    "answer": "He often goes to the gym after work.",
+    "why": "Terdengar he di awal, lalu goes sesudah often. He adalah subjek tunggal orang ketiga (third person singular), jadi go menjadi goes. Kata often di tengah tidak mengubah aturan ini.",
+    "whyWrong": {
+      "They often go to the gym after work.": "Kalimat ini benar, tetapi they berarti lebih dari satu orang, jadi kata kerjanya (verb) go tanpa akhiran. Bunyi they di awal kalimat tidak ada di rekaman."
+    },
+    "say": "He often goes to the gym after work.",
+    "part": 2,
+    "context": "Di kantor: dua rekan membicarakan kebiasaan teman kerja."
+  },
+  {
+    "n": 8,
+    "h": "ab6b95e1cd0a8698",
+    "concept": "simplepresent",
+    "format": "LISTEN",
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "options": [
+      "No, they don't come on weekends.",
+      "No, she doesn't.",
+      "This cleaner costs five dollars."
+    ],
+    "answer": "No, they don't come on weekends.",
+    "why": "Do the cleaners come menanyakan kebiasaan beberapa petugas kebersihan. They menggantikan the cleaners, dan bentuk negatifnya (negative) don't come. Artinya mereka tidak datang pada akhir pekan, jadi tidak setiap hari.",
+    "whyWrong": {
+      "No, she doesn't.": "She dan doesn't merujuk pada satu perempuan. Pertanyaannya tentang the cleaners, yang berbentuk jamak (plural).",
+      "This cleaner costs five dollars.": "Di sini cleaner berarti cairan pembersih, dan yang disebut harganya. Jadwal kedatangan petugas tidak dijawab."
+    },
+    "say": "Do the cleaners come every day?",
+    "part": 2,
+    "context": "Di kantor baru: seorang pegawai bertanya kepada rekannya."
+  },
+  {
+    "n": 9,
+    "h": "a4a5acad307236f1",
+    "concept": "simplepresent",
+    "format": "LISTEN",
+    "prompt": "Dengarkan, lalu pilih kalimat yang kamu dengar.",
+    "options": [
+      "These trains don't stop at the airport.",
+      "This train doesn't stop at the airport."
+    ],
+    "answer": "This train doesn't stop at the airport.",
+    "why": "Terdengar this train, lalu doesn't. Yang dibahas satu kereta, yaitu subjek tunggal orang ketiga (third person singular), jadi bentuk negatifnya (negative) doesn't. Kata kerja (verb) stop sesudahnya tetap berbentuk dasar (base form).",
+    "whyWrong": {
+      "These trains don't stop at the airport.": "Kalimat ini benar, tetapi these trains berarti beberapa kereta, sehingga memakai don't. Bunyi s di akhir trains tidak ada di rekaman."
+    },
+    "say": "This train doesn't stop at the airport.",
+    "part": 2,
+    "context": "Di stasiun: seorang petugas berbicara dengan penumpang."
+  },
+  {
+    "n": 10,
+    "h": "57914c58f7c8e3f5",
+    "concept": "simplepresent",
+    "format": "LISTEN",
+    "prompt": "Dengarkan, lalu pilih kalimat yang kamu dengar.",
+    "options": [
+      "Does the library close early on Fridays?",
+      "The library closes early on Fridays."
+    ],
+    "answer": "Does the library close early on Fridays?",
+    "why": "Kalimatnya diawali does, dan close terdengar tanpa suku kata tambahan. Ini pertanyaan. Does sudah menandai subjek tunggal orang ketiga (third person singular), jadi kata kerja (verb) close berbentuk dasar (base form).",
+    "whyWrong": {
+      "The library closes early on Fridays.": "Kalimat ini benar, tetapi ini pernyataan (statement), bukan pertanyaan. Akhiran pada closes menambah satu suku kata, dan bunyi itu tidak ada di rekaman."
+    },
+    "say": "Does the library close early on Fridays?",
+    "part": 2,
+    "context": "Di kampus: seorang mahasiswa berbicara dengan petugas."
+  },
+  {
+    "n": 11,
+    "h": "66ef407f7fb5b5e9",
+    "concept": "simplepresent",
+    "format": "LISTEN",
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "options": [
+      "Every Monday morning.",
+      "The night guard does.",
+      "Yes, they drink a lot of water."
+    ],
+    "answer": "The night guard does.",
+    "why": "Who menanyakan orang yang biasa menyiram tanaman, dan jawabannya menyebut penjaga malam. Does menggantikan waters the plants supaya tidak diulang. Bentuknya does karena the night guard adalah subjek tunggal orang ketiga (third person singular).",
+    "whyWrong": {
+      "Every Monday morning.": "Ini keterangan waktu, cocok untuk pertanyaan When atau How often. Who menanyakan orang.",
+      "Yes, they drink a lot of water.": "Di sini water berarti air minum, sedangkan di pertanyaan waters berarti menyiram. Pertanyaan Who juga tidak dijawab dengan yes."
+    },
+    "say": "Who waters the plants in the lobby?",
+    "part": 2,
+    "context": "Di lobi kantor: seorang pegawai baru memuji tanaman di sana."
+  },
+  {
+    "n": 12,
+    "h": "5563f4f3abfd2324",
+    "concept": "simplepresent",
+    "format": "LISTEN",
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "options": [
+      "No, I don't.",
+      "Yes, it was a long drive.",
+      "No, he takes the train."
+    ],
+    "answer": "No, he takes the train.",
+    "why": "Ini pertanyaan ekor (tag question): pembicara mengira saudara penjawab tidak menyetir ke kantor dan ingin memastikannya. No membenarkan dugaan itu, lalu penjawab menyebut kebiasaannya: naik kereta. Pelakunya (subject) adalah he, jadi kata kerjanya (verb) takes.",
+    "whyWrong": {
+      "No, I don't.": "I dan don't merujuk pada penjawab sendiri. Yang ditanyakan adalah kebiasaan saudaranya.",
+      "Yes, it was a long drive.": "Di sini drive berarti perjalanan dengan mobil, dan was menunjuk kejadian yang sudah lewat. Pertanyaannya tentang kebiasaan sekarang."
+    },
+    "say": "Your brother doesn't drive to work, does he?",
+    "part": 2,
+    "context": "Di kantor: dua rekan membicarakan cara orang pergi bekerja."
+  }
+]

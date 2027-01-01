@@ -1,0 +1,687 @@
+[
+  {
+    "n": 1,
+    "h": "bd14ae13c72fdfdf",
+    "concept": "conditionals",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"If the storeroom will be empty tomorrow, we will start the repairs.\"",
+    "options": [
+      "will be",
+      "tomorrow",
+      "will start",
+      "the repairs"
+    ],
+    "answer": "will be",
+    "why": "Bandingkan dengan bahasa Indonesia: \"kalau gudangnya kosong besok\", tanpa \"akan\". Bahasa Inggris juga begitu: klausa if (if-clause) untuk syarat yang mungkin terjadi memakai bentuk kini (simple present), walau waktunya besok. Jadi: \"If the storeroom is empty tomorrow\".",
+    "whyWrong": {
+      "tomorrow": "\"tomorrow\" sudah benar: klausa if (if-clause) boleh menyebut waktu mendatang.",
+      "will start": "\"will start\" sudah benar: kalimat utama (main clause) menyatakan akibat di masa depan, jadi will + bentuk dasar (base form) cocok.",
+      "the repairs": "\"the repairs\" sudah benar: ini objek (object) dari start, yaitu hal yang dimulai."
+    },
+    "context": "Di gudang: mandor membicarakan jadwal perbaikan lantai."
+  },
+  {
+    "n": 2,
+    "h": "0afa352a50684501",
+    "concept": "conditionals",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"If the meeting ends early, the secretary will sends the notes before five.\"",
+    "options": [
+      "will sends",
+      "ends",
+      "the notes",
+      "before five"
+    ],
+    "answer": "will sends",
+    "why": "Bandingkan \"She sends the notes\" dan \"She will send the notes\". Begitu ada will, kata kerja (verb) sesudahnya kembali ke bentuk dasar (base form) tanpa akhiran -s, siapa pun subjeknya (subject). Jadi: \"the secretary will send the notes\".",
+    "whyWrong": {
+      "ends": "\"ends\" sudah benar: \"the meeting\" tunggal (singular), dan klausa if (if-clause) ini memakai bentuk kini (simple present).",
+      "the notes": "\"the notes\" sudah benar: ini objek (object), yaitu catatan yang dikirim.",
+      "before five": "\"before five\" sudah benar: before + jam berarti sebelum pukul lima."
+    },
+    "context": "Di ruang sekretariat: staf menjelaskan pembagian notula."
+  },
+  {
+    "n": 3,
+    "h": "3532966cec3aea48",
+    "concept": "conditionals",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"If the hotel had a pool, more families would booking rooms there.\"",
+    "options": [
+      "would booking",
+      "had",
+      "more families",
+      "there"
+    ],
+    "answer": "would booking",
+    "why": "Bandingkan \"They would book rooms\" dengan \"They are booking rooms\". Bentuk -ing berpasangan dengan be, sedangkan sesudah would dipakai bentuk dasar (base form). Jadi: \"more families would book rooms there\".",
+    "whyWrong": {
+      "had": "\"had\" sudah benar: bentuk lampau (simple past) di sini menandai pengandaian, karena hotelnya memang tidak punya kolam renang.",
+      "more families": "\"more families\" sudah benar: more diikuti kata benda (noun) jamak (plural).",
+      "there": "\"there\" sudah benar: kata ini menunjuk ke hotel tadi."
+    },
+    "context": "Rapat pemasaran hotel: tim membayangkan fasilitas baru."
+  },
+  {
+    "n": 4,
+    "h": "762355fab540c14c",
+    "concept": "conditionals",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"If the bakery raised its prices, customers would went elsewhere.\"",
+    "options": [
+      "would went",
+      "raised",
+      "its prices",
+      "elsewhere"
+    ],
+    "answer": "would went",
+    "why": "Bandingkan \"They went elsewhere\" (kejadian lampau) dengan \"They would go elsewhere\" (akibat yang dibayangkan). Would adalah kata bantu (auxiliary verb), jadi kata kerja (verb) sesudahnya memakai bentuk dasar (base form): \"customers would go elsewhere\".",
+    "whyWrong": {
+      "raised": "\"raised\" sudah benar: klausa if (if-clause) untuk pengandaian memakai bentuk lampau (simple past), dan raise boleh diikuti objek (object).",
+      "its prices": "\"its prices\" sudah benar: its berarti milik toko roti itu.",
+      "elsewhere": "\"elsewhere\" sudah benar: artinya ke tempat lain, tanpa perlu to."
+    },
+    "context": "Di toko roti: pemilik dan pegawainya membahas harga."
+  },
+  {
+    "n": 5,
+    "h": "7b285b9b42e46936",
+    "concept": "conditionals",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"If the clerk had went to the counter earlier, he would have met the courier.\"",
+    "options": [
+      "had went",
+      "the counter",
+      "earlier",
+      "would have met"
+    ],
+    "answer": "had went",
+    "why": "\"He went\" berdiri sendiri untuk kejadian lampau, tetapi had meminta bentuk ketiga (past participle). Bentuk ketiga dari go adalah gone, jadi: \"If the clerk had gone to the counter earlier\".",
+    "whyWrong": {
+      "the counter": "\"the counter\" sudah benar: ini tempat yang dituju, sesudah to.",
+      "earlier": "\"earlier\" sudah benar: artinya lebih awal daripada waktu sebenarnya.",
+      "would have met": "\"would have met\" sudah benar: akibat di masa lalu yang tidak terjadi memakai would have + bentuk ketiga (past participle), dan met adalah bentuk ketiga dari meet."
+    },
+    "context": "Di kantor pos: dua petugas membahas kejadian kemarin sore."
+  },
+  {
+    "n": 6,
+    "h": "ef00fe0ca29448ac",
+    "concept": "conditionals",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"If Ms. Reed had paid in cash, she would has received a discount.\"",
+    "options": [
+      "would has received",
+      "had paid",
+      "in cash",
+      "a discount"
+    ],
+    "answer": "would has received",
+    "why": "Bandingkan \"She has received a discount\" dengan \"She would have received a discount\". Has cocok langsung sesudah she, tetapi di sini ada would, dan sesudah would dipakai bentuk dasar (base form), yaitu have. Jadi: \"she would have received a discount\".",
+    "whyWrong": {
+      "had paid": "\"had paid\" sudah benar: syarat di masa lalu yang tidak terjadi memakai had + bentuk ketiga (past participle).",
+      "in cash": "\"in cash\" sudah benar: artinya dengan uang tunai.",
+      "a discount": "\"a discount\" sudah benar: discount di sini kata benda (noun) tunggal (singular), jadi memakai a."
+    },
+    "context": "Di toko perabot: kasir menceritakan pembelian minggu lalu."
+  },
+  {
+    "n": 7,
+    "h": "20fb8bd1956a3ea4",
+    "concept": "conditionals",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"Provided of the supplier agrees, we will move the delivery to Thursday.\"",
+    "options": [
+      "Provided of",
+      "agrees",
+      "will move",
+      "to Thursday"
+    ],
+    "answer": "Provided of",
+    "why": "Bandingkan \"because of the rain\" (diikuti kata benda (noun)) dengan \"provided that the supplier agrees\" (diikuti subjek (subject) dan kata kerja (verb)). Ungkapan syarat yang berarti \"asalkan\" adalah provided that atau provided saja, bukan provided of.",
+    "whyWrong": {
+      "agrees": "\"agrees\" sudah benar: \"the supplier\" tunggal (singular), dan syaratnya memakai bentuk kini (simple present).",
+      "will move": "\"will move\" sudah benar: kalimat utama (main clause) menyatakan rencana masa depan bila syaratnya terpenuhi.",
+      "to Thursday": "\"to Thursday\" sudah benar: move ... to + hari berarti memindahkan jadwal ke hari itu."
+    },
+    "context": "Di bagian pengadaan: staf menulis rencana pengiriman."
+  },
+  {
+    "n": 8,
+    "h": "1f944b1dcee40e07",
+    "concept": "conditionals",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"Had the driver take the highway, he would have arrived before lunch.\"",
+    "options": [
+      "take",
+      "Had",
+      "would have arrived",
+      "before lunch"
+    ],
+    "answer": "take",
+    "why": "Kalimat ini sama artinya dengan \"If the driver had taken the highway\". If dihilangkan dan had pindah ke depan subjek (subject); susunan ini disebut inversi (inversion). Walau dipisah subjek, had tetap meminta bentuk ketiga (past participle), jadi: \"Had the driver taken the highway\".",
+    "whyWrong": {
+      "Had": "\"Had\" sudah benar: inversi (inversion) ini membuka syarat tentang masa lalu tanpa if.",
+      "would have arrived": "\"would have arrived\" sudah benar: akibatnya juga di masa lalu, jadi would have + bentuk ketiga (past participle).",
+      "before lunch": "\"before lunch\" sudah benar: lunch umumnya tidak memakai the dalam ungkapan waktu seperti ini."
+    },
+    "context": "Di kantor ekspedisi: manajer meninjau perjalanan kemarin."
+  },
+  {
+    "n": 9,
+    "h": "6e5bdeb6430cfa86",
+    "concept": "conditionals",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"If the shop had lowered its prices, sales would have rise.\"",
+    "options": [
+      "would have rise",
+      "had lowered",
+      "its prices",
+      "sales"
+    ],
+    "answer": "would have rise",
+    "why": "Sesudah would have, kata kerja (verb) memakai bentuk ketiga (past participle), seperti \"would have come\" dan \"would have grown\". Bentuk ketiga dari rise adalah risen, jadi: \"sales would have risen\".",
+    "whyWrong": {
+      "had lowered": "\"had lowered\" sudah benar: syarat di masa lalu yang tidak terjadi memakai had + bentuk ketiga (past participle).",
+      "its prices": "\"its prices\" sudah benar: its berarti milik toko itu.",
+      "sales": "\"sales\" sudah benar: dalam arti hasil penjualan, kata ini umumnya jamak (plural)."
+    },
+    "context": "Rapat akhir tahun: tim toko pakaian menilai penjualan."
+  },
+  {
+    "n": 10,
+    "h": "1b2bdf3d17d07471",
+    "concept": "conditionals",
+    "format": "WHY",
+    "prompt": "Kenapa \"If the parking lot is full, visitors park on the street.\" memakai park, bukan would park?",
+    "options": [
+      "Karena kalimat ini menggambarkan kebiasaan nyata, dan syarat serta akibatnya sama-sama memakai bentuk kini (simple present)",
+      "Karena \"visitors\" jamak (plural), dan would dipakai untuk subjek (subject) tunggal (singular)",
+      "Karena kejadian itu sudah selesai kemarin"
+    ],
+    "answer": "Karena kalimat ini menggambarkan kebiasaan nyata, dan syarat serta akibatnya sama-sama memakai bentuk kini (simple present)",
+    "why": "Bandingkan \"visitors park on the street\" (memang begitu yang biasa terjadi) dengan \"visitors would park on the street\" (hanya dibayangkan). Kalimat ini melaporkan kebiasaan: tiap kali lahan penuh, itulah yang terjadi. Pola ini disebut tipe 0 (zero conditional): bentuk kini (simple present) di klausa if (if-clause) dan di kalimat utama (main clause).",
+    "whyWrong": {
+      "Karena \"visitors\" jamak (plural), dan would dipakai untuk subjek (subject) tunggal (singular)": "Would tidak bergantung pada jumlah subjek: \"he would park\" dan \"they would park\" sama-sama benar.",
+      "Karena kejadian itu sudah selesai kemarin": "Kalimat ini tidak menyebut kemarin, dan is adalah bentuk kini (simple present), bukan bentuk untuk kejadian yang sudah selesai."
+    },
+    "context": "Di pos keamanan gedung: petugas menjelaskan keadaan parkir."
+  },
+  {
+    "n": 11,
+    "h": "39e8c879d6b56484",
+    "concept": "conditionals",
+    "format": "WHY",
+    "prompt": "Maksud petugas: tanpa kartu, tamu akan dihentikan. Kenapa \"Unless you don't show your badge, the guard will stop you.\" tidak menyampaikan maksud itu?",
+    "options": [
+      "Karena unless sudah berarti \"jika tidak\", sehingga tambahan don't membalik syaratnya",
+      "Karena will tidak boleh muncul di kalimat utama (main clause) yang berpasangan dengan unless",
+      "Karena unless dipakai untuk kejadian yang sudah lewat"
+    ],
+    "answer": "Karena unless sudah berarti \"jika tidak\", sehingga tambahan don't membalik syaratnya",
+    "why": "Bandingkan \"If you don't show your badge\" dengan \"Unless you show your badge\": keduanya berarti \"jika kamu tidak menunjukkan kartu\". Kata \"tidak\" sudah ada di dalam unless. Kalau don't ditambahkan, ada dua \"tidak\" yang saling meniadakan, dan artinya jadi: penjaga menghentikan orang yang menunjukkan kartu.",
+    "whyWrong": {
+      "Karena will tidak boleh muncul di kalimat utama (main clause) yang berpasangan dengan unless": "Will di bagian akibat boleh dipakai bersama unless, misalnya \"We will leave unless it rains\".",
+      "Karena unless dipakai untuk kejadian yang sudah lewat": "Unless bukan penanda waktu lampau; kata ini lazim untuk syarat masa kini dan masa depan, seperti pada aturan masuk gedung."
+    },
+    "context": "Di lobi kantor: petugas baru menyusun papan pengumuman."
+  },
+  {
+    "n": 12,
+    "h": "0f10964b055af2a1",
+    "concept": "conditionals",
+    "format": "WHY",
+    "prompt": "Kenapa \"If Ms. Lee were here, she would sign the contract.\" memakai were, padahal Ms. Lee satu orang?",
+    "options": [
+      "Karena were di sini menandai keadaan yang dibayangkan, bukan jumlah orangnya",
+      "Karena gelar Ms. membuat nama orang dianggap jamak (plural)",
+      "Karena Ms. Lee ada di sana kemarin"
+    ],
+    "answer": "Karena were di sini menandai keadaan yang dibayangkan, bukan jumlah orangnya",
+    "why": "Bandingkan \"Ms. Lee was here yesterday\" (kejadian nyata) dengan \"If Ms. Lee were here\" (kenyataannya ia tidak ada). Dalam pengandaian seperti ini, bahasa Inggris formal memakai were untuk subjek (subject) apa pun, termasuk yang tunggal (singular). Pola ini disebut tipe 2 (second conditional).",
+    "whyWrong": {
+      "Karena gelar Ms. membuat nama orang dianggap jamak (plural)": "Ms. adalah sapaan untuk satu orang; dalam kalimat biasa kita menulis \"Ms. Lee is\" atau \"Ms. Lee was\".",
+      "Karena Ms. Lee ada di sana kemarin": "Kalimat ini tidak menyebut kemarin, dan would sign membicarakan akibat yang dibayangkan, bukan laporan kejadian."
+    },
+    "context": "Di kantor cabang: staf menunggu tanda tangan pimpinan."
+  },
+  {
+    "n": 13,
+    "h": "e13ab6909437fee7",
+    "concept": "conditionals",
+    "format": "WHY",
+    "prompt": "Kenapa had di \"If the café had a terrace, we would eat outside.\" tidak berarti \"dulu kafe itu punya teras\"?",
+    "options": [
+      "Karena bentuk lampau (simple past) sesudah if di sini menandai pengandaian yang berlawanan dengan keadaan sekarang",
+      "Karena had di kalimat ini adalah kata bantu (auxiliary verb) untuk eat",
+      "Karena kafe itu akan membangun teras tahun depan"
+    ],
+    "answer": "Karena bentuk lampau (simple past) sesudah if di sini menandai pengandaian yang berlawanan dengan keadaan sekarang",
+    "why": "Bandingkan \"The café had a terrace in 2010\" (dulu memang ada) dengan \"If the café had a terrace, we would eat outside\" (sekarang tidak ada, jadi kita hanya berandai-andai). Bentuknya sama, fungsinya beda. Petunjuknya ada pada if dan would. Pola ini disebut tipe 2 (second conditional).",
+    "whyWrong": {
+      "Karena had di kalimat ini adalah kata bantu (auxiliary verb) untuk eat": "Eat didampingi would, bukan had; di sini had berdiri sendiri dengan arti \"punya\".",
+      "Karena kafe itu akan membangun teras tahun depan": "Kalimat ini tidak menyebut rencana pembangunan; would eat pun menyatakan bayangan, bukan jadwal."
+    },
+    "context": "Saat jam makan siang: dua rekan kerja duduk di dalam kafe."
+  },
+  {
+    "n": 14,
+    "h": "d009925672f1ac7f",
+    "concept": "conditionals",
+    "format": "WHY",
+    "prompt": "Kenapa \"If she had read the memo, she would have brought her laptop yesterday.\" memakai would have brought, bukan would bring?",
+    "options": [
+      "Karena akibat yang dibayangkan itu berada di masa lalu, yaitu kemarin",
+      "Karena she adalah satu orang, sehingga perlu have",
+      "Karena ia memang membawa laptopnya"
+    ],
+    "answer": "Karena akibat yang dibayangkan itu berada di masa lalu, yaitu kemarin",
+    "why": "Bandingkan \"she would bring her laptop\" (membayangkan sekarang atau nanti) dengan \"she would have brought her laptop\" (membayangkan kemarin). Yesterday menempatkan akibatnya di masa lalu, dan untuk itu dipakai would have + bentuk ketiga (past participle). Pola ini disebut tipe 3 (third conditional).",
+    "whyWrong": {
+      "Karena she adalah satu orang, sehingga perlu have": "Subjek (subject) she tidak menentukan ini; sesudah would, have tetap bentuk dasar (base form) baik untuk she maupun they.",
+      "Karena ia memang membawa laptopnya": "Pola had read ... would have brought menyiratkan sebaliknya: memo tidak dibaca dan laptop tidak dibawa."
+    },
+    "context": "Sesudah pelatihan: panitia membicarakan seorang peserta."
+  },
+  {
+    "n": 15,
+    "h": "d10f1fe42cdddbe1",
+    "concept": "conditionals",
+    "format": "WHY",
+    "prompt": "Kenapa bagian akibat di \"If the elevator stops, press the red button.\" tidak punya subjek (subject)?",
+    "options": [
+      "Karena bagian akibatnya berupa kalimat perintah (imperative), yang langsung ditujukan kepada pembaca",
+      "Karena subjeknya adalah \"the red button\"",
+      "Karena sesudah klausa if (if-clause) subjek tidak boleh ditulis lagi"
+    ],
+    "answer": "Karena bagian akibatnya berupa kalimat perintah (imperative), yang langsung ditujukan kepada pembaca",
+    "why": "Bandingkan \"You press the red button\" dengan \"Press the red button\". Yang kedua adalah instruksi, dan subjek you umumnya tidak ditulis. Kalimat utama (main clause) pada kalimat bersyarat boleh berupa instruksi: jika ini terjadi, lakukan itu.",
+    "whyWrong": {
+      "Karena subjeknya adalah \"the red button\"": "\"The red button\" adalah benda yang ditekan, jadi perannya objek (object), bukan pelaku.",
+      "Karena sesudah klausa if (if-clause) subjek tidak boleh ditulis lagi": "Subjek boleh ditulis di bagian akibat, misalnya \"If it stops, we will wait\"."
+    },
+    "context": "Di dalam gedung: teknisi membaca petunjuk keselamatan."
+  },
+  {
+    "n": 16,
+    "h": "7fb563e0691a9342",
+    "concept": "conditionals",
+    "format": "WHY",
+    "prompt": "Kenapa \"Were the rent lower, we would move to that building.\" tetap berarti kalimat bersyarat walau tanpa if?",
+    "options": [
+      "Karena were dipindahkan ke depan subjek (subject) untuk menggantikan if",
+      "Karena kalimat ini sebenarnya pertanyaan yang jawabannya ya atau tidak",
+      "Karena would sendirian sudah cukup untuk menggantikan if di kalimat apa pun"
+    ],
+    "answer": "Karena were dipindahkan ke depan subjek (subject) untuk menggantikan if",
+    "why": "Bandingkan \"If the rent were lower\" dengan \"Were the rent lower\". Artinya sama: \"seandainya sewanya lebih murah\". Bahasa Inggris formal bisa membuang if lalu menaruh were di depan subjek. Susunan ini disebut inversi (inversion).",
+    "whyWrong": {
+      "Karena kalimat ini sebenarnya pertanyaan yang jawabannya ya atau tidak": "Tidak ada tanda tanya di akhir kalimat. Sesudah koma ada \"we would move to that building\", yaitu pernyataan tentang akibat, jadi penulis tidak sedang bertanya.",
+      "Karena would sendirian sudah cukup untuk menggantikan if di kalimat apa pun": "Would menandai akibat yang dibayangkan, bukan pembuka syarat; \"The rent lower, we would move\" tidak berterima."
+    },
+    "context": "Di kantor konsultan: direktur menulis pendapat tentang lokasi baru."
+  },
+  {
+    "n": 17,
+    "h": "f873d649cffcb891",
+    "concept": "conditionals",
+    "format": "WHY",
+    "prompt": "Kenapa ada dua had di \"If the truck had had more space, we would have loaded every box.\"?",
+    "options": [
+      "Karena had pertama adalah kata bantu (auxiliary verb), dan had kedua berarti \"punya\" dalam bentuk ketiga (past participle)",
+      "Karena pengulangan had membuat artinya lebih kuat, seperti \"sangat punya\"",
+      "Karena ada dua benda yang dimiliki truk itu"
+    ],
+    "answer": "Karena had pertama adalah kata bantu (auxiliary verb), dan had kedua berarti \"punya\" dalam bentuk ketiga (past participle)",
+    "why": "Bandingkan dengan kata kerja (verb) lain: \"If the truck had carried more\". Polanya had + bentuk ketiga. Kalau kata kerjanya have (punya), bentuk ketiganya juga had, sehingga muncul had had. Pola ini dipakai karena syaratnya di masa lalu dan tidak terjadi, yaitu tipe 3 (third conditional).",
+    "whyWrong": {
+      "Karena pengulangan had membuat artinya lebih kuat, seperti \"sangat punya\"": "Pengulangan ini bukan penegas; tiap had punya tugas sendiri dalam susunan kata kerja (verb).",
+      "Karena ada dua benda yang dimiliki truk itu": "Benda yang disebut dimiliki truk cuma satu, yaitu \"more space\", dan jumlah benda tidak mengubah jumlah had."
+    },
+    "context": "Di dermaga bongkar muat: petugas menjelaskan muatan yang tertinggal."
+  },
+  {
+    "n": 18,
+    "h": "94c86089a212cb6d",
+    "concept": "conditionals",
+    "format": "WHY",
+    "prompt": "Kenapa \"The café will stay open late as long as enough customers come.\" memakai as long as, bukan unless?",
+    "options": [
+      "Karena kedatangan pelanggan adalah syarat supaya kafe tetap buka",
+      "Karena as long as di sini mengukur panjang antrean pelanggan",
+      "Karena unless tidak bisa ditaruh di tengah kalimat"
+    ],
+    "answer": "Karena kedatangan pelanggan adalah syarat supaya kafe tetap buka",
+    "why": "Bandingkan \"as long as enough customers come\" (asalkan cukup pelanggan datang) dengan \"unless enough customers come\" (kecuali kalau cukup pelanggan datang). Dengan unless, kafe justru tutup saat ramai, dan itu tidak masuk akal. As long as di sini berarti \"asalkan\".",
+    "whyWrong": {
+      "Karena as long as di sini mengukur panjang antrean pelanggan": "Kalimat ini tidak menyebut antrean atau ukuran; as long as di sini dipakai sebagai kata penghubung (conjunction), bukan perbandingan panjang.",
+      "Karena unless tidak bisa ditaruh di tengah kalimat": "Unless bisa berada di tengah, misalnya \"We will leave unless it rains\"; jadi posisi bukan alasannya."
+    },
+    "context": "Di sebuah kafe: manajer memberi tahu pegawai tentang jam kerja."
+  },
+  {
+    "n": 19,
+    "h": "30f68a427964451c",
+    "concept": "conditionals",
+    "format": "WHY",
+    "prompt": "Kenapa resepsionis berkata \"If the courier comes before noon, give him this box.\" dan bukan \"When the courier comes ...\"?",
+    "options": [
+      "Karena ia belum yakin kurir itu akan datang sebelum siang",
+      "Karena when dipakai untuk pertanyaan saja",
+      "Karena kurir itu sudah datang tadi pagi"
+    ],
+    "answer": "Karena ia belum yakin kurir itu akan datang sebelum siang",
+    "why": "Bandingkan \"If he comes\" (mungkin datang, mungkin tidak) dengan \"When he comes\" (kedatangannya dianggap pasti, tinggal menunggu waktunya). Pilihan if menunjukkan bahwa kedatangan kurir masih kemungkinan.",
+    "whyWrong": {
+      "Karena when dipakai untuk pertanyaan saja": "When juga bisa menghubungkan dua kejadian, misalnya \"When I arrive, I open the windows\".",
+      "Karena kurir itu sudah datang tadi pagi": "Comes adalah bentuk kini (simple present) dan kalimatnya memberi instruksi untuk nanti, jadi kedatangan itu belum terjadi."
+    },
+    "context": "Di meja depan kantor: resepsionis menitipkan paket kepada rekannya."
+  },
+  {
+    "n": 20,
+    "h": "d54c1a5e09926a09",
+    "concept": "conditionals",
+    "format": "WHY",
+    "prompt": "Kenapa \"We will take a taxi if the bus is late.\" ditulis tanpa koma, sedangkan \"If the bus is late, we will take a taxi.\" memakai koma?",
+    "options": [
+      "Karena koma umumnya dipakai saat klausa if (if-clause) berada di depan",
+      "Karena kalimat yang lebih panjang perlu koma",
+      "Karena kedua kalimat itu berbeda artinya"
+    ],
+    "answer": "Karena koma umumnya dipakai saat klausa if (if-clause) berada di depan",
+    "why": "Kedua kalimat artinya sama; yang berubah hanya urutannya. Saat klausa if (if-clause) datang lebih dulu, koma memberi tahu pembaca di mana syarat berakhir dan kalimat utama (main clause) dimulai. Saat syaratnya di belakang, kata if sendiri sudah menjadi batas, jadi koma umumnya tidak ditulis.",
+    "whyWrong": {
+      "Karena kalimat yang lebih panjang perlu koma": "Kedua kalimat berisi kata-kata yang sama dan sama panjangnya, jadi panjang kalimat bukan pembedanya.",
+      "Karena kedua kalimat itu berbeda artinya": "Keduanya sama-sama berarti: bus terlambat, lalu kami naik taksi."
+    },
+    "context": "Di kelas menulis surel bisnis: peserta membandingkan dua kalimat."
+  },
+  {
+    "n": 21,
+    "h": "d3ed014081be0375",
+    "concept": "conditionals",
+    "format": "WHY",
+    "prompt": "Kenapa penulis memilih \"If the bank lent us the money, we would open a second shop.\" dan bukan \"If the bank lends us the money, we will open a second shop.\"?",
+    "options": [
+      "Karena ia menganggap pinjaman itu kecil kemungkinannya",
+      "Karena bank sudah memberikan uangnya bulan lalu",
+      "Karena bentuk lends tidak cocok untuk bank"
+    ],
+    "answer": "Karena ia menganggap pinjaman itu kecil kemungkinannya",
+    "why": "Kedua kalimat membicarakan sekarang atau nanti, tetapi sikap penulisnya beda. \"Lends ... will\" memperlakukan pinjaman sebagai kemungkinan nyata, tipe 1 (first conditional). \"Lent ... would\" memperlakukannya sebagai bayangan, tipe 2 (second conditional). Bentuk lampau (simple past) di sini menunjukkan jarak dari kenyataan, bukan waktu.",
+    "whyWrong": {
+      "Karena bank sudah memberikan uangnya bulan lalu": "Kalimat dengan if dan would tidak melaporkan pinjaman yang sudah cair; toko keduanya pun masih dibayangkan.",
+      "Karena bentuk lends tidak cocok untuk bank": "\"The bank\" tunggal (singular), sehingga \"the bank lends\" benar secara tata bahasa; bedanya ada pada arti kalimat."
+    },
+    "context": "Di kantor pemilik toko: ia menulis surat kepada rekan usahanya."
+  },
+  {
+    "n": 22,
+    "h": "ca4535c2687a5559",
+    "concept": "conditionals",
+    "format": "WHY",
+    "prompt": "Kenapa drives salah di \"If she had a car, she would drives to work.\"?",
+    "options": [
+      "Karena sesudah would, kata kerja (verb) memakai bentuk dasar (base form)",
+      "Karena she adalah subjek (subject) jamak (plural)",
+      "Karena sesudah would kata kerja memakai bentuk -ing"
+    ],
+    "answer": "Karena sesudah would, kata kerja (verb) memakai bentuk dasar (base form)",
+    "why": "Bandingkan \"She drives to work\" dengan \"She would drive to work\". Akhiran -s muncul saat kata kerja langsung mengikuti she. Begitu ada would di antaranya, akhiran itu hilang, seperti pada \"she will drive\".",
+    "whyWrong": {
+      "Karena she adalah subjek (subject) jamak (plural)": "She menunjuk satu orang, jadi tunggal (singular), bukan jamak.",
+      "Karena sesudah would kata kerja memakai bentuk -ing": "\"She would driving\" tidak berterima; bentuk -ing di sini memerlukan be di depannya."
+    },
+    "context": "Di ruang istirahat: dua pegawai membahas perjalanan ke kantor."
+  },
+  {
+    "n": 23,
+    "h": "ca8a426fc8379633",
+    "concept": "conditionals",
+    "format": "WHY",
+    "prompt": "Kenapa arrive tidak memakai akhiran -s di \"Should the client arrive early, offer her some coffee.\"?",
+    "options": [
+      "Karena should adalah kata bantu (auxiliary verb), dan kata kerja (verb) sesudahnya memakai bentuk dasar (base form)",
+      "Karena \"the client\" jamak (plural)",
+      "Karena klien itu sudah tiba kemarin"
+    ],
+    "answer": "Karena should adalah kata bantu (auxiliary verb), dan kata kerja (verb) sesudahnya memakai bentuk dasar (base form)",
+    "why": "Bandingkan \"If the client arrives early\" dengan \"Should the client arrive early\". Keduanya berarti \"jika klien datang lebih awal\". Pada kalimat kedua, should menggantikan if dan pindah ke depan subjek (subject), yang disebut inversi (inversion). Karena ada should, arrive kembali ke bentuk tanpa -s, walau subjek memisahkan keduanya.",
+    "whyWrong": {
+      "Karena \"the client\" jamak (plural)": "Kata her di akhir kalimat menunjuk satu klien, dan client di sini tanpa akhiran -s.",
+      "Karena klien itu sudah tiba kemarin": "Kalimat ini instruksi untuk kedatangan yang mungkin terjadi nanti; tidak ada penanda waktu lampau."
+    },
+    "context": "Di ruang tamu kantor: asisten membaca pesan dari atasannya."
+  },
+  {
+    "n": 24,
+    "h": "3381c63874473d18",
+    "concept": "conditionals",
+    "format": "WHY",
+    "prompt": "Kenapa dari kalimat \"We would have finished on time if the printer had not stopped.\" kita tahu bahwa printernya berhenti?",
+    "options": [
+      "Karena pola ini membayangkan kebalikan dari kejadian yang sebenarnya",
+      "Karena not di kalimat ini tidak punya arti dan boleh diabaikan",
+      "Karena klausa if (if-clause) di belakang kalimat melaporkan fakta"
+    ],
+    "answer": "Karena pola ini membayangkan kebalikan dari kejadian yang sebenarnya",
+    "why": "Bandingkan dengan laporan biasa: \"The printer stopped, so we finished late.\" Kalimat dengan had not stopped dan would have finished membayangkan jalan cerita lain untuk masa lalu yang sudah tidak bisa diubah. Yang dibayangkan \"tidak berhenti\", jadi kenyataannya berhenti. Pola ini disebut tipe 3 (third conditional).",
+    "whyWrong": {
+      "Karena not di kalimat ini tidak punya arti dan boleh diabaikan": "Not tetap berarti \"tidak\"; kalau dibuang, syarat yang dibayangkan ikut berubah.",
+      "Karena klausa if (if-clause) di belakang kalimat melaporkan fakta": "Letak klausa di depan atau di belakang tidak mengubah artinya; if tetap membuka syarat, bukan laporan."
+    },
+    "context": "Di percetakan: tim menjelaskan keterlambatan brosur."
+  },
+  {
+    "n": 25,
+    "h": "80c42bd16ae02acb",
+    "concept": "conditionals",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: pemandu memberi tahu rombongan apa yang terjadi bila tur hari ini selesai lebih awal.",
+    "options": [
+      "If the tour ends early, the guide will take you to the market.",
+      "If the tour will end early, the guide take you to the market.",
+      "If the tour ends early, the guide will takes you to the market."
+    ],
+    "answer": "If the tour ends early, the guide will take you to the market.",
+    "why": "Syarat yang mungkin terjadi memakai bentuk kini (simple present) di klausa if (if-clause): the tour ends. Akibatnya di masa depan memakai will + bentuk dasar (base form) di kalimat utama (main clause): will take. Pola ini disebut tipe 1 (first conditional).",
+    "whyWrong": {
+      "If the tour will end early, the guide take you to the market.": "Will diletakkan di klausa if (if-clause), padahal syarat seperti ini tidak memakainya; \"the guide take\" juga tidak cocok karena guide tunggal (singular).",
+      "If the tour ends early, the guide will takes you to the market.": "\"will takes\" salah: akhiran -s tidak dipakai lagi pada kata kerja (verb) yang didahului will."
+    },
+    "context": "Di bus wisata: pemandu membuka pengumuman untuk peserta."
+  },
+  {
+    "n": 26,
+    "h": "c2298c829902abba",
+    "concept": "conditionals",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: pemilik kafe membayangkan sesuatu; kafenya sekarang tidak punya taman.",
+    "options": [
+      "If our café had a garden, we would serve breakfast outside.",
+      "If our café has a garden, we would served breakfast outside.",
+      "If our café would have a garden, we will serve breakfast outside."
+    ],
+    "answer": "If our café had a garden, we would serve breakfast outside.",
+    "why": "Kenyataannya tidak ada taman, jadi ini pengandaian. Klausa if (if-clause) memakai bentuk lampau (simple past), yaitu had, dan kalimat utama (main clause) memakai would + bentuk dasar (base form), yaitu would serve. Pola ini disebut tipe 2 (second conditional).",
+    "whyWrong": {
+      "If our café has a garden, we would served breakfast outside.": "\"has\" menyatakan taman itu mungkin memang ada, dan \"would served\" salah karena would tidak diikuti bentuk berakhiran -ed.",
+      "If our café would have a garden, we will serve breakfast outside.": "\"would\" di sini ditaruh di klausa if (if-clause), tempat yang umumnya tidak memakainya, dan \"will serve\" terdengar seperti rencana nyata."
+    },
+    "context": "Di sebuah kafe: pemiliknya mengobrol dengan pemasok kopi."
+  },
+  {
+    "n": 27,
+    "h": "969c42cf1c978892",
+    "concept": "conditionals",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: kejadiannya kemarin; pilot tidak melihat badai dan tidak mengubah rute.",
+    "options": [
+      "If the pilot had seen the storm, he would have changed the route.",
+      "If the pilot had saw the storm, he would have changed the route.",
+      "If the pilot had seen the storm, he would have change the route."
+    ],
+    "answer": "If the pilot had seen the storm, he would have changed the route.",
+    "why": "Dua hal yang dibayangkan sama-sama di masa lalu. Klausa if (if-clause) memakai had + bentuk ketiga (past participle), yaitu had seen, dan kalimat utama (main clause) memakai would have + bentuk ketiga, yaitu would have changed. Pola ini disebut tipe 3 (third conditional).",
+    "whyWrong": {
+      "If the pilot had saw the storm, he would have changed the route.": "\"had saw\" salah: saw adalah bentuk lampau (simple past), bentuk yang berdiri sendiri tanpa had.",
+      "If the pilot had seen the storm, he would have change the route.": "\"would have change\" salah: change di sini masih bentuk dasar (base form), padahal have di depannya meminta bentuk lain."
+    },
+    "context": "Di kantor maskapai: petugas menulis laporan penerbangan."
+  },
+  {
+    "n": 28,
+    "h": "4bf9ecc96ef8c86b",
+    "concept": "conditionals",
+    "format": "REWRITE",
+    "prompt": "Pilih kalimat yang artinya sama dengan: \"The bakery will close early unless more customers come.\"",
+    "options": [
+      "If more customers do not come, the bakery will close early.",
+      "If more customers come, the bakery will close early.",
+      "If more customers do not come, the bakery will not close early."
+    ],
+    "answer": "If more customers do not come, the bakery will close early.",
+    "why": "Unless berarti \"jika tidak\" atau \"kecuali\". Jadi \"unless more customers come\" sama dengan \"if more customers do not come\", dan akibatnya tetap: toko tutup lebih awal.",
+    "whyWrong": {
+      "If more customers come, the bakery will close early.": "Kalimat ini membuat toko tutup justru saat pelanggan bertambah, terbalik dari pesan aslinya.",
+      "If more customers do not come, the bakery will not close early.": "\"will not close early\" mengubah akibatnya: kalimat asli mengatakan toko tutup lebih awal saat sepi."
+    },
+    "context": "Di toko roti: pegawai membaca pesan dari pemilik."
+  },
+  {
+    "n": 29,
+    "h": "fcd4bca5d7b2b3d8",
+    "concept": "conditionals",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: laporan resmi; kemarin pemandu tidak bisa berbahasa Thailand, dan kalimatnya dibuka tanpa if.",
+    "options": [
+      "Had the guide spoken Thai, we would have understood the tour.",
+      "Had the guide spoke Thai, we would have understood the tour.",
+      "Had spoken the guide Thai, we would have understood the tour."
+    ],
+    "answer": "Had the guide spoken Thai, we would have understood the tour.",
+    "why": "Tanpa if, had pindah ke depan subjek (subject): Had + the guide + spoken. Artinya sama dengan \"If the guide had spoken Thai\". Susunan ini disebut inversi (inversion), dan had tetap berpasangan dengan bentuk ketiga (past participle).",
+    "whyWrong": {
+      "Had the guide spoke Thai, we would have understood the tour.": "\"spoke\" adalah bentuk lampau (simple past); bentuk ini tidak berpasangan dengan had.",
+      "Had spoken the guide Thai, we would have understood the tour.": "Seluruh kata kerja (verb) dipindah ke depan subjek (subject), padahal inversi (inversion) memindahkan kata bantu (auxiliary verb) saja."
+    },
+    "context": "Di biro perjalanan: karyawan menulis penilaian tentang tur."
+  },
+  {
+    "n": 30,
+    "h": "cfd1f1464e2fde5b",
+    "concept": "conditionals",
+    "format": "REWRITE",
+    "prompt": "Pilih kalimat yang artinya sama dengan: \"If I had the key, I would open the storeroom.\"",
+    "options": [
+      "I do not have the key, so I cannot open the storeroom.",
+      "I had the key, so I opened the storeroom.",
+      "I have the key, so I will open the storeroom."
+    ],
+    "answer": "I do not have the key, so I cannot open the storeroom.",
+    "why": "Had di sini bukan cerita masa lalu. Bentuk lampau (simple past) sesudah if yang berpasangan dengan would menandai pengandaian tentang sekarang, tipe 2 (second conditional). Yang dibayangkan \"punya kunci\", jadi kenyataannya tidak punya, dan gudang tidak bisa dibuka.",
+    "whyWrong": {
+      "I had the key, so I opened the storeroom.": "Kalimat ini melaporkan kejadian yang benar-benar terjadi di masa lalu, sedangkan would open di kalimat asli menyatakan hal yang dibayangkan.",
+      "I have the key, so I will open the storeroom.": "Kalimat ini menyatakan kunci sudah di tangan dan gudang akan dibuka; if ... had ... would tidak menyatakan rencana nyata seperti itu."
+    },
+    "context": "Di lorong gudang: seorang staf berbicara dengan rekannya."
+  },
+  {
+    "n": 31,
+    "h": "d8c52c55ccf4a4f2",
+    "concept": "conditionals",
+    "format": "REWRITE",
+    "prompt": "Pilih kalimat yang artinya sama dengan: \"If the taxi had come on time, we would have caught the flight.\"",
+    "options": [
+      "The taxi did not come on time, so we missed the flight.",
+      "The taxi came on time, so we caught the flight.",
+      "The taxi is late, so we will miss the flight."
+    ],
+    "answer": "The taxi did not come on time, so we missed the flight.",
+    "why": "Had come dan would have caught membayangkan kebalikan dari masa lalu yang sebenarnya, tipe 3 (third conditional). Yang dibayangkan \"taksi tepat waktu, pesawat terkejar\", jadi kenyataannya taksi tidak tepat waktu dan pesawatnya tertinggal.",
+    "whyWrong": {
+      "The taxi came on time, so we caught the flight.": "Kalimat ini memperlakukan hal yang dibayangkan sebagai kejadian nyata, padahal ada if dan would have di kalimat asli.",
+      "The taxi is late, so we will miss the flight.": "Kalimat ini tentang taksi yang masih ditunggu sekarang, sedangkan had come menunjuk ke masa lalu."
+    },
+    "context": "Di bandara: seorang pegawai menelepon kantornya."
+  },
+  {
+    "n": 32,
+    "h": "0a00b38fd3f1fd5a",
+    "concept": "conditionals",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: buku petunjuk mesin; kalimat ini menjelaskan cara kerja mesin pada umumnya.",
+    "options": [
+      "If the machine gets too hot, it stops by itself.",
+      "If the machine will get too hot, it stops by itself.",
+      "If the machine gets too hot, it stopped by itself."
+    ],
+    "answer": "If the machine gets too hot, it stops by itself.",
+    "why": "Kalimat ini menyatakan cara kerja yang tetap, bukan satu kejadian. Karena itu klausa if (if-clause) dan kalimat utama (main clause) sama-sama memakai bentuk kini (simple present): gets dan stops. Pola ini disebut tipe 0 (zero conditional).",
+    "whyWrong": {
+      "If the machine will get too hot, it stops by itself.": "\"will get\" salah: klausa if (if-clause) untuk syarat seperti ini tidak memakai will.",
+      "If the machine gets too hot, it stopped by itself.": "\"stopped\" adalah bentuk lampau (simple past), sehingga akibatnya seolah sudah terjadi sebelum syaratnya."
+    },
+    "context": "Di pabrik: operator baru membuka buku petunjuk."
+  },
+  {
+    "n": 33,
+    "h": "2aa847bf1a5e6381",
+    "concept": "conditionals",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: surat resmi; museum itu sekarang berbayar, dan kalimatnya dibuka tanpa if.",
+    "options": [
+      "Were the museum free, more families would visit it.",
+      "Were the museum free, more families will visit it.",
+      "Was the museum free, more families would visit it."
+    ],
+    "answer": "Were the museum free, more families would visit it.",
+    "why": "Artinya sama dengan \"If the museum were free\". Tanpa if, were pindah ke depan subjek (subject), dan susunan ini disebut inversi (inversion). Akibat yang dibayangkan memakai would + bentuk dasar (base form): would visit.",
+    "whyWrong": {
+      "Were the museum free, more families will visit it.": "\"will visit\" menyatakan akibat yang benar-benar diharapkan terjadi, tidak sejalan dengan pembuka Were yang hanya membayangkan.",
+      "Was the museum free, more families would visit it.": "\"Was\" di depan subjek (subject) terbaca sebagai pertanyaan tentang masa lalu; pembuka pengandaian tanpa if tidak memakai was."
+    },
+    "context": "Di balai kota: seorang pejabat menulis surat kepada pengelola museum."
+  },
+  {
+    "n": 34,
+    "h": "f8e07afbf5bba195",
+    "concept": "conditionals",
+    "format": "TYPE",
+    "prompt": "Ketik bentuk kata kerja yang tepat: If the rain ____ before noon, the tour will start at one. (stop)",
+    "answer": "stops",
+    "why": "Will start menunjukkan syarat yang mungkin terjadi, tipe 1 (first conditional). Klausa if (if-clause) memakai bentuk kini (simple present) tanpa will, dan \"the rain\" tunggal (singular), jadi stop mendapat akhiran -s: stops.",
+    "context": "Di hotel: petugas wisata berbicara dengan para tamu di lobi."
+  },
+  {
+    "n": 35,
+    "h": "b56d50f7be53c15c",
+    "concept": "conditionals",
+    "format": "TYPE",
+    "prompt": "Ketik bentuk kata kerja yang tepat: If the driver ____ the city better, he would arrive faster. (know)",
+    "answer": "knew",
+    "why": "Would arrive menunjukkan pengandaian: kenyataannya sopir itu kurang mengenal kota. Untuk pengandaian tentang sekarang, tipe 2 (second conditional), klausa if (if-clause) memakai bentuk lampau (simple past). Bentuk lampau dari know adalah knew.",
+    "context": "Di dalam mobil dinas: dua penumpang melihat peta."
+  },
+  {
+    "n": 36,
+    "h": "633f793be9d35dc6",
+    "concept": "conditionals",
+    "format": "TYPE",
+    "prompt": "Ketik bentuk kata kerja yang tepat: If the guests had ____ the early bus, they would have seen the sunrise. (take)",
+    "answer": "taken",
+    "why": "Had sudah tertulis, jadi kata kerja (verb) sesudahnya memakai bentuk ketiga (past participle). Bandingkan \"they took the bus\" dengan \"they had taken the bus\". Bentuk ketiga dari take adalah taken.",
+    "context": "Di meja informasi hotel: staf membicarakan tur pagi tadi."
+  },
+  {
+    "n": 37,
+    "h": "2f476255b87a2d62",
+    "concept": "conditionals",
+    "format": "TYPE",
+    "prompt": "Ketik bentuk kata kerja yang tepat: Had the chef ____ more rice, every guest would have eaten. (buy)",
+    "answer": "bought",
+    "why": "Kalimat ini sama dengan \"If the chef had bought more rice\". Had pindah ke depan subjek (subject) untuk menggantikan if, dan susunan ini disebut inversi (inversion). Had tetap meminta bentuk ketiga (past participle), dan bentuk ketiga dari buy adalah bought.",
+    "context": "Di dapur restoran: pengelola meninjau acara semalam."
+  }
+]

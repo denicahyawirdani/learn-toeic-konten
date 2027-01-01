@@ -1,0 +1,232 @@
+[
+ {
+  "concept": "articles",
+  "format": "LISTEN",
+  "diff": 930,
+  "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+  "options": [
+   "The apple tree is in the garden.",
+   "An orange, please.",
+   "Yes, it is an office."
+  ],
+  "answer": "An orange, please.",
+  "why": "Pembicara menawarkan dua buah, dan penjawab memilih salah satunya: \"jeruk saja\". Orange diawali bunyi vokal (vowel), jadi artikelnya (article) an. An berarti satu jeruk, yang mana saja.",
+  "whyWrong": {
+   "The apple tree is in the garden.": "Kata apple terdengar lagi, tetapi di sini yang dibahas pohon apel dan tempatnya. Tawaran memilih buah tidak ditanggapi.",
+   "Yes, it is an office.": "Bunyi office agak mirip salah satu kata di pertanyaan, tetapi artinya kantor. Pembicara menawarkan buah, bukan menanyakan tempat."
+  },
+  "say": "Would you like an apple or an orange?",
+  "part": 2,
+  "context": "Di ruang istirahat kantor: seorang pegawai menawarkan sesuatu kepada rekannya."
+ },
+ {
+  "concept": "articles",
+  "format": "LISTEN",
+  "diff": 950,
+  "prompt": "Dengarkan, lalu pilih kalimat yang kamu dengar.",
+  "options": [
+   "Please take an umbrella from the box.",
+   "Please take the umbrella from the box."
+  ],
+  "answer": "Please take an umbrella from the box.",
+  "why": "Di depan umbrella terdengar an. Artikel (article) an berarti satu payung yang mana saja, jadi mungkin ada beberapa payung di kotak itu. Bentuknya an karena umbrella diawali bunyi vokal (vowel).",
+  "whyWrong": {
+   "Please take the umbrella from the box.": "Kalimat ini benar, tetapi artinya lain: the menunjuk satu payung tertentu yang sudah diketahui. Bunyi the di depan umbrella tidak ada di rekaman."
+  },
+  "say": "Please take an umbrella from the box.",
+  "part": 2,
+  "context": "Di lobi hotel saat hujan: seorang pegawai berbicara dengan tamu."
+ },
+ {
+  "concept": "articles",
+  "format": "LISTEN",
+  "diff": 960,
+  "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+  "options": [
+   "He is an engineer.",
+   "The engine in the car is new.",
+   "Yes, he is my brother."
+  ],
+  "answer": "He is an engineer.",
+  "why": "Yang ditanyakan adalah pekerjaan, dan jawabannya menyebut pekerjaan: insinyur. Untuk menyebut pekerjaan seseorang, bahasa Inggris umumnya memakai a atau an. Engineer diawali bunyi vokal (vowel), jadi artikel (article) yang dipakai an.",
+  "whyWrong": {
+   "The engine in the car is new.": "Engine berarti mesin. Kalimat ini membahas mesin mobil, bukan pekerjaan seseorang.",
+   "Yes, he is my brother.": "Pertanyaannya diawali What, jadi yang diminta adalah keterangan, bukan ya atau tidak. Kalimat ini baru menyebut hubungan keluarga."
+  },
+  "say": "What is your brother's job?",
+  "part": 2,
+  "context": "Di acara makan siang kantor: dua rekan berbicara tentang keluarga."
+ },
+ {
+  "concept": "articles",
+  "format": "LISTEN",
+  "diff": 990,
+  "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+  "options": [
+   "A car has four wheels.",
+   "Yes, I drive to work.",
+   "The red one near the tree."
+  ],
+  "answer": "The red one near the tree.",
+  "why": "Which menanyakan yang mana, jadi jawabannya menunjuk satu mobil tertentu: yang merah di dekat pohon. Karena mobilnya sudah spesifik, artikel (article) yang dipakai the.",
+  "whyWrong": {
+   "A car has four wheels.": "A car di sini berarti mobil pada umumnya. Kalimat ini menyebut fakta tentang roda dan tidak menunjuk mobil siapa pun.",
+   "Yes, I drive to work.": "Pertanyaan dengan Which tidak dijawab dengan yes. Kalimat ini bercerita tentang cara pergi ke kantor."
+  },
+  "say": "Which car is yours?",
+  "part": 2,
+  "context": "Di tempat parkir kantor: dua rekan berjalan bersama sesudah bekerja."
+ },
+ {
+  "concept": "articles",
+  "format": "LISTEN",
+  "diff": 1000,
+  "prompt": "Dengarkan, lalu pilih kalimat yang kamu dengar.",
+  "options": [
+   "My mother likes flowers.",
+   "My mother likes the flowers."
+  ],
+  "answer": "My mother likes the flowers.",
+  "why": "Di antara likes dan flowers terdengar the. Artikel (article) the menunjuk bunga tertentu yang sudah diketahui pembicara dan pendengar, misalnya bunga yang baru diterima.",
+  "whyWrong": {
+   "My mother likes flowers.": "Kalimat ini benar, tetapi tanpa artikel (article) di depan flowers, artinya menyukai bunga secara umum. Di rekaman ada satu kata kecil lagi sesudah likes."
+  },
+  "say": "My mother likes the flowers.",
+  "part": 2,
+  "context": "Di sebuah rumah: seorang anak berbicara dengan tamu keluarganya."
+ },
+ {
+  "concept": "articles",
+  "format": "LISTEN",
+  "diff": 1010,
+  "prompt": "Dengarkan, lalu pilih kalimat yang kamu dengar.",
+  "options": [
+   "We waited for an hour in the lobby.",
+   "We waited for hours in the lobby."
+  ],
+  "answer": "We waited for an hour in the lobby.",
+  "why": "Sesudah for terdengar an hour, tanpa bunyi s di akhir hour. Artinya lamanya satu jam. Huruf h pada hour tidak dibunyikan, jadi kata ini diawali bunyi vokal (vowel) dan artikelnya (article) an.",
+  "whyWrong": {
+   "We waited for hours in the lobby.": "Kalimat ini benar, tetapi hours berbentuk jamak (plural), sehingga artinya berjam-jam. Bunyi s di akhir hours tidak ada di rekaman."
+  },
+  "say": "We waited for an hour in the lobby.",
+  "part": 2,
+  "context": "Di kantor: seorang pegawai menceritakan kunjungannya kepada rekan."
+ },
+ {
+  "concept": "articles",
+  "format": "LISTEN",
+  "diff": 1030,
+  "prompt": "Dengarkan, lalu pilih kalimat yang kamu dengar.",
+  "options": [
+   "Please open a window in this room.",
+   "Please open the window in this room."
+  ],
+  "answer": "Please open the window in this room.",
+  "why": "Di depan window terdengar the. Artikel (article) the menunjuk satu jendela yang sudah jelas yang mana, misalnya karena ruangan itu punya satu jendela saja.",
+  "whyWrong": {
+   "Please open a window in this room.": "Kalimat ini benar, tetapi a berarti satu jendela yang mana saja, jadi pendengar boleh memilih. Bunyi a di depan window tidak ada di rekaman."
+  },
+  "say": "Please open the window in this room.",
+  "part": 2,
+  "context": "Di ruang pelatihan: seorang pelatih berbicara kepada stafnya."
+ },
+ {
+  "concept": "articles",
+  "format": "LISTEN",
+  "diff": 1040,
+  "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+  "options": [
+   "She lives in a tall building.",
+   "Yes, the elevator is next to the stairs.",
+   "Yes, he is a visitor."
+  ],
+  "answer": "Yes, the elevator is next to the stairs.",
+  "why": "Penanya belum tahu ada lift atau tidak, jadi ia memakai an elevator. Penjawab memastikan liftnya ada dan menyebut tempatnya. Lift itu kini sudah jelas yang mana, jadi artikelnya (article) menjadi the.",
+  "whyWrong": {
+   "She lives in a tall building.": "Kata building terdengar lagi, tetapi kalimat ini membahas tempat tinggal seorang perempuan. Ada tidaknya lift tidak dijawab.",
+   "Yes, he is a visitor.": "Kalimat ini diawali yes, tetapi lanjutannya tentang seorang tamu laki-laki. Pertanyaannya tentang fasilitas gedung, bukan tentang orang."
+  },
+  "say": "Is there an elevator in this building?",
+  "part": 2,
+  "context": "Di lobi gedung: seorang tamu membawa koper besar dan bertanya kepada petugas."
+ },
+ {
+  "concept": "articles",
+  "format": "LISTEN",
+  "diff": 1060,
+  "prompt": "Dengarkan, lalu pilih kalimat yang kamu dengar.",
+  "options": [
+   "My sister works at a university near the river.",
+   "My sister works at the university near the river."
+  ],
+  "answer": "My sister works at a university near the river.",
+  "why": "Di depan university terdengar a. Artikel (article) a memperkenalkan satu universitas yang belum diketahui pendengar. Bentuknya a, bukan an, karena bunyi awal university seperti y pada kata yes, yaitu bunyi konsonan (consonant).",
+  "whyWrong": {
+   "My sister works at the university near the river.": "Kalimat ini benar, tetapi the memberi kesan bahwa pendengar sudah tahu universitas mana yang dimaksud. Bunyi the di depan university tidak ada di rekaman."
+  },
+  "say": "My sister works at a university near the river.",
+  "part": 2,
+  "context": "Di sela rapat: dua rekan berbicara tentang keluarga."
+ },
+ {
+  "concept": "articles",
+  "format": "LISTEN",
+  "diff": 1080,
+  "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+  "options": [
+   "At the end of the month.",
+   "The manager is an honest woman.",
+   "At the end of the hall."
+  ],
+  "answer": "At the end of the hall.",
+  "why": "Where menanyakan tempat, dan jawabannya menyebut tempat: di ujung lorong. Artikel (article) the dipakai pada end dan hall karena lorong dan ujungnya sudah spesifik, yaitu yang ada di gedung itu.",
+  "whyWrong": {
+   "At the end of the month.": "Awalnya terdengar seperti petunjuk tempat, tetapi month berarti bulan. Ini keterangan waktu, sedangkan Where menanyakan tempat.",
+   "The manager is an honest woman.": "Kata manager diulang, tetapi kalimat ini menggambarkan sifat orangnya. Letak ruangannya tidak disebut."
+  },
+  "say": "Where is the manager's office?",
+  "part": 2,
+  "context": "Di lantai dua sebuah kantor: seorang tamu bertanya kepada pegawai."
+ },
+ {
+  "concept": "articles",
+  "format": "LISTEN",
+  "diff": 1110,
+  "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+  "options": [
+   "About once a month.",
+   "A month has four weeks.",
+   "It is an hour from here."
+  ],
+  "answer": "About once a month.",
+  "why": "How often menanyakan seberapa sering, dan once a month berarti sekali dalam sebulan. Di pola ini artikel (article) a berarti \"tiap\" atau \"per\", jadi a month sama dengan per bulan.",
+  "whyWrong": {
+   "A month has four weeks.": "Month memang satuan waktu, tetapi kalimat ini hanya menerangkan panjang satu bulan. Seberapa sering kunjungannya tidak disebut.",
+   "It is an hour from here.": "Kalimat ini menyebut jarak tempuh ke suatu tempat, yaitu satu jam. Itu cocok untuk pertanyaan How far, bukan How often."
+  },
+  "say": "How often do you visit the factory?",
+  "part": 2,
+  "context": "Di kantor pusat: seorang pegawai baru bertanya kepada rekannya."
+ },
+ {
+  "concept": "articles",
+  "format": "LISTEN",
+  "diff": 1150,
+  "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+  "options": [
+   "The client works for an airline.",
+   "The restaurant at my hotel is excellent.",
+   "Yes, the dinner was an hour long."
+  ],
+  "answer": "The restaurant at my hotel is excellent.",
+  "why": "Penanya mencari restoran mana saja yang bagus, jadi ia memakai a. Penjawab menunjuk satu restoran tertentu, yaitu yang ada di hotelnya, jadi artikelnya (article) the. Dengan memujinya, ia menyarankan tempat itu tanpa mengucapkan yes.",
+  "whyWrong": {
+   "The client works for an airline.": "Kata client diulang, tetapi kalimat ini menyebut tempat kerja klien. Penanya mencari tempat makan.",
+   "Yes, the dinner was an hour long.": "Kalimat ini menceritakan lamanya makan malam yang sudah lewat. Penanya masih mencari tempat untuk acara yang belum berlangsung."
+  },
+  "say": "Do you know a good restaurant for the client dinner?",
+  "part": 2,
+  "context": "Di kantor: seorang pegawai menyiapkan acara dan bertanya kepada rekannya."
+ }
+]

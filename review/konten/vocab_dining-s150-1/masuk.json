@@ -1,0 +1,575 @@
+[
+  {
+    "n": 1,
+    "h": "acc7ce478b994a87",
+    "format": "MCQ",
+    "prompt": "This steak is thick. Please bring me a sharp ____.",
+    "context": "Di restoran bandara: seorang tamu berbicara kepada pelayan.",
+    "options": [
+      "bowl",
+      "spoon",
+      "knife",
+      "napkin"
+    ]
+  },
+  {
+    "n": 2,
+    "h": "b57b8f394b37d424",
+    "format": "MCQ",
+    "prompt": "The soup is very hot. The waiter serves it in a deep ____.",
+    "context": "Di kantin gedung pemerintah: seorang pelayan baru sedang bekerja.",
+    "options": [
+      "menu",
+      "bowl",
+      "napkin",
+      "fork"
+    ]
+  },
+  {
+    "n": 3,
+    "h": "987a16c88bb0d216",
+    "format": "MCQ",
+    "prompt": "There is a clean white ____ on every table, under the plates and the glasses.",
+    "context": "Di ruang makan hotel: seorang pengawas memeriksa ruangan sebelum tamu datang.",
+    "options": [
+      "apron",
+      "oven",
+      "tablecloth",
+      "kettle"
+    ]
+  },
+  {
+    "n": 4,
+    "h": "c3d13f0b977a8def",
+    "format": "TYPE",
+    "prompt": "Ketik satu kata benda (noun) Inggris berawalan s, lima huruf, yang berarti \"sendok\": There is a fork next to my plate, but I have soup. Please bring me a ____.",
+    "context": "Di restoran keluarga: seorang tamu memanggil pelayan."
+  },
+  {
+    "n": 5,
+    "h": "9b7d02c83a3cda35",
+    "format": "MCQ",
+    "prompt": "The chef wears a white ____ over her clothes and cooks the soup.",
+    "context": "Di dapur restoran: seorang fotografer mengambil gambar untuk brosur.",
+    "options": [
+      "lid",
+      "tablecloth",
+      "apron",
+      "tray"
+    ]
+  },
+  {
+    "n": 6,
+    "h": "7151a5e060390d9b",
+    "format": "MCQ",
+    "prompt": "The water in the ____ is hot now, so we are ready to make tea.",
+    "context": "Di dapur kecil kantor: seorang resepsionis menyiapkan minuman untuk tamu.",
+    "options": [
+      "menu",
+      "napkin",
+      "kettle",
+      "freezer"
+    ]
+  },
+  {
+    "n": 7,
+    "h": "1e96df00207ffa29",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: piringmu kotor dan kamu meminta piring yang bersih.",
+    "context": "Di restoran hotel: seorang pengacara makan siang sendirian.",
+    "options": [
+      "Please bring me a clean fork.",
+      "Please bring me a clean glass.",
+      "Please bring me a clean plate."
+    ]
+  },
+  {
+    "n": 8,
+    "h": "814e53121d4de620",
+    "format": "MCQ",
+    "prompt": "Please put the ice cream back in the ____. It is very cold in there.",
+    "context": "Di toko makanan: seorang manajer memberi petunjuk kepada pegawai baru.",
+    "options": [
+      "freezer",
+      "oven",
+      "stove",
+      "kettle"
+    ]
+  },
+  {
+    "n": 9,
+    "h": "d87423d0b87921ac",
+    "format": "MCQ",
+    "prompt": "There are eight of us, so please cut the cake into eight ____.",
+    "context": "Di ruang istirahat kantor: tim penjualan berkumpul pada sore hari.",
+    "options": [
+      "lids",
+      "slices",
+      "bottles",
+      "jars"
+    ]
+  },
+  {
+    "n": 10,
+    "h": "eabb55276ea30e6b",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"Two knife are on the table, next to the blue plates.\"",
+    "context": "Di ruang jamuan: seorang pelayan menata meja.",
+    "options": [
+      "knife",
+      "are",
+      "table",
+      "plates"
+    ]
+  },
+  {
+    "n": 11,
+    "h": "1a215d36c0e9e373",
+    "format": "MCQ",
+    "prompt": "These bananas are yellow, soft, and sweet. They are ____ and ready to eat.",
+    "context": "Di pasar pagi: seorang koki berbicara dengan penjual buah.",
+    "options": [
+      "stale",
+      "salty",
+      "ripe",
+      "bland"
+    ]
+  },
+  {
+    "n": 12,
+    "h": "219facb72eb4d90f",
+    "format": "MCQ",
+    "prompt": "Do not cook this fish. It smells bad because it is ____.",
+    "context": "Di dapur hotel: seorang koki membuka kotak dari pemasok.",
+    "options": [
+      "hungry",
+      "fresh",
+      "tasty",
+      "rotten"
+    ]
+  },
+  {
+    "n": 13,
+    "h": "0d11f9307072894e",
+    "format": "WHY",
+    "prompt": "Roti itu sudah tiga hari di atas meja, dan sekarang keras. Kenapa kamu berkata \"The bread is stale.\", bukan \"The bread is ripe.\"?",
+    "context": "Di toko roti: seorang pegawai memeriksa rak pada pagi hari.",
+    "options": [
+      "Karena stale dipakai untuk makanan yang tidak segar lagi, sedangkan ripe dipakai untuk buah yang sudah matang",
+      "Karena stale dipakai untuk makanan yang baru dipanggang, sedangkan ripe dipakai untuk makanan yang dingin",
+      "Karena stale dipakai untuk rasa yang manis, sedangkan ripe dipakai untuk rasa yang asin"
+    ]
+  },
+  {
+    "n": 14,
+    "h": "d8a5a055b4a869db",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"This soup is very salt, so I want a glass of water.\"",
+    "context": "Di kedai mi: seorang teknisi makan siang bersama rekannya.",
+    "options": [
+      "salt",
+      "soup",
+      "want",
+      "glass"
+    ]
+  },
+  {
+    "n": 15,
+    "h": "60b39d39578cd74e",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"The restaurant serves freshly fish and rice every Friday.\"",
+    "context": "Di papan depan restoran: seorang editor memeriksa tulisannya.",
+    "options": [
+      "freshly",
+      "serves",
+      "rice",
+      "every"
+    ]
+  },
+  {
+    "n": 16,
+    "h": "7020094e59614304",
+    "format": "MCQ",
+    "prompt": "I am not hungry this morning. I have no ____, so tea is enough for me.",
+    "context": "Di ruang sarapan hotel: dua peserta konferensi duduk bersama.",
+    "options": [
+      "apron",
+      "appetite",
+      "recipe",
+      "invitation"
+    ]
+  },
+  {
+    "n": 17,
+    "h": "4beb308302ae9a2a",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: kamu dan rekanmu ingin membawa pulang sisa makanan.",
+    "context": "Di restoran Tiongkok: seorang akuntan berbicara kepada pelayan.",
+    "options": [
+      "We want to take the ingredients home.",
+      "We want to take the leftovers home.",
+      "We want to take the tablecloths home."
+    ]
+  },
+  {
+    "n": 18,
+    "h": "3ec783dec4494b6d",
+    "format": "MCQ",
+    "prompt": "This small shop has no tables, but it sells ____. Customers eat the food at home or at the office.",
+    "context": "Di dekat stasiun: seorang pegawai menjelaskan sebuah toko kepada rekan barunya.",
+    "options": [
+      "furniture",
+      "vinegar",
+      "takeout",
+      "equipment"
+    ]
+  },
+  {
+    "n": 19,
+    "h": "db113d250e5f99c3",
+    "format": "WHY",
+    "prompt": "Tagihan makan siang sudah dibayar. Seorang tamu lalu memberi pelayan lima dolar lagi karena pelayanannya bagus. Kenapa uang itu disebut \"a tip\", bukan \"a bill\"?",
+    "context": "Di restoran pusat kota: seorang tamu dari luar negeri bertanya kepada rekannya.",
+    "options": [
+      "Karena tip adalah uang yang dikembalikan kepada tamu, sedangkan bill adalah uang untuk koki",
+      "Karena tip adalah uang tambahan untuk pelayan, sedangkan bill adalah tagihan makanannya",
+      "Karena tip adalah harga makanannya, sedangkan bill adalah hadiah dari restoran"
+    ]
+  },
+  {
+    "n": 20,
+    "h": "d7bab0b725ee0bd2",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"The waiters at this hotel are very politely to all guests.\"",
+    "context": "Di situs perjalanan: seorang tamu menulis ulasan.",
+    "options": [
+      "politely",
+      "waiters",
+      "very",
+      "guests"
+    ]
+  },
+  {
+    "n": 21,
+    "h": "b927f57846398f12",
+    "format": "MCQ",
+    "prompt": "Take this knife and ____ the garlic into very small pieces.",
+    "context": "Di kelas memasak: seorang pengajar berdiri di depan para peserta.",
+    "options": [
+      "pour",
+      "chop",
+      "melt",
+      "boil"
+    ]
+  },
+  {
+    "n": 22,
+    "h": "06086dd7e11740c4",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: porsi makanan di restoran ini besar.",
+    "context": "Di ruang rapat: dua pegawai memilih tempat makan untuk klien.",
+    "options": [
+      "The tables at this restaurant are large.",
+      "The kitchens at this restaurant are large.",
+      "The portions at this restaurant are large."
+    ]
+  },
+  {
+    "n": 23,
+    "h": "4134c164390dfb34",
+    "format": "MCQ",
+    "prompt": "Please ____ the potatoes first. The guests do not like the skin.",
+    "context": "Di dapur restoran: seorang koki membagi tugas pagi.",
+    "options": [
+      "peel",
+      "serve",
+      "stir",
+      "fry"
+    ]
+  },
+  {
+    "n": 24,
+    "h": "c1ffe512d7324eeb",
+    "format": "WHY",
+    "prompt": "Piringnya lebar, tetapi makanan di atasnya sedikit. Kenapa kamu berkata \"The portion is small.\", bukan \"The plate is small.\"?",
+    "context": "Di restoran baru: seorang penulis ulasan mencatat kesannya.",
+    "options": [
+      "Karena portion menyebut harga makanannya, sedangkan plate menyebut rasa makanannya",
+      "Karena portion menyebut meja makannya, sedangkan plate menyebut kursinya",
+      "Karena portion menyebut banyaknya makanan untuk satu orang, sedangkan plate menyebut piringnya"
+    ]
+  },
+  {
+    "n": 25,
+    "h": "fefa4a4404aafaaf",
+    "format": "MCQ",
+    "prompt": "Butter is hard when it is cold. In a hot kitchen, it ____ and becomes soft.",
+    "context": "Di sekolah memasak: seorang peserta mencatat penjelasan pengajar.",
+    "options": [
+      "melts",
+      "chews",
+      "arrives",
+      "freezes"
+    ]
+  },
+  {
+    "n": 26,
+    "h": "b2f97d8503c75c34",
+    "format": "TYPE",
+    "prompt": "Ketik satu kata benda (noun) Inggris berawalan s, tujuh huruf, yang berarti \"makanan laut\": This restaurant is near the harbor, and its ____ is very fresh. The shrimp and the fish are popular.",
+    "context": "Di kota pelabuhan: seorang pemandu wisata berbicara kepada rombongannya."
+  },
+  {
+    "n": 27,
+    "h": "000bfce534a018ab",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"The soup is very hot, so please carry the bowls careful.\"",
+    "context": "Di dapur acara: seorang manajer berbicara kepada pelayan baru.",
+    "options": [
+      "careful",
+      "hot",
+      "carry",
+      "bowls"
+    ]
+  },
+  {
+    "n": 28,
+    "h": "22eebbc4ba45cd45",
+    "format": "MCQ",
+    "prompt": "The baker mixes flour, water, and salt. Then she puts the ____ in the oven to make bread.",
+    "context": "Di toko roti: seorang wartawan mengamati pekerjaan pada pagi hari.",
+    "options": [
+      "lettuce",
+      "apron",
+      "beverage",
+      "dough"
+    ]
+  },
+  {
+    "n": 29,
+    "h": "7a2c6e9be19a613b",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: kafe itu punya teras yang tenang.",
+    "context": "Di kantor konsultan: seorang asisten menyarankan tempat minum kopi.",
+    "options": [
+      "The cafe has a quiet patio.",
+      "The cafe has a quietly patio.",
+      "The cafe has a patio quiet."
+    ]
+  },
+  {
+    "n": 30,
+    "h": "6904450cc94e29d8",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"Mr. Cole is allergy to shrimp, so his meal is chicken and rice.\"",
+    "context": "Di perusahaan katering: seorang pegawai menulis catatan untuk dapur.",
+    "options": [
+      "allergy",
+      "shrimp",
+      "his",
+      "meal"
+    ]
+  },
+  {
+    "n": 31,
+    "h": "a99193265b3e904c",
+    "format": "MCQ",
+    "prompt": "The lettuce in this salad is fresh and ____. It makes a sound when you eat it.",
+    "context": "Di restoran dekat kantor: dua rekan kerja membicarakan makan siang mereka.",
+    "options": [
+      "rotten",
+      "stale",
+      "crisp",
+      "liquid"
+    ]
+  },
+  {
+    "n": 32,
+    "h": "33a99b5022458dcf",
+    "format": "WHY",
+    "prompt": "Seorang tamu berkata, \"This chicken is bland.\" Kenapa pelayan membawakan garam dan lada, bukan segelas air?",
+    "context": "Di restoran kapal pesiar: seorang pelayan melayani meja dekat jendela.",
+    "options": [
+      "Karena bland berarti pedas, jadi mulut tamu itu terasa panas",
+      "Karena bland berarti terlalu asin, jadi tamu itu menjadi haus",
+      "Karena bland berarti hambar, jadi ayamnya kurang berbumbu"
+    ]
+  },
+  {
+    "n": 33,
+    "h": "7c75a9eb4341b1c6",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: pelayan mengisi ulang gelas air kami.",
+    "context": "Di restoran steik: tiga manajer makan malam bersama.",
+    "options": [
+      "The waiter refills our water glasses.",
+      "The waiter collects our water glasses.",
+      "The waiter rinses our water glasses."
+    ]
+  },
+  {
+    "n": 34,
+    "h": "88177b67135d6bc0",
+    "format": "MCQ",
+    "prompt": "Put the dirty plates and cups in the ____. It cleans everything in one hour.",
+    "context": "Di kantin pabrik: seorang pengawas berbicara kepada pegawai dapur.",
+    "options": [
+      "dishwasher",
+      "refrigerator",
+      "pantry",
+      "oven"
+    ]
+  },
+  {
+    "n": 35,
+    "h": "ef4ae24ba116305b",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"The supplier delivery fresh vegetables to our kitchen every Monday.\"",
+    "context": "Di kantin sekolah: seorang manajer menulis jadwal mingguan.",
+    "options": [
+      "delivery",
+      "fresh",
+      "vegetables",
+      "kitchen"
+    ]
+  },
+  {
+    "n": 36,
+    "h": "a13b8e5ce94ad5cd",
+    "format": "MCQ",
+    "prompt": "Ms. Reyes teaches at a ____ school. Her students learn to cook, and many of them become chefs.",
+    "context": "Di acara perkenalan: seorang tamu bercerita tentang temannya.",
+    "options": [
+      "legal",
+      "musical",
+      "medical",
+      "culinary"
+    ]
+  },
+  {
+    "n": 37,
+    "h": "cf7eec5fc02b5c95",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: restoran ini tidak menyajikan alkohol.",
+    "context": "Di biro perjalanan: seorang pegawai membaca keterangan tentang tempat makan.",
+    "options": [
+      "This restaurant does not reserve alcohol.",
+      "This restaurant does not deserve alcohol.",
+      "This restaurant does not serve alcohol."
+    ]
+  },
+  {
+    "n": 38,
+    "h": "34cb2664f8c396b7",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"We have a reserve for six people at the hotel restaurant tonight.\"",
+    "context": "Di lobi hotel: seorang direktur berbicara kepada pegawai.",
+    "options": [
+      "reserve",
+      "have",
+      "people",
+      "tonight"
+    ]
+  },
+  {
+    "n": 39,
+    "h": "9e64d19e2040de7a",
+    "format": "MCQ",
+    "prompt": "Kitchen ____ is very important here. The cooks wash their hands often, and the floor is clean.",
+    "context": "Di dapur rumah sakit: seorang pengawas berbicara kepada pegawai baru.",
+    "options": [
+      "hygiene",
+      "cuisine",
+      "appetite",
+      "furniture"
+    ]
+  },
+  {
+    "n": 40,
+    "h": "a486085ed2c7eb46",
+    "format": "WHY",
+    "prompt": "Catatan untuk dapur berbunyi, \"Mr. Chen does not eat dairy.\" Kenapa koki tidak memakai keju, tetapi tetap memakai telur?",
+    "context": "Di dapur hotel: seorang koki menyiapkan sarapan untuk rombongan.",
+    "options": [
+      "Karena dairy adalah makanan yang asin, dan telur tidak terasa asin",
+      "Karena dairy adalah makanan yang mahal, dan telur biasanya murah",
+      "Karena dairy adalah makanan dari susu, dan telur tidak termasuk di dalamnya"
+    ]
+  },
+  {
+    "n": 41,
+    "h": "28667ee543574c88",
+    "format": "MCQ",
+    "prompt": "We have no butter today, but oil is a good ____ for it in this recipe.",
+    "context": "Di dapur kafe: dua koki membaca buku masak.",
+    "options": [
+      "substitute",
+      "supplier",
+      "container",
+      "compliment"
+    ]
+  },
+  {
+    "n": 42,
+    "h": "199a2d193275e9ea",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: para pelanggan restoran kami menyukai menu baru.",
+    "context": "Di rapat bulanan restoran: seorang manajer membaca laporan.",
+    "options": [
+      "Our patrons love the new menu.",
+      "Our patterns love the new menu.",
+      "Our partners love the new menu."
+    ]
+  },
+  {
+    "n": 43,
+    "h": "14f4c4eb7a3bd5d0",
+    "format": "MCQ",
+    "prompt": "There are eighteen guests and twenty plates, so the number of plates is ____.",
+    "context": "Di perusahaan katering: dua pegawai memeriksa daftar barang.",
+    "options": [
+      "vacant",
+      "absent",
+      "edible",
+      "adequate"
+    ]
+  },
+  {
+    "n": 44,
+    "h": "e2224ae3e9f657d8",
+    "format": "WHY",
+    "prompt": "Papan di depan restoran berbunyi, \"This parking area is for patrons.\" Kenapa sopir yang mau ke bank di sebelahnya mencari tempat lain?",
+    "context": "Di jalan yang ramai: sebuah mobil berhenti di depan bangunan tua.",
+    "options": [
+      "Karena patrons adalah pelanggan, dan sopir itu bukan pelanggan restoran",
+      "Karena patrons adalah koki restoran, dan sopir itu tidak bisa memasak",
+      "Karena patrons adalah mobil kecil, dan mobil sopir itu besar"
+    ]
+  },
+  {
+    "n": 45,
+    "h": "fcbf995c9e4b9c5f",
+    "format": "MCQ",
+    "prompt": "The ____ of this restaurant is fish soup. The chef is famous for it, and guests travel far to eat it.",
+    "context": "Di majalah perjalanan: sebuah artikel membahas restoran di kota kecil.",
+    "options": [
+      "location",
+      "capacity",
+      "specialty",
+      "reservation"
+    ]
+  },
+  {
+    "n": 46,
+    "h": "9616e3bfb9adbb7b",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"The waiter gives us a good recommend for the main course.\"",
+    "context": "Di restoran Prancis: seorang klien menulis pesan kepada rekannya.",
+    "options": [
+      "recommend",
+      "gives",
+      "good",
+      "course"
+    ]
+  }
+]

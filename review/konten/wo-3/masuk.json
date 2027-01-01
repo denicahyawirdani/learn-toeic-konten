@@ -1,0 +1,210 @@
+[
+  {
+    "n": 1,
+    "h": "d660720d2f63addc",
+    "format": "MCQ",
+    "prompt": "The waiter ____ every morning.",
+    "context": "Di kafe dekat kantor: seorang pemilik menerangkan pekerjaan pagi hari.",
+    "options": [
+      "washes the tables",
+      "the tables washes",
+      "is washes the tables"
+    ]
+  },
+  {
+    "n": 2,
+    "h": "8989e6d8c00961e3",
+    "format": "MCQ",
+    "prompt": "The bank has a ____ at the entrance.",
+    "context": "Di seberang jalan: seorang kurir menjelaskan ciri sebuah gedung kepada rekannya.",
+    "options": [
+      "door glass",
+      "glass a door",
+      "glass door"
+    ]
+  },
+  {
+    "n": 3,
+    "h": "446a6748f0440a99",
+    "format": "MCQ",
+    "prompt": "The bakery ____ cakes on Sundays.",
+    "context": "Di lobi apartemen: seorang petugas menjawab pertanyaan penghuni baru.",
+    "options": [
+      "usually sells not",
+      "does not usually sell",
+      "not does usually sell"
+    ]
+  },
+  {
+    "n": 4,
+    "h": "d208c905cf4eb809",
+    "format": "MCQ",
+    "prompt": "The travel agent offers ____.",
+    "context": "Di pameran wisata: seorang pengunjung menceritakan promosi yang ia dengar.",
+    "options": [
+      "the tourists a discount",
+      "the tourists to a discount",
+      "a discount the tourists"
+    ]
+  },
+  {
+    "n": 5,
+    "h": "a224c6320490a933",
+    "format": "MCQ",
+    "prompt": "Di kalimat \"The cleaners wash the windows in the lobby every Thursday.\", bagian mana yang memberi tahu tempatnya?",
+    "context": "Di perusahaan jasa kebersihan: seorang pelatih membahas satu kalimat dari jadwal.",
+    "options": [
+      "The cleaners",
+      "every Thursday",
+      "in the lobby",
+      "the windows"
+    ]
+  },
+  {
+    "n": 6,
+    "h": "0dac741b8dcd1430",
+    "format": "MCQ",
+    "prompt": "The ____ has factories in many countries.",
+    "context": "Di majalah bisnis: seorang wartawan menulis tentang produsen kendaraan.",
+    "options": [
+      "company car",
+      "company of car",
+      "car company"
+    ]
+  },
+  {
+    "n": 7,
+    "h": "faefee6d22f4d4a4",
+    "format": "MCQ",
+    "prompt": "Does the airline ____?",
+    "context": "Di agen perjalanan: seorang pelanggan menanyakan layanan di pesawat.",
+    "options": [
+      "the passengers give a meal",
+      "give a meal the passengers",
+      "give the passengers a meal"
+    ]
+  },
+  {
+    "n": 8,
+    "h": "bb21d2db458ab0a7",
+    "format": "WHY",
+    "prompt": "Kenapa \"a small wooden table\" lebih wajar daripada \"a wooden small table\"?",
+    "context": "Di toko perabot: dua staf menulis keterangan barang untuk katalog.",
+    "options": [
+      "Karena ukuran (small) umumnya disebut sebelum bahan (wooden)",
+      "Karena small lebih pendek daripada wooden",
+      "Karena wooden adalah benda utamanya"
+    ]
+  },
+  {
+    "n": 9,
+    "h": "9f1444f6e98d6db3",
+    "format": "WHY",
+    "prompt": "Kenapa \"The architect describes the clients the plan.\" salah, padahal \"The architect gives the clients the plan.\" benar?",
+    "context": "Di kantor arsitek: seorang pegawai magang bertanya tentang dua kalimat di catatannya.",
+    "options": [
+      "Karena describe memerlukan to di depan penerimanya",
+      "Karena the plan tidak boleh ada di akhir kalimat",
+      "Karena describe tidak bisa punya objek (object)"
+    ]
+  },
+  {
+    "n": 10,
+    "h": "7f3072d5b2de643c",
+    "format": "WHY",
+    "prompt": "Kenapa at the front desk ada sebelum answers di \"The clerk at the front desk answers the phone.\"?",
+    "context": "Di kursus bahasa untuk pegawai kantor: peserta membahas letak keterangan.",
+    "options": [
+      "Karena at the front desk menjelaskan clerk yang dimaksud",
+      "Karena at the front desk adalah objek (object) dari answers",
+      "Karena keterangan tempat umumnya ada sebelum kata kerja (verb)"
+    ]
+  },
+  {
+    "n": 11,
+    "h": "ee61980f77cb90a2",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"The driver parks a truck white behind the warehouse.\"",
+    "context": "Di perusahaan logistik: seorang penyelia membaca catatan petugas keamanan.",
+    "options": [
+      "a truck white",
+      "The driver",
+      "parks",
+      "behind the warehouse"
+    ]
+  },
+  {
+    "n": 12,
+    "h": "637abc4591a896cc",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"The director signs letters her in the morning.\"",
+    "context": "Di lantai eksekutif: seorang sekretaris menulis kebiasaan atasannya.",
+    "options": [
+      "letters her",
+      "The director",
+      "signs",
+      "in the morning"
+    ]
+  },
+  {
+    "n": 13,
+    "h": "a470aaaf6a42299a",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"The technicians test the machines the basement in every Thursday.\"",
+    "context": "Di pabrik tekstil: seorang manajer memeriksa jadwal perawatan.",
+    "options": [
+      "the basement in",
+      "The technicians",
+      "the machines",
+      "every Thursday"
+    ]
+  },
+  {
+    "n": 14,
+    "h": "5cc566c7886fecbc",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: kamu bertanya apakah gudang itu besar.",
+    "context": "Di kawasan industri: seorang calon penyewa menelepon pengelola gedung.",
+    "options": [
+      "The warehouse large is?",
+      "Is the warehouse large?",
+      "Is large the warehouse?"
+    ]
+  },
+  {
+    "n": 15,
+    "h": "6e1c0fd72b44ef9f",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: petugas itu menunjukkan sebuah peta kepada para penumpang.",
+    "context": "Di pelabuhan: seorang pengawas menerangkan pelayanan di dermaga.",
+    "options": [
+      "The officer shows a map the passengers.",
+      "The officer shows to a map the passengers.",
+      "The officer shows a map to the passengers."
+    ]
+  },
+  {
+    "n": 16,
+    "h": "5234216be82b761b",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: restoran itu memakai meja-meja kayu yang besar di taman setiap musim panas.",
+    "context": "Di majalah kuliner: seorang penulis menggambarkan sebuah tempat makan.",
+    "options": [
+      "The restaurant uses large wooden tables in the garden every summer.",
+      "The restaurant large wooden tables uses in the garden every summer.",
+      "The restaurant uses wooden tables large in the garden every summer."
+    ]
+  },
+  {
+    "n": 17,
+    "h": "da40ac08f4513172",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: para petugas biasanya tidak mengirimi klien sebuah tagihan pada hari Jumat.",
+    "context": "Di bagian keuangan: seorang pegawai lama menerangkan kebiasaan timnya.",
+    "options": [
+      "The clerks do not usually send an invoice the client on Fridays.",
+      "The clerks do not usually send the client an invoice on Fridays.",
+      "The clerks not usually do send the client an invoice on Fridays."
+    ]
+  }
+]

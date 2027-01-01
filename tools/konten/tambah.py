@@ -276,10 +276,8 @@ def main():
         import peta
         dp = peta.kedalaman(d["concepts"])
         for q in out:
-            if q["concept"] in dp:
-                lo, hi = peta.pita(dp[q["concept"]])
-                if q["diff"] < lo - 100 or q["diff"] > hi + 250:
-                    print(f"peringatan: {q['concept']} diff {q['diff']} jauh di luar pita Konsep {lo}-{hi} (kedalaman {dp[q['concept']]}); pindahkan atau jelaskan di PR")
+            m = peta.pesan_posisi(q["concept"], q["diff"], dp)
+            if m: print(f"peringatan: {m}; pindahkan atau jelaskan di PR")
     except Exception as e:
         print("peringatan: pemeriksaan posisi dilewati:", e)
     print(f"{len(out)} butir lolos pemeriksaan isi, {len(errs)} masalah:", dict(Counter(q["concept"] for q in out)))

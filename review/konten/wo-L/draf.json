@@ -1,0 +1,176 @@
+[
+  {
+    "concept": "wordorder",
+    "format": "LISTEN",
+    "diff": 950,
+    "prompt": "Dengarkan, lalu pilih kalimat yang kamu dengar.",
+    "options": [
+      "The director visits the supplier at the factory every Friday.",
+      "The supplier visits the director at the factory every Friday."
+    ],
+    "answer": "The director visits the supplier at the factory every Friday.",
+    "why": "Yang disebut sebelum visits adalah the director, jadi direkturlah yang datang berkunjung. The supplier disebut sesudah visits, jadi pemasoklah yang dikunjungi. Pelaku di depan kata kerja (verb) disebut subjek (subject), dan yang dikenai tindakan di belakangnya disebut objek (object). Kalau dua orang ini ditukar tempatnya, yang berkunjung menjadi orang yang berbeda.",
+    "whyWrong": {
+      "The supplier visits the director at the factory every Friday.": "Katanya sama persis, hanya dua orangnya bertukar tempat, jadi mudah tertukar saat didengar. Di kalimat ini the supplier ada di depan visits, sehingga pemasok yang mengunjungi direktur. Yang kamu dengar di depan visits adalah the director."
+    },
+    "say": "The director visits the supplier at the factory every Friday.",
+    "part": 2,
+    "context": "Di kantor pusat: seorang sekretaris menjelaskan kegiatan mingguan kepada rekannya."
+  },
+  {
+    "concept": "wordorder",
+    "format": "LISTEN",
+    "diff": 985,
+    "prompt": "Dengarkan, lalu pilih kalimat yang kamu dengar.",
+    "options": [
+      "The guests want a quiet room near the large pool.",
+      "The guests want a large room near the quiet pool."
+    ],
+    "answer": "The guests want a quiet room near the large pool.",
+    "why": "Quiet terdengar tepat sebelum room, dan large tepat sebelum pool. Artinya kamarnya yang tenang dan kolamnya yang besar. Kata sifat (adjective) seperti quiet dan large umumnya menjelaskan kata benda (noun) yang langsung mengikutinya, jadi tempatnya menentukan benda mana yang dijelaskan.",
+    "whyWrong": {
+      "The guests want a large room near the quiet pool.": "Quiet dan large bertukar tempat di sini, sehingga kamarnya yang besar dan kolamnya yang tenang. Yang kamu dengar sebelum room adalah quiet, bukan large."
+    },
+    "say": "The guests want a quiet room near the large pool.",
+    "part": 2,
+    "context": "Di meja penerima tamu hotel: seorang pegawai meneruskan permintaan tamu kepada rekannya."
+  },
+  {
+    "concept": "wordorder",
+    "format": "LISTEN",
+    "diff": 1055,
+    "prompt": "Dengarkan, lalu pilih kalimat yang kamu dengar.",
+    "options": [
+      "The chef always cooks the fish and sometimes bakes the bread.",
+      "The chef sometimes cooks the fish and always bakes the bread."
+    ],
+    "answer": "The chef always cooks the fish and sometimes bakes the bread.",
+    "why": "Always terdengar tepat sebelum cooks, dan sometimes tepat sebelum bakes. Jadi memasak ikan dilakukan setiap kali, sedangkan memanggang roti hanya kadang-kadang. Kata keterangan frekuensi (adverb of frequency) seperti always dan sometimes umumnya ada di depan kata kerja (verb) tindakan yang dijelaskannya, sehingga tempatnya ikut menentukan arti.",
+    "whyWrong": {
+      "The chef sometimes cooks the fish and always bakes the bread.": "Kedua kata frekuensinya bertukar tempat, sehingga artinya terbalik: ikan kadang-kadang, roti setiap kali. Yang kamu dengar di depan cooks adalah always, bukan sometimes."
+    },
+    "say": "The chef always cooks the fish and sometimes bakes the bread.",
+    "part": 2,
+    "context": "Di dapur restoran: seorang manajer menjelaskan pembagian kerja kepada pegawai baru."
+  },
+  {
+    "concept": "wordorder",
+    "format": "LISTEN",
+    "diff": 1095,
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "options": [
+      "No, the drivers give the keys to the cashier.",
+      "Yes, she is.",
+      "The garage is behind the bank."
+    ],
+    "answer": "No, the drivers give the keys to the cashier.",
+    "why": "Penanya menyebut the cashier sebagai pemberi dan the drivers sebagai penerima kunci. Tanggapan ini berkata No, lalu membetulkan arahnya: para sopir yang memberi, kasir yang menerima. Pemberi ada di depan give sebagai subjek (subject). Di pertanyaan, penerima disebut sebelum barangnya, jadi tanpa to (give the drivers the keys). Di tanggapan, barangnya disebut dulu, jadi penerimanya memakai to (give the keys to the cashier).",
+    "whyWrong": {
+      "Yes, she is.": "Terdengar seperti jawaban singkat yang wajar, tetapi pertanyaannya dibuka dengan Does, jadi jawaban singkatnya memakai does, misalnya Yes, she does. Is dipakai untuk menjawab pertanyaan yang dibuka dengan Is.",
+      "The garage is behind the bank.": "Garage memang dekat dengan topik sopir dan kunci, tetapi kalimat ini memberi tahu letak garasi. Yang ditanyakan adalah apakah kasir memberikan kunci kepada para sopir."
+    },
+    "say": "Does the cashier give the drivers the keys?",
+    "part": 2,
+    "context": "Di perusahaan penyewaan mobil: seorang pegawai baru bertanya tentang cara kerja di sana."
+  },
+  {
+    "concept": "wordorder",
+    "format": "LISTEN",
+    "diff": 1070,
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "options": [
+      "No, it's usually busy in the evening.",
+      "Yes, the manager does.",
+      "It's next to the restaurant."
+    ],
+    "answer": "No, it's usually busy in the evening.",
+    "why": "Pertanyaannya: apakah lobi hotel itu selalu tenang? Tanggapan ini berkata No, lalu memberi tahu kapan lobi biasanya ramai. It menggantikan the hotel lobby. Perhatikan juga tempat always dan usually. Di pertanyaan, is pindah ke depan subjek (subject) dan always tetap sebelum quiet. Di tanggapan, usually ada sesudah is (it's usually busy). Kata keterangan frekuensi (adverb of frequency) umumnya ada sesudah am, is, are.",
+    "whyWrong": {
+      "Yes, the manager does.": "Yes membuatnya terdengar seperti jawaban, tetapi subjek (subject) kalimat ini the manager, padahal yang ditanyakan the hotel lobby. Does juga tidak cocok untuk pertanyaan yang dibuka dengan Is.",
+      "It's next to the restaurant.": "It's memang bisa merujuk ke lobi, tetapi next to the restaurant memberi tahu letaknya. Yang ditanyakan adalah apakah lobi itu selalu tenang, bukan di mana tempatnya."
+    },
+    "say": "Is the hotel lobby always quiet?",
+    "part": 2,
+    "context": "Di hotel: seorang tamu berbicara dengan resepsionis."
+  },
+  {
+    "concept": "wordorder",
+    "format": "LISTEN",
+    "diff": 1150,
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "options": [
+      "It's a car for our staff.",
+      "It starts at nine tomorrow.",
+      "Yes, it does."
+    ],
+    "answer": "It's a car for our staff.",
+    "why": "Dua pilihan di pertanyaan memakai kata yang sama, tetapi urutannya beda. A car company adalah perusahaan yang berurusan dengan mobil. A company car adalah mobil milik perusahaan. Bila dua kata benda (noun) berurutan seperti ini, benda utamanya umumnya yang paling belakang. Tanggapan ini menyebut sebuah mobil untuk para pegawai, jadi ia memilih a company car dengan kata lain.",
+    "whyWrong": {
+      "It starts at nine tomorrow.": "Kalimat ini menyebut waktu mulai sesuatu, bukan jawaban atas pertanyaan. Pertanyaannya meminta kamu memilih antara a car company dan a company car.",
+      "Yes, it does.": "Pertanyaan dengan or meminta kita memilih salah satu, jadi Yes tidak memberi tahu mana yang dimaksud. Does juga tidak cocok karena pertanyaannya dibuka dengan Is."
+    },
+    "say": "Is that a car company or a company car?",
+    "part": 2,
+    "context": "Di ruang rapat: dua pegawai melihat dua kata dalam sebuah catatan singkat."
+  },
+  {
+    "concept": "wordorder",
+    "format": "LISTEN",
+    "diff": 1105,
+    "prompt": "Which sentence is true about the schedule?",
+    "options": [
+      "The front desk sends it to the guides.",
+      "The guides send it to the front desk.",
+      "The gift shop sends it to the guides.",
+      "The guides send it to the gift shop."
+    ],
+    "answer": "The front desk sends it to the guides.",
+    "why": "Perempuan itu bekerja di meja depan dan berkata \"we send the guides a schedule every Monday\". We ada di depan send, jadi meja depan yang mengirim. The guides langsung mengikuti send dan disebut sebelum a schedule, jadi merekalah penerimanya. Send the guides a schedule sama artinya dengan send a schedule to the guides: penerima yang disebut dulu tidak memakai to, penerima yang disebut sesudah barangnya memakai to.",
+    "whyWrong": {
+      "The guides send it to the front desk.": "Pilihan ini menggoda karena laki-laki itu memang bertanya \"Do the tour guides send us their schedules?\" Us di situ berarti petugas meja depan. Namun, perempuan itu langsung menjawab \"No\", jadi dugaan itu dibantah.",
+      "The gift shop sends it to the guides.": "Toko suvenir memang disebut, tetapi tindakannya lain: \"the gift shop sells the tickets\". Sells berarti menjual, dan yang dijual adalah tiket. Tidak ada kalimat yang menyebut toko itu mengirim jadwal.",
+      "The guides send it to the gift shop.": "Yang dilakukan para pemandu terhadap jadwal itu adalah membacanya: \"The guides always read it before the first tour\". Toko suvenir disebut dalam kalimat tentang tiket, dan tidak ada kalimat yang menyebut jadwal dikirim ke sana."
+    },
+    "listen": "l3:wo-meja-depan-museum"
+  },
+  {
+    "concept": "wordorder",
+    "format": "LISTEN",
+    "diff": 1085,
+    "prompt": "What do the guides sometimes do?",
+    "options": [
+      "They eat lunch with the front desk staff.",
+      "They read the schedule.",
+      "They give the visitors a map.",
+      "They sell the tickets."
+    ],
+    "answer": "They eat lunch with the front desk staff.",
+    "why": "Perempuan itu berkata \"they sometimes eat lunch with us\". They adalah para pemandu dan us adalah petugas meja depan. Sometimes ada tepat di depan eat, jadi makan siang bersama itulah yang kadang-kadang terjadi. Kata keterangan frekuensi (adverb of frequency) seperti sometimes umumnya ada di depan kata kerja (verb) tindakan yang dijelaskannya.",
+    "whyWrong": {
+      "They read the schedule.": "Para pemandu memang membaca jadwal, tetapi kalimatnya \"The guides always read it before the first tour\". Kata di depan read adalah always (selalu), bukan sometimes (kadang-kadang).",
+      "They give the visitors a map.": "Peta memang disebut, tetapi kalimatnya \"We give the visitors a map\". Yang ada di depan give adalah we, yaitu petugas meja depan, bukan para pemandu.",
+      "They sell the tickets.": "Penjualan tiket memang dibahas, tetapi pelakunya toko suvenir: \"the gift shop sells the tickets\". Para pemandu tidak disebut menjual tiket."
+    },
+    "listen": "l3:wo-meja-depan-museum"
+  },
+  {
+    "concept": "wordorder",
+    "format": "LISTEN",
+    "diff": 1190,
+    "prompt": "Where does the front desk staff keep the large bags?",
+    "options": [
+      "In the small office behind the new shop",
+      "In the new office behind the small shop",
+      "In the new shop behind the small office",
+      "In the small shop behind the new office"
+    ],
+    "answer": "In the small office behind the new shop",
+    "why": "Perempuan itu berkata \"We keep large bags in the small office behind the new shop\". Small ada tepat di depan office, dan new tepat di depan shop. Kata sifat (adjective) umumnya menjelaskan kata benda (noun) yang langsung mengikutinya, jadi kantornya yang kecil dan tokonya yang baru. Tasnya ada di kantor, karena office disebut langsung sesudah in the small, sedangkan behind the new shop memberi tahu letak kantor itu.",
+    "whyWrong": {
+      "In the new office behind the small shop": "Semua katanya memang terdengar, tetapi kata sifat (adjective) di pilihan ini menempel pada benda yang keliru. Di percakapan, new tidak diucapkan di depan office, dan small tidak diucapkan di depan shop.",
+      "In the new shop behind the small office": "New shop memang terdengar, tetapi di percakapan kata itu muncul sesudah behind (di belakang). Jadi toko itu disebut sebagai penunjuk letak, bukan sebagai tempat menyimpan tas.",
+      "In the small shop behind the new office": "Ada dua hal yang bertentangan dengan percakapan. Shop diucapkan sesudah behind (di belakang), jadi toko itu penunjuk letak, bukan tempat menyimpan tas. Selain itu, small tidak diucapkan di depan shop."
+    },
+    "listen": "l3:wo-meja-depan-museum"
+  }
+]

@@ -1,0 +1,841 @@
+[
+  {
+    "concept": "future",
+    "format": "MCQ",
+    "diff": 1130,
+    "prompt": "The hotel pool ____ ready until June, so please use the gym this week.",
+    "options": [
+      "won't be",
+      "won't",
+      "won't is",
+      "isn't be"
+    ],
+    "answer": "won't be",
+    "why": "Bandingkan \"The pool is ready\" dengan \"The pool won't be ready\". Ready adalah kata sifat (adjective), jadi kalimatnya tetap butuh be. Won't adalah singkatan will not, dan sesudahnya be tampil dalam bentuk dasar (base form).",
+    "whyWrong": {
+      "won't": "Ready adalah kata sifat (adjective) (keadaan kolam), bukan kegiatan, sehingga tidak bisa langsung mengikuti won't.",
+      "won't is": "Is adalah bentuk kini (simple present) dari be untuk subjek (subject) tunggal (singular). Bentuk yang sudah berubah seperti is tidak bisa berdiri langsung sesudah won't.",
+      "isn't be": "Isn't sudah memuat be (is + not), jadi menambah be lagi membuat dua be berdampingan tanpa fungsi."
+    },
+    "context": "Di lobi hotel: petugas menempel pengumuman tentang fasilitas untuk tamu."
+  },
+  {
+    "concept": "future",
+    "format": "MCQ",
+    "diff": 1140,
+    "prompt": "The repairs are very expensive, so the owner ____ to fix the roof this year.",
+    "options": [
+      "isn't going",
+      "doesn't going",
+      "won't going",
+      "isn't go"
+    ],
+    "answer": "isn't going",
+    "why": "Rencana memakai be going to: \"The owner is going to fix the roof.\" Untuk menyangkal, not menempel pada be: isn't going to fix. Subjek (subject) the owner tunggal (singular), jadi be-nya is.",
+    "whyWrong": {
+      "doesn't going": "Doesn't adalah kata kerja bantu (auxiliary verb) untuk kalimat kebiasaan dan diikuti bentuk dasar (base form), sedangkan going berakhiran -ing.",
+      "won't going": "Won't (will not) tidak bisa langsung diikuti kata berakhiran -ing seperti going.",
+      "isn't go": "Go adalah bentuk dasar (base form), dan bentuk itu tidak bisa langsung mengikuti isn't."
+    },
+    "context": "Di kantor pengelola gedung: dua staf membaca rincian biaya perbaikan."
+  },
+  {
+    "concept": "future",
+    "format": "MCQ",
+    "diff": 1050,
+    "prompt": "____ the interns going to join the safety training tomorrow?",
+    "options": [
+      "Are",
+      "Do",
+      "Will",
+      "Is"
+    ],
+    "answer": "Are",
+    "why": "Dari kalimat \"The interns are going to join the training\", pertanyaannya dibuat dengan memindahkan be ke depan. The interns jamak (plural), jadi be-nya are.",
+    "whyWrong": {
+      "Do": "Do dipasangkan dengan bentuk dasar (base form) (Do the interns join?), sedangkan di kalimat ini sudah ada going.",
+      "Will": "Will diikuti bentuk dasar (base form) tanpa to (Will the interns join?), sedangkan di kalimat ini sesudah subjek (subject) ada going to.",
+      "Is": "Is dipakai untuk subjek (subject) tunggal (singular) seperti the intern, sedangkan the interns lebih dari satu orang."
+    },
+    "context": "Di pabrik: seorang penyelia menyusun daftar peserta pelatihan."
+  },
+  {
+    "concept": "future",
+    "format": "MCQ",
+    "diff": 1150,
+    "prompt": "The airline ____ passengers a refund unless they show their tickets.",
+    "options": [
+      "won't give",
+      "won't gives",
+      "won't to give",
+      "isn't give"
+    ],
+    "answer": "won't give",
+    "why": "Unless berarti \"kecuali jika\": tanpa tiket, uang tidak kembali. Won't = will not, dan sesudahnya kata kerja (verb) tampil dalam bentuk dasar (base form): give.",
+    "whyWrong": {
+      "won't gives": "Akhiran -s pada gives menandai bentuk kini (simple present) untuk he, she, atau it. Akhiran itu tidak dipakai sesudah won't.",
+      "won't to give": "To tidak disisipkan antara won't dan kata kerja (verb) sesudahnya.",
+      "isn't give": "Isn't tidak bisa langsung diikuti kata kerja (verb) give; be biasanya diikuti kata sifat (adjective), kata benda (noun), tempat, atau bentuk -ing."
+    },
+    "context": "Di bandara: petugas loket menjelaskan aturan maskapai kepada penumpang."
+  },
+  {
+    "concept": "future",
+    "format": "MCQ",
+    "diff": 1130,
+    "prompt": "What ____ to do after the conference ends tomorrow?",
+    "options": [
+      "are you going",
+      "do you going",
+      "will you going",
+      "you are going"
+    ],
+    "answer": "are you going",
+    "why": "Kalimat beritanya \"You are going to do something.\" Dalam pertanyaan dengan what, be pindah ke depan subjek (subject): What are you going to do?",
+    "whyWrong": {
+      "do you going": "Do sebagai kata kerja bantu (auxiliary verb) diikuti bentuk dasar (base form), sedangkan going berakhiran -ing.",
+      "will you going": "Will diikuti bentuk dasar (base form), sedangkan going berakhiran -ing.",
+      "you are going": "Urutan subjek (subject) lalu be adalah urutan kalimat berita, sedangkan kalimat ini pertanyaan langsung dengan what dan tanda tanya."
+    },
+    "context": "Di pusat konferensi: dua peserta berbincang saat rehat kopi."
+  },
+  {
+    "concept": "future",
+    "format": "MCQ",
+    "diff": 1160,
+    "prompt": "If the courier ____ before five, the documents won't reach the client today.",
+    "options": [
+      "doesn't come",
+      "won't come",
+      "don't come",
+      "not come"
+    ],
+    "answer": "doesn't come",
+    "why": "Bagian if menyebut syarat, dan bagian lainnya menyebut akibat. Akibatnya memakai won't, sedangkan syaratnya memakai bentuk kini (simple present) walaupun kejadiannya nanti. The courier tunggal (singular), jadi doesn't come.",
+    "whyWrong": {
+      "won't come": "Won't sudah dipakai di bagian akibat. Di klausa (clause) if yang menyebut syarat, will atau won't umumnya tidak dipakai.",
+      "don't come": "Don't dipakai untuk I, you, we, they, sedangkan the courier adalah satu orang.",
+      "not come": "Not tidak bisa menyangkal kata kerja (verb) come sendirian; di depannya harus ada kata kerja bantu (auxiliary verb)."
+    },
+    "context": "Di meja resepsionis: seorang staf menunggu pengambilan berkas sore ini."
+  },
+  {
+    "concept": "future",
+    "format": "MCQ",
+    "diff": 1200,
+    "prompt": "Nobody knows yet when the new director ____ her first speech.",
+    "options": [
+      "will give",
+      "giving",
+      "give",
+      "to give"
+    ],
+    "answer": "will give",
+    "why": "Bandingkan \"We will clap when she gives her speech\" dengan \"Nobody knows when she will give her speech\". Pada kalimat pertama, when menyebut waktu untuk kejadian lain. Pada kalimat kedua, when mengawali hal yang belum diketahui, jadi will boleh dipakai untuk masa depan.",
+    "whyWrong": {
+      "giving": "Giving tanpa be tidak bisa menjadi kata kerja (verb) utama untuk the new director.",
+      "give": "The new director tunggal (singular), jadi give tanpa akhiran dan tanpa kata kerja bantu (auxiliary verb) tidak cocok dengan subjeknya (subject).",
+      "to give": "To give tidak bisa menjadi kata kerja (verb) utama bila subjek (subject) the new director sudah disebut tepat di depannya."
+    },
+    "context": "Di ruang rapat: tim humas menyusun agenda acara perusahaan."
+  },
+  {
+    "concept": "future",
+    "format": "MCQ",
+    "diff": 1130,
+    "prompt": "Look at this long line! We ____ late for the two o'clock show.",
+    "options": [
+      "are going to be",
+      "are going to",
+      "will to be",
+      "going to be"
+    ],
+    "answer": "are going to be",
+    "why": "Antrean panjang yang terlihat sekarang adalah bukti, jadi perkiraannya memakai be going to. Late adalah kata sifat (adjective), maka sesudah to masih diperlukan be: We are going to be late.",
+    "whyWrong": {
+      "are going to": "Late adalah kata sifat (adjective), bukan kata kerja (verb), sehingga tidak bisa langsung mengikuti going to.",
+      "will to be": "To tidak dipakai di antara will dan kata sesudahnya.",
+      "going to be": "Going to tanpa am, is, atau are di depannya belum lengkap sebagai penanda masa depan."
+    },
+    "context": "Di depan gedung teater: sekelompok karyawan mengantre pada acara kantor."
+  },
+  {
+    "concept": "future",
+    "format": "MCQ",
+    "diff": 1140,
+    "prompt": "There ____ two interpreters at tomorrow's meeting with the Korean clients.",
+    "options": [
+      "will be",
+      "will",
+      "will have",
+      "will are"
+    ],
+    "answer": "will be",
+    "why": "\"There are two interpreters\" menyatakan ada dua penerjemah sekarang. Untuk besok, are berganti menjadi will be: be tampil dalam bentuk dasar (base form) sesudah will.",
+    "whyWrong": {
+      "will": "Will sendirian adalah kata kerja bantu (auxiliary verb); belum ada kata kerja (verb) yang menyatakan \"ada\" di kalimat ini.",
+      "will have": "Have berarti memiliki dan butuh pemilik sebagai subjek (subject). There di awal kalimat bukan pemilik.",
+      "will are": "Are adalah bentuk kini (simple present) dari be, dan bentuk itu tidak dipakai sesudah will."
+    },
+    "context": "Di ruang rapat: seorang asisten menyiapkan kursi dan papan nama."
+  },
+  {
+    "concept": "future",
+    "format": "MCQ",
+    "diff": 1170,
+    "prompt": "The assistants are going to clean the hall after the last visitor ____.",
+    "options": [
+      "leaves",
+      "will leave",
+      "leave",
+      "is going to leave"
+    ],
+    "answer": "leaves",
+    "why": "After the last visitor ... menyebut kapan pembersihan dimulai. Di klausa (clause) waktu seperti ini kejadian yang akan datang memakai bentuk kini (simple present). The last visitor tunggal (singular), jadi leaves.",
+    "whyWrong": {
+      "will leave": "Klausa (clause) ini diawali after dan menyebut waktu untuk kegiatan lain. Will umumnya tidak dipakai di klausa seperti itu.",
+      "leave": "The last visitor adalah satu orang, sedangkan leave tanpa akhiran dipakai untuk I, you, we, atau they.",
+      "is going to leave": "Going to sudah menandai rencana di bagian pertama. Di klausa (clause) waktu yang diawali after, penanda masa depan seperti ini umumnya tidak diulang."
+    },
+    "context": "Di ruang pameran: penyelenggara membagi tugas untuk malam ini."
+  },
+  {
+    "concept": "future",
+    "format": "MCQ",
+    "diff": 1100,
+    "prompt": "The manager says she ____ the working hours next year, so the team is calm.",
+    "options": [
+      "won't change",
+      "won't changes",
+      "isn't change",
+      "don't change"
+    ],
+    "answer": "won't change",
+    "why": "Next year menunjuk masa depan, dan so the team is calm menunjukkan jam kerja tetap sama. Won't = will not, lalu kata kerja (verb) tampil dalam bentuk dasar (base form): change.",
+    "whyWrong": {
+      "won't changes": "Changes memakai akhiran -s karena mengikuti she, tetapi akhiran itu tidak dipakai bila sudah ada won't.",
+      "isn't change": "Isn't tidak bisa langsung diikuti kata kerja (verb) change.",
+      "don't change": "Don't tidak cocok dengan subjek (subject) she, dan bentuk itu juga dipakai untuk kebiasaan, bukan janji tentang tahun depan."
+    },
+    "context": "Di ruang istirahat: beberapa karyawan membahas isi rapat pagi."
+  },
+  {
+    "concept": "future",
+    "format": "WHY",
+    "diff": 1050,
+    "prompt": "Kenapa \"The parcel won't arrive until Thursday\" memakai arrive, bukan arrives?",
+    "options": [
+      "Karena won't adalah will not, dan sesudahnya dipakai bentuk dasar (base form)",
+      "Karena the parcel adalah kata benda (noun) jamak (plural)",
+      "Karena until meminta kata kerja (verb) tanpa akhiran"
+    ],
+    "answer": "Karena won't adalah will not, dan sesudahnya dipakai bentuk dasar (base form)",
+    "why": "Bandingkan \"The parcel arrives today\" dengan \"The parcel won't arrive today\". Begitu ada won't (will not), akhiran -s hilang karena kata kerja (verb) sesudah will tampil dalam bentuk dasar (base form).",
+    "whyWrong": {
+      "Karena the parcel adalah kata benda (noun) jamak (plural)": "The parcel adalah satu paket, jadi bukan lebih dari satu.",
+      "Karena until meminta kata kerja (verb) tanpa akhiran": "Until di sini diikuti Thursday, yaitu nama hari, dan tidak mengatur bentuk arrive."
+    },
+    "context": "Di ruang surat: petugas melacak kiriman lewat komputer."
+  },
+  {
+    "concept": "future",
+    "format": "WHY",
+    "diff": 1130,
+    "prompt": "Kenapa \"The ticket price won't change next year\" memakai won't, bukan isn't?",
+    "options": [
+      "Karena change di sini kata kerja (verb), dan isn't tidak bisa langsung diikuti bentuk dasar (base form)",
+      "Karena the ticket price jamak (plural)",
+      "Karena isn't dipakai untuk orang, bukan benda"
+    ],
+    "answer": "Karena change di sini kata kerja (verb), dan isn't tidak bisa langsung diikuti bentuk dasar (base form)",
+    "why": "Bandingkan \"The price isn't high\" dengan \"The price won't change\". High adalah kata sifat (adjective), jadi cocok dengan isn't. Change adalah kegiatan atau perubahan, jadi untuk tahun depan disangkal dengan won't + bentuk dasar (base form).",
+    "whyWrong": {
+      "Karena the ticket price jamak (plural)": "The ticket price menyebut satu harga. Lagi pula, isn't justru dipakai untuk subjek (subject) tunggal (singular), jadi jumlahnya bukan alasan isn't ditolak.",
+      "Karena isn't dipakai untuk orang, bukan benda": "Isn't bisa dipakai untuk benda juga, misalnya \"The room isn't clean.\""
+    },
+    "context": "Di loket stasiun: seorang petugas membaca pengumuman tarif."
+  },
+  {
+    "concept": "future",
+    "format": "WHY",
+    "diff": 1030,
+    "prompt": "Kenapa \"We are going to move to a bigger office in March\" memakai are, bukan is?",
+    "options": [
+      "Karena be mengikuti subjek (subject), dan subjeknya we",
+      "Karena kejadiannya di bulan March",
+      "Karena office adalah kata benda (noun) tunggal (singular)"
+    ],
+    "answer": "Karena be mengikuti subjek (subject), dan subjeknya we",
+    "why": "Bandingkan \"She is going to move\" dengan \"We are going to move\". Going to tetap sama, yang berubah adalah be: I am, he/she/it is, we/you/they are.",
+    "whyWrong": {
+      "Karena kejadiannya di bulan March": "Nama bulan memberi tahu waktunya, tetapi tidak menentukan pilihan antara is dan are.",
+      "Karena office adalah kata benda (noun) tunggal (singular)": "Office berada di belakang sebagai tujuan pindah, bukan pelaku. Kata itu tidak menentukan bentuk be."
+    },
+    "context": "Di kantor: seorang manajer mengirim kabar kepada para pelanggan."
+  },
+  {
+    "concept": "future",
+    "format": "WHY",
+    "diff": 1060,
+    "prompt": "Kenapa \"The restaurant is going to hire two cooks\" memakai hire, bukan hires?",
+    "options": [
+      "Karena kata kerja (verb) sesudah going to tampil dalam bentuk dasar (base form)",
+      "Karena two cooks jamak (plural)",
+      "Karena the restaurant jamak (plural)"
+    ],
+    "answer": "Karena kata kerja (verb) sesudah going to tampil dalam bentuk dasar (base form)",
+    "why": "Bandingkan \"The restaurant hires cooks\" dengan \"The restaurant is going to hire cooks\". Pada kalimat kedua, is sudah menyesuaikan diri dengan subjek (subject), jadi hire tidak perlu akhiran -s.",
+    "whyWrong": {
+      "Karena two cooks jamak (plural)": "Two cooks adalah objek (object) (yang direkrut). Bentuk kata kerja (verb) tidak ditentukan oleh jumlah objek.",
+      "Karena the restaurant jamak (plural)": "The restaurant menyebut satu tempat, dan is di kalimat itu juga menunjukkan hal yang sama."
+    },
+    "context": "Di dapur restoran: pemilik membahas jumlah pegawai dengan kepala koki."
+  },
+  {
+    "concept": "future",
+    "format": "WHY",
+    "diff": 1150,
+    "prompt": "Seseorang mengetuk pintu, lalu kamu berkata \"I will open it.\" Kenapa will lebih cocok daripada am going to di sini?",
+    "options": [
+      "Karena keputusannya dibuat pada saat berbicara",
+      "Karena subjek (subject) I tidak bisa memakai be going to",
+      "Karena open adalah kata sifat (adjective) di kalimat itu"
+    ],
+    "answer": "Karena keputusannya dibuat pada saat berbicara",
+    "why": "Bandingkan \"I will open it\" (baru diputuskan saat mendengar ketukan) dengan \"I am going to open a shop next year\" (sudah direncanakan sebelumnya). Will cocok untuk keputusan spontan, sedangkan be going to cocok untuk niat yang sudah ada.",
+    "whyWrong": {
+      "Karena subjek (subject) I tidak bisa memakai be going to": "I bisa memakai pola itu, misalnya \"I am going to visit the branch tomorrow.\"",
+      "Karena open adalah kata sifat (adjective) di kalimat itu": "Open pada \"open it\" adalah kegiatan yang punya objek (object) it, jadi kata itu bukan kata sifat (adjective)."
+    },
+    "context": "Di ruang kerja: beberapa rekan duduk di dekat pintu masuk."
+  },
+  {
+    "concept": "future",
+    "format": "WHY",
+    "diff": 1160,
+    "prompt": "Kenapa penulis surel memakai \"are going to visit\", bukan \"will visit\", pada \"Our tickets are ready. We are going to visit the trade fair on Friday\"?",
+    "options": [
+      "Karena kunjungannya sudah direncanakan sebelum surel ditulis",
+      "Karena will tidak bisa dipakai dengan nama hari",
+      "Karena visit adalah kata benda (noun) di kalimat itu"
+    ],
+    "answer": "Karena kunjungannya sudah direncanakan sebelum surel ditulis",
+    "why": "Tiket yang sudah siap menunjukkan niatnya ada lebih dulu. Untuk niat seperti itu be going to terasa paling pas. Will visit juga benar secara tata bahasa, tetapi tidak menonjolkan bahwa rencananya sudah ada.",
+    "whyWrong": {
+      "Karena will tidak bisa dipakai dengan nama hari": "Will bisa dipakai dengan nama hari, misalnya \"We will meet on Friday.\"",
+      "Karena visit adalah kata benda (noun) di kalimat itu": "Visit di sini punya objek (object) the trade fair, jadi kata itu menyatakan kegiatan, bukan kata benda (noun)."
+    },
+    "context": "Di bagian penjualan: seorang staf menulis surel kepada rekan di cabang lain."
+  },
+  {
+    "concept": "future",
+    "format": "WHY",
+    "diff": 1130,
+    "prompt": "Kenapa \"I will wait here until the courier comes\" memakai comes, bukan will come?",
+    "options": [
+      "Karena klausa (clause) waktu yang diawali until memakai bentuk kini (simple present) untuk masa depan",
+      "Karena kurir itu datang setiap hari",
+      "Karena come tidak bisa dipakai bersama will"
+    ],
+    "answer": "Karena klausa (clause) waktu yang diawali until memakai bentuk kini (simple present) untuk masa depan",
+    "why": "Kegiatan utamanya \"I will wait\", dan will sudah ada di sana. Until the courier comes menjawab \"sampai kapan?\", dan klausa (clause) waktu seperti ini umumnya memakai bentuk kini (simple present) walaupun kurirnya belum datang.",
+    "whyWrong": {
+      "Karena kurir itu datang setiap hari": "Kalimat ini tentang satu kali menunggu; tidak ada kata seperti every day yang menunjukkan kebiasaan.",
+      "Karena come tidak bisa dipakai bersama will": "Come bisa dipakai bersama will, misalnya \"The courier will come at two.\""
+    },
+    "context": "Di lobi kantor: seorang karyawan membawa kotak kiriman."
+  },
+  {
+    "concept": "future",
+    "format": "WHY",
+    "diff": 1180,
+    "prompt": "Kenapa will ada pada \"we will come back tomorrow\", tetapi tidak ada pada \"if the store closes early\" di kalimat \"If the store closes early, we will come back tomorrow\"?",
+    "options": [
+      "Karena klausa (clause) if menyebut syarat, sedangkan klausa utama (main clause) menyebut hasilnya",
+      "Karena the store adalah benda, sedangkan we adalah orang",
+      "Karena bagian yang pertama ditulis tidak boleh memuat will"
+    ],
+    "answer": "Karena klausa (clause) if menyebut syarat, sedangkan klausa utama (main clause) menyebut hasilnya",
+    "why": "Ada dua peristiwa: toko tutup lebih awal (syarat) dan kami kembali besok (hasil). Bahasa Inggris menandai masa depan dengan will pada hasilnya. Syaratnya cukup memakai bentuk kini (simple present): closes.",
+    "whyWrong": {
+      "Karena the store adalah benda, sedangkan we adalah orang": "Benda juga bisa memakai will, misalnya \"The store will open at nine.\"",
+      "Karena bagian yang pertama ditulis tidak boleh memuat will": "Letaknya tidak menentukan. \"We will come back tomorrow if the store closes early\" memuat will di bagian pertama."
+    },
+    "context": "Di area parkir toko: dua pembeli melihat jam buka di pintu."
+  },
+  {
+    "concept": "future",
+    "format": "WHY",
+    "diff": 1220,
+    "prompt": "Kenapa \"Do you know when the manager will arrive?\" boleh memakai will sesudah when?",
+    "options": [
+      "Karena when di sini mengawali hal yang ditanyakan, bukan waktu untuk kejadian lain",
+      "Karena the manager adalah subjek (subject) tunggal (singular)",
+      "Karena kalimat yang diawali do harus memuat will"
+    ],
+    "answer": "Karena when di sini mengawali hal yang ditanyakan, bukan waktu untuk kejadian lain",
+    "why": "Bandingkan \"We will start when the manager arrives\" dengan \"Do you know when the manager will arrive?\" Pada kalimat pertama, when memberi waktu untuk start, jadi dipakai bentuk kini (simple present). Pada kalimat kedua, when berarti \"kapan\" dan menjadi isi pertanyaan, jadi will boleh dipakai.",
+    "whyWrong": {
+      "Karena the manager adalah subjek (subject) tunggal (singular)": "Tunggal (singular) atau jamak (plural) tidak mengubah bentuk will: the manager will arrive, the managers will arrive.",
+      "Karena kalimat yang diawali do harus memuat will": "Do sering dipakai tanpa will, misalnya \"Do you know the manager?\""
+    },
+    "context": "Di meja resepsionis: seorang tamu menunggu di kursi lobi."
+  },
+  {
+    "concept": "future",
+    "format": "WHY",
+    "diff": 1040,
+    "prompt": "Kenapa \"The technicians will be at the branch at nine tomorrow\" memakai be, bukan are?",
+    "options": [
+      "Karena sesudah will dipakai bentuk dasar (base form), dan bentuk dasar dari are adalah be",
+      "Karena the technicians tunggal (singular)",
+      "Karena at nine menunjukkan jam"
+    ],
+    "answer": "Karena sesudah will dipakai bentuk dasar (base form), dan bentuk dasar dari are adalah be",
+    "why": "Bandingkan \"They are at the branch\" dengan \"They will be at the branch\". Am, is, dan are adalah bentuk kini (simple present). Begitu ada will, ketiganya kembali ke be.",
+    "whyWrong": {
+      "Karena the technicians tunggal (singular)": "The technicians berakhiran -s dan menyebut lebih dari satu orang.",
+      "Karena at nine menunjukkan jam": "Keterangan jam bisa muncul dengan are juga, misalnya \"They are here at nine every day.\""
+    },
+    "context": "Di kantor layanan: seorang staf mengatur jadwal kunjungan teknisi."
+  },
+  {
+    "concept": "future",
+    "format": "WHY",
+    "diff": 1190,
+    "prompt": "Kenapa \"The train leaves at 6:15 tomorrow\" boleh memakai leaves tanpa will?",
+    "options": [
+      "Karena keberangkatan itu bagian dari jadwal yang sudah tetap",
+      "Karena keretanya sudah berangkat",
+      "Karena will tidak bisa dipakai untuk benda seperti kereta"
+    ],
+    "answer": "Karena keberangkatan itu bagian dari jadwal yang sudah tetap",
+    "why": "Bentuk kini (simple present) bisa menunjuk masa depan bila kejadiannya mengikuti jadwal, seperti kereta, pesawat, atau acara. Tomorrow memberi waktunya, dan leaves menyajikannya sebagai isi jadwal. \"The train will leave at 6:15\" juga benar.",
+    "whyWrong": {
+      "Karena keretanya sudah berangkat": "Tomorrow berarti besok, jadi pada saat kalimat itu diucapkan keretanya belum berangkat.",
+      "Karena will tidak bisa dipakai untuk benda seperti kereta": "Benda bisa menjadi subjek (subject) dengan will, misalnya \"The bus will stop here.\""
+    },
+    "context": "Di stasiun: seorang penumpang membaca papan informasi."
+  },
+  {
+    "concept": "future",
+    "format": "WHY",
+    "diff": 1040,
+    "prompt": "Kenapa \"Will the new clerk start on Monday?\" memakai start, bukan starts?",
+    "options": [
+      "Karena will tetap diikuti bentuk dasar (base form), walaupun subjek (subject) berada di antara keduanya",
+      "Karena on Monday meminta kata kerja (verb) tanpa -s",
+      "Karena the new clerk jamak (plural)"
+    ],
+    "answer": "Karena will tetap diikuti bentuk dasar (base form), walaupun subjek (subject) berada di antara keduanya",
+    "why": "Kalimat beritanya \"The new clerk will start on Monday.\" Dalam pertanyaan, will pindah ke depan, tetapi start tetap bergantung pada will. Karena itu start tidak diberi -s.",
+    "whyWrong": {
+      "Karena on Monday meminta kata kerja (verb) tanpa -s": "On Monday memberi tahu waktunya dan bisa muncul bersama kata kerja (verb) berakhiran -s, misalnya \"She starts early on Monday.\"",
+      "Karena the new clerk jamak (plural)": "The new clerk menyebut satu orang; tidak ada akhiran -s pada clerk."
+    },
+    "context": "Di bagian personalia: dua staf menyiapkan meja kerja."
+  },
+  {
+    "concept": "future",
+    "format": "WHY",
+    "diff": 1140,
+    "prompt": "Kenapa \"I think sales will grow next year\" memakai will?",
+    "options": [
+      "Karena pembicara menyampaikan perkiraan menurut pendapatnya",
+      "Karena sales tumbuh setiap tahun",
+      "Karena penjualan itu sudah selesai dihitung"
+    ],
+    "answer": "Karena pembicara menyampaikan perkiraan menurut pendapatnya",
+    "why": "I think menandai pendapat, dan next year menunjuk masa depan. Will lazim dipakai untuk perkiraan seperti ini. Bila ada bukti yang terlihat sekarang, orang sering memilih be going to, misalnya \"Look at those clouds. It is going to rain.\"",
+    "whyWrong": {
+      "Karena sales tumbuh setiap tahun": "Kalimat itu menyebut next year, yaitu satu tahun tertentu, bukan kebiasaan yang berulang.",
+      "Karena penjualan itu sudah selesai dihitung": "Next year belum terjadi, jadi penjualannya belum bisa dihitung."
+    },
+    "context": "Di ruang rapat: seorang analis menunjukkan grafik penjualan."
+  },
+  {
+    "concept": "future",
+    "format": "WHY",
+    "diff": 1210,
+    "prompt": "Kenapa \"going to\" pada \"Mr. Tan is going to the airport\" berbeda dari \"going to\" pada \"Mr. Tan is going to rent a car\"?",
+    "options": [
+      "Karena pada kalimat pertama to diikuti tempat, sedangkan pada kalimat kedua to diikuti kata kerja (verb)",
+      "Karena pada kalimat pertama Mr. Tan jamak (plural)",
+      "Karena pada kalimat kedua mobilnya sudah disewa"
+    ],
+    "answer": "Karena pada kalimat pertama to diikuti tempat, sedangkan pada kalimat kedua to diikuti kata kerja (verb)",
+    "why": "Going to the airport berarti sedang atau akan pergi ke bandara: going benar-benar berarti pergi. Going to rent a car menyatakan rencana menyewa mobil: going to di sini penanda masa depan. Ciri pembedanya adalah kata sesudah to.",
+    "whyWrong": {
+      "Karena pada kalimat pertama Mr. Tan jamak (plural)": "Kedua kalimat memakai orang yang sama, yaitu satu orang, dan sama-sama memakai is.",
+      "Karena pada kalimat kedua mobilnya sudah disewa": "Is going to rent menunjuk hal yang belum terjadi, jadi mobilnya belum disewa."
+    },
+    "context": "Di kantor: seorang asisten mencatat agenda perjalanan atasannya."
+  },
+  {
+    "concept": "future",
+    "format": "REWRITE",
+    "diff": 1050,
+    "prompt": "Mana kalimat yang benar? Posisi: kafe itu tidak akan buka hari Minggu depan.",
+    "options": [
+      "The cafe won't open next Sunday.",
+      "The cafe won't opens next Sunday.",
+      "The cafe won't to open next Sunday."
+    ],
+    "answer": "The cafe won't open next Sunday.",
+    "why": "Won't = will not, dan sesudahnya kata kerja (verb) tampil dalam bentuk dasar (base form): won't open.",
+    "whyWrong": {
+      "The cafe won't opens next Sunday.": "Akhiran -s pada opens tidak dipakai karena di depannya sudah ada won't.",
+      "The cafe won't to open next Sunday.": "To tidak disisipkan di antara won't dan kata kerja (verb)."
+    },
+    "context": "Di pusat perbelanjaan: seorang pegawai menulis papan pengumuman."
+  },
+  {
+    "concept": "future",
+    "format": "REWRITE",
+    "diff": 1140,
+    "prompt": "Mana kalimat yang benar? Posisi: kamu bertanya apakah museum itu berencana memperpanjang jam bukanya.",
+    "options": [
+      "Is the museum going to extend its hours?",
+      "Does the museum going to extend its hours?",
+      "Is the museum going to extends its hours?"
+    ],
+    "answer": "Is the museum going to extend its hours?",
+    "why": "Kalimat beritanya \"The museum is going to extend its hours.\" Untuk bertanya, is pindah ke depan, dan sesudah going to tetap dipakai bentuk dasar (base form): extend.",
+    "whyWrong": {
+      "Does the museum going to extend its hours?": "Does dipasangkan dengan bentuk dasar (base form), sedangkan going berakhiran -ing.",
+      "Is the museum going to extends its hours?": "Extends berakhiran -s, dan akhiran itu tidak dipakai sesudah going to."
+    },
+    "context": "Di meja informasi wisata: seorang pemandu menelepon pengelola museum."
+  },
+  {
+    "concept": "future",
+    "format": "REWRITE",
+    "diff": 1140,
+    "prompt": "Mana kalimat yang benar? Posisi: kami tidak berencana mencetak brosur minggu ini.",
+    "options": [
+      "We aren't going to print the brochures this week.",
+      "We don't going to print the brochures this week.",
+      "We aren't going to printing the brochures this week."
+    ],
+    "answer": "We aren't going to print the brochures this week.",
+    "why": "Be going to disangkal dengan menambahkan not pada be: we aren't going to. Kata kerja (verb) sesudahnya tetap bentuk dasar (base form): print.",
+    "whyWrong": {
+      "We don't going to print the brochures this week.": "Don't dipasangkan dengan bentuk dasar (base form), sedangkan going berakhiran -ing.",
+      "We aren't going to printing the brochures this week.": "Printing berakhiran -ing, dan bentuk itu tidak cocok sesudah going to yang menyatakan rencana."
+    },
+    "context": "Di bagian pemasaran: tim membahas pekerjaan sampai hari Jumat."
+  },
+  {
+    "concept": "future",
+    "format": "REWRITE",
+    "diff": 1130,
+    "prompt": "Mana kalimat yang benar? Posisi: kamu menanyakan kapan manajer baru akan mulai.",
+    "options": [
+      "When will the new manager start?",
+      "When the new manager will start?",
+      "When will the new manager starts?"
+    ],
+    "answer": "When will the new manager start?",
+    "why": "Dalam pertanyaan langsung, will berada di depan subjek (subject): When will the new manager ...? Sesudah subjek, kata kerja (verb) tampil dalam bentuk dasar (base form): start.",
+    "whyWrong": {
+      "When the new manager will start?": "Urutan the new manager will adalah urutan kalimat berita, sedangkan ini pertanyaan langsung.",
+      "When will the new manager starts?": "Starts berakhiran -s, padahal kalimat ini sudah memakai will."
+    },
+    "context": "Di ruang istirahat: beberapa karyawan membahas perubahan di kantor."
+  },
+  {
+    "concept": "future",
+    "format": "REWRITE",
+    "diff": 1170,
+    "prompt": "Mana kalimat yang benar? Posisi: penumpang akan menunggu di ruang tunggu sampai bus datang.",
+    "options": [
+      "Passengers will stay in the lounge until the bus arrives.",
+      "Passengers will stay in the lounge until the bus will arrive.",
+      "Passengers will staying in the lounge until the bus arrives."
+    ],
+    "answer": "Passengers will stay in the lounge until the bus arrives.",
+    "why": "Klausa utama (main clause) memakai will + bentuk dasar (base form): will stay. Klausa (clause) waktu yang diawali until memakai bentuk kini (simple present): the bus arrives.",
+    "whyWrong": {
+      "Passengers will stay in the lounge until the bus will arrive.": "Bagian until ... menyebut batas waktu, dan di klausa (clause) waktu seperti itu will umumnya tidak diulang.",
+      "Passengers will staying in the lounge until the bus arrives.": "Staying berakhiran -ing dan tidak bisa langsung mengikuti will."
+    },
+    "context": "Di terminal: seorang petugas menyiapkan pengumuman untuk pengeras suara."
+  },
+  {
+    "concept": "future",
+    "format": "REWRITE",
+    "diff": 1130,
+    "prompt": "Mana kalimat yang benar? Posisi: akan ada jeda singkat setelah sesi pertama.",
+    "options": [
+      "There will be a short break after the first session.",
+      "There will a short break after the first session.",
+      "There will is a short break after the first session."
+    ],
+    "answer": "There will be a short break after the first session.",
+    "why": "\"There is a break\" berarti ada jeda. Untuk masa depan, is berganti menjadi will be: be tampil dalam bentuk dasar (base form) sesudah will.",
+    "whyWrong": {
+      "There will a short break after the first session.": "Sesudah will langsung ada kata benda (noun) a short break, sehingga kalimat ini tidak punya kata kerja (verb) yang menyatakan \"ada\".",
+      "There will is a short break after the first session.": "Is adalah bentuk kini (simple present) dan tidak bisa berdiri langsung sesudah will."
+    },
+    "context": "Di aula seminar: pembawa acara membacakan susunan acara."
+  },
+  {
+    "concept": "future",
+    "format": "REWRITE",
+    "diff": 1190,
+    "prompt": "Mana kalimat yang benar? Posisi: jika penjualan turun, perusahaan berencana menutup dua cabang.",
+    "options": [
+      "If sales fall, the company is going to close two branches.",
+      "If sales will fall, the company is going to close two branches.",
+      "If sales fall, the company going to close two branches."
+    ],
+    "answer": "If sales fall, the company is going to close two branches.",
+    "why": "Klausa (clause) if menyebut syarat dengan bentuk kini (simple present): sales fall. Hasilnya menyebut rencana dengan be going to yang lengkap: is going to close.",
+    "whyWrong": {
+      "If sales will fall, the company is going to close two branches.": "Sales will fall berada di klausa (clause) if yang menyebut syarat, dan di sana will umumnya tidak dipakai.",
+      "If sales fall, the company going to close two branches.": "Going to di sini tidak punya be di depannya, jadi klausa (clause) keduanya tidak lengkap."
+    },
+    "context": "Di ruang direksi: para pimpinan meninjau laporan triwulan."
+  },
+  {
+    "concept": "future",
+    "format": "REWRITE",
+    "diff": 1130,
+    "prompt": "Mana kalimat yang benar? Posisi: harga mungkin akan naik tahun depan.",
+    "options": [
+      "The prices will probably rise next year.",
+      "The prices will probably rises next year.",
+      "The prices will probably to rise next year."
+    ],
+    "answer": "The prices will probably rise next year.",
+    "why": "Probably berarti mungkin sekali dan biasanya berada sesudah will. Kata itu tidak mengubah aturan: kata kerja (verb) sesudahnya tetap bentuk dasar (base form), yaitu rise.",
+    "whyWrong": {
+      "The prices will probably rises next year.": "Kata probably tidak menghapus pengaruh will, jadi akhiran -s pada rises tidak cocok.",
+      "The prices will probably to rise next year.": "To tidak dipakai di antara will dan kata kerjanya, walaupun ada kata lain yang menyela."
+    },
+    "context": "Di kantor pembelian: seorang staf membaca berita pasar."
+  },
+  {
+    "concept": "future",
+    "format": "REWRITE",
+    "diff": 1200,
+    "prompt": "Mana kalimat yang benar? Posisi: dia tidak akan menandatangani kontrak sebelum membaca setiap halaman.",
+    "options": [
+      "She won't sign the contract before she reads every page.",
+      "She won't sign the contract before she will read every page.",
+      "She won't signs the contract before she reads every page."
+    ],
+    "answer": "She won't sign the contract before she reads every page.",
+    "why": "Klausa utama (main clause) memakai won't + bentuk dasar (base form): won't sign. Klausa (clause) waktu yang diawali before memakai bentuk kini (simple present): she reads.",
+    "whyWrong": {
+      "She won't sign the contract before she will read every page.": "Before she ... menyebut waktu untuk penandatanganan, dan di klausa (clause) waktu seperti itu will umumnya tidak dipakai.",
+      "She won't signs the contract before she reads every page.": "Signs berakhiran -s, sedangkan di depannya sudah ada won't."
+    },
+    "context": "Di kantor hukum: seorang klien menerima berkas dari pengacaranya."
+  },
+  {
+    "concept": "future",
+    "format": "REWRITE",
+    "diff": 1210,
+    "prompt": "Mana kalimat yang benar? Posisi: kamu bertanya apakah para tamu akan lapar saat tiba nanti.",
+    "options": [
+      "Will the guests be hungry when they arrive?",
+      "Will the guests are hungry when they arrive?",
+      "Will the guests be hungry when they will arrive?"
+    ],
+    "answer": "Will the guests be hungry when they arrive?",
+    "why": "Hungry adalah kata sifat (adjective), jadi perlu be. Karena ada will, bentuknya be: Will the guests be hungry? Klausa (clause) when menyebut waktunya dengan bentuk kini (simple present): they arrive.",
+    "whyWrong": {
+      "Will the guests are hungry when they arrive?": "Are adalah bentuk kini (simple present) dan tidak cocok karena pertanyaannya sudah memakai will.",
+      "Will the guests be hungry when they will arrive?": "When di sini memberi waktu untuk keadaan lapar, bukan menanyakan kapan. Di klausa (clause) waktu seperti itu will umumnya tidak dipakai."
+    },
+    "context": "Di dapur hotel: koki dan manajer acara membahas menu malam."
+  },
+  {
+    "concept": "future",
+    "format": "ERROR",
+    "diff": 1100,
+    "prompt": "Mana bagian yang salah? \"The hotel won't to charge extra for a late checkout.\"",
+    "options": [
+      "The hotel",
+      "won't to charge",
+      "extra",
+      "for a late checkout"
+    ],
+    "answer": "won't to charge",
+    "why": "Won't = will not, dan sesudahnya langsung kata kerja (verb) dalam bentuk dasar (base form). To harus dibuang: won't charge.",
+    "whyWrong": {
+      "The hotel": "The hotel sudah tepat sebagai subjek (subject) kalimat ini.",
+      "extra": "Extra berarti biaya tambahan dan letaknya di sini sudah tepat.",
+      "for a late checkout": "For menyebut alasan biaya, dan a cocok dengan satu kali late checkout."
+    },
+    "context": "Di meja resepsionis hotel: tamu membaca lembar aturan menginap."
+  },
+  {
+    "concept": "future",
+    "format": "ERROR",
+    "diff": 1130,
+    "prompt": "Mana bagian yang salah? \"The visitors are going to touring the factory at ten tomorrow.\"",
+    "options": [
+      "The visitors",
+      "are going to touring",
+      "the factory",
+      "at ten tomorrow"
+    ],
+    "answer": "are going to touring",
+    "why": "Be going to untuk rencana diikuti kata kerja (verb) dalam bentuk dasar (base form): are going to tour.",
+    "whyWrong": {
+      "The visitors": "The visitors jamak (plural) dan cocok dengan are sesudahnya.",
+      "the factory": "The factory adalah tempat yang dikunjungi dan sudah tepat sebagai objek (object).",
+      "at ten tomorrow": "At dipakai untuk jam, dan tomorrow cocok dengan rencana yang belum terjadi."
+    },
+    "context": "Di pabrik: petugas humas menyiapkan helm untuk rombongan."
+  },
+  {
+    "concept": "future",
+    "format": "ERROR",
+    "diff": 1090,
+    "prompt": "Mana bagian yang salah? \"The director is going to announces the results next Monday.\"",
+    "options": [
+      "The director",
+      "is going to announces",
+      "the results",
+      "next Monday"
+    ],
+    "answer": "is going to announces",
+    "why": "Is sudah menyesuaikan diri dengan the director, jadi kata kerja (verb) sesudah going to tetap bentuk dasar (base form): is going to announce.",
+    "whyWrong": {
+      "The director": "The director menyebut satu orang dan cocok dengan is.",
+      "the results": "The results adalah hal yang disampaikan dan sudah tepat sebagai objek (object).",
+      "next Monday": "Next Monday menunjuk waktu yang akan datang, sesuai dengan rencana di kalimat ini."
+    },
+    "context": "Di aula perusahaan: panitia menata kursi untuk sebuah acara."
+  },
+  {
+    "concept": "future",
+    "format": "ERROR",
+    "diff": 1170,
+    "prompt": "Mana bagian yang salah? \"The clerks will use the old scanner until the new scanner will arrive.\"",
+    "options": [
+      "The clerks",
+      "will use",
+      "the old scanner",
+      "the new scanner will arrive"
+    ],
+    "answer": "the new scanner will arrive",
+    "why": "Until ... menyebut batas waktu. Di klausa (clause) waktu seperti ini kejadian yang akan datang memakai bentuk kini (simple present): until the new scanner arrives.",
+    "whyWrong": {
+      "The clerks": "The clerks sudah tepat sebagai subjek (subject); mereka yang memakai alat itu.",
+      "will use": "Ini klausa utama (main clause) tentang masa depan, dan use sudah dalam bentuk dasar (base form).",
+      "the old scanner": "The old scanner adalah alat yang dipakai dan sudah tepat sebagai objek (object)."
+    },
+    "context": "Di ruang arsip: penyelia menjelaskan rencana penggantian alat."
+  },
+  {
+    "concept": "future",
+    "format": "ERROR",
+    "diff": 1100,
+    "prompt": "Mana bagian yang salah? \"The engineers will not repairs the elevator this weekend.\"",
+    "options": [
+      "The engineers",
+      "will not repairs",
+      "the elevator",
+      "this weekend"
+    ],
+    "answer": "will not repairs",
+    "why": "Will not diikuti kata kerja (verb) dalam bentuk dasar (base form). Kata not di tengah tidak mengubah aturan itu: will not repair.",
+    "whyWrong": {
+      "The engineers": "The engineers jamak (plural) dan sudah tepat sebagai subjek (subject).",
+      "the elevator": "The elevator adalah benda yang diperbaiki dan sudah tepat sebagai objek (object).",
+      "this weekend": "This weekend bisa menunjuk akhir pekan yang akan datang, jadi cocok dengan kalimat ini."
+    },
+    "context": "Di lobi gedung: pengelola memasang tanda di depan lift."
+  },
+  {
+    "concept": "future",
+    "format": "ERROR",
+    "diff": 1140,
+    "prompt": "Mana bagian yang salah? \"The lobby will very busy during the trade fair next week.\"",
+    "options": [
+      "The lobby",
+      "will very busy",
+      "during the trade fair",
+      "next week"
+    ],
+    "answer": "will very busy",
+    "why": "Busy adalah kata sifat (adjective), jadi perlu be sebagai penghubung: \"The lobby is busy.\" Sesudah will, be tampil dalam bentuk dasar (base form): will be very busy.",
+    "whyWrong": {
+      "The lobby": "The lobby sudah tepat sebagai subjek (subject), yaitu tempat yang dibicarakan.",
+      "during the trade fair": "During diikuti nama acara, dan the trade fair memang nama acara.",
+      "next week": "Next week menunjuk masa depan dan cocok dengan will."
+    },
+    "context": "Di hotel: kepala keamanan mengatur jumlah petugas."
+  },
+  {
+    "concept": "future",
+    "format": "ERROR",
+    "diff": 1190,
+    "prompt": "Mana bagian yang salah? \"After the auditors will leave, the accountants are going to update the records.\"",
+    "options": [
+      "After",
+      "the auditors will leave",
+      "are going to update",
+      "the records"
+    ],
+    "answer": "the auditors will leave",
+    "why": "After ... menyebut waktu untuk pekerjaan para akuntan. Di klausa (clause) waktu seperti ini dipakai bentuk kini (simple present) walaupun kejadiannya nanti: After the auditors leave.",
+    "whyWrong": {
+      "After": "After berarti setelah dan sudah tepat untuk menghubungkan dua kejadian berurutan.",
+      "are going to update": "Are cocok dengan the accountants, dan update sesudah going to sudah dalam bentuk dasar (base form).",
+      "the records": "The records adalah catatan yang diperbarui dan sudah tepat sebagai objek (object)."
+    },
+    "context": "Di bagian keuangan: tim membagi tugas untuk sore ini."
+  },
+  {
+    "concept": "future",
+    "format": "ERROR",
+    "diff": 1200,
+    "prompt": "Mana bagian yang salah? \"The shop is going to lose customers unless it will lower its prices.\"",
+    "options": [
+      "The shop",
+      "is going to lose",
+      "it will lower",
+      "its prices"
+    ],
+    "answer": "it will lower",
+    "why": "Unless berarti \"kecuali jika\", jadi bagian sesudahnya adalah syarat, sama seperti if. Klausa (clause) syarat memakai bentuk kini (simple present): unless it lowers its prices.",
+    "whyWrong": {
+      "The shop": "The shop menyebut satu toko dan cocok dengan is sesudahnya.",
+      "is going to lose": "Is cocok dengan subjeknya, dan lose sesudah going to sudah dalam bentuk dasar (base form).",
+      "its prices": "Its berarti milik toko itu, dan prices adalah hal yang bisa diturunkan."
+    },
+    "context": "Di kantor konsultan: seorang analis memberi saran kepada pemilik usaha."
+  },
+  {
+    "concept": "future",
+    "format": "TYPE",
+    "diff": 1010,
+    "prompt": "Ketik satu kata untuk titik kosong, yaitu bentuk yang tepat dari kata kerja (verb) \"is\": \"The office will ____ quiet tomorrow morning.\"",
+    "answer": "be",
+    "why": "Bandingkan \"The office is quiet\" dengan \"The office will be quiet\". Is adalah bentuk kini (simple present); sesudah will, kata itu kembali ke bentuk dasar (base form), yaitu be.",
+    "context": "Di kantor: sebagian besar tim berangkat ke acara luar kota."
+  },
+  {
+    "concept": "future",
+    "format": "TYPE",
+    "diff": 1150,
+    "prompt": "Ketik satu kata untuk titik kosong, yaitu bentuk yang tepat dari kata kerja (verb) \"sit\": \"The guide will begin the tour as soon as the last guest ____ down.\"",
+    "answer": "sits",
+    "why": "As soon as ... menyebut kapan tur dimulai. Di klausa (clause) waktu seperti ini dipakai bentuk kini (simple present) walaupun kejadiannya nanti. The last guest tunggal (singular), jadi sit mendapat -s: sits.",
+    "context": "Di dalam bus wisata: pemandu memegang mikrofon dan melihat ke arah penumpang."
+  },
+  {
+    "concept": "future",
+    "format": "TYPE",
+    "diff": 1130,
+    "prompt": "Ketik satu kata untuk titik kosong, yaitu bentuk yang tepat dari kata kerja (verb) \"be\": \"The supervisors ____ going to inspect the warehouse tomorrow, so please clean it today.\"",
+    "answer": "are",
+    "why": "Be going to menyatakan rencana, dan be mengikuti subjek (subject). The supervisors jamak (plural), jadi dipakai are: The supervisors are going to inspect the warehouse.",
+    "context": "Di gudang: kepala regu memberi arahan singkat pada pagi hari."
+  }
+]

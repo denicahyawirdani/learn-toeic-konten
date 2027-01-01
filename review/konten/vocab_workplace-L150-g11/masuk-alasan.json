@@ -1,0 +1,244 @@
+[
+  {
+    "n": 1,
+    "h": "9d993233122e3488",
+    "concept": "vocab_workplace",
+    "format": "LISTEN",
+    "prompt": "Dengarkan, lalu pilih kalimat yang kamu dengar.",
+    "say": "Each employee has a copy of the contract.",
+    "part": 2,
+    "options": [
+      "Each employee has a copy of the contract.",
+      "Each employer has a copy of the contract."
+    ],
+    "answer": "Each employee has a copy of the contract.",
+    "context": "Di bagian personalia, dua staf membicarakan berkas kontrak.",
+    "why": "Kata kedua yang terdengar adalah employee, dengan bunyi i panjang di akhir. Employee adalah kata benda (noun) yang berarti pegawai, yaitu orang yang dipekerjakan.",
+    "whyWrong": {
+      "Each employer has a copy of the contract.": "Employer berarti pemberi kerja, yaitu orang atau perusahaan yang mempekerjakan. Kalimatnya benar, tetapi akhiran -er tidak terdengar di kata kedua."
+    }
+  },
+  {
+    "n": 2,
+    "h": "4447b5925683e68d",
+    "concept": "vocab_workplace",
+    "format": "LISTEN",
+    "prompt": "Dengarkan, lalu pilih kalimat yang kamu dengar.",
+    "say": "They lend tools to the other team.",
+    "part": 2,
+    "options": [
+      "They borrow tools from the other team.",
+      "They lend tools to the other team."
+    ],
+    "answer": "They lend tools to the other team.",
+    "context": "Di pabrik, dua pengawas membicarakan tim perawatan.",
+    "why": "Yang terdengar adalah lend ... to. Lend adalah kata kerja (verb) yang berarti meminjamkan, dan to menunjukkan penerimanya. Jadi alat-alat itu berpindah dari mereka ke tim lain.",
+    "whyWrong": {
+      "They borrow tools from the other team.": "Borrow berarti meminjam, dan from menunjukkan asal barangnya. Arah pinjamannya terbalik, dan baik borrow maupun from tidak terdengar."
+    }
+  },
+  {
+    "n": 3,
+    "h": "95cec310aeeaae52",
+    "concept": "vocab_workplace",
+    "format": "LISTEN",
+    "prompt": "Dengarkan, lalu pilih kalimat yang kamu dengar.",
+    "say": "The attendant is near the front desk.",
+    "part": 2,
+    "options": [
+      "The attendant is near the front desk.",
+      "The attendee is near the front desk."
+    ],
+    "answer": "The attendant is near the front desk.",
+    "context": "Di pusat konferensi, dua panitia sedang berbicara.",
+    "why": "Kata kedua yang terdengar adalah attendant, dengan bunyi nt di akhir. Attendant adalah kata benda (noun) yang berarti petugas yang melayani pengunjung.",
+    "whyWrong": {
+      "The attendee is near the front desk.": "Attendee berarti orang yang menghadiri suatu acara. Kata ini berakhir dengan bunyi i panjang, dan bunyi akhir itu tidak terdengar."
+    }
+  },
+  {
+    "n": 4,
+    "h": "85d7162ce032578a",
+    "concept": "vocab_workplace",
+    "format": "LISTEN",
+    "prompt": "Dengarkan, lalu pilih kalimat yang kamu dengar.",
+    "say": "The interviewee is early today.",
+    "part": 2,
+    "options": [
+      "The interviewer is early today.",
+      "The interviewee is early today."
+    ],
+    "answer": "The interviewee is early today.",
+    "context": "Di ruang tunggu kantor, dua staf personalia berbicara.",
+    "why": "Kata kedua yang terdengar adalah interviewee, dengan bunyi i panjang di akhir. Akhiran -ee pada kata benda (noun) ini menandai orang yang diwawancarai, misalnya seorang pelamar kerja.",
+    "whyWrong": {
+      "The interviewer is early today.": "Akhiran -er menandai orang yang mewawancarai. Kalimatnya benar, tetapi akhiran itu tidak terdengar di kata kedua."
+    }
+  },
+  {
+    "n": 5,
+    "h": "1f1f6ab5c5a69f66",
+    "concept": "vocab_workplace",
+    "format": "LISTEN",
+    "prompt": "Dengarkan, lalu pilih kalimat yang kamu dengar.",
+    "say": "Mr. Cole plans to retire in June.",
+    "part": 2,
+    "options": [
+      "Mr. Cole plans to retire in June.",
+      "Mr. Cole plans to resign in June."
+    ],
+    "answer": "Mr. Cole plans to retire in June.",
+    "context": "Dua rekan kerja membicarakan seorang manajer senior.",
+    "why": "Sesudah to terdengar retire, dengan bunyi t di tengah. Retire adalah kata kerja (verb) yang berarti pensiun, yaitu berhenti bekerja, biasanya karena usia.",
+    "whyWrong": {
+      "Mr. Cole plans to resign in June.": "Resign berarti mengundurkan diri dari suatu pekerjaan, misalnya untuk pindah ke perusahaan lain. Di tengah kata ini ada bunyi z, dan bunyi itu tidak terdengar sesudah to."
+    }
+  },
+  {
+    "n": 6,
+    "h": "0c9972a053e12b38",
+    "concept": "vocab_workplace",
+    "format": "LISTEN",
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "say": "Is there a vacancy in the sales department?",
+    "part": 2,
+    "options": [
+      "No, the sale ends on Sunday.",
+      "He's on vacation in Spain.",
+      "Yes, we want two more people."
+    ],
+    "answer": "Yes, we want two more people.",
+    "context": "Di sebuah kantor, seorang tamu berbicara dengan staf personalia.",
+    "why": "Vacancy adalah kata benda (noun) yang berarti lowongan. Pembicara menanyakan ada tidaknya lowongan di bagian penjualan. Jawabannya berkata ya, perusahaan menginginkan dua orang lagi, jadi memang ada posisi kosong.",
+    "whyWrong": {
+      "No, the sale ends on Sunday.": "Di sini sale berarti obral. Bunyinya mirip sales (penjualan), tetapi tanggal berakhirnya obral tidak berkaitan dengan lowongan kerja.",
+      "He's on vacation in Spain.": "Vacation berarti liburan. Bunyinya mirip vacancy, tetapi keberadaan seseorang di Spanyol tidak menjawab soal lowongan."
+    }
+  },
+  {
+    "n": 7,
+    "h": "ef88c3260f824dda",
+    "concept": "vocab_workplace",
+    "format": "LISTEN",
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "say": "Who takes the minutes at this meeting?",
+    "part": 2,
+    "options": [
+      "Ms. Ortiz usually writes them.",
+      "It takes thirty minutes.",
+      "It's in the room upstairs."
+    ],
+    "answer": "Ms. Ortiz usually writes them.",
+    "context": "Beberapa pegawai duduk di ruang rapat sebelum acara dimulai.",
+    "why": "Minutes di sini adalah kata benda (noun) yang berarti notulen, dan take the minutes berarti mencatat jalannya rapat. Jawabannya menyebut orangnya, yaitu Ms. Ortiz, dan them menunjuk pada the minutes.",
+    "whyWrong": {
+      "It takes thirty minutes.": "Di sini minutes berarti menit, satuan waktu. Pertanyaannya memakai who (siapa), jadi lama waktu tidak menjawabnya.",
+      "It's in the room upstairs.": "Balasan ini menyebut tempat, yaitu ruangan di lantai atas. Yang ditanyakan adalah orang yang bertugas mencatat."
+    }
+  },
+  {
+    "n": 8,
+    "h": "5997e5845f07a636",
+    "concept": "vocab_workplace",
+    "format": "LISTEN",
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "say": "What's on the agenda for today?",
+    "part": 2,
+    "options": [
+      "On the second floor.",
+      "The budget and the new website.",
+      "Yes, he works on Mondays."
+    ],
+    "answer": "The budget and the new website.",
+    "context": "Dua rekan kerja berjalan menuju ruang rapat.",
+    "why": "Agenda adalah kata benda (noun) yang berarti daftar topik rapat. What's on the agenda menanyakan topik yang akan dibahas, dan jawabannya menyebut dua topik: anggaran dan situs web baru.",
+    "whyWrong": {
+      "On the second floor.": "Balasan ini menyebut tempat, yaitu lantai dua. Kata on terdengar lagi, tetapi topik rapatnya tidak disebut.",
+      "Yes, he works on Mondays.": "Pertanyaan dengan what tidak dijawab dengan yes. Balasan ini tentang hari kerja seseorang, bukan tentang isi rapat."
+    }
+  },
+  {
+    "n": 9,
+    "h": "f2b614373c8159ba",
+    "concept": "vocab_workplace",
+    "format": "LISTEN",
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "say": "When does the company reimburse travel costs?",
+    "part": 2,
+    "options": [
+      "By taxi or by train.",
+      "It costs ninety dollars.",
+      "At the end of each month."
+    ],
+    "answer": "At the end of each month.",
+    "context": "Seorang pegawai baru berbicara dengan staf keuangan.",
+    "why": "Reimburse adalah kata kerja (verb) yang berarti mengganti uang yang sudah dikeluarkan pegawai. Pertanyaannya memakai when (kapan), dan jawabannya menyebut waktu penggantian biaya perjalanan itu, yaitu setiap akhir bulan.",
+    "whyWrong": {
+      "By taxi or by train.": "Balasan ini menyebut kendaraan. Memang berkaitan dengan perjalanan, tetapi when menanyakan waktu, bukan cara bepergian.",
+      "It costs ninety dollars.": "Balasan ini menyebut harga. Kata costs terdengar lagi, tetapi jumlah uang tidak memberi tahu waktu penggantiannya."
+    }
+  },
+  {
+    "n": 10,
+    "h": "dbbe79bef1d71bae",
+    "concept": "vocab_workplace",
+    "format": "LISTEN",
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "say": "Who supervises the interns?",
+    "part": 2,
+    "options": [
+      "That's Mr. Dalton's job.",
+      "The internet is slow today.",
+      "Yes, there are six of them."
+    ],
+    "answer": "That's Mr. Dalton's job.",
+    "context": "Di kantor, seorang pegawai baru berbicara dengan rekannya.",
+    "why": "Supervise adalah kata kerja (verb) yang berarti mengawasi dan membimbing pekerjaan orang lain, sedangkan intern berarti peserta magang. Jawabannya berarti \"Itu tugas Mr. Dalton\", jadi dialah pengawas mereka.",
+    "whyWrong": {
+      "The internet is slow today.": "Balasan ini tentang koneksi internet yang lambat. Bunyi awal internet mirip interns, tetapi tidak ada orang yang disebut.",
+      "Yes, there are six of them.": "Pertanyaan dengan who tidak dijawab dengan yes. Balasan ini menyebut jumlah orang, bukan siapa yang mengawasi."
+    }
+  },
+  {
+    "n": 11,
+    "h": "593d0ed6d709fab2",
+    "concept": "vocab_workplace",
+    "format": "LISTEN",
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "say": "Do you work overtime on Fridays?",
+    "part": 2,
+    "options": [
+      "The clock is over the door.",
+      "Only when we're very busy.",
+      "It's a very long word."
+    ],
+    "answer": "Only when we're very busy.",
+    "context": "Dua kenalan membicarakan pekerjaan mereka saat makan siang.",
+    "why": "Overtime di sini berarti lembur, yaitu di luar jam kerja biasa. Penjawab tidak memakai yes atau no, tetapi menyebut syaratnya: ia lembur pada hari Jumat bila pekerjaan sedang sangat banyak. Kata busy adalah kata sifat (adjective) yang berarti sibuk.",
+    "whyWrong": {
+      "The clock is over the door.": "Di sini over berarti di atas, jadi balasan ini menyebut letak jam dinding. Bunyi over ada di dalam overtime, tetapi kebiasaan lembur tidak dibahas.",
+      "It's a very long word.": "Balasan ini membicarakan panjang sebuah kata. Bunyi word mirip work, tetapi pertanyaan tentang lembur tidak ditanggapi."
+    }
+  },
+  {
+    "n": 12,
+    "h": "7fc2cd0f866b8b58",
+    "concept": "vocab_workplace",
+    "format": "LISTEN",
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "say": "How long is the probation period here?",
+    "part": 2,
+    "options": [
+      "It's about two meters wide.",
+      "At the end of the hall.",
+      "Mine ends after three months."
+    ],
+    "answer": "Mine ends after three months.",
+    "context": "Dua pegawai yang baru bergabung berbicara di kantin.",
+    "why": "Probation period berarti masa percobaan pegawai baru. Penjawab menyebut masa percobaannya sendiri: mine adalah kata ganti (pronoun) yang di sini berarti my probation period. Jawaban itu menyebut lamanya secara langsung: three months (tiga bulan).",
+    "whyWrong": {
+      "It's about two meters wide.": "Balasan ini menyebut lebar suatu benda dalam meter. How long di sini menanyakan lama waktu, bukan ukuran benda.",
+      "At the end of the hall.": "Balasan ini menyebut tempat, yaitu ujung lorong. Lokasi tidak memberi tahu lamanya masa percobaan."
+    }
+  }
+]

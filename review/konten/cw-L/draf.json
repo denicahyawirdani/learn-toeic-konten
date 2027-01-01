@@ -1,0 +1,182 @@
+[
+  {
+    "concept": "contextwords",
+    "format": "LISTEN",
+    "diff": 1000,
+    "prompt": "What does the woman mean when she says the main hall is \"free all day on Thursday\"?",
+    "options": [
+      "Nobody uses the hall that day",
+      "The hall costs nothing",
+      "The hall is closed on Thursday",
+      "People can enter without a ticket"
+    ],
+    "answer": "Nobody uses the hall that day",
+    "why": "Bandingkan \"free coffee\" (kopi gratis) dan \"a free room\" (ruangan yang kosong). Di sini wanita itu langsung menambahkan \"no other team has a meeting there\", artinya tidak ada tim lain yang rapat di sana. Jadi free berarti kosong atau tidak sedang dipakai.",
+    "whyWrong": {
+      "The hall costs nothing": "Free memang sering berarti gratis. Tetapi wanita itu berkata \"It isn't cheap, but our budget is big enough\", jadi aula itu tetap harus dibayar.",
+      "The hall is closed on Thursday": "Wanita itu mengusulkan \"let's use the main hall\" untuk lokakarya hari Kamis. Aula yang tutup tidak bisa dipakai, jadi free di sini bukan berarti tutup.",
+      "People can enter without a ticket": "Free bisa dipakai untuk acara tanpa bayar, misalnya \"free entry\". Namun tiket tidak dibicarakan. Yang dibahas adalah jadwal aula: \"no other team has a meeting there\"."
+    },
+    "listen": "l3:cw-aula-lokakarya"
+  },
+  {
+    "concept": "contextwords",
+    "format": "LISTEN",
+    "diff": 1045,
+    "prompt": "What does the woman mean by \"a light lunch\"?",
+    "options": [
+      "A meal with only a little food",
+      "A meal in a bright room",
+      "A meal early in the morning",
+      "A meal at a low price"
+    ],
+    "answer": "A meal with only a little food",
+    "why": "Light bisa berarti terang, tidak berat, atau sedikit (untuk makanan). Petunjuknya ada di sekitar kata itu: \"just soup and fruit\", lalu \"People feel sleepy after a big meal\". Wanita itu membandingkannya dengan makan besar, jadi a light lunch adalah makan siang yang porsinya ringan.",
+    "whyWrong": {
+      "A meal in a bright room": "Light bisa berarti terang bila membahas ruangan, misalnya \"a light room\". Di sini light menerangkan lunch, dan penjelasannya berupa makanan: \"just soup and fruit\".",
+      "A meal early in the morning": "Mungkin kamu teringat cahaya pagi. Tetapi lunch adalah makan siang, dan wanita itu membahas isi makanannya, \"just soup and fruit\", bukan jamnya.",
+      "A meal at a low price": "Sup dan buah memang bisa murah, tetapi harga makanan tidak disebut. Alasan wanita itu adalah \"People feel sleepy after a big meal\", jadi yang dibahas banyaknya makanan."
+    },
+    "listen": "l3:cw-aula-lokakarya"
+  },
+  {
+    "concept": "contextwords",
+    "format": "LISTEN",
+    "diff": 1150,
+    "prompt": "What does the woman mean when she says Mr. Cole's talks \"draw a big crowd\"?",
+    "options": [
+      "Many people come to hear him",
+      "He makes pictures of many people",
+      "He chooses people from the audience",
+      "People leave his talks early"
+    ],
+    "answer": "Many people come to hear him",
+    "why": "Draw a picture berarti menggambar, tetapi draw a crowd berarti menarik banyak orang untuk datang. Kalimat berikutnya membuktikannya: \"The room is full, and some people stand at the back.\" Ruangannya penuh, jadi banyak orang datang mendengarkan Mr. Cole.",
+    "whyWrong": {
+      "He makes pictures of many people": "Draw memang sering berarti menggambar. Namun yang melakukan draw di sini adalah \"His talks\" (ceramahnya), dan ceramah tidak bisa menggambar. Lanjutannya pun tentang ruangan: \"The room is full\".",
+      "He chooses people from the audience": "Draw bisa berarti mengambil secara acak, misalnya draw a name (mengundi nama). Di percakapan ini tidak ada yang dipilih. Wanita itu hanya menggambarkan ramainya acara: \"The room is full\".",
+      "People leave his talks early": "Ini berlawanan dengan transkrip. Wanita itu berkata \"some people stand at the back\", artinya ada yang rela berdiri di belakang untuk mendengarkan, bukan pulang lebih awal."
+    },
+    "listen": "l3:cw-aula-lokakarya"
+  },
+  {
+    "concept": "contextwords",
+    "format": "LISTEN",
+    "diff": 1090,
+    "prompt": "What does the speaker mean by \"at three sharp\"?",
+    "options": [
+      "Exactly at three",
+      "Some time after three",
+      "In three small groups",
+      "In smart clothes"
+    ],
+    "answer": "Exactly at three",
+    "why": "A sharp knife adalah pisau yang tajam, tetapi sharp sesudah jam berarti tepat pada jam itu. Pembicara menjelaskannya sendiri: \"Their bus is not early and not late\". Jadi rombongan tiba tepat pukul tiga.",
+    "whyWrong": {
+      "Some time after three": "Pembicara berkata bus itu \"not early and not late\" (tidak lebih awal dan tidak terlambat). Tiba beberapa saat sesudah pukul tiga berarti terlambat, jadi tidak cocok.",
+      "In three small groups": "Three di sini adalah jam, karena didahului at: \"at three sharp\". Pembicara juga menyebut \"A tour group\", yaitu satu rombongan, bukan tiga.",
+      "In smart clothes": "Sharp bisa berarti rapi dan bergaya bila membahas pakaian. Tetapi di sini sharp menempel pada jam, \"at three sharp\", dan lanjutannya membahas waktu kedatangan bus."
+    },
+    "listen": "l4:cw-pesan-resepsionis"
+  },
+  {
+    "concept": "contextwords",
+    "format": "LISTEN",
+    "diff": 1205,
+    "prompt": "What does the speaker ask the team to do with the words \"turn them away politely\"?",
+    "options": [
+      "Tell people that they cannot have a room",
+      "Look in a different direction",
+      "Move people to another floor",
+      "Ask people to wait in the lobby"
+    ],
+    "answer": "Tell people that they cannot have a room",
+    "why": "Turn away bisa berarti memalingkan badan, tetapi turn someone away berarti menolak orang yang datang. Petunjuknya: \"The hotel is full tonight\" dan \"give them the number of the Park Hotel\". Karena hotel penuh, tim diminta menolak dengan sopan lalu memberi nomor hotel lain.",
+    "whyWrong": {
+      "Look in a different direction": "Turn away memang bisa berarti memalingkan badan. Tetapi di sini ada them di tengahnya, \"turn them away\", yaitu orang yang meminta kamar. Tim juga diminta \"give them the number of the Park Hotel\", jadi tim tetap berbicara dengan mereka.",
+      "Move people to another floor": "Lantai lain tidak membantu, karena pembicara berkata \"The hotel is full tonight\". Orang-orang itu diberi nomor Park Hotel, bukan kamar di lantai lain.",
+      "Ask people to wait in the lobby": "Tidak ada permintaan untuk menunggu. Hotel penuh malam ini, dan tim diminta memberi \"the number of the Park Hotel\" supaya orang itu bisa mencari kamar di sana."
+    },
+    "listen": "l4:cw-pesan-resepsionis"
+  },
+  {
+    "concept": "contextwords",
+    "format": "LISTEN",
+    "diff": 1125,
+    "prompt": "What does the speaker mean by \"direct guests to the one next to the restaurant\"?",
+    "options": [
+      "Show guests the way to that elevator",
+      "Keep guests away from that elevator",
+      "Let guests manage that elevator",
+      "Give guests honest news about that elevator"
+    ],
+    "answer": "Show guests the way to that elevator",
+    "why": "Direct bisa berarti memimpin (direct a team) atau langsung (a direct flight). Di sini polanya direct guests to a place, yaitu mengarahkan tamu ke suatu tempat. Alasannya disebut: \"the elevator in the lobby is broken\". Jadi tamu perlu ditunjukkan jalan ke lift di sebelah restoran.",
+    "whyWrong": {
+      "Keep guests away from that elevator": "Menjauhkan tamu masuk akal bila lift itu rusak. Tetapi yang rusak adalah lift lain: \"the elevator in the lobby is broken\". Tentang lift di sebelah restoran, pembicara berkata \"It works well\".",
+      "Let guests manage that elevator": "Direct memang bisa berarti memimpin atau mengatur, misalnya \"direct a team\". Namun pesan ini ditujukan kepada \"front desk team\", dan tidak disebut bahwa tamu diberi tugas mengurus lift.",
+      "Give guests honest news about that elevator": "Direct bisa berarti terus terang, misalnya \"a direct answer\". Di contoh itu direct adalah kata sifat (adjective), sedangkan di \"please direct guests\" direct adalah kata kerja (verb). Soal jujur atau tidak juga tidak disebut."
+    },
+    "listen": "l4:cw-pesan-resepsionis"
+  },
+  {
+    "concept": "contextwords",
+    "format": "LISTEN",
+    "diff": 1085,
+    "prompt": "What does the woman want to know when she asks, \"Does your store carry winter boots?\"",
+    "options": [
+      "If the store sells winter boots",
+      "If the store brings boots to her home",
+      "If the workers wear winter boots",
+      "If a worker can lift a heavy box"
+    ],
+    "answer": "If the store sells winter boots",
+    "why": "Carry a bag berarti membawa tas, tetapi bila pelakunya toko, carry umumnya berarti menyediakan barang untuk dijual. Jawaban pria itu cocok dengan arti ini: \"Yes, we sell twenty kinds of winter boots.\"",
+    "whyWrong": {
+      "If the store brings boots to her home": "Carry memang bisa berarti membawa. Tetapi pria itu menjawab \"we sell twenty kinds\" dan menunjukkan letaknya, \"on the second floor\". Pengiriman ke rumah tidak dibicarakan.",
+      "If the workers wear winter boots": "Yang ditanyakan adalah \"your store\" (toko), bukan pakaian pegawainya. Jawabannya pun tentang barang yang dijual: \"we sell twenty kinds of winter boots\".",
+      "If a worker can lift a heavy box": "Carry bisa berarti mengangkat dan membawa barang. Namun kotak berat tidak disebut. Wanita itu berkata \"I only see sandals here\", jadi ia sedang mencari jenis sepatu lain di toko."
+    },
+    "listen": "l3:cw-sepatu-bot"
+  },
+  {
+    "concept": "contextwords",
+    "format": "LISTEN",
+    "diff": 1165,
+    "prompt": "What does the man mean when he says the Norland brand \"runs small\"?",
+    "options": [
+      "Its boots are smaller than the usual size",
+      "Its boots are good for short runs",
+      "Its company has only a few workers",
+      "Its boots break after a short time"
+    ],
+    "answer": "Its boots are smaller than the usual size",
+    "why": "Run sering berarti berlari, tetapi untuk ukuran pakaian atau sepatu, run small berarti ukurannya cenderung lebih kecil dari biasanya. Pria itu memberi contoh: \"A seven from Norland feels like a six\". Karena itu ia menyarankan nomor delapan.",
+    "whyWrong": {
+      "Its boots are good for short runs": "Run memang bisa berarti lari. Tetapi pria itu tidak membahas olahraga. Ia langsung membahas nomor sepatu: \"A seven from Norland feels like a six\".",
+      "Its company has only a few workers": "Run juga dipakai untuk usaha, misalnya run a company (menjalankan perusahaan). Namun jumlah pekerja tidak disebut. Yang dibahas adalah ukuran: \"so I suggest an eight\".",
+      "Its boots break after a short time": "Mutu atau umur sepatu tidak dibicarakan. Saran pria itu adalah mengambil nomor yang lebih besar, \"I suggest an eight\", dan itu hanya masuk akal bila masalahnya ukuran."
+    },
+    "listen": "l3:cw-sepatu-bot"
+  },
+  {
+    "concept": "contextwords",
+    "format": "LISTEN",
+    "diff": 1035,
+    "prompt": "What does the man mean when he says the coupon is \"good until Sunday\"?",
+    "options": [
+      "The woman can use it until that day",
+      "It has an attractive design",
+      "It gives a bigger discount on Sunday",
+      "It is for a different store"
+    ],
+    "answer": "The woman can use it until that day",
+    "why": "Good movie berarti film yang bagus, tetapi untuk kupon atau tiket, good until berarti masih berlaku sampai waktu itu. Wanita itu bertanya \"Is it too old?\", dan pria itu menambahkan \"After that, our computer does not accept it.\" Jadi kupon itu bisa dipakai sampai hari Minggu.",
+    "whyWrong": {
+      "It has an attractive design": "Good memang bisa berarti bagus, misalnya \"a good design\". Tetapi gambar atau tampilan kupon tidak disebut. Pertanyaan wanita itu adalah \"Is it too old?\", bukan tentang desainnya.",
+      "It gives a bigger discount on Sunday": "Sunday memang disebut, jadi pilihan ini terlihat menggoda. Namun besar potongan harga tidak disebut, baik untuk hari Minggu maupun hari lain.",
+      "It is for a different store": "Toko lain tidak disebut. Wanita itu menunjukkan kuponnya di toko ini, dan pria itu tidak berkata bahwa ia salah toko. Kata \"No\" menjawab pertanyaan \"Is it too old?\"."
+    },
+    "listen": "l3:cw-sepatu-bot"
+  }
+]

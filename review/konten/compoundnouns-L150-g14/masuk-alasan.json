@@ -1,0 +1,63 @@
+[
+  {
+    "n": 1,
+    "h": "1035141214e90227",
+    "concept": "compoundnouns",
+    "format": "LISTEN",
+    "prompt": "Dengarkan, lalu pilih kalimat yang kamu dengar.",
+    "say": "This shop sells milk chocolate.",
+    "part": 2,
+    "options": [
+      "This shop sells chocolate milk.",
+      "This shop sells milk chocolate."
+    ],
+    "answer": "This shop sells milk chocolate.",
+    "context": "Di pusat kota, dua teman berdiri di depan sebuah toko.",
+    "why": "Urutan yang terdengar adalah milk lalu chocolate. Dalam kata benda majemuk (compound noun), benda utamanya biasanya di paling kanan. Jadi yang dijual adalah cokelat, yaitu cokelat yang dibuat dengan susu.",
+    "whyWrong": {
+      "This shop sells chocolate milk.": "Di sini milk ada di paling kanan, jadi bendanya adalah minuman susu dengan rasa cokelat. Kedua kata memang terdengar, tetapi urutannya di rekaman berbeda."
+    }
+  },
+  {
+    "n": 2,
+    "h": "de6d5b56aee17945",
+    "concept": "compoundnouns",
+    "format": "LISTEN",
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "say": "What is in the supply room?",
+    "part": 2,
+    "options": [
+      "It's on the second floor.",
+      "Pens and envelopes.",
+      "Yes, the room is very clean."
+    ],
+    "answer": "Pens and envelopes.",
+    "context": "Di kantor, seorang pegawai baru berbicara kepada rekannya.",
+    "why": "Supply room adalah kata benda majemuk (compound noun). Benda utamanya room (ruangan), dan supply (perlengkapan) menerangkan jenisnya: ruang perlengkapan. What is in menanyakan isinya, dan pena serta amplop adalah barang yang wajar disimpan di sana.",
+    "whyWrong": {
+      "It's on the second floor.": "Lantai dua menjawab pertanyaan where (di mana), yaitu letak ruangannya. Pertanyaannya memakai what (apa) dan menanyakan isi ruangan itu.",
+      "Yes, the room is very clean.": "Pertanyaan dengan what (apa) tidak dijawab dengan yes. Kata room terdengar lagi, tetapi kalimat ini membicarakan kebersihan ruangan, bukan isinya."
+    }
+  },
+  {
+    "n": 3,
+    "h": "dddc164c3322f0ee",
+    "concept": "compoundnouns",
+    "format": "LISTEN",
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "say": "Is Ms. Lee the sales manager?",
+    "part": 2,
+    "options": [
+      "The shoes are on sale.",
+      "No, she works in the training department.",
+      "The sale is on Friday."
+    ],
+    "answer": "No, she works in the training department.",
+    "context": "Di kantor, seorang tamu berbicara kepada petugas di meja depan.",
+    "why": "Sales manager adalah kata benda majemuk (compound noun): benda utamanya manager (manajer), dan sales (penjualan) menyebut bidangnya. No menyatakan bahwa itu bukan jabatan Ms. Lee, lalu training department (bagian pelatihan) menyebut tempat kerjanya.",
+    "whyWrong": {
+      "The shoes are on sale.": "On sale berarti sedang dijual dengan potongan harga. Bunyinya dekat dengan sales, tetapi kalimat ini tentang sepatu, bukan tentang pekerjaan Ms. Lee.",
+      "The sale is on Friday.": "The sale di sini adalah acara obral, dan kalimat ini memberi tahu harinya. Penanya ingin tahu jabatan seseorang, bukan jadwal obral."
+    }
+  }
+]

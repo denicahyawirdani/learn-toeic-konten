@@ -1,0 +1,226 @@
+[
+  {
+    "concept": "agreement",
+    "format": "LISTEN",
+    "diff": 940,
+    "part": 2,
+    "prompt": "Dengarkan, lalu pilih kalimat yang kamu dengar.",
+    "say": "The keys are on the front desk.",
+    "context": "Di hotel: seorang resepsionis berbicara dengan rekannya.",
+    "options": [
+      "The keys are on the front desk.",
+      "The key is on the front desk."
+    ],
+    "answer": "The keys are on the front desk.",
+    "why": "Terdengar keys dengan bunyi z di akhir, lalu are. Keys adalah subjek (subject, pelaku atau hal yang dibicarakan) yang jamak (plural, lebih dari satu), dan are adalah pasangannya.",
+    "whyWrong": {
+      "The key is on the front desk.": "Key is menyebut satu kunci: tunggal (singular, satu) dengan is. Bunyi is tidak terdengar sebelum on the front desk."
+    }
+  },
+  {
+    "concept": "agreement",
+    "format": "LISTEN",
+    "diff": 970,
+    "part": 2,
+    "prompt": "Dengarkan, lalu pilih kalimat yang kamu dengar.",
+    "say": "There is a chair in the hallway.",
+    "context": "Di gedung kantor: seorang petugas melaporkan keadaan lantai dua.",
+    "options": [
+      "There is a chair in the hallway.",
+      "There are chairs in the hallway."
+    ],
+    "answer": "There is a chair in the hallway.",
+    "why": "Sesudah there terdengar is, lalu a chair. Is mengikuti kata benda (noun) sesudahnya, yaitu a chair, yang tunggal (singular, satu). Jadi, di lorong ada satu kursi.",
+    "whyWrong": {
+      "There are chairs in the hallway.": "There are berpasangan dengan chairs yang jamak (plural, lebih dari satu). Bunyi are dan bunyi z di akhir chairs tidak terdengar."
+    }
+  },
+  {
+    "concept": "agreement",
+    "format": "LISTEN",
+    "diff": 1000,
+    "part": 2,
+    "prompt": "Dengarkan, lalu pilih kalimat yang kamu dengar.",
+    "say": "My neighbors drive to the office.",
+    "context": "Di halte bus: dua orang mengobrol tentang cara berangkat kerja.",
+    "options": [
+      "My neighbors drive to the office.",
+      "My neighbor drives to the office."
+    ],
+    "answer": "My neighbors drive to the office.",
+    "why": "Bunyi z terdengar di akhir neighbors, bukan di akhir drive. Neighbors adalah subjek (subject, pelaku atau hal yang dibicarakan) yang jamak (plural, lebih dari satu), jadi kata kerja (verb) drive dipakai tanpa -s.",
+    "whyWrong": {
+      "My neighbor drives to the office.": "Di pilihan ini -s menempel pada drives karena neighbor tunggal (singular, satu): satu tetangga. Kalimat yang terdengar tidak punya bunyi z di antara drive dan to."
+    }
+  },
+  {
+    "concept": "agreement",
+    "format": "LISTEN",
+    "diff": 1040,
+    "part": 2,
+    "prompt": "Dengarkan, lalu pilih kalimat yang kamu dengar.",
+    "say": "The shop on this street has a new sign.",
+    "context": "Di trotoar: dua orang membicarakan perubahan di lingkungan mereka.",
+    "options": [
+      "The shop on this street has a new sign.",
+      "The shops on this street have new signs."
+    ],
+    "answer": "The shop on this street has a new sign.",
+    "why": "Terdengar shop tanpa bunyi s di akhir, lalu has a new sign. Shop adalah subjek (subject, pelaku atau hal yang dibicarakan) yang tunggal (singular, satu), dan has adalah pasangannya.",
+    "whyWrong": {
+      "The shops on this street have new signs.": "Have berpasangan dengan shops yang jamak (plural, lebih dari satu). Artinya, ada beberapa toko dengan papan nama baru. Bunyi have tidak terdengar."
+    }
+  },
+  {
+    "concept": "agreement",
+    "format": "LISTEN",
+    "diff": 1080,
+    "part": 2,
+    "prompt": "Dengarkan, lalu pilih kalimat yang kamu dengar.",
+    "say": "The lists of names are on the table.",
+    "context": "Di ruang pendaftaran: seorang panitia berbicara kepada sukarelawan.",
+    "options": [
+      "The lists of names are on the table.",
+      "The list of names is on the table."
+    ],
+    "answer": "The lists of names are on the table.",
+    "why": "Terdengar lists, lalu are sesudah names. Inti subjek (subject, pelaku atau hal yang dibicarakan) adalah lists, yang jamak (plural, lebih dari satu), jadi kata kerja (verb)-nya are. Of names menerangkan isi daftar itu.",
+    "whyWrong": {
+      "The list of names is on the table.": "Is berpasangan dengan list yang tunggal (singular, satu), walaupun names di dekatnya jamak. Artinya, ada satu daftar. Bunyi is tidak terdengar sesudah names."
+    }
+  },
+  {
+    "concept": "agreement",
+    "format": "LISTEN",
+    "diff": 1130,
+    "part": 2,
+    "prompt": "Dengarkan, lalu pilih kalimat yang kamu dengar.",
+    "say": "The sheep in the photo is very small.",
+    "context": "Di kantor majalah: dua editor memilih gambar untuk sebuah artikel.",
+    "options": [
+      "The sheep in the photo is very small.",
+      "The sheep in the photo are very small."
+    ],
+    "answer": "The sheep in the photo is very small.",
+    "why": "Bentuk sheep (domba) sama untuk satu maupun banyak, jadi jumlahnya ditunjukkan kata kerja (verb). Yang terdengar sesudah photo adalah is, sehingga dombanya tunggal (singular, satu).",
+    "whyWrong": {
+      "The sheep in the photo are very small.": "Are membuat sheep dibaca sebagai jamak (plural, lebih dari satu): beberapa domba. Bunyi are tidak terdengar sesudah photo."
+    }
+  },
+  {
+    "concept": "agreement",
+    "format": "LISTEN",
+    "diff": 1180,
+    "part": 2,
+    "prompt": "Dengarkan, lalu pilih kalimat yang kamu dengar.",
+    "say": "A number of problems are surprising.",
+    "context": "Dalam rapat proyek: seorang manajer membahas sebuah laporan.",
+    "options": [
+      "A number of problems are surprising.",
+      "The number of problems is surprising."
+    ],
+    "answer": "A number of problems are surprising.",
+    "why": "Kalimat dibuka dengan a number of, dan sesudah problems terdengar are. A number of berarti \"sejumlah\", jadi yang dibicarakan adalah problems, yang jamak (plural, lebih dari satu): sejumlah masalahnya mengejutkan.",
+    "whyWrong": {
+      "The number of problems is surprising.": "The number of berarti \"jumlah dari\". Yang mengejutkan adalah angkanya, dan angka itu tunggal (singular, satu), jadi memakai is. Bunyi the di awal dan is sesudah problems tidak terdengar."
+    }
+  },
+  {
+    "concept": "agreement",
+    "format": "LISTEN",
+    "diff": 1215,
+    "part": 2,
+    "prompt": "Dengarkan, lalu pilih kalimat yang kamu dengar.",
+    "say": "The owner and chef is from Italy.",
+    "context": "Di sebuah restoran: seorang pelayan menjawab pertanyaan tamu.",
+    "options": [
+      "The owner and chef is from Italy.",
+      "The owner and the chef are from Italy."
+    ],
+    "answer": "The owner and chef is from Italy.",
+    "why": "Terdengar the satu kali, lalu is. Satu the untuk owner and chef bersama is menunjukkan satu orang dengan dua peran, jadi subjek (subject, pelaku atau hal yang dibicarakan) ini tunggal (singular, satu).",
+    "whyWrong": {
+      "The owner and the chef are from Italy.": "The diulang sebelum chef, sehingga pemilik dan koki adalah dua orang yang berbeda. Dua orang itu jamak (plural, lebih dari satu) dan memakai are. Bunyi are tidak terdengar."
+    }
+  },
+  {
+    "concept": "agreement",
+    "format": "LISTEN",
+    "diff": 990,
+    "part": 2,
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "say": "Are the reports on the shelf yours?",
+    "context": "Di kantor: seorang karyawan sedang merapikan ruang kerja.",
+    "options": [
+      "No, they belong to Anna.",
+      "Yes, he reports to me.",
+      "It's taller than the desk."
+    ],
+    "answer": "No, they belong to Anna.",
+    "why": "Are berpasangan dengan reports yang jamak (plural, lebih dari satu). \"No, they belong to Anna\" (bukan, itu milik Anna) menjawab soal kepemilikan, dan they merujuk pada the reports.",
+    "whyWrong": {
+      "Yes, he reports to me.": "Di sini reports adalah kata kerja (verb): \"ya, dia melapor kepada saya\". Bunyinya sama dengan reports (laporan-laporan), tetapi he tidak merujuk pada laporan.",
+      "It's taller than the desk.": "It's merujuk pada satu benda dan membahas tingginya, misalnya tinggi rak. Pertanyaannya tentang pemilik laporan."
+    }
+  },
+  {
+    "concept": "agreement",
+    "format": "LISTEN",
+    "diff": 1050,
+    "part": 2,
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "say": "Is everyone ready for the presentation?",
+    "context": "Di ruang konferensi: seorang manajer berbicara dengan asistennya.",
+    "options": [
+      "Everyone except Mark.",
+      "Yes, she liked the present.",
+      "It was ready last week."
+    ],
+    "answer": "Everyone except Mark.",
+    "why": "Everyone (setiap orang) memakai is karena dianggap tunggal (singular, satu) dalam tata bahasa, walaupun artinya banyak orang. \"Everyone except Mark\" (semuanya kecuali Mark) menjawab siapa yang sudah siap.",
+    "whyWrong": {
+      "Yes, she liked the present.": "Present di sini berarti hadiah: \"ya, dia menyukai hadiahnya\". Bunyinya mirip presentation, tetapi kesiapan orang-orang tidak dijawab.",
+      "It was ready last week.": "It merujuk pada benda, sedangkan everyone berarti orang. Was dan last week juga membahas minggu lalu, bukan keadaan sekarang."
+    }
+  },
+  {
+    "concept": "agreement",
+    "format": "LISTEN",
+    "diff": 1100,
+    "part": 2,
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "say": "Who has the keys to the storage room?",
+    "context": "Di gudang: seorang karyawan baru berbicara dengan rekannya.",
+    "options": [
+      "Both of the supervisors do.",
+      "It has two small windows.",
+      "Yes, they are."
+    ],
+    "answer": "Both of the supervisors do.",
+    "why": "Who sebagai subjek (subject, pelaku atau hal yang dibicarakan) pada umumnya memakai kata kerja (verb) bentuk tunggal (singular, satu), di sini has, walaupun jawabannya bisa lebih dari satu orang. \"Both of the supervisors do\" (kedua penyelia memegangnya) menyebut orangnya, dan do mengikuti supervisors yang jamak (plural, lebih dari satu).",
+    "whyWrong": {
+      "It has two small windows.": "Has diulang, tetapi it merujuk pada ruangan dan jendelanya. Who meminta orang, bukan gambaran ruangan.",
+      "Yes, they are.": "Yes cocok untuk pertanyaan ya atau tidak yang diawali are, sedangkan pertanyaan ini diawali who dan memakai has. Tidak ada orang yang disebut."
+    }
+  },
+  {
+    "concept": "agreement",
+    "format": "LISTEN",
+    "diff": 1140,
+    "part": 2,
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "say": "Does either of the elevators work?",
+    "context": "Di lobi gedung: seorang tamu berbicara dengan petugas keamanan.",
+    "options": [
+      "Yes, the one on the left does.",
+      "Yes, they work in sales.",
+      "No, she doesn't."
+    ],
+    "answer": "Yes, the one on the left does.",
+    "why": "Either of the elevators berarti \"salah satu dari kedua lift\". Either dipandang tunggal (singular, satu), jadi kata bantu (auxiliary verb) yang dipakai adalah does. \"Yes, the one on the left does\" (ya, yang di sebelah kiri berfungsi) menunjuk satu lift dan mengulang does.",
+    "whyWrong": {
+      "Yes, they work in sales.": "Work di sini berarti bekerja: \"ya, mereka bekerja di bagian penjualan\". They merujuk pada orang, sedangkan work di pertanyaan berarti berfungsi.",
+      "No, she doesn't.": "She merujuk pada seorang wanita, padahal yang ditanyakan adalah lift. Doesn't cocok dengan does, tetapi orang yang dirujuk tidak ada di pertanyaan."
+    }
+  }
+]

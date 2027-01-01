@@ -1,0 +1,656 @@
+[
+  {
+    "n": 1,
+    "h": "88799686328cf9dd",
+    "concept": "simplepresent",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: petugas gudang itu tidak bekerja pada hari Minggu.",
+    "options": [
+      "The warehouse clerk doesn't work on Sundays.",
+      "The warehouse clerk doesn't works on Sundays.",
+      "The warehouse clerk don't work on Sundays."
+    ],
+    "answer": "The warehouse clerk doesn't work on Sundays.",
+    "why": "Bandingkan \"The clerks don't work\" dan \"The clerk doesn't work\". Di sini petugasnya satu orang, jadi kata bantu (auxiliary) yang cocok adalah doesn't. Tanda -s sudah ada di doesn't, sehingga work tetap bentuk dasar (base form).",
+    "whyWrong": {
+      "The warehouse clerk doesn't works on Sundays.": "Works menggoda karena subjeknya (subject) satu orang, tetapi tanda -s sudah dibawa doesn't. Kata kerja (verb) sesudahnya tidak diberi -s lagi.",
+      "The warehouse clerk don't work on Sundays.": "Don't dipakai untuk I, you, we, they, atau subjek (subject) jamak (plural). \"The warehouse clerk\" adalah satu orang, sama dengan he atau she."
+    },
+    "context": "Di gudang: kepala regu menempelkan jadwal kerja di papan."
+  },
+  {
+    "n": 2,
+    "h": "eb7857b6e278f443",
+    "concept": "simplepresent",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: para tamu hotel tidak membayar parkir.",
+    "options": [
+      "The hotel guests don't pay for parking.",
+      "The hotel guests doesn't pay for parking.",
+      "The hotel guests don't pays for parking."
+    ],
+    "answer": "The hotel guests don't pay for parking.",
+    "why": "Bandingkan \"The guest doesn't pay\" dan \"The guests don't pay\". Tamunya banyak, sama dengan they, jadi kata bantu (auxiliary) yang cocok adalah don't, lalu pay dalam bentuk dasar (base form).",
+    "whyWrong": {
+      "The hotel guests doesn't pay for parking.": "Doesn't cocok untuk satu orang atau satu benda. Di sini \"guests\" berakhiran -s karena jamak (plural), jadi doesn't tidak sesuai dengan subjeknya (subject).",
+      "The hotel guests don't pays for parking.": "Pays menggoda karena \"guests\" juga berakhiran -s, padahal -s pada guests adalah tanda jamak (plural). Sesudah don't, kata kerja (verb) tidak diberi -s."
+    },
+    "context": "Di meja resepsionis: petugas baru membaca lembar informasi hotel."
+  },
+  {
+    "n": 3,
+    "h": "548a2753cd2a5601",
+    "concept": "simplepresent",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: kamu bertanya apakah pemasok itu mengirim barang setiap hari.",
+    "options": [
+      "Does the supplier deliver every day?",
+      "Does the supplier delivers every day?",
+      "Do the supplier deliver every day?"
+    ],
+    "answer": "Does the supplier deliver every day?",
+    "why": "Bandingkan \"The supplier delivers\" dan \"Does the supplier deliver?\". Saat menjadi pertanyaan, tanda -s pindah ke kata bantu (auxiliary) does di depan, dan deliver kembali ke bentuk dasar (base form).",
+    "whyWrong": {
+      "Does the supplier delivers every day?": "Delivers benar dalam kalimat pernyataan. Dalam pertanyaan ini -s jadi muncul dua kali, di Does dan di delivers, padahal cukup sekali.",
+      "Do the supplier deliver every day?": "Do cocok untuk you, we, they, atau subjek (subject) jamak (plural). \"The supplier\" di sini satu pemasok, jadi Do tidak sesuai."
+    },
+    "context": "Di dapur restoran: koki kepala menelepon bagian pembelian."
+  },
+  {
+    "n": 4,
+    "h": "d4b6618a3f5c1687",
+    "concept": "simplepresent",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: sistem ini tidak punya tombol cetak.",
+    "options": [
+      "The system doesn't have a print button.",
+      "The system doesn't has a print button.",
+      "The system don't have a print button."
+    ],
+    "answer": "The system doesn't have a print button.",
+    "why": "Bandingkan \"The system has a print button\" dan \"The system doesn't have a print button\". Has sudah memuat tanda tunggal (singular). Begitu ada doesn't, tanda itu pindah ke kata bantu (auxiliary), jadi kata kerjanya (verb) kembali ke bentuk dasar (base form) have.",
+    "whyWrong": {
+      "The system doesn't has a print button.": "Has memang pasangan \"the system\" dalam kalimat positif. Di sini doesn't sudah memuat tanda tunggal (singular), jadi has menandainya dua kali.",
+      "The system don't have a print button.": "Don't dipakai untuk I, you, we, they, atau subjek (subject) jamak (plural). \"The system\" satu benda, sama dengan it."
+    },
+    "context": "Di ruang IT: seorang pengguna melaporkan masalah pada aplikasi baru."
+  },
+  {
+    "n": 5,
+    "h": "b9060da6a5075b18",
+    "concept": "simplepresent",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: kamu bertanya kapan gudang itu buka.",
+    "options": [
+      "When does the warehouse open?",
+      "When the warehouse opens?",
+      "When does the warehouse opens?"
+    ],
+    "answer": "When does the warehouse open?",
+    "why": "Bandingkan \"The warehouse opens at six\" dan \"When does the warehouse open?\". Pertanyaan langsung dengan kata kerja (verb) biasa membutuhkan kata bantu (auxiliary) does sebelum subjek (subject), lalu kata kerjanya dalam bentuk dasar (base form).",
+    "whyWrong": {
+      "When the warehouse opens?": "Susunan ini mengikuti urutan bahasa Indonesia \"kapan gudang buka\". Dalam pertanyaan langsung bahasa Inggris, kata bantu (auxiliary) sebelum \"the warehouse\" masih kurang.",
+      "When does the warehouse opens?": "Kata bantu (auxiliary) does sudah membawa tanda -s untuk \"the warehouse\", jadi opens memberi tanda yang sama dua kali."
+    },
+    "context": "Di kantor ekspedisi: sopir truk menyusun rute untuk minggu depan."
+  },
+  {
+    "n": 6,
+    "h": "a1d9f2b4438e5066",
+    "concept": "simplepresent",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: petugas keamanan biasanya tidak memeriksa tas kecil.",
+    "options": [
+      "The guards don't usually inspect small bags.",
+      "The guards don't inspect usually small bags.",
+      "The guards usually don't inspects small bags."
+    ],
+    "answer": "The guards don't usually inspect small bags.",
+    "why": "Bandingkan \"The guards usually inspect bags\" dan \"The guards don't usually inspect bags\". Usually umumnya berdiri sebelum kata kerja utama (main verb), dan di kalimat negatif ini ia berada di antara don't dan inspect.",
+    "whyWrong": {
+      "The guards don't inspect usually small bags.": "Usually memotong hubungan antara inspect dan objek (object) \"small bags\". Kata keterangan (adverb) seperti ini umumnya tidak diletakkan di antara kata kerja (verb) dan objeknya.",
+      "The guards usually don't inspects small bags.": "Letak usually sebelum don't masih wajar, tetapi inspects tidak. Sesudah don't, kata kerja (verb) memakai bentuk dasar (base form) tanpa -s."
+    },
+    "context": "Di pintu masuk gedung perkantoran: seorang pengunjung membaca aturan keamanan."
+  },
+  {
+    "n": 7,
+    "h": "8fa71f03145599db",
+    "concept": "simplepresent",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: alat pemindai baru itu tidak berfungsi dengan baik.",
+    "options": [
+      "The new scanner doesn't work well.",
+      "The new scanner isn't work well.",
+      "The new scanner doesn't works well."
+    ],
+    "answer": "The new scanner doesn't work well.",
+    "why": "Bandingkan \"The scanner isn't new\" dan \"The scanner doesn't work\". New adalah kata sifat (adjective), jadi memakai be. Work adalah kata kerja (verb), jadi kalimat negatifnya memakai doesn't dan bentuk dasar (base form).",
+    "whyWrong": {
+      "The new scanner isn't work well.": "Isn't menggoda karena sama-sama berarti \"tidak\". Namun isn't tidak bisa langsung diikuti bentuk dasar (base form) seperti work.",
+      "The new scanner doesn't works well.": "Tanda -s untuk satu alat sudah dibawa doesn't. Works mengulang tanda itu sekali lagi."
+    },
+    "context": "Di ruang fotokopi: dua karyawan mencoba peralatan yang baru datang."
+  },
+  {
+    "n": 8,
+    "h": "e3a2a0f0e731ba9e",
+    "concept": "simplepresent",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: perancang dan editor itu tidak berbagi ruang kerja.",
+    "options": [
+      "The designer and the editor don't share an office.",
+      "The designer and the editor doesn't share an office.",
+      "The designer and the editor don't shares an office."
+    ],
+    "answer": "The designer and the editor don't share an office.",
+    "why": "Bandingkan \"The editor doesn't share an office\" dan \"The designer and the editor don't share an office\". Dua orang yang digabung dengan and menjadi they, jadi memakai don't, lalu bentuk dasar (base form) share.",
+    "whyWrong": {
+      "The designer and the editor doesn't share an office.": "Doesn't menggoda karena \"the editor\" yang paling dekat adalah satu orang. Namun subjeknya (subject) mencakup dua orang yang digabung dengan and.",
+      "The designer and the editor don't shares an office.": "Shares memakai -s seolah subjeknya (subject) he atau she. Selain itu, sesudah don't kata kerja (verb) memakai bentuk dasar (base form)."
+    },
+    "context": "Di kantor penerbit: bagian umum memperbarui denah ruangan."
+  },
+  {
+    "n": 9,
+    "h": "5f3412ba38a77e35",
+    "concept": "simplepresent",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: cabang kami tidak berbisnis pada hari libur nasional.",
+    "options": [
+      "Our branch doesn't do business on public holidays.",
+      "Our branch doesn't does business on public holidays.",
+      "Our branch doesn't business on public holidays."
+    ],
+    "answer": "Our branch doesn't do business on public holidays.",
+    "why": "Bandingkan \"Our branch does business\" dan \"Our branch doesn't do business\". Do business berarti berbisnis, dan do di situ kata kerja utama (main verb). Kalimat negatif tetap membutuhkan doesn't, lalu do dalam bentuk dasar (base form).",
+    "whyWrong": {
+      "Our branch doesn't does business on public holidays.": "Does menggoda karena subjeknya (subject) satu cabang. Tanda tunggal (singular) itu sudah ada di doesn't, jadi does menandainya dua kali.",
+      "Our branch doesn't business on public holidays.": "Doesn't adalah kata bantu (auxiliary), jadi masih perlu kata kerja utama (main verb). Business adalah kata benda (noun), jadi tidak bisa mengisi tempat itu."
+    },
+    "context": "Di kantor cabang: manajer menyiapkan pengumuman untuk pelanggan."
+  },
+  {
+    "n": 10,
+    "h": "0869b4df66483bfc",
+    "concept": "simplepresent",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: kamu bertanya apakah para peserta pelatihan selalu memakai tanda pengenal.",
+    "options": [
+      "Do the trainees always wear a badge?",
+      "Do always the trainees wear a badge?",
+      "Do the trainees always wears a badge?"
+    ],
+    "answer": "Do the trainees always wear a badge?",
+    "why": "Bandingkan \"The trainees always wear a badge\" dan \"Do the trainees always wear a badge?\". Pertanyaannya dibuat dengan menaruh Do sebelum subjek (subject). Always tetap di tempatnya, sebelum kata kerja utama (main verb) wear.",
+    "whyWrong": {
+      "Do always the trainees wear a badge?": "Always memisahkan Do dari subjek (subject) \"the trainees\". Dalam pertanyaan seperti ini, subjek umumnya langsung mengikuti kata bantu (auxiliary).",
+      "Do the trainees always wears a badge?": "Letak always sudah wajar, tetapi wears memakai -s. Subjeknya (subject) jamak (plural), dan sesudah Do kata kerja (verb) memakai bentuk dasar (base form)."
+    },
+    "context": "Di pabrik: petugas keselamatan berbicara dengan koordinator pelatihan."
+  },
+  {
+    "n": 11,
+    "h": "6ac189bf16aa2791",
+    "concept": "simplepresent",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: kantor cabang itu tidak ramai pada pagi hari.",
+    "options": [
+      "The branch isn't busy in the morning.",
+      "The branch doesn't busy in the morning.",
+      "The branch doesn't is busy in the morning."
+    ],
+    "answer": "The branch isn't busy in the morning.",
+    "why": "Bandingkan \"The branch doesn't open early\" dan \"The branch isn't busy\". Open adalah kata kerja (verb), jadi memakai doesn't. Busy adalah kata sifat (adjective) yang menerangkan keadaan, jadi memakai be dalam bentuk negatif, isn't.",
+    "whyWrong": {
+      "The branch doesn't busy in the morning.": "Doesn't perlu diikuti kata kerja (verb) bentuk dasar (base form). Busy adalah kata sifat (adjective), jadi susunan ini kehilangan kata kerja.",
+      "The branch doesn't is busy in the morning.": "Kalimat ini menumpuk doesn't dan is. Be membentuk kalimat negatifnya sendiri dengan not, tanpa bantuan does."
+    },
+    "context": "Di bank: seorang petugas memberi saran kepada nasabah lewat telepon."
+  },
+  {
+    "n": 12,
+    "h": "72b2c634a084dba5",
+    "concept": "simplepresent",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: manajer itu berbicara bahasa Jepang, tetapi para asistennya tidak.",
+    "options": [
+      "The manager speaks Japanese, but her assistants don't.",
+      "The manager speaks Japanese, but her assistants doesn't.",
+      "The manager speaks Japanese, but her assistants aren't."
+    ],
+    "answer": "The manager speaks Japanese, but her assistants don't.",
+    "why": "Bagian kedua adalah singkatan dari \"her assistants don't speak Japanese\". Speak adalah kata kerja (verb) biasa, jadi singkatannya memakai do, dan \"assistants\" jamak (plural), jadi bentuknya don't.",
+    "whyWrong": {
+      "The manager speaks Japanese, but her assistants doesn't.": "Doesn't menggoda karena \"the manager\" di bagian pertama satu orang. Bagian kedua punya subjek (subject) sendiri, \"her assistants\", yang jamak (plural).",
+      "The manager speaks Japanese, but her assistants aren't.": "Aren't adalah bentuk be, sedangkan bagian pertama memakai kata kerja (verb) speaks. Yang disingkat adalah kegiatan berbicara, jadi be tidak bisa menggantikannya."
+    },
+    "context": "Di ruang rapat: tim menyiapkan kunjungan tamu dari Osaka."
+  },
+  {
+    "n": 13,
+    "h": "c418fe77057928af",
+    "concept": "simplepresent",
+    "format": "WHY",
+    "prompt": "Kenapa \"The driver doesn't start before six\" memakai doesn't, bukan don't?",
+    "options": [
+      "Karena the driver adalah satu orang, sama dengan he atau she",
+      "Karena kalimatnya menyebut jam",
+      "Karena start adalah kata kerja (verb) yang pendek"
+    ],
+    "answer": "Karena the driver adalah satu orang, sama dengan he atau she",
+    "why": "Bandingkan \"The drivers don't start\" dan \"The driver doesn't start\". Untuk subjek (subject) tunggal (singular) orang ketiga (third person singular) seperti the driver, kata bantu (auxiliary) do menjadi does, lalu ditambah not: doesn't.",
+    "whyWrong": {
+      "Karena kalimatnya menyebut jam": "\"Before six\" memberi keterangan waktu. Jam tidak menentukan pilihan don't atau doesn't.",
+      "Karena start adalah kata kerja (verb) yang pendek": "Panjang kata kerja (verb) tidak berpengaruh. Kata yang sama, start, juga bisa dipakai sesudah don't."
+    },
+    "context": "Di terminal bus: pengawas menjelaskan jam kerja kepada karyawan baru."
+  },
+  {
+    "n": 14,
+    "h": "c620fa1c72f732d6",
+    "concept": "simplepresent",
+    "format": "WHY",
+    "prompt": "Kenapa \"The engineers don't work at night\" memakai don't, bukan doesn't?",
+    "options": [
+      "Karena the engineers lebih dari satu orang, sama dengan they",
+      "Karena kejadiannya berlangsung pada malam hari",
+      "Karena work tidak punya bentuk berakhiran -s"
+    ],
+    "answer": "Karena the engineers lebih dari satu orang, sama dengan they",
+    "why": "Bandingkan \"The engineer doesn't work\" dan \"The engineers don't work\". Akhiran -s pada engineers menandakan jamak (plural), jadi kata bantunya (auxiliary) sama dengan yang dipakai they: don't.",
+    "whyWrong": {
+      "Karena kejadiannya berlangsung pada malam hari": "\"At night\" menerangkan waktu kerja. Siang atau malam, bentuk kata bantu (auxiliary) tidak berubah.",
+      "Karena work tidak punya bentuk berakhiran -s": "Work punya bentuk works, misalnya \"She works\". Jadi pernyataan di pilihan ini keliru."
+    },
+    "context": "Di pabrik: manajer operasional menyusun giliran kerja."
+  },
+  {
+    "n": 15,
+    "h": "31d93df5f03fb90a",
+    "concept": "simplepresent",
+    "format": "WHY",
+    "prompt": "Kenapa \"The bank closes at four every day\" memakai closes, bukan closed?",
+    "options": [
+      "Karena kalimat itu menyatakan jadwal yang berulang",
+      "Karena bank itu sudah tutup kemarin",
+      "Karena the bank berjumlah lebih dari satu"
+    ],
+    "answer": "Karena kalimat itu menyatakan jadwal yang berulang",
+    "why": "Bandingkan \"The bank closed at four yesterday\" dan \"The bank closes at four every day\". Yang pertama bercerita tentang satu kejadian kemarin. Yang kedua menyatakan kebiasaan dengan every day, jadi memakai simple present (waktu sekarang).",
+    "whyWrong": {
+      "Karena bank itu sudah tutup kemarin": "Kalimatnya tidak menyebut kemarin. Kalau yang dimaksud kejadian kemarin, bentuk lampau (simple past) closed yang cocok.",
+      "Karena the bank berjumlah lebih dari satu": "\"The bank\" adalah satu bank. Jumlah bank juga tidak menjelaskan beda closes dan closed, karena keduanya bisa dipakai untuk satu bank."
+    },
+    "context": "Di lobi: seorang tamu bertanya tentang layanan di sekitar hotel."
+  },
+  {
+    "n": 16,
+    "h": "016cbc99a7e2c396",
+    "concept": "simplepresent",
+    "format": "WHY",
+    "prompt": "Kenapa \"The shop doesn't sell maps\" memakai sell, bukan sells?",
+    "options": [
+      "Karena tanda -s untuk the shop sudah ada di doesn't",
+      "Karena maps adalah kata benda (noun) jamak (plural)",
+      "Karena the shop dianggap jamak (plural)"
+    ],
+    "answer": "Karena tanda -s untuk the shop sudah ada di doesn't",
+    "why": "Bandingkan \"The shop sells maps\" dan \"The shop doesn't sell maps\". Tanda tunggal (singular) cukup muncul sekali. Kalau sudah ada doesn't, tanda itu berada di kata bantu (auxiliary), sehingga sell kembali ke bentuk dasar (base form).",
+    "whyWrong": {
+      "Karena maps adalah kata benda (noun) jamak (plural)": "Maps memang kata benda (noun) jamak (plural), tetapi ia objek (object). Bentuk kata kerja (verb) tidak mengikuti objeknya.",
+      "Karena the shop dianggap jamak (plural)": "\"The shop\" adalah satu toko, jadi tunggal (singular). Buktinya kalimat itu memakai doesn't, bukan don't."
+    },
+    "context": "Di bandara: seorang wisatawan bertanya di meja informasi."
+  },
+  {
+    "n": 17,
+    "h": "65a752611b1bb204",
+    "concept": "simplepresent",
+    "format": "WHY",
+    "prompt": "Kenapa \"Do the new printers use less ink?\" memakai Do, bukan Does?",
+    "options": [
+      "Karena -s pada printers menandakan jamak (plural), sama dengan they",
+      "Karena less ink adalah jumlah yang sedikit",
+      "Karena new membuat pertanyaannya lebih sopan"
+    ],
+    "answer": "Karena -s pada printers menandakan jamak (plural), sama dengan they",
+    "why": "Akhiran -s punya dua tugas yang berbeda. Pada kata benda (noun) seperti printers, -s berarti lebih dari satu. Pada kata kerja (verb) seperti uses, -s muncul untuk he, she, atau it. Karena the new printers sama dengan they, pertanyaannya memakai Do.",
+    "whyWrong": {
+      "Karena less ink adalah jumlah yang sedikit": "\"Less ink\" adalah objek (object) dari use. Banyak sedikitnya tinta tidak memengaruhi kata bantu (auxiliary) di awal pertanyaan.",
+      "Karena new membuat pertanyaannya lebih sopan": "New menerangkan bahwa alatnya baru. Tingkat kesopanan tidak menentukan pilihan Do atau Does."
+    },
+    "context": "Di toko peralatan kantor: seorang pembeli membandingkan beberapa model."
+  },
+  {
+    "n": 18,
+    "h": "36c6a52057bb4522",
+    "concept": "simplepresent",
+    "format": "WHY",
+    "prompt": "Kenapa \"The manager and the secretary arrive early\" memakai arrive, bukan arrives?",
+    "options": [
+      "Karena dua orang yang digabung dengan and sama dengan they",
+      "Karena early membuat kata kerjanya (verb) kembali ke bentuk dasar (base form)",
+      "Karena kata kerja (verb) mengikuti the secretary yang paling dekat"
+    ],
+    "answer": "Karena dua orang yang digabung dengan and sama dengan they",
+    "why": "Bandingkan \"The secretary arrives early\" dan \"The manager and the secretary arrive early\". Pada kalimat kedua yang datang dua orang, jadi subjeknya (subject) jamak (plural) dan kata kerja (verb) arrive tidak memakai -s.",
+    "whyWrong": {
+      "Karena early membuat kata kerjanya (verb) kembali ke bentuk dasar (base form)": "Early adalah kata keterangan (adverb) waktu. \"The secretary arrives early\" juga memakai early, tetapi kata kerjanya (verb) tetap berakhiran -s.",
+      "Karena kata kerja (verb) mengikuti the secretary yang paling dekat": "Kalau mengikuti \"the secretary\" saja, yang satu orang, kata kerjanya (verb) justru akan memakai -s: arrives. Jadi alasan ini bertentangan dengan kalimatnya."
+    },
+    "context": "Di kantor: petugas kebersihan bertanya siapa yang datang lebih dulu."
+  },
+  {
+    "n": 19,
+    "h": "61ed6e8f2b1e595c",
+    "concept": "simplepresent",
+    "format": "WHY",
+    "prompt": "Kenapa \"The clerk doesn't have a key\" memakai have, padahal kalimat positifnya \"The clerk has a key\"?",
+    "options": [
+      "Karena sesudah doesn't kata kerja (verb) memakai bentuk dasar (base form)",
+      "Karena petugasnya lebih dari satu dalam kalimat negatif",
+      "Karena have menandakan kejadian yang sudah lewat"
+    ],
+    "answer": "Karena sesudah doesn't kata kerja (verb) memakai bentuk dasar (base form)",
+    "why": "Has adalah have yang sudah diberi tanda tunggal (singular). Dalam kalimat negatif, tanda itu pindah ke doesn't, seperti \"works\" menjadi \"doesn't work\". Karena itu \"has\" menjadi \"doesn't have\".",
+    "whyWrong": {
+      "Karena petugasnya lebih dari satu dalam kalimat negatif": "Jumlah petugasnya sama di kedua kalimat, yaitu satu orang. Bentuk negatif tidak mengubah jumlah subjek (subject).",
+      "Karena have menandakan kejadian yang sudah lewat": "Kedua kalimat membicarakan keadaan sekarang. Have di sini juga bukan bentuk lampau (simple past), yang ejaannya had."
+    },
+    "context": "Di gudang arsip: seorang staf mencari cara membuka lemari dokumen."
+  },
+  {
+    "n": 20,
+    "h": "29e4de435c7cfe6d",
+    "concept": "simplepresent",
+    "format": "WHY",
+    "prompt": "Kenapa usually ada sesudah are di \"The rooms are usually quiet\", tetapi sebelum leave di \"The guests usually leave early\"?",
+    "options": [
+      "Karena usually umumnya ada sesudah be, tetapi sebelum kata kerja utama (main verb) lain",
+      "Karena rooms adalah benda, sedangkan guests adalah orang",
+      "Karena quiet lebih penting daripada early"
+    ],
+    "answer": "Karena usually umumnya ada sesudah be, tetapi sebelum kata kerja utama (main verb) lain",
+    "why": "Kedua kalimat sama-sama menyatakan kebiasaan, tetapi yang satu memakai be (are) dan yang lain memakai kata kerja (verb) leave. Kata keterangan frekuensi (adverb of frequency) seperti usually umumnya mengikuti be dan mendahului kata kerja lain.",
+    "whyWrong": {
+      "Karena rooms adalah benda, sedangkan guests adalah orang": "Benda atau orang tidak menentukan letak usually. Misalnya, \"The guests are usually quiet\" membicarakan orang, tetapi usually tetap ada sesudah are.",
+      "Karena quiet lebih penting daripada early": "Tidak ada kata yang dianggap lebih penting di sini. Arti quiet dan early tidak memengaruhi letak usually."
+    },
+    "context": "Di hotel: manajer membaca ulasan yang ditulis para tamu."
+  },
+  {
+    "n": 21,
+    "h": "efd716ec051a2a12",
+    "concept": "simplepresent",
+    "format": "WHY",
+    "prompt": "Kenapa \"The scanner isn't expensive\" memakai isn't, tetapi \"The scanner doesn't work\" memakai doesn't?",
+    "options": [
+      "Karena expensive adalah kata sifat (adjective), sedangkan work adalah kata kerja (verb)",
+      "Karena isn't lebih sopan daripada doesn't",
+      "Karena kalimat pertama tunggal (singular), sedangkan kalimat kedua jamak (plural)"
+    ],
+    "answer": "Karena expensive adalah kata sifat (adjective), sedangkan work adalah kata kerja (verb)",
+    "why": "Kalimat positifnya sudah menunjukkan bedanya: \"The scanner is expensive\" memakai be, sedangkan \"The scanner works\" tidak. Be membentuk negatifnya sendiri menjadi isn't. Kata kerja (verb) biasa seperti work meminjam doesn't.",
+    "whyWrong": {
+      "Karena isn't lebih sopan daripada doesn't": "Keduanya sama-sama netral. Kesopanan tidak bisa menjelaskan kenapa \"The scanner isn't work\" salah.",
+      "Karena kalimat pertama tunggal (singular), sedangkan kalimat kedua jamak (plural)": "Subjek (subject) kedua kalimat sama, yaitu \"the scanner\", satu alat. Keduanya tunggal (singular), jadi bedanya bukan pada jumlah."
+    },
+    "context": "Di rapat pembelian: tim membahas alat yang sedang dicoba."
+  },
+  {
+    "n": 22,
+    "h": "e524550156515758",
+    "concept": "simplepresent",
+    "format": "WHY",
+    "prompt": "Kenapa ada does dan do sekaligus di \"What does the technician do on Mondays?\"?",
+    "options": [
+      "Karena does adalah kata bantu (auxiliary), sedangkan do adalah kata kerja utama (main verb)",
+      "Karena do mengulang does supaya pertanyaannya lebih tegas",
+      "Karena does untuk the technician dan do untuk Mondays"
+    ],
+    "answer": "Karena does adalah kata bantu (auxiliary), sedangkan do adalah kata kerja utama (main verb)",
+    "why": "Bandingkan dengan \"What does the technician repair?\". Does membentuk pertanyaan, dan repair menyebut kegiatannya. Dalam kalimat ini tempat repair diisi do yang berarti \"mengerjakan\", jadi keduanya punya tugas yang berbeda.",
+    "whyWrong": {
+      "Karena do mengulang does supaya pertanyaannya lebih tegas": "Do di sini bukan pengulangan untuk penegasan. Kalau do dihapus, \"What does the technician on Mondays?\" menjadi kalimat yang tidak lengkap.",
+      "Karena does untuk the technician dan do untuk Mondays": "\"On Mondays\" adalah keterangan waktu, bukan subjek (subject). Kata do tidak menyesuaikan diri dengan nama hari."
+    },
+    "context": "Di bengkel perusahaan: karyawan magang mempelajari pembagian tugas."
+  },
+  {
+    "n": 23,
+    "h": "6e84e7f01d111d3b",
+    "concept": "simplepresent",
+    "format": "WHY",
+    "prompt": "Kenapa \"My colleagues drive to work, but my manager doesn't\" memakai doesn't, bukan don't?",
+    "options": [
+      "Karena bagian sesudah but punya subjek (subject) sendiri, yaitu my manager",
+      "Karena doesn't mengikuti my colleagues di awal kalimat",
+      "Karena sesudah but bentuk negatifnya adalah doesn't"
+    ],
+    "answer": "Karena bagian sesudah but punya subjek (subject) sendiri, yaitu my manager",
+    "why": "Bagian kedua adalah singkatan dari \"my manager doesn't drive to work\". Kata bantu (auxiliary) mengikuti subjek (subject) di bagiannya sendiri. My manager adalah satu orang, jadi bentuknya doesn't.",
+    "whyWrong": {
+      "Karena doesn't mengikuti my colleagues di awal kalimat": "\"My colleagues\" jamak (plural), sama dengan they. Kalau kata bantunya (auxiliary) mengikuti kata itu, bentuknya justru don't.",
+      "Karena sesudah but bentuk negatifnya adalah doesn't": "But menghubungkan dua bagian yang berlawanan. Misalnya, \"She drives to work, but they don't\" memakai don't sesudah but."
+    },
+    "context": "Di kantin kantor: dua karyawan mengobrol tentang perjalanan pagi."
+  },
+  {
+    "n": 24,
+    "h": "a90da688bb9c0ab6",
+    "concept": "simplepresent",
+    "format": "WHY",
+    "prompt": "Kenapa try menjadi tries di \"She tries new software\", tetapi pay menjadi pays di \"She pays the bill\"?",
+    "options": [
+      "Karena huruf sebelum y pada try adalah konsonan (consonant), sedangkan pada pay adalah vokal (vowel)",
+      "Karena software tunggal (singular), sedangkan bill jamak (plural)",
+      "Karena tries adalah bentuk lampau (simple past), sedangkan pays bentuk sekarang"
+    ],
+    "answer": "Karena huruf sebelum y pada try adalah konsonan (consonant), sedangkan pada pay adalah vokal (vowel)",
+    "why": "Lihat huruf sebelum y. Pada try ada r, konsonan (consonant), jadi y berubah menjadi i lalu ditambah -es: tries. Pada pay ada a, vokal (vowel), jadi cukup ditambah -s: pays. Pola yang sama terlihat pada carries dan stays.",
+    "whyWrong": {
+      "Karena software tunggal (singular), sedangkan bill jamak (plural)": "\"The bill\" adalah satu tagihan, jadi bukan jamak (plural). Lagi pula ejaan kata kerja (verb) tidak mengikuti objek (object) sesudahnya.",
+      "Karena tries adalah bentuk lampau (simple past), sedangkan pays bentuk sekarang": "Kedua kalimat sama-sama memakai simple present (waktu sekarang). Bentuk lampau (simple past) dari try adalah tried, bukan tries."
+    },
+    "context": "Di kelas bahasa Inggris kantor: peserta membaca contoh kalimat di layar."
+  },
+  {
+    "n": 25,
+    "h": "33adeec04902aa3b",
+    "concept": "simplepresent",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"The technician fixs the machines every week.\"",
+    "options": [
+      "The technician",
+      "fixs",
+      "the machines",
+      "every week"
+    ],
+    "answer": "fixs",
+    "why": "Bandingkan repairs dan fixes. Kata kerja (verb) yang berakhir dengan bunyi mendesis seperti x, s, sh, atau ch umumnya ditambah -es supaya mudah diucapkan. Jadi fix menjadi fixes.",
+    "whyWrong": {
+      "The technician": "\"The technician\" adalah subjek (subject) satu orang dan sudah ditulis dengan benar.",
+      "the machines": "\"The machines\" adalah objek (object) jamak (plural), dan akhiran -s-nya wajar karena mesinnya lebih dari satu.",
+      "every week": "\"Every week\" diikuti kata benda (noun) tunggal (singular), dan cocok untuk menyatakan kebiasaan."
+    },
+    "context": "Di ruang produksi: catatan perawatan ditempel di dinding."
+  },
+  {
+    "n": 26,
+    "h": "40cde1349b43c961",
+    "concept": "simplepresent",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"The hotel haves a large parking area.\"",
+    "options": [
+      "The hotel",
+      "haves",
+      "a large",
+      "parking area"
+    ],
+    "answer": "haves",
+    "why": "Bandingkan \"The hotel needs\" dan \"The hotel has\". Kata kerja (verb) umumnya cukup ditambah -s, tetapi have punya bentuk khusus untuk he, she, dan it, yaitu has. Bentuk haves tidak dipakai sebagai kata kerja.",
+    "whyWrong": {
+      "The hotel": "\"The hotel\" adalah subjek (subject) satu tempat, sama dengan it, dan penulisannya benar.",
+      "a large": "\"A large\" cocok karena area parkirnya satu dan kata berikutnya bisa dihitung (countable).",
+      "parking area": "\"Parking area\" adalah gabungan kata benda (noun) yang wajar untuk tempat parkir."
+    },
+    "context": "Di agen perjalanan: seorang staf menulis keterangan untuk brosur."
+  },
+  {
+    "n": 27,
+    "h": "736509a837b53329",
+    "concept": "simplepresent",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"The assistant gos to the post office every morning.\"",
+    "options": [
+      "The assistant",
+      "gos",
+      "to the post office",
+      "every morning"
+    ],
+    "answer": "gos",
+    "why": "Bandingkan \"She walks\" dan \"She goes\". Go berakhir dengan huruf o dan untuk he, she, atau it ditambah -es, bukan -s saja. Ejaan yang benar adalah goes, sama polanya dengan do menjadi does.",
+    "whyWrong": {
+      "The assistant": "\"The assistant\" adalah subjek (subject) satu orang, dan penulisannya sudah benar.",
+      "to the post office": "\"To\" menunjukkan arah tujuan, jadi \"to the post office\" sudah wajar.",
+      "every morning": "\"Every morning\" menandai kebiasaan, dan morning memang tunggal (singular) sesudah every."
+    },
+    "context": "Di kantor hukum: kepala bagian menulis daftar tugas harian."
+  },
+  {
+    "n": 28,
+    "h": "b33f3af114d3667f",
+    "concept": "simplepresent",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"The courier carrys small packages to our customers.\"",
+    "options": [
+      "The courier",
+      "carrys",
+      "small packages",
+      "to our customers"
+    ],
+    "answer": "carrys",
+    "why": "Bandingkan stay menjadi stays dan carry menjadi carries. Pada carry, huruf sebelum y adalah r, konsonan (consonant), jadi y berubah menjadi i lalu ditambah -es.",
+    "whyWrong": {
+      "The courier": "\"The courier\" adalah subjek (subject) satu orang, dan penulisannya sudah benar.",
+      "small packages": "\"Packages\" jamak (plural) dengan -s biasa karena kata dasarnya berakhir dengan e, jadi ejaannya benar.",
+      "to our customers": "\"To our customers\" menunjukkan penerima barang, dan \"customers\" wajar dalam bentuk jamak (plural)."
+    },
+    "context": "Di perusahaan pengiriman: seorang staf menyusun profil layanan."
+  },
+  {
+    "n": 29,
+    "h": "8085a0194e0753cf",
+    "concept": "simplepresent",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"The guards lock always the main doors at midnight.\"",
+    "options": [
+      "The guards",
+      "lock always",
+      "the main doors",
+      "at midnight"
+    ],
+    "answer": "lock always",
+    "why": "Bandingkan \"The guards always lock the doors\" dengan kalimat ini. Kata keterangan frekuensi (adverb of frequency) seperti always umumnya berdiri sebelum kata kerja utama (main verb), bukan di antara kata kerja dan objeknya (object). Urutannya menjadi always lock.",
+    "whyWrong": {
+      "The guards": "\"The guards\" adalah subjek (subject) jamak (plural), dan penulisannya sudah benar.",
+      "the main doors": "\"The main doors\" adalah objek (object) yang wajar, dengan main sebelum kata benda (noun) doors.",
+      "at midnight": "\"At\" cocok untuk titik waktu seperti midnight, dan letaknya di akhir kalimat sudah wajar."
+    },
+    "context": "Di gedung perkantoran: pengelola menulis panduan keamanan."
+  },
+  {
+    "n": 30,
+    "h": "b65c28d4a4389073",
+    "concept": "simplepresent",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"The sales team meets every Mondays in the small conference room.\"",
+    "options": [
+      "The sales team",
+      "meets",
+      "every Mondays",
+      "in the small conference room"
+    ],
+    "answer": "every Mondays",
+    "why": "Bandingkan \"on Mondays\" dan \"every Monday\". Keduanya menyatakan kebiasaan mingguan, tetapi every melihat harinya satu per satu, jadi diikuti kata benda (noun) tunggal (singular): every Monday.",
+    "whyWrong": {
+      "The sales team": "\"The sales team\" adalah nama tim penjualan yang lazim, dan di sini diperlakukan sebagai satu kelompok.",
+      "meets": "\"Meets\" berakhiran -s karena subjeknya (subject) satu kelompok, dan cocok untuk kegiatan rutin.",
+      "in the small conference room": "\"In\" cocok untuk kegiatan di dalam ruangan, dan urutan kata sesudahnya sudah wajar."
+    },
+    "context": "Di kantor: sekretaris memesan ruangan untuk beberapa tim."
+  },
+  {
+    "n": 31,
+    "h": "08084a76436ad576",
+    "concept": "simplepresent",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"The company paies its suppliers at the end of each month.\"",
+    "options": [
+      "The company",
+      "paies",
+      "its suppliers",
+      "at the end of each month"
+    ],
+    "answer": "paies",
+    "why": "Bandingkan try menjadi tries dan pay menjadi pays. Perubahan y menjadi i terjadi bila huruf sebelumnya konsonan (consonant). Pada pay, huruf sebelum y adalah a, vokal (vowel), jadi y tetap dan cukup ditambah -s.",
+    "whyWrong": {
+      "The company": "\"The company\" adalah subjek (subject) satu perusahaan, sama dengan it, dan penulisannya benar.",
+      "its suppliers": "\"Its\" menunjukkan milik perusahaan itu dan memang ditulis tanpa apostrof. \"Suppliers\" wajar dalam bentuk jamak (plural).",
+      "at the end of each month": "\"At the end of\" adalah susunan yang lazim, dan each diikuti month yang tunggal (singular)."
+    },
+    "context": "Di bagian keuangan: karyawan baru membaca ringkasan prosedur."
+  },
+  {
+    "n": 32,
+    "h": "ad1184e3507c176c",
+    "concept": "simplepresent",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"The old printer make's a loud noise in the morning.\"",
+    "options": [
+      "The old printer",
+      "make's",
+      "a loud noise",
+      "in the morning"
+    ],
+    "answer": "make's",
+    "why": "Bandingkan \"the printer's cover\" dan \"the printer makes a noise\". Apostrof + s pada kata benda (noun) bisa menunjukkan milik. Akhiran -s pada kata kerja (verb) untuk he, she, atau it ditulis langsung tanpa apostrof: makes.",
+    "whyWrong": {
+      "The old printer": "\"The old printer\" adalah subjek (subject) satu alat, dengan old sebelum kata benda (noun), jadi susunannya benar.",
+      "a loud noise": "\"A loud noise\" adalah objek (object) tunggal (singular) yang wajar, lengkap dengan artikel (article) a.",
+      "in the morning": "\"In the morning\" adalah keterangan waktu yang lazim untuk pagi hari."
+    },
+    "context": "Di ruang administrasi: seorang staf menulis laporan kerusakan."
+  },
+  {
+    "n": 33,
+    "h": "22ecba22b0b269ee",
+    "concept": "simplepresent",
+    "format": "TYPE",
+    "prompt": "Ketik satu kata: bentuk simple present (waktu sekarang) dari kata kerja (verb) rely yang tepat. \"The restaurant ____ on local farms for fresh vegetables.\"",
+    "answer": "relies",
+    "why": "Bandingkan \"The restaurants rely\" dan \"The restaurant relies\". Subjeknya (subject) satu restoran, sama dengan it, jadi kata kerja (verb) diberi akhiran -s/-es. Huruf sebelum y pada rely adalah l, konsonan (consonant), jadi y berubah menjadi i lalu ditambah -es.",
+    "context": "Di majalah bisnis: seorang penulis menyusun artikel tentang usaha kuliner."
+  },
+  {
+    "n": 34,
+    "h": "f4d8c54839fa4797",
+    "concept": "simplepresent",
+    "format": "TYPE",
+    "prompt": "Ketik satu kata (huruf awal d) untuk melengkapi jawaban singkat. \"Does the museum sell postcards?\" \"Yes, it ____.\"",
+    "answer": "does",
+    "why": "Jawaban singkat mengulang kata bantu (auxiliary) dari pertanyaannya. Pertanyaannya memakai Does untuk the museum, dan jawabannya memakai it yang juga tunggal (singular), jadi \"Yes, it does\". Bandingkan dengan \"Is the museum open?\" yang dijawab \"Yes, it is\".",
+    "context": "Di meja informasi: seorang wisatawan bertanya kepada petugas."
+  },
+  {
+    "n": 35,
+    "h": "7dc4d2693b9aa624",
+    "concept": "simplepresent",
+    "format": "TYPE",
+    "prompt": "Ketik satu kata kerja (verb), 2 huruf, supaya kalimat ini berarti pabrik itu tidak berbisnis dengan perusahaan asing. \"The factory doesn't ____ business with foreign companies.\"",
+    "answer": "do",
+    "why": "Bandingkan \"The factory does business\" dan \"The factory doesn't do business\". Dalam kalimat negatif, doesn't sudah membawa bentuk -s untuk subjek tunggal (singular). Kata kerja utama (main verb) sesudahnya memakai bentuk dasar (base form), jadi do.",
+    "context": "Di pameran dagang: seorang pengunjung bertanya tentang sebuah pabrik."
+  }
+]

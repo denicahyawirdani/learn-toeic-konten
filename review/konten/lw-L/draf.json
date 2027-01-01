@@ -1,0 +1,182 @@
+[
+  {
+    "concept": "linkingwords",
+    "format": "LISTEN",
+    "diff": 1060,
+    "prompt": "What does the man say about the office on River Street?",
+    "options": [
+      "It has large rooms, but it is expensive.",
+      "It has small rooms, but it is cheap.",
+      "It is noisy, but it is cheap.",
+      "It is quiet, but the rooms are small."
+    ],
+    "answer": "It has large rooms, but it is expensive.",
+    "why": "Pria itu berkata \"Although the rent is high, the rooms are large and quiet.\" Although berarti \"meskipun\", jadi dua hal yang berlawanan sama-sama benar: sewanya mahal, dan ruangannya besar. Sesudah although ada \"the rent is high\", sebuah klausa (clause) yang punya kata kerja (verb) is.",
+    "whyWrong": {
+      "It has small rooms, but it is cheap.": "Tidak ada ruangan kecil yang disebut untuk River Street. Sewa yang rendah juga bukan milik kantor ini: \"The rent there is low\" diucapkan tentang gedung di Hill Road.",
+      "It is noisy, but it is cheap.": "Dua ciri ini milik gedung di Hill Road: \"The rent there is low\" dan \"the building is very noisy\". Pertanyaannya tentang kantor di River Street.",
+      "It is quiet, but the rooms are small.": "Bagian \"quiet\" memang terdengar, jadi pilihan ini menggoda. Tetapi ukuran kecil tidak disebut oleh pria itu, dan bertentangan dengan gambarannya tentang kantor tersebut."
+    },
+    "listen": "l3:lw-pilih-kantor"
+  },
+  {
+    "concept": "linkingwords",
+    "format": "LISTEN",
+    "diff": 960,
+    "prompt": "What makes the building on Hill Road noisy?",
+    "options": [
+      "A train station near it",
+      "The painters in the rooms",
+      "The people at a meeting",
+      "The cars on River Street"
+    ],
+    "answer": "A train station near it",
+    "why": "Pria itu berkata gedungnya bising \"because of the train station next door\". Because of berarti \"karena\" dan membawa penyebabnya: stasiun kereta di sebelah gedung. Sesudahnya ada \"the train station next door\", sebuah frasa benda (noun phrase), yaitu sebutan untuk satu hal tanpa kata kerja (verb).",
+    "whyWrong": {
+      "The painters in the rooms": "Para tukang cat bekerja di kantor River Street (\"The painters work there until Thursday\"), bukan di gedung Hill Road yang ditanyakan.",
+      "The people at a meeting": "Rapat hanya disebut di akhir, saat wanita itu berbicara tentang denah (\"before the meeting\"). Rapat itu tidak dihubungkan dengan suara bising di Hill Road.",
+      "The cars on River Street": "River Street adalah alamat kantor yang lain, bukan gedung yang bising. Mobil juga tidak disebut dalam percakapan."
+    },
+    "listen": "l3:lw-pilih-kantor"
+  },
+  {
+    "concept": "linkingwords",
+    "format": "LISTEN",
+    "diff": 1160,
+    "prompt": "What does the woman ask the man to do?",
+    "options": [
+      "Send a floor plan no later than Wednesday",
+      "Send a floor plan after the meeting",
+      "Work with the painters until Thursday",
+      "Show the director the rooms on Friday"
+    ],
+    "answer": "Send a floor plan no later than Wednesday",
+    "why": "Wanita itu berkata \"Please send me the floor plan by Wednesday.\" By sebelum nama hari berarti \"paling lambat\", jadi denah itu boleh dikirim sebelum Rabu atau pada hari Rabu. Mengirim denah selesai dalam satu tindakan, sehingga yang disebut adalah batas waktunya.",
+    "whyWrong": {
+      "Send a floor plan after the meeting": "Direktur ingin melihat denah itu \"before the meeting\", artinya sebelum rapat. Mengirimnya sesudah rapat berarti terlambat.",
+      "Work with the painters until Thursday": "Kata \"until Thursday\" memang terdengar, tetapi itu tentang para tukang cat yang terus bekerja sampai Kamis. Wanita itu tidak meminta pria tersebut ikut mengecat.",
+      "Show the director the rooms on Friday": "Friday disebut sebagai hari ruangannya siap (\"the rooms are ready on Friday\"). Yang ingin dilihat direktur adalah denahnya, dan permintaan wanita itu adalah mengirim denah."
+    },
+    "listen": "l3:lw-pilih-kantor"
+  },
+  {
+    "concept": "linkingwords",
+    "format": "LISTEN",
+    "diff": 1070,
+    "prompt": "What does the man say about the booth today?",
+    "options": [
+      "It has many visitors in bad weather.",
+      "It is empty because of the rain.",
+      "It is closed until the rain stops.",
+      "It is busy because the weather is good."
+    ],
+    "answer": "It has many visitors in bad weather.",
+    "why": "Pria itu berkata \"Our booth is very busy today despite the heavy rain.\" Despite berarti \"meskipun\": hujannya deras, tetapi stan itu tetap ramai. Sesudah despite ada \"the heavy rain\", sebuah frasa benda (noun phrase), yaitu sebutan untuk satu hal tanpa kata kerja (verb).",
+    "whyWrong": {
+      "It is empty because of the rain.": "Hujan memang disebut, tetapi kata sebelum \"the heavy rain\" bukan because of (karena). Pria itu juga tidak berkata stannya kosong.",
+      "It is closed until the rain stops.": "Pria itu tidak berkata stannya tutup, dan tidak ada until (sampai) yang dihubungkan dengan hujan dalam percakapan ini.",
+      "It is busy because the weather is good.": "Kata \"busy\" memang terdengar, jadi pilihan ini menggoda. Tetapi cuaca bagus bertentangan dengan \"the heavy rain\", dan pria itu tidak memakai because (karena)."
+    },
+    "listen": "l3:lw-stan-pameran"
+  },
+  {
+    "concept": "linkingwords",
+    "format": "LISTEN",
+    "diff": 1100,
+    "prompt": "What is the man's job during the demonstration?",
+    "options": [
+      "He talks to visitors at the booth.",
+      "He shows the machine on the stage.",
+      "He gets the brochures from his car.",
+      "He makes coffee for the visitors."
+    ],
+    "answer": "He talks to visitors at the booth.",
+    "why": "Wanita itu berkata \"I show the machine on the stage while you talk to the visitors at the booth.\" While di sini berarti \"sementara\", jadi dua pekerjaan berlangsung pada waktu yang sama: wanita itu di panggung, dan pria itu di stan. Sesudah while ada \"you talk to the visitors\", sebuah klausa (clause) tentang tugas pria itu.",
+    "whyWrong": {
+      "He shows the machine on the stage.": "Itu tugas wanita tersebut, karena ia sendiri berkata \"I show the machine on the stage\". Yang ditanyakan adalah tugas pria itu.",
+      "He gets the brochures from his car.": "Pria itu memang mengambil brosur dari mobil, tetapi waktunya \"before the demonstration starts\", artinya sebelum peragaan. Yang ditanyakan adalah tugas selama (during) peragaan.",
+      "He makes coffee for the visitors.": "Tidak ada yang meminta pria itu membuat kopi. Kopi hanya disebut dalam nama mesin dan saat mereka membahas bingkisan untuk pengunjung."
+    },
+    "listen": "l3:lw-stan-pameran"
+  },
+  {
+    "concept": "linkingwords",
+    "format": "LISTEN",
+    "diff": 1000,
+    "prompt": "What does the woman want the man to give to visitors?",
+    "options": [
+      "A brochure only",
+      "A bag of coffee only",
+      "A brochure and a bag of coffee",
+      "A ticket for the demonstration"
+    ],
+    "answer": "A brochure only",
+    "why": "Wanita itu berkata \"Please give them a brochure instead of coffee.\" Instead of berarti \"sebagai ganti\", jadi hanya satu yang diberikan, yaitu brosur. Kata sesudah instead of, yaitu coffee, adalah hal yang tidak diberikan karena bungkusnya tidak cukup.",
+    "whyWrong": {
+      "A bag of coffee only": "Coffee terdengar tepat sesudah instead of (sebagai ganti), jadi kopi justru hal yang tidak diberikan. Wanita itu juga berkata \"we do not have enough bags\".",
+      "A brochure and a bag of coffee": "Instead of berarti satu hal menggantikan hal lain, jadi keduanya tidak diberikan bersama. Untuk arti \"keduanya\", kata yang cocok misalnya and atau in addition to.",
+      "A ticket for the demonstration": "Peragaan memang disebut sebagai acara pukul sebelas (\"the demonstration at eleven\"), tetapi tiket tidak dibahas dalam percakapan."
+    },
+    "listen": "l3:lw-stan-pameran"
+  },
+  {
+    "concept": "linkingwords",
+    "format": "LISTEN",
+    "diff": 975,
+    "prompt": "What stops the boat tours this morning?",
+    "options": [
+      "The windy weather",
+      "The music show",
+      "The closed front door",
+      "The full seats"
+    ],
+    "answer": "The windy weather",
+    "why": "Pembicara berkata \"Because of the strong wind, there are no boat tours this morning.\" Because of berarti \"karena\", dan yang dibawanya adalah penyebab: angin kencang. \"The strong wind\" adalah frasa benda (noun phrase), yaitu sebutan untuk satu hal tanpa kata kerja (verb).",
+    "whyWrong": {
+      "The music show": "Pertunjukan musik dimulai \"at noon\", sedangkan yang ditanyakan adalah tur perahu pada pagi hari. Pembicara tidak menghubungkan keduanya.",
+      "The closed front door": "Pintu depan yang tutup adalah milik rumah bunga (\"the flower house\"). Pembicara tidak menghubungkan pintu itu dengan tur perahu.",
+      "The full seats": "Kursi yang penuh adalah kursi pertunjukan musik (\"By the time the show starts, the seats are usually full\"), bukan kursi perahu."
+    },
+    "listen": "l4:lw-taman-danau"
+  },
+  {
+    "concept": "linkingwords",
+    "format": "LISTEN",
+    "diff": 1110,
+    "prompt": "What does the speaker say about the flower house?",
+    "options": [
+      "It is open to visitors today.",
+      "It is closed because of the wind.",
+      "It opens at six in the evening.",
+      "It has a music show at noon."
+    ],
+    "answer": "It is open to visitors today.",
+    "why": "Pembicara berkata \"Although its front door is closed today, the flower house is open until six o'clock this evening.\" Although berarti \"meskipun\": yang tutup hanya pintu depannya, sedangkan rumah bunganya tetap buka. Karena itu pengunjung diminta memakai pintu samping.",
+    "whyWrong": {
+      "It is closed because of the wind.": "\"Because of the strong wind\" dipakai untuk tur perahu, bukan untuk rumah bunga. Yang disebut tutup di rumah bunga hanyalah \"its front door\".",
+      "It opens at six in the evening.": "Kata sebelum \"six o'clock\" adalah until (sampai), yang menandai waktu berakhir. Jadi pukul enam adalah jam tutup, bukan jam mulai.",
+      "It has a music show at noon.": "Pertunjukan musik pukul dua belas siang ada \"near the lake\", yaitu di dekat danau. Pembicara tidak menempatkannya di rumah bunga."
+    },
+    "listen": "l4:lw-taman-danau"
+  },
+  {
+    "concept": "linkingwords",
+    "format": "LISTEN",
+    "diff": 1210,
+    "prompt": "What is usually true about the seats at the music show?",
+    "options": [
+      "People take them before the show starts.",
+      "Many of them are empty when the show starts.",
+      "People wait for them until the show ends.",
+      "They are inside the flower house."
+    ],
+    "answer": "People take them before the show starts.",
+    "why": "Pembicara berkata \"By the time the show starts, the seats are usually full.\" By the time berarti \"pada saat ... sudah\": ketika pertunjukan dimulai, kursinya sudah terisi, jadi orang mendudukinya sebelum itu. Sesudah by the time ada \"the show starts\", sebuah klausa (clause) yang punya kata kerja (verb) starts.",
+    "whyWrong": {
+      "Many of them are empty when the show starts.": "Pembicara menyarankan \"please come early\". Saran itu tidak cocok dengan keadaan ketika banyak kursi masih kosong saat pertunjukan dimulai.",
+      "People wait for them until the show ends.": "Pembicara tidak menyebut orang yang menunggu kursi, dan akhir pertunjukan juga tidak dibahas. Yang ia sebut adalah saat pertunjukan dimulai (\"the show starts\").",
+      "They are inside the flower house.": "Pertunjukan musik ada \"near the lake\", di dekat danau. Rumah bunga dibahas di bagian lain, yaitu tentang pintu dan jam bukanya."
+    },
+    "listen": "l4:lw-taman-danau"
+  }
+]

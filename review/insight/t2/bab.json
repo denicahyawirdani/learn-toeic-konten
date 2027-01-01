@@ -1,0 +1,1005 @@
+{
+ "insight": [
+  {
+   "id": "kelas-kata",
+   "title": "Kelas kata (parts of speech)",
+   "topics": [
+    {
+     "id": "pronoun",
+     "title": "Kata ganti (pronoun)",
+     "practice": "pronouns",
+     "parts": [
+      5,
+      6
+     ],
+     "pages": [
+      {
+       "heading": "Apa itu kata ganti?",
+       "body": [
+        "Bandingkan dua kalimat ini: \"Maria called because Maria was late.\" dan \"Maria called because she was late.\" Artinya sama, tetapi yang pertama terasa kaku karena nama Maria disebut dua kali. Di kalimat kedua, she menggantikan nama itu.",
+        "Kata seperti she disebut **kata ganti (pronoun)**: kata pendek yang menggantikan kata benda (noun), yaitu nama orang, barang, tempat, atau gagasan. Kata ganti dipakai saat pembaca sudah tahu siapa atau apa yang dimaksud.",
+        "Satu hal baru dibanding bahasa Indonesia: \"dia\" dipakai untuk siapa saja, sedangkan bahasa Inggris membedakan he (laki-laki), she (perempuan), dan it (barang, tempat, perusahaan, atau gagasan)."
+       ],
+       "examples": [
+        {
+         "en": "Mr. Tan is busy. He is in a meeting.",
+         "id": "Pak Tan sedang sibuk. Dia sedang rapat.",
+         "note": "He menggantikan Mr. Tan, seorang laki-laki."
+        },
+        {
+         "en": "The printer is old, but it works well.",
+         "id": "Printer itu sudah tua, tetapi masih berfungsi dengan baik.",
+         "note": "It menggantikan the printer, sebuah barang."
+        },
+        {
+         "en": "The clients arrived early. They are in the lobby.",
+         "id": "Para klien datang lebih awal. Mereka ada di lobi.",
+         "note": "They menggantikan the clients, lebih dari satu orang."
+        }
+       ]
+      },
+      {
+       "heading": "Bentuknya berubah menurut tugasnya",
+       "body": [
+        "Dalam bahasa Indonesia, \"dia menelepon saya\" dan \"saya menelepon dia\" memakai kata yang sama. Dalam bahasa Inggris, bentuknya ikut berubah: \"She called me.\" dan \"I called her.\"",
+        "Orang atau hal yang melakukan sesuatu, biasanya di depan kata kerja (verb), disebut **subjek (subject)**. Bentuk kata ganti untuk posisi ini: I, you, he, she, it, we, they.",
+        "Orang atau hal yang dikenai tindakan, biasanya sesudah kata kerja, disebut **objek (object)**. Bentuk untuk posisi ini: me, you, him, her, it, us, them. Perhatikan bahwa you dan it tidak berubah bentuknya.",
+        "Bentuk objek juga dipakai sesudah kata seperti for, with, dan to: for me, with them, to us."
+       ],
+       "examples": [
+        {
+         "en": "She called the manager.",
+         "id": "Dia menelepon manajer itu.",
+         "note": "She ada di depan kata kerja called: dialah yang menelepon.",
+         "marks": [
+          {
+           "text": "She",
+           "role": "s"
+          },
+          {
+           "text": "called",
+           "role": "v"
+          },
+          {
+           "text": "the manager",
+           "role": "o"
+          }
+         ]
+        },
+        {
+         "en": "The manager called her.",
+         "id": "Manajer itu menelepon dia.",
+         "note": "Her ada sesudah called: dialah yang ditelepon.",
+         "marks": [
+          {
+           "text": "The manager",
+           "role": "s"
+          },
+          {
+           "text": "called",
+           "role": "v"
+          },
+          {
+           "text": "her",
+           "role": "o"
+          }
+         ]
+        },
+        {
+         "en": "Please send the invoice to them.",
+         "id": "Tolong kirim faktur itu kepada mereka.",
+         "note": "Sesudah to dipakai bentuk objek them, bukan they."
+        }
+       ]
+      },
+      {
+       "heading": "Menyatakan milik: my atau mine?",
+       "body": [
+        "\"It is my desk.\" dan \"The desk is mine.\" sama-sama berarti meja itu milik saya. Bedanya, my masih diikuti kata benda (desk), sedangkan mine berdiri sendiri.",
+        "Kata yang ditaruh di depan kata benda untuk menunjukkan pemilik: my, your, his, her, its, our, their. Banyak buku menyebutnya **kata sifat kepunyaan (possessive adjective)**, karena letaknya di depan kata benda seperti kata sifat (adjective).",
+        "Kata yang berdiri sendiri: mine, yours, his, hers, ours, theirs. Namanya **kata ganti kepunyaan (possessive pronoun)**. Kata ini sudah memuat bendanya: mine di kalimat tadi berarti \"meja saya\".",
+        "Jadi lihat apa yang ada di belakangnya. Ada kata benda, boleh dengan kata sifat di antaranya (my new desk), pakai my dan kawan-kawannya. Tidak ada, pakai mine dan kawan-kawannya."
+       ],
+       "examples": [
+        {
+         "en": "Our office is on the second floor.",
+         "id": "Kantor kami ada di lantai dua.",
+         "note": "Our diikuti kata benda office."
+        },
+        {
+         "en": "Their office is bigger than ours.",
+         "id": "Kantor mereka lebih besar daripada kantor kami.",
+         "note": "Ours berdiri sendiri dan sudah berarti \"kantor kami\"."
+        },
+        {
+         "en": "Ms. Lee left her laptop in the meeting room.",
+         "id": "Bu Lee meninggalkan laptopnya di ruang rapat.",
+         "note": "\"-nya\" di sini menjadi her karena pemiliknya perempuan."
+        }
+       ]
+      },
+      {
+       "heading": "Kembali ke pelakunya: himself, themselves",
+       "body": [
+        "\"He introduced him.\" berarti dia memperkenalkan orang lain. \"He introduced himself.\" berarti dia memperkenalkan dirinya sendiri. Akhiran -self memberi tahu bahwa pelaku dan yang dikenai adalah orang yang sama.",
+        "Bentuk ini disebut **kata ganti refleksif (reflexive pronoun)**: myself, yourself, himself, herself, itself untuk satu orang atau barang, dan ourselves, yourselves, themselves untuk lebih dari satu."
+       ],
+       "examples": [
+        {
+         "en": "The new employees introduced themselves to the team.",
+         "id": "Para karyawan baru memperkenalkan diri kepada tim.",
+         "note": "Yang memperkenalkan dan yang diperkenalkan adalah orang yang sama."
+        },
+        {
+         "en": "Ms. Rossi taught herself Spanish.",
+         "id": "Bu Rossi belajar bahasa Spanyol sendiri.",
+         "note": "Yang mengajar dan yang diajar adalah orang yang sama, jadi herself."
+        }
+       ]
+      },
+      {
+       "heading": "Menekankan \"sendiri\": himself dan by myself",
+       "body": [
+        "\"The director answered the phone.\" hanya menyampaikan kejadiannya. \"The director herself answered the phone.\" menekankan bahwa direktur itu sendiri yang menjawab, bukan orang lain. Bentuknya sama dengan kata ganti refleksif, tetapi di sini tugasnya memberi tekanan.",
+        "Kalau didahului by, seperti by myself, artinya biasanya \"sendirian\" atau \"tanpa bantuan\"."
+       ],
+       "examples": [
+        {
+         "en": "Mr. Ortiz prepared the slides himself.",
+         "id": "Pak Ortiz menyiapkan sendiri salindia itu.",
+         "note": "Himself menekankan bahwa dia sendiri yang mengerjakannya."
+        },
+        {
+         "en": "I finished the report by myself.",
+         "id": "Saya menyelesaikan laporan itu tanpa bantuan.",
+         "note": "By myself berarti tanpa bantuan orang lain."
+        }
+       ]
+      },
+      {
+       "heading": "Menunjuk: this, that, these, those",
+       "body": [
+        "This dan these menunjuk hal yang dekat, seperti \"ini\". That dan those menunjuk hal yang lebih jauh, seperti \"itu\".",
+        "Bahasa Inggris juga membedakan jumlahnya: this dan that untuk satu, these dan those untuk lebih dari satu (jamak, plural). \"Ini\" dan \"itu\" dalam bahasa Indonesia tidak berubah, jadi bagian ini perlu kamu perhatikan.",
+        "Kalau berdiri sendiri, kata ini disebut **kata ganti penunjuk (demonstrative pronoun)**. Kata yang sama juga bisa ditaruh di depan kata benda: this form, these forms."
+       ],
+       "examples": [
+        {
+         "en": "This is the final version.",
+         "id": "Ini versi terakhirnya.",
+         "note": "This berdiri sendiri dan menunjuk satu hal yang dekat."
+        },
+        {
+         "en": "These are the forms you need.",
+         "id": "Ini formulir-formulir yang kamu perlukan.",
+         "note": "Formulirnya lebih dari satu, jadi these."
+        },
+        {
+         "en": "Those boxes are for the Osaka branch.",
+         "id": "Kotak-kotak itu untuk cabang Osaka.",
+         "note": "Those ada di depan kata benda jamak boxes."
+        }
+       ]
+      },
+      {
+       "heading": "Jebakan umum bagi pelajar Indonesia",
+       "body": [
+        "**Its dan it's.** Its menunjukkan milik (\"its logo\" berarti logonya). It's adalah singkatan it is atau it has. Bunyinya sama, tetapi tugasnya beda.",
+        "**\"-nya\" tidak punya satu padanan.** \"Laporannya\" bisa berarti his report, her report, its report, their report, atau cukup the report. Cari dulu siapa pemiliknya di kalimat atau kalimat sebelumnya.",
+        "**Benda jamak memakai they dan them.** Dalam bahasa Indonesia \"mereka\" umumnya untuk orang. Dalam bahasa Inggris, they dan them juga dipakai untuk barang yang jumlahnya lebih dari satu.",
+        "**They untuk satu orang.** Kalau jenis kelamin seseorang tidak diketahui atau tidak disebut, bahasa Inggris masa kini lazim memakai they, them, dan their walau orangnya satu."
+       ],
+       "examples": [
+        {
+         "en": "The company changed its logo last year.",
+         "id": "Perusahaan itu mengganti logonya tahun lalu.",
+         "note": "Its menunjuk milik the company, tanpa apostrof (')."
+        },
+        {
+         "en": "The files are ready. I will send them today.",
+         "id": "Berkas-berkasnya sudah siap. Saya akan mengirimkannya hari ini.",
+         "note": "Them menggantikan the files, barang jamak."
+        },
+        {
+         "en": "Each visitor must show their ID card.",
+         "id": "Setiap pengunjung harus menunjukkan kartu identitasnya.",
+         "note": "Their dipakai untuk satu orang yang tidak disebut jenis kelaminnya."
+        }
+       ]
+      },
+      {
+       "heading": "Ringkasan",
+       "body": [
+        "Kata ganti (pronoun) menggantikan kata benda yang sudah jelas bagi pembaca.",
+        "Pilih bentuknya dari tugas dan tempatnya: pelaku di depan kata kerja (she), yang dikenai atau sesudah kata seperti for dan to (her), pemilik di depan kata benda (her desk), pemilik yang berdiri sendiri (hers), dan kembali ke pelakunya (herself).",
+        "Setelah itu, cocokkan dengan kata yang digantikan: satu atau lebih dari satu, laki-laki, perempuan, atau barang."
+       ],
+       "examples": [
+        {
+         "en": "She gave her assistant the key.",
+         "id": "Dia memberikan kunci itu kepada asistennya.",
+         "note": "She adalah pelaku; her menunjukkan pemilik dan diikuti kata benda assistant."
+        },
+        {
+         "en": "The idea was hers, so we thanked her.",
+         "id": "Ide itu miliknya, jadi kami berterima kasih kepadanya.",
+         "note": "Hers berdiri sendiri; her sesudah thanked adalah orang yang menerima ucapan itu."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "preposition",
+     "title": "Kata depan (preposition)",
+     "practice": "prepositions",
+     "parts": [
+      1,
+      5,
+      6
+     ],
+     "pages": [
+      {
+       "heading": "Apa itu kata depan?",
+       "body": [
+        "Bandingkan: \"The report is on the desk.\" dan \"The report is under the desk.\" Hanya satu kata kecil yang berbeda, tetapi letak laporannya berubah dari atas meja ke bawah meja.",
+        "Kata seperti on dan under disebut **kata depan (preposition)**: kata yang menunjukkan hubungan antara kata benda (noun) dan bagian lain kalimat, misalnya hubungan tempat, waktu, atau arah.",
+        "Dalam bahasa Indonesia kamu sudah memakainya: di, ke, dari, untuk, dengan. Yang perlu dipelajari adalah pilihannya, karena satu kata \"di\" bisa menjadi in, on, atau at."
+       ],
+       "examples": [
+        {
+         "en": "The keys are in the drawer.",
+         "id": "Kunci-kuncinya ada di dalam laci.",
+         "note": "In: berada di dalam sesuatu."
+        },
+        {
+         "en": "The keys are on the table.",
+         "id": "Kunci-kuncinya ada di atas meja.",
+         "note": "On: menempel di permukaan."
+        },
+        {
+         "en": "The office is near the station.",
+         "id": "Kantornya dekat stasiun.",
+         "note": "Near: menunjukkan jarak yang dekat."
+        }
+       ]
+      },
+      {
+       "heading": "Cara bekerjanya: kata depan + kata benda",
+       "body": [
+        "Kata depan biasanya diikuti kata benda atau kata ganti (pronoun, seperti me dan them). Gabungan itu disebut **frasa preposisi (prepositional phrase)**, misalnya in the drawer atau for them. Frasa artinya kelompok kata yang bekerja bersama.",
+        "Frasa ini menjawab pertanyaan seperti di mana, kapan, untuk siapa, atau dengan apa. Dalam kalimat, frasa yang menjawab di mana atau kapan berperan sebagai **keterangan (adverbial)**. Satu kalimat boleh memuat beberapa frasa preposisi.",
+        "Kalau yang mengikutinya sebuah kegiatan, kata kerja (verb) memakai bentuk -ing: before leaving, for helping. Bentuk -ing membuat kegiatan itu diperlakukan seperti kata benda."
+       ],
+       "examples": [
+        {
+         "en": "We met the client at the hotel.",
+         "id": "Kami bertemu klien itu di hotel.",
+         "note": "At the hotel menjawab \"di mana\".",
+         "marks": [
+          {
+           "text": "We",
+           "role": "s"
+          },
+          {
+           "text": "met",
+           "role": "v"
+          },
+          {
+           "text": "the client",
+           "role": "o"
+          },
+          {
+           "text": "at the hotel",
+           "role": "a"
+          }
+         ]
+        },
+        {
+         "en": "The shop closes at nine on Fridays.",
+         "id": "Toko itu tutup pukul sembilan setiap hari Jumat.",
+         "note": "Dua frasa preposisi menjawab \"kapan\".",
+         "marks": [
+          {
+           "text": "The shop",
+           "role": "s"
+          },
+          {
+           "text": "closes",
+           "role": "v"
+          },
+          {
+           "text": "at nine",
+           "role": "a"
+          },
+          {
+           "text": "on Fridays",
+           "role": "a"
+          }
+         ]
+        },
+        {
+         "en": "Thank you for helping us.",
+         "id": "Terima kasih sudah membantu kami.",
+         "note": "Sesudah for, kata kerja help menjadi helping."
+        }
+       ]
+      },
+      {
+       "heading": "Waktu: at, on, in",
+       "body": [
+        "Untuk waktu, bayangkan ukurannya dari yang sempit ke yang luas. At untuk titik waktu, on untuk hari, in untuk rentang yang lebih panjang.",
+        "**At**: jam dan saat tertentu, seperti at 9 a.m. dan at noon. **On**: hari dan tanggal, seperti on Monday dan on May 5. **In**: bulan, musim, tahun, dan bagian hari, seperti in June, in 2025, dan in the morning.",
+        "Ada beberapa pasangan yang tidak mengikuti ukuran itu. Orang mengatakan at night, bukan in the night untuk makna umum \"pada malam hari\". Kalau nama harinya disebut, bagian hari ikut memakai on: on Monday morning.",
+        "Di depan kata seperti next, last, this, dan every, kata depan waktu umumnya tidak dipakai: next Monday, last year."
+       ],
+       "examples": [
+        {
+         "en": "The meeting starts at 10 a.m. on Tuesday.",
+         "id": "Rapatnya mulai pukul 10 pagi pada hari Selasa.",
+         "note": "At untuk jam, on untuk hari."
+        },
+        {
+         "en": "The new branch will open in March.",
+         "id": "Cabang baru itu akan dibuka pada bulan Maret.",
+         "note": "In untuk bulan."
+        },
+        {
+         "en": "We will visit the factory next Monday.",
+         "id": "Kami akan mengunjungi pabrik itu Senin depan.",
+         "note": "Ada next, jadi tidak perlu on."
+        }
+       ]
+      },
+      {
+       "heading": "Tempat: at, on, in",
+       "body": [
+        "Untuk tempat, polanya mirip. **At** melihat tempat sebagai satu titik, **on** melihatnya sebagai permukaan, dan **in** melihatnya sebagai ruang yang mengelilingi kita.",
+        "Karena itu kita bilang at the entrance (titik), on the wall (permukaan), dan in the room (ruang). Kota dan negara juga dianggap ruang: in Jakarta, in Japan.",
+        "Satu tempat bisa dilihat dengan dua cara. \"At the bank\" menekankan bank sebagai tempat tujuan atau urusan; \"in the bank\" menekankan bahwa orangnya ada di dalam gedung. Keduanya benar, tekanannya yang beda."
+       ],
+       "examples": [
+        {
+         "en": "Please wait at the front desk.",
+         "id": "Silakan tunggu di meja resepsionis.",
+         "note": "At: meja itu dianggap satu titik."
+        },
+        {
+         "en": "A map is hanging on the wall.",
+         "id": "Sebuah peta tergantung di dinding.",
+         "note": "On: peta menempel di permukaan dinding."
+        },
+        {
+         "en": "They are sitting in the waiting room.",
+         "id": "Mereka sedang duduk di ruang tunggu.",
+         "note": "In: mereka berada di dalam ruangan."
+        }
+       ]
+      },
+      {
+       "heading": "Arah, batas waktu, dan lamanya",
+       "body": [
+        "Selain at, on, dan in, ada kata depan lain yang sering muncul di surel dan pengumuman kantor.",
+        "**Arah:** to berarti ke, from berarti dari, into berarti masuk ke dalam.",
+        "**By dan until.** By memberi batas akhir: sesuatu terjadi paling lambat saat itu. Until berarti keadaannya berlangsung terus sampai saat itu.",
+        "**For dan during.** For diikuti lamanya, misalnya for two hours. During diikuti nama kegiatan atau masanya, misalnya during the meeting."
+       ],
+       "examples": [
+        {
+         "en": "Please submit the form by Friday.",
+         "id": "Tolong serahkan formulir itu paling lambat hari Jumat.",
+         "note": "By: Jumat adalah batas akhirnya."
+        },
+        {
+         "en": "The store is open until 9 p.m.",
+         "id": "Toko itu buka sampai pukul 9 malam.",
+         "note": "Until: keadaan buka berlangsung terus sampai pukul 9."
+        },
+        {
+         "en": "He walked from the station to the office.",
+         "id": "Dia berjalan kaki dari stasiun ke kantor.",
+         "note": "From menunjukkan titik awal, to menunjukkan tujuan."
+        },
+        {
+         "en": "We talked for ten minutes during the break.",
+         "id": "Kami mengobrol selama sepuluh menit pada waktu istirahat.",
+         "note": "For diikuti lamanya, during diikuti masanya."
+        }
+       ]
+      },
+      {
+       "heading": "Pasangan tetap",
+       "body": [
+        "Kadang kata depan tidak dipilih dari makna tempat atau waktu, melainkan dari kata di sebelahnya. Kata depend berpasangan dengan on, jadi orang bilang depend on. Pasangan seperti ini disebut **kolokasi (collocation)**, yaitu kata-kata yang lazim dipakai bersama.",
+        "Pasangannya bisa mengikuti kata kerja (wait for, apply for), kata sifat (adjective: interested in, responsible for), atau kata benda (increase in, reason for).",
+        "Cara yang paling membantu adalah mengenalinya sebagai satu paket. Saat bertemu kata responsible, simpan sekaligus responsible for."
+       ],
+       "examples": [
+        {
+         "en": "The price depends on the size.",
+         "id": "Harganya bergantung pada ukurannya.",
+         "note": "Depend berpasangan dengan on."
+        },
+        {
+         "en": "Ms. Park is responsible for the budget.",
+         "id": "Bu Park bertanggung jawab atas anggaran itu.",
+         "note": "Responsible berpasangan dengan for."
+        },
+        {
+         "en": "Many customers are interested in this product.",
+         "id": "Banyak pelanggan tertarik pada produk ini.",
+         "note": "Interested berpasangan dengan in."
+        }
+       ]
+      },
+      {
+       "heading": "Jebakan umum bagi pelajar Indonesia",
+       "body": [
+        "Menerjemahkan kata depan satu per satu sering meleset, karena tiap bahasa punya pasangannya sendiri.",
+        "**Ada di Indonesia, tidak ada di Inggris.** \"Membahas tentang\" cukup discuss, tanpa about. \"Bertanya kepada manajer\" menjadi ask the manager, dan \"menelepon ke kantor\" menjadi call the office. Contact (menghubungi) juga langsung diikuti orangnya, jadi jangan tambahkan to.",
+        "**Ada di Inggris, tidak ada di Indonesia.** \"Menunggu bus\" menjadi wait for the bus, dan \"mendengarkan musik\" menjadi listen to music.",
+        "**Kata depannya beda.** \"Tertarik dengan\" menjadi interested in, bukan interested with. \"Menikah dengan\" menjadi married to."
+       ],
+       "examples": [
+        {
+         "en": "We discussed the new schedule.",
+         "id": "Kami membahas jadwal baru itu.",
+         "note": "Discuss langsung diikuti hal yang dibahas, tanpa about."
+        },
+        {
+         "en": "I am waiting for a delivery.",
+         "id": "Saya sedang menunggu kiriman.",
+         "note": "Wait perlu for sebelum hal yang ditunggu."
+        },
+        {
+         "en": "Please contact our support team.",
+         "id": "Silakan hubungi tim dukungan kami.",
+         "note": "Contact sebagai kata kerja langsung diikuti orangnya, tanpa to."
+        }
+       ]
+      },
+      {
+       "heading": "Ringkasan",
+       "body": [
+        "Kata depan (preposition) menunjukkan hubungan tempat, waktu, arah, dan lainnya, dan biasanya diikuti kata benda, kata ganti, atau bentuk -ing.",
+        "At untuk titik, on untuk hari atau permukaan, in untuk rentang waktu atau ruang. By untuk batas akhir, until untuk keadaan yang berlangsung sampai saat itu.",
+        "Kalau maknanya bukan tempat atau waktu, lihat kata di sebelahnya: mungkin ada pasangan tetap seperti depend on atau responsible for."
+       ],
+       "examples": [
+        {
+         "en": "The training will be held in Room 5 on Monday.",
+         "id": "Pelatihan itu akan diadakan di Ruang 5 pada hari Senin.",
+         "note": "In untuk ruang, on untuk hari."
+        },
+        {
+         "en": "Please reply to this email by noon.",
+         "id": "Tolong balas surel ini paling lambat tengah hari.",
+         "note": "Reply berpasangan dengan to; by memberi batas akhir."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "conjunction",
+     "title": "Kata hubung (conjunction)",
+     "practice": "conjunctions",
+     "parts": [
+      5,
+      6,
+      7
+     ],
+     "pages": [
+      {
+       "heading": "Apa itu kata hubung?",
+       "body": [
+        "Bandingkan: \"The hotel is small. It is comfortable.\" dan \"The hotel is small, but it is comfortable.\" Versi pertama memberi dua informasi yang terpisah. Versi kedua menunjukkan hubungannya: ada pertentangan antara kecil dan nyaman.",
+        "Kata but di sini adalah **kata hubung (conjunction)**: kata yang menyambung kata dengan kata, atau kalimat dengan kalimat, sambil memberi tahu hubungan keduanya.",
+        "Hubungannya bisa tambahan (and), pertentangan (but), pilihan (or), sebab (because), waktu (when), atau syarat (if)."
+       ],
+       "examples": [
+        {
+         "en": "The hotel is small, but it is comfortable.",
+         "id": "Hotel itu kecil, tetapi nyaman.",
+         "note": "But menunjukkan pertentangan.",
+         "marks": [
+          {
+           "text": "but",
+           "role": "conj"
+          }
+         ]
+        },
+        {
+         "en": "Please bring a pen and a notebook.",
+         "id": "Tolong bawa pena dan buku catatan.",
+         "note": "And menambahkan satu barang lagi.",
+         "marks": [
+          {
+           "text": "and",
+           "role": "conj"
+          }
+         ]
+        },
+        {
+         "en": "The flight was late because the weather was bad.",
+         "id": "Penerbangan itu terlambat karena cuacanya buruk.",
+         "note": "Because memperkenalkan sebabnya.",
+         "marks": [
+          {
+           "text": "because",
+           "role": "conj"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "heading": "Menyambung yang setara: and, but, or, so",
+       "body": [
+        "Kelompok pertama menyambung dua bagian yang sama kuat. Namanya **kata hubung setara (coordinating conjunction)**. Yang paling sering dipakai: and (dan), but (tetapi), or (atau), so (jadi).",
+        "And, but, dan or bisa menyambung dua kata, dua kelompok kata, atau dua kalimat. So dalam arti \"jadi\" umumnya menyambung dua kalimat, dan bagian sesudahnya adalah akibat.",
+        "Bagian yang disambung sebaiknya sejenis: kata benda (noun) dengan kata benda, kata sifat (adjective) dengan kata sifat, kalimat dengan kalimat. Kalau dua kalimat lengkap disambung, biasanya ada koma sebelum kata hubungnya."
+       ],
+       "examples": [
+        {
+         "en": "The service was fast and friendly.",
+         "id": "Pelayanannya cepat dan ramah.",
+         "note": "And menyambung dua kata sifat, fast dan friendly.",
+         "marks": [
+          {
+           "text": "and",
+           "role": "conj"
+          }
+         ]
+        },
+        {
+         "en": "You can pay by card or in cash.",
+         "id": "Kamu bisa membayar dengan kartu atau tunai.",
+         "note": "Or memberi pilihan.",
+         "marks": [
+          {
+           "text": "or",
+           "role": "conj"
+          }
+         ]
+        },
+        {
+         "en": "The elevator is broken, so we took the stairs.",
+         "id": "Liftnya rusak, jadi kami naik tangga.",
+         "note": "So memperkenalkan akibat dari lift yang rusak.",
+         "marks": [
+          {
+           "text": "so",
+           "role": "conj"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "heading": "Menempelkan bagian yang bergantung: because, when, if",
+       "body": [
+        "\"We stayed inside.\" sudah lengkap. \"Because it was raining.\" terasa menggantung, padahal ada pelaku dan kata kerja (verb) di dalamnya. Kata because membuat bagian itu perlu ditempelkan ke kalimat lain.",
+        "Bagian seperti itu, yang punya subjek (subject, pelaku atau hal yang dibicarakan) dan kata kerjanya, disebut **klausa (clause)**. We stayed inside bisa berdiri sendiri, jadi namanya klausa utama (main clause). Because it was raining bergantung padanya, jadi namanya anak kalimat (subordinate clause).",
+        "Kata yang memulai anak kalimat, seperti because, when, dan if, disebut **kata hubung bertingkat (subordinating conjunction)**. Anak kalimatnya boleh di belakang atau di depan klausa utama."
+       ],
+       "examples": [
+        {
+         "en": "We stayed inside because it was raining.",
+         "id": "Kami tetap di dalam karena hujan turun.",
+         "note": "Anak kalimatnya di belakang, tanpa koma.",
+         "marks": [
+          {
+           "text": "We",
+           "role": "s"
+          },
+          {
+           "text": "stayed",
+           "role": "v"
+          },
+          {
+           "text": "because",
+           "role": "conj"
+          }
+         ]
+        },
+        {
+         "en": "Because it was raining, we stayed inside.",
+         "id": "Karena hujan turun, kami tetap di dalam.",
+         "note": "Anak kalimatnya di depan, jadi biasanya ada koma sesudah raining.",
+         "marks": [
+          {
+           "text": "Because",
+           "role": "conj"
+          },
+          {
+           "text": "we",
+           "role": "s"
+          },
+          {
+           "text": "stayed",
+           "role": "v"
+          }
+         ]
+        },
+        {
+         "en": "Call me when you arrive.",
+         "id": "Telepon saya ketika kamu tiba.",
+         "note": "When memulai anak kalimat yang memberi waktu.",
+         "marks": [
+          {
+           "text": "when",
+           "role": "conj"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "heading": "Memilih kata hubung dari maknanya",
+       "body": [
+        "Untuk memilih kata hubung, baca kedua bagian dulu, lalu cari hubungannya.",
+        "**Sebab:** because, since (karena). **Pertentangan:** although (meskipun), while (sedangkan). **Waktu:** when, while (ketika), before (sebelum), after (sesudah), as soon as (segera setelah). **Syarat:** if (jika), unless (kecuali jika).",
+        "Beberapa kata punya dua makna. While bisa berarti \"ketika\" atau \"sedangkan\"; since bisa berarti \"sejak\" atau \"karena\". Isi kalimatnya yang memberi tahu makna mana yang dipakai."
+       ],
+       "examples": [
+        {
+         "en": "Although the price is high, sales are strong.",
+         "id": "Meskipun harganya tinggi, penjualannya bagus.",
+         "note": "Harga tinggi dan penjualan bagus bertentangan dengan dugaan."
+        },
+        {
+         "en": "The order will be canceled unless you pay today.",
+         "id": "Pesanan itu akan dibatalkan kecuali jika kamu membayar hari ini.",
+         "note": "Unless memberi syarat yang mencegah pembatalan."
+        },
+        {
+         "en": "The first floor is busy, while the second floor is quiet.",
+         "id": "Lantai satu ramai, sedangkan lantai dua sepi.",
+         "note": "While di sini membandingkan dua hal, bukan berarti \"ketika\"."
+        },
+        {
+         "en": "Since the manager is away, we will meet next week.",
+         "id": "Karena manajernya sedang tidak ada, kita akan rapat minggu depan.",
+         "note": "Since di sini memberi sebab, bukan \"sejak\"."
+        }
+       ]
+      },
+      {
+       "heading": "Kata hubung yang berpasangan",
+       "body": [
+        "Ada kata hubung yang bekerja berdua. Begitu kamu melihat both, biasanya and akan menyusul. Pasangan seperti ini disebut **kata hubung berpasangan (correlative conjunction)**.",
+        "Yang sering dipakai: both ... and (baik ... maupun, keduanya), either ... or (salah satu dari dua), neither ... nor (dua-duanya tidak), dan not only ... but also (bukan hanya ... tetapi juga).",
+        "Neither sudah bermakna \"tidak\", jadi kata kerjanya umumnya tidak diberi not lagi."
+       ],
+       "examples": [
+        {
+         "en": "Both the manager and the assistant attended the seminar.",
+         "id": "Baik manajer maupun asistennya menghadiri seminar itu.",
+         "note": "Both berpasangan dengan and.",
+         "marks": [
+          {
+           "text": "Both",
+           "role": "conj"
+          },
+          {
+           "text": "and",
+           "role": "conj"
+          }
+         ]
+        },
+        {
+         "en": "You can either call us or send an email.",
+         "id": "Kamu bisa menelepon kami atau mengirim surel.",
+         "note": "Either berpasangan dengan or: pilih salah satu.",
+         "marks": [
+          {
+           "text": "either",
+           "role": "conj"
+          },
+          {
+           "text": "or",
+           "role": "conj"
+          }
+         ]
+        },
+        {
+         "en": "Neither the hotel nor the restaurant is open.",
+         "id": "Baik hotel maupun restoran itu tidak buka.",
+         "note": "Neither ... nor sudah berarti tidak, jadi tidak perlu not.",
+         "marks": [
+          {
+           "text": "Neither",
+           "role": "conj"
+          },
+          {
+           "text": "nor",
+           "role": "conj"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "heading": "Because atau because of?",
+       "body": [
+        "\"Because the weather was bad\" dan \"because of the bad weather\" sama-sama memberi sebab. Yang beda adalah isi sesudahnya.",
+        "Kata hubung seperti because, although, dan while diikuti klausa: ada hal yang dibicarakan dan ada kata kerjanya (the weather was).",
+        "Because of, despite (meskipun), dan during (selama) adalah kata depan (preposition), yaitu kata yang diikuti kata benda atau kelompok kata benda. Di dalam the bad weather tidak ada kata kerja.",
+        "Jadi saat maknanya mirip, lihat bagian sesudahnya. Kalau ada subjek dan kata kerjanya, umumnya yang cocok kata hubung. Kalau hanya kata benda atau bentuk -ing (despite being late), umumnya yang cocok kata depan."
+       ],
+       "examples": [
+        {
+         "en": "The event was canceled because the weather was bad.",
+         "id": "Acara itu dibatalkan karena cuacanya buruk.",
+         "note": "Sesudah because ada klausa: the weather was bad."
+        },
+        {
+         "en": "The event was canceled because of the bad weather.",
+         "id": "Acara itu dibatalkan karena cuaca buruk.",
+         "note": "Sesudah because of hanya ada kelompok kata benda."
+        },
+        {
+         "en": "Although it was raining, many people came.",
+         "id": "Meskipun hujan turun, banyak orang datang.",
+         "note": "Although diikuti klausa: it was raining."
+        },
+        {
+         "en": "Despite the rain, many people came.",
+         "id": "Meskipun hujan, banyak orang datang.",
+         "note": "Despite diikuti kata benda: the rain."
+        }
+       ]
+      },
+      {
+       "heading": "Jebakan umum bagi pelajar Indonesia",
+       "body": [
+        "**Satu hubungan, satu kata hubung.** Dalam bahasa Indonesia, \"Meskipun mahal, tetapi laku\" sering terdengar. Dalam bahasa Inggris, although dan but tidak dipakai bersama untuk hubungan yang sama. Begitu juga because dan so.",
+        "**However bukan pengganti langsung but.** However (namun) adalah kata keterangan (adverb) yang menghubungkan gagasan. Untuk menyambung dua kalimat, umumnya however didahului titik atau titik koma dan diikuti koma, bukan hanya ditaruh sesudah koma.",
+        "**Waktu yang akan datang (future) sesudah when dan if.** Dalam anak kalimat waktu dan syarat, kata kerjanya biasanya tetap bentuk kini (simple present), tanpa will: when he arrives, bukan when he will arrive."
+       ],
+       "examples": [
+        {
+         "en": "Although the room is small, it is bright.",
+         "id": "Meskipun ruangannya kecil, ruangan itu terang.",
+         "note": "Sudah ada although, jadi tidak perlu but."
+        },
+        {
+         "en": "The room is small. However, it is bright.",
+         "id": "Ruangan itu kecil. Namun, ruangan itu terang.",
+         "note": "However memulai kalimat baru dan diikuti koma."
+        },
+        {
+         "en": "We will start when Mr. Sato arrives.",
+         "id": "Kita akan mulai ketika Pak Sato tiba.",
+         "note": "Sesudah when dipakai arrives, tanpa will."
+        }
+       ]
+      },
+      {
+       "heading": "Ringkasan",
+       "body": [
+        "Kata hubung (conjunction) menyambung bagian kalimat dan menunjukkan hubungannya: tambahan, pertentangan, pilihan, sebab, akibat, waktu, atau syarat.",
+        "And, but, or, dan so menyambung bagian yang setara. Because, although, when, dan if memulai anak kalimat yang perlu ditempelkan ke klausa utama. Ada juga pasangan seperti both ... and.",
+        "Untuk memilih, perhatikan dua hal: makna hubungannya, lalu isi sesudahnya, klausa atau hanya kata benda. Misalnya, because diikuti klausa, sedangkan because of diikuti kata benda."
+       ],
+       "examples": [
+        {
+         "en": "The system is new, so we need training.",
+         "id": "Sistemnya baru, jadi kami perlu pelatihan.",
+         "note": "So memperkenalkan akibat.",
+         "marks": [
+          {
+           "text": "so",
+           "role": "conj"
+          }
+         ]
+        },
+        {
+         "en": "If you have questions, please ask Ms. Kim.",
+         "id": "Jika kamu punya pertanyaan, silakan tanya Bu Kim.",
+         "note": "If memberi syarat; anak kalimat di depan diikuti koma.",
+         "marks": [
+          {
+           "text": "If",
+           "role": "conj"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "article",
+     "title": "Kata sandang (article)",
+     "practice": "articles",
+     "parts": [
+      5,
+      6
+     ],
+     "pages": [
+      {
+       "heading": "Apa itu kata sandang?",
+       "body": [
+        "Bandingkan: \"I need a key.\" dan \"I need the key.\" Yang pertama berarti saya perlu kunci, yang mana saja. Yang kedua berarti saya perlu kunci tertentu, dan kamu tahu kunci yang mana.",
+        "Kata a, an, dan the disebut **kata sandang (article)**: kata kecil di depan kata benda (noun) yang memberi tahu apakah bendanya sudah jelas bagi pendengar atau belum.",
+        "Bahasa Indonesia tidak punya kata yang bekerja persis seperti ini. Kita cukup bilang \"saya perlu kunci\". Karena itu bagian ini mudah terlewat, dan wajar kalau butuh waktu untuk terbiasa."
+       ],
+       "examples": [
+        {
+         "en": "I need a key.",
+         "id": "Saya perlu sebuah kunci.",
+         "note": "A: kunci yang mana saja."
+        },
+        {
+         "en": "I need the key to the storage room.",
+         "id": "Saya perlu kunci gudang itu.",
+         "note": "The: kunci tertentu, yaitu kunci gudang."
+        },
+        {
+         "en": "There is a package on your desk.",
+         "id": "Ada sebuah paket di mejamu.",
+         "note": "A: paket ini baru pertama kali disebut."
+        }
+       ]
+      },
+      {
+       "heading": "A dan an: satu, belum tertentu",
+       "body": [
+        "A dan an dipakai saat kita menyebut satu benda yang belum tertentu. Namanya **kata sandang tak tentu (indefinite article)**. Artinya dekat dengan \"sebuah\", \"seorang\", atau \"suatu\".",
+        "Karena artinya \"satu\", a dan an dipakai untuk benda yang bisa dihitung dan jumlahnya satu: a desk, an email. Kata jamak (plural) seperti desks tidak memakai a.",
+        "Bahasa Inggris juga memakai a atau an saat menyebut pekerjaan seseorang, walau dalam bahasa Indonesia tidak ada kata apa pun di situ."
+       ],
+       "examples": [
+        {
+         "en": "We hired a designer last month.",
+         "id": "Kami merekrut seorang desainer bulan lalu.",
+         "note": "Satu orang, dan pendengar belum tahu siapa."
+        },
+        {
+         "en": "She is an engineer.",
+         "id": "Dia insinyur.",
+         "note": "Pekerjaan memakai a atau an; dalam bahasa Indonesia tidak ada padanannya."
+        },
+        {
+         "en": "He sent an email to the supplier.",
+         "id": "Dia mengirim surel kepada pemasok itu.",
+         "note": "An email: satu surel yang baru disebut."
+        }
+       ]
+      },
+      {
+       "heading": "A atau an? Dengarkan bunyinya",
+       "body": [
+        "Arti a dan an sama. Pilihannya hanya bergantung pada **bunyi pertama** kata sesudahnya. An dipakai di depan bunyi vokal (a, i, u, e, o dalam ucapan), a di depan bunyi lainnya.",
+        "Yang dihitung bunyinya, bukan hurufnya. Kata hour ditulis dengan h, tetapi h-nya tidak diucapkan, jadi an hour. Kata university ditulis dengan u, tetapi bunyi awalnya seperti \"yu\", jadi a university.",
+        "Lihat kata yang tepat sesudahnya, bukan kata bendanya: an email, tetapi a long email."
+       ],
+       "examples": [
+        {
+         "en": "The interview takes an hour.",
+         "id": "Wawancaranya memakan waktu satu jam.",
+         "note": "Huruf h di hour tidak dibunyikan, jadi an."
+        },
+        {
+         "en": "She works at a university.",
+         "id": "Dia bekerja di sebuah universitas.",
+         "note": "Bunyi awalnya \"yu\", bukan vokal, jadi a."
+        },
+        {
+         "en": "It was an important meeting.",
+         "id": "Itu rapat yang penting.",
+         "note": "Kata tepat sesudahnya adalah important, diawali bunyi vokal."
+        }
+       ]
+      },
+      {
+       "heading": "The: kita sama-sama tahu yang mana",
+       "body": [
+        "The disebut **kata sandang tentu (definite article)**. Pakai the saat kamu dan pendengar bisa menunjuk benda yang sama. Ada beberapa alasan benda itu sudah jelas.",
+        "**Sudah disebut.** Sebutan pertama memakai a, sebutan berikutnya memakai the.",
+        "**Dijelaskan di kalimat itu juga.** Dalam the manager of this branch, bagian of this branch memberi tahu manajer yang mana.",
+        "**Hanya ada satu, atau jelas dari keadaannya.** Misalnya the sun, atau the elevator saat di gedung itu memang ada lift yang dimaksud.",
+        "The bisa dipakai untuk satu benda, benda jamak, dan benda yang tidak dihitung: the desk, the desks, the water."
+       ],
+       "examples": [
+        {
+         "en": "I bought a printer. The printer is very quiet.",
+         "id": "Saya membeli sebuah printer. Printer itu sangat senyap.",
+         "note": "Pertama a, lalu the karena sudah disebut."
+        },
+        {
+         "en": "The manager of this branch is on leave.",
+         "id": "Manajer cabang ini sedang cuti.",
+         "note": "Of this branch menjelaskan manajer yang mana."
+        },
+        {
+         "en": "Please close the door.",
+         "id": "Tolong tutup pintunya.",
+         "note": "Dari keadaannya jelas pintu mana yang dimaksud."
+        }
+       ]
+      },
+      {
+       "heading": "Kapan tanpa kata sandang?",
+       "body": [
+        "Kadang di depan kata benda tidak ada a, an, atau the. Ini juga punya arti. Untuk kata jamak dan benda yang tidak dihitung, tanpa kata sandang biasanya berarti \"secara umum\".",
+        "Benda yang tidak dihitung satu per satu disebut **kata benda tak terhitung (uncountable noun)**, misalnya water, information, dan equipment. Kata seperti ini umumnya tidak memakai a atau an.",
+        "Nama orang, kebanyakan nama kota, negara, dan perusahaan juga umumnya tanpa kata sandang: Ms. Lee, Bandung, Japan. Ada pengecualian, misalnya the United States dan the Philippines."
+       ],
+       "examples": [
+        {
+         "en": "Customers want fast service.",
+         "id": "Pelanggan menginginkan layanan yang cepat.",
+         "note": "Customers tanpa the: pelanggan pada umumnya."
+        },
+        {
+         "en": "The customers in the lobby are waiting.",
+         "id": "Para pelanggan di lobi itu sedang menunggu.",
+         "note": "The customers: pelanggan tertentu, yaitu yang ada di lobi."
+        },
+        {
+         "en": "We need information about the hotel.",
+         "id": "Kami perlu informasi tentang hotel itu.",
+         "note": "Information tak terhitung, jadi tidak memakai an."
+        }
+       ]
+      },
+      {
+       "heading": "Jebakan umum bagi pelajar Indonesia",
+       "body": [
+        "**Kata sandangnya hilang.** \"Saya punya mobil\" menjadi I have a car. Kata benda terhitung (countable noun) yang jumlahnya satu umumnya tidak dibiarkan sendirian: ada a, the, atau kata lain seperti my dan this di depannya.",
+        "**Dobel.** Kalau sudah ada my, your, this, atau sejenisnya, tidak perlu a atau the lagi: my car, bukan the my car.",
+        "**\"-nya\" dan \"itu\" sering menjadi the.** \"Tolong tutup pintunya\" bukan berarti pintu milik seseorang, tetapi pintu yang kita sama-sama tahu.",
+        "**An information atau a furniture.** \"Sebuah informasi\" wajar dalam bahasa Indonesia, tetapi information tak terhitung. Kalau perlu menghitungnya, pakai a piece of information."
+       ],
+       "examples": [
+        {
+         "en": "I have a meeting this afternoon.",
+         "id": "Saya ada rapat sore ini.",
+         "note": "Indonesianya tanpa \"sebuah\", tetapi Inggrisnya perlu a."
+        },
+        {
+         "en": "My supervisor approved the request.",
+         "id": "Atasan saya menyetujui permintaan itu.",
+         "note": "Sudah ada my, jadi supervisor tidak memakai the."
+        },
+        {
+         "en": "She gave me a useful piece of information.",
+         "id": "Dia memberi saya sebuah informasi yang berguna.",
+         "note": "Yang dihitung adalah piece; useful berbunyi awal \"yu\", jadi a."
+        }
+       ]
+      },
+      {
+       "heading": "Ringkasan",
+       "body": [
+        "Kata sandang (article) memberi tahu apakah bendanya sudah jelas. A atau an untuk satu benda yang belum tertentu, the untuk benda yang sudah sama-sama diketahui, dan tanpa kata sandang untuk hal jamak atau tak terhitung secara umum.",
+        "Pilih a atau an dari bunyi kata tepat sesudahnya.",
+        "Saat menulis kata benda, tanyakan dua hal: apakah pendengar tahu yang mana? Kalau belum, apakah bendanya satu dan bisa dihitung?"
+       ],
+       "examples": [
+        {
+         "en": "We are looking for an assistant.",
+         "id": "Kami sedang mencari seorang asisten.",
+         "note": "Belum tertentu dan satu orang: an."
+        },
+        {
+         "en": "The assistant we hired starts on Monday.",
+         "id": "Asisten yang kami rekrut mulai bekerja hari Senin.",
+         "note": "Sudah jelas yang mana: the."
+        },
+        {
+         "en": "Assistants often answer phone calls.",
+         "id": "Asisten sering menjawab telepon.",
+         "note": "Asisten pada umumnya: jamak tanpa kata sandang."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

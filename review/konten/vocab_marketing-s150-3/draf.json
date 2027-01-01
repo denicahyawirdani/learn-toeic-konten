@@ -1,0 +1,44 @@
+[
+ {
+  "concept": "vocab_marketing",
+  "format": "TYPE",
+  "diff": 1005,
+  "prompt": "Ketik satu kata benda (noun) Inggris yang berarti \"persentase\" (huruf awalnya p, huruf akhirnya e): In our survey, 90 of 100 guests like the new rooms. The ____ of happy guests is very high.",
+  "answer": "percentage",
+  "why": "Sembilan puluh dari seratus tamu menyukai kamarnya, dan angka itu bisa ditulis sebagai 90%. Bagian dari setiap seratus seperti ini disebut percentage (persentase). Kata ini kata benda (noun), cocok sesudah the dan sebelum of happy guests.",
+  "context": "Di kantor hotel: seorang staf membacakan hasil survei bulan ini."
+ },
+ {
+  "concept": "vocab_marketing",
+  "format": "ERROR",
+  "diff": 1075,
+  "prompt": "Mana bagian yang salah? \"The bag in that store is a cheap imitate of our famous brand.\"",
+  "options": ["store", "cheap", "imitate", "famous"],
+  "answer": "imitate",
+  "why": "Bandingkan \"They imitate our bags.\" (mereka meniru tas kami) dengan \"This bag is an imitation.\" (tas ini barang tiruan). Yang pertama menyebut tindakan, yang kedua menyebut barangnya. Sesudah a cheap, kalimat ini butuh nama barang, yaitu kata benda (noun) imitation, sedangkan imitate adalah kata kerja (verb).",
+  "whyWrong": {
+   "store": "Store adalah kata benda (noun) yang berarti toko. Sesudah in that memang dibutuhkan nama tempat, jadi bagian ini sudah tepat.",
+   "cheap": "Cheap adalah kata sifat (adjective) yang berarti murah. Letaknya sesudah a dan di depan hal yang dijelaskannya, jadi posisinya sudah tepat.",
+   "famous": "Famous adalah kata sifat (adjective) yang berarti terkenal. Kata ini menjelaskan brand (merek) dan berdiri tepat di depannya, jadi sudah tepat."
+  },
+  "context": "Di kantor perusahaan tas: seorang manajer merek melaporkan temuannya dari sebuah toko."
+ },
+ {
+  "concept": "vocab_marketing",
+  "format": "WHY",
+  "diff": 1160,
+  "prompt": "Kenapa \"This May, we launch the red lamp and discontinue the blue lamp.\" tidak berarti bahwa kedua lampu itu produk baru?",
+  "options": [
+   "Karena discontinue berarti berhenti membuat atau menjual, jadi lampu biru sudah ada sebelumnya",
+   "Karena discontinue berarti menurunkan harga, jadi lampu biru sedang dijual murah",
+   "Karena launch berarti memperbaiki, jadi lampu merah adalah barang lama yang rusak"
+  ],
+  "answer": "Karena discontinue berarti berhenti membuat atau menjual, jadi lampu biru sudah ada sebelumnya",
+  "why": "Di kalimat ini kedua lampu bergerak ke arah yang berlawanan. Launch (meluncurkan) membawa lampu merah ke pasar untuk pertama kali, sedangkan discontinue (menghentikan) mengakhiri pembuatan atau penjualan lampu biru. Sesuatu baru bisa dihentikan kalau sebelumnya sudah berjalan, jadi lampu biru adalah produk lama.",
+  "whyWrong": {
+   "Karena discontinue berarti menurunkan harga, jadi lampu biru sedang dijual murah": "Discontinue memang mirip discount (potongan harga), tetapi artinya berbeda. Kalimat ini tidak menyebut harga sama sekali.",
+   "Karena launch berarti memperbaiki, jadi lampu merah adalah barang lama yang rusak": "Memperbaiki barang rusak adalah repair atau fix. Launch dipakai saat sebuah produk mulai diperkenalkan ke pasar, dan kalimat ini tidak menyebut kerusakan."
+  },
+  "context": "Di ruang rapat perusahaan lampu: seorang manajer membacakan rencana produk."
+ }
+]

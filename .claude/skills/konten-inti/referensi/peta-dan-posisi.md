@@ -11,13 +11,13 @@ Alat: `python3 tools/konten/peta.py` (hanya membaca). Aturan di sini dipakai di 
 2. Untuk kosakata: `peta.py --kamus [--kelas noun|verb|adj|adv] [--n 40]` (kelas diambil dari Kelas Kata `cls` di Kamus). Ambil kata yang belum terjangkau dari urutan atas; satu tiket Konsep kosakata = satu tema (mis. perjalanan, kantor), jangan mencampur kata acak. Kata yang hanya muncul sebagai pilihan salah (pengecoh) tidak dihitung terjangkau. Makna yang dipakai di Soal harus sama dengan makna di entri Kamus; bila entri Kamus beda dari pemakaian TOEIC (mis. `cabin` = pondok, bukan kabin pesawat), tulis konteks yang memaksa makna Kamus, atau laporkan di PR agar manusia memperbaiki entrinya. Kamus tidak punya data frekuensi atau tingkat TOEIC: jangan mengklaim kata itu "paling sering"; sebut hanya "belum terjangkau".
 3. Peta menghitung Soal dari `bank` dan baris Templat. Subtopik dan kontras dihitung dari teks prompt (titik kosong `____` sudah diisi kunci, placeholder Templat sudah diisi nilai baris), `say`, pilihan, dan kunci; penjelasan tidak dihitung. `taksonomi.json` boleh ditambah (subtopik baru, pasangan baru) bila celah nyata belum terwakili; itu perubahan alat, jelaskan di PR.
 
-- Urutan rekomendasi: Konsep di bawah 100 Soal selalu di atas semua yang lain, lalu subtopik, kontras, format, dan kesulitan. Di dalam satu kelas: dasar dulu (kedalaman kecil), lalu yang paling kurang.
+- Urutan rekomendasi: Konsep di bawah 150 Soal selalu di atas semua yang lain, lalu subtopik, kontras, format, dan kesulitan. Di dalam satu kelas: dasar dulu (kedalaman kecil), lalu yang paling kurang.
 - Konsep yang seluruh Soalnya dari Templat (mis. `vocab_travel`, bank 0): ambil acuan dari baris Templat (`templates`), tapi tulis prompt ERROR dan REWRITE dengan format yang diminta `tambah.py`, bukan format lama Templat.
 - Templat dan Soal lama bisa melanggar aturan prasyarat (mis. memakai pasif atau will di Konsep yang tidak mengajarkannya). Jangan ditiru; laporkan di PR sebagai temuan untuk manusia, jangan diubah dari alur ini.
 
 ## Keseimbangan (apa yang dianggap seimbang)
 
-- Tiap Konsep ≥ 100 Soal sebelum rilis; Konsep di bawah itu selalu di atas rekomendasi lain.
+- Tiap Konsep ≥ 150 Soal sebelum rilis; Konsep di bawah itu selalu di atas rekomendasi lain.
 - Format: tiap Konsep punya persentase minimum per Format Tugas (profil `grammar` atau `kosakata` di `taksonomi.json`): WHY ("kenapa"), ERROR, REWRITE, dan LISTEN harus ada sesuai minimumnya. Ada juga persentase maksimum: `peta.py` dan `--konsep` memberi PERINGATAN bila sebuah format melebihinya (mis. MCQ mendominasi); jangan menambah format itu di Konsep tersebut, tambah format lain.
 - Kesulitan: sasaran 30% mudah, 45% sedang, 25% sulit di dalam pita Konsep. Jangan menumpuk satu angka `diff`.
 - Subtopik: tiap Konsep yang punya entri di `taksonomi.json` punya target jumlah per subtopik.
@@ -40,3 +40,9 @@ Alat: `python3 tools/konten/peta.py` (hanya membaca). Aturan di sini dipakai di 
 ## Setelah menambah
 
 Uji coba `--tulis` selalu di salinan repo (alat menulis ke `packs/core.json` di repo tempat alatnya berada). Jalankan `peta.py` lagi dan lampirkan di PR baris sebelum/sesudah untuk celah yang dikerjakan.
+
+## Profil Format dan Bab (kurikulum baru)
+
+- Profil di `taksonomi.json`: `grammar`, `kosakata`, `urutan` (Konsep urutan kata: REWRITE 20–40%), `tanggapan` (Part 2: LISTEN 40–70%). `peta.py --konsep ID` memberi PERINGATAN bila format di luar rentang; Konsep baru perlu entri di `profil_konsep` (dan subtopik di `subtopik`) sebelum ditulis Soalnya.
+- Kurikulum baru: 18 Konsep tambahan (urutan kata, jenis kata, kata tanya, terhitung, kosakata kantor/belanja/teknologi/restoran/pemasaran/kesehatan, Part 1, jenis pertanyaan, tanggapan Part 2, kata konteks, kuantor, kata benda majemuk, penghubung, lampau). Bab 'Strategi TOEIC (Part 1-7)' untuk yang berorientasi strategi Part.
+- Ukuran tiket menuju ≥ 150: 92 Soal teks (60 + 22 + 10 dst.) lalu ≈ 9 LISTEN; `peta.py` menandai target tiap subtopik di `subtopik`.

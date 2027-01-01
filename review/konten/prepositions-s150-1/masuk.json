@@ -1,0 +1,409 @@
+[
+  {
+    "n": 1,
+    "h": "801a5f512b261567",
+    "format": "WHY",
+    "prompt": "Kenapa \"The shop opens at 8:30\" dan bukan \"The shop opens on 8:30\"?",
+    "context": "Di pusat perbelanjaan: seorang pegawai baru membaca papan di pintu toko.",
+    "options": [
+      "Karena 8:30 adalah jam, dan jam memakai at",
+      "Karena at dipakai untuk semua keterangan waktu",
+      "Karena on dipakai untuk tempat saja"
+    ]
+  },
+  {
+    "n": 2,
+    "h": "cd19eecf81ca1f1f",
+    "format": "WHY",
+    "prompt": "Kenapa \"The training starts on Tuesday\" dan bukan \"The training starts in Tuesday\"?",
+    "context": "Di ruang pelatihan: seorang peserta mencatat jadwal kelasnya.",
+    "options": [
+      "Karena in dipakai untuk tempat saja",
+      "Karena Tuesday adalah nama bulan",
+      "Karena Tuesday adalah nama hari, dan nama hari memakai on"
+    ]
+  },
+  {
+    "n": 3,
+    "h": "053a6df575129f7d",
+    "format": "WHY",
+    "prompt": "Kenapa \"The hotel is busy in August\" dan bukan \"The hotel is busy on August\"?",
+    "context": "Di meja resepsionis hotel: dua pegawai membicarakan musim liburan.",
+    "options": [
+      "Karena in dipakai untuk semua nama hari",
+      "Karena August adalah nama bulan, dan nama bulan memakai in",
+      "Karena August adalah satu tanggal tertentu"
+    ]
+  },
+  {
+    "n": 4,
+    "h": "efbb3443d3a5060d",
+    "format": "WHY",
+    "prompt": "Kenapa \"Ms. Tanaka flew to Osaka\" dan bukan \"Ms. Tanaka flew at Osaka\"?",
+    "context": "Di kantor perusahaan dagang: seorang staf menulis laporan perjalanan dinas.",
+    "options": [
+      "Karena Osaka adalah tujuan gerak, dan to menunjukkan arah ke tujuan",
+      "Karena to berarti berada di dalam kota",
+      "Karena at dipakai untuk nama orang saja"
+    ]
+  },
+  {
+    "n": 5,
+    "h": "d8ded206210fbd5a",
+    "format": "WHY",
+    "prompt": "Kenapa \"The café is between the bank and the museum\" dan bukan \"The café is between the bank or the museum\"?",
+    "context": "Di pusat informasi turis: seorang petugas menunjuk peta kota.",
+    "options": [
+      "Karena between menyebut dua batas sekaligus, dan keduanya disambung dengan and",
+      "Karena or dipakai untuk nama orang saja",
+      "Karena between berarti salah satu dari dua tempat"
+    ]
+  },
+  {
+    "n": 6,
+    "h": "99267e3218269369",
+    "format": "WHY",
+    "prompt": "Kenapa \"The sale begins on March 5\" memakai on, padahal \"in March\" memakai in?",
+    "context": "Di toko pakaian: seorang penyelia menyiapkan papan promosi.",
+    "options": [
+      "Karena setiap nama bulan memakai on",
+      "Karena angka 5 menunjukkan jam",
+      "Karena March 5 menunjuk satu tanggal tertentu"
+    ]
+  },
+  {
+    "n": 7,
+    "h": "c638cad0be6b4f22",
+    "format": "WHY",
+    "prompt": "Kenapa \"Sales are below the average\" dan bukan \"Sales are below than the average\"?",
+    "context": "Di rapat bulanan: seorang manajer menunjukkan grafik penjualan.",
+    "options": [
+      "Karena average adalah kata kerja (verb)",
+      "Karena than dipakai untuk orang saja",
+      "Karena below langsung diikuti pembandingnya, tanpa than"
+    ]
+  },
+  {
+    "n": 8,
+    "h": "68f94d85c0c83a68",
+    "format": "WHY",
+    "prompt": "Kenapa \"The cable is under the carpet\" dan bukan \"The cable is under of the carpet\"?",
+    "context": "Di ruang rapat: seorang teknisi memasang proyektor.",
+    "options": [
+      "Karena under langsung diikuti bendanya, tanpa of",
+      "Karena of dipakai untuk orang saja",
+      "Karena carpet adalah kata kerja (verb)"
+    ]
+  },
+  {
+    "n": 9,
+    "h": "67527e688bf155b1",
+    "format": "WHY",
+    "prompt": "Kenapa \"The museum stays open until 9 p.m.\" dan bukan \"The museum stays open by 9 p.m.\"?",
+    "context": "Di museum kota: seorang pemandu menjawab pertanyaan pengunjung.",
+    "options": [
+      "Karena until menunjukkan keadaan yang berlangsung terus sampai jam itu",
+      "Karena until berarti mulai dari jam itu",
+      "Karena by dipakai untuk nama hari saja"
+    ]
+  },
+  {
+    "n": 10,
+    "h": "1053ed4d338d0741",
+    "format": "WHY",
+    "prompt": "Kenapa \"We met the client at the airport\" dan bukan \"We met the client on the airport\"?",
+    "context": "Di kantor konsultan: seorang staf menceritakan kunjungan kliennya.",
+    "options": [
+      "Karena at menunjuk airport sebagai titik tempat pertemuan",
+      "Karena at menunjukkan permukaan airport",
+      "Karena at berarti menuju airport"
+    ]
+  },
+  {
+    "n": 11,
+    "h": "034a4f6be2bbda77",
+    "format": "WHY",
+    "prompt": "Kenapa \"The bus went through the tunnel\" dan bukan \"The bus went between the tunnel\"?",
+    "context": "Di bus antarkota: seorang sopir menceritakan rutenya.",
+    "options": [
+      "Karena through berarti berhenti di tengah tunnel",
+      "Karena through berarti masuk di satu ujung dan keluar di ujung lain",
+      "Karena between berarti di bawah"
+    ]
+  },
+  {
+    "n": 12,
+    "h": "9f71313238bd9875",
+    "format": "WHY",
+    "prompt": "Kenapa \"The team meets on Monday morning\" memakai on, padahal \"The team meets in the morning\" memakai in?",
+    "context": "Di kantor desain: seorang anggota tim menyusun kalender kerja.",
+    "options": [
+      "Karena Monday morning lebih lama dari satu hari",
+      "Karena morning sendirian memakai on",
+      "Karena ada nama hari, dan nama hari itu menentukan pilihan on"
+    ]
+  },
+  {
+    "n": 13,
+    "h": "f4d115d2f2653e60",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"The bus leaves on noon.\"",
+    "context": "Di terminal: seorang penumpang membaca papan jadwal.",
+    "options": [
+      "The bus",
+      "leaves",
+      "on",
+      "noon"
+    ]
+  },
+  {
+    "n": 14,
+    "h": "71bb96309b29151a",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"The new manager starts in Wednesday.\"",
+    "context": "Di bagian personalia: dua staf membicarakan rekan baru mereka.",
+    "options": [
+      "The new manager",
+      "starts",
+      "in",
+      "Wednesday"
+    ]
+  },
+  {
+    "n": 15,
+    "h": "f871f246a6bc21fd",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"The company poster is in the wall.\"",
+    "context": "Di lorong kantor: seorang karyawan menunjukkan hiasan baru kepada temannya.",
+    "options": [
+      "The company poster",
+      "is",
+      "in",
+      "the wall"
+    ]
+  },
+  {
+    "n": 16,
+    "h": "b6e5e0d25a784394",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"The printer is in front the window.\"",
+    "context": "Di ruang kerja: seorang staf memberi tahu rekannya letak sebuah mesin.",
+    "options": [
+      "The printer",
+      "is",
+      "in front",
+      "the window"
+    ]
+  },
+  {
+    "n": 17,
+    "h": "f6799503192e7b55",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"We have a big sale on December every year.\"",
+    "context": "Di toko elektronik: pemilik toko berbincang dengan pemasoknya.",
+    "options": [
+      "We have",
+      "a big sale",
+      "on",
+      "December"
+    ]
+  },
+  {
+    "n": 18,
+    "h": "234385a93354a3bf",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"The number of guests grew from 50 at 80.\"",
+    "context": "Di hotel: seorang staf membacakan laporan mingguan.",
+    "options": [
+      "The number of guests",
+      "grew",
+      "from 50",
+      "at"
+    ]
+  },
+  {
+    "n": 19,
+    "h": "edb0e72fcd8800dd",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"The guests listen at music in the lobby.\"",
+    "context": "Di hotel: seorang pegawai menceritakan suasana sore hari.",
+    "options": [
+      "The guests",
+      "listen",
+      "at",
+      "music"
+    ]
+  },
+  {
+    "n": 20,
+    "h": "c2a35ef7f1d857ec",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"This small town is famous of its seafood.\"",
+    "context": "Di bus wisata: seorang pemandu berbicara kepada rombongannya.",
+    "options": [
+      "This small town",
+      "is famous",
+      "of",
+      "its seafood"
+    ]
+  },
+  {
+    "n": 21,
+    "h": "bee1ec28050c0cf5",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"The guests stayed at the hotel during two nights.\"",
+    "context": "Di hotel tepi pantai: seorang resepsionis memeriksa catatan tamu.",
+    "options": [
+      "The guests",
+      "stayed",
+      "at the hotel",
+      "during"
+    ]
+  },
+  {
+    "n": 22,
+    "h": "a9fa9bc95aaceb78",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"The bookstore is across of the bank.\"",
+    "context": "Di tepi jalan: seorang warga menunjukkan arah kepada pendatang.",
+    "options": [
+      "The bookstore",
+      "is",
+      "across of",
+      "the bank"
+    ]
+  },
+  {
+    "n": 23,
+    "h": "db614b83afcad78d",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"The company pays the workers in the end of each month.\"",
+    "context": "Di pabrik sepatu: seorang karyawan baru bertanya tentang gajinya.",
+    "options": [
+      "The company",
+      "pays",
+      "the workers",
+      "in"
+    ]
+  },
+  {
+    "n": 24,
+    "h": "1e29c2885c020216",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: manajer datang ke pabrik sesudah makan siang.",
+    "context": "Di ruang produksi: seorang penyelia menjelaskan kebiasaan harian di tempat kerjanya.",
+    "options": [
+      "The manager visits the factory on the afternoon.",
+      "The manager visits the factory at the afternoon.",
+      "The manager visits the factory in the afternoon."
+    ]
+  },
+  {
+    "n": 25,
+    "h": "9142a464fb8193ee",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: jam dinding terpasang lebih tinggi daripada pintu.",
+    "context": "Di ruang tunggu klinik: seorang petugas menunjukkan letak jam.",
+    "options": [
+      "The clock is above to the door.",
+      "The clock is above of the door.",
+      "The clock is above the door."
+    ]
+  },
+  {
+    "n": 26,
+    "h": "85f257373180be9f",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: kafe bersebelahan dengan perpustakaan.",
+    "context": "Di kampus: seorang mahasiswa bertanya tentang tempat makan siang.",
+    "options": [
+      "The café is next to the library.",
+      "The café is next of the library.",
+      "The café is next from the library."
+    ]
+  },
+  {
+    "n": 27,
+    "h": "00268d93ec604165",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: kereta berangkat dari Bandung dengan tujuan Jakarta.",
+    "context": "Di stasiun: seorang petugas membantu calon penumpang.",
+    "options": [
+      "This train goes of Bandung to Jakarta.",
+      "This train goes from Bandung at Jakarta.",
+      "This train goes from Bandung to Jakarta."
+    ]
+  },
+  {
+    "n": 28,
+    "h": "2e1407d069c93b21",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: harga barang lebih rendah daripada 50 dolar.",
+    "context": "Di toko perabot: seorang pramuniaga menjawab pertanyaan pelanggan.",
+    "options": [
+      "The price is below of 50 dollars.",
+      "The price is below from 50 dollars.",
+      "The price is below 50 dollars."
+    ]
+  },
+  {
+    "n": 29,
+    "h": "84d02c7228011793",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: pipa air tertutup oleh lantai.",
+    "context": "Di gedung tua: seorang tukang menjelaskan masalah kepada pemiliknya.",
+    "options": [
+      "The water pipe is beneath the floor.",
+      "The water pipe is beneath to the floor.",
+      "The water pipe is beneath of the floor."
+    ]
+  },
+  {
+    "n": 30,
+    "h": "738087b7b1408a54",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: para teknisi naik kereta ke lokasi proyek.",
+    "context": "Di perusahaan konstruksi: seorang staf menyusun anggaran perjalanan.",
+    "options": [
+      "The engineers travel by train.",
+      "The engineers travel with train.",
+      "The engineers travel by a train."
+    ]
+  },
+  {
+    "n": 31,
+    "h": "131da283793256a8",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: pesawat melintas di udara, dan kota terlihat dari jendela.",
+    "context": "Di dalam kabin pesawat: seorang penumpang menulis catatan perjalanannya.",
+    "options": [
+      "The plane flew between the city.",
+      "The plane flew over the city.",
+      "The plane flew on the city."
+    ]
+  },
+  {
+    "n": 32,
+    "h": "4a48fd453c68776b",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: klien mengeluarkan uang untuk mendapatkan tiket.",
+    "context": "Di biro perjalanan: seorang staf mencatat transaksi hari itu.",
+    "options": [
+      "The client paid of the tickets.",
+      "The client paid at the tickets.",
+      "The client paid for the tickets."
+    ]
+  },
+  {
+    "n": 33,
+    "h": "5198570460d228d5",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: baterai lama semula berada di dalam laptop.",
+    "context": "Di pusat servis komputer: seorang pegawai menulis laporan perbaikan.",
+    "options": [
+      "The technician took the old battery out of the laptop.",
+      "The technician took the old battery out at the laptop.",
+      "The technician took the old battery out of from the laptop."
+    ]
+  }
+]

@@ -1,0 +1,316 @@
+[
+  {
+    "concept": "wordorder",
+    "format": "MCQ",
+    "diff": 955,
+    "prompt": "The waiter ____ every morning.",
+    "options": [
+      "washes the tables",
+      "the tables washes",
+      "is washes the tables"
+    ],
+    "answer": "washes the tables",
+    "why": "Sesudah pelakunya (the waiter), sebut tindakannya dulu, washes, lalu benda yang dibersihkan, the tables. Benda yang dikenai tindakan ini disebut objek (object), dan tempatnya di sini tepat sesudah kata kerja (verb).",
+    "whyWrong": {
+      "the tables washes": "The tables disebut sebelum washes, padahal meja adalah benda yang dibersihkan. Dalam kalimat pernyataan seperti ini, objek (object) ada sesudah kata kerja (verb), bukan di depannya.",
+      "is washes the tables": "Washes the tables sudah tersusun baik, tetapi ada is yang tidak dibutuhkan. Tindakannya sudah dinyatakan oleh washes, jadi washes langsung mengikuti the waiter."
+    },
+    "context": "Di kafe dekat kantor: seorang pemilik menerangkan pekerjaan pagi hari."
+  },
+  {
+    "concept": "wordorder",
+    "format": "MCQ",
+    "diff": 1000,
+    "prompt": "The bank has a ____ at the entrance.",
+    "options": [
+      "glass door",
+      "door glass",
+      "glass a door"
+    ],
+    "answer": "glass door",
+    "why": "Bahasa Indonesia berkata \"pintu kaca\", bendanya dulu. Dalam bahasa Inggris, bahannya disebut dulu: glass, lalu door. Door adalah benda utamanya, jadi kata benda (noun) ini ada di belakang.",
+    "whyWrong": {
+      "door glass": "Ini mengikuti urutan \"pintu kaca\". Dalam bahasa Inggris, kata yang paling belakang adalah benda utamanya, jadi door glass terbaca sebagai sejenis kaca, bukan sebuah pintu.",
+      "glass a door": "Glass memang ada di depan door, tetapi a menyela di antara keduanya. Kata sandang (article) a sudah ada sebelum titik kosong dan cukup disebut sekali di sana."
+    },
+    "context": "Di seberang jalan: seorang kurir menjelaskan ciri sebuah gedung kepada rekannya."
+  },
+  {
+    "concept": "wordorder",
+    "format": "MCQ",
+    "diff": 1090,
+    "prompt": "The bakery ____ cakes on Sundays.",
+    "options": [
+      "does not usually sell",
+      "not does usually sell",
+      "usually sells not"
+    ],
+    "answer": "does not usually sell",
+    "why": "Artinya: pada hari Minggu, toko roti itu biasanya tidak menjual kue. Does dan not disebut dulu, lalu usually, lalu sell. Does adalah kata kerja bantu (auxiliary verb), dan usually di sini ada tepat di depan tindakannya.",
+    "whyWrong": {
+      "not does usually sell": "Not mendahului does. Dalam kalimat pernyataan seperti ini, not mengikuti kata kerja bantu (auxiliary verb) does: does not.",
+      "usually sells not": "Not ditaruh sesudah sells. Untuk menyangkal tindakan seperti sell dalam bahasa Inggris masa kini, dipakai does not di depan sell, bukan not di belakangnya."
+    },
+    "context": "Di lobi apartemen: seorang petugas menjawab pertanyaan penghuni baru."
+  },
+  {
+    "concept": "wordorder",
+    "format": "MCQ",
+    "diff": 1065,
+    "prompt": "The travel agent offers ____.",
+    "options": [
+      "the tourists a discount",
+      "a discount the tourists",
+      "the tourists to a discount"
+    ],
+    "answer": "the tourists a discount",
+    "why": "Ada penerima (the tourists) dan ada yang ditawarkan (a discount). Bila penerimanya disebut dulu sesudah offers, yang ditawarkan langsung menyusul tanpa to.",
+    "whyWrong": {
+      "a discount the tourists": "Di sini a discount disebut dulu, jadi penerimanya memerlukan to: \"a discount to the tourists\". Tanpa to, hubungan the tourists dengan offers tidak terbentuk.",
+      "the tourists to a discount": "Kata depan (preposition) to ada di depan a discount, padahal potongan harga adalah hal yang ditawarkan. To dipakai di depan penerimanya, bukan di depan hal yang ditawarkan."
+    },
+    "context": "Di pameran wisata: seorang pengunjung menceritakan promosi yang ia dengar."
+  },
+  {
+    "concept": "wordorder",
+    "format": "MCQ",
+    "diff": 950,
+    "prompt": "Di kalimat \"The cleaners wash the windows in the lobby every Thursday.\", bagian mana yang memberi tahu tempatnya?",
+    "options": [
+      "in the lobby",
+      "every Thursday",
+      "the windows",
+      "The cleaners"
+    ],
+    "answer": "in the lobby",
+    "why": "Pertanyaannya: di mana mereka mencuci jendela? Jawabannya in the lobby (di lobi). Keterangan tempat ini ada sesudah the windows dan sebelum keterangan waktunya, every Thursday.",
+    "whyWrong": {
+      "every Thursday": "Every Thursday berarti setiap hari Kamis. Bagian ini menjawab \"kapan\", jadi ia keterangan waktu.",
+      "the windows": "The windows adalah benda yang dicuci, yaitu objek (object) dari wash. Bagian ini menjawab \"apa yang dicuci\", bukan \"di mana\".",
+      "The cleaners": "The cleaners adalah orang yang mencuci, yaitu subjek (subject). Bagian ini menjawab \"siapa\", bukan \"di mana\"."
+    },
+    "context": "Di perusahaan jasa kebersihan: seorang pelatih membahas satu kalimat dari jadwal."
+  },
+  {
+    "concept": "wordorder",
+    "format": "MCQ",
+    "diff": 1150,
+    "prompt": "The ____ has factories in many countries.",
+    "options": [
+      "car company",
+      "company car",
+      "company of car"
+    ],
+    "answer": "car company",
+    "why": "Yang memiliki pabrik adalah sebuah perusahaan, jadi company harus menjadi benda utamanya. Di deretan dua kata benda (noun), benda utamanya ada di belakang: car company, perusahaan yang membuat atau menjual mobil.",
+    "whyWrong": {
+      "company car": "Company car memang ada, tetapi benda utamanya car: mobil milik perusahaan yang dipakai pegawai. Sebuah mobil tidak memiliki pabrik di banyak negara.",
+      "company of car": "Ini mencoba menerjemahkan \"perusahaan mobil\" kata demi kata dengan of. Car dalam bentuk tunggal tanpa a atau the tidak cocok sesudah of di sini; jenis perusahaannya ditaruh di depan company."
+    },
+    "context": "Di majalah bisnis: seorang wartawan menulis tentang produsen kendaraan."
+  },
+  {
+    "concept": "wordorder",
+    "format": "MCQ",
+    "diff": 1130,
+    "prompt": "Does the airline ____?",
+    "options": [
+      "give the passengers a meal",
+      "give a meal the passengers",
+      "the passengers give a meal"
+    ],
+    "answer": "give the passengers a meal",
+    "why": "Does membuka kalimat tanya, lalu pelakunya, the airline, lalu tindakannya, give. Sesudah give, penerimanya (the passengers) disebut dulu, jadi barangnya (a meal) menyusul tanpa to.",
+    "whyWrong": {
+      "give a meal the passengers": "Give sudah mengikuti the airline dengan benar. Namun a meal disebut dulu, jadi penerimanya memerlukan to: \"give a meal to the passengers\".",
+      "the passengers give a meal": "The passengers menyela di antara the airline dan give. Sesudah subjek (subject) the airline, yang dibutuhkan adalah kata kerjanya (verb), yaitu give, baru penerimanya."
+    },
+    "context": "Di agen perjalanan: seorang pelanggan menanyakan layanan di pesawat."
+  },
+  {
+    "concept": "wordorder",
+    "format": "WHY",
+    "diff": 1085,
+    "prompt": "Kenapa \"a small wooden table\" lebih wajar daripada \"a wooden small table\"?",
+    "options": [
+      "Karena ukuran (small) umumnya disebut sebelum bahan (wooden)",
+      "Karena small lebih pendek daripada wooden",
+      "Karena wooden adalah benda utamanya"
+    ],
+    "answer": "Karena ukuran (small) umumnya disebut sebelum bahan (wooden)",
+    "why": "Small memberi tahu ukurannya, wooden (dari kayu) memberi tahu bahannya. Bila keduanya menjelaskan satu benda, kata sifat (adjective) ukuran umumnya disebut dulu, dan bahan ada lebih dekat ke bendanya: small, wooden, table.",
+    "whyWrong": {
+      "Karena small lebih pendek daripada wooden": "Small memang lebih pendek, tetapi bukan itu yang menentukan. Di \"a beautiful old table\", kata yang lebih panjang, beautiful, justru disebut dulu. Yang dilihat adalah jenis keterangannya.",
+      "Karena wooden adalah benda utamanya": "Benda yang dibicarakan adalah table, bukan wooden. Wooden adalah kata sifat (adjective) yang memberi tahu bahan meja itu."
+    },
+    "context": "Di toko perabot: dua staf menulis keterangan barang untuk katalog."
+  },
+  {
+    "concept": "wordorder",
+    "format": "WHY",
+    "diff": 1110,
+    "prompt": "Kenapa \"The architect describes the clients the plan.\" salah, padahal \"The architect gives the clients the plan.\" benar?",
+    "options": [
+      "Karena describe memerlukan to di depan penerimanya",
+      "Karena describe tidak bisa punya objek (object)",
+      "Karena the plan tidak boleh ada di akhir kalimat"
+    ],
+    "answer": "Karena describe memerlukan to di depan penerimanya",
+    "why": "Give bisa langsung diikuti penerimanya. Describe (menggambarkan dengan kata-kata) tidak memakai susunan itu: hal yang digambarkan disebut sebagai objek (object), dan pendengarnya didahului kata depan (preposition) to: \"describes the plan to the clients\".",
+    "whyWrong": {
+      "Karena describe tidak bisa punya objek (object)": "Describe bisa punya objek (object): di \"describes the plan\", the plan adalah hal yang digambarkan. Yang menjadi masalah adalah cara menyebut the clients.",
+      "Karena the plan tidak boleh ada di akhir kalimat": "Di kalimat dengan gives, the plan juga ada di akhir, dan kalimat itu benar. Jadi letak the plan di akhir bukan penyebabnya."
+    },
+    "context": "Di kantor arsitek: seorang pegawai magang bertanya tentang dua kalimat di catatannya."
+  },
+  {
+    "concept": "wordorder",
+    "format": "WHY",
+    "diff": 1100,
+    "prompt": "Kenapa at the front desk ada sebelum answers di \"The clerk at the front desk answers the phone.\"?",
+    "options": [
+      "Karena at the front desk menjelaskan clerk yang dimaksud",
+      "Karena at the front desk adalah objek (object) dari answers",
+      "Karena keterangan tempat umumnya ada sebelum kata kerja (verb)"
+    ],
+    "answer": "Karena at the front desk menjelaskan clerk yang dimaksud",
+    "why": "At the front desk menjawab \"petugas yang mana?\", yaitu petugas di meja depan. Karena menjelaskan clerk, bagian ini mengikuti clerk dan ikut menjadi bagian subjek (subject). Sesudah itu baru kata kerjanya (verb), answers.",
+    "whyWrong": {
+      "Karena at the front desk adalah objek (object) dari answers": "Yang dijawab adalah the phone, jadi the phone yang menjadi objek (object). At the front desk menyebut tempat, bukan hal yang dijawab.",
+      "Karena keterangan tempat umumnya ada sebelum kata kerja (verb)": "Keterangan tempat untuk suatu tindakan umumnya justru ada di belakang, seperti in the lobby di \"We serve lunch in the lobby.\" Di kalimat soal, tempatnya melekat pada clerk."
+    },
+    "context": "Di kursus bahasa untuk pegawai kantor: peserta membahas letak keterangan."
+  },
+  {
+    "concept": "wordorder",
+    "format": "ERROR",
+    "diff": 1000,
+    "prompt": "Mana bagian yang salah? \"The driver parks a truck white behind the warehouse.\"",
+    "options": [
+      "a truck white",
+      "The driver",
+      "parks",
+      "behind the warehouse"
+    ],
+    "answer": "a truck white",
+    "why": "A truck white mengikuti urutan \"truk putih\". White adalah kata sifat (adjective) yang menjelaskan truck, jadi dalam bahasa Inggris tempatnya di depan truck: \"a white truck\".",
+    "whyWrong": {
+      "The driver": "The driver adalah orang yang memarkir, jadi ia tepat berada di awal sebagai subjek (subject). The juga sudah ada di depan driver.",
+      "parks": "Parks menyatakan tindakannya dan langsung mengikuti the driver. Akhiran -s cocok karena sopirnya satu orang.",
+      "behind the warehouse": "Behind the warehouse berarti di belakang gudang. Kata depan (preposition) behind sudah ada di depan nama tempatnya, dan keterangan tempat ini wajar di akhir kalimat."
+    },
+    "context": "Di perusahaan logistik: seorang penyelia membaca catatan petugas keamanan."
+  },
+  {
+    "concept": "wordorder",
+    "format": "ERROR",
+    "diff": 1050,
+    "prompt": "Mana bagian yang salah? \"The director signs letters her in the morning.\"",
+    "options": [
+      "letters her",
+      "The director",
+      "signs",
+      "in the morning"
+    ],
+    "answer": "letters her",
+    "why": "Di \"surat-suratnya\", penanda pemilik (-nya) ada di belakang. Dalam bahasa Inggris, kata pemilik seperti her ada di depan bendanya: \"her letters\".",
+    "whyWrong": {
+      "The director": "The director adalah orang yang menandatangani. Sebagai subjek (subject), ia tepat disebut sebelum signs.",
+      "signs": "Signs berarti menandatangani dan langsung mengikuti the director. Akhiran -s cocok karena direkturnya satu orang.",
+      "in the morning": "In the morning berarti pada pagi hari. Susunan tiga kata ini benar, dan keterangan waktu wajar ada di akhir kalimat."
+    },
+    "context": "Di lantai eksekutif: seorang sekretaris menulis kebiasaan atasannya."
+  },
+  {
+    "concept": "wordorder",
+    "format": "ERROR",
+    "diff": 1095,
+    "prompt": "Mana bagian yang salah? \"The technicians test the machines the basement in every Thursday.\"",
+    "options": [
+      "the basement in",
+      "The technicians",
+      "the machines",
+      "every Thursday"
+    ],
+    "answer": "the basement in",
+    "why": "In adalah kata depan (preposition), dan sesuai namanya, di susunan seperti ini ia ada di depan nama tempatnya: \"in the basement\", sama seperti \"di ruang bawah tanah\".",
+    "whyWrong": {
+      "The technicians": "The technicians adalah orang-orang yang menguji mesin, jadi mereka tepat disebut di awal sebagai subjek (subject).",
+      "the machines": "The machines adalah benda yang diuji, yaitu objek (object), dan letaknya sudah tepat sesudah test.",
+      "every Thursday": "Every Thursday berarti setiap hari Kamis. Every sudah ada di depan nama harinya, dan keterangan waktu wajar ada di akhir kalimat."
+    },
+    "context": "Di pabrik tekstil: seorang manajer memeriksa jadwal perawatan."
+  },
+  {
+    "concept": "wordorder",
+    "format": "REWRITE",
+    "diff": 1015,
+    "prompt": "Mana kalimat yang benar? Posisi: kamu bertanya apakah gudang itu besar.",
+    "options": [
+      "Is the warehouse large?",
+      "Is large the warehouse?",
+      "The warehouse large is?"
+    ],
+    "answer": "Is the warehouse large?",
+    "why": "Untuk bertanya, is dipindah ke depan the warehouse. Sesudah itu urutannya tetap: benda yang ditanyakan sebagai subjek (subject), the warehouse, lalu kata sifatnya (adjective), large.",
+    "whyWrong": {
+      "Is large the warehouse?": "Is sudah ada di depan, tetapi large mendahului the warehouse. Dalam kalimat tanya ini, subjeknya (subject), the warehouse, disebut langsung sesudah is.",
+      "The warehouse large is?": "Is ada di akhir kalimat. Untuk menanyakan keadaan gudang, is ditaruh di depan the warehouse, lalu large menyusul."
+    },
+    "context": "Di kawasan industri: seorang calon penyewa menelepon pengelola gedung."
+  },
+  {
+    "concept": "wordorder",
+    "format": "REWRITE",
+    "diff": 1075,
+    "prompt": "Mana kalimat yang benar? Posisi: petugas itu menunjukkan sebuah peta kepada para penumpang.",
+    "options": [
+      "The officer shows a map to the passengers.",
+      "The officer shows a map the passengers.",
+      "The officer shows to a map the passengers."
+    ],
+    "answer": "The officer shows a map to the passengers.",
+    "why": "Barangnya, a map, disebut langsung sesudah shows. Karena barangnya disebut dulu, penerimanya didahului kata depan (preposition) to: to the passengers.",
+    "whyWrong": {
+      "The officer shows a map the passengers.": "A map dan the passengers berjajar tanpa penghubung. Bila barangnya disebut dulu, penerimanya memerlukan to di depannya.",
+      "The officer shows to a map the passengers.": "To ada di depan a map, padahal peta adalah barang yang ditunjukkan. To di sini menandai penerimanya, yaitu the passengers."
+    },
+    "context": "Di pelabuhan: seorang pengawas menerangkan pelayanan di dermaga."
+  },
+  {
+    "concept": "wordorder",
+    "format": "REWRITE",
+    "diff": 1155,
+    "prompt": "Mana kalimat yang benar? Posisi: restoran itu memakai meja-meja kayu yang besar di taman setiap musim panas.",
+    "options": [
+      "The restaurant uses large wooden tables in the garden every summer.",
+      "The restaurant uses wooden tables large in the garden every summer.",
+      "The restaurant large wooden tables uses in the garden every summer."
+    ],
+    "answer": "The restaurant uses large wooden tables in the garden every summer.",
+    "why": "Ukuran (large) dan bahan (wooden) sama-sama ada di depan tables. Seluruh bagian itu adalah objek (object) dan mengikuti uses. Sesudahnya ada tempat (in the garden), lalu waktu (every summer).",
+    "whyWrong": {
+      "The restaurant uses wooden tables large in the garden every summer.": "Wooden sudah di depan tables, tetapi large tertinggal di belakangnya. Large juga kata sifat (adjective) yang menjelaskan tables, jadi tempatnya di depan: large wooden tables.",
+      "The restaurant large wooden tables uses in the garden every summer.": "Large wooden tables tersusun baik, tetapi bagian itu ada sebelum uses. Meja adalah benda yang dipakai, jadi sebagai objek (object) ia ada sesudah uses."
+    },
+    "context": "Di majalah kuliner: seorang penulis menggambarkan sebuah tempat makan."
+  },
+  {
+    "concept": "wordorder",
+    "format": "REWRITE",
+    "diff": 1190,
+    "prompt": "Mana kalimat yang benar? Posisi: para petugas biasanya tidak mengirimi klien sebuah tagihan pada hari Jumat.",
+    "options": [
+      "The clerks do not usually send the client an invoice on Fridays.",
+      "The clerks do not usually send an invoice the client on Fridays.",
+      "The clerks not usually do send the client an invoice on Fridays."
+    ],
+    "answer": "The clerks do not usually send the client an invoice on Fridays.",
+    "why": "Do not disebut dulu, lalu usually, lalu send. Sesudah send, penerimanya (the client) disebut dulu, jadi barangnya (an invoice) menyusul tanpa to. Waktunya, on Fridays, ada di akhir.",
+    "whyWrong": {
+      "The clerks do not usually send an invoice the client on Fridays.": "Do not usually send sudah tepat. Namun an invoice disebut sebelum the client, jadi the client memerlukan to: \"send an invoice to the client\".",
+      "The clerks not usually do send the client an invoice on Fridays.": "Not dan usually mendahului do. Dalam kalimat pernyataan seperti ini, kata kerja bantu (auxiliary verb) do disebut dulu, baru not: do not usually send."
+    },
+    "context": "Di bagian keuangan: seorang pegawai lama menerangkan kebiasaan timnya."
+  }
+]

@@ -1,0 +1,863 @@
+[
+  {
+    "concept": "vocab_shopping",
+    "format": "MCQ",
+    "diff": 1060,
+    "prompt": "These concert tickets are ____. Cancel before Friday, and you get your money back.",
+    "options": [
+      "refundable",
+      "durable",
+      "unavailable",
+      "courteous"
+    ],
+    "answer": "refundable",
+    "why": "Bandingkan dengan tiket yang uangnya hangus saat dibatalkan. Tiket di sini lain: batal sebelum Jumat, uangnya kembali. Sifat \"uangnya bisa dikembalikan\" disebut refundable, sebuah kata sifat (adjective). Di dalamnya ada kata refund.",
+    "whyWrong": {
+      "durable": "Durable berarti awet atau tahan lama. Kalimat kedua membahas pembatalan sebelum Jumat, bukan seberapa kuat tiketnya.",
+      "unavailable": "Unavailable berarti tidak tersedia. Petugas menjelaskan aturan untuk orang yang punya tiketnya, jadi tiket itu memang dijual.",
+      "courteous": "Courteous berarti sopan dan umumnya dipakai untuk orang atau sikapnya. Tiket tidak bisa bersikap sopan."
+    },
+    "context": "Di loket gedung konser: seorang petugas menjelaskan aturan pembelian."
+  },
+  {
+    "concept": "vocab_shopping",
+    "format": "MCQ",
+    "diff": 935,
+    "prompt": "These pens are ____. A box of twenty pens is only two dollars.",
+    "options": [
+      "inexpensive",
+      "costly",
+      "unavailable",
+      "torn"
+    ],
+    "answer": "inexpensive",
+    "why": "Dua puluh pena harganya hanya dua dolar, jadi pena ini murah. Expensive berarti mahal, dan in- di depannya membalik artinya: inexpensive berarti tidak mahal.",
+    "whyWrong": {
+      "costly": "Costly berarti mahal. Kata itu bertentangan dengan harga dua dolar untuk satu kotak berisi dua puluh pena.",
+      "unavailable": "Unavailable berarti tidak tersedia. Kalimat kedua menyebut isi kotak dan harganya, jadi pena itu sedang dijual.",
+      "torn": "Torn berarti robek, biasanya untuk kain atau kertas. Kalimat kedua membahas harga, bukan keadaan penanya."
+    },
+    "context": "Di toko alat tulis: seorang penjaga toko menunjuk sebuah rak."
+  },
+  {
+    "concept": "vocab_shopping",
+    "format": "MCQ",
+    "diff": 1010,
+    "prompt": "The hotel wants two rugs from this shop, but they are ____. Each rug is nine thousand dollars.",
+    "options": [
+      "costly",
+      "inexpensive",
+      "missing",
+      "stale"
+    ],
+    "answer": "costly",
+    "why": "Satu permadani (rug) harganya sembilan ribu dolar. Itu harga yang tinggi, dan costly berarti mahal. Kata cost (biaya) ada di dalamnya, jadi artinya mudah dikenali.",
+    "whyWrong": {
+      "inexpensive": "Inexpensive memuat expensive, tetapi in- membalik artinya menjadi murah. Arti itu bertentangan dengan angka sembilan ribu dolar untuk satu permadani.",
+      "missing": "Missing berarti hilang atau tidak ada di tempatnya. Kalimat kedua hanya menyebut harga, dan tidak ada petunjuk bahwa permadaninya hilang.",
+      "stale": "Stale berarti basi atau tidak segar, dan umumnya dipakai untuk makanan seperti roti. Permadani bukan makanan."
+    },
+    "context": "Di kantor hotel: manajer membaca daftar harga dari sebuah toko."
+  },
+  {
+    "concept": "vocab_shopping",
+    "format": "MCQ",
+    "diff": 1130,
+    "prompt": "The price tag says ten dollars, but this store takes fifteen dollars from each buyer. It ____ its customers.",
+    "options": [
+      "overcharges",
+      "compensates",
+      "greets",
+      "refunds"
+    ],
+    "answer": "overcharges",
+    "why": "Harga di label sepuluh dolar, tetapi pembeli membayar lima belas. Menagih lebih banyak daripada seharusnya disebut overcharge. Over- di depannya memberi arti \"berlebihan\", dan charge berarti menagih.",
+    "whyWrong": {
+      "compensates": "Compensates berarti memberi ganti rugi. Toko ini mengambil uang dari pembeli, bukan memberi uang kepada mereka.",
+      "greets": "Greets berarti menyapa. Toko mungkin menyapa pembeli, tetapi yang diceritakan di sini adalah selisih antara harga di label dan uang yang dibayar.",
+      "refunds": "Refunds berarti mengembalikan uang. Di kalimat ini uangnya berpindah dari pembeli ke toko, bukan sebaliknya."
+    },
+    "context": "Di sebuah forum pembeli: seseorang menulis ulasan tentang sebuah toko."
+  },
+  {
+    "concept": "vocab_shopping",
+    "format": "MCQ",
+    "diff": 940,
+    "prompt": "The clerk ____ red paper around the birthday gift.",
+    "options": [
+      "wraps",
+      "scans",
+      "weighs",
+      "sells"
+    ],
+    "answer": "wraps",
+    "why": "Kertas merah dipasang di sekeliling (around) hadiah. Tindakan membungkus seperti ini disebut wrap. Polanya wrap paper around a gift: melilitkan kertas pada hadiah.",
+    "whyWrong": {
+      "scans": "Scans berarti memindai, misalnya kode harga pada barang. Memindai tidak membuat kertas berada di sekeliling hadiah.",
+      "weighs": "Weighs berarti menimbang. Around the birthday gift menunjukkan letak kertasnya, dan menimbang kertas di sekeliling hadiah tidak masuk akal.",
+      "sells": "Sells berarti menjual. Petugas toko memang menjual barang, tetapi menjual kertas \"di sekeliling hadiah\" tidak masuk akal."
+    },
+    "context": "Di toko mainan: seorang petugas melayani pembeli di konter."
+  },
+  {
+    "concept": "vocab_shopping",
+    "format": "MCQ",
+    "diff": 945,
+    "prompt": "Look at the price ____ on the sleeve. This jacket is ninety dollars.",
+    "options": [
+      "tag",
+      "cart",
+      "shelf",
+      "aisle"
+    ],
+    "answer": "tag",
+    "why": "Di lengan jaket (sleeve) ada label kecil yang menunjukkan harga sembilan puluh dolar. Label yang dipasang pada barang disebut tag, dan price tag berarti label harga.",
+    "whyWrong": {
+      "cart": "Cart adalah kereta dorong untuk belanja. Benda sebesar itu tidak bisa berada di lengan jaket.",
+      "shelf": "Shelf adalah rak tempat barang dipajang. Jaket bisa ditaruh di rak, tetapi rak tidak dipasang di lengan jaket.",
+      "aisle": "Aisle adalah lorong di antara rak toko. Lorong adalah tempat berjalan, jadi tidak mungkin berada di lengan jaket."
+    },
+    "context": "Di toko pakaian: seorang ibu berbicara dengan anaknya di depan cermin."
+  },
+  {
+    "concept": "vocab_shopping",
+    "format": "MCQ",
+    "diff": 990,
+    "prompt": "The courier leaves a small ____ at my front door. My two new shirts are inside.",
+    "options": [
+      "parcel",
+      "counter",
+      "queue",
+      "discount"
+    ],
+    "answer": "parcel",
+    "why": "Kurir (courier) meninggalkan sesuatu di depan pintu, dan di dalamnya ada dua kemeja. Barang yang dibungkus lalu dikirim disebut parcel (paket).",
+    "whyWrong": {
+      "counter": "Counter adalah meja layanan di toko. Kurir tidak meninggalkan meja layanan di depan pintu rumah orang.",
+      "queue": "Queue adalah antrean orang. Antrean terdiri dari orang, jadi tidak bisa berisi dua kemeja.",
+      "discount": "Discount adalah potongan harga. Potongan harga bukan benda yang bisa diisi kemeja atau ditaruh di depan pintu."
+    },
+    "context": "Di rumah: seorang pelanggan toko daring menulis pesan kepada temannya."
+  },
+  {
+    "concept": "vocab_shopping",
+    "format": "MCQ",
+    "diff": 1160,
+    "prompt": "Many shoppers come back to our small shop every week, year after year. We thank them for their ____.",
+    "options": [
+      "loyalty",
+      "shortage",
+      "inventory",
+      "absence"
+    ],
+    "answer": "loyalty",
+    "why": "Pembeli ini datang lagi setiap minggu selama bertahun-tahun. Sikap setia seperti itu disebut loyalty (kesetiaan), sebuah kata benda (noun). Sesudah their dibutuhkan nama sesuatu yang mereka miliki, dan loyalty cocok di situ.",
+    "whyWrong": {
+      "shortage": "Shortage berarti kekurangan barang. Kalimatnya bercerita tentang pembeli yang datang tiap minggu, bukan tentang barang yang kurang.",
+      "inventory": "Inventory adalah daftar atau persediaan barang milik toko. Pembeli tidak punya persediaan toko, jadi toko tidak berterima kasih untuk itu.",
+      "absence": "Absence berarti ketidakhadiran. Para pembeli ini justru datang setiap minggu."
+    },
+    "context": "Di acara ulang tahun toko: pemiliknya membacakan pidato pendek."
+  },
+  {
+    "concept": "vocab_shopping",
+    "format": "MCQ",
+    "diff": 1190,
+    "prompt": "The delivery truck breaks my mailbox, so the store pays me fifty dollars. The money is ____ for the damage.",
+    "options": [
+      "compensation",
+      "postage",
+      "tax",
+      "loyalty"
+    ],
+    "answer": "compensation",
+    "why": "Truk toko merusak kotak surat, lalu toko membayar pemiliknya. Uang yang diberikan karena ada kerugian disebut compensation (ganti rugi). Polanya compensation for the damage: ganti rugi atas kerusakan itu.",
+    "whyWrong": {
+      "postage": "Postage adalah biaya kirim lewat pos. Pelanggan ini tidak mengirim apa pun, dan uangnya datang karena kotak suratnya rusak.",
+      "tax": "Tax adalah pajak, yaitu uang yang dibayar kepada pemerintah. Di sini toko membayar seorang pelanggan karena suatu kerusakan.",
+      "loyalty": "Loyalty berarti kesetiaan. Uang lima puluh dolar bukan sikap, dan for the damage menunjuk pada kotak surat yang rusak."
+    },
+    "context": "Di sebuah rumah: seorang pelanggan bercerita kepada tetangganya."
+  },
+  {
+    "concept": "vocab_shopping",
+    "format": "MCQ",
+    "diff": 1115,
+    "prompt": "Please ____ at the front desk about the price of this necklace. Our staff there know all the prices.",
+    "options": [
+      "inquire",
+      "browse",
+      "wrap",
+      "compensate"
+    ],
+    "answer": "inquire",
+    "why": "Petugas di meja depan tahu harganya, jadi pembeli diminta bertanya ke sana. Bertanya untuk mendapat informasi disebut inquire, kata yang lebih resmi daripada ask. Polanya inquire about something: menanyakan sesuatu.",
+    "whyWrong": {
+      "browse": "Browse berarti melihat-lihat barang tanpa tujuan tertentu. Browse about the price bukan pasangan yang wajar, dan harga kalung bukan barang yang dilihat-lihat di meja depan.",
+      "wrap": "Wrap berarti membungkus. Harga (price) tidak bisa dibungkus, dan sesudah wrap biasanya disebut benda yang dibungkus.",
+      "compensate": "Compensate berarti memberi ganti rugi. Tidak ada kerugian di sini, dan pembeli yang tertarik pada kalung tidak perlu mengganti apa pun."
+    },
+    "context": "Di toko perhiasan: sebuah kartu kecil terletak di dekat kalung."
+  },
+  {
+    "concept": "vocab_shopping",
+    "format": "MCQ",
+    "diff": 950,
+    "prompt": "This coat is ____. Walk in heavy rain, and your shirt under it stays dry.",
+    "options": [
+      "waterproof",
+      "torn",
+      "stale",
+      "inexpensive"
+    ],
+    "answer": "waterproof",
+    "why": "Kemeja di bawah mantel tetap kering walau hujan deras. Artinya air tidak menembus mantel itu. Sifat tahan air disebut waterproof, gabungan water (air) dan proof (tahan terhadap).",
+    "whyWrong": {
+      "torn": "Torn berarti robek. Hujan akan masuk lewat bagian yang robek, jadi kemejanya basah.",
+      "stale": "Stale berarti basi dan umumnya dipakai untuk makanan. Mantel adalah pakaian.",
+      "inexpensive": "Inexpensive berarti murah. Kalimat kedua bercerita tentang hujan dan kemeja, bukan tentang harga mantelnya."
+    },
+    "context": "Di toko perlengkapan mendaki: seorang penjual menunjukkan barang kepada pembeli."
+  },
+  {
+    "concept": "vocab_shopping",
+    "format": "MCQ",
+    "diff": 960,
+    "prompt": "This suitcase is ____. It is only one kilogram, so a child lifts it easily.",
+    "options": [
+      "lightweight",
+      "unavailable",
+      "torn",
+      "costly"
+    ],
+    "answer": "lightweight",
+    "why": "Beratnya satu kilogram, dan anak kecil pun mudah mengangkatnya. Jadi koper ini ringan, dan kata untuk benda ringan adalah lightweight, gabungan light (ringan) dan weight (berat).",
+    "whyWrong": {
+      "unavailable": "Unavailable berarti tidak tersedia. Penjual sedang menunjukkan koper itu kepada pembeli, jadi kopernya ada.",
+      "torn": "Torn berarti robek. Kalimat kedua menyebut satu kilogram, sedangkan robek menerangkan kerusakan pada bahan.",
+      "costly": "Costly berarti mahal. Kalimat kedua tidak menyebut harga; angka satu di situ adalah kilogram, bukan dolar."
+    },
+    "context": "Di toko koper: seorang penjual berbicara dengan sebuah keluarga."
+  },
+  {
+    "concept": "vocab_shopping",
+    "format": "MCQ",
+    "diff": 1070,
+    "prompt": "This metal shelf is ____. It holds eighty heavy books and does not bend.",
+    "options": [
+      "sturdy",
+      "fragile",
+      "seasonal",
+      "loose"
+    ],
+    "answer": "sturdy",
+    "why": "Rak ini menahan delapan puluh buku berat tanpa melengkung. Benda yang kokoh seperti itu disebut sturdy.",
+    "whyWrong": {
+      "fragile": "Fragile berarti mudah pecah atau rusak. Rak yang mudah rusak tidak akan menahan delapan puluh buku berat.",
+      "seasonal": "Seasonal berarti musiman. Kalimat kedua membahas beban buku, dan tidak ada nama musim atau bulan.",
+      "loose": "Loose berarti longgar atau tidak terpasang erat. Rak yang longgar akan goyah bila diisi buku sebanyak itu."
+    },
+    "context": "Di toko perabot: seorang penjual menunjukkan sebuah barang kepada pustakawan."
+  },
+  {
+    "concept": "vocab_shopping",
+    "format": "MCQ",
+    "diff": 1080,
+    "prompt": "This bicycle is ____. The shop buys old bicycles from their owners and sells them at half the usual price.",
+    "options": [
+      "secondhand",
+      "unavailable",
+      "waterproof",
+      "seasonal"
+    ],
+    "answer": "secondhand",
+    "why": "Toko membeli sepeda lama dari pemiliknya, lalu menjualnya lagi. Jadi pembeli berikutnya adalah pemilik kedua. Barang bekas seperti ini disebut secondhand, gabungan second (kedua) dan hand (tangan).",
+    "whyWrong": {
+      "unavailable": "Unavailable berarti tidak tersedia. Kalimat kedua menjelaskan bahwa toko menjual sepeda seperti ini.",
+      "waterproof": "Waterproof berarti tahan air. Kalimat kedua membahas asal sepeda dan harganya, dan tidak menyebut air atau hujan.",
+      "seasonal": "Seasonal berarti musiman. Kalimat kedua menjelaskan dari mana toko mendapat sepedanya, bukan pada musim apa sepeda itu dijual."
+    },
+    "context": "Di toko sepeda: seorang petugas menjawab pertanyaan pembeli."
+  },
+  {
+    "concept": "vocab_shopping",
+    "format": "MCQ",
+    "diff": 1105,
+    "prompt": "Wool scarves are ____ items at our store. We sell them from November to February only.",
+    "options": [
+      "seasonal",
+      "stale",
+      "defective",
+      "secondhand"
+    ],
+    "answer": "seasonal",
+    "why": "Syal wol dijual dari November sampai Februari saja, yaitu pada satu bagian dari tahun. Barang musiman seperti ini disebut seasonal, dari kata season (musim).",
+    "whyWrong": {
+      "stale": "Stale berarti basi dan umumnya dipakai untuk makanan. Syal adalah pakaian.",
+      "defective": "Defective berarti cacat. Kalimat kedua hanya menyebut bulan penjualan, dan tidak ada masalah pada syalnya.",
+      "secondhand": "Secondhand berarti bekas. Kalimat kedua tidak menyebut pemilik lama; yang disebut adalah November sampai Februari."
+    },
+    "context": "Di rapat toko pakaian: manajer menjelaskan rencana penjualan kepada petugas baru."
+  },
+  {
+    "concept": "vocab_shopping",
+    "format": "MCQ",
+    "diff": 1030,
+    "prompt": "The left sleeve of this shirt is ____. There is a long hole in the fabric.",
+    "options": [
+      "torn",
+      "waterproof",
+      "intact",
+      "inexpensive"
+    ],
+    "answer": "torn",
+    "why": "Di kain (fabric) lengan kiri ada lubang panjang. Kain yang robek disebut torn, sebuah kata sifat (adjective) di kalimat ini.",
+    "whyWrong": {
+      "waterproof": "Waterproof berarti tahan air. Air justru mudah masuk lewat lubang yang panjang itu.",
+      "intact": "Intact berarti utuh atau tidak rusak. Arti itu bertentangan dengan lubang panjang di kalimat kedua.",
+      "inexpensive": "Inexpensive berarti murah. Kalimat kedua menjelaskan lubang di kain, bukan harga kemejanya."
+    },
+    "context": "Di meja layanan toko pakaian: seorang pembeli menunjukkan sebuah kemeja."
+  },
+  {
+    "concept": "vocab_shopping",
+    "format": "MCQ",
+    "diff": 1115,
+    "prompt": "The gold necklaces are inside a glass ____. Shoppers look at them, but they do not touch them.",
+    "options": [
+      "showcase",
+      "catalog",
+      "receipt",
+      "queue"
+    ],
+    "answer": "showcase",
+    "why": "Kalung emas ada di dalam sesuatu dari kaca, jadi pembeli bisa melihat tetapi tidak menyentuh. Lemari kaca untuk memajang barang (etalase) disebut showcase, dari show (menunjukkan) dan case (kotak atau wadah).",
+    "whyWrong": {
+      "catalog": "Catalog adalah daftar barang, biasanya berupa buku atau halaman web. Kalung asli tidak disimpan di dalam katalog kaca.",
+      "receipt": "Receipt adalah bukti pembayaran. Struk umumnya berupa kertas, jadi tidak bisa berisi kalung.",
+      "queue": "Queue adalah antrean orang. Antrean tidak dibuat dari kaca dan tidak berisi kalung."
+    },
+    "context": "Di toko perhiasan: seorang penjaga toko menjelaskan tata letak kepada pegawai baru."
+  },
+  {
+    "concept": "vocab_shopping",
+    "format": "MCQ",
+    "diff": 1120,
+    "prompt": "This shop cleans coats, skirts, and shirts. Each ____ is ready in two days.",
+    "options": [
+      "garment",
+      "beverage",
+      "appliance",
+      "souvenir"
+    ],
+    "answer": "garment",
+    "why": "Mantel, rok, dan kemeja punya satu kesamaan: semuanya pakaian. Satu potong pakaian disebut garment, jadi each garment mewakili tiap barang di kalimat pertama.",
+    "whyWrong": {
+      "beverage": "Beverage adalah minuman. Mantel, rok, dan kemeja tidak bisa diminum.",
+      "appliance": "Appliance adalah peralatan rumah tangga, umumnya memakai listrik, seperti kulkas. Mantel dan rok bukan peralatan.",
+      "souvenir": "Souvenir adalah oleh-oleh dari suatu tempat. Kalimat pertama menyebut barang yang dicuci di toko ini, dan perjalanan tidak disebut."
+    },
+    "context": "Di jasa cuci pakaian: sebuah papan informasi tergantung di dekat pintu."
+  },
+  {
+    "concept": "vocab_shopping",
+    "format": "MCQ",
+    "diff": 1090,
+    "prompt": "The store sells toasters, kettles, and irons. Every ____ in this aisle uses electricity.",
+    "options": [
+      "appliance",
+      "garment",
+      "beverage",
+      "bouquet"
+    ],
+    "answer": "appliance",
+    "why": "Pemanggang roti, ketel, dan setrika adalah alat rumah tangga, dan di sini semuanya memakai listrik. Satu alat seperti itu disebut appliance.",
+    "whyWrong": {
+      "garment": "Garment adalah pakaian. Setrika dipakai pada pakaian, tetapi pakaian sendiri umumnya tidak memakai listrik.",
+      "beverage": "Beverage adalah minuman. Ketel memang memanaskan air, tetapi minuman tidak memakai listrik.",
+      "bouquet": "Bouquet adalah karangan bunga. Bunga tidak ada di daftar barang pada kalimat pertama."
+    },
+    "context": "Di toko besar: seorang petugas mengantar pembeli ke sebuah lorong."
+  },
+  {
+    "concept": "vocab_shopping",
+    "format": "MCQ",
+    "diff": 1025,
+    "prompt": "Tourists buy small toy towers at this stall. Each ____ reminds them of their trip to Paris.",
+    "options": [
+      "souvenir",
+      "appliance",
+      "beverage",
+      "garment"
+    ],
+    "answer": "souvenir",
+    "why": "Turis membeli menara kecil, dan benda itu mengingatkan mereka pada perjalanan ke Paris. Barang kenangan dari sebuah perjalanan (oleh-oleh) disebut souvenir.",
+    "whyWrong": {
+      "appliance": "Appliance adalah peralatan rumah tangga seperti kulkas. Menara kecil di sini hanya mainan, bukan alat.",
+      "beverage": "Beverage adalah minuman. Menara mainan tidak bisa diminum.",
+      "garment": "Garment adalah pakaian. Yang dibeli turis di kios ini adalah menara mainan, bukan baju."
+    },
+    "context": "Di dekat Menara Eiffel: seorang pemandu bercerita tentang sebuah kios."
+  },
+  {
+    "concept": "vocab_shopping",
+    "format": "MCQ",
+    "diff": 965,
+    "prompt": "The ____ puts ten red roses in a bouquet for the customer.",
+    "options": [
+      "florist",
+      "tailor",
+      "attorney",
+      "mechanic"
+    ],
+    "answer": "florist",
+    "why": "Bouquet adalah karangan bunga, dan isinya sepuluh mawar merah. Orang yang menjual dan merangkai bunga disebut florist (penjual bunga).",
+    "whyWrong": {
+      "tailor": "Tailor adalah penjahit. Pekerjaannya membuat atau memperbaiki pakaian, bukan mengurus mawar.",
+      "attorney": "Attorney adalah pengacara. Pekerjaannya di bidang hukum, tidak berhubungan dengan karangan mawar.",
+      "mechanic": "Mechanic adalah montir. Pekerjaannya memperbaiki mesin atau kendaraan, bukan mengurus mawar."
+    },
+    "context": "Di sebuah toko kecil: seorang pembeli menunggu di depan konter."
+  },
+  {
+    "concept": "vocab_shopping",
+    "format": "MCQ",
+    "diff": 1035,
+    "prompt": "This box has a ____ eggs: six brown eggs and six white eggs.",
+    "options": [
+      "dozen",
+      "hundred",
+      "thousand",
+      "million"
+    ],
+    "answer": "dozen",
+    "why": "Enam ditambah enam sama dengan dua belas. Dua belas buah disebut a dozen (satu lusin), dan kata benda sesudahnya langsung ditulis: a dozen eggs.",
+    "whyWrong": {
+      "hundred": "A hundred berarti seratus. Jumlah telur cokelat dan putih di kotak ini jauh lebih kecil.",
+      "thousand": "A thousand berarti seribu. Kotak ini berisi enam telur cokelat dan enam telur putih, jadi jauh dari seribu.",
+      "million": "A million berarti satu juta. Angka six muncul dua kali di kalimat ini, dan jumlahnya tidak mendekati satu juta."
+    },
+    "context": "Di toko bahan makanan: seorang petugas menyusun barang di rak."
+  },
+  {
+    "concept": "vocab_shopping",
+    "format": "MCQ",
+    "diff": 1045,
+    "prompt": "The pears at the bottom of this box are ____. They are black and soft, and they smell bad.",
+    "options": [
+      "rotten",
+      "fresh",
+      "frozen",
+      "sturdy"
+    ],
+    "answer": "rotten",
+    "why": "Buah pirnya hitam, lembek, dan berbau tidak enak. Itu tanda makanan yang sudah busuk, dan kata untuk itu adalah rotten.",
+    "whyWrong": {
+      "fresh": "Fresh berarti segar. Buah segar umumnya tidak hitam dan tidak berbau tidak enak.",
+      "frozen": "Frozen berarti beku. Buah beku keras dan dingin, sedangkan pir di sini lembek.",
+      "sturdy": "Sturdy berarti kokoh dan biasanya dipakai untuk benda seperti rak atau meja. Pir di sini justru lembek."
+    },
+    "context": "Di toko buah: seorang petugas membuka kiriman dari pemasok."
+  },
+  {
+    "concept": "vocab_shopping",
+    "format": "MCQ",
+    "diff": 1110,
+    "prompt": "The technician looks at the broken heater and ____ the price of the repair: about ninety dollars.",
+    "options": [
+      "estimates",
+      "greets",
+      "wraps",
+      "browses"
+    ],
+    "answer": "estimates",
+    "why": "Kata about menunjukkan angka kira-kira. Teknisi melihat pemanasnya dulu, lalu memperkirakan biayanya. Tindakan memperkirakan disebut estimate.",
+    "whyWrong": {
+      "greets": "Greets berarti menyapa. Yang disapa adalah orang, sedangkan sesudah titik kosong ada the price (harga).",
+      "wraps": "Wraps berarti membungkus. Harga perbaikan bukan benda yang bisa dibungkus.",
+      "browses": "Browses berarti melihat-lihat, misalnya barang di rak toko. Satu harga perbaikan bukan kumpulan barang untuk dilihat-lihat."
+    },
+    "context": "Di tempat servis: seorang pelanggan menunggu di depan meja teknisi."
+  },
+  {
+    "concept": "vocab_shopping",
+    "format": "WHY",
+    "diff": 1195,
+    "prompt": "Gudang toko penuh dengan kursi, tetapi hanya sedikit orang yang membelinya. Kenapa manajer menulis \"We have a surplus of chairs.\" dan bukan \"We have a shortage of chairs.\"?",
+    "options": [
+      "Karena surplus berarti jumlahnya berlebih, sedangkan shortage berarti jumlahnya kurang",
+      "Karena surplus berarti barangnya cacat, sedangkan shortage berarti barangnya bagus",
+      "Karena surplus dipakai untuk perabot, sedangkan shortage dipakai untuk makanan"
+    ],
+    "answer": "Karena surplus berarti jumlahnya berlebih, sedangkan shortage berarti jumlahnya kurang",
+    "why": "Bandingkan dua gudang: yang satu punya lebih banyak kursi daripada yang laku, yang lain punya terlalu sedikit. Gudang ini penuh sementara pembelinya sedikit, jadi kursinya berlebih. Kelebihan disebut surplus, dan kekurangan disebut shortage.",
+    "whyWrong": {
+      "Karena surplus berarti barangnya cacat, sedangkan shortage berarti barangnya bagus": "Untuk barang cacat, kata yang umum adalah defective. Gudang di sini penuh karena pembelinya sedikit, dan mutu kursinya tidak disebut.",
+      "Karena surplus dipakai untuk perabot, sedangkan shortage dipakai untuk makanan": "Jenis barangnya tidak menentukan. A shortage of chairs dan a surplus of rice sama-sama wajar bila jumlahnya cocok."
+    },
+    "context": "Di kantor toko perabot: manajer menulis laporan bulanan."
+  },
+  {
+    "concept": "vocab_shopping",
+    "format": "WHY",
+    "diff": 1180,
+    "prompt": "Kenapa \"We sell genuine Swiss watches.\" menarik pembeli, tetapi \"We sell counterfeit Swiss watches.\" bisa membuat toko itu mendapat masalah?",
+    "options": [
+      "Karena genuine berarti asli, sedangkan counterfeit berarti palsu",
+      "Karena genuine berarti murah, sedangkan counterfeit berarti mahal",
+      "Karena genuine berarti baru, sedangkan counterfeit berarti bekas"
+    ],
+    "answer": "Karena genuine berarti asli, sedangkan counterfeit berarti palsu",
+    "why": "Toko pertama menjual jam yang benar-benar buatan Swiss. Toko kedua menjual tiruan yang seolah-olah buatan Swiss, dan itu menipu pembeli. Genuine berarti asli, dan counterfeit berarti palsu.",
+    "whyWrong": {
+      "Karena genuine berarti murah, sedangkan counterfeit berarti mahal": "Dua kata ini tidak menyebut harga. Kata untuk harga misalnya inexpensive dan costly.",
+      "Karena genuine berarti baru, sedangkan counterfeit berarti bekas": "Kata untuk barang bekas adalah secondhand. Menjual jam bekas juga umumnya bukan masalah bagi sebuah toko."
+    },
+    "context": "Di kelas pelatihan pegawai toko: dua kalimat iklan tertulis di papan."
+  },
+  {
+    "concept": "vocab_shopping",
+    "format": "WHY",
+    "diff": 1100,
+    "prompt": "Kenapa \"The shoppers browse the shelves.\" belum memberi tahu bahwa toko mendapat uang?",
+    "options": [
+      "Karena browse berarti melihat-lihat, dan orang yang melihat-lihat belum tentu membeli",
+      "Karena browse berarti mengembalikan barang ke toko",
+      "Karena browse berarti memperbaiki barang yang rusak"
+    ],
+    "answer": "Karena browse berarti melihat-lihat, dan orang yang melihat-lihat belum tentu membeli",
+    "why": "Bandingkan The shoppers browse the shelves dengan The shoppers buy two books. Kalimat kedua jelas menghasilkan uang bagi toko. Kalimat pertama hanya mengatakan bahwa pengunjung melihat-lihat isi rak.",
+    "whyWrong": {
+      "Karena browse berarti mengembalikan barang ke toko": "Mengembalikan barang adalah return. Sesudah browse di kalimat ini ada the shelves (rak), dan pengunjung tidak mengembalikan rak.",
+      "Karena browse berarti memperbaiki barang yang rusak": "Memperbaiki adalah repair. Kalimat ini menyebut pengunjung dan rak, dan tidak ada barang rusak."
+    },
+    "context": "Di toko buku: dua petugas membahas catatan tentang pengunjung hari ini."
+  },
+  {
+    "concept": "vocab_shopping",
+    "format": "WHY",
+    "diff": 955,
+    "prompt": "Kenapa pelanggan yang menulis \"These shoes are too tight.\" biasanya meminta ukuran yang lebih besar?",
+    "options": [
+      "Karena tight berarti sempit, jadi sepatunya menekan kaki",
+      "Karena tight berarti longgar, jadi sepatunya mudah lepas",
+      "Karena tight berarti robek, jadi sepatunya tidak bisa dipakai"
+    ],
+    "answer": "Karena tight berarti sempit, jadi sepatunya menekan kaki",
+    "why": "Bayangkan kaki yang terjepit di dalam sepatu. Keadaan itu disebut too tight: terlalu sempit atau ketat. Ukuran yang lebih besar memberi ruang untuk kaki, jadi permintaannya masuk akal.",
+    "whyWrong": {
+      "Karena tight berarti longgar, jadi sepatunya mudah lepas": "Longgar adalah loose. Untuk sepatu yang mudah lepas, orang biasanya meminta ukuran yang lebih kecil.",
+      "Karena tight berarti robek, jadi sepatunya tidak bisa dipakai": "Robek adalah torn. Sepatu robek biasanya diganti dengan ukuran yang sama, bukan yang lebih besar."
+    },
+    "context": "Di toko sepatu: seorang petugas membaca pesan dari pelanggan."
+  },
+  {
+    "concept": "vocab_shopping",
+    "format": "WHY",
+    "diff": 1215,
+    "prompt": "Kenapa pemilik kios lebih suka membayar \"the wholesale price\" daripada \"the retail price\" untuk sabun yang ia jual lagi?",
+    "options": [
+      "Karena wholesale price adalah harga grosir, sedangkan retail price adalah harga eceran, dan harga grosir umumnya lebih rendah",
+      "Karena wholesale price adalah harga barang bekas, sedangkan retail price adalah harga barang baru",
+      "Karena wholesale price sudah termasuk hadiah, sedangkan retail price belum termasuk hadiah"
+    ],
+    "answer": "Karena wholesale price adalah harga grosir, sedangkan retail price adalah harga eceran, dan harga grosir umumnya lebih rendah",
+    "why": "Bandingkan membeli dua ratus sabun dari pemasok dengan membeli satu sabun di toko. Harga untuk pembelian banyak disebut wholesale price (harga grosir), dan umumnya lebih murah per buah. Harga untuk pembeli biasa disebut retail price (harga eceran). Selisihnya menjadi untung pemilik kios.",
+    "whyWrong": {
+      "Karena wholesale price adalah harga barang bekas, sedangkan retail price adalah harga barang baru": "Dua harga ini bisa berlaku untuk sabun baru yang sama. Barang bekas disebut secondhand.",
+      "Karena wholesale price sudah termasuk hadiah, sedangkan retail price belum termasuk hadiah": "Kata wholesale dan retail tidak menyebut hadiah. Hadiah untuk pembeli biasanya ditulis terpisah, misalnya a free gift."
+    },
+    "context": "Di gudang pemasok: seorang pemilik kios membaca dua daftar harga."
+  },
+  {
+    "concept": "vocab_shopping",
+    "format": "WHY",
+    "diff": 980,
+    "prompt": "Kenapa \"The bread is fresh.\" membuat pembeli senang, tetapi \"The bread is stale.\" membuat pembeli mengeluh?",
+    "options": [
+      "Karena fresh berarti segar, sedangkan stale berarti sudah lama dan tidak segar",
+      "Karena fresh berarti manis, sedangkan stale berarti asin",
+      "Karena fresh berarti besar, sedangkan stale berarti kecil"
+    ],
+    "answer": "Karena fresh berarti segar, sedangkan stale berarti sudah lama dan tidak segar",
+    "why": "Roti yang baru keluar dari oven lembut dan enak: itu fresh. Roti yang sudah lama disimpan menjadi keras dan kurang enak: itu stale. Wajar bila pembeli mengeluh tentang roti kedua.",
+    "whyWrong": {
+      "Karena fresh berarti manis, sedangkan stale berarti asin": "Kata untuk rasa adalah sweet dan salty. Roti asin juga belum tentu membuat orang mengeluh.",
+      "Karena fresh berarti besar, sedangkan stale berarti kecil": "Kata untuk ukuran misalnya large dan small. Roti kecil juga belum tentu membuat pembeli mengeluh."
+    },
+    "context": "Di toko roti: seorang pegawai baru membaca dua ulasan pembeli."
+  },
+  {
+    "concept": "vocab_shopping",
+    "format": "WHY",
+    "diff": 1065,
+    "prompt": "Kenapa \"The manager sends an apology to the guest.\" memakai apology, bukan apologize?",
+    "options": [
+      "Karena sesudah an di kalimat ini dibutuhkan kata benda (noun), dan apologize adalah kata kerja (verb)",
+      "Karena apology dipakai untuk satu tamu, sedangkan apologize dipakai untuk banyak tamu",
+      "Karena apology berarti hadiah, sedangkan apologize berarti meminta maaf"
+    ],
+    "answer": "Karena sesudah an di kalimat ini dibutuhkan kata benda (noun), dan apologize adalah kata kerja (verb)",
+    "why": "Bandingkan The manager apologizes dengan The manager sends an apology. Di kalimat pertama, apologizes adalah tindakannya. Di kalimat kedua, tindakannya sudah ada, yaitu sends, dan yang dikirim perlu disebut namanya: an apology (permintaan maaf), sebuah kata benda (noun).",
+    "whyWrong": {
+      "Karena apology dipakai untuk satu tamu, sedangkan apologize dipakai untuk banyak tamu": "Jumlah tamunya tidak berpengaruh. Kepada satu tamu pun orang bisa menulis We apologize to the guest.",
+      "Karena apology berarti hadiah, sedangkan apologize berarti meminta maaf": "Hadiah adalah gift. Apology dan apologize berasal dari kata dasar yang sama, jadi artinya berdekatan."
+    },
+    "context": "Di kantor hotel: dua pegawai memeriksa kalimat dalam sebuah laporan."
+  },
+  {
+    "concept": "vocab_shopping",
+    "format": "ERROR",
+    "diff": 985,
+    "prompt": "Mana bagian yang salah? \"We have these gloves in five color at our store.\"",
+    "options": [
+      "color",
+      "gloves",
+      "these",
+      "store"
+    ],
+    "answer": "color",
+    "why": "Bandingkan one color dengan five colors. Di sini ada lima warna, jadi kata bendanya perlu bentuk jamak (plural) dengan -s: We have these gloves in five colors at our store.",
+    "whyWrong": {
+      "gloves": "Gloves (sarung tangan) sudah berbentuk jamak (plural), dan itu cocok dengan these di depannya.",
+      "these": "These menunjuk benda yang lebih dari satu. Kata sesudahnya adalah gloves, jadi these sudah cocok.",
+      "store": "Store berarti toko. At our store menyebut satu tempat, jadi bentuk tanpa -s sudah cocok."
+    },
+    "context": "Di toko pakaian: seorang petugas membalas pesan pelanggan."
+  },
+  {
+    "concept": "vocab_shopping",
+    "format": "ERROR",
+    "diff": 1180,
+    "prompt": "Mana bagian yang salah? \"The store gives compensate for late deliveries.\"",
+    "options": [
+      "compensate",
+      "gives",
+      "late",
+      "deliveries"
+    ],
+    "answer": "compensate",
+    "why": "Sesudah gives perlu disebut apa yang diberikan, yaitu nama sesuatu atau kata benda (noun). Compensate adalah kata kerja (verb) yang berarti memberi ganti rugi. Kata bendanya compensation: The store gives compensation for late deliveries.",
+    "whyWrong": {
+      "gives": "Gives berakhiran -s karena yang memberi adalah the store, satu toko. Bentuk ini sudah cocok.",
+      "late": "Late di sini adalah kata sifat (adjective) yang berarti terlambat. Letaknya tepat di depan deliveries, benda yang diterangkannya.",
+      "deliveries": "Deliveries adalah kata benda (noun) jamak dari delivery. Bentuk ini cocok untuk lebih dari satu pengiriman."
+    },
+    "context": "Di situs sebuah toko: seorang editor membaca halaman tentang layanan."
+  },
+  {
+    "concept": "vocab_shopping",
+    "format": "ERROR",
+    "diff": 1085,
+    "prompt": "Mana bagian yang salah? \"This shop sells durability shoes for factory workers.\"",
+    "options": [
+      "durability",
+      "sells",
+      "shoes",
+      "workers"
+    ],
+    "answer": "durability",
+    "why": "Seperti apa sepatunya? Awet. Kata yang menerangkan shoes adalah kata sifat (adjective), yaitu durable. Durability adalah kata benda (noun) yang berarti keawetan. Jadi: This shop sells durable shoes for factory workers.",
+    "whyWrong": {
+      "sells": "Sells berakhiran -s karena this shop hanya satu toko. Bentuk ini sudah cocok.",
+      "shoes": "Shoes adalah kata benda (noun) jamak yang menamai barang yang dijual. Tidak ada masalah pada bentuknya.",
+      "workers": "Workers berarti para pekerja. Factory workers adalah pasangan yang wajar untuk pekerja pabrik."
+    },
+    "context": "Di kantor pemasaran: seorang editor membaca naskah iklan."
+  },
+  {
+    "concept": "vocab_shopping",
+    "format": "ERROR",
+    "diff": 1095,
+    "prompt": "Mana bagian yang salah? \"The tailor sews each button careful, so our coats last for years.\"",
+    "options": [
+      "careful",
+      "sews",
+      "button",
+      "coats"
+    ],
+    "answer": "careful",
+    "why": "Kata ini menerangkan bagaimana penjahit menjahit kancing, jadi yang dibutuhkan adalah kata keterangan (adverb), yaitu carefully. Careful adalah kata sifat (adjective), yang biasanya menerangkan orang atau benda: a careful tailor. Jadi: The tailor sews each button carefully.",
+    "whyWrong": {
+      "sews": "Sews berarti menjahit. Akhiran -s cocok karena penjahitnya satu orang, the tailor.",
+      "button": "Button berarti kancing. Sesudah each dipakai bentuk tunggal (singular), jadi button tanpa -s sudah cocok.",
+      "coats": "Coats berarti mantel-mantel. Bentuk jamak (plural) ini cocok dengan last tanpa -s di belakangnya."
+    },
+    "context": "Di toko mantel: seorang editor membaca tulisan untuk brosur."
+  },
+  {
+    "concept": "vocab_shopping",
+    "format": "ERROR",
+    "diff": 1040,
+    "prompt": "Mana bagian yang salah? \"Each sell at this market has a small stall.\"",
+    "options": [
+      "sell",
+      "market",
+      "has",
+      "small"
+    ],
+    "answer": "sell",
+    "why": "Yang punya kios kecil di pasar adalah orang yang berjualan. Sell adalah kata kerja (verb) yang berarti menjual. Orangnya disebut seller, sebuah kata benda (noun) dengan akhiran -er: Each seller at this market has a small stall.",
+    "whyWrong": {
+      "market": "Market berarti pasar. At this market menyebut tempatnya, dan letaknya sudah wajar.",
+      "has": "Has dipakai karena each menunjuk satu per satu. Jadi has sudah cocok, bukan have.",
+      "small": "Small adalah kata sifat (adjective) yang berarti kecil. Letaknya tepat di depan stall (kios), benda yang diterangkannya."
+    },
+    "context": "Di pasar kota: seorang petugas menulis panduan untuk turis."
+  },
+  {
+    "concept": "vocab_shopping",
+    "format": "ERROR",
+    "diff": 1120,
+    "prompt": "Mana bagian yang salah? \"The price of this wool blanket is reason for students.\"",
+    "options": [
+      "reason",
+      "price",
+      "wool",
+      "students"
+    ],
+    "answer": "reason",
+    "why": "Seperti apa harganya? Kata yang menerangkan the price sesudah is di kalimat ini adalah kata sifat (adjective), yaitu reasonable: harganya masuk akal, tidak terlalu mahal. Reason adalah kata benda (noun) yang berarti alasan. Jadi: The price of this wool blanket is reasonable for students.",
+    "whyWrong": {
+      "price": "Price berarti harga. The price of this wool blanket adalah susunan yang wajar untuk menyebut harga selimut.",
+      "wool": "Wool berarti wol dan menerangkan bahan selimutnya. Letaknya di depan blanket sudah wajar.",
+      "students": "Students berarti para mahasiswa atau pelajar. Bentuk jamak (plural) ini cocok karena kalimatnya berbicara tentang mereka secara umum."
+    },
+    "context": "Di toko dekat kampus: seorang petugas memeriksa teks promosi."
+  },
+  {
+    "concept": "vocab_shopping",
+    "format": "REWRITE",
+    "diff": 1115,
+    "prompt": "Mana kalimat yang benar? Posisi: pembeli menawar supaya harganya turun.",
+    "options": [
+      "The buyer bargains with the seller for a lower price.",
+      "The seller bargains with the buyer for a higher price.",
+      "The buyer overcharges the seller for a lower price."
+    ],
+    "answer": "The buyer bargains with the seller for a lower price.",
+    "why": "Buyer adalah pembeli dan seller adalah penjual. Tawar-menawar disebut bargain, dengan pola bargain with a person for a price. Pembeli ingin harganya turun, jadi yang ia minta adalah a lower price.",
+    "whyWrong": {
+      "The seller bargains with the buyer for a higher price.": "Peran orangnya tertukar. Di kalimat ini penjual yang menawar, dan ia ingin harga yang lebih tinggi.",
+      "The buyer overcharges the seller for a lower price.": "Overcharges berarti menagih terlalu mahal. Itu biasanya dilakukan pihak yang menjual, dan artinya bertentangan dengan harga yang turun."
+    },
+    "context": "Di pasar barang antik: seorang wartawan mencatat kejadian di sebuah kios."
+  },
+  {
+    "concept": "vocab_shopping",
+    "format": "REWRITE",
+    "diff": 1170,
+    "prompt": "Mana kalimat yang benar? Posisi: tas ini palsu, jadi pelanggan meminta uangnya kembali.",
+    "options": [
+      "This bag is counterfeit, so the customer asks for a refund.",
+      "This bag is genuine, so the customer asks for a refund.",
+      "This bag is counterfeit, so the customer asks for a discount."
+    ],
+    "answer": "This bag is counterfeit, so the customer asks for a refund.",
+    "why": "Ada dua informasi yang harus cocok. Palsu adalah counterfeit, dan uang yang dikembalikan adalah a refund. Kalimat ini memuat keduanya.",
+    "whyWrong": {
+      "This bag is genuine, so the customer asks for a refund.": "Bagian tentang uang sudah cocok, tetapi genuine berarti asli. Itu kebalikan dari keadaan tas di posisi ini.",
+      "This bag is counterfeit, so the customer asks for a discount.": "Bagian tentang tasnya sudah cocok, tetapi a discount adalah potongan harga. Pelanggan di posisi ini tidak meminta harga yang lebih murah."
+    },
+    "context": "Di meja layanan toko tas: seorang petugas menulis laporan singkat."
+  },
+  {
+    "concept": "vocab_shopping",
+    "format": "REWRITE",
+    "diff": 1155,
+    "prompt": "Mana kalimat yang benar? Posisi: mangkuknya utuh, tetapi kotaknya robek.",
+    "options": [
+      "The bowls are intact, but the box is torn.",
+      "The bowls are missing, but the box is intact.",
+      "The box is intact, but the bowls are broken."
+    ],
+    "answer": "The bowls are intact, but the box is torn.",
+    "why": "Bowls adalah mangkuk dan box adalah kotak. Utuh adalah intact, dan robek adalah torn. Tiap kata sifat (adjective) harus dipasang pada bendanya sendiri.",
+    "whyWrong": {
+      "The bowls are missing, but the box is intact.": "Missing berarti hilang, jadi mangkuknya tidak ada. Keadaan kotaknya juga tidak cocok dengan posisi ini.",
+      "The box is intact, but the bowls are broken.": "Broken berarti pecah atau rusak. Di kalimat ini justru mangkuknya yang bermasalah, sedangkan posisinya menyebut masalah pada kotak."
+    },
+    "context": "Di gudang: seorang petugas memeriksa barang yang baru tiba."
+  },
+  {
+    "concept": "vocab_shopping",
+    "format": "REWRITE",
+    "diff": 965,
+    "prompt": "Mana kalimat yang benar? Posisi: sarung tangan ini terlalu longgar.",
+    "options": [
+      "These gloves are too loose for my hands.",
+      "These gloves are too tight for my hands.",
+      "These gloves are too costly for my hands."
+    ],
+    "answer": "These gloves are too loose for my hands.",
+    "why": "Sarung tangan yang longgar punya ruang berlebih dan mudah lepas. Kata untuk longgar adalah loose, dan too loose berarti terlalu longgar.",
+    "whyWrong": {
+      "These gloves are too tight for my hands.": "Tight berarti ketat atau sempit. Sarung tangan seperti itu menekan tangan, kebalikan dari keadaan di posisi ini.",
+      "These gloves are too costly for my hands.": "Costly berarti mahal, jadi kalimat ini membahas harga. Posisinya menyebut ukuran, dan harga tidak berhubungan dengan tangan."
+    },
+    "context": "Di toko pakaian olahraga: seorang pembeli mencoba beberapa barang."
+  },
+  {
+    "concept": "vocab_shopping",
+    "format": "REWRITE",
+    "diff": 1005,
+    "prompt": "Mana kalimat yang benar? Posisi: antrean di tempat pembayaran panjang.",
+    "options": [
+      "The queue at the checkout is long.",
+      "The aisle at the checkout is long.",
+      "The queue at the entrance is long."
+    ],
+    "answer": "The queue at the checkout is long.",
+    "why": "Queue adalah antrean orang, dan checkout adalah tempat pembayaran di toko. Yang panjang adalah antreannya, jadi queue menjadi pokok kalimat dan checkout menyebut tempatnya.",
+    "whyWrong": {
+      "The aisle at the checkout is long.": "Aisle adalah lorong di antara rak. Tempatnya sudah cocok, tetapi yang disebut panjang di kalimat ini adalah lorong.",
+      "The queue at the entrance is long.": "Queue sudah cocok, tetapi entrance adalah pintu masuk. Posisinya menyebut tempat orang membayar."
+    },
+    "context": "Di supermarket: seorang petugas mengirim pesan kepada manajer."
+  },
+  {
+    "concept": "vocab_shopping",
+    "format": "REWRITE",
+    "diff": 1205,
+    "prompt": "Mana kalimat yang benar? Posisi: stroberi melimpah di musim panas, tetapi langka di musim dingin.",
+    "options": [
+      "Strawberries are plentiful in summer but scarce in winter.",
+      "Strawberries are scarce in summer but plentiful in winter.",
+      "Strawberries are plentiful in summer and in winter."
+    ],
+    "answer": "Strawberries are plentiful in summer but scarce in winter.",
+    "why": "Melimpah adalah plentiful, dan langka adalah scarce. Summer adalah musim panas dan winter musim dingin. Plentiful harus berpasangan dengan summer, dan scarce dengan winter.",
+    "whyWrong": {
+      "Strawberries are scarce in summer but plentiful in winter.": "Dua katanya ada, tetapi musimnya tertukar. Kalimat ini mengatakan stroberi sulit didapat pada musim panas.",
+      "Strawberries are plentiful in summer and in winter.": "Kalimat ini mengatakan stroberi melimpah pada kedua musim. Posisinya menyebut keadaan yang berbeda pada musim dingin."
+    },
+    "context": "Di rapat toko buah: seorang manajer menjelaskan persediaan kepada timnya."
+  },
+  {
+    "concept": "vocab_shopping",
+    "format": "TYPE",
+    "diff": 1065,
+    "prompt": "Ketik satu kata benda (noun) Inggris yang berarti \"noda\" (huruf pertama s, huruf terakhir n, lima huruf): There is an ink ____ on this white pillow. I want a clean pillow.",
+    "answer": "stain",
+    "why": "Tinta (ink) menempel di bantal putih dan membuatnya kotor. Bekas kotor seperti itu disebut stain (noda), jadi an ink stain adalah noda tinta.",
+    "context": "Di toko perlengkapan tidur: seorang pembeli berbicara dengan petugas."
+  },
+  {
+    "concept": "vocab_shopping",
+    "format": "TYPE",
+    "diff": 950,
+    "prompt": "Ketik satu kata benda (noun) Inggris yang berarti \"tangga berjalan\" (huruf pertama e, sembilan huruf): Take the ____ to the second floor. The shoes are there.",
+    "answer": "escalator",
+    "why": "Tangga yang bergerak sendiri di toko atau mal disebut escalator. Kata Indonesianya mirip, eskalator, tetapi ejaan Inggrisnya memakai huruf c.",
+    "context": "Di toko besar: seorang petugas menunjukkan arah kepada pembeli."
+  },
+  {
+    "concept": "vocab_shopping",
+    "format": "TYPE",
+    "diff": 1150,
+    "prompt": "Ketik satu kata benda (noun) Inggris yang berarti \"kain\" (huruf pertama f, enam huruf): This soft blue ____ is for dresses and shirts. The tailor buys ten meters of it.",
+    "answer": "fabric",
+    "why": "Penjahit (tailor) membeli sepuluh meter bahan untuk membuat gaun dan kemeja. Bahan itu disebut fabric (kain). Hati-hati, fabric mirip dengan kata pabrik, padahal pabrik dalam bahasa Inggris adalah factory.",
+    "context": "Di toko tekstil: seorang penjual menunjukkan barang kepada pembeli."
+  }
+]

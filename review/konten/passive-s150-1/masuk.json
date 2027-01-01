@@ -1,0 +1,395 @@
+[
+  {
+    "n": 1,
+    "h": "a80cbbd92998d775",
+    "format": "WHY",
+    "prompt": "Kenapa memakai were, bukan was, dalam \"The samples were tested in the lab yesterday.\"?",
+    "context": "Di laboratorium pabrik cat: seorang asisten membaca catatan kerja timnya.",
+    "options": [
+      "Karena subjeknya (subject) lebih dari satu benda",
+      "Karena kejadiannya berlangsung setiap hari",
+      "Karena were dipakai bila pelakunya tidak disebut"
+    ]
+  },
+  {
+    "n": 2,
+    "h": "d9ab1ef5c2c7be11",
+    "format": "WHY",
+    "prompt": "Kenapa memakai is, bukan was, dalam \"The trash is collected every Monday.\"?",
+    "context": "Di gedung perkantoran: pengelola menjelaskan jadwal kebersihan kepada penyewa baru.",
+    "options": [
+      "Karena trash adalah benda yang jumlahnya lebih dari satu",
+      "Karena petugas pengangkutnya tidak disebut",
+      "Karena kegiatannya rutin dan masih berlaku sampai sekarang"
+    ]
+  },
+  {
+    "n": 3,
+    "h": "462e52c4c249a430",
+    "format": "WHY",
+    "prompt": "Kenapa memakai was, bukan is, dalam \"The lobby floor was replaced last month.\"?",
+    "context": "Di hotel: manajer gedung bercerita tentang renovasi kepada pemasok bahan bangunan.",
+    "options": [
+      "Karena kalimat pasif (passive) harus memakai was",
+      "Karena kejadiannya sudah selesai pada waktu yang lewat",
+      "Karena lantai adalah benda mati, bukan orang"
+    ]
+  },
+  {
+    "n": 4,
+    "h": "832fa822e01bb8b6",
+    "format": "WHY",
+    "prompt": "Kenapa memakai broken, bukan broke, dalam \"The glass door was broken during the move.\"?",
+    "context": "Di kantor yang baru pindah: seorang staf menulis laporan kerusakan untuk perusahaan asuransi.",
+    "options": [
+      "Karena sesudah was di kalimat pasif (passive) dipakai bentuk ketiga (past participle)",
+      "Karena broken adalah kata benda (noun) yang menjelaskan pintu",
+      "Karena broke adalah bentuk dasar (base form), sedangkan kalimat ini lampau (past)"
+    ]
+  },
+  {
+    "n": 5,
+    "h": "19bad981a105e9a1",
+    "format": "WHY",
+    "prompt": "Kenapa \"Two bicycles were stolen from the parking lot last night.\" tidak memakai by + pelaku?",
+    "context": "Di pos keamanan: petugas menulis laporan untuk pengelola gedung.",
+    "options": [
+      "Karena pelakunya tidak diketahui dan yang penting adalah kejadiannya",
+      "Karena kalimat lampau (past) tidak boleh memuat by",
+      "Karena subjeknya (subject) jamak (plural), jadi by harus dihilangkan"
+    ]
+  },
+  {
+    "n": 6,
+    "h": "9205056be253edc3",
+    "format": "WHY",
+    "prompt": "Kenapa memakai by, bukan from, dalam \"The cake was baked by our pastry chef.\"?",
+    "context": "Di restoran hotel: pelayan menjawab pertanyaan tamu tentang hidangan penutup.",
+    "options": [
+      "Karena by menunjukkan tempat kue itu dibuat",
+      "Karena by menunjukkan bahan yang dipakai untuk kue itu",
+      "Karena by memperkenalkan orang yang melakukan tindakan"
+    ]
+  },
+  {
+    "n": 7,
+    "h": "9f1115c0de1f2d81",
+    "format": "WHY",
+    "prompt": "Kenapa memakai arrived, bukan was arrived, dalam \"The delivery truck arrived at noon.\"?",
+    "context": "Di gudang: kepala regu mencatat jam kedatangan kendaraan.",
+    "options": [
+      "Karena at noon membuat kalimatnya menjadi kalimat kini (present)",
+      "Karena truk adalah benda, dan benda tidak bisa memakai was",
+      "Karena arrive tidak punya objek (object) yang bisa menerima tindakan"
+    ]
+  },
+  {
+    "n": 8,
+    "h": "847a87ff789dad2b",
+    "format": "WHY",
+    "prompt": "Kenapa memakai repaired, bukan was repaired, dalam \"The technician repaired the elevator this morning.\"?",
+    "context": "Di apartemen: petugas lobi menjawab pertanyaan penghuni lewat pesan singkat.",
+    "options": [
+      "Karena subjeknya (subject) adalah orang yang melakukan tindakan",
+      "Karena this morning membuat was tidak boleh dipakai",
+      "Karena elevator adalah benda tunggal (singular)"
+    ]
+  },
+  {
+    "n": 9,
+    "h": "6a5c12441fed8529",
+    "format": "WHY",
+    "prompt": "Kenapa pertanyaan \"Was the warehouse locked last night?\" memakai Was, bukan Did?",
+    "context": "Di perusahaan logistik: supervisor menelepon petugas jaga pada pagi hari.",
+    "options": [
+      "Karena gudangnya menerima tindakan, jadi be dipindah ke depan untuk bertanya",
+      "Karena pertanyaan tentang tempat harus memakai Was",
+      "Karena Did tidak bisa dipakai untuk kejadian tadi malam"
+    ]
+  },
+  {
+    "n": 10,
+    "h": "ef19cd3a8ba13c30",
+    "format": "WHY",
+    "prompt": "Kenapa memakai was not, bukan did not, dalam \"The letter was not signed.\"?",
+    "context": "Di bagian administrasi: seorang asisten memeriksa berkas sebelum dikirim.",
+    "options": [
+      "Karena kalimat pasif (passive) dibuat negatif (negative) dengan not sesudah be",
+      "Karena did not dipakai untuk kegiatan yang rutin",
+      "Karena surat adalah benda, dan did not dipakai untuk orang"
+    ]
+  },
+  {
+    "n": 11,
+    "h": "ff221d85d400b268",
+    "format": "WHY",
+    "prompt": "Kenapa memakai is washed, bukan is washing, dalam \"The company car is washed every Friday.\"?",
+    "context": "Di bagian umum: seorang sopir menjelaskan jadwal perawatan kendaraan.",
+    "options": [
+      "Karena is washed berarti kejadiannya sudah lewat",
+      "Karena mobilnya menerima tindakan, bukan melakukannya",
+      "Karena is washing dipakai untuk benda jamak (plural)"
+    ]
+  },
+  {
+    "n": 12,
+    "h": "847745b51bead1b6",
+    "format": "WHY",
+    "prompt": "Kenapa memakai are, bukan is, dalam \"The bread and the cake are baked before sunrise.\"?",
+    "context": "Di toko roti: pemilik menjelaskan jam kerja dapur kepada karyawan baru.",
+    "options": [
+      "Karena before sunrise menunjukkan masa lampau (past)",
+      "Karena baked adalah bentuk jamak (plural)",
+      "Karena ada dua benda yang digabung dengan and"
+    ]
+  },
+  {
+    "n": 13,
+    "h": "e37368e5a9ffe0b9",
+    "format": "WHY",
+    "prompt": "Kenapa tidak ada was lagi sebelum decorated dalam \"The meeting room was painted and decorated last week.\"?",
+    "context": "Di kantor pusat: bagian umum melaporkan pekerjaan renovasi minggu lalu.",
+    "options": [
+      "Karena satu was sudah berlaku untuk painted dan decorated",
+      "Karena decorated di sini adalah kata sifat (adjective) untuk last week",
+      "Karena ruangan itu sendiri yang melakukan dekorasi"
+    ]
+  },
+  {
+    "n": 14,
+    "h": "f15215303090a42b",
+    "format": "WHY",
+    "prompt": "Kenapa memakai was given, bukan gave, dalam \"Rina was given a new laptop by her manager.\"?",
+    "context": "Di ruang kerja tim desain: dua rekan membicarakan peralatan kantor.",
+    "options": [
+      "Karena gave dipakai untuk waktu kini (present)",
+      "Karena Rina adalah penerima laptop, bukan pemberinya",
+      "Karena laptopnya baru, jadi harus memakai was"
+    ]
+  },
+  {
+    "n": 15,
+    "h": "5da9c27e4d99cf7e",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"The keys were gave to the new tenant on Monday.\"",
+    "context": "Di kantor pengelola apartemen: seorang staf mencatat serah terima unit.",
+    "options": [
+      "gave",
+      "The keys",
+      "were",
+      "to the new tenant"
+    ]
+  },
+  {
+    "n": 16,
+    "h": "cd749f580fdded8c",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"The old files were threw away by mistake last week.\"",
+    "context": "Di ruang arsip: dua karyawan mencari dokumen tahun lalu.",
+    "options": [
+      "threw",
+      "The old files",
+      "were",
+      "by mistake"
+    ]
+  },
+  {
+    "n": 17,
+    "h": "e54872937a24d429",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"A light green color was chose for the walls of the waiting room.\"",
+    "context": "Di klinik gigi: pemilik membahas hasil renovasi dengan kontraktor.",
+    "options": [
+      "chose",
+      "A light green color",
+      "was",
+      "for the walls"
+    ]
+  },
+  {
+    "n": 18,
+    "h": "15840a2066fa4550",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"The guests were drove to the airport by the hotel driver.\"",
+    "context": "Di meja layanan hotel: petugas menulis catatan akhir giliran kerja.",
+    "options": [
+      "drove",
+      "The guests",
+      "were",
+      "by the hotel driver"
+    ]
+  },
+  {
+    "n": 19,
+    "h": "eeac6deffc3a2a1f",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"The floors are wash every night by the cleaning team.\"",
+    "context": "Di pusat perbelanjaan: pengawas menjelaskan pembagian kerja malam.",
+    "options": [
+      "wash",
+      "The floors",
+      "are",
+      "by the cleaning team"
+    ]
+  },
+  {
+    "n": 20,
+    "h": "24e52aaad13d098e",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"The gifts were wrapping by two shop assistants before the event.\"",
+    "context": "Di toko suvenir: manajer menceritakan persiapan acara perusahaan.",
+    "options": [
+      "wrapping",
+      "The gifts",
+      "were",
+      "by two shop assistants"
+    ]
+  },
+  {
+    "n": 21,
+    "h": "21ac6c6d28b1b1ab",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"The new uniforms were designed from a local artist last year.\"",
+    "context": "Di maskapai penerbangan: bagian humas menulis artikel untuk majalah internal.",
+    "options": [
+      "from",
+      "The new uniforms",
+      "were designed",
+      "last year"
+    ]
+  },
+  {
+    "n": 22,
+    "h": "c60064d4254898cb",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: kamu bertanya apakah faktur itu dibayar tepat waktu.",
+    "context": "Di bagian keuangan: seorang staf menelepon rekannya di kantor cabang.",
+    "options": [
+      "Was paid the invoice on time?",
+      "Did the invoice paid on time?",
+      "Was the invoice paid on time?"
+    ]
+  },
+  {
+    "n": 23,
+    "h": "cc2d1c39e954771f",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: lampu-lampu itu tidak dimatikan tadi malam.",
+    "context": "Di pabrik tekstil: petugas pagi menulis catatan untuk regu malam.",
+    "options": [
+      "The lights were not turned off last night.",
+      "The lights did not turned off last night.",
+      "The lights not were turned off last night."
+    ]
+  },
+  {
+    "n": 24,
+    "h": "54a8f9c0487b23d1",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: lobi itu dibersihkan dua kali sehari.",
+    "context": "Di gedung bank: pengelola menjawab pertanyaan pengunjung tentang kebersihan.",
+    "options": [
+      "The lobby is cleaning twice a day.",
+      "The lobby cleaned twice a day.",
+      "The lobby is cleaned twice a day."
+    ]
+  },
+  {
+    "n": 25,
+    "h": "d6936bc15a62e379",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: Dina direkrut oleh perusahaan itu tahun lalu.",
+    "context": "Di bagian personalia: seorang staf memperkenalkan karyawan kepada direktur.",
+    "options": [
+      "Dina was hired the company last year.",
+      "Dina hired by the company last year.",
+      "Dina was hired by the company last year."
+    ]
+  },
+  {
+    "n": 26,
+    "h": "1343bd89e13214c9",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: kecelakaan itu terjadi di dekat gudang kemarin.",
+    "context": "Di perusahaan logistik: petugas keselamatan menyusun laporan untuk atasannya.",
+    "options": [
+      "The accident happened near the warehouse yesterday.",
+      "The accident was happened near the warehouse yesterday.",
+      "The accident is happened near the warehouse yesterday."
+    ]
+  },
+  {
+    "n": 27,
+    "h": "817d85a6328a9c47",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: meja-meja itu dipindahkan ke lantai dua kemarin.",
+    "context": "Di kantor konsultan: dua karyawan mencari perabot untuk acara siang.",
+    "options": [
+      "The tables were move to the second floor yesterday.",
+      "The tables was moved to the second floor yesterday.",
+      "The tables were moved to the second floor yesterday."
+    ]
+  },
+  {
+    "n": 28,
+    "h": "41e8c64afa41c394",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: kamu bertanya apakah paket-paket itu biasanya ditimbang sebelum dikirim.",
+    "context": "Di loket jasa kirim: seorang pelanggan berbicara dengan petugas.",
+    "options": [
+      "Do the packages weighed before delivery?",
+      "Are the packages weigh before delivery?",
+      "Are the packages weighed before delivery?"
+    ]
+  },
+  {
+    "n": 29,
+    "h": "bf4390454741b64d",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: koki itu menyiapkan makanan setiap pagi.",
+    "context": "Di kantin perusahaan: pengelola menjelaskan kegiatan dapur kepada tamu.",
+    "options": [
+      "The chef prepares the meals every morning.",
+      "The meals are prepared the chef every morning.",
+      "The chef is prepared the meals every morning."
+    ]
+  },
+  {
+    "n": 30,
+    "h": "74c5d9fc006e247b",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: rak-rak itu dibersihkan dan dicat akhir pekan lalu.",
+    "context": "Di toko buku: pemilik mengirim kabar kepada karyawan yang baru kembali dari cuti.",
+    "options": [
+      "The shelves were cleaned and painted last weekend.",
+      "The shelves were clean and paint last weekend.",
+      "The shelves were cleaned and paint last weekend."
+    ]
+  },
+  {
+    "n": 31,
+    "h": "c7778aa81b393d06",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: setiap pengunjung diberi peta di pintu masuk.",
+    "context": "Di museum: seorang petugas melatih rekan barunya sebelum jam buka.",
+    "options": [
+      "Every visitor is gave a map at the entrance.",
+      "Every visitor is given a map at the entrance.",
+      "Every visitor is giving a map at the entrance."
+    ]
+  },
+  {
+    "n": 32,
+    "h": "51ebc9de3868ec83",
+    "format": "TYPE",
+    "prompt": "Ketik satu kata, yaitu bentuk yang tepat dari take: \"The photos for the brochure were ____ by a professional photographer.\"",
+    "context": "Di agen perjalanan: staf pemasaran menjelaskan pembuatan brosur baru."
+  },
+  {
+    "n": 33,
+    "h": "4ef3b98cc5faef86",
+    "format": "TYPE",
+    "prompt": "Ketik satu kata, yaitu bentuk be yang tepat: \"The tickets for last night's concert ____ sold at the front desk.\"",
+    "context": "Di hotel: manajer membahas acara musik bersama tim penjualan."
+  }
+]

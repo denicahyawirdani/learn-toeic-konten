@@ -1,0 +1,288 @@
+[
+  {
+    "concept": "countability",
+    "format": "MCQ",
+    "diff": 910,
+    "prompt": "Di kalimat \"The warehouse has two trucks, a ladder, and some machinery.\", kata mana yang merupakan kata benda tak terhitung (uncountable noun)?",
+    "options": [
+      "machinery",
+      "trucks",
+      "ladder",
+      "warehouse"
+    ],
+    "answer": "machinery",
+    "why": "Truk dan tangga bisa kamu tunjuk satu per satu: a truck, two ladders. Machinery menamai mesin-mesin sebagai satu kumpulan, jadi tidak diberi a atau angka. Kata benda seperti ini disebut kata benda tak terhitung (uncountable noun).",
+    "whyWrong": {
+      "trucks": "Trucks diberi angka (two) dan akhiran -s, artinya truk dihitung satu per satu. Itu kata benda terhitung (countable noun).",
+      "ladder": "Ladder didahului a, yang berarti satu tangga. Karena bisa dihitung satu, dua, tiga, ladder kata benda terhitung (countable noun).",
+      "warehouse": "Di sini hanya ada satu gudang, tetapi gudang bisa dihitung: a warehouse, two warehouses. Jadi warehouse kata benda terhitung (countable noun)."
+    },
+    "context": "Di perusahaan logistik: seorang pegawai membaca catatan tentang isi bangunan."
+  },
+  {
+    "concept": "countability",
+    "format": "WHY",
+    "diff": 940,
+    "prompt": "Kenapa \"two chairs\" benar, tetapi \"two furnitures\" salah?",
+    "options": [
+      "Karena chair dihitung satu per satu, sedangkan furniture menamai kumpulan perabot",
+      "Karena chair menamai benda yang kecil, sedangkan furniture menamai benda yang besar",
+      "Karena furniture hanya dipakai saat perabotnya ada satu"
+    ],
+    "answer": "Karena chair dihitung satu per satu, sedangkan furniture menamai kumpulan perabot",
+    "why": "Satu kursi bisa ditunjuk sebagai satu barang, jadi chair kata benda terhitung (countable noun) dan boleh diberi angka serta -s. Furniture menamai kursi, meja, dan lemari sekaligus sebagai kumpulan. Itu kata benda tak terhitung (uncountable noun), jadi tidak diberi angka langsung atau -s.",
+    "whyWrong": {
+      "Karena chair menamai benda yang kecil, sedangkan furniture menamai benda yang besar": "Ukuran tidak menentukan. Truck menamai benda besar, tetapi tetap bisa dihitung: two trucks.",
+      "Karena furniture hanya dipakai saat perabotnya ada satu": "Furniture justru bisa mencakup banyak perabot sekaligus. Kata ini tidak diberi -s karena menamai kumpulannya, bukan karena barangnya cuma satu."
+    },
+    "context": "Di toko perabot: dua pegawai baru membandingkan tulisan di label harga."
+  },
+  {
+    "concept": "countability",
+    "format": "MCQ",
+    "diff": 960,
+    "prompt": "The new clerks need some ____ from the manager.",
+    "options": [
+      "advice",
+      "advices",
+      "suggestion"
+    ],
+    "answer": "advice",
+    "why": "Some bisa diikuti kata terhitung dalam bentuk jamak (some reports) atau kata tak terhitung tanpa -s (some water). Advice (nasihat) termasuk kata benda tak terhitung (uncountable noun), jadi bentuknya tetap: some advice.",
+    "whyWrong": {
+      "advices": "Dalam bahasa Indonesia nasihat bisa lebih dari satu, jadi -s terasa wajar. Tetapi advice tak terhitung (uncountable), sehingga tidak diberi -s penanda jamak.",
+      "suggestion": "Suggestion (saran) terhitung (countable). Untuk arti \"sejumlah saran\", sesudah some ia harus berbentuk jamak: some suggestions."
+    },
+    "context": "Di bank: tiga petugas baru mulai bekerja pagi ini."
+  },
+  {
+    "concept": "countability",
+    "format": "MCQ",
+    "diff": 980,
+    "prompt": "The ____ is in the warehouse.",
+    "options": [
+      "equipment",
+      "equipments",
+      "machines",
+      "tools"
+    ],
+    "answer": "equipment",
+    "why": "Kata kerjanya is, jadi yang cocok adalah kata terhitung dalam bentuk tunggal atau kata tak terhitung. Equipment (peralatan) termasuk kata benda tak terhitung (uncountable noun): alatnya bisa banyak, tetapi katanya tanpa -s dan memakai is.",
+    "whyWrong": {
+      "equipments": "Equipment sudah mencakup semua alat sekaligus dan tak terhitung (uncountable), jadi tidak punya bentuk jamak dengan -s.",
+      "machines": "Machines berarti lebih dari satu mesin, yaitu bentuk jamak (plural). Pasangannya are: \"The machines are in the warehouse.\"",
+      "tools": "Tools berarti lebih dari satu perkakas, yaitu bentuk jamak (plural). Dengan is, yang cocok adalah bentuk tunggal tool, dan itu tidak ada di pilihan."
+    },
+    "context": "Di perusahaan konstruksi: seorang mandor menjawab pertanyaan rekannya lewat telepon."
+  },
+  {
+    "concept": "countability",
+    "format": "ERROR",
+    "diff": 1010,
+    "prompt": "Mana bagian yang salah? \"The clerks put the new merchandises near the entrance.\"",
+    "options": [
+      "merchandises",
+      "The clerks",
+      "put",
+      "near the entrance"
+    ],
+    "answer": "merchandises",
+    "why": "Merchandise berarti barang dagangan, dan kata ini menamai semua barangnya sebagai kumpulan. Karena tak terhitung (uncountable), merchandise tidak diberi -s penanda jamak: \"the new merchandise\".",
+    "whyWrong": {
+      "The clerks": "Clerk (petugas) bisa dihitung satu per satu, jadi clerks dengan -s benar untuk lebih dari satu petugas.",
+      "put": "Put adalah tindakan para petugas (menaruh). Bentuknya cocok dengan the clerks, jadi bagian ini benar.",
+      "near the entrance": "Entrance (pintu masuk) terhitung dan di sini hanya satu yang dimaksud, jadi \"near the entrance\" sudah benar."
+    },
+    "context": "Di toserba: seorang penyelia memeriksa laporan singkat sebelum toko buka."
+  },
+  {
+    "concept": "countability",
+    "format": "REWRITE",
+    "diff": 1020,
+    "prompt": "Mana kalimat yang benar? Posisi: barang bawaan itu ada di bus.",
+    "options": [
+      "The luggage is on the bus.",
+      "The luggages are on the bus.",
+      "The luggage are on the bus."
+    ],
+    "answer": "The luggage is on the bus.",
+    "why": "Luggage menamai semua tas dan koper sebagai satu kumpulan. Karena tak terhitung (uncountable), luggage tidak diberi -s dan kata kerjanya is, walau kopernya lebih dari satu.",
+    "whyWrong": {
+      "The luggages are on the bus.": "Kalimat ini memperlakukan luggage seperti suitcase, yang memang bisa menjadi suitcases. Luggage tak terhitung (uncountable), jadi tidak punya bentuk luggages.",
+      "The luggage are on the bus.": "Luggage di sini sudah benar tanpa -s, tetapi are dipakai untuk bentuk jamak (plural). Kata tak terhitung (uncountable) memakai is."
+    },
+    "context": "Di depan hotel: pemandu wisata berbicara dengan petugas penerima tamu."
+  },
+  {
+    "concept": "countability",
+    "format": "MCQ",
+    "diff": 1030,
+    "prompt": "The guest has three ____ of luggage.",
+    "options": [
+      "pieces",
+      "piece",
+      "sheets",
+      "bottles"
+    ],
+    "answer": "pieces",
+    "why": "Luggage tak terhitung (uncountable), jadi tidak bisa langsung diberi angka. Yang dihitung adalah satuannya: a piece of luggage untuk satu, three pieces of luggage untuk tiga. Karena jumlahnya tiga, piece mendapat -s.",
+    "whyWrong": {
+      "piece": "Satuannya sudah tepat, tetapi bentuk tunggal piece hanya untuk satu. Sesudah three dipakai bentuk jamak (plural): pieces.",
+      "sheets": "Sheet berarti lembar, untuk benda tipis dan datar seperti kertas (a sheet of paper). Tas dan koper tidak dihitung per lembar.",
+      "bottles": "Bottle berarti botol, dipakai untuk cairan yang ada di dalamnya (a bottle of water). Tas dan koper tidak dihitung per botol."
+    },
+    "context": "Di meja penerima tamu hotel: seorang petugas memanggil rekannya."
+  },
+  {
+    "concept": "countability",
+    "format": "ERROR",
+    "diff": 1040,
+    "prompt": "Mana bagian yang salah? \"The guide has an information for the visitors.\"",
+    "options": [
+      "an information",
+      "The guide",
+      "has",
+      "for the visitors"
+    ],
+    "answer": "an information",
+    "why": "An berarti satu, jadi hanya cocok untuk benda yang bisa dihitung satu per satu. Information tak terhitung (uncountable), jadi dipakai tanpa an: \"information\" atau \"some information\". Untuk satu informasi, pakai satuannya: \"a piece of information\".",
+    "whyWrong": {
+      "The guide": "Guide (pemandu) terhitung, dan the menunjuk pemandu yang sudah jelas orangnya, jadi bagian ini benar.",
+      "has": "Has cocok dengan the guide yang hanya satu orang, jadi bagian ini benar.",
+      "for the visitors": "Visitor (pengunjung) terhitung dan boleh diberi -s, jadi \"for the visitors\" sudah benar."
+    },
+    "context": "Di museum: seorang pegawai membaca ulang pesan sebelum mengirimnya."
+  },
+  {
+    "concept": "countability",
+    "format": "MCQ",
+    "diff": 1060,
+    "prompt": "The designer has a new ____ for the lobby.",
+    "options": [
+      "suggestion",
+      "advice",
+      "information",
+      "furniture"
+    ],
+    "answer": "suggestion",
+    "why": "Kata a berarti satu, jadi titik kosong butuh kata benda terhitung (countable noun) dalam bentuk tunggal. Suggestion (saran) bisa dihitung satu per satu: a suggestion, two suggestions.",
+    "whyWrong": {
+      "advice": "Advice (nasihat) maknanya dekat dengan suggestion, jadi terlihat cocok. Tetapi advice tak terhitung (uncountable), sehingga tidak bisa dipakai dengan a.",
+      "information": "Information tak terhitung (uncountable), jadi tidak bisa dipakai dengan a. Tanpa a, \"new information\" baru benar.",
+      "furniture": "Perabot memang cocok untuk lobi, tetapi furniture tak terhitung (uncountable). Untuk satu perabot dipakai satuannya: \"a new piece of furniture\"."
+    },
+    "context": "Di hotel: pemilik gedung bertemu tim yang mengurus renovasi."
+  },
+  {
+    "concept": "countability",
+    "format": "WHY",
+    "diff": 1070,
+    "prompt": "Kenapa some bisa dipakai di \"some boxes\" dan juga di \"some information\"?",
+    "options": [
+      "Karena some menyebut sejumlah hal tanpa angka, jadi cocok untuk kata jamak dan kata tak terhitung",
+      "Karena boxes dan information sama-sama berbentuk jamak",
+      "Karena some berarti satu, sama seperti a dan an"
+    ],
+    "answer": "Karena some menyebut sejumlah hal tanpa angka, jadi cocok untuk kata jamak dan kata tak terhitung",
+    "why": "Some berarti sejumlah, tanpa menghitung satu per satu. Karena itu some bisa bertemu boxes, kata terhitung (countable) dalam bentuk jamak, dan juga information, kata tak terhitung (uncountable). Yang berbeda hanya bentuk bendanya: boxes memakai -s, information tidak.",
+    "whyWrong": {
+      "Karena boxes dan information sama-sama berbentuk jamak": "Boxes memang jamak (plural), tetapi information tidak. Information tak terhitung (uncountable) dan memakai is: \"The information is new.\"",
+      "Karena some berarti satu, sama seperti a dan an": "Yang berarti satu adalah a dan an, dan keduanya tidak bisa dipakai di depan boxes atau information. Some berarti sejumlah."
+    },
+    "context": "Di kantor pos: seorang petugas magang mencatat dua contoh dari buku panduan."
+  },
+  {
+    "concept": "countability",
+    "format": "MCQ",
+    "diff": 1090,
+    "prompt": "There isn't ____ stationery on the desk.",
+    "options": [
+      "any",
+      "a",
+      "some",
+      "two"
+    ],
+    "answer": "any",
+    "why": "Kalimat ini memakai not (isn't), jadi untuk arti \"sama sekali tidak ada\" dipakai any. Any bisa dipakai untuk kata jamak (any pens) dan juga kata tak terhitung (uncountable) seperti stationery (alat tulis).",
+    "whyWrong": {
+      "a": "A berarti satu, sedangkan stationery menamai alat tulis sebagai kumpulan dan tak terhitung (uncountable). Yang bisa memakai a adalah barangnya, misalnya a pen.",
+      "some": "Some cocok bila alat tulisnya ada: \"There is some stationery on the desk.\" Sesudah isn't, untuk arti \"tidak ada\" dipakai any.",
+      "two": "Stationery tak terhitung (uncountable), jadi tidak bisa langsung diberi angka. Lagi pula, two membutuhkan are, bukan is."
+    },
+    "context": "Di ruang rapat: seorang asisten menelepon bagian perlengkapan."
+  },
+  {
+    "concept": "countability",
+    "format": "MCQ",
+    "diff": 1110,
+    "prompt": "The factory has two new ____.",
+    "options": [
+      "machines",
+      "machinery",
+      "machine",
+      "equipment"
+    ],
+    "answer": "machines",
+    "why": "Two membutuhkan kata benda terhitung (countable noun) dalam bentuk jamak. Machine menamai satu mesin, jadi bisa dihitung: a machine, two machines.",
+    "whyWrong": {
+      "machinery": "Machinery juga berarti mesin, tetapi sebagai kumpulan, jadi tak terhitung (uncountable) dan tidak bisa langsung diberi angka. Bentuk yang bisa: \"two new pieces of machinery\".",
+      "machine": "Machine memang terhitung (countable), tetapi bentuk ini hanya untuk satu mesin. Sesudah two dipakai bentuk jamaknya, dengan -s.",
+      "equipment": "Equipment (peralatan) tak terhitung (uncountable), jadi tidak bisa mengikuti two secara langsung. Bentuk yang bisa: \"two new pieces of equipment\"."
+    },
+    "context": "Di kawasan industri: seorang manajer memandu tamu berkeliling."
+  },
+  {
+    "concept": "countability",
+    "format": "REWRITE",
+    "diff": 1140,
+    "prompt": "Mana kalimat yang benar? Posisi: dua perabot di ruang tunggu sudah tua.",
+    "options": [
+      "Two pieces of furniture in the waiting room are old.",
+      "Two furnitures in the waiting room are old.",
+      "Two pieces of furnitures in the waiting room are old."
+    ],
+    "answer": "Two pieces of furniture in the waiting room are old.",
+    "why": "Furniture tak terhitung (uncountable), jadi angka dua diberikan ke satuannya, yaitu pieces. Furniture sendiri tetap tanpa -s. Karena yang dihitung pieces, kata kerjanya are.",
+    "whyWrong": {
+      "Two furnitures in the waiting room are old.": "Angka dua langsung ditempelkan ke furniture seperti pada \"two chairs\". Furniture menamai kumpulan perabot dan tak terhitung (uncountable), jadi butuh satuan: two pieces of furniture.",
+      "Two pieces of furnitures in the waiting room are old.": "Satuannya sudah ada, tetapi -s ikut dipasang di furniture. Yang menjadi jamak cukup pieces; furniture sesudah of tetap tanpa -s."
+    },
+    "context": "Di klinik: seorang staf menulis daftar untuk bagian pemeliharaan."
+  },
+  {
+    "concept": "countability",
+    "format": "WHY",
+    "diff": 1160,
+    "prompt": "Furniture tak terhitung (uncountable). Kenapa \"a furniture store\" tetap benar?",
+    "options": [
+      "Karena a menghitung store, dan store kata benda terhitung",
+      "Karena furniture menjadi terhitung bila ada kata lain sesudahnya",
+      "Karena a boleh dipakai langsung untuk semua kata tak terhitung"
+    ],
+    "answer": "Karena a menghitung store, dan store kata benda terhitung",
+    "why": "Tanyakan apa yang berjumlah satu: tokonya, bukan perabotnya. Furniture hanya memberi tahu jenis tokonya. Store (toko) kata benda terhitung (countable noun), jadi a cocok untuknya, sama seperti \"a store\".",
+    "whyWrong": {
+      "Karena furniture menjadi terhitung bila ada kata lain sesudahnya": "Furniture tetap tak terhitung (uncountable) di sini. Buktinya, untuk dua toko yang mendapat -s adalah store: \"two furniture stores\", bukan \"two furnitures store\".",
+      "Karena a boleh dipakai langsung untuk semua kata tak terhitung": "\"We need a furniture\" tetap salah, karena a berarti satu dan tidak ada benda terhitung yang mengikutinya. Di \"a furniture store\" ada store."
+    },
+    "context": "Di pusat perbelanjaan: dua pegawai membaca papan petunjuk di dekat lift."
+  },
+  {
+    "concept": "countability",
+    "format": "REWRITE",
+    "diff": 1180,
+    "prompt": "Mana kalimat yang benar? Posisi: beritanya bagus, tetapi informasi di brosur sudah lama.",
+    "options": [
+      "The news is good, but the information in the brochure is old.",
+      "The news are good, but the information in the brochure is old.",
+      "The news is good, but the informations in the brochure are old."
+    ],
+    "answer": "The news is good, but the information in the brochure is old.",
+    "why": "News dan information sama-sama tak terhitung (uncountable), jadi keduanya memakai is. Huruf -s di akhir news bukan penanda jamak, dan information tidak diberi -s.",
+    "whyWrong": {
+      "The news are good, but the information in the brochure is old.": "Bagian information sudah benar, tetapi news memakai are. News terlihat seperti bentuk jamak karena berakhir -s, padahal tak terhitung (uncountable), jadi pasangannya is.",
+      "The news is good, but the informations in the brochure are old.": "Bagian news sudah benar, tetapi information diberi -s. Information tak terhitung (uncountable), jadi bentuknya tetap information dan pasangannya is."
+    },
+    "context": "Di agen perjalanan: seorang pegawai menulis pesan singkat kepada rekannya."
+  }
+]

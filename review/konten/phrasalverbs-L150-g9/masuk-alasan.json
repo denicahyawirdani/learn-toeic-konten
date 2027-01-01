@@ -1,0 +1,244 @@
+[
+  {
+    "n": 1,
+    "h": "a1552dbd67b13db3",
+    "concept": "phrasalverbs",
+    "format": "LISTEN",
+    "prompt": "Dengarkan, lalu pilih kalimat yang kamu dengar.",
+    "options": [
+      "Please turn down the heat in this room.",
+      "Please turn up the heat in this room."
+    ],
+    "answer": "Please turn down the heat in this room.",
+    "why": "Kamu mendengar down sesudah turn. Turn down di sini berarti mengecilkan, jadi pembicara ingin pemanas ruangannya dikecilkan.",
+    "whyWrong": {
+      "Please turn up the heat in this room.": "Partikel (particle) up sesudah turn tidak terdengar di rekaman. Turn up berarti membesarkan, misalnya suhu atau suara."
+    },
+    "context": "Seorang peserta rapat berbicara kepada petugas gedung.",
+    "say": "Please turn down the heat in this room.",
+    "part": 2
+  },
+  {
+    "n": 2,
+    "h": "20c40c53c409628a",
+    "concept": "phrasalverbs",
+    "format": "LISTEN",
+    "prompt": "Dengarkan, lalu pilih kalimat yang kamu dengar.",
+    "options": [
+      "He is looking after the visitors.",
+      "He is looking for the visitors."
+    ],
+    "answer": "He is looking after the visitors.",
+    "why": "Kamu mendengar after, dua suku kata, sesudah looking. Look after berarti mengurus atau menjaga, jadi dia sedang mengurus para tamu.",
+    "whyWrong": {
+      "He is looking for the visitors.": "For hanya satu suku kata, sedangkan kata sesudah looking di rekaman lebih panjang. Look for berarti mencari."
+    },
+    "context": "Seorang staf menjelaskan apa yang dikerjakan rekannya di lobi.",
+    "say": "He is looking after the visitors.",
+    "part": 2
+  },
+  {
+    "n": 3,
+    "h": "e24437de0361b59d",
+    "concept": "phrasalverbs",
+    "format": "LISTEN",
+    "prompt": "Dengarkan, lalu pilih kalimat yang kamu dengar.",
+    "options": [
+      "The driver will pick up the packages at noon.",
+      "The driver will drop off the packages at noon."
+    ],
+    "answer": "The driver will pick up the packages at noon.",
+    "why": "Kamu mendengar pick up sesudah will. Pick up di sini berarti mengambil atau menjemput, jadi sopir itu datang untuk mengambil paket.",
+    "whyWrong": {
+      "The driver will drop off the packages at noon.": "Drop off berarti mengantar lalu meninggalkan sesuatu di suatu tempat. Kedua kata itu, drop dan off, tidak terdengar di rekaman."
+    },
+    "context": "Seorang petugas gudang menjelaskan jadwal hari ini.",
+    "say": "The driver will pick up the packages at noon.",
+    "part": 2
+  },
+  {
+    "n": 4,
+    "h": "9ab93738bf0c9327",
+    "concept": "phrasalverbs",
+    "format": "LISTEN",
+    "prompt": "Dengarkan, lalu pilih kalimat yang kamu dengar.",
+    "options": [
+      "The museum put off the photo exhibition.",
+      "The museum put on the photo exhibition."
+    ],
+    "answer": "The museum put off the photo exhibition.",
+    "why": "Kamu mendengar off, yang berakhir dengan bunyi f. Put off berarti menunda, jadi pameran foto itu diundur ke waktu lain.",
+    "whyWrong": {
+      "The museum put on the photo exhibition.": "On berakhir dengan bunyi n, dan bunyi itu tidak terdengar sesudah put. Put on di sini berarti mengadakan atau mementaskan sebuah acara."
+    },
+    "context": "Dua rekan kerja membicarakan berita tentang museum kota.",
+    "say": "The museum put off the photo exhibition.",
+    "part": 2
+  },
+  {
+    "n": 5,
+    "h": "689b5e439b96f9ea",
+    "concept": "phrasalverbs",
+    "format": "LISTEN",
+    "prompt": "Dengarkan, lalu pilih kalimat yang kamu dengar.",
+    "options": [
+      "The students handed in the surveys.",
+      "The students handed out the surveys."
+    ],
+    "answer": "The students handed in the surveys.",
+    "why": "Kamu mendengar in sesudah handed. Hand in berarti menyerahkan sesuatu kepada orang yang berwenang, jadi para siswa menyerahkan surveinya, misalnya kepada pengajar.",
+    "whyWrong": {
+      "The students handed out the surveys.": "Partikel (particle) out tidak terdengar sesudah handed. Hand out berarti membagikan sesuatu kepada beberapa orang."
+    },
+    "context": "Seorang pengajar menceritakan kegiatan di kelas pelatihan.",
+    "say": "The students handed in the surveys.",
+    "part": 2
+  },
+  {
+    "n": 6,
+    "h": "723449dc17233fa6",
+    "concept": "phrasalverbs",
+    "format": "LISTEN",
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "options": [
+      "By Friday afternoon.",
+      "To the finance team.",
+      "It was a long trip."
+    ],
+    "answer": "By Friday afternoon.",
+    "why": "When menanyakan waktu, dan hand in berarti menyerahkan. By Friday afternoon (paling lambat Jumat sore) memberi batas waktu penyerahan laporan itu.",
+    "whyWrong": {
+      "To the finance team.": "Ini menyebut penerima laporan dan cocok untuk pertanyaan Who should I give it to?. Kata when meminta waktu.",
+      "It was a long trip.": "Kalimat ini mengomentari perjalanannya. Tidak ada keterangan kapan laporan harus diserahkan."
+    },
+    "context": "Seorang staf baru saja pulang dari perjalanan dinas dan berbicara dengan atasannya.",
+    "say": "When should I hand in the travel report?",
+    "part": 2
+  },
+  {
+    "n": 7,
+    "h": "d83d76a21bb140f3",
+    "concept": "phrasalverbs",
+    "format": "LISTEN",
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "options": [
+      "Sure, what time should I be there?",
+      "The glass is already full.",
+      "It's next to the elevator."
+    ],
+    "answer": "Sure, what time should I be there?",
+    "why": "Fill in for me berarti menggantikan saya bertugas. Sure menyetujui permintaan itu, lalu pembicara menanyakan jam mulai tugasnya.",
+    "whyWrong": {
+      "The glass is already full.": "Full mirip bunyinya dengan fill, tetapi kalimat ini tentang gelas yang penuh. Fill in for someone berarti menggantikan tugas seseorang, bukan mengisi wadah.",
+      "It's next to the elevator.": "Ini menyebut letak suatu tempat dan cocok untuk pertanyaan Where is it?. Could you ...? di sini meminta bantuan, bukan menanyakan lokasi."
+    },
+    "context": "Dua resepsionis berbicara di akhir jam kerja.",
+    "say": "Could you fill in for me at the front desk tomorrow?",
+    "part": 2
+  },
+  {
+    "n": 8,
+    "h": "4d0ef37c2ec6125b",
+    "concept": "phrasalverbs",
+    "format": "LISTEN",
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "options": [
+      "Yes, the office was too far from my home.",
+      "Yes, I'll lower the volume.",
+      "No, she works downstairs."
+    ],
+    "answer": "Yes, the office was too far from my home.",
+    "why": "Turn down di sini berarti menolak. Yes membenarkan bahwa tawaran kerja itu ditolak, lalu jarak kantor yang terlalu jauh menjadi alasannya.",
+    "whyWrong": {
+      "Yes, I'll lower the volume.": "Turn down memang bisa berarti mengecilkan suara, tetapi objek di pertanyaan adalah the job offer (tawaran kerja), bukan musik atau radio.",
+      "No, she works downstairs.": "Pertanyaannya ditujukan kepada you, sedangkan jawaban ini membicarakan she. Downstairs hanya mirip bunyinya dengan down."
+    },
+    "context": "Dua teman lama bertemu di kedai kopi.",
+    "say": "Did you turn down the job offer?",
+    "part": 2
+  },
+  {
+    "n": 9,
+    "h": "328cc1bdb4e4a44c",
+    "concept": "phrasalverbs",
+    "format": "LISTEN",
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "options": [
+      "There are more in the kitchen.",
+      "I run every morning.",
+      "It was a cup of green tea."
+    ],
+    "answer": "There are more in the kitchen.",
+    "why": "Run out of berarti kehabisan, jadi pembicara memberi tahu bahwa cangkir bersih hampir habis. Tanggapan ini memberi jalan keluar: more menunjuk ke cangkir lain yang tersedia di dapur.",
+    "whyWrong": {
+      "I run every morning.": "Run di sini berarti berlari. Pada run out of, artinya berubah menjadi kehabisan, jadi kalimat tentang olahraga tidak menanggapi masalahnya.",
+      "It was a cup of green tea.": "Kalimat ini mengulang kata cup, tetapi menyebut jenis minuman. Masalah persediaan cangkir tidak ditanggapi."
+    },
+    "context": "Dua staf menyiapkan minuman untuk tamu rapat.",
+    "say": "We're running out of clean cups.",
+    "part": 2
+  },
+  {
+    "n": 10,
+    "h": "9a1922b0672fb937",
+    "concept": "phrasalverbs",
+    "format": "LISTEN",
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "options": [
+      "Mr. Alvarez in customer service.",
+      "Through the front window.",
+      "Two days late."
+    ],
+    "answer": "Mr. Alvarez in customer service.",
+    "why": "Who menanyakan orang, dan look into berarti menyelidiki. Tanggapan ini menyebut nama dan bagian orang yang menyelidiki masalah pengiriman itu.",
+    "whyWrong": {
+      "Through the front window.": "Ini menyebut arah pandangan, seolah-olah look berarti melihat. Look into a problem berarti menyelidiki masalah, dan who meminta nama orang.",
+      "Two days late.": "Ini menyebut lamanya keterlambatan dan cocok untuk pertanyaan How late was it?. Kata who menanyakan orang."
+    },
+    "context": "Tim penjualan membahas keluhan seorang pelanggan.",
+    "say": "Who is looking into the delivery problem?",
+    "part": 2
+  },
+  {
+    "n": 11,
+    "h": "3462bdf89ab310e6",
+    "concept": "phrasalverbs",
+    "format": "LISTEN",
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "options": [
+      "They're all very friendly.",
+      "By subway, usually.",
+      "There are six of them."
+    ],
+    "answer": "They're all very friendly.",
+    "why": "Get along with berarti berhubungan baik atau akur dengan seseorang. They menunjuk ke rekan-rekan baru itu, dan very friendly (sangat ramah) menggambarkan bahwa hubungannya baik.",
+    "whyWrong": {
+      "By subway, usually.": "Ini menyebut alat transportasi dan cocok untuk pertanyaan How do you get to work?. Get along with membicarakan hubungan antarorang.",
+      "There are six of them.": "Ini menyebut jumlah orang dan cocok untuk pertanyaan How many ...?. Pertanyaannya tentang hubungan dengan mereka."
+    },
+    "context": "Seorang manajer mengobrol dengan staf yang baru pindah bagian.",
+    "say": "How are you getting along with your new coworkers?",
+    "part": 2
+  },
+  {
+    "n": 12,
+    "h": "b1c13603da0cddee",
+    "concept": "phrasalverbs",
+    "format": "LISTEN",
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "options": [
+      "The clients fly home on Friday.",
+      "I put it on the top shelf.",
+      "It was a very nice tour."
+    ],
+    "answer": "The clients fly home on Friday.",
+    "why": "Put off berarti menunda. Jawabannya tidak langsung: klien pulang hari Jumat minggu ini, jadi mereka sudah tidak ada bila tur pabrik diundur ke minggu depan. Artinya penundaan itu sulit dilakukan.",
+    "whyWrong": {
+      "I put it on the top shelf.": "Put di sini berarti menaruh barang di rak. Put off mempunyai arti lain, yaitu menunda, dan pertanyaannya tentang jadwal.",
+      "It was a very nice tour.": "Was menunjukkan tur itu sudah selesai, padahal pertanyaannya tentang tur yang belum berlangsung."
+    },
+    "context": "Dua staf membicarakan jadwal tamu dari luar negeri pada hari Rabu.",
+    "say": "Can we put off the factory tour until next week?",
+    "part": 2
+  }
+]

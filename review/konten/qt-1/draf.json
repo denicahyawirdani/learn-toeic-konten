@@ -1,0 +1,294 @@
+[
+  {
+    "concept": "questiontypes",
+    "format": "MCQ",
+    "diff": 980,
+    "prompt": "Pengumuman: \"The training for new clerks is on March 4 in Room 12. The morning class begins at 9 A.M. Lunch is at noon in the cafeteria. The afternoon class begins at 2 P.M.\" What time does the afternoon class begin?",
+    "options": [
+      "At 2 P.M.",
+      "At 9 A.M.",
+      "At noon",
+      "At 4 P.M."
+    ],
+    "answer": "At 2 P.M.",
+    "why": "What time menanyakan jam, dan yang ditanyakan adalah kelas sore (the afternoon class). Ini pertanyaan rincian (detail), jadi cari baris tentang kelas itu: \"The afternoon class begins at 2 P.M.\"",
+    "whyWrong": {
+      "At 9 A.M.": "Jam ini memang ada di pengumuman, tetapi untuk the morning class (kelas pagi). Yang ditanyakan the afternoon class (kelas sore).",
+      "At noon": "Noon (pukul dua belas siang) adalah waktu makan siang di kafetaria, bukan waktu mulai kelas.",
+      "At 4 P.M.": "Angka 4 di pengumuman adalah tanggal, yaitu March 4 (4 Maret). Tidak ada kelas yang mulai pukul empat."
+    },
+    "context": "Di sebuah bank: seorang petugas baru membaca papan pengumuman."
+  },
+  {
+    "concept": "questiontypes",
+    "format": "MCQ",
+    "diff": 990,
+    "prompt": "Surel: \"Hello everyone, The staff meeting is on Monday this week, not on Friday. It begins at 10 A.M. in Room 4. Please bring your sales reports. Ana Cruz\" What is the main purpose of the email?",
+    "options": [
+      "To tell the staff about a new meeting day",
+      "To explain a sales report",
+      "To invite customers to Room 4",
+      "To thank the staff for their work"
+    ],
+    "answer": "To tell the staff about a new meeting day",
+    "why": "Main purpose berarti tujuan utama, jadi lihat maksud seluruh surel. Ana memberi tahu bahwa rapatnya hari Senin, bukan Jumat. Jam, ruangan, dan laporan hanya keterangan tambahan untuk rapat itu.",
+    "whyWrong": {
+      "To explain a sales report": "Sales reports memang disebut, tetapi Ana hanya meminta staf membawanya. Tidak ada penjelasan tentang isi laporannya.",
+      "To invite customers to Room 4": "Room 4 memang tempat rapatnya, tetapi surel ini untuk staf. Kata staff meeting (rapat staf) menunjukkan bahwa pelanggan (customers) tidak diundang.",
+      "To thank the staff for their work": "Tidak ada ucapan terima kasih di surel ini. Isinya hari, jam, tempat, dan barang yang perlu dibawa."
+    },
+    "context": "Di kantor pemasaran: seorang pegawai membuka surel dari atasannya."
+  },
+  {
+    "concept": "questiontypes",
+    "format": "WHY",
+    "diff": 1010,
+    "prompt": "Pengumuman: \"Our team begins work on the parking area on Monday. It is open again on Thursday. Please leave your cars on Lake Street on those days.\" Pertanyaannya: \"When is the parking area open again?\" Kenapa jawabannya Thursday, bukan Monday?",
+    "options": [
+      "Karena Thursday hari dibuka kembali, sedangkan Monday hari pekerjaan dimulai",
+      "Karena jawaban pertanyaan when selalu hari yang disebut terakhir",
+      "Karena hari Monday tidak disebut di pengumuman itu"
+    ],
+    "answer": "Karena Thursday hari dibuka kembali, sedangkan Monday hari pekerjaan dimulai",
+    "why": "Open again berarti buka kembali. Pertanyaan rincian (detail) seperti ini dijawab dari baris yang membahas hal yang sama, yaitu \"It is open again on Thursday.\" Hari lain di pengumuman bisa menerangkan kejadian lain.",
+    "whyWrong": {
+      "Karena jawaban pertanyaan when selalu hari yang disebut terakhir": "When memang menanyakan waktu, tetapi urutan penyebutannya tidak menentukan. Bila yang ditanyakan hari pekerjaannya dimulai, jawabannya justru hari yang disebut lebih dulu, yaitu Monday.",
+      "Karena hari Monday tidak disebut di pengumuman itu": "Monday disebut di kalimat pertama: \"Our team begins work on the parking area on Monday.\" Hari itu tidak dipilih karena menerangkan awal pekerjaan, bukan pembukaan kembali."
+    },
+    "context": "Di gedung perkantoran: dua pegawai membaca pengumuman di dekat lift."
+  },
+  {
+    "concept": "questiontypes",
+    "format": "MCQ",
+    "diff": 1040,
+    "prompt": "Pesan: \"Hello, The heater in Room 305 has a problem, and my children are cold. We are here until Sunday. Do you have a different room for us? Paul Reed\" Who most likely is Mr. Reed?",
+    "options": [
+      "A hotel guest",
+      "A hotel clerk",
+      "A heater technician",
+      "A school teacher"
+    ],
+    "answer": "A hotel guest",
+    "why": "Most likely (kemungkinan besar) meminta simpulan (inference), karena pesannya tidak menyebut siapa Mr. Reed. Petunjuknya: ia memakai Room 305 bersama anak-anaknya, tinggal sampai hari Minggu, dan meminta kamar lain. Semua itu cocok untuk tamu hotel.",
+    "whyWrong": {
+      "A hotel clerk": "Hotel clerk (petugas hotel) biasanya menerima permintaan seperti ini. Mr. Reed justru yang meminta kamar lain, untuk dirinya dan anak-anaknya.",
+      "A heater technician": "Technician berarti teknisi. Heater (pemanas) memang disebut, tetapi Mr. Reed melaporkan masalahnya. Ia tidak menawarkan untuk memperbaikinya.",
+      "A school teacher": "Kata children memang mengingatkan pada sekolah, tetapi Mr. Reed menulis my children (anak-anak saya), dan tidak ada petunjuk tentang kelas atau pelajaran."
+    },
+    "context": "Di meja depan sebuah gedung: seorang pegawai menerima pesan tertulis."
+  },
+  {
+    "concept": "questiontypes",
+    "format": "MCQ",
+    "diff": 1060,
+    "prompt": "Iklan: \"Come to the Palm Hotel! Every room has a desk, a large bed, and Internet access. We serve breakfast every morning at 6 A.M. Our bus goes to the airport every hour.\" What is NOT mentioned in the advertisement?",
+    "options": [
+      "A swimming pool",
+      "Internet access",
+      "A morning meal",
+      "A bus to the airport"
+    ],
+    "answer": "A swimming pool",
+    "why": "NOT mentioned berarti tidak disebut, jadi cari pilihan yang tidak ada di iklan. Internet, sarapan, dan bus ke bandara semuanya ada. Kolam renang (swimming pool) tidak disebut sama sekali.",
+    "whyWrong": {
+      "Internet access": "Iklan menyebutnya: \"Every room has a desk, a large bed, and Internet access.\" Karena yang dicari adalah hal yang tidak disebut, pilihan ini salah.",
+      "A morning meal": "Morning meal (makanan pagi) sama maksudnya dengan breakfast, dan iklan berkata \"We serve breakfast every morning.\" Jadi hal ini disebut, hanya dengan kata lain.",
+      "A bus to the airport": "Kalimat terakhir iklan menyebutnya: \"Our bus goes to the airport every hour.\" Yang dicari justru hal yang tidak disebut."
+    },
+    "context": "Di agen perjalanan: seorang pegawai membandingkan beberapa iklan untuk kliennya."
+  },
+  {
+    "concept": "questiontypes",
+    "format": "MCQ",
+    "diff": 1080,
+    "prompt": "Pengumuman: \"Hello customers, From Monday to Friday, Green Street Books is now open from 8 A.M., not from 10 A.M. On Saturday and Sunday, it is still open from 10 A.M. The small cafe in our store is open from 9 A.M. every day.\" What is the notice mainly about?",
+    "options": [
+      "A change in store hours",
+      "A new cafe in the store",
+      "New prices for books",
+      "A new store on Green Street"
+    ],
+    "answer": "A change in store hours",
+    "why": "Mainly about menanyakan gagasan utama (main idea), yaitu hal pokok yang dibahas seluruh pengumuman. Semua kalimatnya tentang jam buka, dan kabar barunya adalah toko sekarang buka pukul 8, bukan pukul 10.",
+    "whyWrong": {
+      "A new cafe in the store": "Kafe memang disebut, tetapi hanya di satu kalimat dan hanya jam bukanya. Tidak ada keterangan bahwa kafenya baru.",
+      "New prices for books": "Prices berarti harga. Pengumuman ini memang dari toko buku, tetapi tidak menyebut harga sama sekali.",
+      "A new store on Green Street": "Green Street adalah bagian dari nama toko (Green Street Books). Pengumuman ini tidak berkata bahwa ada toko baru."
+    },
+    "context": "Di pusat kota: seorang pelanggan berhenti di depan pintu toko."
+  },
+  {
+    "concept": "questiontypes",
+    "format": "MCQ",
+    "diff": 1100,
+    "prompt": "Surel: \"Hello Mr. Diaz, You bought one desk ($120) and one lamp ($30). The cost of delivery is $15, but it is $0 for purchases over $200. Park Furniture\" How much is the delivery for this customer?",
+    "options": [
+      "$15",
+      "$0",
+      "$30",
+      "$150"
+    ],
+    "answer": "$15",
+    "why": "How much menanyakan harga, jadi ini pertanyaan rincian (detail). Di sini kamu perlu menggabungkan dua keterangan. Belanjaannya $120 + $30 = $150, belum lebih dari $200. Jadi ongkos kirimnya bukan $0, melainkan $15.",
+    "whyWrong": {
+      "$0": "Ongkos kirim $0 hanya untuk pembelian di atas $200 (purchases over $200). Belanja Mr. Diaz berjumlah $150, jadi ia belum memenuhi syarat itu.",
+      "$30": "$30 adalah harga lampunya (one lamp), bukan ongkos kirim (delivery).",
+      "$150": "$150 adalah jumlah harga meja dan lampu. Yang ditanyakan hanya biaya pengirimannya (delivery)."
+    },
+    "context": "Di rumah seorang pelanggan: ia memeriksa surel dari toko perabot."
+  },
+  {
+    "concept": "questiontypes",
+    "format": "WHY",
+    "diff": 1110,
+    "prompt": "Surel: \"Hi Tom, The printer on the second floor had a problem again this morning. It is ten years old, and we print 200 pages every day. Please buy a new printer for us. Rina\" Kenapa tujuan utama (main purpose) surel ini \"to ask for a new printer\", bukan \"to report the number of pages\"?",
+    "options": [
+      "Karena jumlah halaman hanya alasan yang mendukung permintaan Rina",
+      "Karena tujuan utama selalu tertulis di kalimat terakhir",
+      "Karena jumlah halaman tidak disebut di dalam surel itu"
+    ],
+    "answer": "Karena jumlah halaman hanya alasan yang mendukung permintaan Rina",
+    "why": "Coba tanyakan: Rina ingin Tom melakukan apa? Ia ingin Tom membeli printer baru. Masalah printernya, umurnya, dan 200 halaman per hari menjelaskan kenapa ia meminta. Keterangan seperti itu adalah rincian (detail), sedangkan permintaannya adalah tujuan (purpose) surel.",
+    "whyWrong": {
+      "Karena tujuan utama selalu tertulis di kalimat terakhir": "Di surel ini permintaannya memang ada di akhir, tetapi itu bukan aturan. Banyak surel justru menyebut tujuannya di kalimat pertama.",
+      "Karena jumlah halaman tidak disebut di dalam surel itu": "Jumlahnya disebut: \"we print 200 pages every day\". Keterangan itu ada di surel, tetapi bukan alasan utama Rina menulis."
+    },
+    "context": "Di kantor akuntan: seorang staf membaca surel dari rekannya di lantai dua."
+  },
+  {
+    "concept": "questiontypes",
+    "format": "MCQ",
+    "diff": 1120,
+    "prompt": "Percakapan: Man: \"The copier has no paper again.\" Woman: \"There is a new box in the storage room, and I have the key.\" Man: \"Great, but I am very busy with this report.\" Woman: \"No problem. I can go now.\" What will the woman probably do next?",
+    "options": [
+      "Get a box of paper",
+      "Write a report",
+      "Repair the copier",
+      "Look for a key"
+    ],
+    "answer": "Get a box of paper",
+    "why": "Do next menanyakan kejadian sesudah percakapan ini. Petunjuknya di kalimat terakhir: \"I can go now.\" Ia akan pergi ke ruang penyimpanan (storage room), tempat kotak kertas yang baru. Jadi kemungkinan besar ia mengambil kertas itu.",
+    "whyWrong": {
+      "Write a report": "Report memang disebut, tetapi yang sibuk mengerjakannya adalah si laki-laki. Si perempuan menawarkan untuk pergi.",
+      "Repair the copier": "Copier (mesin fotokopi) itu tidak dikatakan rusak. Masalahnya hanya kertasnya habis: \"The copier has no paper.\"",
+      "Look for a key": "Ia sudah punya kuncinya: \"I have the key.\" Jadi ia tidak perlu mencarinya (look for)."
+    },
+    "context": "Di sebuah kantor: dua rekan kerja berbicara pada pagi hari."
+  },
+  {
+    "concept": "questiontypes",
+    "format": "MCQ",
+    "diff": 1140,
+    "prompt": "Obrolan: Mr. Park (10:02): \"Can you come to our meeting at 11?\" Ms. Cruz (10:03): \"I have a client here until noon.\" What does Ms. Cruz mean when she writes, \"I have a client here until noon\"?",
+    "options": [
+      "She cannot join the meeting at 11.",
+      "She wants Mr. Park to meet her client.",
+      "Her client is in a different office.",
+      "The meeting at 11 ends at noon."
+    ],
+    "answer": "She cannot join the meeting at 11.",
+    "why": "Pertanyaan ini menanyakan maksud ucapan, jadi lihat pesan sebelumnya. Mr. Park mengajak rapat pukul 11. Ms. Cruz bersama klien sampai pukul 12 siang (noon), jadi pesannya adalah cara halus untuk berkata bahwa ia tidak bisa datang.",
+    "whyWrong": {
+      "She wants Mr. Park to meet her client.": "Client memang disebut, tetapi Ms. Cruz tidak meminta Mr. Park datang atau menemui kliennya. Ia sedang menjawab ajakan rapat.",
+      "Her client is in a different office.": "Different office berarti kantor lain. Kata here (di sini) menunjukkan bahwa kliennya sudah ada bersama Ms. Cruz.",
+      "The meeting at 11 ends at noon.": "Noon di pesan itu menerangkan sampai kapan kliennya ada di sana. Waktu selesai rapat Mr. Park tidak disebut."
+    },
+    "context": "Di dua lantai yang berbeda: dua rekan kerja bertukar pesan singkat."
+  },
+  {
+    "concept": "questiontypes",
+    "format": "MCQ",
+    "diff": 1150,
+    "prompt": "Pengumuman lisan: \"Welcome to the City Museum. Our tour begins in ten minutes in the main hall. Your guide is Mr. Costa. Before the tour, please leave your bags at the front desk.\" What will the visitors most likely do next?",
+    "options": [
+      "Take their bags to the front desk",
+      "Join the tour with Mr. Costa",
+      "Leave the museum with their bags",
+      "Buy new bags at the museum"
+    ],
+    "answer": "Take their bags to the front desk",
+    "why": "Do next menanyakan hal yang terjadi sesudah pengumuman ini. Turnya baru mulai sepuluh menit lagi, dan sebelum tur (before the tour) pengunjung diminta menitipkan tas di meja depan. Jadi itulah langkah berikutnya.",
+    "whyWrong": {
+      "Join the tour with Mr. Costa": "Tur bersama Mr. Costa memang akan berlangsung, tetapi baru sepuluh menit lagi. Ada permintaan yang perlu dilakukan sebelum tur (before the tour).",
+      "Leave the museum with their bags": "Kata leave di pengumuman berarti menaruh atau menitipkan (leave your bags). Leave the museum berarti pergi dari museum, padahal pengunjung baru datang untuk ikut tur.",
+      "Buy new bags at the museum": "Bags memang disebut, tetapi yang dimaksud adalah tas milik pengunjung (your bags). Tidak ada petunjuk tentang membeli barang."
+    },
+    "context": "Di sebuah museum: sekelompok pengunjung mendengarkan seorang petugas."
+  },
+  {
+    "concept": "questiontypes",
+    "format": "MCQ",
+    "diff": 1190,
+    "prompt": "Ulasan: \"I went to Lake Cafe at noon on Monday. I waited forty minutes for a table. The soup was hot and fresh, and the waiter was friendly. My next visit there is at 3 P.M.\" What is implied about Lake Cafe?",
+    "options": [
+      "It was busy at noon on Monday.",
+      "It serves only soup.",
+      "It has rude waiters.",
+      "It is open only after 3 P.M."
+    ],
+    "answer": "It was busy at noon on Monday.",
+    "why": "Implied (tersirat) berarti jawabannya tidak ditulis langsung, tetapi ada petunjuknya. Penulis menunggu meja selama empat puluh menit, dan untuk kunjungan berikutnya ia memilih jam lain. Dari dua petunjuk itu bisa disimpulkan bahwa kafenya ramai (busy) saat itu.",
+    "whyWrong": {
+      "It serves only soup.": "Soup disebut karena itu yang dimakan penulis. Tidak ada petunjuk bahwa kafe itu hanya (only) menyajikan sup.",
+      "It has rude waiters.": "Rude berarti tidak sopan. Ulasan itu berkata sebaliknya: \"the waiter was friendly\" (pelayannya ramah).",
+      "It is open only after 3 P.M.": "Pukul 3 sore adalah waktu penulis berencana datang lagi, bukan jam buka. Kafe itu pasti sudah buka pada siang hari, karena ia makan di sana."
+    },
+    "context": "Di sebuah situs ulasan: seorang pekerja kantor mencari tempat makan siang."
+  },
+  {
+    "concept": "questiontypes",
+    "format": "MCQ",
+    "diff": 1200,
+    "prompt": "Lowongan: \"Ridge Bank wants a new office clerk. You answer the phone, prepare documents, and greet visitors. We want a person with two years of office experience. The pay is $18 an hour. Please call Ms. Sato.\" What is NOT mentioned about the job?",
+    "options": [
+      "The working hours",
+      "The daily tasks",
+      "The pay",
+      "The work experience"
+    ],
+    "answer": "The working hours",
+    "why": "NOT mentioned berarti tidak disebut. Lowongan itu menyebut gaji $18 per jam, tetapi tidak berkata pukul berapa kerjanya mulai atau selesai. Kata hour di sana menerangkan gaji, bukan jam kerja (working hours).",
+    "whyWrong": {
+      "The daily tasks": "Daily tasks (tugas sehari-hari) disebut dengan kata lain: menjawab telepon, menyiapkan dokumen, dan menyambut tamu.",
+      "The pay": "Pay (gaji) tertulis langsung: \"The pay is $18 an hour.\" Yang dicari adalah hal yang tidak disebut.",
+      "The work experience": "Lowongan itu meminta \"two years of office experience\", yaitu dua tahun pengalaman kerja kantor. Jadi hal ini disebut."
+    },
+    "context": "Di pusat karier: seorang pencari kerja membaca lowongan di layar."
+  },
+  {
+    "concept": "questiontypes",
+    "format": "WHY",
+    "diff": 1230,
+    "prompt": "Percakapan: Woman: \"The restaurant wants $900 for the staff dinner.\" Man: \"Our budget is $500.\" Pertanyaannya: \"Why does the man say, 'Our budget is $500'?\" Kenapa jawaban \"To show that the price is too high\" tepat?",
+    "options": [
+      "Karena ia menanggapi harga $900, dan $500 jauh di bawah harga itu",
+      "Karena kata high dan price ada di dalam ucapannya",
+      "Karena budget berarti harga makan malam di restoran"
+    ],
+    "answer": "Karena ia menanggapi harga $900, dan $500 jauh di bawah harga itu",
+    "why": "Kalimat si laki-laki hanya menyebut angka anggaran (budget). Maksudnya baru jelas dari kalimat sebelumnya: restoran meminta $900. Karena uang yang tersedia hanya $500, ucapannya berarti harga itu terlalu mahal. Jadi maksud ucapan dilihat dari kalimat di sekitarnya.",
+    "whyWrong": {
+      "Karena kata high dan price ada di dalam ucapannya": "Ucapannya hanya \"Our budget is $500\", tanpa kata high atau price. Maksudnya disimpulkan dari perbandingan dengan $900.",
+      "Karena budget berarti harga makan malam di restoran": "Budget berarti anggaran, yaitu uang yang tersedia untuk dibelanjakan. Harga makan malamnya $900, dan itu disebut oleh si perempuan."
+    },
+    "context": "Di ruang istirahat: dua pegawai merencanakan sebuah acara kantor."
+  },
+  {
+    "concept": "questiontypes",
+    "format": "WHY",
+    "diff": 1240,
+    "prompt": "Surel: \"Hi Ben, I am at the airport now. My flight to Tokyo leaves at 7 P.M., and I have a meeting with our client there tomorrow. Ms. Lee\" Pertanyaannya: \"What is suggested about Ms. Lee?\" Kenapa \"She is on a business trip\" tepat, tetapi \"She often goes to Tokyo\" tidak?",
+    "options": [
+      "Karena hanya perjalanan kerja yang didukung petunjuk di surel itu",
+      "Karena jawaban untuk suggested harus memakai kata yang sama persis dengan teks",
+      "Karena surel itu tidak menyebut kota yang akan ia kunjungi"
+    ],
+    "answer": "Karena hanya perjalanan kerja yang didukung petunjuk di surel itu",
+    "why": "Suggested (diisyaratkan) meminta simpulan (inference), dan simpulan perlu didukung teks. Penerbangan ke Tokyo dan rapat dengan klien di sana mendukung perjalanan kerja (business trip). Kata often (sering) butuh petunjuk lain, misalnya kunjungan sebelumnya, dan itu tidak ada.",
+    "whyWrong": {
+      "Karena jawaban untuk suggested harus memakai kata yang sama persis dengan teks": "Kata business trip juga tidak tertulis di surel itu, tetapi tetap bisa disimpulkan. Yang dibutuhkan adalah petunjuk, bukan kata yang sama persis.",
+      "Karena surel itu tidak menyebut kota yang akan ia kunjungi": "Kotanya disebut: \"My flight to Tokyo leaves at 7 P.M.\" Yang tidak ada adalah keterangan tentang seberapa sering ia ke sana."
+    },
+    "context": "Di kantor: seorang rekan kerja membaca surel pada sore hari."
+  }
+]

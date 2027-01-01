@@ -1,0 +1,195 @@
+[
+  {
+    "n": 1,
+    "h": "d4c22b0f52afc1aa",
+    "concept": "vocab_health",
+    "format": "MCQ",
+    "prompt": "My teeth hurt, so I need help from a ____.",
+    "options": [
+      "dentist",
+      "pharmacist",
+      "receptionist",
+      "cashier"
+    ],
+    "answer": "dentist",
+    "why": "Yang sakit adalah gigi (teeth). Dokter yang merawat gigi disebut dentist (dokter gigi).",
+    "whyWrong": {
+      "pharmacist": "Pharmacist adalah apoteker. Ia bisa menjual obat pereda nyeri, tetapi merawat gigi yang sakit bukan pekerjaannya.",
+      "receptionist": "Receptionist adalah resepsionis. Ia bisa menerima tamu di klinik gigi, tetapi bukan orang yang merawat gigi.",
+      "cashier": "Cashier adalah kasir, petugas yang menerima pembayaran. Kasir tidak menangani gigi yang sakit."
+    },
+    "context": "Di kantor: seorang pegawai berbicara dengan rekannya saat jam makan siang."
+  },
+  {
+    "n": 2,
+    "h": "2ddee83a3ce16031",
+    "concept": "vocab_health",
+    "format": "MCQ",
+    "prompt": "I am healthy, but I go to the clinic every year for a ____.",
+    "options": [
+      "checkup",
+      "symptom",
+      "injury",
+      "cure"
+    ],
+    "answer": "checkup",
+    "why": "Pembicara sehat (healthy), tetapi tetap datang ke klinik setiap tahun. Jadi tujuannya memastikan ia memang sehat. Pemeriksaan kesehatan seperti ini disebut checkup.",
+    "whyWrong": {
+      "symptom": "Symptom adalah gejala, yaitu tanda sebuah penyakit. Gejala bisa menjadi alasan orang ke klinik, tetapi pembicara ini berkata ia sehat.",
+      "injury": "Injury adalah cedera, misalnya karena jatuh. Orang yang cedera memang pergi ke klinik, tetapi pembicara ini sehat dan datang rutin setiap tahun.",
+      "cure": "Cure adalah obat atau penyembuhan untuk suatu penyakit. Pembicara ini sehat, jadi tidak ada penyakit yang perlu disembuhkan."
+    },
+    "context": "Di ruang istirahat: dua pegawai membicarakan kebiasaan mereka."
+  },
+  {
+    "n": 3,
+    "h": "289e5f3e44f381b9",
+    "concept": "vocab_health",
+    "format": "TYPE",
+    "prompt": "Ketik satu kata benda (noun) Inggris yang berarti \"cedera\" (huruf awal i): The floor is wet. A worker slips and has a leg ____.",
+    "answer": "injury",
+    "why": "Pekerja itu terpeleset (slips), lalu kakinya terluka. Cedera pada tubuh karena kejadian seperti ini disebut injury. Kata illness juga tentang kesehatan, tetapi artinya penyakit, misalnya flu.",
+    "context": "Di pabrik: seorang penyelia mengisi laporan kejadian."
+  },
+  {
+    "n": 4,
+    "h": "a14915bfdf304ff1",
+    "concept": "vocab_health",
+    "format": "MCQ",
+    "prompt": "The manager stays at home after her surgery and slowly ____.",
+    "options": [
+      "recovers",
+      "prescribes",
+      "injures",
+      "relieves"
+    ],
+    "answer": "recovers",
+    "why": "Surgery berarti operasi. Sesudah operasi, tubuh perlahan menjadi sehat lagi. Menjadi sehat lagi disebut recover (pulih). Di sini ditulis recovers karena pelakunya satu orang, yaitu the manager.",
+    "whyWrong": {
+      "prescribes": "Prescribe berarti meresepkan obat, dan itu tugas dokter. Manajer ini justru orang yang baru dioperasi.",
+      "injures": "Injure berarti melukai, jadi perlu disebut siapa yang dilukai. Tinggal di rumah sesudah operasi juga bertujuan supaya sehat, bukan melukai.",
+      "relieves": "Relieve berarti meredakan, misalnya meredakan nyeri, dan hal yang diredakan perlu disebut. Di kalimat ini tidak ada kata seperti pain sesudah titik kosong."
+    },
+    "context": "Di kantor: seorang pegawai menjelaskan kenapa sebuah ruangan kosong minggu ini."
+  },
+  {
+    "n": 5,
+    "h": "c96262e8ed13eace",
+    "concept": "vocab_health",
+    "format": "MCQ",
+    "prompt": "My checkup is on Monday, but I am busy that day. I still want the checkup. Please ____ it for Thursday.",
+    "options": [
+      "reschedule",
+      "cancel",
+      "examine",
+      "recover"
+    ],
+    "answer": "reschedule",
+    "why": "Pembicara tidak bisa hari Senin, masih mau diperiksa, dan menyebut hari lain, yaitu Kamis. Memindahkan acara ke waktu lain disebut reschedule (menjadwalkan ulang).",
+    "whyWrong": {
+      "cancel": "Cancel berarti membatalkan. Kata ini menggoda karena pembicara sibuk hari Senin, tetapi ia berkata masih mau pemeriksaan itu.",
+      "examine": "Examine berarti memeriksa. Yang diperiksa di klinik adalah orangnya, sedangkan it di sini adalah pemeriksaannya, yang perlu pindah hari.",
+      "recover": "Recover berarti pulih, misalnya sesudah sakit. Kalimat ini tentang mengganti hari, bukan tentang menjadi sehat lagi."
+    },
+    "context": "Lewat telepon: seorang pegawai berbicara dengan resepsionis klinik."
+  },
+  {
+    "n": 6,
+    "h": "dc3aca4e21b28d7a",
+    "concept": "vocab_health",
+    "format": "MCQ",
+    "prompt": "The physician writes a ____ for this medication. Please take it to the pharmacy.",
+    "options": [
+      "prescription",
+      "recipe",
+      "receipt",
+      "reservation"
+    ],
+    "answer": "prescription",
+    "why": "Yang menulis adalah dokter (physician), isinya tentang obat (medication), dan kertasnya dibawa ke apotek (pharmacy). Jadi yang ditulis adalah resep dokter, yaitu perintah tertulis dari dokter tentang obat. Dalam bahasa Inggris, resep dokter disebut prescription.",
+    "whyWrong": {
+      "recipe": "Recipe adalah resep masakan, yaitu petunjuk membuat makanan. Kata ini menggoda karena bahasa Indonesia memakai kata \"resep\" untuk masakan dan juga untuk obat. Di sini yang menulis adalah dokter dan isinya tentang obat, jadi yang dimaksud adalah resep dokter, bukan resep masakan.",
+      "receipt": "Receipt adalah struk atau kuitansi, bukti bahwa sesuatu sudah dibayar. Struk biasanya didapat sesudah membayar obat, bukan ditulis dokter untuk dibawa ke apotek.",
+      "reservation": "Reservation adalah pemesanan tempat, misalnya kamar atau meja. Obat dari dokter tidak didapat dengan memesan tempat."
+    },
+    "context": "Di klinik: seorang perawat memberi arahan sebelum seorang tamu pulang."
+  },
+  {
+    "n": 7,
+    "h": "1af3a37a04d261f0",
+    "concept": "vocab_health",
+    "format": "WHY",
+    "prompt": "Di \"Flu is an illness, and a cough is a symptom.\", kenapa batuk (cough) disebut symptom, bukan illness?",
+    "options": [
+      "Karena batuk di sini adalah tanda, sedangkan flu adalah penyakitnya",
+      "Karena batuk di sini adalah obat, sedangkan flu adalah penyakitnya",
+      "Karena symptom dipakai untuk cedera, sedangkan illness dipakai untuk penyakit"
+    ],
+    "answer": "Karena batuk di sini adalah tanda, sedangkan flu adalah penyakitnya",
+    "why": "Kalimat ini membedakan dua hal. Flu adalah penyakitnya, yaitu illness. Batuk adalah salah satu tanda yang muncul saat orang terkena flu. Tanda sebuah penyakit disebut symptom (gejala).",
+    "whyWrong": {
+      "Karena batuk di sini adalah obat, sedangkan flu adalah penyakitnya": "Flu memang penyakitnya, tetapi batuk bukan obat. Batuk muncul saat orang sakit, sedangkan obat disebut medicine atau medication.",
+      "Karena symptom dipakai untuk cedera, sedangkan illness dipakai untuk penyakit": "Illness memang berarti penyakit, tetapi cedera adalah injury, misalnya karena jatuh. Batuk karena flu bukan cedera."
+    },
+    "context": "Di ruang pelatihan: petugas kesehatan kantor menjelaskan sebuah poster."
+  },
+  {
+    "n": 8,
+    "h": "cb69f0252f1fa2ac",
+    "concept": "vocab_health",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: apoteker menyiapkan obat sesuai resep dari dokter.",
+    "options": [
+      "The pharmacist prepares the medication from the physician's prescription.",
+      "The physician prepares the medication from the pharmacist's prescription.",
+      "The pharmacist prepares the prescription from the physician's medication."
+    ],
+    "answer": "The pharmacist prepares the medication from the physician's prescription.",
+    "why": "Apoteker adalah pharmacist, obat adalah medication, dan resep dokter adalah the physician's prescription. Dokter menulis resepnya, lalu apoteker memakai resep itu untuk menyiapkan obat.",
+    "whyWrong": {
+      "The physician prepares the medication from the pharmacist's prescription.": "Perannya tertukar. Physician adalah dokter dan pharmacist adalah apoteker, jadi kalimat ini berarti dokter menyiapkan obat dari resep apoteker.",
+      "The pharmacist prepares the prescription from the physician's medication.": "Orangnya sudah cocok, tetapi bendanya tertukar. Kalimat ini berarti apoteker menyiapkan resep dari obat milik dokter."
+    },
+    "context": "Di rumah sakit: seorang pegawai menulis panduan singkat untuk pengunjung."
+  },
+  {
+    "n": 9,
+    "h": "bc52eb88c8299967",
+    "concept": "vocab_health",
+    "format": "WHY",
+    "prompt": "Kenapa papan di pabrik menulis \"Helmets are for your safety.\", bukan \"Helmets are for your insurance.\"?",
+    "options": [
+      "Karena safety berarti keselamatan, sedangkan insurance berarti asuransi",
+      "Karena safety berarti pemulihan, sedangkan insurance berarti pencegahan",
+      "Karena safety dipakai untuk benda, sedangkan insurance dipakai untuk orang"
+    ],
+    "answer": "Karena safety berarti keselamatan, sedangkan insurance berarti asuransi",
+    "why": "Helm membantu melindungi kepala, jadi gunanya untuk keselamatan, yaitu safety. Insurance adalah asuransi, yaitu perjanjian tentang pembayaran bila terjadi hal seperti cedera. Keduanya sering muncul di tempat kerja, tetapi helm tidak dipakai untuk membayar biaya.",
+    "whyWrong": {
+      "Karena safety berarti pemulihan, sedangkan insurance berarti pencegahan": "Pemulihan sesudah sakit atau cedera adalah recovery, bukan safety. Insurance juga bukan pencegahan, melainkan perjanjian tentang pembayaran.",
+      "Karena safety dipakai untuk benda, sedangkan insurance dipakai untuk orang": "Di papan itu, your safety justru tentang orang yang membaca. Insurance juga tidak terbatas pada orang, karena mobil dan gedung bisa diasuransikan."
+    },
+    "context": "Di pintu masuk pabrik: dua pekerja baru membaca sebuah papan."
+  },
+  {
+    "n": 10,
+    "h": "024de58a3cc96098",
+    "concept": "vocab_health",
+    "format": "MCQ",
+    "prompt": "This insurance has no ____ for dental treatment, so employees pay the dentist with their own money.",
+    "options": [
+      "coverage",
+      "safety",
+      "recovery",
+      "symptom"
+    ],
+    "answer": "coverage",
+    "why": "Pegawai membayar dokter gigi dengan uang sendiri, jadi asuransinya tidak menanggung perawatan gigi (dental treatment). Perlindungan yang diberikan asuransi disebut coverage.",
+    "whyWrong": {
+      "safety": "Safety adalah keselamatan, yaitu keadaan aman dari bahaya. Kata ini juga sering muncul di tempat kerja, tetapi tidak menjelaskan siapa yang membayar dokter gigi.",
+      "recovery": "Recovery adalah pemulihan sesudah sakit atau cedera. Yang memulihkan diri adalah orangnya, sedangkan kalimat ini tentang apa yang ditanggung asuransi.",
+      "symptom": "Symptom adalah gejala penyakit. Gejala dirasakan oleh orang, bukan sesuatu yang diberikan asuransi untuk perawatan gigi."
+    },
+    "context": "Di ruang rapat: seorang staf personalia menjelaskan fasilitas kantor."
+  }
+]
