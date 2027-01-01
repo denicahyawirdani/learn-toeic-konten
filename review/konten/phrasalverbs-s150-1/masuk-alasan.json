@@ -1,0 +1,712 @@
+[
+  {
+    "n": 1,
+    "h": "e48dcaf94f6e07a1",
+    "concept": "phrasalverbs",
+    "format": "WHY",
+    "prompt": "Kenapa \"I look forward to meeting you.\" benar, tetapi \"I look forward to meet you.\" salah?",
+    "options": [
+      "Karena to di sini bagian dari look forward to, jadi kata kerja (verb) sesudahnya memakai bentuk -ing",
+      "Karena meeting di sini kata benda (noun) yang berarti rapat, dan you adalah pemilik rapat itu",
+      "Karena I di awal kalimat membuat kata kerja (verb) kedua memakai bentuk -ing"
+    ],
+    "answer": "Karena to di sini bagian dari look forward to, jadi kata kerja (verb) sesudahnya memakai bentuk -ing",
+    "why": "Bandingkan \"I look forward to the workshop.\" Sesudah to bisa ada kata benda (noun), jadi to di sini adalah kata depan (preposition), bukan to yang membentuk to + bentuk dasar (base form). Bila yang dinantikan adalah kegiatan, kegiatannya ditulis dengan bentuk -ing: look forward to meeting you (menantikan pertemuan denganmu).",
+    "whyWrong": {
+      "Karena meeting di sini kata benda (noun) yang berarti rapat, dan you adalah pemilik rapat itu": "Meeting memang bisa berarti rapat, tetapi di sini ia langsung diikuti you, orang yang ditemui. Pemilik ditulis dengan your, bukan you.",
+      "Karena I di awal kalimat membuat kata kerja (verb) kedua memakai bentuk -ing": "Subjek (subject) I tidak menentukan bentuk kata kerja kedua. Contohnya \"I want to meet you.\" juga diawali I, tetapi tidak memakai meeting."
+    },
+    "context": "Di agen perjalanan: seorang staf membaca ulang penutup surel untuk calon klien."
+  },
+  {
+    "n": 2,
+    "h": "f299b70d201c573e",
+    "concept": "phrasalverbs",
+    "format": "WHY",
+    "prompt": "Kenapa \"The plan is good, so please stick to it.\" benar dengan it di belakang, tetapi \"The boxes are empty, so please throw away them.\" salah?",
+    "options": [
+      "Karena to di stick to adalah kata depan (preposition), sedangkan away di throw away adalah partikel (particle) yang bisa dipisah dari kata kerjanya (verb)",
+      "Karena it tunggal (singular) boleh di belakang, sedangkan them jamak (plural) harus di tengah",
+      "Karena plan bukan benda yang bisa disentuh, sedangkan boxes bisa disentuh"
+    ],
+    "answer": "Karena to di stick to adalah kata depan (preposition), sedangkan away di throw away adalah partikel (particle) yang bisa dipisah dari kata kerjanya (verb)",
+    "why": "Stick to (tetap mengikuti) tidak bisa dipisah (inseparable): to adalah kata depan, dan kata ganti (pronoun) wajar berada sesudahnya. Throw away (membuang) bisa dipisah (separable): bila objeknya (object) kata ganti seperti them, letaknya di tengah, yaitu throw them away.",
+    "whyWrong": {
+      "Karena it tunggal (singular) boleh di belakang, sedangkan them jamak (plural) harus di tengah": "Jumlah benda tidak menentukan letak kata ganti (pronoun). \"Please throw away it.\" juga salah walaupun it tunggal.",
+      "Karena plan bukan benda yang bisa disentuh, sedangkan boxes bisa disentuh": "Bisa disentuh atau tidak bukan penentunya. Contohnya \"turn it down\" menaruh it di tengah walaupun it menunjuk sebuah tawaran."
+    },
+    "context": "Di kantor percetakan: dua rekan membandingkan dua kalimat di papan pengumuman."
+  },
+  {
+    "n": 3,
+    "h": "57cd0c501e9da1de",
+    "concept": "phrasalverbs",
+    "format": "WHY",
+    "prompt": "Kenapa tidak ada objek (object) sesudah down di kalimat \"The old van often breaks down.\"?",
+    "options": [
+      "Karena break down di sini berarti mogok, yaitu keadaan yang terjadi pada van itu sendiri",
+      "Karena often menggantikan objek (object) di kalimat ini",
+      "Karena the old van adalah objek (object) yang dipindahkan ke depan"
+    ],
+    "answer": "Karena break down di sini berarti mogok, yaitu keadaan yang terjadi pada van itu sendiri",
+    "why": "Bandingkan \"We throw away old boxes.\" dan \"The van breaks down.\" Kalimat pertama membutuhkan benda yang dibuang. Di kalimat kedua tidak ada benda lain yang dikenai tindakan: van itu sendiri yang berhenti bekerja. Kata kerja (verb) tanpa objek seperti ini disebut intransitif (intransitive).",
+    "whyWrong": {
+      "Karena often menggantikan objek (object) di kalimat ini": "Often (sering) adalah kata keterangan (adverb) yang memberi tahu seberapa sering, dan tidak bisa menggantikan benda.",
+      "Karena the old van adalah objek (object) yang dipindahkan ke depan": "The old van berada sebelum breaks dan membuat kata kerja (verb) itu memakai -s, jadi ia subjek (subject)."
+    },
+    "context": "Di garasi perusahaan: seorang sopir menulis catatan tentang kendaraan kantor."
+  },
+  {
+    "n": 4,
+    "h": "899b9cd03f2ee8f9",
+    "concept": "phrasalverbs",
+    "format": "WHY",
+    "prompt": "Sebuah toko menulis \"We plan to phase out plastic bags this year.\" Kenapa pembeli masih bisa melihat kantong itu bulan depan?",
+    "options": [
+      "Karena phase out berarti menghentikan pemakaian sesuatu secara bertahap",
+      "Karena phase out berarti mulai memakai sesuatu yang baru",
+      "Karena phase out berarti membeli sesuatu dalam jumlah besar"
+    ],
+    "answer": "Karena phase out berarti menghentikan pemakaian sesuatu secara bertahap",
+    "why": "Phase berarti tahap. Phase out dipakai saat sesuatu dikurangi tahap demi tahap sampai tidak dipakai lagi. Jadi rencana itu tidak berarti kantong plastik langsung hilang pada hari pertama.",
+    "whyWrong": {
+      "Karena phase out berarti mulai memakai sesuatu yang baru": "Mulai memakai secara perlahan disebut phase in. Partikel (particle) out mengarah ke keluar, bukan ke masuk.",
+      "Karena phase out berarti membeli sesuatu dalam jumlah besar": "Membeli dalam jumlah besar disebut buy in bulk. Kata phase berbicara tentang tahap, bukan jumlah pembelian."
+    },
+    "context": "Di pasar swalayan: seorang pembeli membaca poster di dekat pintu masuk."
+  },
+  {
+    "n": 5,
+    "h": "19fb39d92630908c",
+    "concept": "phrasalverbs",
+    "format": "WHY",
+    "prompt": "Sebuah berita kantor berbunyi \"Ms. Cole plans to step down as director in June.\" Kenapa perusahaan mulai mencari orang baru?",
+    "options": [
+      "Karena step down berarti mundur dari jabatan",
+      "Karena step down berarti membuka cabang di kota lain",
+      "Karena step down berarti menambah anggota tim"
+    ],
+    "answer": "Karena step down berarti mundur dari jabatan",
+    "why": "Secara harfiah step down berarti melangkah turun. Bersama as director (sebagai direktur), artinya turun dari jabatan itu, sama dengan resign (mengundurkan diri). Karena itu kursi direktur akan kosong.",
+    "whyWrong": {
+      "Karena step down berarti membuka cabang di kota lain": "Membuka cabang biasanya disebut open atau set up a branch. As director menunjukkan bahwa beritanya tentang peran seseorang, bukan cabang.",
+      "Karena step down berarti menambah anggota tim": "Menambah anggota tim bisa disebut take on new workers. Partikel (particle) down tidak membawa arti menambah."
+    },
+    "context": "Di perusahaan asuransi: seorang pegawai membaca buletin bulanan."
+  },
+  {
+    "n": 6,
+    "h": "3cddd2283bca8a4d",
+    "concept": "phrasalverbs",
+    "format": "WHY",
+    "prompt": "Kenapa \"It is hard to keep up with the demand.\" memakai with, sedangkan \"Keep up the good work.\" tidak?",
+    "options": [
+      "Karena keep up with berarti mengimbangi sesuatu, sedangkan keep up tanpa with berarti mempertahankan sesuatu",
+      "Karena demand memakai the, sedangkan good work tidak memakai the",
+      "Karena kalimat perintah (imperative) tidak boleh memuat with"
+    ],
+    "answer": "Karena keep up with berarti mengimbangi sesuatu, sedangkan keep up tanpa with berarti mempertahankan sesuatu",
+    "why": "Di kalimat pertama permintaan (demand) bergerak cepat dan kita berusaha tidak tertinggal: keep up with. Di kalimat kedua kerja bagus itu milik kita dan diminta diteruskan: keep up. Satu kata tambahan membuat kata kerja frasa (phrasal verb) yang berbeda.",
+    "whyWrong": {
+      "Karena demand memakai the, sedangkan good work tidak memakai the": "Keduanya memakai the: the demand dan the good work. Jadi artikel (article) bukan pembedanya.",
+      "Karena kalimat perintah (imperative) tidak boleh memuat with": "Kalimat perintah boleh memuat with, contohnya \"Please speak with the manager.\""
+    },
+    "context": "Di pabrik minuman: seorang penyelia membandingkan dua kalimat di laporan tim."
+  },
+  {
+    "n": 7,
+    "h": "e11511833d453347",
+    "concept": "phrasalverbs",
+    "format": "WHY",
+    "prompt": "Seorang rekan menulis \"I often run into Mr. Hale at the airport.\" Kenapa kalimat ini bukan berita tentang kecelakaan?",
+    "options": [
+      "Karena run into seseorang di sini berarti bertemu tanpa rencana",
+      "Karena run into seseorang di sini berarti mengantar orang itu",
+      "Karena run into seseorang di sini berarti menelepon orang itu"
+    ],
+    "answer": "Karena run into seseorang di sini berarti bertemu tanpa rencana",
+    "why": "Run into bisa berarti menabrak, misalnya run into a wall. Bila diikuti orang dan terjadi sering (often), arti yang wajar adalah berpapasan atau bertemu secara kebetulan, sama dengan meet by chance.",
+    "whyWrong": {
+      "Karena run into seseorang di sini berarti mengantar orang itu": "Mengantar orang ke bandara biasanya memakai take atau drive, misalnya take a guest to the airport.",
+      "Karena run into seseorang di sini berarti menelepon orang itu": "Tidak ada petunjuk tentang telepon. At the airport menyebut tempat kejadiannya, dan into tidak membentuk arti menelepon."
+    },
+    "context": "Di perusahaan ekspor: seorang pegawai membaca pesan dari rekan yang sering bepergian."
+  },
+  {
+    "n": 8,
+    "h": "7233fe99d4074e06",
+    "concept": "phrasalverbs",
+    "format": "WHY",
+    "prompt": "Sebuah pengumuman berbunyi \"Our company wants to take on ten engineers this year.\" Kenapa pencari kerja tertarik membacanya?",
+    "options": [
+      "Karena take on di sini berarti mempekerjakan orang baru",
+      "Karena take on di sini berarti menaikkan gaji pegawai lama",
+      "Karena take on di sini berarti memberi kursus kepada mahasiswa"
+    ],
+    "answer": "Karena take on di sini berarti mempekerjakan orang baru",
+    "why": "Take on punya beberapa arti, dan objeknya (object) membantu memilih. Take on a project berarti menerima proyek. Take on ten engineers berarti menerima sepuluh insinyur sebagai pegawai, sama dengan hire.",
+    "whyWrong": {
+      "Karena take on di sini berarti menaikkan gaji pegawai lama": "Menaikkan gaji disebut raise salaries. Pengumuman itu menyebut ten engineers, bukan salaries.",
+      "Karena take on di sini berarti memberi kursus kepada mahasiswa": "Memberi kursus bisa disebut train atau teach. Mahasiswa (students) juga tidak disebut di pengumuman itu."
+    },
+    "context": "Di kampus: beberapa orang berdiri di depan papan pengumuman."
+  },
+  {
+    "n": 9,
+    "h": "fdaad8d0df9f11c5",
+    "concept": "phrasalverbs",
+    "format": "WHY",
+    "prompt": "Di kalimat \"We carry out a safety inspection every month.\", kenapa conduct bisa menggantikan carry out, tetapi tidak bisa menggantikan carry saja?",
+    "options": [
+      "Karena carry out bersama-sama berarti melaksanakan, sedangkan carry saja berarti membawa",
+      "Karena carry adalah kata benda (noun), sedangkan carry out adalah kata kerja (verb)",
+      "Karena carry out dipakai untuk kegiatan harian, sedangkan carry dipakai untuk kegiatan bulanan"
+    ],
+    "answer": "Karena carry out bersama-sama berarti melaksanakan, sedangkan carry saja berarti membawa",
+    "why": "Bandingkan \"We carry a box.\" (membawa kotak) dan \"We carry out an inspection.\" (melaksanakan pemeriksaan). Partikel (particle) out membentuk arti baru, dan padanan resmi arti baru itu adalah conduct.",
+    "whyWrong": {
+      "Karena carry adalah kata benda (noun), sedangkan carry out adalah kata kerja (verb)": "Carry juga kata kerja, misalnya \"They carry the boxes.\" Jadi jenis katanya tidak berbeda.",
+      "Karena carry out dipakai untuk kegiatan harian, sedangkan carry dipakai untuk kegiatan bulanan": "Kata every month sudah menunjukkan seberapa sering. Arti carry tidak bergantung pada hari atau bulan."
+    },
+    "context": "Di pabrik kimia: seorang petugas menyunting laporan keselamatan."
+  },
+  {
+    "n": 10,
+    "h": "2f7e8318a0fce389",
+    "concept": "phrasalverbs",
+    "format": "WHY",
+    "prompt": "Seorang manajer berkata \"I want you to fill in for Dana on Monday.\" Kenapa kamu tidak perlu menyiapkan formulir?",
+    "options": [
+      "Karena fill in for seseorang berarti menggantikan tugas orang itu sementara",
+      "Karena fill in for seseorang berarti mengajak orang itu makan siang",
+      "Karena fill in for seseorang berarti menulis surat kepada orang itu"
+    ],
+    "answer": "Karena fill in for seseorang berarti menggantikan tugas orang itu sementara",
+    "why": "Fill in a form berarti mengisi formulir. Tetapi fill in for diikuti orang, dan artinya berubah: mengisi tempat kosong orang itu di tempat kerja. Jadi pada hari Senin kamu mengerjakan tugas Dana.",
+    "whyWrong": {
+      "Karena fill in for seseorang berarti mengajak orang itu makan siang": "Mengajak makan siang disebut invite someone to lunch. Tidak ada kata tentang makanan di kalimat manajer itu.",
+      "Karena fill in for seseorang berarti menulis surat kepada orang itu": "Menulis surat kepada seseorang memakai write to. Kata for di sini tidak menunjukkan penerima surat."
+    },
+    "context": "Di klinik gigi: seorang pegawai berbicara dengan manajernya pada Jumat sore."
+  },
+  {
+    "n": 11,
+    "h": "7de67f9f2a4c1747",
+    "concept": "phrasalverbs",
+    "format": "MCQ",
+    "prompt": "Two assistants stand at the door and ____ a free map to each visitor.",
+    "options": [
+      "hand out",
+      "hand in",
+      "hand down"
+    ],
+    "answer": "hand out",
+    "why": "Dua asisten itu memberikan peta kepada banyak orang, satu per satu. Arti membagikan dibentuk oleh hand + out: hand out.",
+    "whyWrong": {
+      "hand in": "Hand in berarti menyerahkan tugas atau dokumen, biasanya kepada atasan atau guru. Di sini penerimanya para pengunjung (each visitor).",
+      "hand down": "Hand down berarti mewariskan, misalnya dari orang tua ke anak. Peta gratis di pintu bukan warisan."
+    },
+    "context": "Di pameran buku: seorang panitia menjelaskan tugas di pintu masuk."
+  },
+  {
+    "n": 12,
+    "h": "d52df68c6b50b6f2",
+    "concept": "phrasalverbs",
+    "format": "MCQ",
+    "prompt": "Before you buy an office chair, it is smart to ____ in the store for ten minutes.",
+    "options": [
+      "try it out",
+      "try it on",
+      "try out it"
+    ],
+    "answer": "try it out",
+    "why": "Try out berarti mencoba memakai sesuatu untuk mengetahui apakah cocok. Objeknya (object) kata ganti (pronoun) it, jadi letaknya di tengah: try it out.",
+    "whyWrong": {
+      "try it on": "Try on dipakai untuk pakaian, sepatu, atau aksesori yang dikenakan di badan. Kursi kantor tidak dikenakan.",
+      "try out it": "Kata kerja frasa (phrasal verb) ini bisa dipisah (separable), dan kata ganti (pronoun) it tidak bisa berada sesudah partikel (particle) out."
+    },
+    "context": "Di toko perabot: seorang penjual memberi saran kepada pelanggan."
+  },
+  {
+    "n": 13,
+    "h": "0cd1fa8ee7480cae",
+    "concept": "phrasalverbs",
+    "format": "MCQ",
+    "prompt": "We have forty names on the list, and we want to ____ to three before the interviews.",
+    "options": [
+      "narrow it down",
+      "write it down",
+      "slow it down"
+    ],
+    "answer": "narrow it down",
+    "why": "Daftarnya berisi empat puluh nama dan hasilnya tiga nama. Narrow berarti sempit; narrow down berarti mempersempit pilihan. Kata ganti (pronoun) it menunjuk daftar itu dan berada di tengah.",
+    "whyWrong": {
+      "write it down": "Write down berarti mencatat. Mencatat daftar tidak membuat empat puluh nama menjadi tiga (to three).",
+      "slow it down": "Slow down berarti membuat lebih lambat. Yang berubah di kalimat ini jumlah nama, bukan kecepatan."
+    },
+    "context": "Di bagian personalia: dua staf membahas daftar pelamar."
+  },
+  {
+    "n": 14,
+    "h": "6ddbec9b21a8ba98",
+    "concept": "phrasalverbs",
+    "format": "MCQ",
+    "prompt": "Before we work with a new supplier, our lawyers ____ a contract and send it to both sides.",
+    "options": [
+      "draw up",
+      "draw in",
+      "draw back"
+    ],
+    "answer": "draw up",
+    "why": "Pengacara membuat kontrak lalu mengirimnya. Draw up berarti menyusun dokumen resmi seperti kontrak atau rencana, sama dengan prepare.",
+    "whyWrong": {
+      "draw in": "Draw in berarti menarik orang agar datang, misalnya draw in customers. Kontrak bukan orang yang ditarik datang.",
+      "draw back": "Draw back berarti mundur atau menarik ke belakang. Itu tidak menghasilkan dokumen yang bisa dikirim."
+    },
+    "context": "Di firma hukum: seorang pegawai baru mempelajari cara kerja kantor."
+  },
+  {
+    "n": 15,
+    "h": "33316c4850279ec1",
+    "concept": "phrasalverbs",
+    "format": "MCQ",
+    "prompt": "Every month we ____ some money for repairs, so we have enough when a machine stops.",
+    "options": [
+      "set aside",
+      "set off",
+      "set back"
+    ],
+    "answer": "set aside",
+    "why": "Uangnya tidak dipakai sekarang, tetapi tersedia saat mesin berhenti. Set aside berarti menyisihkan sesuatu untuk keperluan nanti. Aside berarti ke samping.",
+    "whyWrong": {
+      "set off": "Set off berarti berangkat atau memicu, misalnya set off an alarm. Uang untuk perbaikan (repairs) tidak dipicu.",
+      "set back": "Set back berarti membuat terlambat atau menghambat. Uang tidak bisa dibuat terlambat di kalimat ini."
+    },
+    "context": "Di bengkel kayu: pemilik usaha berbicara tentang keuangan."
+  },
+  {
+    "n": 16,
+    "h": "610abcbc231c615d",
+    "concept": "phrasalverbs",
+    "format": "MCQ",
+    "prompt": "The office is next to a train station, but the rent is low, so the workers ____ the noise.",
+    "options": [
+      "put up with",
+      "come up with",
+      "catch up with"
+    ],
+    "answer": "put up with",
+    "why": "Bising itu tidak menyenangkan, tetapi sewanya murah, jadi para pekerja menerimanya. Put up with berarti menoleransi hal yang tidak menyenangkan, sama dengan tolerate.",
+    "whyWrong": {
+      "come up with": "Come up with berarti menemukan ide atau jawaban, misalnya come up with a plan. Bising (noise) bukan ide yang dicari.",
+      "catch up with": "Catch up with berarti menyusul orang atau hal yang sudah lebih dulu. Bising dari stasiun bukan sesuatu yang disusul."
+    },
+    "context": "Di kawasan stasiun: seorang pialang properti menceritakan sebuah gedung."
+  },
+  {
+    "n": 17,
+    "h": "8e931b5d9df10635",
+    "concept": "phrasalverbs",
+    "format": "MCQ",
+    "prompt": "Two drivers are ill this week, so it is easy to ____ with our deliveries.",
+    "options": [
+      "fall behind",
+      "fall for",
+      "fall off"
+    ],
+    "answer": "fall behind",
+    "why": "Sopirnya berkurang, jadi pengiriman mudah tertinggal dari jadwal. Fall behind with sesuatu berarti tertinggal atau terlambat mengerjakannya. Behind berarti di belakang.",
+    "whyWrong": {
+      "fall for": "Fall for berarti tertipu atau jatuh hati, dan langsung diikuti objek (object), misalnya fall for a trick. Susunan fall for with tidak terbentuk.",
+      "fall off": "Fall off berarti jatuh dari sesuatu atau menurun. Orang yang mengurus pengiriman tidak fall off with pekerjaannya."
+    },
+    "context": "Di perusahaan kurir: seorang koordinator menjelaskan keadaan minggu ini."
+  },
+  {
+    "n": 18,
+    "h": "8b23ebe8a78e800d",
+    "concept": "phrasalverbs",
+    "format": "MCQ",
+    "prompt": "The hotel looks beautiful in the photos, but the small, dark rooms do not ____ our expectations.",
+    "options": [
+      "live up to",
+      "look up to",
+      "get around to"
+    ],
+    "answer": "live up to",
+    "why": "Fotonya indah, tetapi kamarnya kecil dan gelap, jadi kenyataan tidak setinggi harapan. Live up to expectations berarti memenuhi harapan, sama dengan meet expectations.",
+    "whyWrong": {
+      "look up to": "Look up to berarti mengagumi seseorang. Subjeknya (subject) di sini rooms, dan kamar tidak bisa mengagumi.",
+      "get around to": "Get around to berarti akhirnya sempat mengerjakan sesuatu, misalnya get around to cleaning. Expectations bukan tugas yang dikerjakan kamar."
+    },
+    "context": "Di agen perjalanan: seorang staf membaca ulasan dari pelanggan."
+  },
+  {
+    "n": 19,
+    "h": "94b8636b9b2e7be2",
+    "concept": "phrasalverbs",
+    "format": "MCQ",
+    "prompt": "Busy managers often put off ____ difficult decisions until the last day.",
+    "options": [
+      "making",
+      "to make",
+      "make"
+    ],
+    "answer": "making",
+    "why": "Put off berarti menunda, dan yang ditunda di sini sebuah kegiatan. Ungkapan put off diikuti kata benda (noun), misalnya put off the meeting, atau kegiatan dalam bentuk -ing (gerund), yaitu put off making decisions.",
+    "whyWrong": {
+      "to make": "To + bentuk dasar (base form) cocok sesudah kata kerja (verb) seperti plan atau decide, misalnya plan to make. Put off tidak memakai pola itu.",
+      "make": "Make adalah bentuk dasar (base form). Bentuk ini cocok sesudah kata seperti can atau will, misalnya can make, tetapi tidak bisa langsung mengikuti put off."
+    },
+    "context": "Di seminar kepemimpinan: pembicara membahas kebiasaan di kantor."
+  },
+  {
+    "n": 20,
+    "h": "4e8a5693d739203f",
+    "concept": "phrasalverbs",
+    "format": "MCQ",
+    "prompt": "The technician tests the cable first because she wants to ____ a power problem before she opens the machine.",
+    "options": [
+      "rule out",
+      "rule over",
+      "run out of"
+    ],
+    "answer": "rule out",
+    "why": "Kabelnya diuji dulu supaya teknisi tahu bahwa listrik bukan penyebabnya. Rule out berarti menyingkirkan sebuah kemungkinan.",
+    "whyWrong": {
+      "rule over": "Rule over berarti memerintah sebuah wilayah atau rakyat. Masalah listrik (a power problem) bukan wilayah yang diperintah.",
+      "run out of": "Run out of berarti kehabisan persediaan, misalnya run out of ink. Teknisi tidak punya persediaan masalah listrik."
+    },
+    "context": "Di ruang server: seorang teknisi menjelaskan langkah kerjanya."
+  },
+  {
+    "n": 21,
+    "h": "5ae16cdff3cd4e80",
+    "concept": "phrasalverbs",
+    "format": "MCQ",
+    "prompt": "Which word is closest in meaning to \"wrap up\"? \"We want to wrap up the talks by noon and then have lunch.\"",
+    "options": [
+      "finish",
+      "record",
+      "begin"
+    ],
+    "answer": "finish",
+    "why": "Wrap up secara harfiah berarti membungkus. Untuk pembicaraan (talks), artinya menyelesaikan, seperti memberi bungkus terakhir pada sebuah paket. Sesudah itu mereka makan siang.",
+    "whyWrong": {
+      "record": "Record berarti merekam atau mencatat. Batas waktu by noon dan rencana makan siang tidak menunjukkan perekaman.",
+      "begin": "Begin berarti memulai. Bila pembicaraan baru dimulai menjelang siang, tidak ada waktu untuk and then have lunch."
+    },
+    "context": "Di ruang konferensi: ketua rapat menyampaikan jadwal pagi."
+  },
+  {
+    "n": 22,
+    "h": "951d0cab1e1a055f",
+    "concept": "phrasalverbs",
+    "format": "MCQ",
+    "prompt": "Which word is closest in meaning to \"do away with\"? \"Customers dislike the monthly fee, so the bank plans to do away with it.\"",
+    "options": [
+      "eliminate",
+      "collect",
+      "increase"
+    ],
+    "answer": "eliminate",
+    "why": "Pelanggan tidak suka biaya bulanan itu, jadi bank berencana menghapusnya. Do away with berarti menghapus atau meniadakan, dan padanan resminya eliminate.",
+    "whyWrong": {
+      "collect": "Collect berarti memungut. Bank yang tetap memungut biaya itu tidak menjawab keluhan pelanggan (customers dislike).",
+      "increase": "Increase berarti menaikkan. Biaya yang naik membuat pelanggan makin tidak suka, jadi tidak cocok dengan so."
+    },
+    "context": "Di bank: seorang pegawai membaca berita tentang layanan baru."
+  },
+  {
+    "n": 23,
+    "h": "1fd0d4b5be4e927a",
+    "concept": "phrasalverbs",
+    "format": "MCQ",
+    "prompt": "With the new machine, we plan to ____ production from 300 to 500 boxes an hour.",
+    "options": [
+      "speed up",
+      "slow down",
+      "hold up"
+    ],
+    "answer": "speed up",
+    "why": "Jumlah kotak per jam naik dari 300 ke 500, jadi pekerjaannya makin cepat. Speed berarti kecepatan, dan speed up berarti mempercepat.",
+    "whyWrong": {
+      "slow down": "Slow down berarti memperlambat. Angka di kalimat ini naik dari 300 ke 500, bukan turun.",
+      "hold up": "Hold up berarti menghambat atau membuat terlambat. Mesin baru yang menghasilkan 500 kotak per jam tidak menghambat."
+    },
+    "context": "Di pabrik kardus: manajer pabrik memaparkan rencana tahun depan."
+  },
+  {
+    "n": 24,
+    "h": "26bb9dfc6905f45c",
+    "concept": "phrasalverbs",
+    "format": "MCQ",
+    "prompt": "Heavy snow often ____ the trains, so many passengers arrive an hour late.",
+    "options": [
+      "holds up",
+      "looks up",
+      "picks up"
+    ],
+    "answer": "holds up",
+    "why": "Penumpang tiba satu jam terlambat karena keretanya tertahan salju. Hold up di sini berarti menghambat atau membuat terlambat, sama dengan delay.",
+    "whyWrong": {
+      "looks up": "Look up berarti mencari informasi, misalnya look up a train time. Salju tidak bisa mencari informasi.",
+      "picks up": "Pick up berarti menjemput atau mengambil. Salju tidak menjemput kereta, dan itu tidak menjelaskan arrive an hour late."
+    },
+    "context": "Di stasiun kereta: seorang petugas menjawab pertanyaan wartawan."
+  },
+  {
+    "n": 25,
+    "h": "a251721ba1c075b7",
+    "concept": "phrasalverbs",
+    "format": "MCQ",
+    "prompt": "The flight, the hotel, and the meals ____ about $900 per person.",
+    "options": [
+      "come to",
+      "come across",
+      "come up with"
+    ],
+    "answer": "come to",
+    "why": "Tiga biaya digabung dan hasilnya sekitar $900. Come to + jumlah uang berarti berjumlah atau totalnya, sama dengan total.",
+    "whyWrong": {
+      "come across": "Come across berarti menemukan sesuatu secara kebetulan. Penerbangan, hotel, dan makanan tidak menemukan uang.",
+      "come up with": "Come up with berarti menemukan ide atau menyediakan uang, dan pelakunya orang. Subjek (subject) di sini tiga jenis biaya."
+    },
+    "context": "Di agen wisata: seorang staf menghitung harga paket."
+  },
+  {
+    "n": 26,
+    "h": "e4b9ed5e085f7fdb",
+    "concept": "phrasalverbs",
+    "format": "MCQ",
+    "prompt": "Many users say the manual is hard to follow. When we read it again, it ____ that page 4 is missing.",
+    "options": [
+      "turns out",
+      "finds out",
+      "points out"
+    ],
+    "answer": "turns out",
+    "why": "Mereka membaca ulang buku panduan dan baru mengetahui kenyataannya: halaman 4 tidak ada. It turns out that berarti ternyata.",
+    "whyWrong": {
+      "finds out": "Find out berarti mengetahui, dan pelakunya orang, misalnya we find out that. It di sini tidak menunjuk orang.",
+      "points out": "Point out berarti menunjukkan sesuatu kepada orang lain. Dengan it sebagai buku panduan, kalimatnya berarti buku itu sendiri memberi tahu pembaca bahwa halamannya hilang, dan itu tidak masuk akal untuk halaman yang tidak sengaja hilang."
+    },
+    "context": "Di perusahaan elektronik: tim layanan pelanggan membahas keluhan."
+  },
+  {
+    "n": 27,
+    "h": "5c4025268d7defef",
+    "concept": "phrasalverbs",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: rekanmu mendapat tawaran, dan kamu menyarankan ia mempertimbangkannya dulu.",
+    "options": [
+      "Please think it over before Friday.",
+      "Please think over it before Friday.",
+      "Please think it about before Friday."
+    ],
+    "answer": "Please think it over before Friday.",
+    "why": "Think over berarti mempertimbangkan dan bisa dipisah (separable). Objeknya (object) kata ganti (pronoun) it, jadi it berada di antara think dan over.",
+    "whyWrong": {
+      "Please think over it before Friday.": "Kata ganti (pronoun) it diletakkan sesudah over. Pada kata kerja frasa (phrasal verb) yang bisa dipisah, posisi itu tidak dipakai untuk kata ganti.",
+      "Please think it about before Friday.": "About adalah kata depan (preposition), dan benda yang dipikirkan seharusnya berada sesudahnya, bukan sebelumnya."
+    },
+    "context": "Di kantor arsitek: dua rekan berbicara saat istirahat."
+  },
+  {
+    "n": 28,
+    "h": "d6eb7aa955caec84",
+    "concept": "phrasalverbs",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: kamu sering berpapasan dengan direktur di lift.",
+    "options": [
+      "I often run into the director in the elevator.",
+      "I often run the director into in the elevator.",
+      "I often run out of the director in the elevator."
+    ],
+    "answer": "I often run into the director in the elevator.",
+    "why": "Run into seseorang berarti bertemu tanpa rencana. Kata kerja frasa (phrasal verb) ini tidak bisa dipisah (inseparable), jadi the director berada sesudah into.",
+    "whyWrong": {
+      "I often run the director into in the elevator.": "The director diletakkan di antara run dan into, padahal run into tidak bisa dipisah (inseparable).",
+      "I often run out of the director in the elevator.": "Run out of berarti kehabisan persediaan, misalnya run out of ink. Direktur bukan persediaan."
+    },
+    "context": "Di gedung perkantoran: seorang pegawai baru bercerita kepada temannya."
+  },
+  {
+    "n": 29,
+    "h": "bb0653626f8ed5eb",
+    "concept": "phrasalverbs",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: hubungan kerja Dana dengan manajer barunya baik.",
+    "options": [
+      "Dana gets along with the new manager.",
+      "Dana gets along the new manager.",
+      "Dana gets the new manager along with."
+    ],
+    "answer": "Dana gets along with the new manager.",
+    "why": "Get along with seseorang berarti punya hubungan yang baik dengan orang itu. Tiga kata itu berurutan, lalu orangnya disebut sesudah with.",
+    "whyWrong": {
+      "Dana gets along the new manager.": "Along langsung diikuti orang. Tanpa kata depan (preposition) penghubung, kalimat ini tidak menyatakan hubungan Dana dengan orang itu.",
+      "Dana gets the new manager along with.": "The new manager dipindah ke tengah sehingga with menggantung di akhir tanpa orang sesudahnya."
+    },
+    "context": "Di studio desain: seorang kepala tim menulis catatan evaluasi."
+  },
+  {
+    "n": 30,
+    "h": "a6b0d80bf4d934ab",
+    "concept": "phrasalverbs",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: perusahaan ingin mengurangi pengeluaran untuk perjalanan.",
+    "options": [
+      "We want to cut back on travel this year.",
+      "We want to cut back travel on this year.",
+      "We want to cut on back travel this year."
+    ],
+    "answer": "We want to cut back on travel this year.",
+    "why": "Cut back on sesuatu berarti mengurangi pemakaian atau pengeluaran untuk hal itu. Hal yang dikurangi, travel, berada sesudah on.",
+    "whyWrong": {
+      "We want to cut back travel on this year.": "Kata on terpisah dari cut back dan menempel pada this year. This year biasanya dipakai tanpa kata depan (preposition).",
+      "We want to cut on back travel this year.": "Urutan on back terbalik, sehingga back tampak seperti menjelaskan travel."
+    },
+    "context": "Di perusahaan konsultan: bagian keuangan menyiapkan anggaran."
+  },
+  {
+    "n": 31,
+    "h": "0129ea6aa3a16015",
+    "concept": "phrasalverbs",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: kartu tamu ada di mejamu, dan setiap pengunjung perlu mendapat satu.",
+    "options": [
+      "Please give them out at the front door.",
+      "Please give out them at the front door.",
+      "Please give them up at the front door."
+    ],
+    "answer": "Please give them out at the front door.",
+    "why": "Give out berarti membagikan. Kartu tamu disebut dengan kata ganti (pronoun) them, jadi them berada di tengah: give them out.",
+    "whyWrong": {
+      "Please give out them at the front door.": "Kata ganti (pronoun) them berada sesudah partikel (particle) out. Untuk kata benda (noun) posisi itu boleh, misalnya give out the cards, tetapi tidak untuk them.",
+      "Please give them up at the front door.": "Give up berarti menyerah atau melepaskan milik sendiri. Kartu tamu di posisi ini bukan milik yang harus direlakan resepsionis."
+    },
+    "context": "Di pusat konferensi: seorang koordinator menulis pesan kepada resepsionis."
+  },
+  {
+    "n": 32,
+    "h": "7c35cfb16651f308",
+    "concept": "phrasalverbs",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: kursi lama sudah rusak, dan kantor tidak mau menyimpannya lagi.",
+    "options": [
+      "The old chairs are broken, so we want to get rid of them.",
+      "The old chairs are broken, so we want to get rid them of.",
+      "The old chairs are broken, so we want to get them rid of."
+    ],
+    "answer": "The old chairs are broken, so we want to get rid of them.",
+    "why": "Get rid of adalah ungkapan tetap tiga kata yang berarti membuang atau menyingkirkan. Of adalah kata depan (preposition), jadi kata ganti (pronoun) them berada sesudahnya.",
+    "whyWrong": {
+      "The old chairs are broken, so we want to get rid them of.": "Them menyela di antara rid dan of. Akibatnya kata depan (preposition) of berada di akhir tanpa benda sesudahnya.",
+      "The old chairs are broken, so we want to get them rid of.": "Aturan kata ganti (pronoun) di tengah berlaku untuk pasangan seperti throw away. Ungkapan ini diakhiri kata depan (preposition), jadi tidak bisa dibelah seperti itu."
+    },
+    "context": "Di kantor penerbit: seorang staf urusan umum menulis usulan."
+  },
+  {
+    "n": 33,
+    "h": "54acfb11890abeab",
+    "concept": "phrasalverbs",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang artinya sama dengan \"Mr. Reed mentions the budget at every meeting.\"?",
+    "options": [
+      "Mr. Reed brings up the budget at every meeting.",
+      "Mr. Reed brings down the budget at every meeting.",
+      "Mr. Reed brings back the budget at every meeting."
+    ],
+    "answer": "Mr. Reed brings up the budget at every meeting.",
+    "why": "Mention berarti menyebut sesuatu dalam pembicaraan. Bring up a topic berarti mengangkat atau menyebut sebuah topik, jadi artinya sama.",
+    "whyWrong": {
+      "Mr. Reed brings down the budget at every meeting.": "Bring down berarti menurunkan. Kalimat ini berkata anggarannya jadi lebih kecil, padahal mentions berbicara tentang menyebut.",
+      "Mr. Reed brings back the budget at every meeting.": "Bring back berarti mengembalikan atau membawa kembali. Kata mentions tidak memuat arti mengembalikan."
+    },
+    "context": "Di dewan kota: seorang notulis meringkas kebiasaan para anggota."
+  },
+  {
+    "n": 34,
+    "h": "a46f3802b67de6a3",
+    "concept": "phrasalverbs",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"The hotel offers a free breakfast to make up of the noise.\"",
+    "options": [
+      "of",
+      "offers",
+      "a free breakfast",
+      "the noise"
+    ],
+    "answer": "of",
+    "why": "Hotel memberi sarapan gratis sebagai ganti rasa tidak nyaman karena bising. Arti mengganti kerugian atau menebus dibentuk oleh make up for, jadi of diganti for: make up for the noise.",
+    "whyWrong": {
+      "offers": "Offers (menawarkan) memakai -s karena subjeknya (subject) the hotel, tunggal (singular). Bentuk ini sudah tepat.",
+      "a free breakfast": "A free breakfast (sarapan gratis) adalah hal yang ditawarkan. Artikel (article) a wajar sebelum free.",
+      "the noise": "The noise (bising itu) adalah hal yang mengganggu tamu, dan the menunjuk bising yang sudah diketahui."
+    },
+    "context": "Di hotel dekat bandara: manajer menulis kebijakan untuk tamu."
+  },
+  {
+    "n": 35,
+    "h": "e1595c5d8b763093",
+    "concept": "phrasalverbs",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"Our guides stick on the schedule, so the tours end on time.\"",
+    "options": [
+      "on",
+      "Our guides",
+      "the tours",
+      "so"
+    ],
+    "answer": "on",
+    "why": "Tur selesai tepat waktu karena pemandunya mengikuti jadwal. Tetap mengikuti rencana atau jadwal disebut stick to, jadi on sesudah stick diganti to: stick to the schedule.",
+    "whyWrong": {
+      "Our guides": "Our guides (para pemandu kami) adalah subjek (subject) jamak (plural), cocok dengan stick tanpa -s.",
+      "the tours": "The tours (tur itu) adalah subjek (subject) bagian kedua, dan bentuk jamak (plural) ini cocok dengan end.",
+      "so": "So (jadi) menghubungkan sebab dan akibat, dan akibatnya di sini tur selesai pada waktunya."
+    },
+    "context": "Di biro wisata: pemilik usaha menulis teks untuk brosur."
+  },
+  {
+    "n": 36,
+    "h": "2d209a26a1c15965",
+    "concept": "phrasalverbs",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"The samples are heavy, so please put down them on this table.\"",
+    "options": [
+      "put down them",
+      "The samples",
+      "heavy",
+      "on this table"
+    ],
+    "answer": "put down them",
+    "why": "Put down berarti meletakkan dan bisa dipisah (separable). Objeknya (object) kata ganti (pronoun) them, jadi letaknya di tengah: put them down.",
+    "whyWrong": {
+      "The samples": "The samples (contoh barang itu) adalah subjek (subject) jamak (plural), cocok dengan are.",
+      "heavy": "Heavy (berat) adalah kata sifat (adjective) sesudah are dan menjelaskan contoh barang itu.",
+      "on this table": "On this table (di atas meja ini) menunjukkan tempat, dan on tepat untuk permukaan meja."
+    },
+    "context": "Di gudang tekstil: seorang staf menerima kiriman dari pemasok."
+  },
+  {
+    "n": 37,
+    "h": "a977b3c23c45ccad",
+    "concept": "phrasalverbs",
+    "format": "TYPE",
+    "prompt": "Ketik partikel (particle) yang hilang, dua huruf: We use ____ all the ink in one week, so we buy more every Monday. (finish completely)",
+    "answer": "up",
+    "why": "Use berarti memakai. Dengan partikel (particle) up, artinya menjadi memakai sampai habis: use up all the ink. Karena tintanya habis, mereka membeli lagi tiap Senin.",
+    "context": "Di kantor notaris: seorang staf menjelaskan kebutuhan alat tulis."
+  },
+  {
+    "n": 38,
+    "h": "4d64e0e5046ef813",
+    "concept": "phrasalverbs",
+    "format": "TYPE",
+    "prompt": "Ketik partikel (particle) yang hilang, tiga huruf: Sales are low this month, and we want to find ____ the reason. (discover)",
+    "answer": "out",
+    "why": "Find berarti menemukan, biasanya benda atau orang. Find out berarti mencari tahu informasi atau fakta, di sini alasan penjualan rendah.",
+    "context": "Di toko pakaian: pemilik toko berbicara dengan bagian pemasaran."
+  }
+]

@@ -1,0 +1,651 @@
+[
+  {
+    "n": 1,
+    "h": "280f102360145239",
+    "concept": "prepositions",
+    "format": "WHY",
+    "prompt": "Kenapa \"The shop opens at 8:30\" dan bukan \"The shop opens on 8:30\"?",
+    "options": [
+      "Karena 8:30 adalah jam, dan jam memakai at",
+      "Karena at dipakai untuk semua keterangan waktu",
+      "Karena on dipakai untuk tempat saja"
+    ],
+    "answer": "Karena 8:30 adalah jam, dan jam memakai at",
+    "why": "Bandingkan \"at 8:30\" dengan \"on Monday\". 8:30 adalah satu titik di jam, sedangkan Monday adalah satu hari penuh. Untuk titik jam, kata depan (preposition) yang dipakai adalah at.",
+    "whyWrong": {
+      "Karena at dipakai untuk semua keterangan waktu": "Tidak semua keterangan waktu memakai at. Contohnya nama bulan: \"in July\", bukan \"at July\".",
+      "Karena on dipakai untuk tempat saja": "On juga dipakai untuk waktu, misalnya \"on Monday\"."
+    },
+    "context": "Di pusat perbelanjaan: seorang pegawai baru membaca papan di pintu toko."
+  },
+  {
+    "n": 2,
+    "h": "270164b4bd96cb48",
+    "concept": "prepositions",
+    "format": "WHY",
+    "prompt": "Kenapa \"The training starts on Tuesday\" dan bukan \"The training starts in Tuesday\"?",
+    "options": [
+      "Karena Tuesday adalah nama hari, dan nama hari memakai on",
+      "Karena in dipakai untuk tempat saja",
+      "Karena Tuesday adalah nama bulan"
+    ],
+    "answer": "Karena Tuesday adalah nama hari, dan nama hari memakai on",
+    "why": "Bandingkan \"in March\" dengan \"on Tuesday\". March adalah masa yang panjang, sedangkan Tuesday adalah satu hari. Untuk satu hari, kata depan (preposition) yang dipakai adalah on.",
+    "whyWrong": {
+      "Karena in dipakai untuk tempat saja": "In juga dipakai untuk waktu, misalnya \"in March\" atau \"in 2020\".",
+      "Karena Tuesday adalah nama bulan": "Tuesday berarti Selasa, jadi kata itu bukan nama bulan seperti March atau July."
+    },
+    "context": "Di ruang pelatihan: seorang peserta mencatat jadwal kelasnya."
+  },
+  {
+    "n": 3,
+    "h": "6e46981f04b1630a",
+    "concept": "prepositions",
+    "format": "WHY",
+    "prompt": "Kenapa \"The hotel is busy in August\" dan bukan \"The hotel is busy on August\"?",
+    "options": [
+      "Karena August adalah nama bulan, dan nama bulan memakai in",
+      "Karena August adalah satu tanggal tertentu",
+      "Karena in dipakai untuk semua nama hari"
+    ],
+    "answer": "Karena August adalah nama bulan, dan nama bulan memakai in",
+    "why": "Bandingkan \"on August 5\" dengan \"in August\". Yang pertama menunjuk satu hari, yang kedua menunjuk masa sebulan. Untuk masa sepanjang bulan, kata depan (preposition) yang dipakai adalah in.",
+    "whyWrong": {
+      "Karena August adalah satu tanggal tertentu": "August tanpa angka mencakup sekitar empat minggu, bukan satu tanggal seperti August 5.",
+      "Karena in dipakai untuk semua nama hari": "Nama hari tidak memakai in. Orang mengatakan \"on Monday\", bukan \"in Monday\"."
+    },
+    "context": "Di meja resepsionis hotel: dua pegawai membicarakan musim liburan."
+  },
+  {
+    "n": 4,
+    "h": "4f0ffbd4db0ffc7d",
+    "concept": "prepositions",
+    "format": "WHY",
+    "prompt": "Kenapa \"Ms. Tanaka flew to Osaka\" dan bukan \"Ms. Tanaka flew at Osaka\"?",
+    "options": [
+      "Karena Osaka adalah tujuan gerak, dan to menunjukkan arah ke tujuan",
+      "Karena at dipakai untuk nama orang saja",
+      "Karena to berarti berada di dalam kota"
+    ],
+    "answer": "Karena Osaka adalah tujuan gerak, dan to menunjukkan arah ke tujuan",
+    "why": "Bandingkan \"She is at the airport\" dengan \"She flew to Osaka\". Kalimat pertama menyebut posisi yang diam, kalimat kedua menyebut perpindahan. Kata depan (preposition) to menghubungkan gerak dengan tujuannya.",
+    "whyWrong": {
+      "Karena at dipakai untuk nama orang saja": "At lazim dipakai bersama tempat dan jam, misalnya \"at the station\" dan \"at 9:00\".",
+      "Karena to berarti berada di dalam kota": "Makna \"berada di dalam\" dinyatakan oleh in, misalnya \"She lives in Osaka\", bukan oleh to."
+    },
+    "context": "Di kantor perusahaan dagang: seorang staf menulis laporan perjalanan dinas."
+  },
+  {
+    "n": 5,
+    "h": "51d2039892933b3e",
+    "concept": "prepositions",
+    "format": "WHY",
+    "prompt": "Kenapa \"The café is between the bank and the museum\" dan bukan \"The café is between the bank or the museum\"?",
+    "options": [
+      "Karena between menyebut dua batas sekaligus, dan keduanya disambung dengan and",
+      "Karena or dipakai untuk nama orang saja",
+      "Karena between berarti salah satu dari dua tempat"
+    ],
+    "answer": "Karena between menyebut dua batas sekaligus, dan keduanya disambung dengan and",
+    "why": "Bandingkan \"Go to the bank or the museum\" dengan \"between the bank and the museum\". Yang pertama memilih satu tempat, yang kedua membutuhkan dua tempat bersama-sama. Karena itu pasangan kata depan (preposition) between adalah and.",
+    "whyWrong": {
+      "Karena or dipakai untuk nama orang saja": "Or menyatakan pilihan dan bisa dipakai untuk benda juga, misalnya \"tea or coffee\".",
+      "Karena between berarti salah satu dari dua tempat": "Between berarti di antara, jadi maknanya bukan memilih satu tempat."
+    },
+    "context": "Di pusat informasi turis: seorang petugas menunjuk peta kota."
+  },
+  {
+    "n": 6,
+    "h": "1015424321e2ac34",
+    "concept": "prepositions",
+    "format": "WHY",
+    "prompt": "Kenapa \"The sale begins on March 5\" memakai on, padahal \"in March\" memakai in?",
+    "options": [
+      "Karena March 5 menunjuk satu tanggal tertentu",
+      "Karena setiap nama bulan memakai on",
+      "Karena angka 5 menunjukkan jam"
+    ],
+    "answer": "Karena March 5 menunjuk satu tanggal tertentu",
+    "why": "Bandingkan \"in March\" dengan \"on March 5\". Begitu ada angka tanggal, yang ditunjuk menjadi satu hari saja. Kata depan (preposition) untuk satu hari adalah on.",
+    "whyWrong": {
+      "Karena setiap nama bulan memakai on": "Nama bulan yang berdiri sendiri tidak memakai on. Contohnya \"in March\" di soal ini.",
+      "Karena angka 5 menunjukkan jam": "Angka 5 di sini menunjukkan tanggal, bukan pukul lima."
+    },
+    "context": "Di toko pakaian: seorang penyelia menyiapkan papan promosi."
+  },
+  {
+    "n": 7,
+    "h": "ee5ede8e86a62334",
+    "concept": "prepositions",
+    "format": "WHY",
+    "prompt": "Kenapa \"Sales are below the average\" dan bukan \"Sales are below than the average\"?",
+    "options": [
+      "Karena below langsung diikuti pembandingnya, tanpa than",
+      "Karena than dipakai untuk orang saja",
+      "Karena average adalah kata kerja (verb)"
+    ],
+    "answer": "Karena below langsung diikuti pembandingnya, tanpa than",
+    "why": "Bandingkan \"Sales are lower than the average\" dengan \"Sales are below the average\". Lower adalah bentuk perbandingan (comparative), jadi ia butuh than. Below adalah kata depan (preposition) yang sudah memuat arti \"lebih rendah dari\", jadi angka atau tingkatnya langsung menyusul.",
+    "whyWrong": {
+      "Karena than dipakai untuk orang saja": "Than juga dipakai untuk benda dan angka, misalnya \"lower than 50\".",
+      "Karena average adalah kata kerja (verb)": "The average di sini berarti rata-rata, jadi kata itu adalah kata benda (noun)."
+    },
+    "context": "Di rapat bulanan: seorang manajer menunjukkan grafik penjualan."
+  },
+  {
+    "n": 8,
+    "h": "aa4c48fcdf1a13be",
+    "concept": "prepositions",
+    "format": "WHY",
+    "prompt": "Kenapa \"The cable is under the carpet\" dan bukan \"The cable is under of the carpet\"?",
+    "options": [
+      "Karena under langsung diikuti bendanya, tanpa of",
+      "Karena of dipakai untuk orang saja",
+      "Karena carpet adalah kata kerja (verb)"
+    ],
+    "answer": "Karena under langsung diikuti bendanya, tanpa of",
+    "why": "Bandingkan \"in front of the carpet\" dengan \"under the carpet\". Ungkapan in front memang membawa of, tetapi under sudah lengkap sebagai kata depan (preposition), jadi bendanya langsung menyusul.",
+    "whyWrong": {
+      "Karena of dipakai untuk orang saja": "Of juga dipakai untuk benda, misalnya \"the color of the carpet\".",
+      "Karena carpet adalah kata kerja (verb)": "Carpet di sini berarti karpet, jadi kata itu adalah kata benda (noun)."
+    },
+    "context": "Di ruang rapat: seorang teknisi memasang proyektor."
+  },
+  {
+    "n": 9,
+    "h": "5fdb580ae7c182a0",
+    "concept": "prepositions",
+    "format": "WHY",
+    "prompt": "Kenapa \"The museum stays open until 9 p.m.\" dan bukan \"The museum stays open by 9 p.m.\"?",
+    "options": [
+      "Karena until menunjukkan keadaan yang berlangsung terus sampai jam itu",
+      "Karena by dipakai untuk nama hari saja",
+      "Karena until berarti mulai dari jam itu"
+    ],
+    "answer": "Karena until menunjukkan keadaan yang berlangsung terus sampai jam itu",
+    "why": "Bandingkan \"Finish the report by 9 p.m.\" dengan \"The museum stays open until 9 p.m.\" Kalimat pertama memberi tenggat (deadline), kalimat kedua menceritakan keadaan buka yang terus berjalan. Kata depan (preposition) until cocok dengan stays open.",
+    "whyWrong": {
+      "Karena by dipakai untuk nama hari saja": "By bisa dipakai bersama jam juga, misalnya \"Please finish the report by 5 p.m.\"",
+      "Karena until berarti mulai dari jam itu": "Titik mulai dinyatakan dengan from, misalnya \"from 9 a.m.\", bukan dengan until."
+    },
+    "context": "Di museum kota: seorang pemandu menjawab pertanyaan pengunjung."
+  },
+  {
+    "n": 10,
+    "h": "8c4a46d4866499dd",
+    "concept": "prepositions",
+    "format": "WHY",
+    "prompt": "Kenapa \"We met the client at the airport\" dan bukan \"We met the client on the airport\"?",
+    "options": [
+      "Karena at menunjuk airport sebagai titik tempat pertemuan",
+      "Karena at menunjukkan permukaan airport",
+      "Karena at berarti menuju airport"
+    ],
+    "answer": "Karena at menunjuk airport sebagai titik tempat pertemuan",
+    "why": "Bandingkan \"The cup is on the table\" dengan \"We met at the airport\". Cangkir menempel di permukaan meja, sedangkan airport di sini adalah lokasi kejadian. Kata depan (preposition) at dipakai untuk lokasi seperti itu.",
+    "whyWrong": {
+      "Karena at menunjukkan permukaan airport": "Permukaan dinyatakan dengan on, misalnya \"on the table\", bukan dengan at.",
+      "Karena at berarti menuju airport": "Arah gerak dinyatakan dengan to, misalnya \"We drove to the airport\", bukan dengan at."
+    },
+    "context": "Di kantor konsultan: seorang staf menceritakan kunjungan kliennya."
+  },
+  {
+    "n": 11,
+    "h": "0de479e29feb9a57",
+    "concept": "prepositions",
+    "format": "WHY",
+    "prompt": "Kenapa \"The bus went through the tunnel\" dan bukan \"The bus went between the tunnel\"?",
+    "options": [
+      "Karena through berarti masuk di satu ujung dan keluar di ujung lain",
+      "Karena between berarti di bawah",
+      "Karena through berarti berhenti di tengah tunnel"
+    ],
+    "answer": "Karena through berarti masuk di satu ujung dan keluar di ujung lain",
+    "why": "Bandingkan \"between the bank and the hotel\" dengan \"through the tunnel\". Between membutuhkan dua hal sebagai batas, sedangkan di sini ada satu terowongan yang dilewati bagian dalamnya. Kata depan (preposition) untuk gerak seperti itu adalah through.",
+    "whyWrong": {
+      "Karena between berarti di bawah": "Between berarti di antara, bukan di bawah. Arti di bawah dinyatakan oleh under.",
+      "Karena through berarti berhenti di tengah tunnel": "Through menggambarkan gerak, dan kata went juga menunjukkan bus itu berjalan, bukan berhenti."
+    },
+    "context": "Di bus antarkota: seorang sopir menceritakan rutenya."
+  },
+  {
+    "n": 12,
+    "h": "4dbea23890690c12",
+    "concept": "prepositions",
+    "format": "WHY",
+    "prompt": "Kenapa \"The team meets on Monday morning\" memakai on, padahal \"The team meets in the morning\" memakai in?",
+    "options": [
+      "Karena ada nama hari, dan nama hari itu menentukan pilihan on",
+      "Karena morning sendirian memakai on",
+      "Karena Monday morning lebih lama dari satu hari"
+    ],
+    "answer": "Karena ada nama hari, dan nama hari itu menentukan pilihan on",
+    "why": "Bandingkan \"in the morning\" dengan \"on Monday morning\". Yang pertama menyebut bagian hari secara umum, yang kedua menyebut pagi di satu hari tertentu. Begitu harinya disebut, kata depan (preposition) mengikuti hari itu, yaitu on.",
+    "whyWrong": {
+      "Karena morning sendirian memakai on": "Bila hari atau tanggalnya tidak disebut, morning umumnya tidak memakai on. Contohnya \"in the morning\" di soal ini, yang menyebut pagi secara umum.",
+      "Karena Monday morning lebih lama dari satu hari": "Monday morning berarti Senin pagi, jadi lamanya kurang dari satu hari."
+    },
+    "context": "Di kantor desain: seorang anggota tim menyusun kalender kerja."
+  },
+  {
+    "n": 13,
+    "h": "dea8fe097f17db3d",
+    "concept": "prepositions",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"The bus leaves on noon.\"",
+    "options": [
+      "The bus",
+      "leaves",
+      "on",
+      "noon"
+    ],
+    "answer": "on",
+    "why": "Bandingkan \"on Monday\" dengan \"at noon\". Monday adalah satu hari, sedangkan noon adalah satu titik waktu seperti jam. Untuk titik waktu, kata depan (preposition) yang benar adalah at: \"The bus leaves at noon.\"",
+    "whyWrong": {
+      "The bus": "\"The bus\" benar sebagai subjek (subject), yaitu benda yang berangkat.",
+      "leaves": "\"leaves\" benar karena the bus tunggal (singular), jadi kata kerjanya (verb) berakhiran -s.",
+      "noon": "\"noon\" benar dan berarti pukul dua belas siang."
+    },
+    "context": "Di terminal: seorang penumpang membaca papan jadwal."
+  },
+  {
+    "n": 14,
+    "h": "2fb5fd02962f32cf",
+    "concept": "prepositions",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"The new manager starts in Wednesday.\"",
+    "options": [
+      "The new manager",
+      "starts",
+      "in",
+      "Wednesday"
+    ],
+    "answer": "in",
+    "why": "Bandingkan \"in May\" dengan \"on Wednesday\". May adalah masa yang panjang, sedangkan Wednesday satu hari. Untuk nama hari, kata depan (preposition) yang benar adalah on: \"The new manager starts on Wednesday.\"",
+    "whyWrong": {
+      "The new manager": "\"The new manager\" benar sebagai subjek (subject) kalimat ini.",
+      "starts": "\"starts\" benar karena the new manager tunggal (singular), jadi kata kerjanya (verb) berakhiran -s.",
+      "Wednesday": "\"Wednesday\" benar sebagai nama hari dan ditulis dengan huruf besar."
+    },
+    "context": "Di bagian personalia: dua staf membicarakan rekan baru mereka."
+  },
+  {
+    "n": 15,
+    "h": "323e9a1f37346288",
+    "concept": "prepositions",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"The company poster is in the wall.\"",
+    "options": [
+      "The company poster",
+      "is",
+      "in",
+      "the wall"
+    ],
+    "answer": "in",
+    "why": "Bandingkan \"The pen is in the box\" dengan \"The poster is on the wall\". Pena berada di dalam kotak, sedangkan poster menempel di permukaan. Untuk permukaan, kata depan (preposition) yang benar adalah on.",
+    "whyWrong": {
+      "The company poster": "\"The company poster\" benar sebagai subjek (subject), yaitu benda yang dibicarakan.",
+      "is": "\"is\" benar karena the company poster tunggal (singular).",
+      "the wall": "\"the wall\" benar sebagai tempat poster itu terpasang."
+    },
+    "context": "Di lorong kantor: seorang karyawan menunjukkan hiasan baru kepada temannya."
+  },
+  {
+    "n": 16,
+    "h": "323a34b0be40ef1f",
+    "concept": "prepositions",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"The printer is in front the window.\"",
+    "options": [
+      "The printer",
+      "is",
+      "in front",
+      "the window"
+    ],
+    "answer": "in front",
+    "why": "Bandingkan \"behind the window\" dengan \"in front of the window\". Behind langsung diikuti benda, tetapi in front butuh of sebelum bendanya. Jadi kata depan (preposition) yang lengkap adalah in front of.",
+    "whyWrong": {
+      "The printer": "\"The printer\" benar sebagai subjek (subject) kalimat ini.",
+      "is": "\"is\" benar karena the printer tunggal (singular).",
+      "the window": "\"the window\" benar sebagai benda yang menjadi patokan letak."
+    },
+    "context": "Di ruang kerja: seorang staf memberi tahu rekannya letak sebuah mesin."
+  },
+  {
+    "n": 17,
+    "h": "371d2819f14476cb",
+    "concept": "prepositions",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"We have a big sale on December every year.\"",
+    "options": [
+      "We have",
+      "a big sale",
+      "on",
+      "December"
+    ],
+    "answer": "on",
+    "why": "Bandingkan \"on December 10\" dengan \"in December\". Yang pertama satu tanggal, yang kedua masa sebulan. Kalimat ini menyebut bulannya saja, jadi kata depan (preposition) yang benar adalah in.",
+    "whyWrong": {
+      "We have": "\"We have\" benar karena subjek (subject) we memakai have.",
+      "a big sale": "\"a big sale\" benar: satu acara obral, jadi memakai a.",
+      "December": "\"December\" benar sebagai nama bulan dan ditulis dengan huruf besar."
+    },
+    "context": "Di toko elektronik: pemilik toko berbincang dengan pemasoknya."
+  },
+  {
+    "n": 18,
+    "h": "e851f093463ddb59",
+    "concept": "prepositions",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"The number of guests grew from 50 at 80.\"",
+    "options": [
+      "The number of guests",
+      "grew",
+      "from 50",
+      "at"
+    ],
+    "answer": "at",
+    "why": "Bandingkan \"at 80 degrees\" dengan \"from 50 to 80\". Yang pertama menyebut satu titik yang diam, yang kedua menyebut perubahan dari angka awal ke angka akhir. Pasangan kata depan (preposition) from untuk angka akhir itu adalah to.",
+    "whyWrong": {
+      "The number of guests": "\"The number of guests\" benar sebagai subjek (subject), yaitu jumlah yang berubah.",
+      "grew": "\"grew\" benar sebagai bentuk lampau (simple past) dari grow yang berarti bertambah.",
+      "from 50": "\"from 50\" benar karena 50 adalah angka awalnya."
+    },
+    "context": "Di hotel: seorang staf membacakan laporan mingguan."
+  },
+  {
+    "n": 19,
+    "h": "42ad0cd54db75201",
+    "concept": "prepositions",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"The guests listen at music in the lobby.\"",
+    "options": [
+      "The guests",
+      "listen",
+      "at",
+      "music"
+    ],
+    "answer": "at",
+    "why": "Bandingkan \"look at the picture\" dengan \"listen to music\". Kata kerja (verb) look berpasangan dengan at, tetapi listen berpasangan dengan to. Jadi kata depan (preposition) di sini seharusnya to.",
+    "whyWrong": {
+      "The guests": "\"The guests\" benar sebagai subjek (subject) jamak (plural).",
+      "listen": "\"listen\" benar tanpa -s karena the guests jamak (plural).",
+      "music": "\"music\" benar tanpa a karena musik di sini tak terhitung (uncountable)."
+    },
+    "context": "Di hotel: seorang pegawai menceritakan suasana sore hari."
+  },
+  {
+    "n": 20,
+    "h": "3ee043d17cbd15f8",
+    "concept": "prepositions",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"This small town is famous of its seafood.\"",
+    "options": [
+      "This small town",
+      "is famous",
+      "of",
+      "its seafood"
+    ],
+    "answer": "of",
+    "why": "Bandingkan \"the name of the town\" dengan \"famous for its seafood\". Of menghubungkan nama dengan pemiliknya, sedangkan sesudah famous kita menyebut alasan terkenalnya. Kata depan (preposition) untuk alasan itu adalah for.",
+    "whyWrong": {
+      "This small town": "\"This small town\" benar: this dipakai untuk satu kota yang dekat.",
+      "is famous": "\"is famous\" benar: is cocok dengan satu kota, dan famous adalah kata sifat (adjective) yang berarti terkenal.",
+      "its seafood": "\"its seafood\" benar: its berarti milik kota itu."
+    },
+    "context": "Di bus wisata: seorang pemandu berbicara kepada rombongannya."
+  },
+  {
+    "n": 21,
+    "h": "323fc86fbb2c99cf",
+    "concept": "prepositions",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"The guests stayed at the hotel during two nights.\"",
+    "options": [
+      "The guests",
+      "stayed",
+      "at the hotel",
+      "during"
+    ],
+    "answer": "during",
+    "why": "Bandingkan \"during the holiday\" dengan \"for two nights\". During menjawab \"kapan\", sedangkan two nights menjawab \"berapa lama\". Untuk lamanya waktu, kata depan (preposition) yang benar adalah for.",
+    "whyWrong": {
+      "The guests": "\"The guests\" benar sebagai subjek (subject), yaitu orang yang menginap.",
+      "stayed": "\"stayed\" benar sebagai bentuk lampau (simple past) karena menginapnya sudah selesai.",
+      "at the hotel": "\"at the hotel\" benar karena hotel di sini adalah lokasi menginap."
+    },
+    "context": "Di hotel tepi pantai: seorang resepsionis memeriksa catatan tamu."
+  },
+  {
+    "n": 22,
+    "h": "d04109342294a5fa",
+    "concept": "prepositions",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"The bookstore is across of the bank.\"",
+    "options": [
+      "The bookstore",
+      "is",
+      "across of",
+      "the bank"
+    ],
+    "answer": "across of",
+    "why": "Bandingkan \"in front of the bank\" dengan \"across from the bank\". In front berpasangan dengan of, tetapi across berpasangan dengan from bila artinya \"di seberang\". Jadi gabungan kata depan (preposition) yang benar adalah across from.",
+    "whyWrong": {
+      "The bookstore": "\"The bookstore\" benar sebagai subjek (subject) kalimat ini.",
+      "is": "\"is\" benar karena the bookstore tunggal (singular).",
+      "the bank": "\"the bank\" benar sebagai tempat yang menjadi patokan letak."
+    },
+    "context": "Di tepi jalan: seorang warga menunjukkan arah kepada pendatang."
+  },
+  {
+    "n": 23,
+    "h": "208783390bb79914",
+    "concept": "prepositions",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"The company pays the workers in the end of each month.\"",
+    "options": [
+      "The company",
+      "pays",
+      "the workers",
+      "in"
+    ],
+    "answer": "in",
+    "why": "Bandingkan \"in May\" dengan \"at the end of May\". May adalah masa yang panjang, sedangkan the end adalah titik penutupnya. Untuk titik itu, kata depan (preposition) yang benar adalah at.",
+    "whyWrong": {
+      "The company": "\"The company\" benar sebagai subjek (subject), yaitu pihak yang membayar.",
+      "pays": "\"pays\" benar karena the company tunggal (singular), jadi kata kerjanya (verb) berakhiran -s.",
+      "the workers": "\"the workers\" benar sebagai objek (object), yaitu orang yang dibayar."
+    },
+    "context": "Di pabrik sepatu: seorang karyawan baru bertanya tentang gajinya."
+  },
+  {
+    "n": 24,
+    "h": "345df3e42786708b",
+    "concept": "prepositions",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: manajer datang ke pabrik sesudah makan siang.",
+    "options": [
+      "The manager visits the factory in the afternoon.",
+      "The manager visits the factory on the afternoon.",
+      "The manager visits the factory at the afternoon."
+    ],
+    "answer": "The manager visits the factory in the afternoon.",
+    "why": "Bandingkan \"at 2:00\" dengan \"in the afternoon\". Yang pertama satu titik, yang kedua masa beberapa jam. Untuk bagian hari seperti the morning dan the afternoon, kata depan (preposition) yang dipakai adalah in.",
+    "whyWrong": {
+      "The manager visits the factory on the afternoon.": "On dipakai bersama hari atau tanggal, tetapi the afternoon di sini tidak disertai keduanya.",
+      "The manager visits the factory at the afternoon.": "At cocok untuk titik waktu seperti \"at 2:00\", sedangkan the afternoon berlangsung beberapa jam."
+    },
+    "context": "Di ruang produksi: seorang penyelia menjelaskan kebiasaan harian di tempat kerjanya."
+  },
+  {
+    "n": 25,
+    "h": "a050e549572609e9",
+    "concept": "prepositions",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: jam dinding terpasang lebih tinggi daripada pintu.",
+    "options": [
+      "The clock is above the door.",
+      "The clock is above of the door.",
+      "The clock is above to the door."
+    ],
+    "answer": "The clock is above the door.",
+    "why": "Bandingkan \"next to the door\" dengan \"above the door\". Next butuh to, tetapi above langsung diikuti bendanya. Above adalah kata depan (preposition) yang menyatakan posisi lebih tinggi.",
+    "whyWrong": {
+      "The clock is above of the door.": "Above sudah lengkap sebagai kata depan (preposition), jadi of di sini berlebih.",
+      "The clock is above to the door.": "To menunjukkan arah gerak, padahal jam itu diam di tempatnya."
+    },
+    "context": "Di ruang tunggu klinik: seorang petugas menunjukkan letak jam."
+  },
+  {
+    "n": 26,
+    "h": "71b5425ee61161f0",
+    "concept": "prepositions",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: kafe bersebelahan dengan perpustakaan.",
+    "options": [
+      "The café is next to the library.",
+      "The café is next of the library.",
+      "The café is next from the library."
+    ],
+    "answer": "The café is next to the library.",
+    "why": "Bandingkan \"in front of the library\" dengan \"next to the library\". Tiap ungkapan letak punya pasangannya sendiri: in front dengan of, next dengan to. Next to adalah kata depan (preposition) yang berarti di sebelah.",
+    "whyWrong": {
+      "The café is next of the library.": "Of dipakai dalam ungkapan seperti \"in front of\", tetapi tidak berpasangan dengan next.",
+      "The café is next from the library.": "From menunjukkan asal atau titik mulai, sedangkan kalimat ini menyebut letak kafe."
+    },
+    "context": "Di kampus: seorang mahasiswa bertanya tentang tempat makan siang."
+  },
+  {
+    "n": 27,
+    "h": "e77131c476660154",
+    "concept": "prepositions",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: kereta berangkat dari Bandung dengan tujuan Jakarta.",
+    "options": [
+      "This train goes from Bandung to Jakarta.",
+      "This train goes from Bandung at Jakarta.",
+      "This train goes of Bandung to Jakarta."
+    ],
+    "answer": "This train goes from Bandung to Jakarta.",
+    "why": "Bandingkan \"The train is at the station\" dengan \"The train goes from Bandung to Jakarta\". Kalimat pertama diam, kalimat kedua bergerak. Kata depan (preposition) from menandai asal, dan to menandai tujuan.",
+    "whyWrong": {
+      "This train goes from Bandung at Jakarta.": "At menunjuk lokasi yang diam, padahal Jakarta di sini adalah tujuan perjalanan.",
+      "This train goes of Bandung to Jakarta.": "Of menunjukkan milik atau bagian, padahal Bandung di sini adalah titik berangkat."
+    },
+    "context": "Di stasiun: seorang petugas membantu calon penumpang."
+  },
+  {
+    "n": 28,
+    "h": "996b3d891ba671ee",
+    "concept": "prepositions",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: harga barang lebih rendah daripada 50 dolar.",
+    "options": [
+      "The price is below 50 dollars.",
+      "The price is below of 50 dollars.",
+      "The price is below from 50 dollars."
+    ],
+    "answer": "The price is below 50 dollars.",
+    "why": "Bandingkan \"in front of the shop\" dengan \"below 50 dollars\". In front membawa of, tetapi below langsung diikuti angkanya. Below adalah kata depan (preposition) yang lazim untuk angka atau tingkat.",
+    "whyWrong": {
+      "The price is below of 50 dollars.": "Below sudah lengkap sebagai kata depan (preposition), jadi of di sini berlebih.",
+      "The price is below from 50 dollars.": "From menunjukkan asal atau titik mulai, sedangkan 50 dollars di sini adalah batas harga."
+    },
+    "context": "Di toko perabot: seorang pramuniaga menjawab pertanyaan pelanggan."
+  },
+  {
+    "n": 29,
+    "h": "aed0836cfb8c4708",
+    "concept": "prepositions",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: pipa air tertutup oleh lantai.",
+    "options": [
+      "The water pipe is beneath the floor.",
+      "The water pipe is beneath of the floor.",
+      "The water pipe is beneath to the floor."
+    ],
+    "answer": "The water pipe is beneath the floor.",
+    "why": "Bandingkan \"in front of the house\" dengan \"beneath the floor\". In front membawa of, tetapi beneath langsung diikuti bendanya. Beneath adalah kata depan (preposition) untuk posisi fisik di bawah, dengan nada yang lebih formal daripada under.",
+    "whyWrong": {
+      "The water pipe is beneath of the floor.": "Beneath sudah lengkap sebagai kata depan (preposition), jadi of di sini berlebih.",
+      "The water pipe is beneath to the floor.": "To menunjukkan arah gerak, padahal pipa itu diam di tempatnya."
+    },
+    "context": "Di gedung tua: seorang tukang menjelaskan masalah kepada pemiliknya."
+  },
+  {
+    "n": 30,
+    "h": "7d2c87c2474e5bbc",
+    "concept": "prepositions",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: para teknisi naik kereta ke lokasi proyek.",
+    "options": [
+      "The engineers travel by train.",
+      "The engineers travel by a train.",
+      "The engineers travel with train."
+    ],
+    "answer": "The engineers travel by train.",
+    "why": "Bandingkan \"The engineers are on a train\" dengan \"The engineers travel by train\". Kalimat pertama membicarakan satu kereta, kalimat kedua membicarakan cara bepergian. Untuk cara bepergian, pakai kata depan (preposition) by dan nama kendaraannya tanpa artikel (article).",
+    "whyWrong": {
+      "The engineers travel by a train.": "Artikel (article) a tidak dipakai di sini karena train menyebut jenis kendaraan, bukan satu kereta tertentu.",
+      "The engineers travel with train.": "With berarti bersama atau memakai alat, misalnya \"with a pen\", dan tidak lazim untuk jenis kendaraan."
+    },
+    "context": "Di perusahaan konstruksi: seorang staf menyusun anggaran perjalanan."
+  },
+  {
+    "n": 31,
+    "h": "0f79847e0849df61",
+    "concept": "prepositions",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: pesawat melintas di udara, dan kota terlihat dari jendela.",
+    "options": [
+      "The plane flew over the city.",
+      "The plane flew on the city.",
+      "The plane flew between the city."
+    ],
+    "answer": "The plane flew over the city.",
+    "why": "Bandingkan \"The cup is on the table\" dengan \"The plane flew over the city\". Cangkir menyentuh meja, sedangkan pesawat tidak menyentuh kota. Kata depan (preposition) over dipakai untuk gerak yang melintas di atas sesuatu.",
+    "whyWrong": {
+      "The plane flew on the city.": "On berarti menempel di permukaan, padahal pesawat itu berada di udara.",
+      "The plane flew between the city.": "Between membutuhkan dua hal, misalnya \"between the city and the sea\", padahal di sini ada satu kota saja."
+    },
+    "context": "Di dalam kabin pesawat: seorang penumpang menulis catatan perjalanannya."
+  },
+  {
+    "n": 32,
+    "h": "d6a4bb8aa4accadb",
+    "concept": "prepositions",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: klien mengeluarkan uang untuk mendapatkan tiket.",
+    "options": [
+      "The client paid for the tickets.",
+      "The client paid of the tickets.",
+      "The client paid at the tickets."
+    ],
+    "answer": "The client paid for the tickets.",
+    "why": "Bandingkan \"The client paid 90 dollars\" dengan \"The client paid for the tickets\". Sesudah paid, jumlah uang langsung menyusul, tetapi barang yang dibeli butuh kata depan (preposition) for.",
+    "whyWrong": {
+      "The client paid of the tickets.": "Of menunjukkan milik atau bagian dan tidak berpasangan dengan paid untuk menyebut barang yang dibeli.",
+      "The client paid at the tickets.": "At menunjuk tempat atau jam, misalnya \"paid at the counter\", padahal tickets adalah barang yang dibeli."
+    },
+    "context": "Di biro perjalanan: seorang staf mencatat transaksi hari itu."
+  },
+  {
+    "n": 33,
+    "h": "e364a6df029f2123",
+    "concept": "prepositions",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: baterai lama semula berada di dalam laptop.",
+    "options": [
+      "The technician took the old battery out of the laptop.",
+      "The technician took the old battery out of from the laptop.",
+      "The technician took the old battery out at the laptop."
+    ],
+    "answer": "The technician took the old battery out of the laptop.",
+    "why": "Bandingkan \"put the battery into the laptop\" dengan \"took the battery out of the laptop\". Gerak masuk memakai into, dan lawannya, gerak keluar dari dalam sesuatu, memakai out of. Out of bekerja sebagai satu kata depan (preposition).",
+    "whyWrong": {
+      "The technician took the old battery out of from the laptop.": "Of dan from bertumpuk di sini, padahal satu penghubung sudah cukup sebelum the laptop.",
+      "The technician took the old battery out at the laptop.": "At menunjuk lokasi yang diam, padahal baterainya berpindah tempat."
+    },
+    "context": "Di pusat servis komputer: seorang pegawai menulis laporan perbaikan."
+  }
+]

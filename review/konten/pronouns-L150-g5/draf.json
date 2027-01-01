@@ -1,0 +1,232 @@
+[
+  {
+    "concept": "pronouns",
+    "format": "LISTEN",
+    "diff": 930,
+    "part": 2,
+    "prompt": "Dengarkan, lalu pilih kalimat yang kamu dengar.",
+    "say": "Please show them the new office.",
+    "context": "Di lobi perusahaan: seorang manajer berbicara dengan asistennya.",
+    "options": [
+      "Please show them the new office.",
+      "Please show us the new office."
+    ],
+    "answer": "Please show them the new office.",
+    "why": "Sesudah show terdengar them (mereka). Them adalah kata ganti objek (object pronoun), bentuk yang dipakai sesudah kata kerja (verb) seperti show. Jadi kantor barunya ditunjukkan kepada mereka.",
+    "whyWrong": {
+      "Please show us the new office.": "Us berarti kami atau kita, jadi pembicara ikut melihat kantor itu. Bentuknya benar sesudah show, tetapi kata us tidak diucapkan."
+    }
+  },
+  {
+    "concept": "pronouns",
+    "format": "LISTEN",
+    "diff": 1020,
+    "part": 2,
+    "prompt": "Dengarkan, lalu pilih kalimat yang kamu dengar.",
+    "say": "The desk by the window is hers.",
+    "context": "Di ruang kerja: seorang staf menunjukkan tempat duduk kepada pegawai baru.",
+    "options": [
+      "The desk by the window is his.",
+      "The desk by the window is hers."
+    ],
+    "answer": "The desk by the window is hers.",
+    "why": "Kata terakhir yang terdengar adalah hers (milik dia, perempuan). Hers adalah kata ganti kepemilikan (possessive pronoun): ia berdiri sendiri tanpa kata benda (noun) di belakangnya.",
+    "whyWrong": {
+      "The desk by the window is his.": "His berarti milik dia (laki-laki), jadi pemilik mejanya orang lain. Kalimatnya benar, tetapi bunyi vokal pendek i seperti pada is tidak terdengar di kata terakhir."
+    }
+  },
+  {
+    "concept": "pronouns",
+    "format": "LISTEN",
+    "diff": 1120,
+    "part": 2,
+    "prompt": "Dengarkan, lalu pilih kalimat yang kamu dengar.",
+    "say": "The guide is taking a photo of himself.",
+    "context": "Di depan museum: dua turis memperhatikan pemandu mereka.",
+    "options": [
+      "The guide is taking a photo of himself.",
+      "The guide is taking a photo of him."
+    ],
+    "answer": "The guide is taking a photo of himself.",
+    "why": "Kata terakhir yang terdengar adalah himself (dirinya sendiri), dua suku kata. Himself adalah kata ganti refleksif (reflexive pronoun): orang yang memotret dan orang yang dipotret sama, yaitu si pemandu.",
+    "whyWrong": {
+      "The guide is taking a photo of him.": "Him adalah kata ganti objek (object pronoun). Di sini him menunjuk laki-laki lain, jadi pemandu memotret orang lain. Kalimatnya benar, tetapi ucapan pembicara tidak berhenti di bunyi him."
+    }
+  },
+  {
+    "concept": "pronouns",
+    "format": "LISTEN",
+    "diff": 955,
+    "part": 2,
+    "prompt": "Dengarkan, lalu pilih kalimat yang kamu dengar.",
+    "say": "Our office is on the second floor.",
+    "context": "Di lift: seorang pegawai berbicara dengan tamu.",
+    "options": [
+      "Their office is on the second floor.",
+      "Our office is on the second floor."
+    ],
+    "answer": "Our office is on the second floor.",
+    "why": "Kata pertama yang terdengar adalah our (milik kami). Our adalah kata sifat kepemilikan (possessive adjective), jadi letaknya di depan kata benda (noun) office. Kantor itu milik pihak pembicara.",
+    "whyWrong": {
+      "Their office is on the second floor.": "Their berarti milik mereka, jadi kantor itu milik pihak lain. Kalimatnya benar, tetapi bunyi th di awal their tidak terdengar."
+    }
+  },
+  {
+    "concept": "pronouns",
+    "format": "LISTEN",
+    "diff": 1065,
+    "part": 2,
+    "prompt": "Dengarkan, lalu pilih kalimat yang kamu dengar.",
+    "say": "They are at the front desk with her.",
+    "context": "Di hotel: dua pegawai membicarakan rekan dan tamu mereka.",
+    "options": [
+      "They are at the front desk with her.",
+      "She is at the front desk with them."
+    ],
+    "answer": "They are at the front desk with her.",
+    "why": "Terdengar they are di awal dan her di akhir. They adalah kata ganti subjek (subject pronoun), dan her di sini kata ganti objek (object pronoun) sesudah kata depan (preposition) with. Jadi beberapa orang sedang bersama seorang perempuan.",
+    "whyWrong": {
+      "She is at the front desk with them.": "Orangnya bertukar tempat: di sini she di awal dan them di akhir. Artinya mirip, tetapi pembicara tidak memulai dengan she is dan tidak menutup dengan them."
+    }
+  },
+  {
+    "concept": "pronouns",
+    "format": "LISTEN",
+    "diff": 1000,
+    "part": 2,
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "say": "Whose laptop is on the table?",
+    "context": "Di ruang rapat: seorang staf menemukan barang sesudah rapat.",
+    "options": [
+      "It's me.",
+      "It's new.",
+      "It's mine."
+    ],
+    "answer": "It's mine.",
+    "why": "Whose menanyakan pemilik. Mine (milik saya) adalah kata ganti kepemilikan (possessive pronoun): ia menyebut pemilik tanpa mengulang kata laptop.",
+    "whyWrong": {
+      "It's me.": "Balasan ini berarti \"ini saya\". Me adalah kata ganti objek (object pronoun) yang menunjuk orangnya, bukan kepemilikan, jadi laptopnya tidak dijelaskan.",
+      "It's new.": "Balasan ini berarti \"itu baru\". New menjelaskan keadaan barang, sedangkan whose meminta pemilik."
+    }
+  },
+  {
+    "concept": "pronouns",
+    "format": "LISTEN",
+    "diff": 975,
+    "part": 2,
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "say": "Who is the woman next to Mr. Park?",
+    "context": "Di pesta perusahaan: dua rekan kerja melihat ke seberang ruangan.",
+    "options": [
+      "She's our new accountant.",
+      "He's our new driver.",
+      "It's next to the elevator."
+    ],
+    "answer": "She's our new accountant.",
+    "why": "Yang ditanyakan seorang perempuan (the woman). Kata ganti subjek (subject pronoun) she cocok untuk perempuan, dan \"our new accountant\" (akuntan baru kami) menjelaskan siapa dia.",
+    "whyWrong": {
+      "He's our new driver.": "Balasan ini memakai he, kata ganti untuk laki-laki, sedangkan yang ditanyakan adalah the woman.",
+      "It's next to the elevator.": "Balasan ini berarti \"letaknya di sebelah lift\". Next to diulang, tetapi it di sini menunjuk benda atau tempat, bukan perempuan yang ditanyakan."
+    }
+  },
+  {
+    "concept": "pronouns",
+    "format": "LISTEN",
+    "diff": 1070,
+    "part": 2,
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "say": "Are these gloves yours?",
+    "context": "Di ruang ganti pabrik: seorang pekerja memegang sepasang sarung tangan.",
+    "options": [
+      "No, I'm not tired.",
+      "No, mine are black.",
+      "Yes, she is."
+    ],
+    "answer": "No, mine are black.",
+    "why": "Yours (milikmu) menanyakan pemilik. Penjawab berkata tidak, lalu menyebut mine, yaitu sarung tangan miliknya, yang berwarna hitam. Yours dan mine adalah kata ganti kepemilikan (possessive pronoun) yang berdiri sendiri.",
+    "whyWrong": {
+      "No, I'm not tired.": "Balasan ini berarti \"tidak, saya tidak lelah\". Itu menjelaskan keadaan orang, sedangkan yang ditanyakan adalah pemilik barang.",
+      "Yes, she is.": "Balasan ini menunjuk seorang perempuan dengan she. Pertanyaannya tentang these gloves, yaitu benda jamak (plural), jadi she is tidak cocok."
+    }
+  },
+  {
+    "concept": "pronouns",
+    "format": "LISTEN",
+    "diff": 1050,
+    "part": 2,
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "say": "Are you and Ms. Cole in the same department?",
+    "context": "Di konferensi: seorang peserta berbicara dengan peserta lain.",
+    "options": [
+      "Yes, they're the same size.",
+      "No, it's a department store.",
+      "Yes, we're both in sales."
+    ],
+    "answer": "Yes, we're both in sales.",
+    "why": "You and Ms. Cole mencakup lawan bicara, jadi ia menjawab dengan we (kami). We adalah kata ganti subjek (subject pronoun). Both in sales berarti dua-duanya di bagian penjualan.",
+    "whyWrong": {
+      "Yes, they're the same size.": "Balasan ini berarti \"ya, ukurannya sama\". The same diulang, tetapi yang dibahas ukuran benda, bukan bagian kerja dua orang.",
+      "No, it's a department store.": "Balasan ini berarti \"bukan, itu toko serba ada\". Department terdengar lagi dengan arti lain, dan it menunjuk tempat, bukan dua orang yang ditanyakan."
+    }
+  },
+  {
+    "concept": "pronouns",
+    "format": "LISTEN",
+    "diff": 1140,
+    "part": 2,
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "say": "Is Mr. Ito making the cake himself?",
+    "context": "Di dapur kantor: dua staf menyiapkan pesta kecil.",
+    "options": [
+      "Yes, and it's his own recipe.",
+      "Yes, he's by the lake.",
+      "No, the shelf is empty."
+    ],
+    "answer": "Yes, and it's his own recipe.",
+    "why": "Himself (sendiri) adalah kata ganti refleksif (reflexive pronoun) yang menekankan bahwa Mr. Ito yang mengerjakannya. Yes membenarkan hal itu, dan his own recipe (resepnya sendiri) menambah keterangan.",
+    "whyWrong": {
+      "Yes, he's by the lake.": "Balasan ini berarti \"ya, dia di tepi danau\". Bunyi lake mirip cake, tetapi yang disebut adalah tempat, bukan siapa yang membuat kue.",
+      "No, the shelf is empty.": "Balasan ini berarti \"tidak, raknya kosong\". Bunyi shelf mirip akhir kata himself, tetapi keadaan rak tidak menjelaskan pembuatan kue."
+    }
+  },
+  {
+    "concept": "pronouns",
+    "format": "LISTEN",
+    "diff": 1025,
+    "part": 2,
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "say": "Where are the guests' suitcases?",
+    "context": "Di depan hotel: dua pegawai menunggu keberangkatan rombongan.",
+    "options": [
+      "He's in the lobby.",
+      "They're in the van.",
+      "They're very heavy."
+    ],
+    "answer": "They're in the van.",
+    "why": "Suitcases (koper-koper) adalah kata benda (noun) jamak (plural), jadi kata gantinya (pronoun) they. In the van (di dalam mobil van) menyebut tempatnya, sesuai dengan where.",
+    "whyWrong": {
+      "He's in the lobby.": "Balasan ini memang menyebut tempat, tetapi he menunjuk seorang laki-laki, sedangkan yang dicari adalah koper-koper.",
+      "They're very heavy.": "Balasan ini berarti \"sangat berat\". They cocok untuk koper, tetapi where meminta tempat, bukan beratnya."
+    }
+  },
+  {
+    "concept": "pronouns",
+    "format": "LISTEN",
+    "diff": 1155,
+    "part": 2,
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "say": "Ms. Silva wants to see you and me.",
+    "context": "Di kantor: seorang staf menghampiri meja rekannya.",
+    "options": [
+      "Yes, I can see him from here.",
+      "They're made of silver.",
+      "OK, let's go to her office together."
+    ],
+    "answer": "OK, let's go to her office together.",
+    "why": "You and me berarti dua orang yang sedang berbicara, sehingga ajakan let's (ayo kita) cocok. Her (milik dia, perempuan) adalah kata sifat kepemilikan (possessive adjective) yang menunjuk Ms. Silva.",
+    "whyWrong": {
+      "Yes, I can see him from here.": "Balasan ini berarti \"ya, saya bisa melihatnya dari sini\". Kata see diulang, tetapi him menunjuk laki-laki, sedangkan Ms. dipakai untuk perempuan.",
+      "They're made of silver.": "Balasan ini berarti \"terbuat dari perak\". Bunyi silver mirip Silva, tetapi bahan suatu benda tidak menanggapi kabar tentang Ms. Silva."
+    }
+  }
+]

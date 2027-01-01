@@ -1,0 +1,63 @@
+[
+  {
+    "n": 1,
+    "h": "7736a789d0ff201f",
+    "concept": "vocab_dining",
+    "format": "LISTEN",
+    "prompt": "Dengarkan, lalu pilih kalimat yang kamu dengar.",
+    "say": "The waiter is very busy tonight.",
+    "part": 2,
+    "options": [
+      "The waiter is very busy tonight.",
+      "The caterer is very busy tonight."
+    ],
+    "answer": "The waiter is very busy tonight.",
+    "context": "Dua tamu berbicara pada sebuah acara makan malam.",
+    "why": "Kata yang terdengar adalah waiter, dua suku kata yang dimulai dengan bunyi w. Waiter adalah pelayan, orang yang mengantar makanan ke meja tamu.",
+    "whyWrong": {
+      "The caterer is very busy tonight.": "Caterer adalah penyedia makanan untuk acara. Kata ini dimulai dengan bunyi k dan punya tiga suku kata, sedangkan kata di rekaman lebih pendek."
+    }
+  },
+  {
+    "n": 2,
+    "h": "bd5b9cf0e127ac72",
+    "concept": "vocab_dining",
+    "format": "LISTEN",
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "say": "Do you have a reservation?",
+    "part": 2,
+    "options": [
+      "Yes, for four people at seven.",
+      "The station is over there.",
+      "The table is made of wood."
+    ],
+    "answer": "Yes, for four people at seven.",
+    "context": "Di pintu masuk restoran, seorang petugas menyambut tamu.",
+    "why": "Reservation adalah pemesanan tempat. Yes menyatakan tamu itu sudah memesan, lalu ia menyebut jumlah orang dan jamnya, dua hal yang biasa dicatat dalam pemesanan meja.",
+    "whyWrong": {
+      "The station is over there.": "Station (stasiun) terdengar mirip dengan akhir kata reservation (pemesanan tempat), tetapi artinya berbeda. Letak stasiun tidak menjawab pertanyaan petugas.",
+      "The table is made of wood.": "Table memang sering muncul bersama reservation (pemesanan tempat). Tetapi kalimat ini menjelaskan bahan mejanya, bukan apakah tamu sudah memesan tempat."
+    }
+  },
+  {
+    "n": 3,
+    "h": "c0577ed00ded4522",
+    "concept": "vocab_dining",
+    "format": "LISTEN",
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "say": "Are the refreshments ready for the meeting?",
+    "part": 2,
+    "options": [
+      "I feel very fresh today.",
+      "The coffee is, but the cakes aren't here yet.",
+      "The meeting is about prices."
+    ],
+    "answer": "The coffee is, but the cakes aren't here yet.",
+    "context": "Di kantor, dua pegawai berbicara sebelum rapat.",
+    "why": "Refreshments adalah makanan dan minuman ringan untuk acara. Tanggapan ini menjawab dua bagiannya: kopinya sudah siap (the coffee is, maksudnya is ready), sedangkan kuenya belum datang.",
+    "whyWrong": {
+      "I feel very fresh today.": "Fresh (segar) terdengar mirip dengan awal kata refreshments (makanan dan minuman ringan). Kalimat ini menceritakan keadaan badan pembicara, bukan hidangannya.",
+      "The meeting is about prices.": "Kata meeting terdengar lagi, tetapi kalimat ini menyebut topik rapat. Penanya ingin tahu apakah refreshments (makanan dan minuman ringan) sudah siap."
+    }
+  }
+]

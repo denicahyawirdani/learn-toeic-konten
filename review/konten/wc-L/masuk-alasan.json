@@ -1,0 +1,215 @@
+[
+  {
+    "n": 1,
+    "h": "e703d28c16b90c3f",
+    "concept": "wordclass",
+    "format": "LISTEN",
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "options": [
+      "Slowly and carefully.",
+      "The drive is long.",
+      "It's a small van."
+    ],
+    "answer": "Slowly and carefully.",
+    "why": "Pertanyaannya: bagaimana cara sopir baru itu mengemudi? Yang ditanyakan adalah cara melakukan tindakan drive, sebuah kata kerja (verb). Slowly (dengan pelan) dan carefully (dengan hati-hati) adalah kata keterangan (adverb) yang menjelaskan cara itu, jadi tanggapan ini menjawab.",
+    "whyWrong": {
+      "The drive is long.": "Bunyi drive terulang, jadi terasa cocok. Tetapi di sini drive menamai sebuah perjalanan dengan mobil, jadi ia kata benda (noun). Kalimat ini memberi tahu perjalanannya jauh, bukan bagaimana sopir itu mengemudi.",
+      "It's a small van.": "Van memang berhubungan dengan sopir. Tetapi kalimat ini menyebut jenis kendaraannya dengan kata benda (noun) van, sedangkan yang ditanyakan adalah cara sopir itu mengemudi."
+    },
+    "context": "Di kantor sebuah perusahaan taksi: dua rekan kerja membicarakan pegawai baru.",
+    "say": "How does the new driver drive in the city?",
+    "part": 2
+  },
+  {
+    "n": 2,
+    "h": "e9494440c304be93",
+    "concept": "wordclass",
+    "format": "LISTEN",
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "options": [
+      "They're large and comfortable.",
+      "They're in the meeting room.",
+      "The workers carry them carefully."
+    ],
+    "answer": "They're large and comfortable.",
+    "why": "What are ... like? menanyakan seperti apa suatu benda, bukan apa yang disukai. Large (besar) dan comfortable (nyaman) adalah kata sifat (adjective) yang menjelaskan they, yaitu kursi-kursinya. Jadi tanggapan ini memberi gambaran yang diminta.",
+    "whyWrong": {
+      "They're in the meeting room.": "Kalimat ini memberi tahu di mana kursinya berada. Yang ditanyakan adalah seperti apa kursinya, jadi yang ditunggu adalah gambaran, misalnya lewat kata sifat (adjective) seperti new atau soft, bukan tempat.",
+      "The workers carry them carefully.": "Carefully (dengan hati-hati) adalah kata keterangan (adverb) yang menjelaskan cara para pekerja membawa kursi. Kalimat ini bercerita tentang tindakan pekerja, belum memberi tahu seperti apa kursinya."
+    },
+    "context": "Dua pegawai berbicara lewat telepon tentang perabot kantor.",
+    "say": "What are the new office chairs like?",
+    "part": 2
+  },
+  {
+    "n": 3,
+    "h": "3d521bba751e1e47",
+    "concept": "wordclass",
+    "format": "LISTEN",
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "options": [
+      "In the small room downstairs.",
+      "The store opens at nine.",
+      "It's dark green."
+    ],
+    "answer": "In the small room downstairs.",
+    "why": "Di pertanyaan ini store adalah tindakan para pekerja, yaitu menyimpan, jadi ia kata kerja (verb). Where menanyakan tempat mereka menyimpan cat. In the small room downstairs (di ruang kecil di lantai bawah) menyebut tempat itu.",
+    "whyWrong": {
+      "The store opens at nine.": "Di kalimat ini store menamai sebuah tempat, yaitu toko, jadi ia kata benda (noun). Di pertanyaan, store berarti menyimpan, sebuah kata kerja (verb). Lagi pula, kalimat ini menyebut jam buka, bukan tempat menyimpan cat.",
+      "It's dark green.": "Dark green (hijau tua) menjelaskan warna catnya, jadi terasa nyambung dengan paint. Tetapi where menanyakan tempat, dan warna bukan tempat."
+    },
+    "context": "Di sebuah bengkel: seorang pegawai baru bertanya kepada rekannya.",
+    "say": "Where do the workers store the paint?",
+    "part": 2
+  },
+  {
+    "n": 4,
+    "h": "a2c8cb80566f1a5a",
+    "concept": "wordclass",
+    "format": "LISTEN",
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "options": [
+      "About ten minutes.",
+      "They walk slowly.",
+      "The station is very clean."
+    ],
+    "answer": "About ten minutes.",
+    "why": "Sesudah the, walk menamai sebuah perjalanan dengan berjalan kaki, jadi ia kata benda (noun). How long menanyakan seberapa lama atau jauh perjalanan itu. About ten minutes (kira-kira sepuluh menit) menyebut lamanya.",
+    "whyWrong": {
+      "They walk slowly.": "Di sini walk adalah tindakan yang mereka lakukan, jadi ia kata kerja (verb), dan slowly menjelaskan caranya. Yang ditanyakan adalah lama perjalanan ke stasiun, bukan cara seseorang berjalan.",
+      "The station is very clean.": "Station terulang, tetapi clean (bersih) adalah kata sifat (adjective) yang menjelaskan keadaan stasiunnya. Kalimat ini tidak memberi tahu lama atau jauhnya perjalanan ke sana."
+    },
+    "context": "Di meja depan hotel: seorang tamu berbicara dengan petugas.",
+    "say": "How long is the walk to the station?",
+    "part": 2
+  },
+  {
+    "n": 5,
+    "h": "b18b16b592e0b16c",
+    "concept": "wordclass",
+    "format": "LISTEN",
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "options": [
+      "Bright and modern.",
+      "They look at it carefully.",
+      "Near the main elevators."
+    ],
+    "answer": "Bright and modern.",
+    "why": "Di pertanyaan ini look berarti tampak, jadi yang ditanyakan adalah seperti apa lobinya. Bright (terang) dan modern adalah kata sifat (adjective) yang menjelaskan lobby, sebuah kata benda (noun). Sesudah look yang berarti tampak, yang dipakai umumnya memang kata sifat.",
+    "whyWrong": {
+      "They look at it carefully.": "Look at di sini berarti melihat dengan sengaja, dan carefully (dengan hati-hati) adalah kata keterangan (adverb) yang menjelaskan cara mereka melihat. Pertanyaannya memakai look yang berarti tampak: seperti apa lobinya, bukan bagaimana orang melihatnya.",
+      "Near the main elevators.": "Tanggapan ini menyebut tempat, jadi cocok untuk pertanyaan where. Pertanyaannya how does ... look, yang menanyakan seperti apa tampilan lobi."
+    },
+    "context": "Lewat telepon: seorang manajer hotel berbicara dengan rekannya setelah renovasi.",
+    "say": "How does the new lobby look?",
+    "part": 2
+  },
+  {
+    "n": 6,
+    "h": "99eb25478f51f014",
+    "concept": "wordclass",
+    "format": "LISTEN",
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "options": [
+      "Yes, they're very kind.",
+      "Yes, my friend is a driver.",
+      "It's on the second floor."
+    ],
+    "answer": "Yes, they're very kind.",
+    "why": "Friendly (ramah) menjelaskan neighbors, sebuah kata benda (noun), jadi ia kata sifat (adjective) walau berakhiran -ly. Pertanyaannya: apakah para tetangga baru itu ramah? Yes, lalu kind (baik hati), yang juga kata sifat, menjawab tentang sifat mereka.",
+    "whyWrong": {
+      "Yes, my friend is a driver.": "Friend mirip bunyinya dengan friendly, tetapi friend (teman) menamai orang, jadi ia kata benda (noun). Kalimat ini memberi tahu pekerjaan seorang teman, bukan apakah para tetangga ramah.",
+      "It's on the second floor.": "Kalimat ini menyebut letak sesuatu di lantai dua. Yang ditanyakan adalah sifat para tetangga, dan it juga tidak cocok untuk menggantikan neighbors yang jamak (plural)."
+    },
+    "context": "Dua teman mengobrol tentang gedung apartemen salah satu dari mereka.",
+    "say": "Are the new neighbors friendly?",
+    "part": 2
+  },
+  {
+    "n": 7,
+    "h": "612757c866c6b01f",
+    "concept": "wordclass",
+    "format": "LISTEN",
+    "prompt": "How does the woman describe the window display?",
+    "options": [
+      "Bright",
+      "Heavy",
+      "Small",
+      "Busy"
+    ],
+    "answer": "Bright",
+    "why": "Si wanita berkata tentang etalase di jendela depan: \"It looks bright.\" It menggantikan display, dan bright (cerah) adalah kata sifat (adjective) yang menjelaskannya.",
+    "whyWrong": {
+      "Heavy": "Heavy (berat) adalah kata sifat (adjective) yang memang terdengar, tetapi yang dijelaskan adalah mantel musim dingin: \"They're very heavy\". Itu pun diucapkan si pria, bukan si wanita.",
+      "Small": "Small (kecil) adalah kata sifat (adjective) yang diucapkan si wanita, tetapi yang dijelaskan adalah label harga: \"What about the price labels? They're small.\"",
+      "Busy": "Busy (ramai) adalah kata sifat (adjective) yang diucapkan si wanita, tetapi yang dijelaskan adalah tokonya: \"The store is usually busy on Saturdays.\""
+    },
+    "transkrip": [
+      "Woman: I like the new display in the front window. It looks bright.",
+      "Man: Thank you. The customers walk quickly, but they often stop there.",
+      "Woman: And where do we display the winter coats?",
+      "Man: Near the stairs. They're very heavy, so the workers move them slowly.",
+      "Woman: What about the price labels? They're small.",
+      "Man: Yes, but they're clear. I print them early in the morning.",
+      "Woman: Great. The store is usually busy on Saturdays."
+    ]
+  },
+  {
+    "n": 8,
+    "h": "4676041e6a17bca7",
+    "concept": "wordclass",
+    "format": "LISTEN",
+    "prompt": "How do the workers move the coats?",
+    "options": [
+      "Slowly",
+      "Quickly",
+      "Early",
+      "Loudly"
+    ],
+    "answer": "Slowly",
+    "why": "Si pria berkata: \"the workers move them slowly\". Them di sini adalah mantel-mantelnya, dan slowly (dengan pelan) adalah kata keterangan (adverb) yang menjelaskan cara tindakan move dilakukan.",
+    "whyWrong": {
+      "Quickly": "Quickly (dengan cepat) memang terdengar, tetapi kata keterangan (adverb) ini menjelaskan tindakan lain: \"The customers walk quickly\". Yang berjalan cepat adalah pelanggan, bukan pekerja yang memindahkan mantel.",
+      "Early": "Early (pagi-pagi, lebih awal) memang terdengar, tetapi menjelaskan kapan si pria mencetak label: \"I print them early in the morning.\" Kata itu tidak dipakai untuk pemindahan mantel.",
+      "Loudly": "Loudly (dengan suara keras) adalah kata keterangan (adverb) yang bisa menjelaskan sebuah cara, tetapi tidak ada yang menyebut suara keras. Tentang mantel, si pria berkata: \"the workers move them slowly\"."
+    },
+    "transkrip": [
+      "Woman: I like the new display in the front window. It looks bright.",
+      "Man: Thank you. The customers walk quickly, but they often stop there.",
+      "Woman: And where do we display the winter coats?",
+      "Man: Near the stairs. They're very heavy, so the workers move them slowly.",
+      "Woman: What about the price labels? They're small.",
+      "Man: Yes, but they're clear. I print them early in the morning.",
+      "Woman: Great. The store is usually busy on Saturdays."
+    ]
+  },
+  {
+    "n": 9,
+    "h": "7b43165e27dfdd6c",
+    "concept": "wordclass",
+    "format": "LISTEN",
+    "prompt": "What does the store do near the stairs?",
+    "options": [
+      "It displays winter coats.",
+      "It repairs an old display.",
+      "It prints price labels.",
+      "It sells small windows."
+    ],
+    "answer": "It displays winter coats.",
+    "why": "Si wanita bertanya: \"where do we display the winter coats?\" dan si pria menjawab: \"Near the stairs.\" Di pertanyaan itu display adalah tindakan memajang, jadi ia kata kerja (verb), sama seperti displays di jawaban ini.",
+    "whyWrong": {
+      "It repairs an old display.": "Display di pilihan ini menamai sebuah benda, yaitu pajangan, jadi ia kata benda (noun). Percakapan memang menyebut \"the new display\", tetapi letaknya di jendela depan, dan tidak ada yang memperbaiki pajangan lama.",
+      "It prints price labels.": "Label harga memang dicetak si pria: \"I print them early in the morning.\" Tetapi ia tidak menyebut tempat mencetaknya. Kata \"Near the stairs\" adalah jawaban untuk pertanyaan tentang mantel musim dingin.",
+      "It sells small windows.": "Window dan small memang terdengar, tetapi window di percakapan adalah jendela depan toko, dan small menjelaskan label harga: \"They're small.\" Tidak ada yang menjual jendela."
+    },
+    "transkrip": [
+      "Woman: I like the new display in the front window. It looks bright.",
+      "Man: Thank you. The customers walk quickly, but they often stop there.",
+      "Woman: And where do we display the winter coats?",
+      "Man: Near the stairs. They're very heavy, so the workers move them slowly.",
+      "Woman: What about the price labels? They're small.",
+      "Man: Yes, but they're clear. I print them early in the morning.",
+      "Woman: Great. The store is usually busy on Saturdays."
+    ]
+  }
+]

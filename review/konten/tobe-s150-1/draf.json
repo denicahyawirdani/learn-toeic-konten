@@ -1,0 +1,860 @@
+[
+  {
+    "concept": "tobe",
+    "format": "MCQ",
+    "diff": 1100,
+    "prompt": "____ the seats near the window free this evening?",
+    "options": [
+      "Are",
+      "Is",
+      "Am",
+      "Be"
+    ],
+    "answer": "Are",
+    "why": "Bandingkan \"The seat is free\" dan \"The seats are free\". Yang ditanyakan adalah seats, lebih dari satu kursi, jadi subjek (subject) ini jamak (plural) dan berpasangan dengan are. Frasa near the window cuma menerangkan kursi yang mana. Karena kalimatnya pertanyaan, are maju ke depan.",
+    "whyWrong": {
+      "Is": "\"Is\" menggoda karena window tunggal (singular), tetapi window bukan inti subjek (subject) di sini.",
+      "Am": "\"Am\" berpasangan dengan I, sedangkan yang ditanyakan di sini adalah benda, yaitu tempat duduk.",
+      "Be": "\"Be\" adalah bentuk dasar (base form); bentuk ini tidak dipakai untuk membuka pertanyaan tentang keadaan sekarang."
+    },
+    "context": "Di restoran hotel: seorang tamu berbicara dengan pelayan sebelum makan malam."
+  },
+  {
+    "concept": "tobe",
+    "format": "MCQ",
+    "diff": 1090,
+    "prompt": "The training rooms on the third floor ____ large enough for fifty people.",
+    "options": [
+      "aren't",
+      "isn't",
+      "am not",
+      "not"
+    ],
+    "answer": "aren't",
+    "why": "Inti subjek (subject) adalah training rooms, lebih dari satu ruang, jadi jamak (plural) dan memakai are. Bentuk negatifnya are not, disingkat aren't. The third floor cuma memberi tahu letak ruang-ruang itu.",
+    "whyWrong": {
+      "isn't": "\"Isn't\" terasa cocok bila kamu melihat floor yang tunggal (singular), tetapi floor cuma bagian dari keterangan letak.",
+      "am not": "\"Am not\" dipakai dengan I; subjek (subject) kalimat ini adalah ruang, bukan orang yang berbicara.",
+      "not": "\"Not\" sendirian belum cukup: kalimat ini jadi tidak punya kata kerja (verb) sebelum large."
+    },
+    "context": "Di bagian pelatihan: dua staf membahas tempat untuk acara bulan depan."
+  },
+  {
+    "concept": "tobe",
+    "format": "MCQ",
+    "diff": 950,
+    "prompt": "Sorry, I ____ at my desk right now.",
+    "options": [
+      "am not",
+      "isn't",
+      "aren't",
+      "not"
+    ],
+    "answer": "am not",
+    "why": "Subjek (subject) I berpasangan dengan am. Untuk membuatnya negatif, tambahkan not tepat sesudah am: I am not, atau disingkat I'm not.",
+    "whyWrong": {
+      "isn't": "\"Isn't\" cocok untuk he, she, it, atau satu benda, bukan untuk orang yang berbicara tentang dirinya sendiri.",
+      "aren't": "\"Aren't\" cocok untuk you, we, they, atau benda jamak (plural); di kalimat pernyataan ini subjek (subject)-nya I.",
+      "not": "\"Not\" sendirian membuat kalimat ini tidak punya kata kerja (verb) antara I dan at my desk."
+    },
+    "context": "Lewat telepon: seorang analis berbicara dengan rekan dari cabang lain."
+  },
+  {
+    "concept": "tobe",
+    "format": "MCQ",
+    "diff": 1010,
+    "prompt": "There ____ a clean glass in the kitchen.",
+    "options": [
+      "isn't",
+      "aren't",
+      "am not",
+      "not"
+    ],
+    "answer": "isn't",
+    "why": "Pada kalimat dengan there, bentuk be mengikuti benda yang disebut sesudahnya. Di sini bendanya a clean glass, satu gelas, jadi tunggal (singular) dan memakai is; bentuk negatifnya isn't.",
+    "whyWrong": {
+      "aren't": "\"Aren't\" cocok bila benda sesudahnya jamak (plural), padahal a menandakan satu gelas.",
+      "am not": "\"Am not\" berpasangan dengan I, dan di kalimat ini tidak ada I.",
+      "not": "\"Not\" sendirian membuat kalimat ini tidak punya kata kerja (verb) sesudah There."
+    },
+    "context": "Di dapur kantor: dua staf menyiapkan minuman untuk rapat."
+  },
+  {
+    "concept": "tobe",
+    "format": "MCQ",
+    "diff": 960,
+    "prompt": "Excuse me, ____ there a bank near this station?",
+    "options": [
+      "is",
+      "are",
+      "am",
+      "be"
+    ],
+    "answer": "is",
+    "why": "Kalimat beritanya \"There is a bank near this station\". A bank berarti satu bank, tunggal (singular), jadi memakai is. Untuk bertanya, is pindah ke depan there.",
+    "whyWrong": {
+      "are": "\"Are\" cocok bila yang ditanyakan lebih dari satu, padahal a bank menunjuk satu tempat.",
+      "am": "\"Am\" berpasangan dengan I, sedangkan yang ditanyakan di sini adalah a bank.",
+      "be": "\"Be\" adalah bentuk dasar (base form); pertanyaan tentang keadaan sekarang butuh bentuk yang sudah menyesuaikan dengan bendanya."
+    },
+    "context": "Di stasiun kereta: seorang pelancong bertanya kepada petugas."
+  },
+  {
+    "concept": "tobe",
+    "format": "MCQ",
+    "diff": 1130,
+    "prompt": "\"Are the new brochures ready?\" \"Yes, ____.\"",
+    "options": [
+      "they are",
+      "they're",
+      "it is",
+      "are they"
+    ],
+    "answer": "they are",
+    "why": "Brochures jamak (plural), jadi kata gantinya they dan bentuk be-nya are. Dalam jawaban pendek setelah Yes, be berada di ujung kalimat dan diucapkan jelas, jadi ditulis lengkap, tidak disingkat.",
+    "whyWrong": {
+      "they're": "\"They're\" benar di tengah kalimat seperti \"They're ready\", tetapi singkatan ini tidak dipakai bila tidak ada kata lagi sesudahnya.",
+      "it is": "\"It is\" menunjuk satu benda, padahal yang ditanyakan adalah brochures, lebih dari satu.",
+      "are they": "\"Are they\" adalah urutan pertanyaan, padahal bagian ini adalah jawaban."
+    },
+    "context": "Di bagian pemasaran: seorang manajer berbicara dengan desainer sebelum pameran."
+  },
+  {
+    "concept": "tobe",
+    "format": "MCQ",
+    "diff": 1080,
+    "prompt": "The chairs in the waiting area ____ comfortable, but the table is too low.",
+    "options": [
+      "are",
+      "is",
+      "am",
+      "be"
+    ],
+    "answer": "are",
+    "why": "Tanyakan: apa yang nyaman? The chairs, bukan the waiting area. Chairs jamak (plural), jadi memakai are. Frasa in the waiting area cuma memberi tahu letak kursinya.",
+    "whyWrong": {
+      "is": "\"Is\" menggoda karena area tepat di depan titik kosong itu tunggal (singular), tetapi area bukan hal yang dinilai nyaman di sini.",
+      "am": "\"Am\" berpasangan dengan I, padahal kalimat ini membicarakan perabot.",
+      "be": "\"Be\" adalah bentuk dasar (base form) dan tidak langsung mengikuti subjek (subject) dalam kalimat tentang keadaan sekarang."
+    },
+    "context": "Di klinik gigi: seorang pengunjung mengisi kartu saran."
+  },
+  {
+    "concept": "tobe",
+    "format": "MCQ",
+    "diff": 990,
+    "prompt": "The café and the gift shop ____ both on the ground floor.",
+    "options": [
+      "are",
+      "is",
+      "am",
+      "be"
+    ],
+    "answer": "are",
+    "why": "Satu kafe ditambah satu toko menjadi dua tempat. Dua hal yang digabung dengan and menjadi subjek (subject) jamak (plural), jadi memakai are. Kata both juga menunjukkan bahwa yang dibicarakan ada dua.",
+    "whyWrong": {
+      "is": "\"Is\" menggoda karena shop tunggal (singular), tetapi kalimat ini membicarakan dua tempat sekaligus.",
+      "am": "\"Am\" berpasangan dengan I, padahal subjek (subject) di sini adalah dua tempat.",
+      "be": "\"Be\" adalah bentuk dasar (base form) dan tidak langsung mengikuti subjek (subject) dalam kalimat tentang letak sekarang."
+    },
+    "context": "Di museum: seorang pemandu menjawab pertanyaan rombongan."
+  },
+  {
+    "concept": "tobe",
+    "format": "MCQ",
+    "diff": 1050,
+    "prompt": "____ the lobby too cold for the guests?",
+    "options": [
+      "Isn't",
+      "Aren't",
+      "Am not",
+      "Not"
+    ],
+    "answer": "Isn't",
+    "why": "The lobby adalah satu tempat, tunggal (singular), jadi bentuk be-nya is. Pertanyaan negatif menaruh is dan not yang disingkat di depan subjek (subject): Isn't the lobby ...?",
+    "whyWrong": {
+      "Aren't": "\"Aren't\" menggoda karena guests jamak (plural), tetapi guests bukan hal yang ditanyakan dingin atau tidak.",
+      "Am not": "\"Am not\" berpasangan dengan I, sedangkan yang ditanyakan di sini adalah sebuah ruangan.",
+      "Not": "\"Not\" sendirian tidak bisa membuka pertanyaan ini karena kalimatnya jadi tidak punya kata kerja (verb)."
+    },
+    "context": "Di hotel: seorang penyelia berkeliling bersama teknisi gedung."
+  },
+  {
+    "concept": "tobe",
+    "format": "MCQ",
+    "diff": 1075,
+    "prompt": "How many rooms ____ there on the fifth floor?",
+    "options": [
+      "are",
+      "is",
+      "am",
+      "be"
+    ],
+    "answer": "are",
+    "why": "Kalimat beritanya \"There are ten rooms on the fifth floor\". Benda yang dihitung adalah rooms, jamak (plural), jadi memakai are. Dalam pertanyaan, are berada di depan there.",
+    "whyWrong": {
+      "is": "\"Is\" menggoda karena there sering terdengar bersama is, tetapi benda yang dihitung di sini bukan satu.",
+      "am": "\"Am\" berpasangan dengan I, padahal pertanyaan ini tentang jumlah kamar.",
+      "be": "\"Be\" adalah bentuk dasar (base form); pertanyaan tentang keadaan sekarang butuh bentuk yang sudah menyesuaikan dengan bendanya."
+    },
+    "context": "Di kantor pengelola gedung: seorang petugas kebersihan baru menanyakan area kerjanya."
+  },
+  {
+    "concept": "tobe",
+    "format": "WHY",
+    "diff": 1000,
+    "prompt": "Kenapa di \"Are the windows open?\" kata are berada di depan the windows?",
+    "options": [
+      "Karena kalimat ini pertanyaan, jadi are pindah ke depan subjek (subject)",
+      "Karena windows jamak (plural), jadi are harus di awal",
+      "Karena open adalah kata kerja (verb) di kalimat ini"
+    ],
+    "answer": "Karena kalimat ini pertanyaan, jadi are pindah ke depan subjek (subject)",
+    "why": "Bandingkan \"The windows are open.\" (memberi tahu) dan \"Are the windows open?\" (bertanya). Kata-katanya sama, urutannya yang berubah. Dengan be, pertanyaan dibuat dengan memindahkan am, is, atau are ke depan subjek (subject).",
+    "whyWrong": {
+      "Karena windows jamak (plural), jadi are harus di awal": "Bentuk jamak (plural) memang membuat be menjadi are, tetapi tidak mengatur letaknya: di \"The windows are open.\" are tetap di tengah.",
+      "Karena open adalah kata kerja (verb) di kalimat ini": "Open di sini menerangkan keadaan jendela, jadi perannya kata sifat (adjective), dan itu tidak mengatur letak are."
+    },
+    "context": "Di ruang arsip: seorang petugas berbicara dengan rekannya saat hujan mulai turun."
+  },
+  {
+    "concept": "tobe",
+    "format": "WHY",
+    "diff": 985,
+    "prompt": "Kenapa di \"The elevator is not slow\" kata not berada sesudah is?",
+    "options": [
+      "Karena not umumnya ditaruh tepat sesudah am, is, atau are",
+      "Karena not umumnya ditaruh tepat sebelum kata benda (noun)",
+      "Karena elevator adalah benda, bukan orang"
+    ],
+    "answer": "Karena not umumnya ditaruh tepat sesudah am, is, atau are",
+    "why": "Bandingkan \"The elevator is slow.\" dan \"The elevator is not slow.\" Kalimatnya sama, cuma ditambah not di belakang is. Itulah pola negatif untuk be: am not, is not, are not.",
+    "whyWrong": {
+      "Karena not umumnya ditaruh tepat sebelum kata benda (noun)": "Kata yang mengikuti not di sini adalah slow, yaitu kata sifat (adjective), bukan kata benda (noun).",
+      "Karena elevator adalah benda, bukan orang": "Letak not tidak bergantung pada benda atau orang: \"She is not slow\" memakai urutan yang sama."
+    },
+    "context": "Di gedung perkantoran: seorang teknisi menulis catatan setelah pemeriksaan."
+  },
+  {
+    "concept": "tobe",
+    "format": "WHY",
+    "diff": 1080,
+    "prompt": "Kenapa \"There is a bus stop near the offices\" memakai is, padahal offices jamak (plural)?",
+    "options": [
+      "Karena yang dinyatakan ada adalah a bus stop, dan itu tunggal (singular)",
+      "Karena kata There berarti satu benda",
+      "Karena near mengubah offices menjadi tunggal (singular)"
+    ],
+    "answer": "Karena yang dinyatakan ada adalah a bus stop, dan itu tunggal (singular)",
+    "why": "Tanyakan: apa yang ada? A bus stop, satu halte. Benda itulah yang menentukan is atau are sesudah there. Near the offices cuma menjawab di mana, jadi offices tidak ikut menentukan.",
+    "whyWrong": {
+      "Karena kata There berarti satu benda": "There di sini tidak menyebut jumlah; dalam \"There are two stops\" kata yang sama dipakai untuk dua benda.",
+      "Karena near mengubah offices menjadi tunggal (singular)": "Near cuma menunjukkan letak; offices tetap jamak (plural) dengan akhiran -s."
+    },
+    "context": "Di hari pertama kerja: seorang staf personalia menjelaskan lokasi kantor."
+  },
+  {
+    "concept": "tobe",
+    "format": "WHY",
+    "diff": 1100,
+    "prompt": "Kenapa \"The photos of the building are old\" memakai are, padahal building tunggal (singular)?",
+    "options": [
+      "Karena inti subjek (subject) adalah photos, sedangkan of the building cuma keterangan",
+      "Karena building berubah menjadi jamak (plural) sesudah of",
+      "Karena old adalah kata sifat (adjective)"
+    ],
+    "answer": "Karena inti subjek (subject) adalah photos, sedangkan of the building cuma keterangan",
+    "why": "Tanyakan: apa yang sudah lama? Foto-fotonya, belum tentu gedungnya. Photos jamak (plural), jadi are. Bagian of the building menjelaskan foto apa dan bisa dilepas: \"The photos are old.\"",
+    "whyWrong": {
+      "Karena building berubah menjadi jamak (plural) sesudah of": "Of tidak mengubah jumlah; building tanpa -s tetap berarti satu gedung.",
+      "Karena old adalah kata sifat (adjective)": "Kata sifat (adjective) tidak menentukan bentuk be: \"The photo is old\" juga memakai old."
+    },
+    "context": "Di kantor arsitek: seorang asisten merapikan map proyek."
+  },
+  {
+    "concept": "tobe",
+    "format": "WHY",
+    "diff": 1110,
+    "prompt": "Kenapa \"I am not late\" umumnya tidak disingkat menjadi \"I amn't late\"?",
+    "options": [
+      "Karena singkatan yang lazim adalah I'm not, yaitu am digabung dengan I",
+      "Karena kalimat negatif tidak boleh disingkat",
+      "Karena late adalah kata benda (noun)"
+    ],
+    "answer": "Karena singkatan yang lazim adalah I'm not, yaitu am digabung dengan I",
+    "why": "Is not bisa menjadi isn't dan are not bisa menjadi aren't, jadi amn't terlihat masuk akal. Tetapi bahasa Inggris baku menyingkat bagian lain: I am menjadi I'm, lalu not ditulis utuh: \"I'm not late.\"",
+    "whyWrong": {
+      "Karena kalimat negatif tidak boleh disingkat": "Kalimat negatif boleh disingkat; isn't dan aren't adalah buktinya.",
+      "Karena late adalah kata benda (noun)": "Late di sini menerangkan keadaan orang, jadi perannya kata sifat (adjective), dan peran itu tidak mengatur singkatan."
+    },
+    "context": "Di kelas pelatihan bahasa kantor: seorang peserta bertanya tentang tulisannya."
+  },
+  {
+    "concept": "tobe",
+    "format": "WHY",
+    "diff": 1150,
+    "prompt": "Kenapa jawaban pendek \"Yes, I am\" tidak ditulis \"Yes, I'm\"?",
+    "options": [
+      "Karena am di ujung kalimat diucapkan jelas, jadi ditulis lengkap",
+      "Karena I'm dipakai untuk kalimat negatif",
+      "Karena kata Yes membuat subjek (subject) menjadi jamak (plural)"
+    ],
+    "answer": "Karena am di ujung kalimat diucapkan jelas, jadi ditulis lengkap",
+    "why": "Bandingkan \"I'm ready.\" dan \"Yes, I am.\" Pada kalimat pertama masih ada ready, jadi am boleh melemah menjadi 'm. Pada jawaban pendek tidak ada kata lagi sesudah am, jadi am mendapat tekanan dan ditulis utuh.",
+    "whyWrong": {
+      "Karena I'm dipakai untuk kalimat negatif": "I'm juga dipakai di kalimat positif seperti \"I'm ready\", jadi ini bukan soal positif atau negatif.",
+      "Karena kata Yes membuat subjek (subject) menjadi jamak (plural)": "Yes cuma tanda setuju; subjek (subject) tetap I, satu orang."
+    },
+    "context": "Di ruang wawancara: seorang pelamar menjawab pertanyaan singkat."
+  },
+  {
+    "concept": "tobe",
+    "format": "WHY",
+    "diff": 975,
+    "prompt": "Kenapa \"You are the new guide\" memakai are, padahal the new guide adalah satu orang?",
+    "options": [
+      "Karena you berpasangan dengan are, untuk satu orang maupun banyak orang",
+      "Karena guide adalah kata benda (noun) jamak (plural)",
+      "Karena new adalah kata sifat (adjective)"
+    ],
+    "answer": "Karena you berpasangan dengan are, untuk satu orang maupun banyak orang",
+    "why": "Yang menentukan adalah subjek (subject), yaitu you. Bahasa Inggris memakai you are baik saat berbicara dengan satu orang (\"You are the new guide\") maupun dengan banyak orang (\"You are the new guides\").",
+    "whyWrong": {
+      "Karena guide adalah kata benda (noun) jamak (plural)": "Guide tanpa -s berarti satu orang, jadi bentuknya tunggal (singular).",
+      "Karena new adalah kata sifat (adjective)": "Kata sifat (adjective) tidak menentukan bentuk be: \"She is the new guide\" juga memakai new."
+    },
+    "context": "Di kantor agen wisata: seorang penyelia menyambut pegawai yang baru masuk."
+  },
+  {
+    "concept": "tobe",
+    "format": "WHY",
+    "diff": 1000,
+    "prompt": "Kenapa \"The new hotel very large\" belum menjadi kalimat yang benar?",
+    "options": [
+      "Karena belum ada is di antara the new hotel dan very large",
+      "Karena hotel seharusnya berbentuk jamak (plural)",
+      "Karena very tidak boleh dipakai bersama large"
+    ],
+    "answer": "Karena belum ada is di antara the new hotel dan very large",
+    "why": "Dalam bahasa Indonesia, \"Hotel baru itu sangat besar\" sudah lengkap. Bahasa Inggris umumnya butuh kata kerja (verb) di kalimat berita seperti ini. Large adalah kata sifat (adjective), bukan kata kerja, jadi is dipakai sebagai penghubung: \"The new hotel is very large.\"",
+    "whyWrong": {
+      "Karena hotel seharusnya berbentuk jamak (plural)": "Kalimat ini boleh membicarakan satu hotel; mengganti hotel menjadi hotels tetap tidak membuatnya lengkap.",
+      "Karena very tidak boleh dipakai bersama large": "Very large adalah gabungan yang wajar, seperti very small atau very old."
+    },
+    "context": "Di kantor majalah perjalanan: seorang editor memeriksa tulisan penulis baru."
+  },
+  {
+    "concept": "tobe",
+    "format": "WHY",
+    "diff": 1050,
+    "prompt": "Kenapa \"The gym and the pool are open\" memakai are, padahal gym dan pool masing-masing satu?",
+    "options": [
+      "Karena dua hal yang digabung dengan and dihitung jamak (plural)",
+      "Karena pool adalah kata benda (noun) jamak (plural)",
+      "Karena open adalah kata sifat (adjective)"
+    ],
+    "answer": "Karena dua hal yang digabung dengan and dihitung jamak (plural)",
+    "why": "Satu gym ditambah satu kolam sama dengan dua tempat. Kamu bisa menggantinya dengan they: \"They are open.\" Itu sebabnya subjek (subject) gabungan seperti ini memakai are.",
+    "whyWrong": {
+      "Karena pool adalah kata benda (noun) jamak (plural)": "Pool tanpa -s berarti satu kolam.",
+      "Karena open adalah kata sifat (adjective)": "Kata sifat (adjective) tidak menentukan bentuk be: \"The gym is open\" juga memakai open."
+    },
+    "context": "Di hotel: seorang resepsionis membalas pertanyaan tamu lewat surel."
+  },
+  {
+    "concept": "tobe",
+    "format": "WHY",
+    "diff": 1095,
+    "prompt": "Kenapa \"The news is good\" memakai is, padahal news berakhiran -s?",
+    "options": [
+      "Karena news diperlakukan tunggal (singular) walau berakhiran -s",
+      "Karena good membuat subjek (subject) menjadi tunggal (singular)",
+      "Karena is boleh dipakai untuk kata apa pun yang berakhiran -s"
+    ],
+    "answer": "Karena news diperlakukan tunggal (singular) walau berakhiran -s",
+    "why": "Akhiran -s sering menandakan jamak (plural), seperti rooms atau tickets. News berbeda: -s itu bagian dari katanya, dan news dibicarakan sebagai satu hal. Kata gantinya it: \"It is good.\"",
+    "whyWrong": {
+      "Karena good membuat subjek (subject) menjadi tunggal (singular)": "Good tidak mengubah jumlah: \"The results are good\" juga memakai good.",
+      "Karena is boleh dipakai untuk kata apa pun yang berakhiran -s": "Banyak kata berakhiran -s, misalnya rooms dan tickets, tidak berpasangan dengan is."
+    },
+    "context": "Di rapat pagi: seorang direktur membuka laporan penjualan."
+  },
+  {
+    "concept": "tobe",
+    "format": "WHY",
+    "diff": 1045,
+    "prompt": "Kenapa \"There aren't any lamps in the lobby\" memakai aren't, bukan isn't?",
+    "options": [
+      "Karena lamps, benda yang dibicarakan sesudah there, berbentuk jamak (plural)",
+      "Karena lobby berbentuk jamak (plural)",
+      "Karena kalimat negatif umumnya memakai aren't"
+    ],
+    "answer": "Karena lamps, benda yang dibicarakan sesudah there, berbentuk jamak (plural)",
+    "why": "Bandingkan \"There isn't a lamp\" dan \"There aren't any lamps\". Sesudah there, bentuk be mengikuti benda yang disebut: a lamp memakai isn't, lamps memakai aren't.",
+    "whyWrong": {
+      "Karena lobby berbentuk jamak (plural)": "Lobby di sini satu tempat; bentuk jamak (plural)-nya lobbies.",
+      "Karena kalimat negatif umumnya memakai aren't": "Kalimat negatif juga sering memakai bentuk lain, misalnya \"She isn't here\"."
+    },
+    "context": "Di proyek renovasi: seorang perancang interior mencatat kekurangan ruangan."
+  },
+  {
+    "concept": "tobe",
+    "format": "WHY",
+    "diff": 1160,
+    "prompt": "Kenapa \"There is a café downstairs\" berbeda tugasnya dari \"The café is downstairs\"?",
+    "options": [
+      "Karena yang pertama memperkenalkan adanya kafe, yang kedua memberi letak kafe itu",
+      "Karena yang pertama berarti beberapa kafe, yang kedua berarti satu kafe",
+      "Karena yang pertama kalimat berita, yang kedua pertanyaan"
+    ],
+    "answer": "Karena yang pertama memperkenalkan adanya kafe, yang kedua memberi letak kafe itu",
+    "why": "Kedua kalimat ini benar, tetapi tugasnya berbeda. \"There is a café downstairs\" memberi tahu bahwa ada sebuah kafe. \"The café is downstairs\" memberi tahu letak kafe yang sudah sama-sama dikenal. Pola there + be mirip \"ada\" di awal kalimat Indonesia.",
+    "whyWrong": {
+      "Karena yang pertama berarti beberapa kafe, yang kedua berarti satu kafe": "A café berarti satu kafe, dan is juga cocok dengan benda tunggal (singular).",
+      "Karena yang pertama kalimat berita, yang kedua pertanyaan": "\"The café is downstairs\" adalah kalimat berita; dalam pertanyaan, is berada di depan the café."
+    },
+    "context": "Di lobi gedung: seorang petugas berbicara dengan pengunjung."
+  },
+  {
+    "concept": "tobe",
+    "format": "WHY",
+    "diff": 1070,
+    "prompt": "Kenapa \"Our office is small\" memakai is, padahal our menunjuk beberapa orang?",
+    "options": [
+      "Karena subjek (subject)-nya office, satu tempat, dan our cuma menunjukkan pemilik",
+      "Karena our menunjuk satu orang",
+      "Karena small adalah kata sifat (adjective)"
+    ],
+    "answer": "Karena subjek (subject)-nya office, satu tempat, dan our cuma menunjukkan pemilik",
+    "why": "Bandingkan \"We are small\" dan \"Our office is small\". Di kalimat pertama yang dibicarakan orangnya, di kalimat kedua tempatnya. Office tunggal (singular), jadi is, siapa pun pemiliknya.",
+    "whyWrong": {
+      "Karena our menunjuk satu orang": "Our berarti milik kami atau kita, jadi pemiliknya lebih dari satu orang.",
+      "Karena small adalah kata sifat (adjective)": "Kata sifat (adjective) tidak menentukan bentuk be: \"The rooms are small\" juga memakai small."
+    },
+    "context": "Di acara temu usaha: seorang pendiri perusahaan memperkenalkan timnya."
+  },
+  {
+    "concept": "tobe",
+    "format": "WHY",
+    "diff": 1135,
+    "prompt": "Kenapa \"It is two kilometers to the airport\" memakai is, padahal kilometers berakhiran -s?",
+    "options": [
+      "Karena subjek (subject)-nya it, dan it berpasangan dengan is",
+      "Karena two membuat kilometers menjadi tunggal (singular)",
+      "Karena kilometers adalah kata kerja (verb)"
+    ],
+    "answer": "Karena subjek (subject)-nya it, dan it berpasangan dengan is",
+    "why": "Bentuk be mengikuti subjek (subject), yang di kalimat berita ini berada di depan be. Di sini kata itu it, yang dipakai untuk membicarakan jarak. Two kilometers berada sesudah is, jadi tidak ikut menentukan.",
+    "whyWrong": {
+      "Karena two membuat kilometers menjadi tunggal (singular)": "Two berarti dua, dan kata benda (noun) sesudahnya justru berbentuk jamak (plural).",
+      "Karena kilometers adalah kata kerja (verb)": "Kilometers adalah satuan jarak, jadi perannya kata benda (noun)."
+    },
+    "context": "Di dalam taksi: seorang sopir menjawab pertanyaan penumpang."
+  },
+  {
+    "concept": "tobe",
+    "format": "REWRITE",
+    "diff": 1000,
+    "prompt": "Mana kalimat yang benar? Posisi: menanyakan apakah ruang rapat kosong.",
+    "options": [
+      "Is the meeting room empty?",
+      "Is empty the meeting room?",
+      "Are the meeting room empty?"
+    ],
+    "answer": "Is the meeting room empty?",
+    "why": "Mulai dari kalimat beritanya: \"The meeting room is empty.\" Untuk bertanya, pindahkan is ke depan subjek (subject), dan sisanya tetap di tempat.",
+    "whyWrong": {
+      "Is empty the meeting room?": "Is sudah di depan, tetapi empty ikut pindah. Subjek (subject) the meeting room seharusnya datang langsung sesudah is.",
+      "Are the meeting room empty?": "Are berpasangan dengan subjek (subject) jamak (plural), padahal the meeting room adalah satu ruang."
+    },
+    "context": "Di koridor kantor: seorang asisten mencari tempat untuk rapat mendadak."
+  },
+  {
+    "concept": "tobe",
+    "format": "REWRITE",
+    "diff": 1075,
+    "prompt": "Mana kalimat yang benar? Posisi: memberi tahu bahwa kamar di lantai dua tidak besar.",
+    "options": [
+      "The rooms on the second floor are not big.",
+      "The rooms on the second floor is not big.",
+      "The rooms on the second floor not are big."
+    ],
+    "answer": "The rooms on the second floor are not big.",
+    "why": "Inti subjek (subject) adalah rooms, jamak (plural), jadi are. Lalu not ditaruh tepat sesudah are.",
+    "whyWrong": {
+      "The rooms on the second floor is not big.": "Is mungkin terasa pas karena dekat dengan floor, tetapi floor cuma bagian dari keterangan letak.",
+      "The rooms on the second floor not are big.": "Urutannya terbalik: not mendahului be. Ini pengaruh bahasa Indonesia, yang menaruh \"tidak\" di depan."
+    },
+    "context": "Di penginapan: pemilik menjelaskan pilihan kamar kepada agen wisata."
+  },
+  {
+    "concept": "tobe",
+    "format": "REWRITE",
+    "diff": 1000,
+    "prompt": "Mana kalimat yang benar? Posisi: memberi tahu bahwa gedung ini tidak punya lift.",
+    "options": [
+      "There isn't an elevator in this building.",
+      "There aren't an elevator in this building.",
+      "There not is an elevator in this building."
+    ],
+    "answer": "There isn't an elevator in this building.",
+    "why": "An elevator berarti satu lift, tunggal (singular), jadi sesudah there dipakai is. Bentuk negatifnya is not atau isn't.",
+    "whyWrong": {
+      "There aren't an elevator in this building.": "Aren't cocok dengan benda jamak (plural), padahal an menandakan satu benda.",
+      "There not is an elevator in this building.": "Not berada di depan be, padahal dalam bahasa Inggris urutannya kebalikannya."
+    },
+    "context": "Di depan gedung tua: seorang petugas menyambut tamu yang membawa koper."
+  },
+  {
+    "concept": "tobe",
+    "format": "REWRITE",
+    "diff": 1040,
+    "prompt": "Mana kalimat yang benar? Posisi: menanyakan apakah ada taksi di luar hotel.",
+    "options": [
+      "Is there a taxi outside the hotel?",
+      "Are there a taxi outside the hotel?",
+      "There a taxi is outside the hotel?"
+    ],
+    "answer": "Is there a taxi outside the hotel?",
+    "why": "Kalimat beritanya \"There is a taxi outside the hotel.\" A taxi berarti satu taksi, tunggal (singular), jadi memakai is, dan dalam pertanyaan is pindah ke depan there.",
+    "whyWrong": {
+      "Are there a taxi outside the hotel?": "Are cocok dengan benda jamak (plural), padahal a menandakan satu taksi.",
+      "There a taxi is outside the hotel?": "Be terletak jauh di belakang, padahal pertanyaan seperti ini dibuka dengan be."
+    },
+    "context": "Di meja depan hotel: seorang tamu bersiap pergi ke bandara."
+  },
+  {
+    "concept": "tobe",
+    "format": "REWRITE",
+    "diff": 1105,
+    "prompt": "Mana kalimat yang benar? Posisi: menanyakan apakah tamu dari Jepang ada di lobi.",
+    "options": [
+      "Are the guests from Japan in the lobby?",
+      "Is the guests from Japan in the lobby?",
+      "Are in the lobby the guests from Japan?"
+    ],
+    "answer": "Are the guests from Japan in the lobby?",
+    "why": "Subjek (subject) utuhnya adalah the guests from Japan, dan intinya guests, jamak (plural). Jadi are berada di depan, lalu seluruh subjek, lalu tempatnya.",
+    "whyWrong": {
+      "Is the guests from Japan in the lobby?": "Is berpasangan dengan subjek (subject) tunggal (singular); nama negara Japan di sini cuma keterangan asal.",
+      "Are in the lobby the guests from Japan?": "Tempat in the lobby disisipkan sebelum subjek (subject), padahal keterangan tempat di pertanyaan ini berada di belakang."
+    },
+    "context": "Lewat telepon: seorang sopir jemputan berbicara dengan resepsionis."
+  },
+  {
+    "concept": "tobe",
+    "format": "REWRITE",
+    "diff": 995,
+    "prompt": "Mana kalimat yang benar? Posisi: menjawab \"tidak\" untuk pertanyaan apakah Pak Hadi ada di gudang.",
+    "options": [
+      "No, he isn't in the warehouse.",
+      "No, he not in the warehouse.",
+      "No, he aren't in the warehouse."
+    ],
+    "answer": "No, he isn't in the warehouse.",
+    "why": "He tunggal (singular), jadi memakai is. Bentuk negatifnya is not, disingkat isn't, lalu tempatnya menyusul.",
+    "whyWrong": {
+      "No, he not in the warehouse.": "Kalimat ini tidak punya kata kerja (verb): not sendirian tidak bisa menghubungkan he dengan tempatnya.",
+      "No, he aren't in the warehouse.": "Aren't berpasangan dengan you, we, they, atau subjek (subject) jamak (plural), bukan dengan satu orang seperti he."
+    },
+    "context": "Di pabrik: seorang petugas keamanan menerima telepon dari kantor pusat."
+  },
+  {
+    "concept": "tobe",
+    "format": "REWRITE",
+    "diff": 945,
+    "prompt": "Mana kalimat yang benar? Posisi: memberi tahu bahwa cabang baru sangat jauh dari bandara.",
+    "options": [
+      "The new branch is very far from the airport.",
+      "The new branch very far from the airport.",
+      "The new branch be very far from the airport."
+    ],
+    "answer": "The new branch is very far from the airport.",
+    "why": "The new branch adalah satu cabang, tunggal (singular), jadi memakai is. Bahasa Indonesia tidak butuh kata penghubung di sini, tetapi bahasa Inggris butuh is sebelum very far.",
+    "whyWrong": {
+      "The new branch very far from the airport.": "Kalimat ini tidak punya kata kerja (verb), karena mengikuti susunan bahasa Indonesia kata demi kata.",
+      "The new branch be very far from the airport.": "Be adalah bentuk dasar (base form) dan belum disesuaikan dengan subjek (subject) the new branch."
+    },
+    "context": "Di bank: seorang manajer wilayah menjelaskan lokasi kepada tim barunya."
+  },
+  {
+    "concept": "tobe",
+    "format": "REWRITE",
+    "diff": 1040,
+    "prompt": "Mana kalimat yang benar? Posisi: memberi tahu bahwa koper dan ransel ini berat.",
+    "options": [
+      "This suitcase and this backpack are heavy.",
+      "This suitcase and this backpack is heavy.",
+      "This suitcase and this backpack am heavy."
+    ],
+    "answer": "This suitcase and this backpack are heavy.",
+    "why": "Satu koper ditambah satu ransel berarti dua barang. Subjek (subject) yang digabung dengan and seperti ini jamak (plural), jadi memakai are.",
+    "whyWrong": {
+      "This suitcase and this backpack is heavy.": "Is mungkin terasa pas karena backpack tunggal (singular), tetapi yang dibicarakan di sini dua barang sekaligus.",
+      "This suitcase and this backpack am heavy.": "Am berpasangan dengan I, padahal kalimat ini membicarakan barang."
+    },
+    "context": "Di bandara: seorang penumpang berbicara dengan petugas bagasi."
+  },
+  {
+    "concept": "tobe",
+    "format": "REWRITE",
+    "diff": 1110,
+    "prompt": "Mana kalimat yang benar? Posisi: menanyakan letak kunci pintu darurat.",
+    "options": [
+      "Where is the key to the fire exit?",
+      "Where the key to the fire exit is?",
+      "Where are the key to the fire exit?"
+    ],
+    "answer": "Where is the key to the fire exit?",
+    "why": "The key tunggal (singular), jadi memakai is. Sesudah kata tanya (question word) where, is berada di depan subjek (subject): Where is the key ...?",
+    "whyWrong": {
+      "Where the key to the fire exit is?": "Is ditinggal di belakang seperti pada kalimat berita, padahal ini pertanyaan langsung.",
+      "Where are the key to the fire exit?": "Are berpasangan dengan subjek (subject) jamak (plural), padahal key tanpa -s berarti satu kunci."
+    },
+    "context": "Di gudang: seorang petugas keselamatan bersiap melakukan latihan evakuasi."
+  },
+  {
+    "concept": "tobe",
+    "format": "REWRITE",
+    "diff": 1035,
+    "prompt": "Mana kalimat yang benar? Posisi: memberi tahu bahwa di rak ada sepuluh kotak pena.",
+    "options": [
+      "There are ten boxes of pens on the shelf.",
+      "There is ten boxes of pens on the shelf.",
+      "There ten boxes of pens are on the shelf."
+    ],
+    "answer": "There are ten boxes of pens on the shelf.",
+    "why": "Benda yang dinyatakan ada adalah ten boxes, jamak (plural), jadi there diikuti are. Urutannya: there, be, benda, lalu tempat.",
+    "whyWrong": {
+      "There is ten boxes of pens on the shelf.": "Is cocok dengan satu benda, padahal ten berarti sepuluh.",
+      "There ten boxes of pens are on the shelf.": "Be terpisah jauh dari There, padahal pada pola \"ada ...\" keduanya berdampingan."
+    },
+    "context": "Di ruang perlengkapan kantor: seorang staf menghitung persediaan."
+  },
+  {
+    "concept": "tobe",
+    "format": "REWRITE",
+    "diff": 1100,
+    "prompt": "Mana kalimat yang benar? Posisi: memberi tahu bahwa ada apotek di sebelah bank.",
+    "options": [
+      "There is a pharmacy next to the bank.",
+      "There has a pharmacy next to the bank.",
+      "There are a pharmacy next to the bank."
+    ],
+    "answer": "There is a pharmacy next to the bank.",
+    "why": "Untuk menyatakan \"ada\", bahasa Inggris memakai there + be. A pharmacy berarti satu apotek, tunggal (singular), jadi is.",
+    "whyWrong": {
+      "There has a pharmacy next to the bank.": "Has berarti mempunyai dan butuh pemilik sebagai subjek (subject); There bukan pemilik apotek itu.",
+      "There are a pharmacy next to the bank.": "Are cocok dengan benda jamak (plural), padahal a menandakan satu benda."
+    },
+    "context": "Di pusat informasi kota: seorang petugas membantu wisatawan."
+  },
+  {
+    "concept": "tobe",
+    "format": "REWRITE",
+    "diff": 1125,
+    "prompt": "Mana kalimat yang benar? Posisi: menanyakan dengan nada memastikan apakah tiket anak gratis.",
+    "options": [
+      "Aren't the tickets free for children?",
+      "Isn't the tickets free for children?",
+      "Aren't free the tickets for children?"
+    ],
+    "answer": "Aren't the tickets free for children?",
+    "why": "Tickets jamak (plural), jadi are, dan bentuk negatif singkatnya aren't. Dalam pertanyaan, aren't pindah ke depan subjek (subject) the tickets.",
+    "whyWrong": {
+      "Isn't the tickets free for children?": "Isn't berpasangan dengan subjek (subject) tunggal (singular), padahal tickets berakhiran -s.",
+      "Aren't free the tickets for children?": "Free disisipkan sebelum the tickets, padahal subjek (subject) seharusnya datang lebih dulu."
+    },
+    "context": "Di loket museum: seorang pengunjung membaca papan harga."
+  },
+  {
+    "concept": "tobe",
+    "format": "REWRITE",
+    "diff": 940,
+    "prompt": "Mana kalimat yang benar? Posisi: memberi tahu bahwa pembicara bukan pemilik toko ini.",
+    "options": [
+      "I am not the owner of this shop.",
+      "I is not the owner of this shop.",
+      "I not am the owner of this shop."
+    ],
+    "answer": "I am not the owner of this shop.",
+    "why": "I berpasangan dengan am, dan not ditaruh tepat sesudah am.",
+    "whyWrong": {
+      "I is not the owner of this shop.": "Is berpasangan dengan he, she, it, atau satu benda, bukan dengan I.",
+      "I not am the owner of this shop.": "Not mendahului be, padahal dalam bahasa Inggris urutannya kebalikannya."
+    },
+    "context": "Di sebuah toko: seorang pegawai menjawab pertanyaan pemasok."
+  },
+  {
+    "concept": "tobe",
+    "format": "REWRITE",
+    "diff": 1090,
+    "prompt": "Mana kalimat yang benar? Posisi: memberi tahu bahwa mesin cetak itu baru, tetapi lambat.",
+    "options": [
+      "The printers are new, but they are very slow.",
+      "The printers is new, but they are very slow.",
+      "The printers are new, but they is very slow."
+    ],
+    "answer": "The printers are new, but they are very slow.",
+    "why": "Printers jamak (plural), jadi are. Kata ganti (pronoun) they menunjuk printers yang sama, jadi bagian kedua juga memakai are.",
+    "whyWrong": {
+      "The printers is new, but they are very slow.": "Bagian pertama keliru: is tidak cocok dengan printers yang jamak (plural).",
+      "The printers are new, but they is very slow.": "Bagian kedua keliru: is tidak berpasangan dengan they."
+    },
+    "context": "Di rapat bagian TI: seorang staf melaporkan kondisi peralatan."
+  },
+  {
+    "concept": "tobe",
+    "format": "REWRITE",
+    "diff": 1150,
+    "prompt": "Mana kalimat yang benar? Posisi: memberi tahu bahwa udara di luar sangat dingin hari ini.",
+    "options": [
+      "It is very cold outside today.",
+      "There is very cold outside today.",
+      "Is very cold outside today."
+    ],
+    "answer": "It is very cold outside today.",
+    "why": "Untuk cuaca, bahasa Inggris memakai it sebagai pengisi tempat subjek (subject). It di sini tidak menunjuk benda tertentu, dan it berpasangan dengan is.",
+    "whyWrong": {
+      "There is very cold outside today.": "There is butuh benda yang dinyatakan ada, sedangkan very cold cuma sifat, bukan benda.",
+      "Is very cold outside today.": "Kalimat berita ini tidak punya subjek (subject). Bahasa Indonesia boleh langsung berkata \"Sangat dingin\", tetapi bahasa Inggris baku umumnya tidak."
+    },
+    "context": "Di pintu masuk kantor: seorang satpam menyapa pegawai yang akan keluar makan siang."
+  },
+  {
+    "concept": "tobe",
+    "format": "REWRITE",
+    "diff": 1120,
+    "prompt": "Mana kalimat yang benar? Posisi: memberi tahu pekerjaan pemilik dua restoran itu.",
+    "options": [
+      "The owner of the two restaurants is a famous chef.",
+      "The owner of the two restaurants are a famous chef.",
+      "The owner of the two restaurants be a famous chef."
+    ],
+    "answer": "The owner of the two restaurants is a famous chef.",
+    "why": "Tanyakan: siapa yang koki? The owner, satu orang, tunggal (singular), jadi memakai is. Of the two restaurants cuma menerangkan pemilik apa.",
+    "whyWrong": {
+      "The owner of the two restaurants are a famous chef.": "Are mungkin terasa pas karena dekat dengan restaurants, tetapi restoran bukan orang yang menjadi koki.",
+      "The owner of the two restaurants be a famous chef.": "Be adalah bentuk dasar (base form) dan belum disesuaikan dengan subjek (subject)."
+    },
+    "context": "Di acara kuliner: seorang pembawa acara memperkenalkan narasumber."
+  },
+  {
+    "concept": "tobe",
+    "format": "REWRITE",
+    "diff": 1070,
+    "prompt": "Mana kalimat yang benar? Posisi: memberi tahu bahwa manajer dan asistennya tidak ada di kantor minggu ini.",
+    "options": [
+      "The manager and her assistant are not in the office this week.",
+      "The manager and her assistant is not in the office this week.",
+      "The manager and her assistant not are in the office this week."
+    ],
+    "answer": "The manager and her assistant are not in the office this week.",
+    "why": "Manajer dan asistennya adalah dua orang, jadi subjek (subject) ini jamak (plural) dan memakai are. Not ditaruh tepat sesudah are.",
+    "whyWrong": {
+      "The manager and her assistant is not in the office this week.": "Is mungkin terasa pas karena assistant tunggal (singular), tetapi yang dibicarakan di sini dua orang.",
+      "The manager and her assistant not are in the office this week.": "Not mendahului be, mengikuti urutan \"tidak ada\" dalam bahasa Indonesia; urutan Inggrisnya kebalikannya."
+    },
+    "context": "Lewat telepon: seorang resepsionis menjawab klien yang ingin bertemu."
+  },
+  {
+    "concept": "tobe",
+    "format": "ERROR",
+    "diff": 955,
+    "prompt": "Mana bagian yang salah? \"The main office be in Singapore.\"",
+    "options": [
+      "be",
+      "The main office",
+      "in",
+      "Singapore"
+    ],
+    "answer": "be",
+    "why": "The main office adalah satu kantor, tunggal (singular), jadi kalimat ini butuh is: \"The main office is in Singapore.\" Be adalah bentuk dasar (base form) yang belum disesuaikan dengan subjek (subject).",
+    "whyWrong": {
+      "The main office": "\"The main office\" sudah benar: satu kantor pusat, tunggal (singular).",
+      "in": "\"In\" sudah benar karena Singapore adalah kota sekaligus negara, dan in dipakai untuk wilayah seperti itu.",
+      "Singapore": "\"Singapore\" sudah benar: nama tempat ditulis dengan huruf besar dan tanpa the."
+    },
+    "context": "Di halaman profil perusahaan: seorang staf humas menulis draf pertama."
+  },
+  {
+    "concept": "tobe",
+    "format": "ERROR",
+    "diff": 930,
+    "prompt": "Mana bagian yang salah? \"Ms. Sato are our new accountant.\"",
+    "options": [
+      "are",
+      "Ms. Sato",
+      "our",
+      "new accountant"
+    ],
+    "answer": "are",
+    "why": "Ms. Sato adalah satu orang, tunggal (singular), dan bisa diganti she. Pasangannya is: \"Ms. Sato is our new accountant.\"",
+    "whyWrong": {
+      "Ms. Sato": "\"Ms. Sato\" sudah benar: gelar dan nama satu orang.",
+      "our": "\"Our\" sudah benar: kata ini menunjukkan bahwa ia bekerja untuk perusahaan kami.",
+      "new accountant": "\"New accountant\" sudah benar: satu orang, dan new ditaruh di depan kata benda (noun)."
+    },
+    "context": "Di surel perkenalan: bagian personalia mengabarkan pegawai yang baru masuk."
+  },
+  {
+    "concept": "tobe",
+    "format": "ERROR",
+    "diff": 1100,
+    "prompt": "Mana bagian yang salah? \"Lunch and dinner is not free, but both are cheap.\"",
+    "options": [
+      "is",
+      "Lunch and dinner",
+      "not free",
+      "both are cheap"
+    ],
+    "answer": "is",
+    "why": "Lunch and dinner adalah dua hal, dan kata both menegaskannya. Subjek (subject) jamak (plural) ini butuh are: \"Lunch and dinner are not free, but both are cheap.\"",
+    "whyWrong": {
+      "Lunch and dinner": "\"Lunch and dinner\" sudah benar: dua waktu makan digabung dengan and, dan nama waktu makan umumnya tanpa the.",
+      "not free": "\"Not free\" sudah benar: not berada di depan kata sifat (adjective) free dan sesudah be.",
+      "both are cheap": "\"Both are cheap\" sudah benar: both menunjuk dua waktu makan yang disebut di awal."
+    },
+    "context": "Di situs web sebuah hotel: seorang penyunting memeriksa bagian tentang restoran."
+  },
+  {
+    "concept": "tobe",
+    "format": "ERROR",
+    "diff": 1050,
+    "prompt": "Mana bagian yang salah? \"There are only one window in the storage room.\"",
+    "options": [
+      "are",
+      "There",
+      "only one window",
+      "in the storage room"
+    ],
+    "answer": "are",
+    "why": "Sesudah there, bentuk be mengikuti benda yang disebut. Only one window berarti satu jendela, tunggal (singular), jadi butuh is: \"There is only one window in the storage room.\"",
+    "whyWrong": {
+      "There": "\"There\" sudah benar: kata ini membuka kalimat yang menyatakan sesuatu itu ada.",
+      "only one window": "\"Only one window\" sudah benar: one diikuti kata benda (noun) tunggal (singular), tanpa -s.",
+      "in the storage room": "\"In the storage room\" sudah benar: in dipakai untuk letak di dalam ruangan."
+    },
+    "context": "Di laporan pemeriksaan gedung: seorang inspektur menggambarkan sebuah ruangan."
+  },
+  {
+    "concept": "tobe",
+    "format": "ERROR",
+    "diff": 1125,
+    "prompt": "Mana bagian yang salah? \"The keys to the front door is new, so they are very shiny.\"",
+    "options": [
+      "is",
+      "The keys",
+      "to the front door",
+      "they are"
+    ],
+    "answer": "is",
+    "why": "Yang baru adalah keys, bukan door. Keys jamak (plural), dan they di bagian kedua juga menunjuk lebih dari satu, jadi butuh are: \"The keys to the front door are new.\"",
+    "whyWrong": {
+      "The keys": "\"The keys\" sudah benar: bentuk jamak (plural) ini cocok dengan they di bagian kedua.",
+      "to the front door": "\"To the front door\" sudah benar: kunci untuk sebuah pintu disebut key to the door.",
+      "they are": "\"They are\" sudah benar: they berpasangan dengan are dan menunjuk kembali ke benda di awal kalimat."
+    },
+    "context": "Di kantor sewa apartemen: seorang petugas menulis catatan serah terima."
+  }
+]

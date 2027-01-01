@@ -1,0 +1,441 @@
+[
+  {
+    "n": 1,
+    "h": "c45bfbae8a414589",
+    "concept": "vocab_technology",
+    "format": "MCQ",
+    "prompt": "The room is very large. Please speak into the ____, so everyone can hear you.",
+    "options": [
+      "microphone",
+      "monitor",
+      "keyboard",
+      "printer"
+    ],
+    "answer": "microphone",
+    "why": "Suaranya perlu terdengar di ruangan besar. Alat yang menangkap suara supaya bisa dikeraskan disebut microphone (mikrofon).",
+    "whyWrong": {
+      "monitor": "Monitor menampilkan informasi dari komputer. Berbicara ke monitor biasanya tidak membuat suaramu terdengar lebih jauh.",
+      "keyboard": "Keyboard (papan ketik) dipakai untuk mengetik. Alat ini tidak menangkap suara.",
+      "printer": "Printer mencetak teks atau gambar ke kertas. Alat ini tidak membantu orang mendengar suaramu."
+    },
+    "context": "Di aula seminar: seorang panitia membantu pembicara bersiap."
+  },
+  {
+    "n": 2,
+    "h": "838100d2ce603548",
+    "concept": "vocab_technology",
+    "format": "MCQ",
+    "prompt": "A computer program for writing letters is a kind of ____.",
+    "options": [
+      "software",
+      "hardware",
+      "maintenance",
+      "toner"
+    ],
+    "answer": "software",
+    "why": "Yang disebut adalah a computer program. Program yang berjalan di komputer termasuk software (perangkat lunak).",
+    "whyWrong": {
+      "hardware": "Hardware (perangkat keras) adalah bagian fisik komputer yang bisa disentuh, misalnya papan ketik. Program tidak bisa disentuh.",
+      "maintenance": "Maintenance (perawatan) adalah pekerjaan menjaga sesuatu tetap baik. Program untuk menulis surat bukan pekerjaan merawat.",
+      "toner": "Toner adalah serbuk tinta untuk printer dan mesin fotokopi. Program tidak terbuat dari tinta."
+    },
+    "context": "Di kursus komputer: seorang pengajar memberi contoh pada pelajaran pertama."
+  },
+  {
+    "n": 3,
+    "h": "035adb86f69aeb1e",
+    "concept": "vocab_technology",
+    "format": "MCQ",
+    "prompt": "My phone battery is very low. Do you have a ____?",
+    "options": [
+      "charger",
+      "projector",
+      "keyboard",
+      "folder"
+    ],
+    "answer": "charger",
+    "why": "Baterainya hampir habis, jadi perlu diisi listrik. Alat untuk mengisi baterai disebut charger (pengisi daya).",
+    "whyWrong": {
+      "projector": "Projector (proyektor) menampilkan gambar di layar atau dinding. Alat ini tidak dipakai untuk mengisi baterai telepon.",
+      "keyboard": "Keyboard (papan ketik) dipakai untuk mengetik. Papan ketik umumnya bukan alat untuk mengisi baterai yang hampir habis.",
+      "folder": "Folder adalah tempat menyimpan berkas atau dokumen. Benda ini tidak memberi listrik ke telepon."
+    },
+    "context": "Di ruang tunggu klinik: seorang tamu berbicara dengan petugas di meja depan."
+  },
+  {
+    "n": 4,
+    "h": "ad4216cd9f832cc0",
+    "concept": "vocab_technology",
+    "format": "MCQ",
+    "prompt": "The guard can see the parking lot because there is a ____ on the wall outside.",
+    "options": [
+      "camera",
+      "keyboard",
+      "battery",
+      "microphone"
+    ],
+    "answer": "camera",
+    "why": "Penjaga bisa melihat tempat parkir lewat alat di dinding luar. Alat yang mengambil gambar disebut camera (kamera).",
+    "whyWrong": {
+      "keyboard": "Keyboard (papan ketik) dipakai untuk mengetik. Alat ini tidak mengambil gambar tempat parkir.",
+      "battery": "Battery (baterai) menyimpan listrik. Baterai di dinding tidak memperlihatkan tempat parkir kepada penjaga.",
+      "microphone": "Microphone (mikrofon) menangkap suara. Dengan alat ini penjaga bisa mendengar, bukan melihat."
+    },
+    "context": "Di gedung kantor: seorang manajer menjelaskan pekerjaan di pos jaga."
+  },
+  {
+    "n": 5,
+    "h": "31a9121fddb3bbd9",
+    "concept": "vocab_technology",
+    "format": "MCQ",
+    "prompt": "Phones and tablets are useful ____. We use them to read email outside the office.",
+    "options": [
+      "devices",
+      "technicians",
+      "passwords",
+      "websites"
+    ],
+    "answer": "devices",
+    "why": "Telepon dan tablet adalah alat elektronik. Alat yang dibuat untuk tujuan tertentu disebut device (perangkat), dan karena lebih dari satu dipakai devices.",
+    "whyWrong": {
+      "technicians": "Technician (teknisi) adalah orang yang menangani mesin. Telepon dan tablet adalah benda, bukan orang.",
+      "passwords": "Password (kata sandi) adalah kata rahasia untuk masuk. Telepon dan tablet adalah benda yang bisa dipegang, bukan kata.",
+      "websites": "Website (situs web) adalah tempat di internet yang berisi halaman. Telepon bisa membuka situs web, tetapi telepon sendiri bukan situs web."
+    },
+    "context": "Di perusahaan properti: seorang agen bercerita tentang pekerjaannya di lapangan."
+  },
+  {
+    "n": 6,
+    "h": "d2c0c0a770aac4f9",
+    "concept": "vocab_technology",
+    "format": "WHY",
+    "prompt": "Di sebuah printer ada catatan \"Out of toner\". Kenapa printernya belum tentu perlu diperbaiki?",
+    "options": [
+      "Karena yang habis adalah tintanya, bukan mesinnya yang rusak",
+      "Karena toner berarti orang yang memperbaiki printer",
+      "Karena catatan itu berarti printernya masih baru"
+    ],
+    "answer": "Karena yang habis adalah tintanya, bukan mesinnya yang rusak",
+    "why": "Out of + nama barang di sini berarti kehabisan barang itu. Toner adalah serbuk tinta untuk printer. Jadi langkah pertamanya memasang toner baru. Kalau mesinnya yang rusak, catatannya bisa berbunyi \"Out of order\".",
+    "whyWrong": {
+      "Karena toner berarti orang yang memperbaiki printer": "Orang yang memperbaiki alat disebut technician (teknisi). Toner adalah serbuk tinta yang dipakai di dalam printer.",
+      "Karena catatan itu berarti printernya masih baru": "Baru dalam bahasa Inggris adalah new. Out of toner membicarakan persediaan tinta, dan itu bisa terjadi pada printer baru atau lama."
+    },
+    "context": "Di kantor redaksi: seorang magang melihat catatan sebelum mencetak."
+  },
+  {
+    "n": 7,
+    "h": "cd88375f5bf3714c",
+    "concept": "vocab_technology",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: printernya masih baik, tetapi tidak ada tinta lagi di dalamnya.",
+    "options": [
+      "The printer is out of ink.",
+      "The printer is out of order.",
+      "The printer is full of ink."
+    ],
+    "answer": "The printer is out of ink.",
+    "why": "Tintanya habis. Out of + nama barang di sini berarti kehabisan barang itu, jadi out of ink berarti kehabisan tinta.",
+    "whyWrong": {
+      "The printer is out of order.": "Untuk mesin, out of order berarti rusak atau tidak bisa dipakai. Di posisi ini mesinnya masih baik.",
+      "The printer is full of ink.": "Full of berarti penuh dengan. Kalimat ini berkata tintanya masih banyak, kebalikan dari posisinya."
+    },
+    "context": "Di kantor sekolah: seorang staf memberi tahu rekannya."
+  },
+  {
+    "n": 8,
+    "h": "453d7768c74bdf4e",
+    "concept": "vocab_technology",
+    "format": "MCQ",
+    "prompt": "Please ____ the coffee machine before you clean it. Water and electricity are dangerous together.",
+    "options": [
+      "unplug",
+      "restart",
+      "install",
+      "update"
+    ],
+    "answer": "unplug",
+    "why": "Alatnya akan dibersihkan, dan listrik berbahaya bila bertemu air. Mencabut steker alat dari sumber listrik disebut unplug.",
+    "whyWrong": {
+      "restart": "Restart berarti menyalakan ulang. Mesin yang menyala masih memakai listrik, jadi bahayanya tetap ada.",
+      "install": "Install berarti memasang supaya bisa dipakai. Mesin ini akan dibersihkan, dan memasangnya tidak menjauhkan listrik dari air.",
+      "update": "Update berarti memperbarui, misalnya program ke versi terbaru. Memperbarui tidak memutus listrik sebelum mesin dibersihkan."
+    },
+    "context": "Di dapur kantor: seorang pengawas mengingatkan petugas baru."
+  },
+  {
+    "n": 9,
+    "h": "ae171e0f1c9a06ce",
+    "concept": "vocab_technology",
+    "format": "MCQ",
+    "prompt": "You can send the photo by email. Just ____ it to your message.",
+    "options": [
+      "attach",
+      "install",
+      "restart",
+      "unplug"
+    ],
+    "answer": "attach",
+    "why": "Fotonya ikut dikirim bersama pesan email. Melampirkan berkas ke pesan disebut attach, dan pasangannya to.",
+    "whyWrong": {
+      "install": "Install berarti memasang alat atau program supaya bisa dipakai. Foto adalah berkas, dan pesan bukan tempat memasang program.",
+      "restart": "Restart berarti menyalakan ulang, misalnya komputer. Foto tidak dinyalakan ulang ke dalam pesan.",
+      "unplug": "Unplug berarti mencabut steker alat dari sumber listrik. Foto tidak punya steker."
+    },
+    "context": "Di agen properti: seorang rekan membantu pegawai baru mengirim pesan."
+  },
+  {
+    "n": 10,
+    "h": "453a312740abe169",
+    "concept": "vocab_technology",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: berkasnya ada di situs web, dan kamu ingin rekanmu punya salinannya di laptop.",
+    "options": [
+      "Please download the file to your laptop.",
+      "Please upload the file from your laptop.",
+      "Please delete the file from your laptop."
+    ],
+    "answer": "Please download the file to your laptop.",
+    "why": "Berkasnya berpindah dari situs web ke laptop. Menyalin berkas dari internet ke perangkat disebut download (mengunduh), dan to menunjukkan tujuannya.",
+    "whyWrong": {
+      "Please upload the file from your laptop.": "Upload (mengunggah) berarti mengirim berkas dari perangkat ke internet. Di posisi ini berkasnya belum ada di laptop rekanmu.",
+      "Please delete the file from your laptop.": "Delete berarti menghapus. Kalimat ini menghilangkan berkas dari laptop, padahal kamu ingin berkasnya ada di sana."
+    },
+    "context": "Di biro iklan: seorang manajer proyek menulis pesan kepada timnya."
+  },
+  {
+    "n": 11,
+    "h": "7c8c212f0f49309f",
+    "concept": "vocab_technology",
+    "format": "MCQ",
+    "prompt": "This contract is only on paper. Please ____ it and email me the file.",
+    "options": [
+      "scan",
+      "print",
+      "restart",
+      "delete"
+    ],
+    "answer": "scan",
+    "why": "Kontraknya hanya ada di kertas, tetapi yang diminta berkas lewat email. Menyalin dokumen kertas ke komputer dengan mesin disebut scan (memindai).",
+    "whyWrong": {
+      "print": "Print berarti mencetak ke kertas. Kontraknya sudah ada di kertas; yang belum ada adalah berkas di komputernya.",
+      "restart": "Restart berarti menyalakan ulang, misalnya komputer. Selembar kontrak tidak bisa dinyalakan ulang.",
+      "delete": "Delete berarti menghapus. Kontrak yang dihapus tidak bisa dikirim lewat email."
+    },
+    "context": "Di firma hukum: seorang pengacara menulis pesan kepada asistennya."
+  },
+  {
+    "n": 12,
+    "h": "1851ea976e88d906",
+    "concept": "vocab_technology",
+    "format": "WHY",
+    "prompt": "Kenapa \"Keep the backup on a different computer.\" adalah saran yang masuk akal?",
+    "options": [
+      "Karena backup adalah salinan yang dipakai bila data aslinya hilang",
+      "Karena backup adalah kata rahasia yang dipakai untuk masuk ke komputer",
+      "Karena backup adalah kegagalan yang bisa merusak komputer pertama"
+    ],
+    "answer": "Karena backup adalah salinan yang dipakai bila data aslinya hilang",
+    "why": "Backup (cadangan) adalah salinan data untuk berjaga-jaga. Bila data asli dan salinannya ada di satu komputer yang rusak, keduanya bisa hilang bersama. Di komputer lain, salinannya masih bisa dipakai.",
+    "whyWrong": {
+      "Karena backup adalah kata rahasia yang dipakai untuk masuk ke komputer": "Kata rahasia untuk masuk disebut password (kata sandi). Backup berisi salinan data, bukan kata untuk masuk.",
+      "Karena backup adalah kegagalan yang bisa merusak komputer pertama": "Kegagalan fungsi pada alat disebut malfunction. Backup justru dibuat untuk berjaga-jaga terhadap masalah seperti itu."
+    },
+    "context": "Di kantor akuntan: seorang pegawai membaca saran dari bagian komputer."
+  },
+  {
+    "n": 13,
+    "h": "2818d3e76b83b4a7",
+    "concept": "vocab_technology",
+    "format": "MCQ",
+    "prompt": "This website has two million ____. They buy shoes and clothes here.",
+    "options": [
+      "users",
+      "passwords",
+      "browsers",
+      "servers"
+    ],
+    "answer": "users",
+    "why": "Kata they merujuk ke orang yang berbelanja di situs itu. Orang yang memakai sesuatu disebut user (pengguna).",
+    "whyWrong": {
+      "passwords": "Password (kata sandi) adalah kata rahasia untuk masuk. Kata sandi tidak membeli sepatu dan baju.",
+      "browsers": "Browser (peramban) adalah program untuk membuka halaman internet. Yang membeli barang adalah orang, bukan programnya.",
+      "servers": "Server (peladen) adalah komputer yang memberi data ke komputer lain. Di kalimat tentang situs web ini, komputer tidak membeli sepatu dan baju."
+    },
+    "context": "Di rapat investor: seorang direktur memperkenalkan perusahaannya."
+  },
+  {
+    "n": 14,
+    "h": "b883014dbd80cb88",
+    "concept": "vocab_technology",
+    "format": "TYPE",
+    "prompt": "Ketik kata benda (noun) yang cocok (huruf awal t, artinya teknisi): The copy machine does not turn on. Please call a ____.",
+    "answer": "technician",
+    "why": "Mesinnya tidak menyala, jadi perlu orang yang ahli menangani mesin. Orang itu disebut technician (teknisi). Sesudah a di sini dipakai kata benda (noun) tunggal, jadi tanpa -s.",
+    "context": "Di kantor kelurahan: seorang petugas berbicara dengan rekannya."
+  },
+  {
+    "n": 15,
+    "h": "0832ee80a69e9b00",
+    "concept": "vocab_technology",
+    "format": "MCQ",
+    "prompt": "The website does not open today. Our technicians can ____ the problem before lunch.",
+    "options": [
+      "fix",
+      "upload",
+      "install",
+      "print"
+    ],
+    "answer": "fix",
+    "why": "Ada masalah pada situsnya, dan teknisi bisa mengatasinya. Memperbaiki masalah disebut fix, dan fix the problem adalah pasangan yang lazim.",
+    "whyWrong": {
+      "upload": "Upload (mengunggah) berarti mengirim berkas ke internet. Masalah bukan berkas, dan mengirimnya tidak membuat situsnya terbuka.",
+      "install": "Install berarti memasang alat atau program. Teknisi tidak ingin memasang masalah, tetapi menghilangkannya.",
+      "print": "Print berarti mencetak ke kertas. Mencetak masalahnya tidak membuat situs web itu terbuka lagi."
+    },
+    "context": "Di perusahaan tiket: seorang manajer memberi kabar kepada bagian penjualan."
+  },
+  {
+    "n": 16,
+    "h": "c902a75bd91d4dda",
+    "concept": "vocab_technology",
+    "format": "MCQ",
+    "prompt": "Your new bank card does not work yet. Call this number to ____ it, and then you can use it.",
+    "options": [
+      "activate",
+      "delete",
+      "print",
+      "upload"
+    ],
+    "answer": "activate",
+    "why": "Kartunya baru dan belum bisa dipakai (does not work yet). Membuat sesuatu mulai berfungsi disebut activate (mengaktifkan).",
+    "whyWrong": {
+      "delete": "Delete berarti menghapus, misalnya berkas. Kartu yang ingin dipakai tidak perlu dihapus.",
+      "print": "Print berarti mencetak. Kartunya sudah ada di tanganmu, jadi tidak perlu dicetak lagi.",
+      "upload": "Upload (mengunggah) berarti mengirim berkas ke internet. Kartu bank adalah benda, dan yang diminta hanya menelepon."
+    },
+    "context": "Di bank: seorang petugas menyerahkan amplop kepada nasabah."
+  },
+  {
+    "n": 17,
+    "h": "06e4d39da9c12d4e",
+    "concept": "vocab_technology",
+    "format": "MCQ",
+    "prompt": "For ____, never tell your password to other people.",
+    "options": [
+      "security",
+      "maintenance",
+      "installation",
+      "malfunction"
+    ],
+    "answer": "security",
+    "why": "Kata sandi dirahasiakan supaya orang lain tidak bisa masuk. Tujuannya menjaga keadaan tetap aman, yaitu security (keamanan).",
+    "whyWrong": {
+      "maintenance": "Maintenance (perawatan) adalah pekerjaan menjaga alat tetap baik, misalnya membersihkannya. Merahasiakan kata sandi menjaga dari orang lain, bukan merawat alat.",
+      "installation": "Installation (pemasangan) adalah pekerjaan memasang alat atau program. Nasihat merahasiakan kata sandi tidak bertujuan memasang sesuatu.",
+      "malfunction": "Malfunction adalah kegagalan fungsi. Kegagalan bukan tujuan yang ingin dicapai dengan merahasiakan kata sandi."
+    },
+    "context": "Di perusahaan telekomunikasi: seorang pelatih berbicara di kelas pegawai baru."
+  },
+  {
+    "n": 18,
+    "h": "31d171e05c2e07f2",
+    "concept": "vocab_technology",
+    "format": "MCQ",
+    "prompt": "This cartridge and our printer are ____. The cartridge is for a different model, so please return it.",
+    "options": [
+      "incompatible",
+      "compatible",
+      "wireless",
+      "automatic"
+    ],
+    "answer": "incompatible",
+    "why": "Kartridnya dibuat untuk model printer lain, jadi keduanya tidak bisa dipakai bersama. Dua hal yang tidak cocok bekerja bersama disebut incompatible; in- di depannya berarti tidak.",
+    "whyWrong": {
+      "compatible": "Compatible berarti cocok atau bisa bekerja bersama. Kartrid ini untuk model lain dan harus dikembalikan, jadi artinya berlawanan.",
+      "wireless": "Wireless (nirkabel) berarti bekerja tanpa kabel. Kartrid adalah wadah tinta, dan masalahnya ada pada model printernya.",
+      "automatic": "Automatic berarti otomatis, bekerja sendiri. Alasan pengembalian di kalimat kedua adalah modelnya yang berbeda, bukan cara kerjanya."
+    },
+    "context": "Di kantor cabang: seorang staf perlengkapan menulis kepada pemasok."
+  },
+  {
+    "n": 19,
+    "h": "f43c708c0c39fd73",
+    "concept": "vocab_technology",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"The installation of the new server is simply, so we can do it today.\"",
+    "options": [
+      "simply",
+      "installation",
+      "server",
+      "today"
+    ],
+    "answer": "simply",
+    "why": "Sesudah is di sini dibutuhkan kata sifat (adjective) untuk menjelaskan installation (pemasangan): simple (sederhana, mudah). Simply adalah kata keterangan (adverb).",
+    "whyWrong": {
+      "installation": "Installation (pemasangan) adalah kata benda (noun), dan posisinya sesudah the dan sebelum of sudah benar.",
+      "server": "Server (peladen) adalah kata benda tunggal, dan di sini yang dipasang satu server. Bentuknya sudah benar.",
+      "today": "Today (hari ini) menunjukkan waktu, dan wajar diletakkan di akhir kalimat."
+    },
+    "context": "Di rumah sakit: seorang teknisi memberi tahu kepala bagian."
+  },
+  {
+    "n": 20,
+    "h": "ec85ac6a9edc1dc3",
+    "concept": "vocab_technology",
+    "format": "MCQ",
+    "prompt": "A technician comes every year to ____ the machines and write a report. Usually everything is fine.",
+    "options": [
+      "inspect",
+      "repair",
+      "replace",
+      "download"
+    ],
+    "answer": "inspect",
+    "why": "Teknisi melihat keadaan mesin lalu menulis laporan, dan biasanya semuanya baik. Memeriksa dengan teliti disebut inspect.",
+    "whyWrong": {
+      "repair": "Repair berarti memperbaiki yang rusak. Biasanya semua mesin di sini baik, jadi umumnya tidak ada yang perlu diperbaiki.",
+      "replace": "Replace berarti mengganti dengan yang lain. Mesin yang keadaannya baik tidak perlu diganti tiap tahun.",
+      "download": "Download (mengunduh) berarti menyalin berkas dari internet. Mesin adalah benda, bukan berkas."
+    },
+    "context": "Di pabrik makanan: seorang manajer menjelaskan jadwal tahunan."
+  },
+  {
+    "n": 21,
+    "h": "add31292d52ae5a5",
+    "concept": "vocab_technology",
+    "format": "WHY",
+    "prompt": "Seorang pegawai baru menerima pesan \"This password is temporary.\" Kenapa ia sebaiknya menyiapkan kata sandi lain?",
+    "options": [
+      "Karena temporary berarti sementara, jadi kata sandi itu tidak untuk dipakai seterusnya",
+      "Karena temporary berarti salah, jadi kata sandi itu tidak bisa dipakai sama sekali",
+      "Karena temporary berarti umum, jadi kata sandi itu dipakai oleh semua pegawai"
+    ],
+    "answer": "Karena temporary berarti sementara, jadi kata sandi itu tidak untuk dipakai seterusnya",
+    "why": "Temporary berarti sementara, lawannya permanent (tetap). Kata sandi yang temporary biasanya hanya untuk masuk pada awalnya, lalu diganti dengan kata sandi buatanmu sendiri.",
+    "whyWrong": {
+      "Karena temporary berarti salah, jadi kata sandi itu tidak bisa dipakai sama sekali": "Salah dalam bahasa Inggris adalah wrong. Kata sandi yang temporary umumnya masih bisa dipakai, hanya tidak untuk waktu lama.",
+      "Karena temporary berarti umum, jadi kata sandi itu dipakai oleh semua pegawai": "Umum atau untuk semua orang bisa disebut public. Temporary membicarakan lamanya waktu, bukan siapa yang memakainya."
+    },
+    "context": "Di perusahaan energi: seorang pegawai membaca surel pada hari pertama."
+  },
+  {
+    "n": 22,
+    "h": "93ca1ed3c80c63d8",
+    "concept": "vocab_technology",
+    "format": "MCQ",
+    "prompt": "You do not need to touch the computer. It restarts ____ after each update.",
+    "options": [
+      "automatically",
+      "automatic",
+      "manually"
+    ],
+    "answer": "automatically",
+    "why": "Kamu tidak perlu menyentuh komputernya, jadi ia menyala ulang sendiri. Kata ini menjelaskan kata kerja (verb) restarts, sehingga dibutuhkan kata keterangan (adverb): automatically (secara otomatis).",
+    "whyWrong": {
+      "automatic": "Artinya otomatis, jadi temanya mirip. Tetapi automatic adalah kata sifat (adjective), biasanya untuk kata benda seperti an automatic door, bukan untuk menjelaskan restarts.",
+      "manually": "Manually berarti dengan tangan, dilakukan sendiri oleh orang. Itu berlawanan dengan kalimat pertama, yang berkata komputernya tidak perlu disentuh."
+    },
+    "context": "Di kantor pelabuhan: seorang staf teknis menjawab pertanyaan pegawai."
+  }
+]

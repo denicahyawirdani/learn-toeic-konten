@@ -1,0 +1,422 @@
+[
+  {
+    "n": 1,
+    "h": "6753057be0392748",
+    "concept": "part2response",
+    "format": "LISTEN",
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "say": "Is the cafeteria open on Saturdays?",
+    "part": 2,
+    "options": [
+      "Yes, until two o'clock.",
+      "On the first floor.",
+      "A sandwich and a salad."
+    ],
+    "answer": "Yes, until two o'clock.",
+    "why": "Pembicara ingin tahu apakah kafetaria buka pada hari Sabtu. \"Yes\" memastikan bahwa kafetaria buka, lalu \"until two o'clock\" (sampai pukul dua) menambahkan jam tutupnya. Pertanyaan yang meminta kepastian ya atau tidak seperti ini disebut yes/no question.",
+    "whyWrong": {
+      "On the first floor.": "Balasan ini berarti \"di lantai satu\". Itu menyebut letak kafetaria, padahal yang ditanyakan adalah buka atau tidaknya pada hari Sabtu.",
+      "A sandwich and a salad.": "Balasan ini menyebut makanan (roti lapis dan salad). Topiknya terasa dekat dengan cafeteria, tetapi buka atau tidaknya pada hari Sabtu tetap tidak terjawab."
+    },
+    "context": "Di lobi gedung kantor: seorang karyawan baru berbicara dengan petugas resepsionis."
+  },
+  {
+    "n": 2,
+    "h": "e33b3892af879da3",
+    "concept": "part2response",
+    "format": "LISTEN",
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "say": "Would you like a copy of the brochure?",
+    "part": 2,
+    "options": [
+      "Yes, please. I'd like to read it.",
+      "With milk and sugar, please.",
+      "He printed them last week."
+    ],
+    "answer": "Yes, please. I'd like to read it.",
+    "why": "\"Would you like ...?\" di sini adalah tawaran (offer): petugas menawarkan satu eksemplar brosur. \"Yes, please.\" menerima tawaran itu dengan sopan, dan \"I'd like to read it\" berarti \"saya ingin membacanya\".",
+    "whyWrong": {
+      "With milk and sugar, please.": "Balasan ini berarti \"dengan susu dan gula\", cocoknya untuk tawaran kopi. Jebakannya adalah bunyi copy (eksemplar) yang mirip coffee (kopi).",
+      "He printed them last week.": "Balasan ini berarti \"dia mencetaknya minggu lalu\". Kalimat itu bercerita tentang pekerjaan seorang pria, sedangkan tawaran brosur kepada pendengar tidak diterima ataupun ditolak."
+    },
+    "context": "Di stan pameran dagang: seorang petugas menyapa pengunjung."
+  },
+  {
+    "n": 3,
+    "h": "69ef458fe48ddf96",
+    "concept": "part2response",
+    "format": "LISTEN",
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "say": "Could you turn down the music, please?",
+    "part": 2,
+    "options": [
+      "Sure. I'm sorry about that.",
+      "Turn left at the corner.",
+      "The concert was last night."
+    ],
+    "answer": "Sure. I'm sorry about that.",
+    "why": "\"Could you ..., please?\" di sini adalah permintaan (request), dan \"turn down\" berarti mengecilkan suara. \"Sure\" menyanggupi permintaan itu, lalu \"I'm sorry about that\" meminta maaf karena musiknya mengganggu.",
+    "whyWrong": {
+      "Turn left at the corner.": "Balasan ini adalah petunjuk jalan: \"belok kiri di sudut jalan\". Kata turn memang terdengar lagi, tetapi di sini artinya berbelok, bukan mengecilkan suara.",
+      "The concert was last night.": "Balasan ini berarti \"konsernya tadi malam\". Konser memang berhubungan dengan musik, tetapi kalimat ini tidak menanggapi permintaan untuk mengecilkan suara."
+    },
+    "context": "Di ruang kerja bersama: seorang karyawan berbicara dengan rekan di meja sebelah."
+  },
+  {
+    "n": 4,
+    "h": "ac9e27a70e4337f7",
+    "concept": "part2response",
+    "format": "LISTEN",
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "say": "You've met Ms. Rivera, haven't you?",
+    "part": 2,
+    "options": [
+      "Yes, at the trade fair last spring.",
+      "No, she hasn't.",
+      "The meeting lasted an hour."
+    ],
+    "answer": "Yes, at the trade fair last spring.",
+    "why": "Bagian \"haven't you?\" di akhir kalimat berarti kira-kira \"bukan?\" atau \"kan?\" dan disebut tag question (pertanyaan penegas di akhir kalimat). \"Yes\" memastikan bahwa penjawab pernah bertemu Ms. Rivera, lalu ia menyebut tempat dan waktunya: di pameran dagang musim semi lalu.",
+    "whyWrong": {
+      "No, she hasn't.": "Yang ditanya adalah you (kamu), tetapi balasan ini membicarakan she (dia, perempuan). Kalau penjawab memang belum pernah bertemu, bentuk yang cocok adalah \"No, I haven't.\"",
+      "The meeting lasted an hour.": "Balasan ini berarti \"rapatnya berlangsung satu jam\". Kata meeting mirip dengan met (pernah bertemu), tetapi lamanya rapat tidak memastikan apakah penjawab pernah bertemu Ms. Rivera."
+    },
+    "context": "Di acara makan malam perusahaan: seorang manajer berbincang dengan anggota timnya."
+  },
+  {
+    "n": 5,
+    "h": "920316189bb8015a",
+    "concept": "part2response",
+    "format": "LISTEN",
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "say": "My train leaves in ten minutes.",
+    "part": 2,
+    "options": [
+      "You'd better hurry, then.",
+      "Ten dollars each.",
+      "They trained for two weeks."
+    ],
+    "answer": "You'd better hurry, then.",
+    "why": "Ini pernyataan (statement), bukan pertanyaan, jadi carilah balasan yang menyambung dengan keadaannya. Kereta pembicara berangkat sepuluh menit lagi, sehingga saran \"You'd better hurry, then\" (kalau begitu, sebaiknya kamu bergegas) masuk akal.",
+    "whyWrong": {
+      "Ten dollars each.": "Balasan ini menyebut harga: \"sepuluh dolar per buah\". Angka ten memang terdengar lagi, tetapi pembicara membicarakan waktu keberangkatan kereta, bukan harga.",
+      "They trained for two weeks.": "Di sini trained berarti berlatih: \"mereka berlatih selama dua minggu\". Bunyinya mirip train (kereta), tetapi tidak ada hubungannya dengan kereta yang segera berangkat."
+    },
+    "context": "Di kantor pada sore hari: seorang karyawan berbicara dengan rekannya sambil melihat jam."
+  },
+  {
+    "n": 6,
+    "h": "66bfdd0be0e1bdb3",
+    "concept": "part2response",
+    "format": "LISTEN",
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "say": "Did the new chairs arrive this morning?",
+    "part": 2,
+    "options": [
+      "Yes, they're in the storage room.",
+      "Yes, she arrived by taxi.",
+      "About fifty dollars each."
+    ],
+    "answer": "Yes, they're in the storage room.",
+    "why": "Pembicara ingin memastikan apakah kursi baru sudah tiba pagi ini. \"Yes\" memastikan kedatangannya, dan they (mereka, di sini benda jamak) merujuk pada the new chairs. Penjawab lalu menyebut bahwa kursinya ada di ruang penyimpanan.",
+    "whyWrong": {
+      "Yes, she arrived by taxi.": "Balasan ini membicarakan she (dia, perempuan) yang datang naik taksi. Kata yes dan arrived terdengar cocok, tetapi yang ditanyakan adalah kedatangan kursi, bukan seseorang.",
+      "About fifty dollars each.": "Balasan ini menyebut harga, sekitar lima puluh dolar per buah. Harga kursi tidak memberi tahu apakah kursi itu sudah tiba pagi ini."
+    },
+    "context": "Di bagian perlengkapan kantor: seorang supervisor berbicara dengan stafnya."
+  },
+  {
+    "n": 7,
+    "h": "98c9733f63d5b81d",
+    "concept": "part2response",
+    "format": "LISTEN",
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "say": "Why don't we share a taxi to the airport?",
+    "part": 2,
+    "options": [
+      "Sure, that would be cheaper.",
+      "Because the flight was delayed.",
+      "He shared the photos online."
+    ],
+    "answer": "Sure, that would be cheaper.",
+    "why": "\"Why don't we ...?\" di sini berarti \"bagaimana kalau kita ...?\", jadi ini ajakan (suggestion), bukan permintaan alasan. \"Sure\" menerima ajakan naik satu taksi berdua, dan \"that would be cheaper\" menyebut keuntungannya: lebih murah.",
+    "whyWrong": {
+      "Because the flight was delayed.": "Balasan ini memberi alasan: \"karena penerbangannya tertunda\". Kata why membuatnya menggoda, tetapi \"why don't we\" di sini mengajak naik taksi bersama, bukan menanyakan sebab.",
+      "He shared the photos online.": "Balasan ini berarti \"dia membagikan foto-foto itu di internet\". Kata share memang muncul lagi sebagai shared, tetapi ajakan untuk naik taksi bersama tidak ditanggapi."
+    },
+    "context": "Di lobi hotel: dua rekan kerja bersiap pulang dari perjalanan dinas."
+  },
+  {
+    "n": 8,
+    "h": "7ab7e8292bfbed54",
+    "concept": "part2response",
+    "format": "LISTEN",
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "say": "Would you mind moving your car?",
+    "part": 2,
+    "options": [
+      "Not at all. I'll do it right now.",
+      "It's a very fast car.",
+      "They moved to Singapore last year."
+    ],
+    "answer": "Not at all. I'll do it right now.",
+    "why": "\"Would you mind ...?\" secara harfiah berarti \"apakah kamu keberatan ...?\", tetapi maksudnya adalah permintaan (request) yang sopan. Karena itu \"Not at all\" (sama sekali tidak keberatan) berarti penjawab bersedia, dan ia akan memindahkan mobilnya sekarang juga.",
+    "whyWrong": {
+      "It's a very fast car.": "Balasan ini menggambarkan mobil yang sangat cepat. Kata car memang diulang, tetapi permintaan untuk memindahkan mobil tidak disanggupi ataupun ditolak.",
+      "They moved to Singapore last year.": "Di sini moved berarti pindah tempat tinggal: \"mereka pindah ke Singapura tahun lalu\". Kata itu mirip moving, tetapi permintaannya adalah memindahkan mobil sekarang."
+    },
+    "context": "Di tempat parkir gedung: seorang petugas berbicara dengan pengemudi."
+  },
+  {
+    "n": 9,
+    "h": "16f40694ad259b45",
+    "concept": "part2response",
+    "format": "LISTEN",
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "say": "Haven't you had lunch yet?",
+    "part": 2,
+    "options": [
+      "No, I've been in meetings all day.",
+      "Yes, she has.",
+      "She'd like the chicken."
+    ],
+    "answer": "No, I've been in meetings all day.",
+    "why": "Ini pertanyaan negatif (negative question) yang berarti \"kamu belum makan siang?\". Dalam bahasa Inggris, No mengikuti kenyataannya: penjawab memang belum makan. Ia lalu memberi sebab, yaitu rapat sepanjang hari.",
+    "whyWrong": {
+      "Yes, she has.": "Yang ditanya adalah you (kamu), tetapi balasan ini membicarakan she (dia, perempuan). Bila penjawab sudah makan, bentuk yang cocok adalah \"Yes, I have.\"",
+      "She'd like the chicken.": "Balasan ini menyebut makanan yang diinginkan seorang perempuan, yaitu ayam. Topiknya memang makanan, tetapi yang ditanyakan adalah apakah penjawab sendiri sudah makan siang."
+    },
+    "context": "Di ruang istirahat kantor pada sore hari: dua rekan kerja sedang mengobrol."
+  },
+  {
+    "n": 10,
+    "h": "69f3c0b4fcc24689",
+    "concept": "part2response",
+    "format": "LISTEN",
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "say": "Can I carry one of those bags for you?",
+    "part": 2,
+    "options": [
+      "Thanks. This one is quite heavy.",
+      "Her career started here.",
+      "They cost thirty dollars each."
+    ],
+    "answer": "Thanks. This one is quite heavy.",
+    "why": "\"Can I ... for you?\" di sini adalah tawaran (offer) untuk membawakan tas. \"Thanks\" menerima tawaran itu, dan \"This one is quite heavy\" (yang ini cukup berat) menunjukkan tas yang sebaiknya dibawakan.",
+    "whyWrong": {
+      "Her career started here.": "Balasan ini berarti \"kariernya dimulai di sini\". Bunyi career (karier) agak mirip carry (membawa), tetapi tawaran membawakan tas tidak ditanggapi.",
+      "They cost thirty dollars each.": "Balasan ini menyebut harga, tiga puluh dolar per buah. Pembicara menawarkan diri untuk membawakan tas, bukan menanyakan harganya."
+    },
+    "context": "Di pintu masuk stasiun: dua rekan kerja berjalan menuju peron."
+  },
+  {
+    "n": 11,
+    "h": "bbe6af5896c3e2ed",
+    "concept": "part2response",
+    "format": "LISTEN",
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "say": "The store doesn't open until ten, does it?",
+    "part": 2,
+    "options": [
+      "No, so we have time for coffee.",
+      "The box was already open.",
+      "There are ten of them."
+    ],
+    "answer": "No, so we have time for coffee.",
+    "why": "\"Does it?\" di akhir kalimat adalah tag question (pertanyaan penegas, seperti \"kan?\"). No di sini membenarkan bahwa toko memang belum buka sebelum pukul sepuluh. Karena itu mereka masih punya waktu untuk minum kopi.",
+    "whyWrong": {
+      "The box was already open.": "Balasan ini berarti \"kotaknya sudah terbuka\". Kata open memang terdengar lagi, tetapi yang ingin dipastikan adalah jam buka toko, bukan keadaan sebuah kotak.",
+      "There are ten of them.": "Di sini ten adalah jumlah: \"ada sepuluh buah\". Dalam pertanyaannya, ten berarti pukul sepuluh, jadi jam buka toko tetap tidak dipastikan."
+    },
+    "context": "Di trotoar pusat kota: dua rekan kerja hendak membeli perlengkapan kantor."
+  },
+  {
+    "n": 12,
+    "h": "8bfb2f7730ae52db",
+    "concept": "part2response",
+    "format": "LISTEN",
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "say": "We're running out of printer paper.",
+    "part": 2,
+    "options": [
+      "I'll buy some this afternoon.",
+      "I run every morning.",
+      "He read it in the newspaper."
+    ],
+    "answer": "I'll buy some this afternoon.",
+    "why": "\"Running out of\" berarti hampir kehabisan. Pernyataan (statement) ini memberi tahu adanya masalah, yaitu kertas hampir habis. Balasan \"I'll buy some this afternoon\" menawarkan jalan keluar: penjawab akan membeli kertas sore ini.",
+    "whyWrong": {
+      "I run every morning.": "Di sini run berarti berlari: \"saya berlari setiap pagi\". Bunyinya mirip running, tetapi \"running out of\" berarti hampir kehabisan, bukan berolahraga.",
+      "He read it in the newspaper.": "Balasan ini berarti \"dia membacanya di koran\". Kata newspaper memuat bunyi paper, tetapi kalimat ini tidak menanggapi kertas mesin cetak yang hampir habis."
+    },
+    "context": "Di dekat mesin cetak kantor: seorang staf berbicara dengan rekannya."
+  },
+  {
+    "n": 13,
+    "h": "755fa5c44636af93",
+    "concept": "part2response",
+    "format": "LISTEN",
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "say": "Can you give me a ride to the station?",
+    "part": 2,
+    "options": [
+      "Sorry, my car is at the repair shop.",
+      "Yes, I gave it to him.",
+      "The radio station plays jazz."
+    ],
+    "answer": "Sorry, my car is at the repair shop.",
+    "why": "\"Give me a ride\" berarti memberi tumpangan, jadi ini permintaan (request) untuk diantar ke stasiun. Penjawab menolak dengan sopan lewat \"Sorry\" dan memberi sebabnya: mobilnya sedang di bengkel.",
+    "whyWrong": {
+      "Yes, I gave it to him.": "Balasan ini berarti \"ya, saya memberikannya kepada dia\". Kejadiannya sudah lewat dan menyangkut orang lain, sedangkan pembicara meminta tumpangan untuk dirinya sendiri.",
+      "The radio station plays jazz.": "Di sini station berarti stasiun radio yang memutar musik jazz. Kata station sama, tetapi pembicara meminta tumpangan ke stasiun kereta atau bus."
+    },
+    "context": "Di kantor menjelang jam pulang: seorang karyawan berbicara dengan rekannya."
+  },
+  {
+    "n": 14,
+    "h": "233c8096122bee92",
+    "concept": "part2response",
+    "format": "LISTEN",
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "say": "Have you used this software before?",
+    "part": 2,
+    "options": [
+      "No, this is my first time.",
+      "Yes, it's a used car.",
+      "Before the end of May."
+    ],
+    "answer": "No, this is my first time.",
+    "why": "Pembicara menanyakan pengalaman: pernahkah peserta memakai perangkat lunak ini. \"No\" menjawab belum pernah, dan \"this is my first time\" (ini pertama kalinya bagi saya) memperjelasnya.",
+    "whyWrong": {
+      "Yes, it's a used car.": "Di sini used car berarti mobil bekas. Kata used memang terdengar sama, tetapi dalam pertanyaannya used berarti memakai, dan yang dipakai adalah perangkat lunak.",
+      "Before the end of May.": "Balasan ini menyebut batas waktu, \"sebelum akhir Mei\". Kata before diulang, tetapi dalam pertanyaannya before berarti sebelumnya dan yang ditanyakan adalah pengalaman."
+    },
+    "context": "Di ruang pelatihan: seorang instruktur berbicara dengan peserta."
+  },
+  {
+    "n": 15,
+    "h": "c6f7048fe8b0475b",
+    "concept": "part2response",
+    "format": "LISTEN",
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "say": "How about inviting Mr. Chen to the workshop?",
+    "part": 2,
+    "options": [
+      "He's on a business trip that week.",
+      "It's about three kilometers.",
+      "The shop closes at eight."
+    ],
+    "answer": "He's on a business trip that week.",
+    "why": "\"How about ...?\" di sini adalah usul (suggestion) untuk mengundang Mr. Chen. Balasannya adalah tanggapan tidak langsung (indirect response): Mr. Chen sedang dalam perjalanan dinas minggu itu, sehingga tersirat bahwa ia mungkin tidak bisa hadir.",
+    "whyWrong": {
+      "It's about three kilometers.": "Balasan ini menyebut jarak, sekitar tiga kilometer. Kata about di sini berarti sekitar, sedangkan \"how about\" dipakai untuk mengusulkan sesuatu.",
+      "The shop closes at eight.": "Balasan ini berarti \"tokonya tutup pukul delapan\". Bunyi shop ada di dalam workshop (lokakarya), tetapi jam tutup toko tidak menanggapi usul mengundang Mr. Chen."
+    },
+    "context": "Di ruang rapat: dua staf menyusun daftar undangan sebuah acara."
+  },
+  {
+    "n": 16,
+    "h": "2ff31acab2bbdfb1",
+    "concept": "part2response",
+    "format": "LISTEN",
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "say": "Shall we eat outside today?",
+    "part": 2,
+    "options": [
+      "It looks like it's going to rain.",
+      "She's outside with a client.",
+      "Yes, the food was delicious."
+    ],
+    "answer": "It looks like it's going to rain.",
+    "why": "\"Shall we ...?\" di sini adalah ajakan (suggestion) untuk makan di luar ruangan. Penjawab tidak berkata \"tidak\", tetapi \"sepertinya akan hujan\" menyiratkan bahwa makan di luar kurang baik hari ini. Balasan seperti ini disebut tanggapan tidak langsung (indirect response).",
+    "whyWrong": {
+      "She's outside with a client.": "Balasan ini memberi tahu keberadaan seorang perempuan yang sedang di luar bersama klien. Kata outside diulang, tetapi ajakan makan di luar tidak ditanggapi.",
+      "Yes, the food was delicious.": "Kata was menunjukkan makanan yang sudah disantap: \"ya, makanannya enak\". Ajakannya tentang makan yang belum terjadi, jadi penilaian rasa ini tidak menyambung walaupun diawali yes."
+    },
+    "context": "Di lobi kantor saat jam makan siang: dua rekan kerja membawa bekal."
+  },
+  {
+    "n": 17,
+    "h": "27246c898cad3393",
+    "concept": "part2response",
+    "format": "LISTEN",
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "say": "Mr. Novak is giving the speech tonight, isn't he?",
+    "part": 2,
+    "options": [
+      "Actually, he's lost his voice.",
+      "Yes, the light is on.",
+      "They speak three languages."
+    ],
+    "answer": "Actually, he's lost his voice.",
+    "why": "\"Isn't he?\" adalah tag question (pertanyaan penegas, seperti \"kan?\"). Penjawab tidak memakai yes atau no, tetapi \"he's lost his voice\" berarti suara Mr. Novak hilang. Dari situ tersirat bahwa ia kemungkinan tidak bisa berpidato malam ini.",
+    "whyWrong": {
+      "Yes, the light is on.": "Balasan ini berarti \"ya, lampunya menyala\". Bunyi light mirip akhir kata tonight, tetapi keadaan lampu tidak memastikan apakah Mr. Novak akan berpidato.",
+      "They speak three languages.": "Balasan ini membicarakan they (mereka) yang menguasai tiga bahasa. Kata speak berkerabat dengan speech (pidato), tetapi rencana pidato Mr. Novak tidak dipastikan."
+    },
+    "context": "Di belakang panggung sebuah konferensi: dua panitia membahas acara malam itu."
+  },
+  {
+    "n": 18,
+    "h": "ebfa4dff1b123b82",
+    "concept": "part2response",
+    "format": "LISTEN",
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "say": "Is there a pharmacy near the hotel?",
+    "part": 2,
+    "options": [
+      "I'm new to this area myself.",
+      "Yes, he works on a farm.",
+      "The hotel has two hundred rooms."
+    ],
+    "answer": "I'm new to this area myself.",
+    "why": "Pembicara menanyakan ada tidaknya apotek di dekat hotel. \"I'm new to this area myself\" berarti \"saya sendiri juga baru di daerah ini\", sehingga tersirat bahwa penjawab tidak tahu. Ini tanggapan tidak langsung (indirect response) yang tetap menyambung.",
+    "whyWrong": {
+      "Yes, he works on a farm.": "Balasan ini berarti \"ya, dia bekerja di pertanian\". Bunyi farm (pertanian) mirip awal kata pharmacy (apotek), tetapi pekerjaan seseorang tidak menjawab ada tidaknya apotek.",
+      "The hotel has two hundred rooms.": "Balasan ini menyebut jumlah kamar hotel, yaitu dua ratus. Kata hotel memang diulang, tetapi yang dicari pembicara adalah apotek di sekitarnya."
+    },
+    "context": "Di trotoar depan hotel: seorang tamu bertanya kepada orang yang lewat."
+  },
+  {
+    "n": 19,
+    "h": "d0557b8d0e0860c3",
+    "concept": "part2response",
+    "format": "LISTEN",
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "say": "Could you finish the slides by three o'clock?",
+    "part": 2,
+    "options": [
+      "I'm still waiting for the sales figures.",
+      "Yes, the door slides open.",
+      "There were three speakers."
+    ],
+    "answer": "I'm still waiting for the sales figures.",
+    "why": "Ini permintaan (request) agar salindia presentasi selesai paling lambat pukul tiga. Penjawab berkata bahwa ia masih menunggu angka penjualan. Artinya, ada bahan yang belum ia terima, sehingga tersirat bahwa pukul tiga mungkin belum bisa dipenuhi.",
+    "whyWrong": {
+      "Yes, the door slides open.": "Di sini slides berarti bergeser: \"ya, pintunya terbuka dengan digeser\". Bunyinya sama dengan slides (salindia), tetapi permintaan menyelesaikan presentasi tidak ditanggapi.",
+      "There were three speakers.": "Balasan ini menyebut jumlah pembicara di suatu acara yang sudah lewat, yaitu tiga orang. Angka three terdengar lagi, tetapi dalam permintaannya three o'clock adalah batas waktu."
+    },
+    "context": "Di kantor pemasaran: seorang manajer berbicara dengan stafnya sebelum presentasi."
+  },
+  {
+    "n": 20,
+    "h": "76cfba64d32e715d",
+    "concept": "part2response",
+    "format": "LISTEN",
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "say": "I thought the deadline was next Friday.",
+    "part": 2,
+    "options": [
+      "The manager moved it up by a week.",
+      "The line was very long.",
+      "No, I bought it on Friday."
+    ],
+    "answer": "The manager moved it up by a week.",
+    "why": "Pernyataan (statement) ini menyiratkan bahwa pembicara baru sadar batas waktunya bukan Jumat depan. \"Moved it up by a week\" berarti memajukannya satu minggu, dan it merujuk pada the deadline. Jadi, balasan ini menjelaskan perubahan tanggal itu.",
+    "whyWrong": {
+      "The line was very long.": "Di sini line berarti antrean: \"antreannya sangat panjang\". Bunyi line ada di dalam deadline (batas waktu), tetapi panjang antrean tidak menanggapi kekeliruan soal tanggal.",
+      "No, I bought it on Friday.": "Balasan ini berarti \"tidak, saya membelinya pada hari Jumat\". Bunyi bought (membeli) mirip thought (mengira), dan Friday diulang, tetapi pembicara membahas batas waktu, bukan pembelian."
+    },
+    "context": "Di ruang tim proyek: dua rekan kerja melihat kalender."
+  }
+]

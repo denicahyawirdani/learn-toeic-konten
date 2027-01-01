@@ -1,0 +1,103 @@
+[
+  {
+    "n": 1,
+    "h": "7a55ff4764e62b52",
+    "concept": "reported",
+    "format": "MCQ",
+    "prompt": "Ucapan di toko mebel: The buyer said, \"These chairs are comfortable.\" Laporan dua bulan kemudian dari kota lain: The buyer said that ____ chairs were comfortable.",
+    "options": [
+      "those",
+      "these",
+      "that",
+      "this"
+    ],
+    "answer": "those",
+    "why": "Bandingkan dua keadaan: pembeli berdiri di dekat kursinya dan berkata these chairs, sedangkan pelapor berada di kota lain dua bulan kemudian. Dari tempat pelapor, kursi itu jauh, jadi kata tunjuk (demonstrative) these berganti menjadi those, \"itu\" untuk benda jamak (plural) seperti chairs.",
+    "whyWrong": {
+      "these": "these menunjuk benda yang dekat dengan orang yang sedang berbicara. Kata ini cocok di mulut pembeli, tetapi pelapor sekarang jauh dari toko mebel itu.",
+      "that": "that sebagai kata tunjuk (demonstrative) memang menunjuk benda yang jauh, tetapi pasangannya benda tunggal (singular), misalnya that chair. Di sini bendanya chairs.",
+      "this": "this dipakai untuk satu benda yang dekat, misalnya this chair. Di kalimat ini bendanya lebih dari satu dan letaknya jauh dari pelapor."
+    },
+    "context": "Di kantor pusat: staf penjualan menulis ringkasan pendapat pelanggan."
+  },
+  {
+    "n": 2,
+    "h": "a6dbd365a9b000cf",
+    "concept": "reported",
+    "format": "ERROR",
+    "prompt": "Ucapan: The caretaker said, \"The storm damaged the roof last night.\" Mana bagian yang salah dalam laporan yang ditulis setahun kemudian? \"The caretaker said that the storm had damaged the roof last night.\"",
+    "options": [
+      "The caretaker said",
+      "the storm",
+      "had damaged",
+      "last night"
+    ],
+    "answer": "last night",
+    "why": "Di mulut penjaga gedung, last night berarti malam sebelum ia berbicara. Kalau kata yang sama ditulis setahun kemudian, pembaca mengira badainya terjadi pada malam sebelum laporan. Keterangan waktu (time expression) itu perlu dihitung dari hari ucapan: the night before, \"malam sebelumnya\".",
+    "whyWrong": {
+      "The caretaker said": "\"The caretaker said\" sudah tepat: say bisa langsung diikuti that tanpa menyebut pendengarnya.",
+      "the storm": "\"the storm\" sudah tepat sebagai subjek (subject), yaitu hal yang merusak atap, sama seperti di ucapan asli.",
+      "had damaged": "\"had damaged\" sudah tepat: damaged dari ucapan asli mundur satu langkah karena kerusakannya terjadi sebelum penjaga gedung berbicara."
+    },
+    "context": "Di perusahaan asuransi: seorang staf merangkum berkas klaim lama."
+  },
+  {
+    "n": 3,
+    "h": "0f9782c413cbddb4",
+    "concept": "reported",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: melaporkan pertanyaan seorang operator pabrik, \"Why didn't the machine start?\"",
+    "options": [
+      "The operator asked why the machine had not started.",
+      "The operator asked why had not the machine started.",
+      "The operator asked why the machine had not start."
+    ],
+    "answer": "The operator asked why the machine had not started.",
+    "why": "Pertanyaan langsungnya \"Why didn't the machine start?\" menaruh didn't di depan the machine. Dalam laporan, susunannya kembali seperti pernyataan: why, lalu subjek (subject) the machine, lalu kata kerja (verb). Mesinnya gagal menyala sebelum operator bertanya, jadi bentuk lampau (simple past) mundur menjadi had not started.",
+    "whyWrong": {
+      "The operator asked why had not the machine started.": "\"had not the machine\" menaruh kata bantu (auxiliary verb) di depan subjek (subject). Itu susunan untuk bertanya langsung, padahal kalimat ini melaporkan pertanyaan.",
+      "The operator asked why the machine had not start.": "\"had not start\" memasangkan had dengan bentuk dasar (base form). Bentuk dasar cocok sesudah did not, tetapi tidak sesudah had not."
+    },
+    "context": "Di lantai produksi: kepala regu mengisi buku catatan gangguan."
+  },
+  {
+    "n": 4,
+    "h": "4f32fd5ff815b17d",
+    "concept": "reported",
+    "format": "MCQ",
+    "prompt": "Laporan yang ditulis setahun kemudian: \"Mr. Aydin told me that he had met my assistant the day before.\" Apa ucapan asli Mr. Aydin?",
+    "options": [
+      "\"I met your assistant yesterday.\"",
+      "\"I met my assistant yesterday.\"",
+      "\"I will meet your assistant tomorrow.\"",
+      "\"You met my assistant yesterday.\""
+    ],
+    "answer": "\"I met your assistant yesterday.\"",
+    "why": "Kembalikan laporannya ke mulut Mr. Aydin. Kata he adalah Mr. Aydin sendiri, jadi ia berkata I. Kata my milik pelapor yang diajaknya bicara, jadi ia berkata your. Lalu had met berasal dari met, dan the day before berasal dari yesterday. Kata ganti (pronoun) dan keterangan waktu (time expression) dihitung lagi dari sisi pembicara.",
+    "whyWrong": {
+      "\"I met my assistant yesterday.\"": "Kalau Mr. Aydin berkata my assistant, asisten itu miliknya sendiri, sehingga laporannya akan memakai his assistant.",
+      "\"I will meet your assistant tomorrow.\"": "will meet menyatakan rencana. Laporannya memakai had met, yang menunjukkan pertemuan itu sudah terjadi sebelum Mr. Aydin berbicara.",
+      "\"You met my assistant yesterday.\"": "You berarti orang yang diajak bicara, yaitu pelapor. Padahal di laporan yang bertemu asisten adalah he, bukan pelapor."
+    },
+    "context": "Di ruang arsip: seorang manajer membaca lagi catatan percakapan lamanya."
+  },
+  {
+    "n": 5,
+    "h": "337463a01eb60af0",
+    "concept": "reported",
+    "format": "WHY",
+    "prompt": "Kenapa \"Mr. Abe said that he had repaired the fan\" dan \"Mr. Abe said that he would repair the fan\" berbeda arti?",
+    "options": [
+      "Karena had repaired menunjuk pekerjaan yang selesai sebelum Mr. Abe berbicara, sedangkan would repair menunjuk rencana sesudah ia berbicara",
+      "Karena had repaired mengutip kata-kata asli Mr. Abe, sedangkan would repair menyampaikan pendapat si pelapor",
+      "Karena had repaired dipakai untuk satu kipas angin, sedangkan would repair dipakai untuk beberapa kipas angin"
+    ],
+    "answer": "Karena had repaired menunjuk pekerjaan yang selesai sebelum Mr. Abe berbicara, sedangkan would repair menunjuk rencana sesudah ia berbicara",
+    "why": "Bayangkan ucapan aslinya. Kalimat pertama bisa berasal dari \"I have repaired the fan\" atau \"I repaired the fan\": kipasnya sudah dikerjakan. Kalimat kedua berasal dari \"I will repair the fan\": kipasnya belum dikerjakan saat itu. Kata kerja (verb) di kedua ucapan sama-sama mundur satu langkah (backshift), tetapi titik awalnya berbeda.",
+    "whyWrong": {
+      "Karena had repaired mengutip kata-kata asli Mr. Abe, sedangkan would repair menyampaikan pendapat si pelapor": "Kedua kalimat memakai said that tanpa tanda kutip, jadi dua-duanya kalimat tidak langsung (reported speech) yang menyampaikan ucapan Mr. Abe.",
+      "Karena had repaired dipakai untuk satu kipas angin, sedangkan would repair dipakai untuk beberapa kipas angin": "Kedua kalimat memakai the fan, benda tunggal (singular) yang sama. Jumlah kipas tidak mengubah bentuk repair di sini."
+    },
+    "context": "Di bagian pemeliharaan gedung: dua staf membandingkan dua catatan."
+  }
+]

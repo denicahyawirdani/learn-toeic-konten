@@ -1,0 +1,438 @@
+[
+  {
+    "n": 1,
+    "h": "b3f323070da66f95",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"The technicians packed theirs tools before lunch.\"",
+    "context": "Di pabrik: tim teknisi selesai memperbaiki mesin menjelang istirahat siang.",
+    "options": [
+      "theirs",
+      "The technicians",
+      "packed",
+      "before lunch"
+    ]
+  },
+  {
+    "n": 2,
+    "h": "23f395bbcbc7025c",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"Our office is on the second floor, and your is on the fifth floor.\"",
+    "context": "Di lobi gedung: seorang karyawan menjelaskan letak ruangan kepada perusahaan penyewa lain.",
+    "options": [
+      "your",
+      "Our office",
+      "is on the second floor",
+      "on the fifth floor"
+    ]
+  },
+  {
+    "n": 3,
+    "h": "67e85436c4c1c3a9",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"The visitors enjoyed the tour, and the guide thanked they warmly.\"",
+    "context": "Di museum: rombongan tamu perusahaan baru selesai berkeliling.",
+    "options": [
+      "they",
+      "The visitors",
+      "enjoyed the tour",
+      "the guide"
+    ]
+  },
+  {
+    "n": 4,
+    "h": "b0dd51b8e18289fd",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"Us are ready for the safety inspection this morning.\"",
+    "context": "Di gudang: kepala regu melapor kepada petugas inspeksi yang baru datang.",
+    "options": [
+      "Us",
+      "are ready",
+      "for the safety inspection",
+      "this morning"
+    ]
+  },
+  {
+    "n": 5,
+    "h": "5cedee66ffe82f9e",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"The two drivers introduced themself to the hotel manager.\"",
+    "context": "Di hotel: dua sopir dari perusahaan bus wisata tiba di lobi.",
+    "options": [
+      "themself",
+      "The two drivers",
+      "introduced",
+      "to the hotel manager"
+    ]
+  },
+  {
+    "n": 6,
+    "h": "532a8704c5a7bdeb",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"Mr. Silva wrote the speech hisself last night.\"",
+    "context": "Di kantor pusat: staf acara membicarakan pidato pembukaan direktur.",
+    "options": [
+      "hisself",
+      "Mr. Silva",
+      "wrote the speech",
+      "last night"
+    ]
+  },
+  {
+    "n": 7,
+    "h": "e6c19d934b1db34a",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"The director invited Ms. Cruz and we to the opening ceremony.\"",
+    "context": "Di kantor cabang: beberapa karyawan membahas undangan peresmian toko baru.",
+    "options": [
+      "we",
+      "The director",
+      "invited",
+      "to the opening ceremony"
+    ]
+  },
+  {
+    "n": 8,
+    "h": "ed6479b986f23e0f",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"This parking space is ours, and that space is their.\"",
+    "context": "Di area parkir kantor: petugas menunjukkan pembagian tempat untuk dua perusahaan.",
+    "options": [
+      "their",
+      "This parking space",
+      "ours",
+      "that space"
+    ]
+  },
+  {
+    "n": 9,
+    "h": "2ec51a27e27100c0",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: tim pembicara memindahkan meja-meja itu tanpa bantuan orang lain.",
+    "context": "Di kantor baru: sebuah tim menata ruang kerja pada hari pertama.",
+    "options": [
+      "We moved the desks ourselves.",
+      "We moved the desks ourself.",
+      "We moved the desks ours."
+    ]
+  },
+  {
+    "n": 10,
+    "h": "e519cb58863396ea",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: kunci cadangan itu milik Ms. Vega.",
+    "context": "Di pos keamanan: petugas mencocokkan kunci dengan daftar pemegangnya.",
+    "options": [
+      "The spare key is hers.",
+      "The spare key is her.",
+      "The spare key is her's."
+    ]
+  },
+  {
+    "n": 11,
+    "h": "1097971ced31a311",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: pembicara dan Mr. Novak menyambut para tamu.",
+    "context": "Di pintu masuk aula: panitia menceritakan pembagian tugas acara kemarin.",
+    "options": [
+      "Mr. Novak and my welcomed the guests.",
+      "Mr. Novak and I welcomed the guests.",
+      "Mr. Novak and me welcomed the guests."
+    ]
+  },
+  {
+    "n": 12,
+    "h": "307aa0dea21e1077",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: pelatih membagikan buku catatan milik para peserta kepada para peserta itu.",
+    "context": "Di ruang pelatihan: sesi pertama untuk karyawan baru segera dimulai.",
+    "options": [
+      "The trainer gave them they notebooks.",
+      "The trainer gave they their notebooks.",
+      "The trainer gave them their notebooks."
+    ]
+  },
+  {
+    "n": 13,
+    "h": "5eb92def21cffbaa",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: hotel itu merenovasi lobi miliknya tahun lalu.",
+    "context": "Di rapat pengelola hotel: tim membahas perubahan gedung.",
+    "options": [
+      "The hotel renovated its lobby last year.",
+      "The hotel renovated it's lobby last year.",
+      "The hotel renovated it lobby last year."
+    ]
+  },
+  {
+    "n": 14,
+    "h": "3de9c066c2fb9813",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: meja tim pembicara di dekat jendela, sedangkan meja tim lain di dekat pintu.",
+    "context": "Di ruang pameran: dua perusahaan mendapat tempat di aula yang sama.",
+    "options": [
+      "Ours tables are near the window, and theirs are near the door.",
+      "Our tables are near the window, and theirs are near the door.",
+      "Our tables are near the window, and their are near the door."
+    ]
+  },
+  {
+    "n": 15,
+    "h": "ec343a9afd6ef547",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: mesin itu mematikan dirinya sendiri setelah sepuluh menit.",
+    "context": "Di ruang fotokopi: teknisi menjelaskan fitur hemat listrik.",
+    "options": [
+      "The machine turns its off after ten minutes.",
+      "The machine turns it's off after ten minutes.",
+      "The machine turns itself off after ten minutes."
+    ]
+  },
+  {
+    "n": 16,
+    "h": "3f69db80b3ef377e",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: kotak-kotak itu berat dan kurir diminta mengangkat semuanya dengan hati-hati.",
+    "context": "Di gudang: kepala regu memberi arahan kepada kurir.",
+    "options": [
+      "The boxes are heavy. Please lift them carefully.",
+      "The boxes are heavy. Please lift they carefully.",
+      "The boxes are heavy. Please lift it carefully."
+    ]
+  },
+  {
+    "n": 17,
+    "h": "668b8bf385dfbc30",
+    "format": "TYPE",
+    "prompt": "Ketik kata ganti refleksif (reflexive pronoun) untuk \"you\" (satu orang): Mr. Diaz, please introduce ____ to the new clients.",
+    "context": "Di ruang rapat: pemimpin rapat membuka pertemuan dengan klien."
+  },
+  {
+    "n": 18,
+    "h": "d0d02a2fe7e3d297",
+    "format": "TYPE",
+    "prompt": "Ketik kata ganti kepemilikan (possessive pronoun) untuk \"they\": Our bus is blue, and ____ is white.",
+    "context": "Di terminal: pemandu wisata menunjukkan kendaraan dua rombongan."
+  },
+  {
+    "n": 19,
+    "h": "75a9b7ebcf1330b3",
+    "format": "MCQ",
+    "prompt": "The scanners are old, but ____ still work well.",
+    "context": "Di bagian arsip: dua karyawan membahas anggaran peralatan.",
+    "options": [
+      "them",
+      "their",
+      "they",
+      "it"
+    ]
+  },
+  {
+    "n": 20,
+    "h": "6a137ac7c286e74d",
+    "format": "MCQ",
+    "prompt": "Ms. Hall keeps the spare badges, so please ask ____ for one.",
+    "context": "Di meja resepsionis: seorang karyawan kehilangan kartu identitasnya.",
+    "options": [
+      "her",
+      "herself",
+      "hers",
+      "she"
+    ]
+  },
+  {
+    "n": 21,
+    "h": "b9ca5fd0755ef4e6",
+    "format": "MCQ",
+    "prompt": "Please do not carry the heavy boxes by ____, Ms. Ito.",
+    "context": "Di ruang penyimpanan: seorang rekan melihat Ms. Ito memindahkan barang.",
+    "options": [
+      "yourselves",
+      "yourself",
+      "yours",
+      "your"
+    ]
+  },
+  {
+    "n": 22,
+    "h": "509a28a2d7adab3a",
+    "format": "MCQ",
+    "prompt": "The travel company sent Mr. Kaya and ____ our tickets on Monday.",
+    "context": "Di kantor: dua karyawan bersiap untuk perjalanan dinas.",
+    "options": [
+      "my",
+      "mine",
+      "I",
+      "me"
+    ]
+  },
+  {
+    "n": 23,
+    "h": "5c3fdf28c33b4d7f",
+    "format": "MCQ",
+    "prompt": "We put our coats in the closet, and the guests put ____ on the sofa.",
+    "context": "Di acara makan malam perusahaan: tuan rumah menceritakan suasana kedatangan tamu.",
+    "options": [
+      "theirs",
+      "their's",
+      "their",
+      "they"
+    ]
+  },
+  {
+    "n": 24,
+    "h": "76311e549ce37cd3",
+    "format": "MCQ",
+    "prompt": "The museum is famous for ____ garden.",
+    "context": "Di pusat informasi wisata: petugas menyarankan tempat kunjungan kepada tamu bisnis.",
+    "options": [
+      "itself",
+      "it",
+      "its",
+      "it's"
+    ]
+  },
+  {
+    "n": 25,
+    "h": "4aaf73a6525b9970",
+    "format": "WHY",
+    "prompt": "Kenapa \"They are our new suppliers\" memakai They, bukan Them?",
+    "context": "Di bagian pembelian: seorang staf memperkenalkan mitra kerja lewat surel.",
+    "options": [
+      "Karena \"suppliers\" adalah orang, bukan benda",
+      "Karena pemasoknya lebih dari satu",
+      "Karena kata itu menjadi subjek (subject) dari \"are\""
+    ]
+  },
+  {
+    "n": 26,
+    "h": "f8c8863162f56bc4",
+    "format": "WHY",
+    "prompt": "Kenapa \"The courier waited for us\" memakai us, bukan we?",
+    "context": "Di kelas bahasa Inggris kantor: peserta membahas kalimat dari laporan pengiriman.",
+    "options": [
+      "Karena kata itu ada sesudah kata depan (preposition) \"for\"",
+      "Karena orang yang ditunggu lebih dari satu",
+      "Karena \"waited\" berbentuk lampau"
+    ]
+  },
+  {
+    "n": 27,
+    "h": "c3e70b9c519caeee",
+    "format": "WHY",
+    "prompt": "Kenapa \"Their flight was late, but ours was on time\" memakai ours, bukan our?",
+    "context": "Di bandara: dua rombongan karyawan membandingkan perjalanan mereka.",
+    "options": [
+      "Karena \"was\" menunjukkan masa lampau",
+      "Karena penumpangnya lebih dari satu",
+      "Karena kata itu menggantikan \"our flight\" secara utuh"
+    ]
+  },
+  {
+    "n": 28,
+    "h": "324c0cfbfea6a39c",
+    "format": "WHY",
+    "prompt": "Kenapa \"The laptop and its charger are on the table\" memakai its, bukan their?",
+    "context": "Di ruang rapat: petugas TI menyiapkan peralatan presentasi.",
+    "options": [
+      "Karena charger itu jumlahnya satu",
+      "Karena laptop dan charger dijumlahkan menjadi dua benda",
+      "Karena pemilik charger itu satu benda, yaitu laptop"
+    ]
+  },
+  {
+    "n": 29,
+    "h": "24999e462be5efee",
+    "format": "WHY",
+    "prompt": "Kenapa \"Mr. Adams thanked his new assistant, Ms. Lin\" memakai his, padahal Ms. Lin perempuan?",
+    "context": "Di kelas bahasa Inggris kantor: peserta membahas kalimat dari buletin perusahaan.",
+    "options": [
+      "Karena kata itu mengikuti Mr. Adams sebagai atasannya",
+      "Karena \"assistant\" adalah kata untuk laki-laki",
+      "Karena kata itu mengikuti orang yang disebut sesudahnya"
+    ]
+  },
+  {
+    "n": 30,
+    "h": "a88c6a2ef94e7cc9",
+    "format": "WHY",
+    "prompt": "Kenapa \"Ms. Reed taught herself Spanish\" memakai herself, bukan her?",
+    "context": "Di bagian personalia: staf membaca riwayat hidup seorang pelamar.",
+    "options": [
+      "Karena yang mengajar dan yang diajar orang yang sama",
+      "Karena Ms. Reed seorang perempuan",
+      "Karena \"Spanish\" adalah bahasa, bukan orang"
+    ]
+  },
+  {
+    "n": 31,
+    "h": "9ae5ae700c927a2f",
+    "format": "WHY",
+    "prompt": "Kenapa dipakai I dalam \"The manager and I reviewed the plan\", tetapi me dalam \"The plan surprised the manager and me\"?",
+    "context": "Di kelas bahasa Inggris kantor: peserta membandingkan dua kalimat dari catatan rapat.",
+    "options": [
+      "Karena kalimat pertama menyebut dua orang",
+      "Karena yang pertama menjadi pelaku, yang kedua menjadi penerima",
+      "Karena kalimat pertama lebih sopan daripada yang kedua"
+    ]
+  },
+  {
+    "n": 32,
+    "h": "31f82fe04d5f7225",
+    "format": "WHY",
+    "prompt": "Kenapa \"The drivers parked their trucks outside\" memakai their, bukan theirs?",
+    "context": "Di pusat distribusi: pengawas mencatat kedatangan armada.",
+    "options": [
+      "Karena truknya lebih dari satu",
+      "Karena sopirnya lebih dari satu",
+      "Karena masih ada kata benda (noun) \"trucks\" sesudahnya"
+    ]
+  },
+  {
+    "n": 33,
+    "h": "eda3890fc4c95ce9",
+    "format": "WHY",
+    "prompt": "Kenapa \"The chairs are dirty. Please clean them\" memakai them, bukan it?",
+    "context": "Di kafe kantor: pengelola memberi tugas kepada petugas kebersihan.",
+    "options": [
+      "Karena kata itu mengacu pada \"chairs\" yang jamak (plural)",
+      "Karena kursi adalah benda, bukan orang",
+      "Karena kata itu ada sesudah kata kerja (verb) \"clean\""
+    ]
+  },
+  {
+    "n": 34,
+    "h": "11fa1721c5b11e0b",
+    "format": "WHY",
+    "prompt": "Kenapa \"The chef tasted the soup himself\" tetap kalimat lengkap bila himself dihapus?",
+    "context": "Di kelas bahasa Inggris restoran: peserta membahas kalimat dari ulasan makanan.",
+    "options": [
+      "Karena himself di sini menekankan siapa pelakunya",
+      "Karena \"tasted\" sudah berarti \"mencicipi sendirian\"",
+      "Karena himself di sini mengacu pada sup"
+    ]
+  },
+  {
+    "n": 35,
+    "h": "77222e600dcf6d20",
+    "format": "WHY",
+    "prompt": "Kenapa \"A client of ours visited the factory\" memakai ours, bukan our?",
+    "context": "Di pabrik: staf humas menulis berita singkat untuk buletin.",
+    "options": [
+      "Karena sesudahnya tidak ada kata benda (noun) yang dimiliki",
+      "Karena \"ours\" adalah pelaku dari \"visited\"",
+      "Karena klien yang datang satu orang"
+    ]
+  },
+  {
+    "n": 36,
+    "h": "319aaa945d68c1f3",
+    "format": "WHY",
+    "prompt": "Kenapa \"Mr. Brown is new. He is at the front desk\" memakai He, bukan It?",
+    "context": "Di lobi kantor: seorang karyawan menunjukkan rekan baru kepada tamu.",
+    "options": [
+      "Karena meja depan adalah sebuah tempat",
+      "Karena kata itu ada di awal kalimat",
+      "Karena yang digantikan adalah satu orang laki-laki"
+    ]
+  }
+]

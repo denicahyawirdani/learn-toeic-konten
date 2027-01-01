@@ -1,0 +1,404 @@
+[
+  {
+    "n": 1,
+    "h": "d60d8450a1caface",
+    "concept": "part1photo",
+    "format": "MCQ",
+    "prompt": "Foto: seorang petani memegang wadah anyaman bergagang. Wadah itu penuh apel. \"The apples are in a ____.\"",
+    "options": [
+      "basket",
+      "cup",
+      "envelope",
+      "drawer"
+    ],
+    "answer": "basket",
+    "why": "Wadah anyaman dengan gagang untuk membawa barang disebut basket (keranjang). Apelnya ada di dalamnya, jadi in a basket.",
+    "whyWrong": {
+      "cup": "Cup berarti cangkir, yaitu wadah kecil untuk minum. Wadah di foto berupa anyaman bergagang dan penuh apel.",
+      "envelope": "Envelope berarti amplop surat. Apel di foto ada di wadah anyaman, bukan di sampul kertas.",
+      "drawer": "Drawer berarti laci di meja atau lemari. Wadah di foto dipegang petani pada gagangnya."
+    },
+    "context": "Di koperasi petani: staf memilih foto untuk label produk."
+  },
+  {
+    "n": 2,
+    "h": "b7d4e0518eb74c7e",
+    "concept": "part1photo",
+    "format": "MCQ",
+    "prompt": "Foto: di kereta, seorang penumpang memegang koran yang terbuka lebar. Matanya mengikuti baris-baris tulisan di halaman itu. \"A passenger is ____ a newspaper.\"",
+    "options": [
+      "reading",
+      "wrapping",
+      "printing",
+      "folding"
+    ],
+    "answer": "reading",
+    "why": "Mata yang mengikuti tulisan di koran terbuka menunjukkan kegiatan membaca, yaitu read. Dengan is, bentuknya menjadi is reading.",
+    "whyWrong": {
+      "wrapping": "Wrap berarti membungkus. Koran di foto dipegang terbuka dan tidak dibungkus dengan apa pun.",
+      "printing": "Print berarti mencetak, biasanya dengan mesin. Koran di foto sudah jadi dan sedang dipegang penumpang.",
+      "folding": "Fold berarti melipat. Koran di foto terbuka lebar, dan penumpang itu mengikuti tulisannya."
+    },
+    "context": "Di stasiun: petugas humas memberi keterangan pada foto penumpang."
+  },
+  {
+    "n": 3,
+    "h": "0afbafecfadde283",
+    "concept": "part1photo",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: di foto, seorang resepsionis berdiri dengan dasi yang sudah terpasang.",
+    "options": [
+      "The receptionist is wearing a tie.",
+      "The receptionist is wear a tie.",
+      "The receptionist wearing a tie."
+    ],
+    "answer": "The receptionist is wearing a tie.",
+    "why": "Dasinya sudah terpasang, jadi dipakai is wearing. Polanya is + bentuk -ing, dan di sini menyatakan keadaan yang terlihat saat foto diambil.",
+    "whyWrong": {
+      "The receptionist is wear a tie.": "Wear di sini masih bentuk dasar. Sesudah is, untuk keadaan saat foto diambil, dibutuhkan bentuk -ing, yaitu wearing.",
+      "The receptionist wearing a tie.": "Kalimat ini kehilangan is. Bentuk -ing butuh is, am, atau are di depannya supaya menjadi kalimat lengkap di sini."
+    },
+    "context": "Di hotel: bagian personalia membuat contoh foto seragam."
+  },
+  {
+    "n": 4,
+    "h": "24b4f3e924afe7ea",
+    "concept": "part1photo",
+    "format": "ERROR",
+    "prompt": "Foto: seorang tukang kebun membawa tangga lipat menuju gerbang taman. Mana bagian yang salah? \"A gardener is carrying an ladder to the gate.\"",
+    "options": [
+      "an",
+      "is carrying",
+      "to",
+      "gate"
+    ],
+    "answer": "an",
+    "why": "Kata sandang (article) an dipakai sebelum bunyi vokal, misalnya an apple. Ladder diawali bunyi l, yaitu bunyi konsonan, jadi yang dipakai a ladder.",
+    "whyWrong": {
+      "is carrying": "Is carrying berarti sedang membawa. Tukang kebun di foto memang membawa tangga, jadi bagian ini sudah tepat.",
+      "to": "To menunjukkan tujuan, di sini gerbang taman. Tukang kebun itu memang berjalan ke sana, jadi kata ini sudah tepat.",
+      "gate": "Gate berarti gerbang, dan benda itu ada di foto sebagai tujuan tukang kebun. Bagian ini sudah tepat."
+    },
+    "context": "Di vila: pengelola menulis keterangan untuk foto perawatan taman."
+  },
+  {
+    "n": 5,
+    "h": "43cfa2a57b8a5713",
+    "concept": "part1photo",
+    "format": "MCQ",
+    "prompt": "Foto: sebuah jam menempel di dinding, tepat lebih tinggi dari bingkai pintu kantor. \"A clock is ____ the door.\"",
+    "options": [
+      "above",
+      "under",
+      "beside",
+      "behind"
+    ],
+    "answer": "above",
+    "why": "Jam itu lebih tinggi dari pintu dan tidak bertumpu padanya. Above berarti di atas dalam arti lebih tinggi, jadi sesuai dengan foto.",
+    "whyWrong": {
+      "under": "Under berarti di bawah. Jam di foto lebih tinggi dari bingkai pintu, bukan lebih rendah.",
+      "beside": "Beside berarti di samping. Jam di foto tepat lebih tinggi dari pintu, bukan di kiri atau kanannya.",
+      "behind": "Behind berarti di belakang. Jam di foto terlihat jelas di dinding, tidak tertutup oleh pintu."
+    },
+    "context": "Di sekolah kejuruan: petugas mencatat letak jam dari foto kelas."
+  },
+  {
+    "n": 6,
+    "h": "cc48a0d16c267bd5",
+    "concept": "part1photo",
+    "format": "WHY",
+    "prompt": "Foto: tangan seorang pegawai menggosokkan kain ke layar monitor. Kenapa keterangan foto itu memakai \"She is wiping the screen.\", bukan \"She wipes the screen.\"?",
+    "options": [
+      "Karena tindakannya berlangsung saat foto diambil",
+      "Karena wipes hanya dipakai untuk kejadian kemarin",
+      "Karena is wiping berarti layarnya sudah selesai dilap"
+    ],
+    "answer": "Karena tindakannya berlangsung saat foto diambil",
+    "why": "Foto menangkap tindakan yang sedang terjadi, dan untuk itu dipakai is wiping. Pola ini disebut present continuous (pola untuk kegiatan yang sedang berlangsung). She wipes the screen umumnya dipakai untuk kebiasaan, misalnya setiap pagi.",
+    "whyWrong": {
+      "Karena wipes hanya dipakai untuk kejadian kemarin": "Wipes adalah bentuk kini untuk he, she, atau it, dan umumnya dipakai untuk kebiasaan. Untuk kejadian kemarin bentuknya wiped.",
+      "Karena is wiping berarti layarnya sudah selesai dilap": "Is wiping berarti kegiatannya masih berlangsung. Untuk pekerjaan yang sudah selesai, bisa dipakai has wiped."
+    },
+    "context": "Di pusat layanan: seorang magang menulis keterangan foto pertamanya."
+  },
+  {
+    "n": 7,
+    "h": "eb0d9b965fffdd9a",
+    "concept": "part1photo",
+    "format": "MCQ",
+    "prompt": "Foto: seorang petugas berjalan di belakang mesin di halaman kantor. Rumput yang sudah dilewati mesin itu lebih pendek daripada yang belum. \"The lawn is being ____.\"",
+    "options": [
+      "mowed",
+      "measured",
+      "swept",
+      "covered"
+    ],
+    "answer": "mowed",
+    "why": "Memotong rumput dengan mesin disebut mow. Halaman rumputnya (lawn) sedang dikenai tindakan itu, jadi is being mowed.",
+    "whyWrong": {
+      "measured": "Is being measured berarti halamannya sedang diukur. Mesin di foto membuat rumput lebih pendek, dan tidak ada alat ukur.",
+      "swept": "Is being swept berarti sedang disapu. Yang berubah di foto adalah tinggi rumputnya, dan petugas itu memakai mesin.",
+      "covered": "Is being covered berarti sedang ditutupi, misalnya dengan kain. Halaman di foto tetap terbuka, dan rumputnya menjadi lebih pendek."
+    },
+    "context": "Di kawasan industri: pengelola taman menyiapkan laporan bergambar."
+  },
+  {
+    "n": 8,
+    "h": "ce43a491025d3600",
+    "concept": "part1photo",
+    "format": "WHY",
+    "prompt": "Foto: seorang teknisi berjalan di lorong dengan tangga lipat di bahunya. Kenapa \"He is standing on a ladder.\" kurang cocok untuk foto ini?",
+    "options": [
+      "Karena tangganya dibawa, bukan diinjak",
+      "Karena ladder berarti lift",
+      "Karena ladder tidak bisa dipakai dengan on"
+    ],
+    "answer": "Karena tangganya dibawa, bukan diinjak",
+    "why": "Kata ladder cocok karena tangganya ada di foto. Yang tidak cocok adalah standing on, yang berarti berdiri di atasnya. Teknisi ini membawanya, jadi kalimatnya \"He is carrying a ladder.\"",
+    "whyWrong": {
+      "Karena ladder berarti lift": "Lift dalam bahasa Inggris Amerika disebut elevator. Ladder berarti tangga yang bisa dipindahkan, dan benda itu memang ada di foto.",
+      "Karena ladder tidak bisa dipakai dengan on": "Standing on a ladder adalah ungkapan yang wajar untuk orang yang berdiri di tangga. Masalahnya, teknisi di foto berjalan sambil membawa tangga itu."
+    },
+    "context": "Di gedung pemerintah: dua teknisi berlatih soal foto bersama."
+  },
+  {
+    "n": 9,
+    "h": "0c045415039baad5",
+    "concept": "part1photo",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: di foto, dokumen-dokumen sudah tertata di rak, dan tidak ada orang.",
+    "options": [
+      "The documents are arranged on the shelf.",
+      "The documents are arranging on the shelf.",
+      "The documents are arrange on the shelf."
+    ],
+    "answer": "The documents are arranged on the shelf.",
+    "why": "Yang diterangkan adalah keadaan dokumennya: sudah tertata. Polanya are + past participle (bentuk ketiga kata kerja), yaitu are arranged.",
+    "whyWrong": {
+      "The documents are arranging on the shelf.": "Are arranging berarti dokumennya yang sedang mengatur sesuatu. Dokumen adalah benda yang ditata, jadi dibutuhkan are arranged.",
+      "The documents are arrange on the shelf.": "Arrange di sini masih bentuk dasar. Untuk keadaan benda sesudah are, dibutuhkan past participle (bentuk ketiga kata kerja), yaitu arranged."
+    },
+    "context": "Di kantor pajak: petugas arsip menulis keterangan untuk foto ruangan."
+  },
+  {
+    "n": 10,
+    "h": "12dfce4d8efd8857",
+    "concept": "part1photo",
+    "format": "ERROR",
+    "prompt": "Foto: dua koper ada di lantai, tepat di depan meja resepsionis. Mana bagian yang salah? \"Two suitcases are in front the reception desk.\"",
+    "options": [
+      "in front",
+      "Two suitcases",
+      "are",
+      "reception desk"
+    ],
+    "answer": "in front",
+    "why": "Ungkapan untuk di depan sesuatu adalah in front of. Kata of hilang di kalimat ini, padahal sesudahnya ada benda acuan, yaitu the reception desk.",
+    "whyWrong": {
+      "Two suitcases": "Two suitcases berarti dua koper. Bentuk jamaknya (plural) sesuai dengan two, jadi bagian ini sudah tepat.",
+      "are": "Are dipakai karena kopernya dua, yaitu lebih dari satu. Bagian ini sudah tepat.",
+      "reception desk": "Reception desk berarti meja resepsionis, dan meja itu ada di foto. Bagian ini sudah tepat."
+    },
+    "context": "Di hotel bisnis: petugas malam mencatat barang tamu dari foto."
+  },
+  {
+    "n": 11,
+    "h": "10ab967188898f50",
+    "concept": "part1photo",
+    "format": "MCQ",
+    "prompt": "Foto: di akhir jam kerja, kancing rompi seorang pelayan sudah terbuka. Satu lengannya sudah di luar rompi, dan tangannya menarik rompi itu lepas dari bahu yang lain. \"The waiter is ____ his vest.\"",
+    "options": [
+      "removing",
+      "putting on",
+      "wearing",
+      "washing"
+    ],
+    "answer": "removing",
+    "why": "Rompinya sedang bergerak lepas dari badan, jadi pelayan itu sedang melepasnya. Remove di sini berarti melepas pakaian.",
+    "whyWrong": {
+      "putting on": "Is putting on berarti sedang mengenakan. Rompi di foto ditarik lepas dari bahu di akhir jam kerja, jadi arahnya sebaliknya.",
+      "wearing": "Is wearing berarti rompinya terpasang di badan. Di foto satu lengan sudah di luar, dan rompinya sedang ditarik lepas.",
+      "washing": "Wash berarti mencuci. Rompi di foto masih ada di bahu pelayan dan tidak sedang dicuci."
+    },
+    "context": "Di restoran: penulis buku panduan kerja mengurutkan foto-foto."
+  },
+  {
+    "n": 12,
+    "h": "31b1de0b0dcfa89d",
+    "concept": "part1photo",
+    "format": "MCQ",
+    "prompt": "Foto: di meja lobi ada dua vas berisi bunga segar. Tidak ada orang di foto. \"The flowers ____ in two vases.\"",
+    "options": [
+      "have been put",
+      "has been put",
+      "are being put",
+      "have been putting"
+    ],
+    "answer": "have been put",
+    "why": "Bunganya sudah ada di dalam vas, jadi hasilnya terlihat. Have been + past participle (bentuk ketiga kata kerja) menyatakan pekerjaan yang sudah selesai. Bentuk ketiga dari put (menaruh) tetap put.",
+    "whyWrong": {
+      "has been put": "Has dipakai untuk satu benda. The flowers berbentuk jamak (plural), jadi pasangannya have.",
+      "are being put": "Are being put berarti bunganya sedang dimasukkan saat itu. Tidak ada orang di foto, dan bunganya sudah di dalam vas.",
+      "have been putting": "Have been putting berarti bunganya yang selama ini menaruh sesuatu. Bunga adalah benda yang ditaruh."
+    },
+    "context": "Di gedung bioskop: penata ruang mengirim foto kepada atasannya."
+  },
+  {
+    "n": 13,
+    "h": "9288f1349b774a5d",
+    "concept": "part1photo",
+    "format": "WHY",
+    "prompt": "Foto: sebuah printer ada di meja. Di kirinya ada satu monitor, dan di kanannya ada satu monitor lagi. Kenapa \"The printer is between two monitors.\" cocok?",
+    "options": [
+      "Karena printernya diapit dua monitor",
+      "Karena between berarti lebih tinggi dari dua benda",
+      "Karena between berarti di dalam dua benda"
+    ],
+    "answer": "Karena printernya diapit dua monitor",
+    "why": "Between dipakai untuk sesuatu yang ada di antara dua benda. Printer itu punya satu monitor di kiri dan satu di kanan, jadi letaknya di antara keduanya.",
+    "whyWrong": {
+      "Karena between berarti lebih tinggi dari dua benda": "Untuk letak yang lebih tinggi, kata yang cocok adalah above. Printer di foto ada di meja yang sama dengan kedua monitor.",
+      "Karena between berarti di dalam dua benda": "Untuk di dalam sesuatu, bahasa Inggris memakai in atau inside. Printer di foto berdiri di luar kedua monitor, di antara keduanya."
+    },
+    "context": "Di ruang komputer: staf teknologi menulis catatan untuk foto meja kerja."
+  },
+  {
+    "n": 14,
+    "h": "b9c6bfd32800824c",
+    "concept": "part1photo",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: di foto, seorang petugas sedang memeriksa sebuah tas.",
+    "options": [
+      "A bag is being examined by an officer.",
+      "A bag is examining by an officer.",
+      "A bag is being examine by an officer."
+    ],
+    "answer": "A bag is being examined by an officer.",
+    "why": "Tasnya sedang dikenai tindakan, yaitu diperiksa oleh petugas. Polanya is being + past participle (bentuk ketiga kata kerja): is being examined. Kata by menyebut siapa yang memeriksa.",
+    "whyWrong": {
+      "A bag is examining by an officer.": "Is examining berarti tasnya yang memeriksa sesuatu. Yang memeriksa adalah petugas, jadi dibutuhkan is being examined.",
+      "A bag is being examine by an officer.": "Examine di sini masih bentuk dasar. Sesudah is being, untuk makna sedang diperiksa, dibutuhkan past participle (bentuk ketiga kata kerja), yaitu examined."
+    },
+    "context": "Di bandara: penulis berita internal melengkapi keterangan foto."
+  },
+  {
+    "n": 15,
+    "h": "c176af2a7a20c9a8",
+    "concept": "part1photo",
+    "format": "MCQ",
+    "prompt": "Foto: di hotel, dua tamu berdiri di sisi depan meja layanan, dan koper mereka ada di lantai. Resepsionis di sisi seberang memegang telepon. Pernyataan mana yang paling cocok?",
+    "options": [
+      "Two guests are standing in front of a counter.",
+      "Two guests are standing behind a counter.",
+      "A receptionist is carrying a suitcase.",
+      "Two guests are sitting beside their suitcases."
+    ],
+    "answer": "Two guests are standing in front of a counter.",
+    "why": "Meja layanan di hotel bisa disebut counter. Kedua tamu berdiri di sisi depannya, jadi standing in front of a counter sesuai dengan foto.",
+    "whyWrong": {
+      "Two guests are standing behind a counter.": "Behind berarti di belakang. Yang ada di sisi seberang meja adalah resepsionis, sedangkan kedua tamu di sisi depan.",
+      "A receptionist is carrying a suitcase.": "Carry berarti membawa. Resepsionis itu memegang telepon, dan kopernya ada di lantai.",
+      "Two guests are sitting beside their suitcases.": "Koper mereka memang ada di foto, tetapi sitting berarti duduk. Kedua tamu itu berdiri."
+    },
+    "context": "Di jaringan hotel: calon pegawai mengerjakan tes foto."
+  },
+  {
+    "n": 16,
+    "h": "f6d4bb339292f4aa",
+    "concept": "part1photo",
+    "format": "MCQ",
+    "prompt": "Foto: dua pekerja memegang cermin besar dan mendekatkannya ke pengait di dinding. Cermin itu belum menempel. Sebuah lampu ada di lantai. Pernyataan mana yang paling cocok?",
+    "options": [
+      "A mirror is being hung on a wall.",
+      "A mirror has been hung on a wall.",
+      "A lamp is being hung on a wall.",
+      "A mirror is being wiped."
+    ],
+    "answer": "A mirror is being hung on a wall.",
+    "why": "Cerminnya sedang dikenai tindakan: digantungkan oleh dua pekerja. Karena belum selesai, dipakai is being hung. Hung adalah bentuk ketiga (past participle) dari hang.",
+    "whyWrong": {
+      "A mirror has been hung on a wall.": "Has been hung berarti cerminnya sudah selesai digantung. Di foto cerminnya belum menempel di dinding.",
+      "A lamp is being hung on a wall.": "Lamp berarti lampu. Lampunya ada di lantai, dan yang sedang digantungkan adalah cermin.",
+      "A mirror is being wiped.": "Is being wiped berarti cerminnya sedang dilap. Kedua pekerja memegang cermin itu ke arah pengait, bukan membersihkannya."
+    },
+    "context": "Di butik: kontraktor menyusun foto kemajuan pekerjaan."
+  },
+  {
+    "n": 17,
+    "h": "502a2b6d0af4a6ae",
+    "concept": "part1photo",
+    "format": "WHY",
+    "prompt": "Foto: seorang pegawai hotel melipat handuk. Di sampingnya ada handuk-handuk lain yang sudah terlipat rapi. Kenapa \"Some towels are folded.\" dan \"A towel is being folded.\" sama-sama cocok?",
+    "options": [
+      "Karena hasil dan proses melipat terlihat bersamaan",
+      "Karena arti kedua kalimat itu sama",
+      "Karena handuk tidak bisa menjadi subjek kalimat"
+    ],
+    "answer": "Karena hasil dan proses melipat terlihat bersamaan",
+    "why": "Foto ini memuat dua hal. Handuk di samping pegawai sudah rapi, jadi are folded menyebut keadaannya. Handuk di tangannya masih dikerjakan, jadi is being folded menyebut prosesnya.",
+    "whyWrong": {
+      "Karena arti kedua kalimat itu sama": "Artinya berbeda: are folded di sini menyebut handuk yang sudah terlipat, sedangkan is being folded menyebut handuk yang sedang dilipat. Keduanya cocok karena handuknya memang berbeda.",
+      "Karena handuk tidak bisa menjadi subjek kalimat": "Subjek (subject) adalah orang atau benda yang diterangkan kalimat. Di kedua kalimat itu subjeknya justru handuk: some towels dan a towel."
+    },
+    "context": "Di hotel: dua peserta pelatihan membahas dua keterangan untuk satu foto."
+  },
+  {
+    "n": 18,
+    "h": "c9484121380e1b87",
+    "concept": "part1photo",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: di foto, beberapa paket sudah ada di samping pintu, dan tidak ada orang.",
+    "options": [
+      "Several packages have been put beside the door.",
+      "Several packages has been put beside the door.",
+      "Several packages have been putted beside the door."
+    ],
+    "answer": "Several packages have been put beside the door.",
+    "why": "Paketnya sudah ditaruh di samping pintu, dan hasilnya terlihat. Polanya have been + past participle (bentuk ketiga kata kerja). Bentuk ketiga dari put (menaruh) tetap put, tanpa akhiran.",
+    "whyWrong": {
+      "Several packages has been put beside the door.": "Has dipakai untuk satu benda. Several packages berarti beberapa paket, jadi pasangannya have.",
+      "Several packages have been putted beside the door.": "Putted bukan bentuk ketiga dari put (menaruh). Kata kerja (verb) ini tidak berubah: bentuk dasarnya put, dan past participle (bentuk ketiganya) juga put."
+    },
+    "context": "Di kantor kurir: petugas mengirim foto bukti kepada penerima."
+  },
+  {
+    "n": 19,
+    "h": "57a7373198d8dc30",
+    "concept": "part1photo",
+    "format": "ERROR",
+    "prompt": "Foto: tiga pekerja sedang memindahkan kursi dari lobi ke ruang rapat. Mana bagian yang salah? \"Some chairs are being move from the lobby to the meeting room.\"",
+    "options": [
+      "move",
+      "Some chairs",
+      "from",
+      "meeting room"
+    ],
+    "answer": "move",
+    "why": "Kursi-kursi itu sedang dipindahkan oleh pekerja. Sesudah are being, untuk makna sedang dikenai tindakan, dipakai past participle (bentuk ketiga kata kerja): moved, bukan bentuk dasar move.",
+    "whyWrong": {
+      "Some chairs": "Some chairs berarti beberapa kursi. Bentuk jamaknya (plural) sesuai dengan are, jadi bagian ini sudah tepat.",
+      "from": "From menunjukkan tempat asal, di sini the lobby. Kursinya memang dipindahkan dari lobi, jadi kata ini sudah tepat.",
+      "meeting room": "Meeting room berarti ruang rapat, yaitu tujuan kursinya di foto. Bagian ini sudah tepat."
+    },
+    "context": "Di pusat konferensi: koordinator menulis keterangan foto persiapan acara."
+  },
+  {
+    "n": 20,
+    "h": "79e238b66165ed38",
+    "concept": "part1photo",
+    "format": "WHY",
+    "prompt": "Foto: seorang pekerja berhelm memperbaiki mesin dengan kunci pas. Kenapa \"The worker is wearing a helmet.\" tetap cocok, padahal kegiatan utamanya memperbaiki mesin?",
+    "options": [
+      "Karena helmnya memang terpasang di kepalanya saat itu",
+      "Karena wearing berarti dia baru memasang helmnya",
+      "Karena wearing juga berarti memperbaiki mesin"
+    ],
+    "answer": "Karena helmnya memang terpasang di kepalanya saat itu",
+    "why": "Pernyataan (statement) untuk foto tidak harus menyebut kegiatan utamanya. Yang penting, isinya benar-benar terlihat. Helm pekerja itu sudah di kepalanya, jadi is wearing a helmet sesuai.",
+    "whyWrong": {
+      "Karena wearing berarti dia baru memasang helmnya": "Untuk proses memasang dipakai is putting on. Is wearing berarti helmnya sudah terpasang, dan itulah yang terlihat di foto.",
+      "Karena wearing juga berarti memperbaiki mesin": "Memperbaiki dalam bahasa Inggris adalah repair atau fix. Wear di kalimat ini berarti mengenakan, dan yang dikenakan adalah helm."
+    },
+    "context": "Di pabrik: seorang operator menanyakan kunci latihan kepada pelatihnya."
+  }
+]

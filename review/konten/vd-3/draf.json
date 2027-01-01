@@ -1,0 +1,417 @@
+[
+  {
+    "concept": "vocab_dining",
+    "format": "MCQ",
+    "diff": 930,
+    "prompt": "The ____ pours water at our table, and she brings us the menus.",
+    "options": [
+      "waitress",
+      "cashier",
+      "chef",
+      "supplier"
+    ],
+    "answer": "waitress",
+    "why": "Orang ini menuangkan air dan membawa menu ke meja tamu, dan kata she menunjukkan perempuan. Pelayan perempuan disebut waitress.",
+    "whyWrong": {
+      "cashier": "Cashier adalah kasir yang menerima pembayaran. Menuangkan air dan membawa menu ke meja umumnya bukan tugas kasir.",
+      "chef": "Chef adalah koki yang memasak. Koki bisa perempuan juga, tetapi pekerjaan utamanya di dapur, bukan melayani di meja.",
+      "supplier": "Supplier adalah pemasok yang menjual barang kepada restoran. Pemasok biasanya mengantar barang, bukan melayani tamu di meja."
+    },
+    "context": "Di restoran Prancis: dua rekan bisnis baru saja duduk."
+  },
+  {
+    "concept": "vocab_dining",
+    "format": "MCQ",
+    "diff": 945,
+    "prompt": "Our employees eat lunch in the company ____. They take a tray, choose their food, and pay the cashier.",
+    "options": [
+      "warehouse",
+      "cafeteria",
+      "kitchen",
+      "laboratory"
+    ],
+    "answer": "cafeteria",
+    "why": "Pegawai mengambil nampan, memilih makanan sendiri, lalu membayar di kasir. Tempat makan seperti ini disebut cafeteria (kantin).",
+    "whyWrong": {
+      "warehouse": "Warehouse berarti gudang untuk menyimpan barang. Pegawai yang makan siang dan membayar kasir umumnya tidak berada di gudang.",
+      "kitchen": "Kitchen berarti dapur, tempat makanan dimasak. Nampan, pilihan makanan, dan kasir lebih menggambarkan tempat makan.",
+      "laboratory": "Laboratory berarti laboratorium, tempat penelitian atau pengujian. Tempat itu tidak disiapkan untuk makan siang pegawai."
+    },
+    "context": "Di pabrik mobil: seorang pemandu menjelaskan fasilitas kepada tamu."
+  },
+  {
+    "concept": "vocab_dining",
+    "format": "MCQ",
+    "diff": 970,
+    "prompt": "The chefs ____ the potatoes in hot oil.",
+    "options": [
+      "boil",
+      "reserve",
+      "fry",
+      "pour"
+    ],
+    "answer": "fry",
+    "why": "Kentangnya dimasak di dalam minyak panas (in hot oil). Memasak dengan minyak panas disebut fry (menggoreng).",
+    "whyWrong": {
+      "boil": "Boil berarti merebus, biasanya dengan air mendidih. Kalimat ini menyebut hot oil (minyak panas).",
+      "reserve": "Reserve berarti memesan tempat, misalnya meja. Kentang dan minyak panas menunjukkan kegiatan memasak.",
+      "pour": "Pour berarti menuangkan, biasanya untuk benda cair. Di sini kentangnya dimasak di dalam minyak panas."
+    },
+    "context": "Di dapur restoran cepat saji: seorang pengawas menjelaskan pekerjaan pagi."
+  },
+  {
+    "concept": "vocab_dining",
+    "format": "MCQ",
+    "diff": 985,
+    "prompt": "The bill is two hundred dollars for two small salads. This restaurant is very ____.",
+    "options": [
+      "cheap",
+      "vacant",
+      "spicy",
+      "expensive"
+    ],
+    "answer": "expensive",
+    "why": "Dua ratus dolar untuk dua salad kecil adalah harga yang tinggi. Tempat dengan harga tinggi disebut expensive (mahal).",
+    "whyWrong": {
+      "cheap": "Cheap berarti murah, kebalikan dari maksudnya. Dua ratus dolar untuk dua salad kecil bukan harga yang rendah.",
+      "vacant": "Vacant berarti kosong, tidak dipakai. Tagihan yang tinggi tidak memberi tahu apakah restorannya kosong.",
+      "spicy": "Spicy berarti pedas dan menggambarkan rasa makanan. Yang disebut di sini adalah jumlah uang di tagihan."
+    },
+    "context": "Di pusat perbelanjaan: dua pegawai toko melihat kertas dari pelayan."
+  },
+  {
+    "concept": "vocab_dining",
+    "format": "WHY",
+    "diff": 1005,
+    "prompt": "Seorang tamu ingin memilih makan siang. Kenapa ia meminta \"the menu\", bukan \"the recipe\"?",
+    "options": [
+      "Karena menu memuat bukti pembayaran, sedangkan recipe memuat harga makanan",
+      "Karena menu memuat makanan yang bisa dipilih, sedangkan recipe memuat cara membuat makanan",
+      "Karena menu dipakai untuk minuman, sedangkan recipe dipakai untuk makanan"
+    ],
+    "answer": "Karena menu memuat makanan yang bisa dipilih, sedangkan recipe memuat cara membuat makanan",
+    "why": "Tamu perlu tahu makanan apa saja yang ada. Daftarnya disebut menu. Recipe (resep) berguna untuk orang yang memasak, karena isinya bahan dan langkah.",
+    "whyWrong": {
+      "Karena menu memuat bukti pembayaran, sedangkan recipe memuat harga makanan": "Bukti pembayaran disebut receipt, yang ejaannya mirip recipe. Harga makanan biasanya justru ada di menu.",
+      "Karena menu dipakai untuk minuman, sedangkan recipe dipakai untuk makanan": "Menu umumnya memuat makanan dan juga minuman. Recipe pun bisa dibuat untuk minuman, jadi bukan itu bedanya."
+    },
+    "context": "Di restoran vegetarian: seorang tamu baru duduk di dekat kasir."
+  },
+  {
+    "concept": "vocab_dining",
+    "format": "REWRITE",
+    "diff": 1014,
+    "prompt": "Mana kalimat yang benar? Posisi: pelayan itu berdiri di dekat meja kami.",
+    "options": [
+      "The chef is near our table.",
+      "The cashier is near our table.",
+      "The waiter is near our table."
+    ],
+    "answer": "The waiter is near our table.",
+    "why": "Pelayan yang membawa makanan ke meja disebut waiter. Jadi kalimat yang sesuai adalah \"The waiter is near our table.\"",
+    "whyWrong": {
+      "The chef is near our table.": "Chef adalah koki, orang yang memasak. Koki bisa saja mendatangi meja tamu, tetapi posisinya menyebut pelayan.",
+      "The cashier is near our table.": "Cashier adalah kasir, orang yang menerima pembayaran. Posisinya menyebut pelayan, bukan kasir."
+    },
+    "context": "Di restoran pelabuhan: seorang tamu ingin meminta sendok tambahan."
+  },
+  {
+    "concept": "vocab_dining",
+    "format": "TYPE",
+    "diff": 1020,
+    "prompt": "Ketik satu kata benda (noun) Inggris berawalan b yang berarti \"sarapan\": The hotel ____ is free for all guests from six to nine in the morning.",
+    "answer": "breakfast",
+    "why": "Waktunya pukul enam sampai sembilan pagi. Makanan pagi atau sarapan disebut breakfast.",
+    "context": "Di hotel dekat pusat konferensi: resepsionis menjelaskan fasilitas kepada tamu."
+  },
+  {
+    "concept": "vocab_dining",
+    "format": "MCQ",
+    "diff": 1032,
+    "prompt": "I am not very hungry, so I do not need a full dinner. A small ____, such as a few crackers, is enough.",
+    "options": [
+      "banquet",
+      "beverage",
+      "receipt",
+      "snack"
+    ],
+    "answer": "snack",
+    "why": "Ia tidak terlalu lapar dan cukup makan beberapa biskuit (crackers). Makanan kecil di antara waktu makan disebut snack (camilan).",
+    "whyWrong": {
+      "banquet": "Banquet adalah jamuan makan besar yang resmi. Orang yang cukup dengan beberapa biskuit tidak membutuhkan jamuan besar.",
+      "beverage": "Beverage berarti minuman. Contohnya di sini adalah biskuit, yang dimakan.",
+      "receipt": "Receipt adalah bukti pembayaran. Selembar struk tidak membantu orang yang ingin makan sedikit."
+    },
+    "context": "Di kereta antarkota: seorang konsultan menjawab tawaran rekannya."
+  },
+  {
+    "concept": "vocab_dining",
+    "format": "MCQ",
+    "diff": 1045,
+    "prompt": "The caterer ____ the sandwiches to our office at noon, so we do not have to go to the shop.",
+    "options": [
+      "delivers",
+      "cancels",
+      "invites",
+      "reserves"
+    ],
+    "answer": "delivers",
+    "why": "Roti lapisnya dibawa sampai ke kantor, jadi mereka tidak perlu pergi ke toko. Mengantarkan barang ke suatu tempat disebut deliver.",
+    "whyWrong": {
+      "cancels": "Cancel berarti membatalkan. Bila dibatalkan, roti lapisnya tidak datang, padahal mereka tidak perlu pergi ke toko.",
+      "invites": "Invite berarti mengundang, dan yang diundang adalah orang. Roti lapis di sini adalah barang yang dibawa ke kantor.",
+      "reserves": "Reserve berarti memesan tempat, misalnya meja. Penyedia katering di sini membawa makanan ke kantor, bukan memesan tempat."
+    },
+    "context": "Di kantor desain: seorang pegawai menjelaskan makan siang pada hari rapat."
+  },
+  {
+    "concept": "vocab_dining",
+    "format": "WHY",
+    "diff": 1050,
+    "prompt": "Kamu memesan meja di restoran untuk nanti malam. Kenapa itu disebut \"a reservation\", bukan \"an invitation\"?",
+    "options": [
+      "Karena reservation adalah tagihan makan, sedangkan invitation adalah daftar makanan",
+      "Karena reservation adalah pemesanan tempat, sedangkan invitation adalah undangan untuk datang",
+      "Karena reservation dipakai untuk makan malam, sedangkan invitation dipakai untuk makan siang"
+    ],
+    "answer": "Karena reservation adalah pemesanan tempat, sedangkan invitation adalah undangan untuk datang",
+    "why": "Lihat siapa yang meminta. Kamu meminta restoran menyimpan meja, dan itu disebut reservation (pemesanan tempat). Invitation (undangan) datang dari orang yang memintamu hadir di acaranya.",
+    "whyWrong": {
+      "Karena reservation adalah tagihan makan, sedangkan invitation adalah daftar makanan": "Tagihan disebut bill, dan daftar makanan disebut menu. Reservation berhubungan dengan tempat, dan invitation dengan ajakan datang.",
+      "Karena reservation dipakai untuk makan malam, sedangkan invitation dipakai untuk makan siang": "Kedua kata ini bisa dipakai untuk makan siang maupun makan malam. Yang berbeda adalah tindakannya: memesan tempat atau mengundang orang."
+    },
+    "context": "Di kantor notaris: seorang pegawai mencatat rencana makan malam."
+  },
+  {
+    "concept": "vocab_dining",
+    "format": "MCQ",
+    "diff": 1055,
+    "prompt": "The ____ to the banquet gives the date, the time, and the address. It asks us to come in formal clothes.",
+    "options": [
+      "receipt",
+      "invitation",
+      "ingredient",
+      "recipe"
+    ],
+    "answer": "invitation",
+    "why": "Isinya tanggal, jam, dan alamat acara, serta meminta penerimanya datang. Permintaan untuk datang ke sebuah acara disebut invitation (undangan).",
+    "whyWrong": {
+      "receipt": "Receipt adalah bukti pembayaran. Struk umumnya memuat jumlah uang, bukan permintaan datang dengan pakaian resmi.",
+      "ingredient": "Ingredient adalah bahan makanan. Tepung atau telur tidak memberi tahu tanggal dan alamat acara.",
+      "recipe": "Recipe adalah resep, petunjuk membuat makanan. Resep berisi bahan dan langkah, bukan tanggal dan alamat jamuan."
+    },
+    "context": "Di kantor cabang: seorang pegawai membuka amplop dari kantor pusat."
+  },
+  {
+    "concept": "vocab_dining",
+    "format": "MCQ",
+    "diff": 1068,
+    "prompt": "The salad comes first, before the main meal. It is our most popular ____.",
+    "options": [
+      "dessert",
+      "beverage",
+      "appetizer",
+      "bill"
+    ],
+    "answer": "appetizer",
+    "why": "Saladnya datang pertama, sebelum hidangan utama (before the main meal). Hidangan kecil di awal makan disebut appetizer (hidangan pembuka).",
+    "whyWrong": {
+      "dessert": "Dessert adalah pencuci mulut, yang datang di akhir makan. Salad di kalimat ini datang sebelum hidangan utama.",
+      "beverage": "Beverage berarti minuman. Salad adalah makanan, umumnya dari sayuran.",
+      "bill": "Bill adalah tagihan yang harus dibayar. Yang datang sebelum hidangan utama di sini adalah salad, sebuah hidangan."
+    },
+    "context": "Di restoran perkebunan anggur: seorang pelayan menjawab pertanyaan rombongan turis."
+  },
+  {
+    "concept": "vocab_dining",
+    "format": "MCQ",
+    "diff": 1078,
+    "prompt": "This is my first time here. Which dessert do you ____? I want to try your favorite.",
+    "options": [
+      "cancel",
+      "refuse",
+      "accommodate",
+      "recommend"
+    ],
+    "answer": "recommend",
+    "why": "Tamu ini baru pertama kali datang dan ingin mencoba kesukaan pelayannya. Memberi saran tentang pilihan yang bagus disebut recommend (menyarankan).",
+    "whyWrong": {
+      "cancel": "Cancel berarti membatalkan. Tamu ini belum memilih, jadi ia bertanya tentang saran, bukan pembatalan.",
+      "refuse": "Refuse berarti menolak. Tamu ingin mencoba yang disukai pelayan, bukan yang ditolaknya.",
+      "accommodate": "Accommodate berarti menampung, misalnya ruangan yang menampung tamu. Pencuci mulut di sini dipilih dan dicoba, bukan ditampung."
+    },
+    "context": "Di kedai kue: seorang wisatawan berbicara dengan pegawai."
+  },
+  {
+    "concept": "vocab_dining",
+    "format": "WHY",
+    "diff": 1083,
+    "prompt": "Pelayan berkata, \"The diners at table two want the bill.\" Kenapa kamu tahu orang di meja dua sudah siap membayar?",
+    "options": [
+      "Karena diners adalah makanan malam, dan bill adalah daftar makanannya",
+      "Karena diners adalah koki, dan bill adalah resep yang mereka butuhkan",
+      "Karena diners adalah pengunjung yang makan, dan bill adalah tagihannya"
+    ],
+    "answer": "Karena diners adalah pengunjung yang makan, dan bill adalah tagihannya",
+    "why": "Diners adalah orang yang makan di restoran, bukan pegawainya. Mereka meminta bill (tagihan), yaitu catatan jumlah uang yang harus dibayar. Orang biasanya memintanya saat mau membayar.",
+    "whyWrong": {
+      "Karena diners adalah makanan malam, dan bill adalah daftar makanannya": "Makan malam disebut dinner, yang ejaannya mirip diner. Daftar makanan disebut menu, bukan bill.",
+      "Karena diners adalah koki, dan bill adalah resep yang mereka butuhkan": "Koki disebut chef, dan resep disebut recipe. Orang yang duduk di meja dua adalah pengunjung."
+    },
+    "context": "Di restoran pasta: seorang kasir baru mendengar pesan dari rekannya."
+  },
+  {
+    "concept": "vocab_dining",
+    "format": "MCQ",
+    "diff": 1090,
+    "prompt": "Your reservation is for seven o'clock, and your table is not ready. Please ____ near the entrance for ten minutes.",
+    "options": [
+      "wait",
+      "reserve",
+      "cook",
+      "deliver"
+    ],
+    "answer": "wait",
+    "why": "Mejanya belum siap (not ready), jadi tamu diminta tetap di dekat pintu masuk selama sepuluh menit. Tetap di suatu tempat sampai sesuatu siap disebut wait (menunggu).",
+    "whyWrong": {
+      "reserve": "Reserve berarti memesan tempat. Tamu ini sudah punya pemesanan untuk pukul tujuh, dan yang belum ada hanyalah meja yang siap.",
+      "cook": "Cook berarti memasak. Tamu restoran umumnya tidak memasak di dekat pintu masuk.",
+      "deliver": "Deliver berarti mengantarkan barang. Tidak ada barang yang perlu diantar tamu; ia hanya perlu bersabar sampai mejanya siap."
+    },
+    "context": "Di restoran hotel: seorang pegawai menyambut tamu yang datang lebih awal."
+  },
+  {
+    "concept": "vocab_dining",
+    "format": "REWRITE",
+    "diff": 1098,
+    "prompt": "Mana kalimat yang benar? Posisi: ada kesalahan di tagihan makanmu.",
+    "options": [
+      "There is a mistake on our bill.",
+      "There is a mistake on our menu.",
+      "There is a mistake in our recipe."
+    ],
+    "answer": "There is a mistake on our bill.",
+    "why": "Tagihan makan disebut bill, dan kesalahan disebut mistake. Jadi kalimatnya \"There is a mistake on our bill.\"",
+    "whyWrong": {
+      "There is a mistake on our menu.": "Menu adalah daftar makanan dan minuman. Kalimat ini menyebut kesalahan di daftar itu, bukan di tagihan.",
+      "There is a mistake in our recipe.": "Recipe adalah resep, petunjuk membuat makanan. Kalimat ini cocok untuk orang yang memasak, bukan untuk tamu yang memeriksa tagihannya."
+    },
+    "context": "Di restoran stasiun: seorang manajer proyek memanggil pelayan."
+  },
+  {
+    "concept": "vocab_dining",
+    "format": "ERROR",
+    "diff": 1112,
+    "prompt": "Mana bagian yang salah? \"We want to cancellation our dinner reservation for tonight.\"",
+    "options": [
+      "cancellation",
+      "our",
+      "reservation",
+      "tonight"
+    ],
+    "answer": "cancellation",
+    "why": "Sesudah want to dibutuhkan tindakan, yaitu kata kerja (verb) bentuk dasar (base form). Cancellation (pembatalan) adalah kata benda (noun). Tindakannya disebut cancel: \"We want to cancel our dinner reservation for tonight.\"",
+    "whyWrong": {
+      "our": "Our menunjukkan bahwa pemesanannya milik kami. Kata ini tepat di depan dinner reservation.",
+      "reservation": "Reservation adalah pemesanan tempat, dan itulah yang dibatalkan. Kata benda (noun) ini cocok sesudah our dinner.",
+      "tonight": "Tonight berarti malam ini. Keterangan waktu (adverb of time) ini cocok dengan pemesanan untuk makan malam."
+    },
+    "context": "Di perusahaan pelayaran: seorang pegawai menulis surel kepada restoran."
+  },
+  {
+    "concept": "vocab_dining",
+    "format": "MCQ",
+    "diff": 1130,
+    "prompt": "This small bakery also ____ weddings. It provides cakes, sandwiches, and drinks for all the guests.",
+    "options": [
+      "attends",
+      "caters",
+      "postpones",
+      "cancels"
+    ],
+    "answer": "caters",
+    "why": "Toko roti ini menyediakan kue, roti lapis, dan minuman untuk tamu pernikahan. Menyediakan makanan dan minuman untuk sebuah acara disebut cater.",
+    "whyWrong": {
+      "attends": "Attend berarti menghadiri. Kalimat berikutnya menjelaskan bahwa toko ini menyediakan makanan dan minuman, bukan datang sebagai tamu.",
+      "postpones": "Postpone berarti menunda ke waktu yang lebih akhir. Kue dan minuman untuk semua tamu menunjukkan bahwa acaranya dilayani, bukan ditunda.",
+      "cancels": "Cancel berarti membatalkan. Bila pernikahannya dibatalkan, tidak ada tamu yang perlu disediakan makanan."
+    },
+    "context": "Di majalah lokal: seorang wartawan menulis tentang usaha kecil."
+  },
+  {
+    "concept": "vocab_dining",
+    "format": "MCQ",
+    "diff": 1155,
+    "prompt": "The meeting is only one hour long, so a full dinner is not necessary. Light ____ are enough.",
+    "options": [
+      "banquets",
+      "reservations",
+      "refreshments",
+      "caterers"
+    ],
+    "answer": "refreshments",
+    "why": "Rapatnya singkat dan tidak butuh makan malam lengkap. Makanan dan minuman ringan, misalnya teh dan biskuit, disebut refreshments. Kata light (ringan) juga sering dipasangkan dengannya.",
+    "whyWrong": {
+      "banquets": "Banquet adalah jamuan makan besar yang resmi. Itu lebih besar daripada makan malam biasa, padahal makan malam lengkap pun tidak diperlukan di sini.",
+      "reservations": "Reservation adalah pemesanan tempat. Kalimat ini membandingkan banyaknya makanan, bukan membicarakan tempat yang dipesan.",
+      "caterers": "Caterer adalah penyedia katering, yaitu orang atau perusahaan. Yang dibandingkan dengan a full dinner di sini adalah sajiannya, bukan penyedianya."
+    },
+    "context": "Di dinas pariwisata: dua pegawai menyiapkan pertemuan sore."
+  },
+  {
+    "concept": "vocab_dining",
+    "format": "WHY",
+    "diff": 1172,
+    "prompt": "Kamu sudah memesan meja kemarin. Hari ini restoran mengirim surel: \"This is a confirmation of your reservation.\" Kenapa kamu tidak perlu memesan lagi?",
+    "options": [
+      "Karena confirmation menyatakan bahwa pemesanan mejamu dibatalkan",
+      "Karena confirmation menyatakan bahwa kamu sudah membayar makanannya",
+      "Karena confirmation menyatakan bahwa pemesanan mejamu sudah tercatat dan jadi"
+    ],
+    "answer": "Karena confirmation menyatakan bahwa pemesanan mejamu sudah tercatat dan jadi",
+    "why": "Reservation adalah pemesanan tempatmu, dan confirmation adalah pernyataan bahwa hal itu sudah pasti. Jadi surel ini memberi tahu bahwa mejamu memang disimpan untukmu.",
+    "whyWrong": {
+      "Karena confirmation menyatakan bahwa pemesanan mejamu dibatalkan": "Pembatalan disebut cancellation. Bila pemesanannya dibatalkan, kamu mungkin justru perlu memesan meja lagi.",
+      "Karena confirmation menyatakan bahwa kamu sudah membayar makanannya": "Bukti pembayaran disebut receipt. Surel ini menyebut reservation, yaitu pemesanan tempat, bukan pembayaran makanan."
+    },
+    "context": "Di kantor konsultan: seorang pegawai memeriksa kotak masuknya."
+  },
+  {
+    "concept": "vocab_dining",
+    "format": "MCQ",
+    "diff": 1185,
+    "prompt": "A diner at table six has a ____. Her steak is cold, and her bill is wrong.",
+    "options": [
+      "compliment",
+      "celebration",
+      "recipe",
+      "complaint"
+    ],
+    "answer": "complaint",
+    "why": "Steiknya dingin dan tagihannya salah, jadi pengunjung ini tidak puas. Pernyataan tidak puas tentang sesuatu disebut complaint (keluhan).",
+    "whyWrong": {
+      "compliment": "Compliment berarti pujian. Makanan yang dingin dan tagihan yang salah umumnya tidak membuat orang memuji.",
+      "celebration": "Celebration berarti perayaan, misalnya untuk ulang tahun. Dua hal yang disebut di sini adalah masalah, bukan alasan untuk merayakan.",
+      "recipe": "Recipe adalah resep, petunjuk membuat makanan. Steik dingin dan tagihan salah menunjukkan masalah layanan, bukan cara memasak."
+    },
+    "context": "Di restoran pusat bisnis: seorang pelayan berbicara dengan manajernya."
+  },
+  {
+    "concept": "vocab_dining",
+    "format": "REWRITE",
+    "diff": 1205,
+    "prompt": "Mana kalimat yang benar? Posisi: malam ini tidak ada meja kosong untuk pemesanan baru.",
+    "options": [
+      "No tables are available for new reservations tonight.",
+      "All tables are available for new reservations tonight.",
+      "No tables are necessary for new reservations tonight."
+    ],
+    "answer": "No tables are available for new reservations tonight.",
+    "why": "Kosong dan bisa dipakai disebut available (tersedia). No tables are available berarti tidak ada satu meja pun yang bisa dipesan.",
+    "whyWrong": {
+      "All tables are available for new reservations tonight.": "All tables berarti semua meja. Artinya terbalik dari posisi, karena di kalimat ini semua meja masih bisa dipesan.",
+      "No tables are necessary for new reservations tonight.": "Necessary berarti diperlukan. Kalimat ini berarti pemesanan baru tidak membutuhkan meja, bukan mejanya sudah penuh."
+    },
+    "context": "Di restoran terkenal: seorang pegawai menulis pengumuman di situs web."
+  }
+]

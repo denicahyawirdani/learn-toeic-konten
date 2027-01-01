@@ -45,7 +45,7 @@ from tambah import periksa_alasan
 PACK = "packs/core.json"
 WHO = {"Man", "Woman", "Speaker", "Narrator"}
 KUNCI = ("readings", "listens", "scenes", "concepts", "ubah_konsep", "ubah_soal", "ubah_tag", "dict", "credits", "pensiun")
-UBAH = ("tujuan", "contoh", "ringkas", "hint", "gram_ex", "istilah")
+UBAH = ("tujuan", "contoh", "ringkas", "hint", "gram_ex", "istilah", "kunci")
 UBAH_TAG = ("id", "konsep", "alasan")
 KOSONG_PART6 = 4   # konten-bacaan/SKILL.md: tepat [1]..[4]
 
@@ -147,7 +147,9 @@ def cek_konsep(c, k, err):
     kc = c.get("kunci")
     if not isinstance(kc, list) or not 3 <= len(kc) <= 5 or not all(isi(x) for x in kc): err(f"Konsep {i}: kunci harus 3 sampai 5 kata yang muncul di name atau ringkas")
     else:
-        miss = [x for x in kc if x.lower() not in f"{c.get('name')} {c.get('ringkas')}".lower()]
+        src = f"{c.get('name')} {c.get('ringkas')}".lower()   # kelompok padanan "a / b": tiap padanan harus ada di teks; validator memeriksa ketatnya
+        dasar = lambda s: " ".join(re.sub(r"(ies|es|s|ing|ed)$", "", w) for w in re.sub(r"[^a-z0-9]+", " ", s).split())
+        miss = [a for x in kc for a in x.split(" / ") if a.lower() not in src and f" {dasar(a.lower())} " not in f" {dasar(src)} "]
         if miss: err(f"Konsep {i}: kunci {miss} tidak muncul di name atau ringkas (aturan validator)")
     ck = c.get("cek") or {}
     op = ck.get("opts")
@@ -168,10 +170,13 @@ def cek_ubah(u, k, err):
     k["ubah"].add(i)
     lama = k["concepts"][i]
     extra = set(u) - {"id", *UBAH}
-    if extra: err(f"ubah_konsep {i}: bidang tidak boleh diubah: {sorted(extra)} (id, prereq, kunci, nama, bab, dan soal tidak disentuh)")
+    if extra: err(f"ubah_konsep {i}: bidang tidak boleh diubah: {sorted(extra)} (id, prereq, nama, bab, dan soal tidak disentuh)")
     if not set(u) & set(UBAH): err(f"ubah_konsep {i}: tidak ada bidang yang diubah")
     for b in ("tujuan", "ringkas", "hint"):
         if b in u and not isi(u[b]): err(f"ubah_konsep {i}: {b} kosong")
+    if "kunci" in u:
+        kc = u["kunci"]
+        if not isinstance(kc, list) or not 3 <= len(kc) <= 5 or not all(isi(x) for x in kc): err(f"ubah_konsep {i}: kunci harus 3 sampai 5 kata yang muncul di name atau ringkas")
     for m in cek_klaim(u.get("tujuan")): err(f"ubah_konsep {i}: tujuan {m}")
     if "tujuan" in u and len(u["tujuan"]) < 400: err(f"ubah_konsep {i}: tujuan terlalu pendek (<400)")
     if "gram_ex" in u and i not in k["gram"]: err(f"ubah_konsep {i}: Konsep ini tidak punya Entri Grammar, gram_ex tidak bisa dipakai")
@@ -187,7 +192,7 @@ def cek_ubah(u, k, err):
         sebab = "tujuan lama Konsep ini melanggar aturan V" if cek_v_konsep(tj, tj) else "tujuan lama Konsep ini tidak menjelaskan nomor V yang kamu pakai"
         err(f"ubah_konsep {i}: {sebab}, jadi `tujuan` harus ikut ditulis ulang di entri ini walaupun kamu hanya mengubah {', '.join(sorted(set(u) & set(UBAH)))}; pelanggaran di atas bisa berasal dari tujuan lama")
     if "ringkas" in u:
-        miss = [x for x in lama.get("kunci", []) if x.lower() not in (lama["name"] + " " + u["ringkas"]).lower()]
+        miss = [x for x in u.get("kunci", lama.get("kunci", [])) if x.lower() not in (lama["name"] + " " + u["ringkas"]).lower()]
         if miss: err(f"ubah_konsep {i}: ringkas harus memuat kata kunci {miss} (aturan validator)")
 
 def cek_dict(e, k, err):
@@ -330,6 +335,7 @@ def terapkan(new, d):
         c = next(x for x in d["concepts"] if x["id"] == u["id"])
         if "tujuan" in u: c["tujuan"] = u["tujuan"]
         if "ringkas" in u: c["ringkas"] = u["ringkas"]
+        if "kunci" in u: c["kunci"] = u["kunci"]
         if "contoh" in u:
             old = {e["text"]: e.get("ipa", "") for e in c["contoh"]}
             c["contoh"] = [{"text": e["text"], "ipa": e.get("ipa", old.get(e["text"], "")), "note": e["note"]} for e in u["contoh"]]

@@ -1,0 +1,42 @@
+[
+  {
+    "n": 1,
+    "h": "fdda593bc74bf0e5",
+    "concept": "reported",
+    "format": "LISTEN",
+    "prompt": "Dengarkan, lalu pilih kalimat yang kamu dengar.",
+    "options": [
+      "The supervisor told us not to open the boxes.",
+      "The supervisor told us to open the boxes."
+    ],
+    "answer": "The supervisor told us not to open the boxes.",
+    "why": "Di antara us dan to terdengar not. Dalam kalimat tidak langsung (reported speech), larangan seperti \"Don't open the boxes\" dilaporkan dengan told + orang + not to + bentuk dasar (base form). Artinya, atasan melarang kami membuka kotak-kotak itu.",
+    "whyWrong": {
+      "The supervisor told us to open the boxes.": "Di pilihan ini us langsung diikuti to, padahal di rekaman ada satu kata lagi di antara keduanya. Kalimat ini melaporkan perintah untuk membuka kotak."
+    },
+    "say": "The supervisor told us not to open the boxes.",
+    "part": 2,
+    "context": "Di gudang, seorang karyawan menyampaikan pesan atasannya."
+  },
+  {
+    "n": 2,
+    "h": "750ce13e2bc38666",
+    "concept": "reported",
+    "format": "LISTEN",
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "options": [
+      "The park is near the river.",
+      "They had breakfast at seven.",
+      "Yes, they said it was free for guests."
+    ],
+    "answer": "Yes, they said it was free for guests.",
+    "why": "Ask if melaporkan pertanyaan ya atau tidak dalam kalimat tidak langsung (reported speech): \"Does the hotel have parking?\" Tanggapan \"Yes, they said it was free for guests.\" (Ya, kata mereka parkirnya gratis untuk tamu) berarti hal itu sudah ditanyakan, lalu menyampaikan jawaban pihak hotel.",
+    "whyWrong": {
+      "The park is near the river.": "Artinya \"Tamannya dekat sungai.\" Park di sini berarti taman. Bunyinya mirip dengan parking (tempat parkir), tetapi letak taman tidak menjawab apakah ada yang bertanya kepada hotel.",
+      "They had breakfast at seven.": "Artinya \"Mereka sarapan pukul tujuh.\" Kata had terdengar lagi, tetapi kalimat ini menyebut waktu sarapan. Yang ditanyakan adalah apakah ada yang menanyakan parking (tempat parkir)."
+    },
+    "say": "Did anyone ask if the hotel had parking?",
+    "part": 2,
+    "context": "Di kantor: dua karyawan menyiapkan perjalanan dinas."
+  }
+]

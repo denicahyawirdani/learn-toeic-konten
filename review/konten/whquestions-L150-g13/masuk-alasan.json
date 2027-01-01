@@ -1,0 +1,61 @@
+[
+  {
+    "n": 1,
+    "h": "bfbbbaf393d9229c",
+    "concept": "whquestions",
+    "format": "LISTEN",
+    "prompt": "Dengarkan, lalu pilih kalimat yang kamu dengar.",
+    "options": [
+      "Where did the driver park the van?",
+      "Where does the driver park the van?"
+    ],
+    "answer": "Where did the driver park the van?",
+    "why": "Kata sesudah where terdengar did. Did adalah kata bantu (auxiliary verb) untuk kejadian lampau (past), jadi penanya ingin tahu tempat mobil van itu diparkir pada waktu yang sudah lewat. Kata kerja (verb) park tetap dalam bentuk dasar (base form).",
+    "whyWrong": {
+      "Where does the driver park the van?": "Does adalah kata bantu (auxiliary verb) untuk masa kini (present), jadi kalimat ini menanyakan tempat parkir yang biasa dipakai. Kalimatnya benar, tetapi bunyi does tidak ada di ucapan itu."
+    },
+    "say": "Where did the driver park the van?",
+    "part": 2,
+    "context": "Di gudang: seorang pegawai bertanya kepada rekannya tentang sebuah mobil van."
+  },
+  {
+    "n": 2,
+    "h": "c1a2325adad07ab8",
+    "concept": "whquestions",
+    "format": "LISTEN",
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "options": [
+      "Just under two hours.",
+      "Two hours ago.",
+      "By bus from the station."
+    ],
+    "answer": "Just under two hours.",
+    "why": "How long ... take menanyakan lama sebuah kegiatan. Just under two hours berarti sedikit kurang dari dua jam, jadi tanggapan ini menyebut lama tur pabriknya.",
+    "whyWrong": {
+      "Two hours ago.": "Two hours memang terdengar seperti lama waktu, tetapi ago berarti yang lalu. Tanggapan ini menyebut kapan sesuatu terjadi, jadi cocok untuk pertanyaan when.",
+      "By bus from the station.": "By bus menyebut kendaraan yang dipakai, jadi cocok untuk pertanyaan how tanpa long. Lama turnya tidak disebut."
+    },
+    "say": "How long did the factory tour take?",
+    "part": 2,
+    "context": "Di kantor: seorang pegawai berbicara dengan rekannya yang ikut kunjungan ke pabrik."
+  },
+  {
+    "n": 3,
+    "h": "cd1555cdc60f48ac",
+    "concept": "whquestions",
+    "format": "LISTEN",
+    "prompt": "Dengarkan, lalu pilih kalimat yang kamu dengar.",
+    "options": [
+      "Who does Ms. Hill visit on Mondays?",
+      "Who visits Ms. Hill on Mondays?"
+    ],
+    "answer": "Who does Ms. Hill visit on Mondays?",
+    "why": "Sesudah who terdengar does Ms. Hill visit. Ms. Hill ada di depan kata kerja (verb) visit, jadi dialah pelakunya, yaitu subjek (subject). Yang ditanyakan adalah orang yang ia kunjungi, yaitu objek (object), sehingga dipakai kata bantu (auxiliary verb) does.",
+    "whyWrong": {
+      "Who visits Ms. Hill on Mondays?": "Di sini who langsung diikuti visits, jadi who menanyakan pelakunya, yaitu subjek (subject): orang yang datang kepada Ms. Hill. Kalimatnya benar, tetapi di ucapan itu tidak terdengar visits dengan akhiran -s."
+    },
+    "say": "Who does Ms. Hill visit on Mondays?",
+    "part": 2,
+    "context": "Di kantor: dua pegawai membicarakan jadwal mingguan seorang manajer."
+  }
+]

@@ -1,0 +1,54 @@
+{
+  "listens": [
+    {
+      "id": "l3:vh-apotek-resep",
+      "part": 3,
+      "scene": null,
+      "lines": [
+        {
+          "who": "Woman",
+          "text": "Good afternoon. Do you have a prescription?"
+        },
+        {
+          "who": "Man",
+          "text": "Yes, here it is, from my physician. I have a fever and a sore throat."
+        },
+        {
+          "who": "Woman",
+          "text": "Thank you. This is your medication. Take one pill twice a day, after meals."
+        },
+        {
+          "who": "Man",
+          "text": "Is there anything else I should know?"
+        },
+        {
+          "who": "Woman",
+          "text": "Yes. Please don't drive today. This medication can make you dizzy, so please take the bus home."
+        },
+        {
+          "who": "Man",
+          "text": "OK. Is it part of my insurance coverage?"
+        },
+        {
+          "who": "Woman",
+          "text": "I can look on the computer. Please show me your insurance card."
+        },
+        {
+          "who": "Man",
+          "text": "Sure. It's in my bag."
+        }
+      ]
+    },
+    {
+      "id": "l4:vh-pesan-klinik",
+      "part": 4,
+      "scene": null,
+      "lines": [
+        {
+          "who": "Speaker",
+          "text": "Hello, Ms. Lopez. This is Anna from Riverside Clinic. Your checkup is on Monday at ten. I'm sorry, but the physician is sick, and the clinic is closed that day. Please reschedule your checkup. We have free times on Wednesday and Thursday morning. For your visit, please bring your insurance card and a list of your medications. We also have a blood test for you, so do not eat breakfast that morning. Water is fine. Please send us a message today. Thank you."
+        }
+      ]
+    }
+  ]
+}

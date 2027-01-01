@@ -1,0 +1,738 @@
+[
+  {
+    "n": 1,
+    "h": "6e583c4cd8050313",
+    "format": "MCQ",
+    "prompt": "Your checkup is at nine. Please ____ at the clinic fifteen minutes early.",
+    "context": "Di layar ponsel: seorang karyawan bank membaca pesan dari klinik.",
+    "options": [
+      "prescribe",
+      "recover",
+      "arrive",
+      "insure"
+    ]
+  },
+  {
+    "n": 2,
+    "h": "859a69c58489446c",
+    "format": "MCQ",
+    "prompt": "The ____ sits at the front desk of the clinic and greets people before their checkups.",
+    "context": "Di klinik gigi: seorang pegawai baru diperkenalkan dengan tim.",
+    "options": [
+      "receptionist",
+      "surgeon",
+      "veterinarian",
+      "pharmacist"
+    ]
+  },
+  {
+    "n": 3,
+    "h": "a78896aff1e09752",
+    "format": "WHY",
+    "prompt": "Di \"I take my sick cat to the veterinarian.\", kenapa dipakai veterinarian, bukan pharmacist?",
+    "context": "Di ruang istirahat kantor: seorang pegawai menjelaskan kenapa ia pulang lebih awal.",
+    "options": [
+      "Karena veterinarian berarti dokter gigi, sedangkan pharmacist berarti perawat",
+      "Karena veterinarian berarti apoteker, sedangkan pharmacist berarti dokter hewan",
+      "Karena veterinarian berarti dokter hewan, sedangkan pharmacist berarti apoteker"
+    ]
+  },
+  {
+    "n": 4,
+    "h": "f7f7ae283640edd9",
+    "format": "MCQ",
+    "prompt": "The ____ sells medicine and soap. It opens at eight.",
+    "context": "Di lobi hotel: seorang tamu bertanya tentang toko di sekitar.",
+    "options": [
+      "pharmacist",
+      "pharmacy",
+      "museum",
+      "library"
+    ]
+  },
+  {
+    "n": 5,
+    "h": "a2cf692c3a2843ef",
+    "format": "MCQ",
+    "prompt": "The thermometer shows 39 degrees Celsius, so he has a ____.",
+    "context": "Di ruang kesehatan pabrik: seorang petugas memeriksa pekerja yang tampak lemas.",
+    "options": [
+      "cavity",
+      "bandage",
+      "wound",
+      "fever"
+    ]
+  },
+  {
+    "n": 6,
+    "h": "ac141b8f8da165c0",
+    "format": "MCQ",
+    "prompt": "This is a safety rule: always wear a ____ on your head.",
+    "context": "Di lokasi pembangunan: seorang mandor berbicara dengan pekerja baru.",
+    "options": [
+      "boot",
+      "helmet",
+      "glove",
+      "belt"
+    ]
+  },
+  {
+    "n": 7,
+    "h": "e286ed8b32a316c9",
+    "format": "MCQ",
+    "prompt": "Can you come for your checkup on Friday? The dentist is ____ at two o'clock.",
+    "context": "Lewat telepon: petugas klinik berbicara dengan seorang karyawan.",
+    "options": [
+      "allergic",
+      "contagious",
+      "available",
+      "painful"
+    ]
+  },
+  {
+    "n": 8,
+    "h": "313899471dcc8212",
+    "format": "MCQ",
+    "prompt": "Read the ____ on the medicine bottle. It says one spoon a day.",
+    "context": "Di apotek: seorang petugas memberikan botol kepada pembeli.",
+    "options": [
+      "menu",
+      "ticket",
+      "label",
+      "invoice"
+    ]
+  },
+  {
+    "n": 9,
+    "h": "bbe17681d6dceebb",
+    "format": "MCQ",
+    "prompt": "The ____ gives injections and changes bandages in the ward every morning.",
+    "context": "Di rumah sakit: seorang penyelia menjelaskan jadwal pagi.",
+    "options": [
+      "optician",
+      "cashier",
+      "receptionist",
+      "nurse"
+    ]
+  },
+  {
+    "n": 10,
+    "h": "c3f66adeb7ee966e",
+    "format": "TYPE",
+    "prompt": "Ketik satu kata benda (noun) yang berarti \"apotek\" (huruf awal p): You can buy this cough medicine at the ____ next to the bank.",
+    "context": "Di halte bus: seorang karyawan bertanya kepada rekannya."
+  },
+  {
+    "n": 11,
+    "h": "b1da5d1352f41caf",
+    "format": "MCQ",
+    "prompt": "He has a bad ____. We can hear it from the next room.",
+    "context": "Di ruang rapat: dua pegawai membicarakan rekan mereka yang sedang sakit.",
+    "options": [
+      "fever",
+      "cough",
+      "wound",
+      "injury"
+    ]
+  },
+  {
+    "n": 12,
+    "h": "c53c36cef8b2cbb9",
+    "format": "MCQ",
+    "prompt": "My back hurts, so I need medicine. This ____ works for six hours.",
+    "context": "Di kantor pengiriman: seorang pegawai membuka kotak obat.",
+    "options": [
+      "receipt",
+      "vaccine",
+      "painkiller",
+      "thermometer"
+    ]
+  },
+  {
+    "n": 13,
+    "h": "1d5a751c120417f0",
+    "format": "MCQ",
+    "prompt": "Our office buys health ____ for the staff. It pays the hospital bills.",
+    "context": "Di hari pertama kerja: seorang staf personalia menjelaskan fasilitas.",
+    "options": [
+      "insurance",
+      "safety",
+      "illness",
+      "equipment"
+    ]
+  },
+  {
+    "n": 14,
+    "h": "d329acd138017918",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"These gloves are for your safe at work.\"",
+    "context": "Di gudang: seorang penyelia menulis catatan di kotak perlengkapan.",
+    "options": [
+      "gloves",
+      "safe",
+      "your",
+      "work"
+    ]
+  },
+  {
+    "n": 15,
+    "h": "dff3927a70e6bcf4",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: perawat itu bekerja di klinik.",
+    "context": "Di acara pertemuan alumni: seseorang menceritakan pekerjaan temannya.",
+    "options": [
+      "The pharmacist works at the clinic.",
+      "The nurse works at the pharmacy.",
+      "The nurse works at the clinic."
+    ]
+  },
+  {
+    "n": 16,
+    "h": "30fc1bd388164bde",
+    "format": "MCQ",
+    "prompt": "The floor is wet. Put the safety sign here to prevent an ____.",
+    "context": "Di dapur restoran: seorang manajer memberi instruksi kepada petugas kebersihan.",
+    "options": [
+      "injection",
+      "accident",
+      "illness",
+      "invoice"
+    ]
+  },
+  {
+    "n": 17,
+    "h": "d108d20e556d87e3",
+    "format": "MCQ",
+    "prompt": "I am not free on Tuesday, and I do not want another day. Please ____ my checkup.",
+    "context": "Lewat telepon: seorang sopir berbicara dengan petugas klinik.",
+    "options": [
+      "cancel",
+      "attend",
+      "confirm",
+      "reschedule"
+    ]
+  },
+  {
+    "n": 18,
+    "h": "0887950ee277ab99",
+    "format": "WHY",
+    "prompt": "Di \"The pharmacist explains the label.\", kenapa dipakai pharmacist, bukan pharmacy?",
+    "context": "Di kelas bahasa Inggris kantor: peserta membahas sebuah kalimat.",
+    "options": [
+      "Karena pharmacist berarti apotek, sedangkan pharmacy berarti apoteker",
+      "Karena pharmacist berarti apoteker, sedangkan pharmacy berarti apotek",
+      "Karena pharmacist berarti dokter, sedangkan pharmacy berarti obat"
+    ]
+  },
+  {
+    "n": 19,
+    "h": "4e3b1fcd0a9bd0c8",
+    "format": "TYPE",
+    "prompt": "Ketik kata benda (noun) yang berarti \"perban\" (huruf awal b): The nurse puts a clean ____ on the small cut.",
+    "context": "Di ruang kesehatan sekolah: seorang guru melihat pekerjaan petugas."
+  },
+  {
+    "n": 20,
+    "h": "fae44a52f334d345",
+    "format": "MCQ",
+    "prompt": "The clinic sends me a ____ one day before every checkup, so I do not forget.",
+    "context": "Di kantor akuntan: seorang pegawai menunjukkan ponselnya kepada rekannya.",
+    "options": [
+      "refund",
+      "symptom",
+      "reminder",
+      "bandage"
+    ]
+  },
+  {
+    "n": 21,
+    "h": "b7dd715608d5add4",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"Take this recipe from the physician to the pharmacy.\"",
+    "context": "Di klinik: seorang petugas menulis petunjuk untuk pengunjung.",
+    "options": [
+      "Take",
+      "physician",
+      "pharmacy",
+      "recipe"
+    ]
+  },
+  {
+    "n": 22,
+    "h": "064ad8c8a1a98f9d",
+    "format": "MCQ",
+    "prompt": "Please ____ your checkup by text message. Send YES if you can come.",
+    "context": "Di ponsel: seorang pegawai toko menerima pesan pada pagi hari.",
+    "options": [
+      "confirm",
+      "injure",
+      "prevent",
+      "recover"
+    ]
+  },
+  {
+    "n": 23,
+    "h": "5ff54fbca5997a2b",
+    "format": "MCQ",
+    "prompt": "This ____ from the pharmacy is for dry skin. Put a little on your hands at night.",
+    "context": "Di salon: seorang pegawai memberi saran kepada rekannya.",
+    "options": [
+      "capsule",
+      "painkiller",
+      "ointment",
+      "vaccine"
+    ]
+  },
+  {
+    "n": 24,
+    "h": "12e3a852b74b1ac5",
+    "format": "MCQ",
+    "prompt": "The ____ in this shop makes glasses and helps customers choose the frames.",
+    "context": "Di pusat perbelanjaan: seorang karyawan mencari toko untuk mengganti kacamatanya.",
+    "options": [
+      "surgeon",
+      "pharmacist",
+      "optician",
+      "dentist"
+    ]
+  },
+  {
+    "n": 25,
+    "h": "d6a1f22ccbb87951",
+    "format": "MCQ",
+    "prompt": "Red skin is the first symptom when he eats nuts. He is ____ to them.",
+    "context": "Di dapur katering: seorang koki menerima catatan tentang tamu.",
+    "options": [
+      "dizzy",
+      "allergic",
+      "swollen",
+      "contagious"
+    ]
+  },
+  {
+    "n": 26,
+    "h": "dce46ed1142c6c83",
+    "format": "MCQ",
+    "prompt": "Safety rule: for a small fire, use the ____ on the wall to put out the fire.",
+    "context": "Di asrama karyawan: penghuni baru membaca aturan di lorong.",
+    "options": [
+      "helmet",
+      "alarm",
+      "thermometer",
+      "extinguisher"
+    ]
+  },
+  {
+    "n": 27,
+    "h": "d2fb3d6433bbb8bb",
+    "format": "WHY",
+    "prompt": "Di \"A broken wrist is an injury.\", kenapa dipakai injury, bukan illness?",
+    "context": "Di kantor asuransi: dua pegawai baru belajar mengisi formulir laporan.",
+    "options": [
+      "Karena injury berarti cedera pada tubuh, sedangkan illness berarti penyakit",
+      "Karena injury dipakai untuk tangan, sedangkan illness dipakai untuk kepala",
+      "Karena injury berarti gejala ringan, sedangkan illness berarti gejala berat"
+    ]
+  },
+  {
+    "n": 28,
+    "h": "11c0d44be7649915",
+    "format": "MCQ",
+    "prompt": "This ____ helps to protect children from the virus. They get it when they are healthy.",
+    "context": "Di balai kota: seorang petugas menjawab pertanyaan warga.",
+    "options": [
+      "painkiller",
+      "ointment",
+      "vaccine",
+      "bandage"
+    ]
+  },
+  {
+    "n": 29,
+    "h": "0e1af680066b6d9f",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: kamu tetap mau diperiksa, tetapi di hari lain.",
+    "context": "Di stasiun: seorang teknisi menelepon klinik sebelum naik kereta.",
+    "options": [
+      "I need to reschedule my checkup.",
+      "I need to confirm my checkup.",
+      "I need to cancel my checkup."
+    ]
+  },
+  {
+    "n": 30,
+    "h": "531983439587ed14",
+    "format": "MCQ",
+    "prompt": "Stay at home with this illness. It is very ____, and your coworkers can get it from you.",
+    "context": "Di kantor redaksi: seorang manajer menulis pesan kepada anggota timnya.",
+    "options": [
+      "allergic",
+      "swollen",
+      "contagious",
+      "dizzy"
+    ]
+  },
+  {
+    "n": 31,
+    "h": "8501c7c6604e9f1d",
+    "format": "TYPE",
+    "prompt": "Ketik kata benda (noun) yang berarti \"gejala\" (huruf awal sy): A high fever is one ____ of this illness.",
+    "context": "Di seminar kesehatan kantor: peserta mencatat penjelasan pembicara."
+  },
+  {
+    "n": 32,
+    "h": "c9609322019363db",
+    "format": "MCQ",
+    "prompt": "The ____ does the operation, and two nurses help in the room.",
+    "context": "Di rumah sakit: seorang petugas menjelaskan siapa saja yang bertugas hari itu.",
+    "options": [
+      "surgeon",
+      "receptionist",
+      "optician",
+      "pharmacist"
+    ]
+  },
+  {
+    "n": 33,
+    "h": "1749c4c6afcbc494",
+    "format": "WHY",
+    "prompt": "Di \"For your safety, wear gloves. They protect your hands.\", kenapa dipakai protect, bukan prevent?",
+    "context": "Di bengkel: seorang pekerja bertanya tentang tulisan di papan.",
+    "options": [
+      "Karena protect berarti mencegah, sedangkan prevent berarti melindungi",
+      "Karena protect berarti melindungi, sedangkan prevent berarti mencegah",
+      "Karena protect dipakai untuk tangan, sedangkan prevent dipakai untuk kaki"
+    ]
+  },
+  {
+    "n": 34,
+    "h": "5e35bd7274a4835e",
+    "format": "MCQ",
+    "prompt": "Only a physician can ____ this strong medicine. The pharmacy cannot sell it without her signature.",
+    "context": "Di apotek: seorang petugas menjelaskan aturan kepada pembeli.",
+    "options": [
+      "recover",
+      "reschedule",
+      "prescribe",
+      "injure"
+    ]
+  },
+  {
+    "n": 35,
+    "h": "297ad2d99f0908bd",
+    "format": "MCQ",
+    "prompt": "The dentist is sick today, so the clinic must ____ all checkups until next week.",
+    "context": "Di ruang tunggu: seorang petugas berbicara dengan orang-orang yang sudah datang.",
+    "options": [
+      "postpone",
+      "confirm",
+      "attend",
+      "remind"
+    ]
+  },
+  {
+    "n": 36,
+    "h": "d0a2079ca2f9ecab",
+    "format": "MCQ",
+    "prompt": "This ankle injury looks bad. The ankle is ____, almost twice its normal size.",
+    "context": "Di pinggir lapangan: seorang pelatih melihat kaki pemainnya.",
+    "options": [
+      "healthy",
+      "dizzy",
+      "swollen",
+      "contagious"
+    ]
+  },
+  {
+    "n": 37,
+    "h": "bc9c3c2c776e3c19",
+    "format": "MCQ",
+    "prompt": "After the checkup, my physician sends me to a heart ____. He only works with heart problems.",
+    "context": "Di kantin: seorang manajer bercerita kepada rekannya.",
+    "options": [
+      "visitor",
+      "specialist",
+      "pharmacist",
+      "receptionist"
+    ]
+  },
+  {
+    "n": 38,
+    "h": "5bab60e9e12ebcdf",
+    "format": "WHY",
+    "prompt": "Di \"Show your prescription to the pharmacist.\", kenapa dipakai prescription, bukan receipt?",
+    "context": "Di apotek rumah sakit: seorang pengunjung membaca petunjuk di loket.",
+    "options": [
+      "Karena prescription berarti bukti pembayaran, sedangkan receipt berarti resep dokter",
+      "Karena prescription berarti resep dokter, sedangkan receipt berarti bukti pembayaran",
+      "Karena prescription berarti label obat, sedangkan receipt berarti daftar harga"
+    ]
+  },
+  {
+    "n": 39,
+    "h": "0ee435a7b17dd04b",
+    "format": "MCQ",
+    "prompt": "The insurance company ____ us for the physician's fee. We pay first and get the money back later.",
+    "context": "Di kantor pemasaran: seorang pegawai menjelaskan asuransi kepada rekan barunya.",
+    "options": [
+      "charges",
+      "reimburses",
+      "examines",
+      "injures"
+    ]
+  },
+  {
+    "n": 40,
+    "h": "2702d35836e87d07",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: obat ini bisa membuat kamu pusing.",
+    "context": "Di pelatihan sopir truk: seorang pembicara membahas obat dan keselamatan di jalan.",
+    "options": [
+      "This medicine can make you hungry.",
+      "This medicine can make you dizzy.",
+      "This medicine can make you swollen."
+    ]
+  },
+  {
+    "n": 41,
+    "h": "0e957d574d2f2c39",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: asuransi kantor ikut menanggung kacamata.",
+    "context": "Di kantor desain: seorang staf menjawab pertanyaan rekannya.",
+    "options": [
+      "Our office insurance includes safety for glasses.",
+      "Our office safety includes insurance for glasses.",
+      "Our office insurance includes coverage for glasses."
+    ]
+  },
+  {
+    "n": 42,
+    "h": "26b7242b9fb8a286",
+    "format": "MCQ",
+    "prompt": "Before your first checkup, please complete the ____ form with your name, address, and birth date.",
+    "context": "Di meja depan klinik: seorang petugas memberikan kertas dan pena.",
+    "options": [
+      "recovery",
+      "registration",
+      "evacuation",
+      "nutrition"
+    ]
+  },
+  {
+    "n": 43,
+    "h": "8c2966972612820f",
+    "format": "TYPE",
+    "prompt": "Ketik kata kerja (verb) yang berarti \"pulih\" (huruf awal r, 7 huruf): The manager needs two weeks to ____ from the flu.",
+    "context": "Di kantor penerbit: seorang asisten mengatur ulang jadwal rapat."
+  },
+  {
+    "n": 44,
+    "h": "84589778ebaa6f74",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: cairan ini berbahaya, jadi baca lembar keselamatannya dulu.",
+    "context": "Di laboratorium pabrik cat: seorang teknisi menulis pesan untuk tim malam.",
+    "options": [
+      "This liquid is hazardous, so read the safety sheet first.",
+      "This liquid is allergic, so read the safety sheet first.",
+      "This liquid is healthy, so read the safety sheet first."
+    ]
+  },
+  {
+    "n": 45,
+    "h": "52d3997c8ac72522",
+    "format": "WHY",
+    "prompt": "Di pesan \"Please confirm your checkup for Monday.\", kenapa dipakai confirm, bukan reschedule?",
+    "context": "Di kantor hukum: dua asisten membaca pesan di ponsel.",
+    "options": [
+      "Karena confirm berarti memeriksa tubuh, sedangkan reschedule berarti membayar biaya",
+      "Karena confirm berarti memastikan, sedangkan reschedule berarti menjadwalkan ulang",
+      "Karena confirm berarti membatalkan, sedangkan reschedule berarti memastikan"
+    ]
+  },
+  {
+    "n": 46,
+    "h": "2cedcd7775eb151f",
+    "format": "MCQ",
+    "prompt": "I have a back injury. My ____ teaches me exercises and helps me move well again.",
+    "context": "Di kantor arsitek: seorang pegawai menjelaskan kenapa ia pulang cepat setiap Rabu.",
+    "options": [
+      "pharmacist",
+      "therapist",
+      "receptionist",
+      "veterinarian"
+    ]
+  },
+  {
+    "n": 47,
+    "h": "705010567eadcbff",
+    "format": "MCQ",
+    "prompt": "The surgeon says a full ____ takes about six weeks after this injury.",
+    "context": "Di kantor klub olahraga: seorang manajer membaca laporan tentang pemainnya.",
+    "options": [
+      "recovery",
+      "recovers",
+      "recover",
+      "recoverable"
+    ]
+  },
+  {
+    "n": 48,
+    "h": "0efa2af1be6b4b23",
+    "format": "MCQ",
+    "prompt": "To see the specialist, you need a ____ from your physician. It is a letter that sends you to him.",
+    "context": "Lewat telepon: petugas rumah sakit menjawab pertanyaan seorang karyawan.",
+    "options": [
+      "refund",
+      "reminder",
+      "receipt",
+      "referral"
+    ]
+  },
+  {
+    "n": 49,
+    "h": "f2baf558e24660ed",
+    "format": "MCQ",
+    "prompt": "Pay the dentist first. Then send the receipt to the insurance company for ____.",
+    "context": "Di grup obrolan kantor: seorang staf keuangan membalas pertanyaan.",
+    "options": [
+      "evacuation",
+      "prevention",
+      "reimbursement",
+      "recovery"
+    ]
+  },
+  {
+    "n": 50,
+    "h": "53fd1775a0651434",
+    "format": "MCQ",
+    "prompt": "Yellow liquid in a wound can be a symptom of ____. Show it to a nurse today.",
+    "context": "Di dapur hotel: seorang penyelia melihat tangan seorang koki.",
+    "options": [
+      "insurance",
+      "vaccination",
+      "infection",
+      "nutrition"
+    ]
+  },
+  {
+    "n": 51,
+    "h": "a63967a122f4e9e9",
+    "format": "MCQ",
+    "prompt": "As a safety ____, turn off the machine before you clean it.",
+    "context": "Di pabrik roti: seorang teknisi menempelkan catatan di mesin.",
+    "options": [
+      "injury",
+      "hazard",
+      "symptom",
+      "precaution"
+    ]
+  },
+  {
+    "n": 52,
+    "h": "f69f990b302163ad",
+    "format": "WHY",
+    "prompt": "Di \"This insurance has good coverage for surgery.\", kenapa insurance dan coverage dipakai untuk dua hal yang berbeda?",
+    "context": "Di bagian personalia: dua pegawai membandingkan brosur.",
+    "options": [
+      "Karena insurance adalah keselamatannya, sedangkan coverage adalah pemulihannya",
+      "Karena insurance adalah biaya bulanannya, sedangkan coverage adalah rumah sakitnya",
+      "Karena insurance adalah asuransinya, sedangkan coverage adalah apa yang ditanggungnya"
+    ]
+  },
+  {
+    "n": 53,
+    "h": "573cf1f70ca5edfc",
+    "format": "MCQ",
+    "prompt": "The company ____ examines the new pilots and signs their health papers.",
+    "context": "Di kantor maskapai: seorang staf menjelaskan langkah penerimaan pilot.",
+    "options": [
+      "physician",
+      "physicist",
+      "physics",
+      "physical"
+    ]
+  },
+  {
+    "n": 54,
+    "h": "a88265c0a6b64999",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: dokter merujuk kamu ke dokter bedah.",
+    "context": "Di klinik perusahaan: seorang petugas menerangkan isi surat.",
+    "options": [
+      "The physician refers you to a pharmacist.",
+      "The physician refers you to a surgeon.",
+      "The surgeon refers you to a physician."
+    ]
+  },
+  {
+    "n": 55,
+    "h": "8e58ff1c9bf13dc5",
+    "format": "MCQ",
+    "prompt": "At this clinic, a checkup costs fifty dollars, but the first ____ is free. You only talk with the specialist about your problem.",
+    "context": "Di acara pameran kesehatan: seorang petugas membagikan brosur klinik.",
+    "options": [
+      "vaccination",
+      "injection",
+      "consultation",
+      "surgery"
+    ]
+  },
+  {
+    "n": 56,
+    "h": "d05593389f18f77f",
+    "format": "MCQ",
+    "prompt": "Keep this ____ in a cool place and away from children.",
+    "context": "Di apotek: seorang petugas membacakan petunjuk pada kotak kecil.",
+    "options": [
+      "medication",
+      "medicinal",
+      "medically",
+      "medical"
+    ]
+  },
+  {
+    "n": 57,
+    "h": "87fa45cd61fa3d75",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"The surgery is difficult, but the recover is fast.\"",
+    "context": "Di rumah sakit: seorang penerjemah memeriksa naskah brosur.",
+    "options": [
+      "surgery",
+      "difficult",
+      "recover",
+      "fast"
+    ]
+  },
+  {
+    "n": 58,
+    "h": "da68960635176384",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: kecelakaan itu membuat seseorang cedera.",
+    "context": "Di kantor asuransi: seorang petugas merangkum sebuah laporan.",
+    "options": [
+      "The injury causes an accident.",
+      "The accident causes an illness.",
+      "The accident causes an injury."
+    ]
+  },
+  {
+    "n": 59,
+    "h": "095428240523cdb5",
+    "format": "MCQ",
+    "prompt": "For your safety, do not stay inside during a fire. ____ the building and wait in the parking lot.",
+    "context": "Di menara kantor: penyewa baru membaca lembar petunjuk.",
+    "options": [
+      "Reserve",
+      "Insure",
+      "Inspect",
+      "Evacuate"
+    ]
+  },
+  {
+    "n": 60,
+    "h": "3165c0c9087f0cf5",
+    "format": "TYPE",
+    "prompt": "Ketik kata benda (noun) yang berarti \"resep dokter\" (huruf awal p): The pharmacist cannot sell this medicine without a ____ from your physician.",
+    "context": "Di apotek bandara: seorang petugas berbicara dengan pelancong."
+  }
+]

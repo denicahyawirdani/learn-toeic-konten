@@ -1,0 +1,190 @@
+[
+  {
+    "n": 1,
+    "h": "dc63287044a77a05",
+    "format": "MCQ",
+    "prompt": "\"____ did the new clerk arrive?\" \"Last Monday.\"",
+    "context": "Di ruang istirahat kantor: dua rekan kerja membicarakan seorang pegawai.",
+    "options": [
+      "Why",
+      "Where",
+      "When",
+      "Who"
+    ]
+  },
+  {
+    "n": 2,
+    "h": "df65fe0917087e63",
+    "format": "MCQ",
+    "prompt": "\"____ does the company keep the old files?\" \"In the basement.\"",
+    "context": "Di bagian arsip: seorang pegawai baru bertanya kepada rekannya.",
+    "options": [
+      "Who",
+      "Where",
+      "Why",
+      "When"
+    ]
+  },
+  {
+    "n": 3,
+    "h": "ce01d40fd3c2b879",
+    "format": "MCQ",
+    "prompt": "\"____ did the guests leave the room?\" \"Because it was too cold.\"",
+    "context": "Di meja resepsionis hotel: manajer berbicara dengan petugas yang bekerja semalam.",
+    "options": [
+      "When",
+      "Where",
+      "Why",
+      "Who"
+    ]
+  },
+  {
+    "n": 4,
+    "h": "8ad3c26ab9179a9f",
+    "format": "WHY",
+    "prompt": "Kenapa \"Yes, she did.\" tidak menjawab pertanyaan \"What did the client choose?\"",
+    "context": "Di toko mebel: seorang penyelia mendengar percakapan dua stafnya.",
+    "options": [
+      "Karena what meminta hal yang dipilih, bukan jawaban ya atau tidak",
+      "Karena jawabannya harus menyebut nama klien",
+      "Karena did seharusnya dijawab dengan does"
+    ]
+  },
+  {
+    "n": 5,
+    "h": "fb679d416e5b7fc6",
+    "format": "MCQ",
+    "prompt": "____ room did you choose, the east room or the west room?",
+    "context": "Di kantor pusat: seorang asisten menyiapkan rapat bersama rekannya.",
+    "options": [
+      "When",
+      "Who",
+      "Which",
+      "Where"
+    ]
+  },
+  {
+    "n": 6,
+    "h": "a2c196de1ac5756f",
+    "format": "MCQ",
+    "prompt": "\"____ laptop is this?\" \"It belongs to Ms. Tanaka.\"",
+    "context": "Di ruang rapat yang sudah kosong: seorang petugas kebersihan menemukan sesuatu di meja.",
+    "options": [
+      "Who",
+      "Who's",
+      "Whose"
+    ]
+  },
+  {
+    "n": 7,
+    "h": "75171e810b7bf9dd",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: menanyakan waktu mulai rapat.",
+    "context": "Di telepon: seorang klien berbicara dengan petugas kantor.",
+    "options": [
+      "When does the meeting begins?",
+      "When the meeting begins?",
+      "When does the meeting begin?"
+    ]
+  },
+  {
+    "n": 8,
+    "h": "1d46ed8cb9aa2460",
+    "format": "MCQ",
+    "prompt": "\"____ does the technician inspect the machines?\" \"Twice a month.\"",
+    "context": "Di pabrik: seorang tamu berkeliling lantai produksi bersama penyelia.",
+    "options": [
+      "How often",
+      "How long",
+      "How far",
+      "How many"
+    ]
+  },
+  {
+    "n": 9,
+    "h": "24ed92a06146124e",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"Who laptop did the technician repair yesterday?\"",
+    "context": "Di bagian teknologi informasi: seorang staf menulis pesan kepada rekannya.",
+    "options": [
+      "Who",
+      "did",
+      "repair",
+      "yesterday"
+    ]
+  },
+  {
+    "n": 10,
+    "h": "09264e3df796e24b",
+    "format": "WHY",
+    "prompt": "Kenapa \"Where does the bus go?\" memakai does, tetapi \"Where is the bus?\" tidak?",
+    "context": "Di lobi hotel: seorang tamu membaca buku percakapan sambil menunggu kendaraan.",
+    "options": [
+      "Karena go butuh does untuk membentuk pertanyaan, sedangkan is bisa pindah sendiri ke depan the bus",
+      "Karena does dipakai untuk tempat yang jauh, sedangkan is untuk tempat yang dekat",
+      "Karena the bus di kalimat pertama lebih dari satu, sedangkan di kalimat kedua hanya satu"
+    ]
+  },
+  {
+    "n": 11,
+    "h": "e384199dc5755ff5",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"How often is the warehouse from the main office?\"",
+    "context": "Di perusahaan pengiriman: seorang pegawai baru menulis pertanyaan untuk atasannya.",
+    "options": [
+      "How often",
+      "is",
+      "the warehouse",
+      "from the main office"
+    ]
+  },
+  {
+    "n": 12,
+    "h": "3c022af32fef509d",
+    "format": "MCQ",
+    "prompt": "\"____ was the training session?\" \"Three hours.\"",
+    "context": "Di kantin perusahaan: dua pegawai mengobrol sesudah makan siang.",
+    "options": [
+      "How many",
+      "When",
+      "How often",
+      "How long"
+    ]
+  },
+  {
+    "n": 13,
+    "h": "fc9d86bc17ae564a",
+    "format": "WHY",
+    "prompt": "Kenapa urutannya \"Do you know where the manager is?\", bukan \"Do you know where is the manager?\"",
+    "context": "Di meja penerima tamu: seorang petugas berlatih menyapa pengunjung dengan sopan.",
+    "options": [
+      "Karena yang berbentuk pertanyaan sudah Do you know, jadi sesudah where urutannya seperti kalimat biasa",
+      "Karena kata is harus menjadi kata terakhir di semua pertanyaan",
+      "Karena where di kalimat ini tidak menanyakan tempat"
+    ]
+  },
+  {
+    "n": 14,
+    "h": "061511260d0a76a5",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: bertanya dengan sopan kapan pesawatnya tiba tadi malam.",
+    "context": "Di bandara: seorang penjemput mendekati meja informasi pagi ini.",
+    "options": [
+      "Do you know when the plane arrive last night?",
+      "Do you know when the plane arrived last night?",
+      "Do you know when did the plane arrive last night?"
+    ]
+  },
+  {
+    "n": 15,
+    "h": "b4986cf285ab078d",
+    "format": "WHY",
+    "prompt": "Kenapa \"Who helped the client?\" tanpa did, tetapi \"Who did the client help?\" memakai did?",
+    "context": "Di bagian penjualan: seorang staf memeriksa dua catatan yang mirip.",
+    "options": [
+      "Karena kalimat pertama tentang waktu sekarang, sedangkan kalimat kedua tentang waktu lampau",
+      "Karena di kalimat pertama who menanyakan orang, sedangkan di kalimat kedua who menanyakan benda",
+      "Karena di kalimat pertama who adalah orang yang membantu, sedangkan di kalimat kedua the client yang membantu"
+    ]
+  }
+]

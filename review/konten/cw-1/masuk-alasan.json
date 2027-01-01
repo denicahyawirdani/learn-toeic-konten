@@ -1,0 +1,202 @@
+[
+  {
+    "n": 1,
+    "h": "756531a509fc5872",
+    "concept": "contextwords",
+    "format": "MCQ",
+    "prompt": "\"This is the sales report for our branches. Every figure is in dollars.\" The word \"figure\" is closest in meaning to",
+    "options": [
+      "number",
+      "person",
+      "shape"
+    ],
+    "answer": "number",
+    "why": "Yang ditulis dalam dolar adalah hasil penjualan, jadi figure di sini berarti angka, sama dengan number. Kata sales (penjualan) dan dollars di sekitarnya adalah konteks (context) yang menunjukkan arti itu.",
+    "whyWrong": {
+      "person": "Figure memang bisa berarti tokoh, misalnya \"a public figure\". Tetapi seorang tokoh tidak ditulis dalam dolar, dan teks ini membicarakan penjualan.",
+      "shape": "Figure juga bisa berarti bentuk atau sosok yang terlihat. Bentuk tidak dinyatakan dalam dolar, jadi arti itu tidak masuk akal di teks ini."
+    },
+    "context": "Di kantor pusat: seorang staf keuangan membuka laporan bulanan."
+  },
+  {
+    "n": 2,
+    "h": "b43f132f5c2b247b",
+    "concept": "contextwords",
+    "format": "MCQ",
+    "prompt": "The photocopier is ten years old. ____, it is still fast and quiet.",
+    "options": [
+      "However",
+      "Therefore",
+      "In addition",
+      "Instead"
+    ],
+    "answer": "However",
+    "why": "Mesin yang sudah sepuluh tahun biasanya diduga lambat atau berisik, tetapi yang ini masih cepat dan tidak berisik. Kalimat kedua berlawanan dengan dugaan itu, jadi penghubung antarkalimat (linking word) yang cocok adalah however (namun).",
+    "whyWrong": {
+      "Therefore": "Therefore (oleh karena itu) memperkenalkan akibat. Usia sepuluh tahun bukan sebab sebuah mesin masih cepat dan tidak berisik.",
+      "In addition": "In addition (selain itu) menambah hal yang searah. Di sini usia mesin dan kerjanya yang masih cepat justru terasa berlawanan, dan kata still (masih) menguatkan kesan itu.",
+      "Instead": "Instead (sebagai gantinya) dipakai saat satu hal menggantikan hal lain. Kalimat kedua tidak menyebut pengganti apa pun; mesinnya tetap sama."
+    },
+    "context": "Di ruang administrasi: seorang pegawai menulis catatan tentang peralatan kantor."
+  },
+  {
+    "n": 3,
+    "h": "b6d15f33d10e9eae",
+    "concept": "contextwords",
+    "format": "MCQ",
+    "prompt": "\"The restaurant is famous for its outstanding service. The waiters are polite and quick.\" The word \"outstanding\" is closest in meaning to",
+    "options": [
+      "excellent",
+      "unpaid",
+      "expensive",
+      "ordinary"
+    ],
+    "answer": "excellent",
+    "why": "Kalimat kedua memuji pelayannya: sopan (polite) dan cepat (quick). Jadi outstanding service berarti pelayanan yang luar biasa bagus, sama dengan excellent.",
+    "whyWrong": {
+      "unpaid": "Outstanding bisa berarti belum dibayar, misalnya untuk tagihan (an outstanding bill). Di sini yang diterangkan adalah pelayanan yang dipuji, bukan tagihan.",
+      "expensive": "Expensive berarti mahal. Restoran terkenal memang bisa mahal, tetapi teks ini tidak menyebut harga, dan outstanding tidak berarti mahal.",
+      "ordinary": "Ordinary berarti biasa saja, hampir kebalikannya. Pelayanan yang biasa saja umumnya tidak membuat restoran terkenal."
+    },
+    "context": "Di agen perjalanan: seorang pegawai membaca ulasan tempat makan untuk tamunya."
+  },
+  {
+    "n": 4,
+    "h": "e746c165ec11781f",
+    "concept": "contextwords",
+    "format": "MCQ",
+    "prompt": "\"The printer in our office has an issue. It prints only half of each page.\" The word \"issue\" is closest in meaning to",
+    "options": [
+      "problem",
+      "edition",
+      "topic",
+      "solution"
+    ],
+    "answer": "problem",
+    "why": "Mesin ini hanya mencetak setengah halaman, artinya ada yang tidak beres. Kalimat kedua menjelaskan gangguan itu, jadi issue di sini berarti masalah, sama dengan problem.",
+    "whyWrong": {
+      "edition": "Issue bisa berarti edisi (edition) bila yang dibicarakan majalah atau koran, misalnya \"the June issue\". Mesin cetak kantor tidak punya edisi seperti itu.",
+      "topic": "Issue juga bisa berarti pokok bahasan (topic), misalnya dalam rapat atau berita. Di sini tidak ada yang sedang dibahas; yang diceritakan adalah mesin yang tidak bekerja dengan benar.",
+      "solution": "Solution berarti jalan keluar, kebalikan dari masalah. Mencetak setengah halaman adalah gangguan, bukan jalan keluarnya."
+    },
+    "context": "Di sebuah kantor: seorang pegawai menulis pesan kepada teknisi."
+  },
+  {
+    "n": 5,
+    "h": "92e2ecc78e31b327",
+    "concept": "contextwords",
+    "format": "MCQ",
+    "prompt": "The station is far from the hotel. ____, most guests take a taxi.",
+    "options": [
+      "Therefore",
+      "However",
+      "For example",
+      "In addition"
+    ],
+    "answer": "Therefore",
+    "why": "Tanyakan hubungan kedua kalimatnya. Stasiunnya jauh, dan akibatnya banyak tamu naik taksi. Untuk akibat, penghubung antarkalimat (linking word) yang cocok adalah therefore (oleh karena itu).",
+    "whyWrong": {
+      "However": "However (namun) dipakai bila kalimat kedua berlawanan dengan dugaan. Naik taksi ke tempat yang jauh justru wajar, jadi tidak ada pertentangan.",
+      "For example": "For example (misalnya) memperkenalkan contoh. Tamu yang naik taksi bukan contoh dari jarak yang jauh, melainkan akibatnya.",
+      "In addition": "In addition (selain itu) menambah fakta lain yang searah, misalnya hal lain tentang letak hotel. Kalimat kedua di sini bukan sekadar fakta tambahan, tetapi akibat dari jaraknya."
+    },
+    "context": "Di meja penerima tamu: seorang petugas menulis informasi untuk pengunjung."
+  },
+  {
+    "n": 6,
+    "h": "e47f2f32f2a1d320",
+    "concept": "contextwords",
+    "format": "MCQ",
+    "prompt": "\"The hotel has only one elevator for ten floors. This is a serious problem for our guests.\" Kata \"This\" merujuk ke apa?",
+    "options": [
+      "keadaan bahwa hotel itu hanya punya satu lift",
+      "sepuluh lantai yang ada di hotel itu",
+      "para tamu yang menginap di hotel itu"
+    ],
+    "answer": "keadaan bahwa hotel itu hanya punya satu lift",
+    "why": "Tanyakan apa yang menjadi masalah bagi tamu. Jawabannya adalah keadaan di kalimat pertama: hanya ada satu lift untuk sepuluh lantai. This di sini merujuk ke seluruh isi kalimat itu, bukan ke satu benda saja.",
+    "whyWrong": {
+      "sepuluh lantai yang ada di hotel itu": "Ten floors memang disebut tepat sebelum This, jadi terlihat dekat. Tetapi yang menyulitkan tamu bukan lantainya, melainkan lift yang hanya satu. Untuk sepuluh lantai pun umumnya dipakai these, bukan this.",
+      "para tamu yang menginap di hotel itu": "Our guests adalah orang yang terkena masalah itu, bukan masalahnya. Tamu juga lebih dari satu, sehingga umumnya tidak dirujuk dengan this."
+    },
+    "context": "Di hotel: seorang manajer membaca pesan dari petugas keamanan."
+  },
+  {
+    "n": 7,
+    "h": "9769854760a3cd02",
+    "concept": "contextwords",
+    "format": "WHY",
+    "prompt": "\"The contract contains the term 'guest' on every page.\" Kenapa term di sini berarti istilah, bukan jangka waktu?",
+    "options": [
+      "Karena yang disebut sesudah term adalah sebuah kata, yaitu guest",
+      "Karena term di dalam kontrak selalu berarti istilah",
+      "Karena term hanya bisa berarti jangka waktu bila ada tanggal di kalimatnya"
+    ],
+    "answer": "Karena yang disebut sesudah term adalah sebuah kata, yaitu guest",
+    "why": "Lihat apa yang ditunjuk term: 'guest', sebuah kata yang tertulis di setiap halaman kontrak. Yang bisa berupa kata adalah istilah, bukan jangka waktu. Kata di sekitarnya, yaitu konteks (context), yang menunjukkan arti ini.",
+    "whyWrong": {
+      "Karena term di dalam kontrak selalu berarti istilah": "Di kontrak pun term bisa punya arti lain, misalnya jangka waktu di \"a term of two years\". Jadi jenis dokumennya saja belum cukup untuk menentukan arti.",
+      "Karena term hanya bisa berarti jangka waktu bila ada tanggal di kalimatnya": "Tanggal memang bisa menjadi petunjuk, tetapi bukan syarat. Di \"a term of two years\" tidak ada tanggal, dan term tetap berarti jangka waktu."
+    },
+    "context": "Di kantor hukum: seorang asisten membaca dokumen sewa gedung."
+  },
+  {
+    "n": 8,
+    "h": "80c1d831a3658f6c",
+    "concept": "contextwords",
+    "format": "MCQ",
+    "prompt": "\"Thank you for your letter about the faulty lamp. [1] Please keep the old lamp until it arrives.\" Kalimat mana yang paling cocok untuk [1]?",
+    "options": [
+      "A new lamp is on its way to your office.",
+      "Our store has lamps in many colors.",
+      "We are sorry, but we have no more lamps.",
+      "The lamp is on a desk in your office."
+    ],
+    "answer": "A new lamp is on its way to your office.",
+    "why": "Lihat kalimat sesudahnya: \"until it arrives\" berarti sampai benda itu tiba. Jadi sebelum itu harus ada satu benda yang sedang dikirim. \"A new lamp is on its way\" (lampu baru sedang dalam perjalanan) menyediakan benda itu.",
+    "whyWrong": {
+      "Our store has lamps in many colors.": "Topiknya memang lampu, tetapi kalimat ini hanya bercerita tentang barang di toko. Tidak ada satu benda yang sedang dikirim, jadi \"until it arrives\" tidak jelas merujuk ke mana.",
+      "We are sorry, but we have no more lamps.": "Permintaan maaf memang wajar untuk lampu yang rusak. Tetapi bila lampunya sudah habis, tidak ada yang akan tiba, sehingga \"until it arrives\" menjadi tidak masuk akal.",
+      "The lamp is on a desk in your office.": "Kalimat ini hanya menyebut letak lampu yang sudah ada di kantor pelanggan. Lampu itu tidak perlu ditunggu tiba, jadi tidak cocok dengan \"until it arrives\"."
+    },
+    "context": "Di toko perabot: seorang petugas layanan pelanggan menulis surat balasan."
+  },
+  {
+    "n": 9,
+    "h": "06286756c0bdf6d0",
+    "concept": "contextwords",
+    "format": "WHY",
+    "prompt": "\"The hotel is near the airport. [1] Both are open to all guests.\" Kenapa \"It has a gym and a restaurant.\" cocok untuk [1]?",
+    "options": [
+      "Karena kalimat itu menyebut dua hal yang bisa dirujuk oleh both",
+      "Karena it di awal kalimat itu merujuk ke bandara",
+      "Karena setiap kalimat sesudah kalimat pertama harus dimulai dengan it"
+    ],
+    "answer": "Karena kalimat itu menyebut dua hal yang bisa dirujuk oleh both",
+    "why": "Both berarti keduanya, jadi pembaca perlu tahu dua hal apa yang dimaksud. \"A gym and a restaurant\" menyebut dua tempat, dan keduanya masuk akal terbuka untuk tamu. Kalimat sesudah bagian yang kosong yang memberi petunjuk ini.",
+    "whyWrong": {
+      "Karena it di awal kalimat itu merujuk ke bandara": "It di sini merujuk ke the hotel. Yang dibicarakan adalah tempat untuk tamu hotel, dan airport hanya disebut untuk menjelaskan letak hotelnya.",
+      "Karena setiap kalimat sesudah kalimat pertama harus dimulai dengan it": "Tidak ada aturan seperti itu. Kalimat ketiga saja dimulai dengan both. Kecocokan sebuah kalimat dilihat dari isinya dan hubungannya dengan kalimat di sekitarnya."
+    },
+    "context": "Di biro iklan: dua penulis memeriksa teks brosur hotel."
+  },
+  {
+    "n": 10,
+    "h": "6ae313278ce68c63",
+    "concept": "contextwords",
+    "format": "WHY",
+    "prompt": "\"The manager reads the reports from the branches every Monday. They are usually only two pages long.\" Kenapa They merujuk ke the reports, bukan the branches?",
+    "options": [
+      "Karena yang panjangnya dua halaman adalah laporan, bukan cabang",
+      "Karena they selalu merujuk ke kata benda jamak yang disebut paling awal",
+      "Karena they tidak bisa dipakai untuk kantor atau tempat"
+    ],
+    "answer": "Karena yang panjangnya dua halaman adalah laporan, bukan cabang",
+    "why": "Reports dan branches sama-sama lebih dari satu, jadi bentuk katanya belum cukup untuk memilih. Masukkan keduanya ke kalimat kedua: laporan bisa sepanjang dua halaman, sedangkan cabang perusahaan tidak diukur dengan halaman. Jadi artinya yang memutuskan.",
+    "whyWrong": {
+      "Karena they selalu merujuk ke kata benda jamak yang disebut paling awal": "Di teks ini reports memang disebut lebih dulu, tetapi itu bukan aturan. They bisa merujuk ke kata benda (noun) jamak (plural, lebih dari satu) lain bila maknanya lebih cocok.",
+      "Karena they tidak bisa dipakai untuk kantor atau tempat": "They bisa merujuk ke tempat yang lebih dari satu, misalnya \"The branches are new. They are near the station.\" Jadi branches gugur karena maknanya, bukan karena berupa tempat."
+    },
+    "context": "Di kantor pusat: seorang sekretaris menjelaskan kebiasaan kerja kepada pegawai magang."
+  }
+]

@@ -1,0 +1,247 @@
+[
+  {
+    "concept": "vocab_shopping",
+    "format": "MCQ",
+    "diff": 945,
+    "prompt": "I have ten large items today, and my small basket is full. I need a shopping ____.",
+    "options": [
+      "cart",
+      "shelf",
+      "receipt",
+      "aisle"
+    ],
+    "answer": "cart",
+    "why": "Basket adalah keranjang kecil yang dijinjing, dan di sini sudah penuh. Untuk membawa sepuluh barang besar, pembeli memakai cart, yaitu troli yang didorong. Cart adalah kata benda (noun), dan pasangannya yang lazim adalah shopping cart.",
+    "whyWrong": {
+      "shelf": "Shelf adalah rak tempat toko menaruh barang. Pembeli di kalimat ini perlu sesuatu untuk membawa sepuluh barangnya, bukan rak.",
+      "receipt": "Receipt adalah struk atau bukti pembayaran. Struk tidak menolong orang yang keranjangnya sudah penuh.",
+      "aisle": "Aisle adalah lorong di antara rak toko. Pembeli berjalan di lorong itu, tetapi tidak memakainya untuk membawa barang."
+    },
+    "context": "Di supermarket: seorang pembeli berbicara kepada petugas di dekat pintu masuk."
+  },
+  {
+    "concept": "vocab_shopping",
+    "format": "MCQ",
+    "diff": 1000,
+    "prompt": "The clerk puts soft paper around each glass because the glasses are ____.",
+    "options": [
+      "fragile",
+      "durable",
+      "courteous",
+      "affordable"
+    ],
+    "answer": "fragile",
+    "why": "Lihat alasannya: petugas melindungi tiap gelas dengan kertas lembut. Itu masuk akal bila gelasnya mudah pecah, yaitu fragile. Fragile adalah kata sifat (adjective) yang menerangkan glasses.",
+    "whyWrong": {
+      "durable": "Durable berarti awet atau tahan lama. Barang yang awet umumnya tidak perlu dilindungi kertas lembut, jadi artinya berlawanan dengan petunjuk di kalimat ini.",
+      "courteous": "Courteous berarti sopan dan dipakai untuk orang atau sikapnya. Kata yang diterangkan di sini adalah glasses (gelas), yaitu benda.",
+      "affordable": "Affordable berarti harganya terjangkau. Harga yang terjangkau tidak menjelaskan kenapa gelas perlu dibungkus kertas lembut."
+    },
+    "context": "Di toko peralatan dapur: seorang petugas menyiapkan barang yang baru dibeli."
+  },
+  {
+    "concept": "vocab_shopping",
+    "format": "MCQ",
+    "diff": 1020,
+    "prompt": "Please check the ____ on this form. We need two lamps, not twenty.",
+    "options": [
+      "quantity",
+      "quality",
+      "brand",
+      "warranty"
+    ],
+    "answer": "quantity",
+    "why": "Petunjuknya ada di kalimat kedua: two lamps, not twenty. Yang keliru di formulir adalah angka banyaknya lampu, jadi yang diperiksa adalah quantity (jumlah). Quantity adalah kata benda (noun).",
+    "whyWrong": {
+      "quality": "Quality berarti mutu, yaitu bagus atau tidaknya barang. Ejaannya mirip quantity, tetapi two dan twenty tidak berbicara tentang mutu lampu.",
+      "brand": "Brand berarti merek. Kalimat kedua tidak menyebut nama merek, melainkan angka two dan twenty.",
+      "warranty": "Warranty berarti garansi. Masa garansi biasanya disebut dengan bulan atau tahun, sedangkan di sini yang disebut adalah two lamps."
+    },
+    "context": "Di kantor pembelian: seorang manajer mengembalikan formulir kepada stafnya."
+  },
+  {
+    "concept": "vocab_shopping",
+    "format": "MCQ",
+    "diff": 1085,
+    "prompt": "The brand name on this watch has two spelling mistakes, so the watch is not ____.",
+    "options": [
+      "genuine",
+      "fragile",
+      "faulty",
+      "expensive"
+    ],
+    "answer": "genuine",
+    "why": "Pembuat jam yang resmi umumnya menulis nama mereknya dengan benar. Dua salah eja menjadi tanda bahwa jam ini tiruan, jadi not genuine. Genuine adalah kata sifat (adjective) yang berarti asli.",
+    "whyWrong": {
+      "fragile": "Fragile berarti mudah pecah. Dua salah eja pada nama merek tidak memberi tahu apakah jamnya mudah pecah.",
+      "faulty": "Faulty berarti rusak atau cacat. Dengan not, artinya jam itu tidak rusak, padahal salah eja bukan alasan untuk menyimpulkan bahwa jamnya baik.",
+      "expensive": "Expensive berarti mahal. Kalimat ini membahas tulisan merek, dan tulisan itu tidak menyebut harga jamnya."
+    },
+    "context": "Di toko jam: seorang ahli memeriksa jam yang dibawa pelanggan."
+  },
+  {
+    "concept": "vocab_shopping",
+    "format": "MCQ",
+    "diff": 1100,
+    "prompt": "The clerk says please and thank you to all shoppers, even to angry shoppers. She is always ____.",
+    "options": [
+      "courteous",
+      "rude",
+      "unavailable",
+      "careless"
+    ],
+    "answer": "courteous",
+    "why": "Please dan thank you adalah ucapan yang menunjukkan sikap baik, dan petugas ini memakainya juga kepada pembeli yang marah. Sikap seperti itu disebut courteous (sopan), kata sifat (adjective) yang sering dipakai untuk layanan pelanggan.",
+    "whyWrong": {
+      "rude": "Rude berarti kasar atau tidak sopan. Petugas yang mengucapkan please dan thank you kepada pembeli yang marah menunjukkan sikap yang berlawanan.",
+      "unavailable": "Unavailable berarti tidak tersedia atau tidak bisa ditemui. Petugas ini justru berbicara dengan semua pembeli.",
+      "careless": "Careless berarti ceroboh. Ucapan please dan thank you menunjukkan cara bersikap kepada orang, bukan kerja yang ceroboh."
+    },
+    "context": "Di ruang staf toko: seorang manajer menilai cara kerja karyawan barunya."
+  },
+  {
+    "concept": "vocab_shopping",
+    "format": "MCQ",
+    "diff": 1210,
+    "prompt": "This company has no factory. It buys shoes in large numbers, and shoppers buy them at its forty branches. It is a shoe ____.",
+    "options": [
+      "retailer",
+      "manufacturer",
+      "courier",
+      "tenant"
+    ],
+    "answer": "retailer",
+    "why": "Ikuti jalannya sepatu: perusahaan ini tidak membuatnya, tetapi membelinya dalam jumlah besar, lalu pembeli mendapatkannya di cabang-cabangnya. Usaha yang menjual langsung kepada pembeli seperti ini disebut retailer (pengecer), kata benda (noun).",
+    "whyWrong": {
+      "manufacturer": "Manufacturer adalah pembuat barang, yang umumnya punya pabrik. Kalimat pertama menyebut no factory, jadi perusahaan ini bukan pembuat sepatunya.",
+      "courier": "Courier adalah kurir yang mengantar kiriman. Perusahaan ini membeli sepatu lalu melayani pembeli di cabangnya, bukan mengantar kiriman milik orang lain.",
+      "tenant": "Tenant adalah penyewa tempat. Cabangnya mungkin saja disewa, tetapi shoe tenant tidak lazim dan tidak menyebut usaha yang digambarkan di sini."
+    },
+    "context": "Di ruang rapat: seorang analis memperkenalkan sebuah perusahaan kepada timnya."
+  },
+  {
+    "concept": "vocab_shopping",
+    "format": "ERROR",
+    "diff": 975,
+    "prompt": "Mana bagian yang salah? \"There are three cashier at the checkout today.\"",
+    "options": [
+      "cashier",
+      "There are",
+      "checkout",
+      "today"
+    ],
+    "answer": "cashier",
+    "why": "Bandingkan one cashier dengan three cashiers. Kasirnya tiga orang, jadi kata bendanya perlu bentuk jamak (plural) dengan -s: There are three cashiers at the checkout today.",
+    "whyWrong": {
+      "There are": "There are dipakai untuk menyebut adanya lebih dari satu orang atau benda. Di sini jumlahnya three, jadi there are sudah benar.",
+      "checkout": "Checkout adalah tempat membayar di toko. Kasir memang bekerja di sana, jadi kata ini sudah cocok.",
+      "today": "Today berarti hari ini dan menerangkan waktunya. Letaknya di akhir kalimat sudah wajar."
+    },
+    "context": "Di supermarket: seorang penyelia mengirim pesan tentang jadwal hari ini."
+  },
+  {
+    "concept": "vocab_shopping",
+    "format": "ERROR",
+    "diff": 1060,
+    "prompt": "Mana bagian yang salah? \"These shoes are not availability in small sizes.\"",
+    "options": [
+      "availability",
+      "These",
+      "small",
+      "sizes"
+    ],
+    "answer": "availability",
+    "why": "Kalimat ini menerangkan keadaan sepatunya, yaitu tidak tersedia. Untuk itu dibutuhkan kata sifat (adjective) available. Availability adalah kata benda (noun) yang berarti ketersediaan. Jadi: These shoes are not available in small sizes.",
+    "whyWrong": {
+      "These": "These dipakai untuk benda jamak yang dekat. Kata bendanya shoes, jadi these sudah benar.",
+      "small": "Small adalah kata sifat (adjective) yang berarti kecil. Letaknya di depan sizes, kata benda yang diterangkannya, jadi sudah benar.",
+      "sizes": "Sizes berarti ukuran-ukuran. Bentuk jamaknya wajar karena ukuran kecil bisa lebih dari satu."
+    },
+    "context": "Di situs toko sepatu: seorang staf menulis keterangan produk."
+  },
+  {
+    "concept": "vocab_shopping",
+    "format": "ERROR",
+    "diff": 1145,
+    "prompt": "Mana bagian yang salah? \"Customer satisfied is important to every store.\"",
+    "options": [
+      "satisfied",
+      "important",
+      "every",
+      "store"
+    ],
+    "answer": "satisfied",
+    "why": "Yang disebut penting di sini adalah suatu hal, yaitu kepuasan pelanggan. Nama untuk hal itu adalah kata benda (noun) satisfaction. Satisfied adalah kata sifat (adjective) yang berarti puas. Jadi: Customer satisfaction is important to every store.",
+    "whyWrong": {
+      "important": "Important adalah kata sifat (adjective) yang berarti penting. Letaknya sesudah is untuk menerangkan subjeknya, jadi sudah benar.",
+      "every": "Every berarti setiap dan diikuti kata benda tunggal. Di sini ada store tanpa -s, jadi every sudah benar.",
+      "store": "Store berarti toko. Bentuk tunggalnya cocok sesudah every, jadi bagian ini sudah benar."
+    },
+    "context": "Di pelatihan karyawan baru: seorang pelatih menulis kalimat pembuka di papan."
+  },
+  {
+    "concept": "vocab_shopping",
+    "format": "ERROR",
+    "diff": 1165,
+    "prompt": "Mana bagian yang salah? \"The technician finds a defective in every new heater.\"",
+    "options": [
+      "defective",
+      "finds",
+      "every",
+      "heater"
+    ],
+    "answer": "defective",
+    "why": "Teknisi menemukan sesuatu, dan sesudah a di kalimat ini belum ada nama untuk sesuatu itu. Yang dibutuhkan adalah kata benda (noun) defect, artinya cacat pada barang. Defective adalah kata sifat (adjective), seperti pada a defective heater. Jadi: finds a defect in every new heater.",
+    "whyWrong": {
+      "finds": "Finds berarti menemukan. Akhiran -s cocok dengan the technician, satu orang yang bukan I atau you, jadi sudah benar.",
+      "every": "Every berarti setiap dan diikuti kata benda tunggal. Di sini ada heater tanpa -s, jadi every sudah benar.",
+      "heater": "Heater berarti pemanas. Bentuk tunggalnya cocok sesudah every, jadi bagian ini sudah benar."
+    },
+    "context": "Di bengkel pabrik: seorang penyelia menulis catatan pemeriksaan."
+  },
+  {
+    "concept": "vocab_shopping",
+    "format": "TYPE",
+    "diff": 1115,
+    "prompt": "Ketik satu kata benda (noun) Inggris yang berarti \"lorong di antara rak toko\" (huruf pertama a, lima huruf): My cart is too wide for this ____.",
+    "answer": "aisle",
+    "why": "Troli pembeli terlalu lebar untuk tempat yang dilewatinya. Di toko, tempat berjalan di antara rak disebut aisle. Perhatikan ejaannya: huruf s ditulis, tetapi tidak diucapkan.",
+    "context": "Di supermarket kecil: seorang pembeli meminta tolong kepada petugas."
+  },
+  {
+    "concept": "vocab_shopping",
+    "format": "REWRITE",
+    "diff": 1045,
+    "prompt": "Mana kalimat yang benar? Posisi: petugas toko meminta maaf karena pengirimannya terlambat.",
+    "options": [
+      "The clerk apologizes for the late delivery.",
+      "The clerk complains about the late delivery.",
+      "The clerk apologizes for the late refund."
+    ],
+    "answer": "The clerk apologizes for the late delivery.",
+    "why": "Ada dua hal yang perlu cocok: tindakannya dan sebabnya. Meminta maaf adalah apologize, kata kerja (verb), dan sebabnya disebut sesudah for. Pengiriman adalah delivery, kata benda (noun). Jadi: The clerk apologizes for the late delivery.",
+    "whyWrong": {
+      "The clerk complains about the late delivery.": "Complains berarti mengeluh. Kalimat ini membuat petugas menyampaikan keluhan, padahal menurut posisinya ia meminta maaf.",
+      "The clerk apologizes for the late refund.": "Refund adalah uang yang dikembalikan. Menurut posisinya, yang terlambat adalah pengiriman barang, bukan pengembalian uang."
+    },
+    "context": "Di telepon layanan pelanggan: seorang petugas berbicara dengan pembeli sofa."
+  },
+  {
+    "concept": "vocab_shopping",
+    "format": "WHY",
+    "diff": 1180,
+    "prompt": "Kenapa \"The guest complains about the room.\" memakai complains, tetapi \"The guest has a complaint about the room.\" memakai complaint?",
+    "options": [
+      "Karena complains menyatakan tindakan tamu, sedangkan complaint menamai hal yang ia punya",
+      "Karena complains dipakai untuk masalah kecil, sedangkan complaint untuk masalah besar",
+      "Karena complains berarti memuji kamar, sedangkan complaint berarti keluhan tentang kamar"
+    ],
+    "answer": "Karena complains menyatakan tindakan tamu, sedangkan complaint menamai hal yang ia punya",
+    "why": "Di kalimat pertama, complains adalah hal yang dilakukan tamu, yaitu mengeluh, jadi kelasnya kata kerja (verb). Di kalimat kedua, tindakannya sudah diisi oleh has, lalu a diikuti nama sesuatu, yaitu complaint (keluhan), kata benda (noun).",
+    "whyWrong": {
+      "Karena complains dipakai untuk masalah kecil, sedangkan complaint untuk masalah besar": "Besar kecilnya masalah tidak membedakan dua kata ini. Keduanya bisa dipakai untuk masalah kamar yang sama.",
+      "Karena complains berarti memuji kamar, sedangkan complaint berarti keluhan tentang kamar": "Complains berarti mengeluh, bukan memuji. Jadi kedua kalimat sama-sama menyampaikan bahwa tamu tidak puas dengan kamarnya."
+    },
+    "context": "Di meja depan hotel: seorang pegawai baru membandingkan dua catatan."
+  }
+]

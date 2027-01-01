@@ -1,0 +1,800 @@
+[
+  {
+    "concept": "comparison",
+    "format": "WHY",
+    "diff": 1080,
+    "prompt": "Kenapa \"This model is much lighter than the old one\" memakai much, bukan very?",
+    "options": [
+      "Karena lighter adalah bentuk perbandingan (comparative), dan penguat yang cocok untuk bentuk itu adalah much",
+      "Karena much dipakai untuk benda, sedangkan very dipakai untuk orang",
+      "Karena very dipakai untuk menguatkan kata kerja (verb), bukan sifat suatu barang"
+    ],
+    "answer": "Karena lighter adalah bentuk perbandingan (comparative), dan penguat yang cocok untuk bentuk itu adalah much",
+    "why": "Bandingkan \"very light\" dan \"much lighter\". Light masih bentuk dasar (base form), jadi very cocok. Lighter sudah bentuk perbandingan (comparative), dan selisih antara dua barang dikuatkan dengan much, far, atau a lot.",
+    "whyWrong": {
+      "Karena much dipakai untuk benda, sedangkan very dipakai untuk orang": "Pilihan very atau much tidak bergantung pada benda atau orang: \"a very light box\" dan \"a very kind guide\" sama-sama wajar.",
+      "Karena very dipakai untuk menguatkan kata kerja (verb), bukan sifat suatu barang": "Very justru biasanya menerangkan kata sifat (adjective) atau kata keterangan (adverb), misalnya very light dan very quickly, bukan kata kerja (verb)."
+    },
+    "context": "Di ruang pamer: seorang tenaga penjual membandingkan dua model koper di depan pembeli."
+  },
+  {
+    "concept": "comparison",
+    "format": "WHY",
+    "diff": 1120,
+    "prompt": "Kenapa \"This branch has fewer customers than the main office\" memakai fewer, bukan less?",
+    "options": [
+      "Karena customers adalah kata benda (noun) jamak (plural) yang bisa dihitung satu per satu",
+      "Karena customers adalah orang, dan less dipakai untuk barang",
+      "Karena kalimat ini membandingkan dua tempat, bukan tiga"
+    ],
+    "answer": "Karena customers adalah kata benda (noun) jamak (plural) yang bisa dihitung satu per satu",
+    "why": "Bandingkan \"fewer customers\" dan \"less water\". Pelanggan bisa dihitung satu, dua, tiga, jadi dipakai fewer. Air tidak dihitung satu per satu, jadi dipakai less. Fewer adalah bentuk perbandingan (comparative) dari few, sedangkan less dari little.",
+    "whyWrong": {
+      "Karena customers adalah orang, dan less dipakai untuk barang": "Yang menentukan bukan orang atau barang: kita juga menulis fewer chairs dan fewer boxes, padahal keduanya barang.",
+      "Karena kalimat ini membandingkan dua tempat, bukan tiga": "Jumlah tempat yang dibandingkan menjelaskan adanya than, bukan pilihan antara fewer dan less; keduanya sama-sama bisa diikuti than."
+    },
+    "context": "Di kantor cabang bank: seorang penyelia menulis ringkasan kunjungan bulanan."
+  },
+  {
+    "concept": "comparison",
+    "format": "WHY",
+    "diff": 1150,
+    "prompt": "Kenapa ada kata those di \"Our prices are lower than those of our rivals\"?",
+    "options": [
+      "Karena those menggantikan prices, supaya harga dibandingkan dengan harga",
+      "Karena those menunjuk rivals yang jaraknya jauh dari pembicara",
+      "Karena sesudah than harus ada kata penunjuk seperti those"
+    ],
+    "answer": "Karena those menggantikan prices, supaya harga dibandingkan dengan harga",
+    "why": "Kalau ditulis \"lower than our rivals\", yang dibandingkan menjadi harga dengan perusahaan. Padahal maksudnya harga dengan harga. Those adalah kata ganti (pronoun) yang mewakili the prices, jadi kata prices tidak perlu diulang.",
+    "whyWrong": {
+      "Karena those menunjuk rivals yang jaraknya jauh dari pembicara": "Those memang bisa menunjuk benda yang jauh, misalnya those boxes over there, tetapi kalimat ini tidak membicarakan jarak. Those juga tidak menempel pada rivals: di antaranya ada of our, dan of our rivals menerangkan milik siapa.",
+      "Karena sesudah than harus ada kata penunjuk seperti those": "Than tidak menuntut kata penunjuk: \"lower than last year\" dan \"lower than the market price\" sudah lengkap."
+    },
+    "context": "Di rapat pemasaran: tim memeriksa kalimat untuk brosur baru."
+  },
+  {
+    "concept": "comparison",
+    "format": "WHY",
+    "diff": 1170,
+    "prompt": "Kenapa kata the muncul dua kali di \"The sooner we start, the sooner we finish\"?",
+    "options": [
+      "Karena pola the + bentuk perbandingan (comparative) yang berpasangan menyatakan dua hal yang berubah bersama",
+      "Karena sooner di kalimat ini adalah bentuk paling (superlative)",
+      "Karena start dan finish di kalimat ini adalah kata benda (noun) yang butuh the"
+    ],
+    "answer": "Karena pola the + bentuk perbandingan (comparative) yang berpasangan menyatakan dua hal yang berubah bersama",
+    "why": "Kalimat ini berarti \"makin cepat kita mulai, makin cepat kita selesai\". Perubahan di bagian pertama diikuti perubahan di bagian kedua. Bahasa Inggris menandai hubungan makin ... makin ... dengan the + bentuk perbandingan (comparative) di kedua bagian.",
+    "whyWrong": {
+      "Karena sooner di kalimat ini adalah bentuk paling (superlative)": "Bentuk paling (superlative) dari soon adalah soonest. Akhiran -er pada sooner menandai bentuk lain, dan kalimat ini tidak memilih satu dari sebuah kelompok.",
+      "Karena start dan finish di kalimat ini adalah kata benda (noun) yang butuh the": "Start dan finish di sini adalah kata kerja (verb), terlihat dari we tepat di depannya. Lagi pula, the berdiri di depan sooner, bukan di depan start atau finish."
+    },
+    "context": "Di gudang: kepala regu berbicara kepada timnya sebelum menghitung stok."
+  },
+  {
+    "concept": "comparison",
+    "format": "WHY",
+    "diff": 1100,
+    "prompt": "Kenapa \"The soup smells good\" memakai good, bukan well?",
+    "options": [
+      "Karena good menerangkan sifat the soup, dan smells di sini menghubungkan keduanya",
+      "Karena good adalah kata keterangan (adverb) dan menerangkan cara sup mencium",
+      "Karena well tidak bisa dipakai bersama makanan atau minuman"
+    ],
+    "answer": "Karena good menerangkan sifat the soup, dan smells di sini menghubungkan keduanya",
+    "why": "Bandingkan \"The chef cooks well\" dan \"The soup smells good\". Di kalimat pertama, well menerangkan cara koki memasak. Di kalimat kedua, supnya tidak melakukan apa-apa; good menggambarkan supnya. Smells di sini adalah kata kerja penghubung (linking verb), mirip is, jadi sesudahnya dipakai kata sifat (adjective).",
+    "whyWrong": {
+      "Karena good adalah kata keterangan (adverb) dan menerangkan cara sup mencium": "Good umumnya kata sifat (adjective), bukan kata keterangan (adverb), dan sup tidak sedang mencium apa pun.",
+      "Karena well tidak bisa dipakai bersama makanan atau minuman": "Well bisa muncul di kalimat tentang makanan, misalnya \"This cake sells well\". Jenis bendanya bukan penentu."
+    },
+    "context": "Di dapur restoran hotel: dua pegawai baru membahas kalimat dari buku panduan."
+  },
+  {
+    "concept": "comparison",
+    "format": "WHY",
+    "diff": 1060,
+    "prompt": "Kenapa employees berakhiran -s di \"She is one of the most reliable employees here\"?",
+    "options": [
+      "Karena one of berarti satu dari sebuah kelompok, dan kelompok itu berisi beberapa orang",
+      "Karena bentuk paling (superlative) seperti the most reliable membuat kata benda (noun) sesudahnya berakhiran -s",
+      "Karena akhiran -s menandai milik, yaitu tempat kerja para pegawai"
+    ],
+    "answer": "Karena one of berarti satu dari sebuah kelompok, dan kelompok itu berisi beberapa orang",
+    "why": "Bandingkan \"the most reliable employee\" dan \"one of the most reliable employees\". Yang pertama menunjuk satu orang saja. Yang kedua mengambil satu orang dari beberapa yang sama-sama sangat andal, jadi kata benda (noun) sesudah bentuk paling (superlative) berbentuk jamak (plural).",
+    "whyWrong": {
+      "Karena bentuk paling (superlative) seperti the most reliable membuat kata benda (noun) sesudahnya berakhiran -s": "Bentuk paling (superlative) tidak mengubah jumlah kata benda (noun): \"the most reliable employee\" tanpa -s juga benar bila orangnya satu.",
+      "Karena akhiran -s menandai milik, yaitu tempat kerja para pegawai": "Tanda milik ditulis dengan apostrof, misalnya employee's. Di sini tidak ada apostrof dan tidak ada benda yang dimiliki."
+    },
+    "context": "Di kantor personalia: seorang manajer menulis surat rekomendasi."
+  },
+  {
+    "concept": "comparison",
+    "format": "WHY",
+    "diff": 1150,
+    "prompt": "Kenapa \"The new scale is highly accurate\" memakai highly, bukan high?",
+    "options": [
+      "Karena kata sebelum accurate harus kata keterangan (adverb) yang berarti \"sangat\"",
+      "Karena highly adalah bentuk perbandingan (comparative) dari high",
+      "Karena timbangan itu diletakkan di tempat yang tinggi"
+    ],
+    "answer": "Karena kata sebelum accurate harus kata keterangan (adverb) yang berarti \"sangat\"",
+    "why": "Bandingkan \"a high shelf\" dan \"highly accurate\". High menggambarkan tinggi rak. Highly tidak bicara soal tinggi; artinya \"sangat\" dan ia menguatkan accurate. Kata yang menerangkan kata sifat (adjective) adalah kata keterangan (adverb), jadi highly.",
+    "whyWrong": {
+      "Karena highly adalah bentuk perbandingan (comparative) dari high": "Bentuk perbandingan (comparative) dari high adalah higher. Akhiran -ly tidak membentuk perbandingan.",
+      "Karena timbangan itu diletakkan di tempat yang tinggi": "Letak barang tidak disebut di kalimat ini, dan highly umumnya tidak dipakai untuk ketinggian tempat."
+    },
+    "context": "Di laboratorium pabrik makanan: petugas mutu membaca ulasan alat baru."
+  },
+  {
+    "concept": "comparison",
+    "format": "WHY",
+    "diff": 1110,
+    "prompt": "Kenapa kita menulis \"more quickly\", bukan \"quicklier\"?",
+    "options": [
+      "Karena kata keterangan (adverb) yang dibentuk dengan -ly umumnya memakai more untuk perbandingan",
+      "Karena quickly adalah kata sifat (adjective) yang terdiri dari tiga suku kata",
+      "Karena more dipakai bila kalimatnya membicarakan mesin, bukan orang"
+    ],
+    "answer": "Karena kata keterangan (adverb) yang dibentuk dengan -ly umumnya memakai more untuk perbandingan",
+    "why": "Bandingkan \"quick, quicker\" dan \"quickly, more quickly\". Quick pendek, jadi bisa ditambah -er. Quickly sudah membawa akhiran -ly, dan kata seperti itu umumnya tidak ditambah -er lagi. Bentuk perbandingan (comparative) dibuat dengan kata terpisah di depannya.",
+    "whyWrong": {
+      "Karena quickly adalah kata sifat (adjective) yang terdiri dari tiga suku kata": "Quickly terdiri dari dua suku kata, quick-ly, dan ia kata keterangan (adverb), bukan kata sifat (adjective).",
+      "Karena more dipakai bila kalimatnya membicarakan mesin, bukan orang": "Pelaku di kalimat tidak memengaruhi bentuknya: orang dan mesin sama-sama bisa work faster atau work more quickly."
+    },
+    "context": "Di pelatihan surat bisnis: peserta memperbaiki kalimat tentang kecepatan layanan."
+  },
+  {
+    "concept": "comparison",
+    "format": "WHY",
+    "diff": 1180,
+    "prompt": "Apa perbedaan late dan lately di \"The bus is late\" dan \"The bus is often full lately\"?",
+    "options": [
+      "Late berarti terlambat, sedangkan lately berarti akhir-akhir ini",
+      "Late dipakai untuk bus, sedangkan lately dipakai untuk penumpang",
+      "Late berarti sedikit terlambat, sedangkan lately berarti sangat terlambat"
+    ],
+    "answer": "Late berarti terlambat, sedangkan lately berarti akhir-akhir ini",
+    "why": "Kalimat pertama bicara soal jadwal: bus datang lewat dari waktunya. Kalimat kedua bicara soal keadaan belakangan ini. Walau mirip, lately bukan kata keterangan (adverb) yang berarti \"dengan terlambat\". Untuk arti itu, kata keterangan-nya tetap late, misalnya \"The bus arrives late\".",
+    "whyWrong": {
+      "Late dipakai untuk bus, sedangkan lately dipakai untuk penumpang": "Di kedua kalimat, subjek (subject) yang dibicarakan sama, yaitu the bus. Tidak ada penumpang yang disebut.",
+      "Late berarti sedikit terlambat, sedangkan lately berarti sangat terlambat": "Akhiran -ly tidak menambah tingkat keterlambatan. Di kalimat kedua yang dibicarakan adalah bus yang penuh, bukan jadwalnya."
+    },
+    "context": "Di halte dekat kawasan perkantoran: dua pegawai membahas angkutan pagi."
+  },
+  {
+    "concept": "comparison",
+    "format": "WHY",
+    "diff": 1200,
+    "prompt": "Kenapa \"Room B is the larger of the two rooms\" memakai the larger?",
+    "options": [
+      "Karena pilihannya dua, dan the menunjuk satu ruang tertentu di antara keduanya",
+      "Karena larger adalah bentuk paling (superlative) dari large",
+      "Karena rooms berbentuk jamak (plural), jadi kata sifat (adjective) di depannya butuh the"
+    ],
+    "answer": "Karena pilihannya dua, dan the menunjuk satu ruang tertentu di antara keduanya",
+    "why": "Biasanya bentuk perbandingan (comparative) muncul dengan than: \"Room B is larger than Room A\". Tetapi di sini kalimat memilih satu dari dua ruang: \"yang lebih besar dari keduanya\". Karena menunjuk satu ruang yang pasti, dipakai the, dan karena anggotanya dua, bentuknya tetap larger.",
+    "whyWrong": {
+      "Karena larger adalah bentuk paling (superlative) dari large": "Bentuk paling (superlative) dari large berakhiran -est, bukan -er, dan umumnya dipakai untuk tiga hal atau lebih.",
+      "Karena rooms berbentuk jamak (plural), jadi kata sifat (adjective) di depannya butuh the": "Kata sifat (adjective) di depan kata benda (noun) jamak (plural) tidak menuntut the, misalnya \"Large rooms are expensive\"."
+    },
+    "context": "Di pusat konferensi: panitia memilih tempat untuk lokakarya."
+  },
+  {
+    "concept": "comparison",
+    "format": "WHY",
+    "diff": 1130,
+    "prompt": "Apa perbedaan \"The crate is very heavy\" dan \"The crate is too heavy to lift\"?",
+    "options": [
+      "Very menguatkan sifat berat, sedangkan too berarti beratnya melewati batas untuk diangkat",
+      "Very dipakai untuk barang kecil, sedangkan too dipakai untuk barang besar",
+      "Tidak ada perbedaan arti; too adalah bentuk santai dari very"
+    ],
+    "answer": "Very menguatkan sifat berat, sedangkan too berarti beratnya melewati batas untuk diangkat",
+    "why": "Peti yang very heavy masih mungkin diangkat dengan usaha. Peti yang too heavy to lift tidak bisa diangkat. Keduanya kata keterangan (adverb) yang berdiri di depan kata sifat (adjective), tetapi too membawa makna \"terlalu\", dan to lift menyebut hal yang tidak bisa dilakukan.",
+    "whyWrong": {
+      "Very dipakai untuk barang kecil, sedangkan too dipakai untuk barang besar": "Kedua kalimat membicarakan peti yang sama, jadi ukuran barang tidak menjelaskan perbedaannya.",
+      "Tidak ada perbedaan arti; too adalah bentuk santai dari very": "Dalam kalimat kedua, pekerja tidak bisa mengangkat petinya. Kalimat pertama tidak mengatakan hal itu, jadi artinya berbeda."
+    },
+    "context": "Di area bongkar muat: seorang pengawas menjelaskan catatan keselamatan."
+  },
+  {
+    "concept": "comparison",
+    "format": "WHY",
+    "diff": 1000,
+    "prompt": "Kenapa heavy ditulis heavier, bukan \"heavyer\", di \"This box is heavier than that one\"?",
+    "options": [
+      "Karena y sesudah konsonan berubah menjadi i sebelum -er",
+      "Karena huruf i menandai bahwa kata itu kata keterangan (adverb)",
+      "Karena than mengubah huruf terakhir kata sifat (adjective) di depannya"
+    ],
+    "answer": "Karena y sesudah konsonan berubah menjadi i sebelum -er",
+    "why": "Lihat akhir katanya: heav-y. Huruf sebelum y adalah v, sebuah konsonan. Dalam pola ini y diganti i, lalu ditambah -er. Easy menjadi easier dan busy menjadi busier dengan cara yang sama. Hasilnya bentuk perbandingan (comparative).",
+    "whyWrong": {
+      "Karena huruf i menandai bahwa kata itu kata keterangan (adverb)": "Heavier di kalimat ini menggambarkan the box, sebuah kata benda (noun), jadi ia kata sifat (adjective). Huruf i tidak menandai jenis kata.",
+      "Karena than mengubah huruf terakhir kata sifat (adjective) di depannya": "Than tidak mengubah ejaan: slow di depan than cukup menjadi slower, tanpa huruf yang diganti."
+    },
+    "context": "Di ruang surat perusahaan: seorang magang memeriksa ejaan pada label paket."
+  },
+  {
+    "concept": "comparison",
+    "format": "REWRITE",
+    "diff": 1160,
+    "prompt": "Mana kalimat yang benar? Posisi: menulis perbandingan kursi di dua gedung pertemuan",
+    "options": [
+      "The seats in this hall are more comfortable than those in the old hall.",
+      "The seats in this hall are more comfortable than that in the old hall.",
+      "The seats in this hall are more comfortable as those in the old hall."
+    ],
+    "answer": "The seats in this hall are more comfortable than those in the old hall.",
+    "why": "Yang dibandingkan adalah kursi dengan kursi. Seats berbentuk jamak (plural), jadi kata ganti (pronoun) yang mewakilinya adalah those. More comfortable adalah bentuk perbandingan (comparative) dan berpasangan dengan than.",
+    "whyWrong": {
+      "The seats in this hall are more comfortable than that in the old hall.": "That mewakili kata benda (noun) tunggal (singular), padahal yang diwakili di sini adalah seats, yang berbentuk jamak (plural).",
+      "The seats in this hall are more comfortable as those in the old hall.": "More comfortable adalah bentuk perbandingan (comparative), dan bentuk itu tidak disambung dengan as."
+    },
+    "context": "Di gedung pertemuan: pengelola menulis laporan tentang fasilitas."
+  },
+  {
+    "concept": "comparison",
+    "format": "REWRITE",
+    "diff": 1170,
+    "prompt": "Mana kalimat yang benar? Posisi: menjelaskan harga tiket rombongan",
+    "options": [
+      "The bigger the group is, the cheaper the ticket is.",
+      "The bigger the group is, the ticket is cheaper.",
+      "Bigger the group is, cheaper the ticket is."
+    ],
+    "answer": "The bigger the group is, the cheaper the ticket is.",
+    "why": "Artinya \"makin besar rombongannya, makin murah tiketnya\". Kedua bagian dibuka dengan the + bentuk perbandingan (comparative): the bigger dan the cheaper.",
+    "whyWrong": {
+      "The bigger the group is, the ticket is cheaper.": "Bagian pertama sudah membuka pola berpasangan, tetapi bagian kedua dimulai dengan the ticket, jadi pasangannya putus.",
+      "Bigger the group is, cheaper the ticket is.": "Kedua bentuk perbandingan (comparative) berdiri tanpa the di depannya, jadi hubungan \"makin ... makin ...\" tidak terbentuk."
+    },
+    "context": "Di loket museum: petugas menjawab pertanyaan pemandu wisata."
+  },
+  {
+    "concept": "comparison",
+    "format": "REWRITE",
+    "diff": 1060,
+    "prompt": "Mana kalimat yang benar? Posisi: memperkenalkan sebuah bandara dalam brosur",
+    "options": [
+      "This is one of the busiest airports in Asia.",
+      "This is one of the busiest airport in Asia.",
+      "This is one of busiest airports in Asia."
+    ],
+    "answer": "This is one of the busiest airports in Asia.",
+    "why": "One of mengambil satu dari sebuah kelompok, jadi kata benda (noun) sesudahnya jamak (plural): airports. Bentuk paling (superlative) busiest didahului the.",
+    "whyWrong": {
+      "This is one of the busiest airport in Asia.": "Airport berbentuk tunggal (singular), padahal one of menuntut kelompok yang berisi lebih dari satu bandara.",
+      "This is one of busiest airports in Asia.": "Bentuk paling (superlative) busiest di sini berdiri tanpa the, jadi kelompok yang dimaksud tidak ditunjuk dengan benar."
+    },
+    "context": "Di kantor biro perjalanan: penulis brosur memeriksa halaman pertama."
+  },
+  {
+    "concept": "comparison",
+    "format": "REWRITE",
+    "diff": 1130,
+    "prompt": "Mana kalimat yang benar? Posisi: membandingkan tarif kamar di dua lokasi",
+    "options": [
+      "Rooms downtown cost twice as much as rooms in the suburbs.",
+      "Rooms downtown cost twice as more as rooms in the suburbs.",
+      "Rooms downtown cost twice much as rooms in the suburbs."
+    ],
+    "answer": "Rooms downtown cost twice as much as rooms in the suburbs.",
+    "why": "Untuk menyebut kelipatan, letakkan twice di depan pola as ... as: twice as much as. Di tengah pola itu dipakai bentuk dasar (base form), yaitu much.",
+    "whyWrong": {
+      "Rooms downtown cost twice as more as rooms in the suburbs.": "More adalah bentuk perbandingan (comparative), dan bentuk itu tidak muat di antara as dan as.",
+      "Rooms downtown cost twice much as rooms in the suburbs.": "Pola kesetaraan butuh dua as. Di kalimat ini as yang pertama hilang."
+    },
+    "context": "Di meja informasi turis: petugas menjelaskan daftar harga hotel."
+  },
+  {
+    "concept": "comparison",
+    "format": "REWRITE",
+    "diff": 1050,
+    "prompt": "Mana kalimat yang benar? Posisi: membandingkan kursi baru dan kursi lama",
+    "options": [
+      "The new chairs are not as heavy as the old ones.",
+      "The new chairs are not as heavier as the old ones.",
+      "The new chairs are not as heavy than the old ones."
+    ],
+    "answer": "The new chairs are not as heavy as the old ones.",
+    "why": "Not as ... as berarti \"tidak se-... itu\". Di tengahnya dipakai bentuk dasar (base form), yaitu heavy, dan polanya ditutup dengan as.",
+    "whyWrong": {
+      "The new chairs are not as heavier as the old ones.": "Heavier adalah bentuk perbandingan (comparative), padahal kata di antara as dan as tidak diubah.",
+      "The new chairs are not as heavy than the old ones.": "Than berpasangan dengan bentuk perbandingan (comparative). Pola yang dibuka dengan as tidak ditutup dengan than."
+    },
+    "context": "Di ruang rapat: staf perlengkapan mencoba perabot yang baru tiba."
+  },
+  {
+    "concept": "comparison",
+    "format": "REWRITE",
+    "diff": 1070,
+    "prompt": "Mana kalimat yang benar? Posisi: membandingkan dua jadwal tur",
+    "options": [
+      "The evening tour is less crowded than the morning tour.",
+      "The evening tour is less crowded as the morning tour.",
+      "The evening tour is lesser crowded than the morning tour."
+    ],
+    "answer": "The evening tour is less crowded than the morning tour.",
+    "why": "Less adalah kebalikan more: less crowded berarti \"tidak seramai\". Seperti more, less diikuti kata sifat (adjective) yang tidak diubah, lalu than.",
+    "whyWrong": {
+      "The evening tour is less crowded as the morning tour.": "Less crowded adalah bentuk perbandingan (comparative), dan bentuk itu tidak disambung dengan as.",
+      "The evening tour is lesser crowded than the morning tour.": "Lesser umumnya dipakai di depan kata benda (noun), misalnya a lesser problem, bukan untuk menerangkan kata sifat (adjective) crowded."
+    },
+    "context": "Di kantor wisata kota: pemandu memberi saran kepada pengunjung."
+  },
+  {
+    "concept": "comparison",
+    "format": "REWRITE",
+    "diff": 1090,
+    "prompt": "Mana kalimat yang benar? Posisi: menilai ukuran ruang konferensi",
+    "options": [
+      "The conference room is not large enough for forty guests.",
+      "The conference room is not enough large for forty guests.",
+      "The conference room is not large too for forty guests."
+    ],
+    "answer": "The conference room is not large enough for forty guests.",
+    "why": "Enough berdiri sesudah kata sifat (adjective) yang diterangkannya: large enough. Ini berbeda dari very dan too, yang berdiri di depannya.",
+    "whyWrong": {
+      "The conference room is not enough large for forty guests.": "Enough diletakkan di depan kata sifat (adjective) large, padahal posisinya bukan di situ.",
+      "The conference room is not large too for forty guests.": "Too yang berarti \"terlalu\" berdiri di depan kata sifat (adjective), bukan sesudah large."
+    },
+    "context": "Di hotel: koordinator acara meninjau tempat bersama klien."
+  },
+  {
+    "concept": "comparison",
+    "format": "REWRITE",
+    "diff": 1150,
+    "prompt": "Mana kalimat yang benar? Posisi: membandingkan kebiasaan kerja dua kelompok pegawai",
+    "options": [
+      "The technicians inspect the machines more frequently than the operators do.",
+      "The technicians inspect the machines more frequent than the operators do.",
+      "The technicians inspect the machines frequentlier than the operators do."
+    ],
+    "answer": "The technicians inspect the machines more frequently than the operators do.",
+    "why": "Yang diterangkan adalah kata kerja (verb) inspect, jadi dipakai kata keterangan (adverb) frequently. Kata berakhiran -ly ini membentuk bentuk perbandingan (comparative) dengan more.",
+    "whyWrong": {
+      "The technicians inspect the machines more frequent than the operators do.": "Frequent adalah kata sifat (adjective), padahal kata ini menerangkan seberapa sering mereka inspect, sebuah kata kerja (verb).",
+      "The technicians inspect the machines frequentlier than the operators do.": "Kata yang sudah berakhiran -ly umumnya tidak ditambah -er, jadi frequentlier bukan bentuk yang dipakai."
+    },
+    "context": "Di pabrik: manajer produksi menulis catatan perawatan."
+  },
+  {
+    "concept": "comparison",
+    "format": "REWRITE",
+    "diff": 1080,
+    "prompt": "Mana kalimat yang benar? Posisi: membandingkan pencahayaan di dua area gedung",
+    "options": [
+      "The lobby is much brighter than the hallway.",
+      "The lobby is very brighter than the hallway.",
+      "The lobby is more brighter than the hallway."
+    ],
+    "answer": "The lobby is much brighter than the hallway.",
+    "why": "Brighter sudah bentuk perbandingan (comparative). Untuk mengatakan selisihnya besar, dipakai much di depannya.",
+    "whyWrong": {
+      "The lobby is very brighter than the hallway.": "Very umumnya menguatkan bentuk dasar (base form) seperti bright, bukan kata yang sudah berakhiran -er.",
+      "The lobby is more brighter than the hallway.": "More dan -er sama-sama menandai bentuk perbandingan (comparative), jadi tandanya dobel."
+    },
+    "context": "Di gedung kantor: petugas pemeliharaan mencatat kondisi lampu."
+  },
+  {
+    "concept": "comparison",
+    "format": "ERROR",
+    "diff": 1130,
+    "prompt": "Mana bagian yang salah? \"The sofa in the lobby feels softly and looks modern.\"",
+    "options": [
+      "softly",
+      "The sofa",
+      "in the lobby",
+      "modern"
+    ],
+    "answer": "softly",
+    "why": "Feels di sini adalah kata kerja penghubung (linking verb): ia menghubungkan the sofa dengan sifatnya. Yang digambarkan adalah sofanya, bukan cara merasa, jadi dipakai kata sifat (adjective) soft, sejajar dengan modern.",
+    "whyWrong": {
+      "The sofa": "Bagian ini benar: the sofa adalah subjek (subject) tunggal (singular) yang cocok dengan feels dan looks.",
+      "in the lobby": "Bagian ini benar: in adalah kata depan (preposition) yang wajar untuk letak di dalam lobi.",
+      "modern": "Bagian ini benar: modern adalah kata sifat (adjective) yang menggambarkan sofa sesudah looks."
+    },
+    "context": "Di hotel: seorang desainer menulis catatan tentang perabot."
+  },
+  {
+    "concept": "comparison",
+    "format": "ERROR",
+    "diff": 1070,
+    "prompt": "Mana bagian yang salah? \"The alarm in this building is extreme loud at night.\"",
+    "options": [
+      "extreme",
+      "The alarm",
+      "in this building",
+      "at night"
+    ],
+    "answer": "extreme",
+    "why": "Yang diterangkan adalah loud, sebuah kata sifat (adjective). Kata yang menerangkan kata sifat adalah kata keterangan (adverb), jadi extremely loud. Extreme sendiri biasanya menerangkan kata benda (noun), misalnya extreme heat.",
+    "whyWrong": {
+      "The alarm": "Bagian ini benar: the alarm adalah subjek (subject) tunggal (singular) yang cocok dengan is.",
+      "in this building": "Bagian ini benar: frasa ini menunjukkan letak alarm dengan kata depan (preposition) in.",
+      "at night": "Bagian ini benar: at night adalah ungkapan waktu yang lazim."
+    },
+    "context": "Di apartemen dinas: penghuni menulis pesan kepada pengelola gedung."
+  },
+  {
+    "concept": "comparison",
+    "format": "ERROR",
+    "diff": 1000,
+    "prompt": "Mana bagian yang salah? \"Of all our products, this lamp is the popularest.\"",
+    "options": [
+      "the popularest",
+      "Of all our products",
+      "this lamp",
+      "is"
+    ],
+    "answer": "the popularest",
+    "why": "Popular terdiri dari tiga suku kata, po-pu-lar. Kata sifat (adjective) sepanjang itu umumnya tidak ditambah -est, tetapi memakai the most: the most popular. Itulah bentuk paling (superlative)-nya.",
+    "whyWrong": {
+      "Of all our products": "Bagian ini benar: of all menyebut kelompok pembandingnya, dan products berbentuk jamak (plural).",
+      "this lamp": "Bagian ini benar: this cocok dengan lamp yang tunggal (singular).",
+      "is": "Bagian ini benar: is cocok dengan subjek (subject) tunggal (singular) this lamp."
+    },
+    "context": "Di toko perabot: seorang pegawai menyiapkan label untuk etalase."
+  },
+  {
+    "concept": "comparison",
+    "format": "ERROR",
+    "diff": 1180,
+    "prompt": "Mana bagian yang salah? \"City buses usually arrive lately on snowy days.\"",
+    "options": [
+      "lately",
+      "City buses",
+      "usually",
+      "on snowy days"
+    ],
+    "answer": "lately",
+    "why": "Lately berarti \"akhir-akhir ini\", bukan \"dengan terlambat\". Untuk bus yang datang lewat jadwal, kata keterangan (adverb)-nya adalah late: arrive late. Late punya bentuk yang sama sebagai kata sifat (adjective) dan kata keterangan.",
+    "whyWrong": {
+      "City buses": "Bagian ini benar: buses berbentuk jamak (plural) dan cocok dengan arrive.",
+      "usually": "Bagian ini benar: usually adalah kata keterangan (adverb) frekuensi yang berdiri sebelum kata kerja (verb) utama.",
+      "on snowy days": "Bagian ini benar: on dipakai di depan days, dan snowy menerangkan kata benda (noun) itu."
+    },
+    "context": "Di kantor transportasi kota: petugas menyiapkan pengumuman untuk musim dingin."
+  },
+  {
+    "concept": "comparison",
+    "format": "ERROR",
+    "diff": 1000,
+    "prompt": "Mana bagian yang salah? \"The express train runs more fast than the local train.\"",
+    "options": [
+      "more fast",
+      "The express train",
+      "runs",
+      "than"
+    ],
+    "answer": "more fast",
+    "why": "Fast satu suku kata, jadi bentuk perbandingan (comparative)-nya memakai akhiran -er: faster. Bentuk faster juga dipakai ketika fast menerangkan kata kerja (verb) runs.",
+    "whyWrong": {
+      "The express train": "Bagian ini benar: subjek (subject) ini tunggal (singular) dan cocok dengan runs.",
+      "runs": "Bagian ini benar: akhiran -s pada kata kerja (verb) ini cocok dengan the express train.",
+      "than": "Bagian ini benar: than menghubungkan dua hal yang dibandingkan."
+    },
+    "context": "Di stasiun: petugas menjelaskan pilihan kereta kepada penumpang."
+  },
+  {
+    "concept": "comparison",
+    "format": "ERROR",
+    "diff": 970,
+    "prompt": "Mana bagian yang salah? \"The phone signal on this floor is badder than the signal downstairs.\"",
+    "options": [
+      "badder",
+      "The phone signal",
+      "on this floor",
+      "than"
+    ],
+    "answer": "badder",
+    "why": "Bad termasuk kata sifat (adjective) yang bentuk perbandingan (comparative)-nya tidak beraturan. Bukan ditambah -er, katanya berganti menjadi worse. Good juga begitu: ia berganti menjadi better.",
+    "whyWrong": {
+      "The phone signal": "Bagian ini benar: subjek (subject) ini tunggal (singular) dan cocok dengan is.",
+      "on this floor": "Bagian ini benar: untuk lantai gedung, kata depan (preposition) yang lazim adalah on.",
+      "than": "Bagian ini benar: than menghubungkan sinyal di dua lantai yang dibandingkan."
+    },
+    "context": "Di gedung kantor: pegawai melapor kepada bagian teknologi."
+  },
+  {
+    "concept": "comparison",
+    "format": "ERROR",
+    "diff": 1160,
+    "prompt": "Mana bagian yang salah? \"Our tour guides are high trained and very friendly.\"",
+    "options": [
+      "high",
+      "Our tour guides",
+      "very",
+      "friendly"
+    ],
+    "answer": "high",
+    "why": "Trained menggambarkan para pemandu, dan kata yang menguatkannya harus kata keterangan (adverb). Highly berarti \"sangat\": highly trained. High biasanya bicara soal ketinggian, misalnya a high wall.",
+    "whyWrong": {
+      "Our tour guides": "Bagian ini benar: guides berbentuk jamak (plural) dan cocok dengan are.",
+      "very": "Bagian ini benar: very adalah kata keterangan (adverb) yang menguatkan friendly.",
+      "friendly": "Bagian ini benar: walau berakhiran -ly, friendly adalah kata sifat (adjective) yang menggambarkan orang."
+    },
+    "context": "Di agen perjalanan: penulis iklan memeriksa teks situs web."
+  },
+  {
+    "concept": "comparison",
+    "format": "MCQ",
+    "diff": 1090,
+    "prompt": "The express bus is ____ more comfortable than the local bus.",
+    "options": [
+      "much",
+      "very",
+      "too",
+      "so"
+    ],
+    "answer": "much",
+    "why": "More comfortable sudah bentuk perbandingan (comparative). Untuk mengatakan selisihnya besar, dipakai much: much more comfortable.",
+    "whyWrong": {
+      "very": "Very umumnya menguatkan bentuk dasar (base form), misalnya very comfortable. Di sini sesudah titik kosong sudah ada more.",
+      "too": "Too berarti \"terlalu\" dan berdiri di depan bentuk dasar (base form), misalnya too small, bukan di depan more comfortable than.",
+      "so": "So menguatkan bentuk dasar (base form), misalnya so comfortable, dan tidak dipasang di depan more comfortable than."
+    },
+    "context": "Di terminal: petugas membantu penumpang memilih bus."
+  },
+  {
+    "concept": "comparison",
+    "format": "MCQ",
+    "diff": 1130,
+    "prompt": "Salaries at this firm are higher than ____ at my old firm.",
+    "options": [
+      "those",
+      "that",
+      "them",
+      "they"
+    ],
+    "answer": "those",
+    "why": "Gaji dibandingkan dengan gaji. Supaya salaries tidak diulang, dipakai kata ganti (pronoun). Karena salaries berbentuk jamak (plural), penggantinya those.",
+    "whyWrong": {
+      "that": "That mewakili kata benda (noun) tunggal (singular), padahal yang digantikan, salaries, berbentuk jamak (plural).",
+      "them": "Them mengganti orang atau benda secara utuh dan umumnya tidak diikuti keterangan seperti at my old firm.",
+      "they": "They berperan sebagai subjek (subject) dan butuh kata kerja (verb) sesudahnya, tetapi di sini tidak ada."
+    },
+    "context": "Di pameran kerja: dua pelamar mengobrol tentang perusahaan peserta."
+  },
+  {
+    "concept": "comparison",
+    "format": "MCQ",
+    "diff": 1170,
+    "prompt": "The weight of the steel frame is greater than ____ of the wooden frame.",
+    "options": [
+      "that",
+      "those",
+      "it",
+      "this"
+    ],
+    "answer": "that",
+    "why": "Berat dibandingkan dengan berat. Kata ganti (pronoun) yang mewakili the weight, sebuah kata benda (noun) tunggal (singular), adalah that: that of the wooden frame.",
+    "whyWrong": {
+      "those": "Those mewakili kata benda (noun) jamak (plural), padahal the weight berbentuk tunggal (singular).",
+      "it": "It berdiri sendiri dan tidak diikuti keterangan seperti of the wooden frame.",
+      "this": "This menunjuk sesuatu yang dekat, dan umumnya tidak dipakai untuk mewakili kata benda (noun) yang diikuti frasa of."
+    },
+    "context": "Di pabrik mebel: insinyur membaca hasil pengukuran."
+  },
+  {
+    "concept": "comparison",
+    "format": "MCQ",
+    "diff": 1220,
+    "prompt": "The more carefully you plan, ____ mistakes you make.",
+    "options": [
+      "the fewer",
+      "fewer",
+      "the few",
+      "the fewest"
+    ],
+    "answer": "the fewer",
+    "why": "Bagian pertama dibuka dengan the more, jadi bagian kedua juga butuh the + bentuk perbandingan (comparative). Bentuk perbandingan dari few adalah fewer: makin teliti merencanakan, makin sedikit kesalahan.",
+    "whyWrong": {
+      "fewer": "Kata ini berdiri tanpa the, jadi tidak membentuk pasangan dengan the more di awal kalimat.",
+      "the few": "Few adalah bentuk dasar (base form). Pola \"makin ... makin ...\" tidak memakai bentuk itu di bagian kedua.",
+      "the fewest": "Fewest adalah bentuk paling (superlative). Bentuk itu tidak berpasangan dengan the more carefully di bagian pertama."
+    },
+    "context": "Di pelatihan manajemen proyek: seorang pelatih memberi nasihat kepada peserta."
+  },
+  {
+    "concept": "comparison",
+    "format": "MCQ",
+    "diff": 1110,
+    "prompt": "Please answer customer e-mails as ____ as possible.",
+    "options": [
+      "promptly",
+      "prompt",
+      "more promptly",
+      "promptness"
+    ],
+    "answer": "promptly",
+    "why": "Kata di titik kosong menerangkan cara menjawab, yaitu kata kerja (verb) answer, jadi dibutuhkan kata keterangan (adverb): promptly. Pola as ... as memakai bentuk dasar (base form), tanpa more.",
+    "whyWrong": {
+      "prompt": "Prompt di sini terbaca sebagai kata sifat (adjective), padahal yang diterangkan adalah kata kerja (verb) answer.",
+      "more promptly": "More promptly adalah bentuk perbandingan (comparative), dan bentuk itu tidak masuk ke dalam pola as ... as.",
+      "promptness": "Promptness adalah kata benda (noun), jadi tidak bisa menerangkan kata kerja (verb) answer."
+    },
+    "context": "Di pusat layanan pelanggan: penyelia menempelkan pengumuman untuk tim."
+  },
+  {
+    "concept": "comparison",
+    "format": "MCQ",
+    "diff": 1080,
+    "prompt": "The hotel is ____ located across from the central station.",
+    "options": [
+      "conveniently",
+      "convenient",
+      "convenience",
+      "more convenient"
+    ],
+    "answer": "conveniently",
+    "why": "Titik kosong menerangkan located, yaitu bagaimana letak hotelnya. Kata yang menerangkan located adalah kata keterangan (adverb): conveniently located berarti letaknya memudahkan.",
+    "whyWrong": {
+      "convenient": "Convenient adalah kata sifat (adjective) yang biasanya menerangkan kata benda (noun), misalnya a convenient place, bukan kata located.",
+      "convenience": "Convenience adalah kata benda (noun), jadi tidak bisa menerangkan located.",
+      "more convenient": "More convenient tetap kata sifat (adjective), dan di kalimat ini tidak ada hal lain yang dibandingkan."
+    },
+    "context": "Di situs pemesanan: pengelola menulis deskripsi penginapan."
+  },
+  {
+    "concept": "comparison",
+    "format": "MCQ",
+    "diff": 1150,
+    "prompt": "Please return your visitor badge no ____ than 6 p.m.",
+    "options": [
+      "later",
+      "late",
+      "latest",
+      "lately"
+    ],
+    "answer": "later",
+    "why": "Kata than sesudah titik kosong menuntut bentuk perbandingan (comparative). No later than berarti \"paling lambat\": batas waktunya pukul 6 sore.",
+    "whyWrong": {
+      "late": "Late adalah bentuk dasar (base form), sedangkan than berpasangan dengan bentuk lain.",
+      "latest": "Latest adalah bentuk paling (superlative) dan umumnya didahului the, bukan diikuti than.",
+      "lately": "Lately berarti \"akhir-akhir ini\" dan tidak dipakai untuk batas waktu di depan than."
+    },
+    "context": "Di meja resepsionis pabrik: petugas menyerahkan kartu kepada tamu."
+  },
+  {
+    "concept": "comparison",
+    "format": "MCQ",
+    "diff": 1120,
+    "prompt": "This port is the second ____ port in the country.",
+    "options": [
+      "largest",
+      "larger",
+      "more large",
+      "largely"
+    ],
+    "answer": "largest",
+    "why": "Kalimat ini memberi peringkat dalam satu negara. Untuk peringkat, polanya the second + bentuk paling (superlative): the second largest, artinya terbesar kedua.",
+    "whyWrong": {
+      "larger": "Larger adalah bentuk perbandingan (comparative) untuk dua hal, padahal di sini ada peringkat di antara pelabuhan satu negara.",
+      "more large": "Large satu suku kata, jadi tidak dipasangkan dengan more, dan kalimat ini juga tidak memuat than.",
+      "largely": "Largely adalah kata keterangan (adverb) yang berarti \"sebagian besar\", jadi tidak bisa menerangkan kata benda (noun) port."
+    },
+    "context": "Di kantor ekspedisi: seorang pegawai menulis profil lokasi."
+  },
+  {
+    "concept": "comparison",
+    "format": "MCQ",
+    "diff": 1060,
+    "prompt": "The night shift has ____ workers than the day shift.",
+    "options": [
+      "fewer",
+      "few",
+      "fewest",
+      "little"
+    ],
+    "answer": "fewer",
+    "why": "Ada than, jadi dibutuhkan bentuk perbandingan (comparative). Workers bisa dihitung dan berbentuk jamak (plural), jadi dipakai fewer, yang berasal dari few.",
+    "whyWrong": {
+      "few": "Few adalah bentuk dasar (base form), padahal kalimat ini membandingkan dua sif dengan than.",
+      "fewest": "Fewest adalah bentuk paling (superlative) untuk tiga kelompok atau lebih, dan tidak berpasangan dengan than.",
+      "little": "Little dipakai untuk hal yang tidak dihitung satu per satu, seperti water, dan kata ini bukan bentuk perbandingan (comparative)."
+    },
+    "context": "Di pabrik: kepala bagian menyusun jadwal kerja."
+  },
+  {
+    "concept": "comparison",
+    "format": "MCQ",
+    "diff": 1180,
+    "prompt": "The parking garage is ____ always full at noon.",
+    "options": [
+      "nearly",
+      "near",
+      "nearer",
+      "nearest"
+    ],
+    "answer": "nearly",
+    "why": "Titik kosong menerangkan always, jadi dibutuhkan kata keterangan (adverb) derajat. Nearly berarti \"hampir\": nearly always full.",
+    "whyWrong": {
+      "near": "Near bicara soal jarak yang dekat, misalnya near the station, bukan soal seberapa sering.",
+      "nearer": "Nearer adalah bentuk perbandingan (comparative) dari near dan bicara soal jarak. Di sini tidak ada dua jarak yang dibandingkan.",
+      "nearest": "Nearest adalah bentuk paling (superlative) dari near dan biasanya menerangkan tempat, misalnya the nearest exit."
+    },
+    "context": "Di gedung perkantoran: satpam memberi tahu tamu tentang tempat parkir."
+  },
+  {
+    "concept": "comparison",
+    "format": "MCQ",
+    "diff": 1120,
+    "prompt": "This fabric stays ____ after many washes.",
+    "options": [
+      "soft",
+      "softly",
+      "softness",
+      "soften"
+    ],
+    "answer": "soft",
+    "why": "Stays di sini adalah kata kerja penghubung (linking verb), mirip is: ia menghubungkan this fabric dengan sifatnya. Yang digambarkan adalah kainnya, jadi dipakai kata sifat (adjective) soft.",
+    "whyWrong": {
+      "softly": "Softly adalah kata keterangan (adverb) untuk cara melakukan sesuatu, misalnya speak softly. Kain di sini tidak melakukan tindakan.",
+      "softness": "Softness adalah kata benda (noun). Sesudah stays dibutuhkan kata yang menggambarkan keadaan kain.",
+      "soften": "Soften adalah kata kerja (verb), padahal kalimat ini sudah punya kata kerja stays."
+    },
+    "context": "Di toko seragam: penjual memperlihatkan contoh bahan kepada pembeli."
+  },
+  {
+    "concept": "comparison",
+    "format": "MCQ",
+    "diff": 1170,
+    "prompt": "The return trip takes three times as ____ as the outbound trip.",
+    "options": [
+      "long",
+      "longer",
+      "longest",
+      "length"
+    ],
+    "answer": "long",
+    "why": "Kelipatan seperti three times berdiri di depan pola as ... as. Di tengah pola itu dipakai bentuk dasar (base form): three times as long as.",
+    "whyWrong": {
+      "longer": "Longer adalah bentuk perbandingan (comparative) yang berpasangan dengan than, sedangkan di sini titik kosong diapit as dan as.",
+      "longest": "Longest adalah bentuk paling (superlative) yang umumnya didahului the, bukan diapit as dan as.",
+      "length": "Length adalah kata benda (noun). Di antara as dan as di kalimat ini dibutuhkan kata sifat (adjective) atau kata keterangan (adverb)."
+    },
+    "context": "Di pelabuhan feri: petugas menjelaskan lama perjalanan karena arus laut."
+  },
+  {
+    "concept": "comparison",
+    "format": "MCQ",
+    "diff": 1200,
+    "prompt": "The coastal route is ____ the most scenic road in the region.",
+    "options": [
+      "by far",
+      "very",
+      "too",
+      "more"
+    ],
+    "answer": "by far",
+    "why": "The most scenic sudah bentuk paling (superlative). Untuk mengatakan jalan ini jauh mengungguli yang lain, dipakai by far di depannya.",
+    "whyWrong": {
+      "very": "Very umumnya langsung menerangkan bentuk dasar (base form), misalnya very scenic, dan tidak berdiri di depan the most.",
+      "too": "Too berarti \"terlalu\" dan berdiri langsung di depan bentuk dasar (base form), bukan di depan the most scenic.",
+      "more": "More menandai bentuk perbandingan (comparative), padahal sesudah titik kosong sudah ada the most."
+    },
+    "context": "Di kantor penyewaan mobil: pegawai menunjukkan peta kepada pelanggan."
+  },
+  {
+    "concept": "comparison",
+    "format": "MCQ",
+    "diff": 1220,
+    "prompt": "The hotel lounge is ____ a quiet place that many guests work there.",
+    "options": [
+      "such",
+      "so",
+      "very",
+      "too"
+    ],
+    "answer": "such",
+    "why": "Lihat sesudah titik kosong: a quiet place, yaitu a + kata sifat (adjective) + kata benda (noun). Untuk menyatakan \"begitu ... sehingga ...\", frasa seperti itu didahului such: such a quiet place that.",
+    "whyWrong": {
+      "so": "So langsung diikuti kata sifat (adjective) atau kata keterangan (adverb), misalnya so quiet that. Di sini sesudah titik kosong ada a, disusul kata benda (noun) place.",
+      "very": "Very berdiri langsung di depan kata sifat (adjective), misalnya a very quiet place, bukan di depan a.",
+      "too": "Too berarti \"terlalu\" dan langsung diikuti kata sifat (adjective), bukan a. Artinya juga tidak cocok dengan tamu yang betah bekerja di sana."
+    },
+    "context": "Di hotel: manajer menulis balasan untuk ulasan tamu."
+  }
+]

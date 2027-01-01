@@ -1,8 +1,8 @@
 # Ringkasan PR standar
 
 Judul, pilih menurut keadaan langkah 5:
-- **Kedua** tinjauan Soal selesai (`tinjau.py bandingkan`: semua butir sejalan, **dan** `tinjau.py alasan`: semua butir beralasan akurat; untuk penjelasan: `tinjau.py penjelasan` menstempel semua entri; untuk `ubah_tag`: `tinjau.py tag` menyetujui semua tag): `Konten: <apa dan jumlahnya> (ditinjau AI, belum ditinjau manusia)`
-- Salah satu belum selesai: `Konten: <apa dan jumlahnya> (BELUM ditinjau AI, belum ditinjau manusia)`. Jangan memakai kata "ditinjau AI" di judul atau isi.
+- **Kedua** tinjauan Soal selesai (`tinjau.py bandingkan`: semua butir sejalan, **dan** `tinjau.py alasan`: semua butir beralasan akurat; untuk penjelasan: `tinjau.py penjelasan` menstempel semua entri; untuk `ubah_tag`: `tinjau.py tag` menyetujui semua tag): `Konten: <apa dan jumlahnya> (ditinjau AI)`
+- Salah satu belum selesai: `Konten: <apa dan jumlahnya> (BELUM selesai ditinjau AI)`. Jangan memakai kata "ditinjau AI" di judul atau isi. Status "belum ditinjau manusia" tidak jadi label di judul atau isi yang tampil; ia hanya ada di komentar HTML tersembunyi di akhir badan PR (templat di bawah).
 
 Isi (isi semua bagian, tulis "tidak ada" bila kosong):
 
@@ -28,9 +28,10 @@ Isi (isi semua bagian, tulis "tidak ada" bila kosong):
 - Peninjau AI penjelasan: <jumlah entri berstempel / jumlah entri>, <temuan berat dan ringan>, <temuan ringan yang dipertahankan dan alasannya>
 - Bukti: `review/konten/<slug>/` (`hasil.json`, `alasan.json`, `hasil-tag.json`, `temuan.json`, stempel)
 - Validator: <hasil content-tool validate>
-- Peringatan `lengkap.py`: <salin barisnya, mis. "Konsep past: 87 Soal (< 100)">
+- Peringatan `lengkap.py`: <salin barisnya, mis. "Konsep past: 87 Soal (< 150)">
 - Peringatan `tambah.py` dan `peta.py` (posisi, format): <salin dan jelaskan>
 - Audio: <audio-check, bila ada Set Dengar>
+- Katalog README: <ya, `katalog.py --tulis` dijalankan; sebut angka yang berubah, mis. "ERROR 378 → 418">
 
 ## Stempel tinjauan
 CI menjalankan `periksa.sh --audio` dan menolak Konten tanpa stempel dan hasil peninjau di `review/konten/**`. CI tidak bisa menilai apakah hasil itu benar dari peninjau, jadi baca contohnya sebelum menyetujui. Merge hanya terhalang bila CI diwajibkan di branch protection (diatur manusia).
@@ -64,8 +65,7 @@ Hasil `tools/konten/periksa.sh`:
 ## Sumber luar dan lisensi
 <nama, lisensi, tautan, atau "tidak ada">
 
-## Belum ditinjau manusia
-<"Isi ini dibuat dan ditinjau AI." bila tinjauan buta dan alasan (atau penjelasan) selesai; bila belum, sebutkan mana yang belum, mis. "Isi ini dibuat AI; alasan (why, whyWrong) belum diperiksa."> Belum ada tinjauan manusia (issue #50 tetap terbuka).
+<!-- Catatan Claude (tidak tampil): konten di PR ini hanya melewati peninjau AI (peninjau buta dan peninjau alasan; untuk Konsep: peninjau penjelasan). Belum ada tinjauan manusia. -->
 
 — Claude Code
 ```

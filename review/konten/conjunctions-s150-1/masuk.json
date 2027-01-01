@@ -1,0 +1,363 @@
+[
+  {
+    "n": 1,
+    "h": "b4d723e80a4b9378",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"Both the receptionist or the porter speak Japanese.\"",
+    "context": "Di lobi hotel: manajer menjelaskan kemampuan bahasa timnya.",
+    "options": [
+      "or",
+      "Both",
+      "the porter",
+      "speak Japanese"
+    ]
+  },
+  {
+    "n": 2,
+    "h": "f182f3e427dafa3c",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"The clinic sends results either by email nor by post; both ways are free.\"",
+    "context": "Di klinik perusahaan: petugas menjelaskan cara pengiriman hasil pemeriksaan.",
+    "options": [
+      "nor",
+      "either",
+      "sends results",
+      "both ways are free"
+    ]
+  },
+  {
+    "n": 3,
+    "h": "a2a4509b0bb1fb7f",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"The hotel is near the station, moreover it offers free breakfast.\"",
+    "context": "Di kantor agen perjalanan: seorang staf menulis keterangan tentang sebuah hotel.",
+    "options": [
+      "moreover",
+      "is near",
+      "it offers",
+      "free breakfast"
+    ]
+  },
+  {
+    "n": 4,
+    "h": "bd6ed7e8052331e9",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"Please lock the door as soon you leave the office.\"",
+    "context": "Di pintu masuk kantor: manajer menulis pesan untuk karyawan yang pulang malam.",
+    "options": [
+      "as soon",
+      "Please lock",
+      "you leave",
+      "the office"
+    ]
+  },
+  {
+    "n": 5,
+    "h": "46786419a3703aca",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"Even the store is small, many tourists visit it every day.\"",
+    "context": "Di pusat kota: pemandu wisata bercerita tentang sebuah toko suvenir.",
+    "options": [
+      "Even",
+      "is small",
+      "many tourists",
+      "visit it"
+    ]
+  },
+  {
+    "n": 6,
+    "h": "e62f8ac139829c0d",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"Each guest room has a desk, a lamp, but a chair.\"",
+    "context": "Di hotel: petugas membaca keterangan perabot kamar tamu.",
+    "options": [
+      "but",
+      "Each guest room",
+      "has a desk",
+      "a lamp"
+    ]
+  },
+  {
+    "n": 7,
+    "h": "7936a096a163258f",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"Please wait in the lobby until that the guide arrives.\"",
+    "context": "Di hotel: panitia tur memberi petunjuk kepada rombongan tamu.",
+    "options": [
+      "until that",
+      "Please wait",
+      "in the lobby",
+      "arrives"
+    ]
+  },
+  {
+    "n": 8,
+    "h": "ec441c955c0f2677",
+    "format": "WHY",
+    "prompt": "Kenapa while di \"The café closes at six, while the restaurant closes at ten\" berarti \"sedangkan\", bukan \"selama\"?",
+    "context": "Di hotel: seorang tamu membaca papan jam buka.",
+    "options": [
+      "Karena dua fakta yang berbeda dibandingkan, bukan dua kegiatan yang berjalan bersamaan",
+      "Karena while di tengah kalimat berarti \"sedangkan\", dan di awal kalimat berarti \"selama\"",
+      "Karena closes memakai -s, sehingga while tidak bisa menunjukkan waktu"
+    ]
+  },
+  {
+    "n": 9,
+    "h": "ece7a6e462a65dc6",
+    "format": "WHY",
+    "prompt": "Kenapa since di \"Since the office is closed on Sundays, we meet online\" berarti \"karena\", bukan \"sejak\"?",
+    "context": "Di kantor: seorang karyawan baru bertanya tentang rapat akhir pekan.",
+    "options": [
+      "Karena bagian sesudah since memberi alasan, bukan titik awal waktu",
+      "Karena Sundays berbentuk jamak (plural)",
+      "Karena since di awal kalimat tidak bisa berarti \"sejak\""
+    ]
+  },
+  {
+    "n": 10,
+    "h": "1087466f2c91b1f8",
+    "format": "WHY",
+    "prompt": "Kenapa \"Because the lobby is noisy, we use the meeting room\" memakai koma, tetapi \"We use the meeting room because the lobby is noisy\" tidak?",
+    "context": "Di kelas menulis surel kantor: peserta membandingkan dua kalimat.",
+    "options": [
+      "Karena klausa (clause) dengan because diletakkan di depan pada kalimat pertama",
+      "Karena kalimat pertama lebih panjang daripada kalimat kedua",
+      "Karena because di kalimat pertama berarti \"meskipun\""
+    ]
+  },
+  {
+    "n": 11,
+    "h": "7723a99842d71372",
+    "format": "WHY",
+    "prompt": "Kenapa \"Both Ms. Lee and Mr. Tan work here\" memakai and, bukan or?",
+    "context": "Di meja resepsionis: seorang tamu menanyakan dua karyawan.",
+    "options": [
+      "Karena or dipakai di kalimat tanya, bukan di kalimat berita",
+      "Karena both menyatakan dua orang itu bersama-sama, bukan salah satunya",
+      "Karena nama orang tidak bisa dihubungkan dengan or"
+    ]
+  },
+  {
+    "n": 12,
+    "h": "918cbb2b2af2ce2b",
+    "format": "WHY",
+    "prompt": "Kenapa \"The room has neither a window nor a fan\" benar, sedangkan \"The room does not have neither a window nor a fan\" salah?",
+    "context": "Di kantor sewa: seorang calon penyewa menulis catatan tentang sebuah ruangan.",
+    "options": [
+      "Karena neither diletakkan di awal kalimat, bukan di tengah",
+      "Karena the room adalah benda, jadi kalimatnya tidak boleh memakai does",
+      "Karena neither sudah membawa arti \"tidak\", jadi not membuat penyangkalan ganda"
+    ]
+  },
+  {
+    "n": 13,
+    "h": "76e1d483e972fba2",
+    "format": "WHY",
+    "prompt": "Kenapa \"The machine does not start unless you press the green button\" memakai unless, bukan if?",
+    "context": "Di pabrik: pelatih memperagakan alat baru kepada operator.",
+    "options": [
+      "Karena menekan tombol adalah satu-satunya keadaan yang membuat mesin menyala",
+      "Karena if tidak bisa dipakai setelah kalimat yang memuat not",
+      "Karena press adalah tindakan orang, sedangkan if dipakai untuk benda"
+    ]
+  },
+  {
+    "n": 14,
+    "h": "f52d10c2e6d468a0",
+    "format": "WHY",
+    "prompt": "Kenapa \"The gym is free; moreover, it opens at six every morning\" memakai moreover, bukan however?",
+    "context": "Di kantor baru: bagian personalia memperkenalkan fasilitas gedung.",
+    "options": [
+      "Karena moreover dipakai untuk menyebut akibat dari kalimat pertama",
+      "Karena kalimat kedua menambah satu kelebihan lagi, bukan membantah yang pertama",
+      "Karena however tidak bisa ditulis setelah titik koma"
+    ]
+  },
+  {
+    "n": 15,
+    "h": "d5c8135333a162ba",
+    "format": "WHY",
+    "prompt": "Kenapa \"Although the hotel is old. It is very clean.\" salah?",
+    "context": "Di kantor agen perjalanan: penyunting memeriksa ulasan hotel.",
+    "options": [
+      "Karena although tidak boleh dipakai di awal kalimat",
+      "Karena old dan clean tidak bertentangan, jadi harus memakai because",
+      "Karena bagian yang dibuka although belum menjadi kalimat utuh, jadi titiknya memutus kalimat"
+    ]
+  },
+  {
+    "n": 16,
+    "h": "0af60eb7a548e7e9",
+    "format": "WHY",
+    "prompt": "Kenapa \"We label each box so that the driver finds it easily\" memakai so that, bukan because?",
+    "context": "Di gudang: kepala regu menjelaskan cara menyiapkan kiriman.",
+    "options": [
+      "Karena bagian sesudahnya adalah tujuan memberi label, bukan penyebabnya",
+      "Karena each box tunggal (singular), sedangkan because dipakai untuk benda jamak (plural)",
+      "Karena because tidak bisa diikuti orang seperti the driver"
+    ]
+  },
+  {
+    "n": 17,
+    "h": "510e3466815a133f",
+    "format": "WHY",
+    "prompt": "Kenapa \"The guard stays in the building until the last employee leaves\" memakai until, bukan because?",
+    "context": "Di gedung kantor: pengelola menjelaskan jam kerja petugas keamanan.",
+    "options": [
+      "Karena leaves memakai -s, dan because tidak bisa diikuti kata kerja (verb) berakhiran -s",
+      "Karena kepergian karyawan terakhir adalah batas akhir penjaga berada di sana",
+      "Karena because hanya bisa ditulis di awal kalimat"
+    ]
+  },
+  {
+    "n": 18,
+    "h": "c63938feb6fc7780",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: pengunjung tanpa kartu pengenal tidak masuk ke laboratorium.",
+    "context": "Di laboratorium: petugas menulis aturan untuk tamu.",
+    "options": [
+      "Visitors do not enter the lab unless they wear a badge.",
+      "Visitors do not enter the lab unless they do not wear a badge.",
+      "Visitors do not enter the lab unless wear they a badge."
+    ]
+  },
+  {
+    "n": 19,
+    "h": "36741a49101c2008",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: jalan utama ditutup, dan akibatnya bus datang terlambat.",
+    "context": "Di terminal: petugas menulis pengumuman untuk penumpang.",
+    "options": [
+      "The main road is closed consequently; the buses arrive late.",
+      "The main road is closed; consequently, the buses arrive late.",
+      "The main road is closed, consequently the buses arrive late."
+    ]
+  },
+  {
+    "n": 20,
+    "h": "3416bac8c6b3a748",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: kafe itu menjual kopi dan juga roti lapis.",
+    "context": "Di gedung kantor: seorang karyawan menceritakan kafe di lantai bawah.",
+    "options": [
+      "The café sells not only coffee nor sandwiches.",
+      "The café sells not only coffee or also sandwiches.",
+      "The café sells not only coffee but also sandwiches."
+    ]
+  },
+  {
+    "n": 21,
+    "h": "15ac3480add9303a",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: anggota memakai pusat kebugaran secara gratis, dengan syarat punya kartu.",
+    "context": "Di pusat kebugaran: petugas menjelaskan aturan keanggotaan.",
+    "options": [
+      "Members use the gym for free as long as have they a card.",
+      "Members use the gym for free as long as they have a card.",
+      "Members use the gym for free as long they have a card."
+    ]
+  },
+  {
+    "n": 22,
+    "h": "5acd2d4ad4eec19b",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: Ruang A punya proyektor, sedangkan Ruang B punya papan tulis.",
+    "context": "Di kantor: asisten menjelaskan perlengkapan dua ruang rapat.",
+    "options": [
+      "Room A has a projector whereas, Room B has a whiteboard.",
+      "Room A has a projector, whereas but Room B has a whiteboard.",
+      "Room A has a projector, whereas Room B has a whiteboard."
+    ]
+  },
+  {
+    "n": 23,
+    "h": "a8fea84d0415738b",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: kafe penuh, jadi kami makan di kantor.",
+    "context": "Di jam makan siang: seorang rekan menjelaskan tempat makan hari ini.",
+    "options": [
+      "Since the café is full, we eat in the office.",
+      "Since the café is full, so we eat in the office.",
+      "Since the café is full. We eat in the office."
+    ]
+  },
+  {
+    "n": 24,
+    "h": "232cb2a861fbcd88",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: lampu dimatikan dulu, baru kamu keluar dari ruangan.",
+    "context": "Di ruang rapat: pengelola gedung menempel pesan di dekat pintu.",
+    "options": [
+      "Please turn off the lights before leave you the room.",
+      "Please turn off the lights before you are leave the room.",
+      "Please turn off the lights before you leave the room."
+    ]
+  },
+  {
+    "n": 25,
+    "h": "3965d5be476167cb",
+    "format": "TYPE",
+    "prompt": "Ketik satu kata yang tepat: The store sells both food ____ drinks. (tiga huruf)",
+    "context": "Di stasiun: seorang petugas menjelaskan isi sebuah toko."
+  },
+  {
+    "n": 26,
+    "h": "b042a56eb794e2b1",
+    "format": "TYPE",
+    "prompt": "Ketik satu kata sambung (conjunction) yang tepat: The main office is large, ____ the branch office is small. (membandingkan dua fakta; huruf awal w, tujuh huruf)",
+    "context": "Di kantor pusat: seorang manajer memperkenalkan dua gedung kepada tamu."
+  },
+  {
+    "n": 27,
+    "h": "a0bfdb74be394647",
+    "format": "MCQ",
+    "prompt": "Please save the file now; ____, you lose your changes.",
+    "context": "Di ruang pelatihan komputer: instruktur memberi arahan kepada peserta.",
+    "options": [
+      "although",
+      "similarly",
+      "moreover",
+      "otherwise"
+    ]
+  },
+  {
+    "n": 28,
+    "h": "c032c6280e2581d9",
+    "format": "MCQ",
+    "prompt": "The café is noisy and expensive; ____, it is full every evening.",
+    "context": "Di gedung perkantoran: dua karyawan membicarakan kafe di seberang jalan.",
+    "options": [
+      "therefore",
+      "for example",
+      "unless",
+      "nevertheless"
+    ]
+  },
+  {
+    "n": 29,
+    "h": "72ddc74b7f105522",
+    "format": "MCQ",
+    "prompt": "Keep an umbrella at your desk ____ it rains in the afternoon.",
+    "context": "Di kantor: seorang rekan memberi saran kepada karyawan baru.",
+    "options": [
+      "or",
+      "in case",
+      "although",
+      "so that"
+    ]
+  },
+  {
+    "n": 30,
+    "h": "b54880c43e89fea0",
+    "format": "MCQ",
+    "prompt": "The bank opens at nine ____ closes at four.",
+    "context": "Di depan bank: seorang petugas menjawab pertanyaan nasabah.",
+    "options": [
+      "and",
+      "or",
+      "because",
+      "if"
+    ]
+  }
+]

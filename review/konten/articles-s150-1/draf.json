@@ -1,0 +1,722 @@
+[
+  {
+    "concept": "articles",
+    "format": "MCQ",
+    "diff": 1080,
+    "prompt": "The airport bought ____ X-ray machine for the security area.",
+    "options": [
+      "an",
+      "a",
+      "two",
+      "many"
+    ],
+    "answer": "an",
+    "why": "Bandingkan \"a machine\" dan \"an X-ray machine\". Bendanya sama-sama satu mesin, tetapi kata tepat sesudah artikel (article) berbeda. Huruf X dibaca \"eks\", jadi mulutmu mulai dari bunyi vokal, dan sebelum bunyi vokal dipakai an.",
+    "whyWrong": {
+      "a": "Pilihan ini menggoda karena x adalah huruf konsonan. Namun yang dihitung bunyinya: X di \"X-ray\" dibaca \"eks\", dimulai dengan bunyi vokal.",
+      "two": "\"two\" berarti dua, padahal \"machine\" di sini tunggal (singular), tanpa akhiran -s.",
+      "many": "\"many\" berarti banyak dan diikuti kata benda (noun) jamak (plural), sedangkan \"machine\" di sini satu buah."
+    },
+    "context": "Di bandara: seorang petugas membaca daftar peralatan yang baru datang."
+  },
+  {
+    "concept": "articles",
+    "format": "MCQ",
+    "diff": 1030,
+    "prompt": "Each branch has ____ union representative.",
+    "options": [
+      "a",
+      "an",
+      "several",
+      "many"
+    ],
+    "answer": "a",
+    "why": "Bandingkan \"an uncle\" dan \"a union\". Huruf awalnya sama-sama u, tetapi \"union\" dibaca \"yu-nion\", jadi dimulai dengan bunyi konsonan y. Sebelum bunyi konsonan, artikel (article) yang dipakai adalah a.",
+    "whyWrong": {
+      "an": "Huruf u memang vokal, tetapi \"union\" dibaca \"yu-nion\". Bunyi awalnya y, yaitu bunyi konsonan.",
+      "several": "\"several\" berarti beberapa dan diikuti kata benda (noun) jamak (plural), sedangkan \"representative\" di sini tanpa -s.",
+      "many": "\"many\" menuntut kata benda (noun) jamak (plural), padahal \"representative\" di sini berbentuk tunggal (singular)."
+    },
+    "context": "Di kantor cabang: seorang karyawan baru bertanya tentang serikat pekerja."
+  },
+  {
+    "concept": "articles",
+    "format": "MCQ",
+    "diff": 1040,
+    "prompt": "____ price of this printer includes delivery.",
+    "options": [
+      "The",
+      "A",
+      "An",
+      "Many"
+    ],
+    "answer": "The",
+    "why": "Bandingkan \"a price\" (suatu harga, belum jelas harga apa) dan \"the price of this printer\" (harga printer ini). Bagian \"of this printer\" sudah menunjuk satu harga tertentu, jadi pendengar tahu yang mana. Untuk benda yang sudah jelas dipakai the.",
+    "whyWrong": {
+      "A": "\"A\" memberi kesan harga yang belum jelas, padahal \"of this printer\" sudah menunjukkan harga barang mana yang dibicarakan.",
+      "An": "\"An\" muncul sebelum bunyi vokal, sedangkan \"price\" dimulai dengan bunyi p. Selain itu, \"of this printer\" sudah membuat harganya tertentu.",
+      "Many": "\"Many\" diikuti kata benda (noun) jamak (plural), sedangkan \"price\" di sini tunggal (singular) dan kata kerja (verb)nya \"includes\"."
+    },
+    "context": "Di toko elektronik: seorang penjual melayani calon pembeli."
+  },
+  {
+    "concept": "articles",
+    "format": "MCQ",
+    "diff": 1110,
+    "prompt": "Of the two meeting rooms, we chose ____ larger one.",
+    "options": [
+      "the",
+      "a",
+      "an",
+      "(tidak ada artikel (article))"
+    ],
+    "answer": "the",
+    "why": "Bandingkan \"We want a larger room\" (ruang mana pun asal lebih besar) dan \"Of the two rooms, we chose the larger one\". Pada kalimat kedua pilihannya tinggal dua, jadi yang lebih besar pasti satu ruang tertentu. Karena bendanya sudah jelas, artikel (article) yang dipakai adalah the.",
+    "whyWrong": {
+      "a": "\"a larger one\" cocok bila ruangnya bisa yang mana pun. Di sini \"Of the two meeting rooms\" sudah membatasi pilihan menjadi satu ruang tertentu.",
+      "an": "\"an\" dipakai sebelum bunyi vokal, sedangkan \"larger\" dimulai dengan bunyi l.",
+      "(tidak ada artikel (article))": "\"larger one\" menunjuk satu benda tunggal (singular). Benda seperti itu umumnya tidak berdiri tanpa kata penentu (determiner) di depannya."
+    },
+    "context": "Di kantor: dua panitia membicarakan tempat acara minggu depan."
+  },
+  {
+    "concept": "articles",
+    "format": "MCQ",
+    "diff": 1000,
+    "prompt": "Both offices use ____ same printer model.",
+    "options": [
+      "the",
+      "a",
+      "an",
+      "(tidak ada artikel (article))"
+    ],
+    "answer": "the",
+    "why": "Bandingkan \"a new model\" dan \"the same model\". \"New\" belum memberi tahu model yang mana, sedangkan \"same\" menunjuk satu model yang dipakai oleh kedua kantor. Karena modelnya jadi tertentu, \"same\" umumnya didahului the.",
+    "whyWrong": {
+      "a": "\"a\" dipakai untuk benda yang belum tertentu, padahal \"same\" justru menunjuk satu model tertentu yang dipakai bersama.",
+      "an": "\"an\" dipakai sebelum bunyi vokal, sedangkan \"same\" dimulai dengan bunyi s. Selain itu, modelnya sudah tertentu.",
+      "(tidak ada artikel (article))": "Dalam bahasa Indonesia \"model yang sama\" memang tanpa artikel (article), tetapi dalam bahasa Inggris \"same\" di depan kata benda (noun) umumnya perlu kata penentu (determiner)."
+    },
+    "context": "Di bagian pembelian: seorang staf mendata mesin di dua kantor."
+  },
+  {
+    "concept": "articles",
+    "format": "MCQ",
+    "diff": 1030,
+    "prompt": "In general, ____ customers like fast delivery.",
+    "options": [
+      "(tidak ada artikel (article))",
+      "a",
+      "an",
+      "one"
+    ],
+    "answer": "(tidak ada artikel (article))",
+    "why": "Bandingkan \"A customer is waiting\" (satu pelanggan) dan \"Customers like fast delivery\" (pelanggan pada umumnya). Pada kalimat kedua \"customers\" jamak (plural) dan maknanya umum, ditandai \"In general\". Untuk kata benda (noun) jamak yang bermakna umum, tidak dipakai artikel (article).",
+    "whyWrong": {
+      "a": "\"a\" berarti satu, sedangkan \"customers\" berakhiran -s dan berarti lebih dari satu.",
+      "an": "\"an\" juga berarti satu, jadi tidak cocok dengan \"customers\" yang jamak (plural). Bunyi awalnya pun k, bukan vokal.",
+      "one": "\"one\" berarti satu, padahal \"customers\" berbentuk jamak (plural)."
+    },
+    "context": "Di rapat pemasaran: seorang manajer membahas kebiasaan pembeli."
+  },
+  {
+    "concept": "articles",
+    "format": "MCQ",
+    "diff": 1085,
+    "prompt": "The samples from Korea arrived by ____ air.",
+    "options": [
+      "(tidak ada artikel (article))",
+      "a",
+      "an",
+      "the"
+    ],
+    "answer": "(tidak ada artikel (article))",
+    "why": "Bandingkan \"The air in this room is cold\" dan \"The samples arrived by air\". Pada kalimat pertama \"air\" adalah udara di satu ruangan. Pada kalimat kedua \"by air\" berarti lewat jalur udara, yaitu cara pengiriman, bukan benda tertentu. Pola by + cara mengirim atau bepergian umumnya tanpa artikel (article): by air, by train, by car.",
+    "whyWrong": {
+      "a": "\"a\" menunjuk satu benda yang bisa dihitung, sedangkan \"air\" di sini menyebut cara pengiriman.",
+      "an": "\"air\" memang dimulai dengan bunyi vokal, jadi pilihan ini menggoda. Namun di sini \"air\" bukan satu benda, melainkan cara pengiriman setelah \"by\".",
+      "the": "\"the air\" berarti udara tertentu, misalnya udara di sebuah ruangan. Kalimat ini membicarakan cara barang dikirim."
+    },
+    "context": "Di gudang: seorang petugas mencatat kiriman dari luar negeri."
+  },
+  {
+    "concept": "articles",
+    "format": "MCQ",
+    "diff": 1050,
+    "prompt": "The shuttle bus runs three times ____ day.",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "some"
+    ],
+    "answer": "a",
+    "why": "Bandingkan \"We rested for a day\" (satu hari) dan \"three times a day\" (tiga kali tiap satu hari). Pada kalimat kedua, a tetap membawa makna satu: hitungannya untuk setiap satu hari. Karena itu frekuensi atau tarif per satuan memakai a, atau an sebelum bunyi vokal.",
+    "whyWrong": {
+      "an": "\"an\" dipakai sebelum bunyi vokal, sedangkan \"day\" dimulai dengan bunyi d.",
+      "the": "\"the day\" menunjuk satu hari tertentu, padahal kalimat ini menyebut jadwal yang berlaku tiap hari.",
+      "some": "\"some\" tidak menyatakan makna \"per\" dalam ungkapan frekuensi seperti \"three times ... day\"."
+    },
+    "context": "Di lobi hotel: seorang tamu bertanya tentang jadwal bus."
+  },
+  {
+    "concept": "articles",
+    "format": "MCQ",
+    "diff": 1100,
+    "prompt": "I received ____ invoice and ____ receipt today. ____ invoice has a mistake.",
+    "options": [
+      "an / a / The",
+      "an / a / A",
+      "a / an / The",
+      "a / a / The"
+    ],
+    "answer": "an / a / The",
+    "why": "Ikuti ceritanya. Pada kalimat pertama kedua benda baru diperkenalkan, jadi dipakai a atau an menurut bunyi: \"invoice\" dimulai dengan bunyi vokal (an), \"receipt\" dengan bunyi r (a). Pada kalimat kedua, \"invoice\" sudah disebut sehingga pendengar tahu yang mana, jadi artikel (article)nya menjadi the.",
+    "whyWrong": {
+      "an / a / A": "Dua kosong pertama cocok, tetapi yang ketiga tidak. Faktur itu baru saja disebut, jadi tidak lagi diperkenalkan sebagai satu benda baru, sedangkan \"A\" memberi kesan begitu. Selain itu, \"A\" tidak cocok dengan bunyi vokal di awal \"invoice\".",
+      "a / an / The": "Dua kosong pertama tertukar: \"invoice\" dimulai dengan bunyi vokal, sedangkan \"receipt\" dimulai dengan bunyi r.",
+      "a / a / The": "Kosong pertama tidak cocok: \"a\" dipakai sebelum bunyi konsonan, sedangkan \"invoice\" dimulai dengan bunyi vokal."
+    },
+    "context": "Di bagian keuangan: seorang staf memeriksa dokumen yang masuk."
+  },
+  {
+    "concept": "articles",
+    "format": "MCQ",
+    "diff": 980,
+    "prompt": "Please send the report before ____ end of the month.",
+    "options": [
+      "the",
+      "an",
+      "a",
+      "some"
+    ],
+    "answer": "the",
+    "why": "Bandingkan \"a month\" (satu bulan, belum jelas yang mana) dan \"the end of the month\" (akhir bulan itu). Sebuah bulan punya satu bagian akhir, jadi pendengar langsung tahu titik waktunya. Karena sudah tertentu, dipakai the.",
+    "whyWrong": {
+      "an": "\"end\" memang dimulai dengan bunyi vokal, tetapi \"an\" memberi kesan ada beberapa akhir bulan dan kita memilih salah satu.",
+      "a": "\"a\" tidak cocok dengan bunyi vokal di awal \"end\", dan akhir bulan di sini juga sudah jelas waktunya.",
+      "some": "\"some\" tidak cocok karena \"end of the month\" adalah satu titik waktu yang jelas."
+    },
+    "context": "Di kantor: seorang atasan memberi tahu batas waktu kepada timnya."
+  },
+  {
+    "concept": "articles",
+    "format": "MCQ",
+    "diff": 1040,
+    "prompt": "____ equipment in Room 5 is new.",
+    "options": [
+      "The",
+      "An",
+      "A",
+      "Many"
+    ],
+    "answer": "The",
+    "why": "Bandingkan \"a machine\" dan \"the equipment\". \"Machine\" bisa dihitung satu per satu, sedangkan \"equipment\" (peralatan) dianggap satu kumpulan dan tak terhitung (uncountable), jadi tidak memakai a atau an. The tetap boleh dipakai dengan kata seperti ini, dan \"in Room 5\" menunjukkan peralatan yang mana.",
+    "whyWrong": {
+      "An": "\"equipment\" memang dimulai dengan bunyi vokal, tetapi \"an\" berarti satu buah, sedangkan \"equipment\" tak terhitung (uncountable).",
+      "A": "\"A\" berarti satu buah, padahal \"equipment\" tak terhitung (uncountable). Bunyi awalnya juga vokal.",
+      "Many": "\"Many\" diikuti kata benda (noun) jamak (plural), sedangkan \"equipment\" tidak punya akhiran -s dan kata kerja (verb)nya \"is\"."
+    },
+    "context": "Di pabrik: seorang teknisi menunjukkan ruangan kepada tamu."
+  },
+  {
+    "concept": "articles",
+    "format": "MCQ",
+    "diff": 1085,
+    "prompt": "The cargo ship crosses ____ Pacific Ocean in two weeks.",
+    "options": [
+      "the",
+      "a",
+      "an",
+      "(tidak ada artikel (article))"
+    ],
+    "answer": "the",
+    "why": "Bandingkan \"They live in Japan\" dan \"The ship crosses the Pacific Ocean\". Nama negara seperti Japan biasanya tanpa artikel (article), tetapi nama samudra, laut, dan sungai umumnya memakai the.",
+    "whyWrong": {
+      "a": "\"a\" memberi kesan ada beberapa Pacific Ocean dan ini salah satunya, padahal ini nama satu samudra.",
+      "an": "\"an\" dipakai sebelum bunyi vokal, sedangkan \"Pacific\" dimulai dengan bunyi p.",
+      "(tidak ada artikel (article))": "Pilihan ini menggoda karena banyak nama tempat, misalnya Japan, berdiri sendiri. Namun nama samudra umumnya tidak begitu."
+    },
+    "context": "Di perusahaan pengiriman: seorang staf menjelaskan rute kepada pelanggan."
+  },
+  {
+    "concept": "articles",
+    "format": "MCQ",
+    "diff": 985,
+    "prompt": "This bus is full. Please wait for ____ next one.",
+    "options": [
+      "the",
+      "a",
+      "an",
+      "some"
+    ],
+    "answer": "the",
+    "why": "Bandingkan \"a bus\" (bus mana pun) dan \"the next bus\" (bus yang datang tepat setelah ini). Dalam satu urutan, yang berikutnya adalah satu bus tertentu, jadi dipakai the. Pola yang sama ada di \"the first\" dan \"the last\".",
+    "whyWrong": {
+      "a": "\"a\" berarti salah satu dari beberapa bus, padahal kata \"next\" menunjuk satu bus tertentu dalam urutan.",
+      "an": "\"an\" dipakai sebelum bunyi vokal, sedangkan \"next\" dimulai dengan bunyi n.",
+      "some": "\"some\" tidak cocok dengan \"next one\" yang menunjuk satu bus."
+    },
+    "context": "Di halte bandara: seorang petugas berbicara kepada penumpang."
+  },
+  {
+    "concept": "articles",
+    "format": "MCQ",
+    "diff": 1120,
+    "prompt": "Most of ____ visitors at our booth were from Korea.",
+    "options": [
+      "the",
+      "a",
+      "an",
+      "(tidak ada artikel (article))"
+    ],
+    "answer": "the",
+    "why": "Bandingkan \"Most visitors like free samples\" (pengunjung pada umumnya) dan \"Most of the visitors at our booth were from Korea\" (sebagian besar dari kelompok ini). Kata \"of\" berarti \"dari\", jadi perlu kelompok yang jelas sesudahnya. Kelompok itu ditandai the, dan \"at our booth\" menjelaskan pengunjung yang mana.",
+    "whyWrong": {
+      "a": "\"a\" berarti satu, sedangkan \"visitors\" jamak (plural) dan \"Most of\" mengambil sebagian besar dari sebuah kelompok.",
+      "an": "\"an\" berarti satu dan dipakai sebelum bunyi vokal, sedangkan \"visitors\" jamak (plural) dan dimulai dengan bunyi v.",
+      "(tidak ada artikel (article))": "\"Most visitors\" memang benar tanpa artikel (article), tetapi di sini ada \"of\". Sesudah \"Most of\", kelompoknya perlu kata penentu (determiner) di depannya."
+    },
+    "context": "Di pameran dagang: dua staf membahas hasil hari pertama."
+  },
+  {
+    "concept": "articles",
+    "format": "WHY",
+    "diff": 1040,
+    "prompt": "Kenapa kita menulis \"a uniform\" tetapi \"an umbrella\", padahal keduanya diawali huruf u?",
+    "options": [
+      "Karena uniform dimulai dengan bunyi \"yu\", sedangkan umbrella dimulai dengan bunyi vokal",
+      "Karena uniform dipakai di kantor, sedangkan umbrella dipakai di luar",
+      "Karena uniform jamak (plural), sedangkan umbrella tunggal (singular)"
+    ],
+    "answer": "Karena uniform dimulai dengan bunyi \"yu\", sedangkan umbrella dimulai dengan bunyi vokal",
+    "why": "Ucapkan keduanya: \"yu-niform\" dan \"am-brella\". Hurufnya sama, bunyinya beda. Bunyi y termasuk bunyi konsonan, jadi dipakai a. Bunyi awal \"umbrella\" vokal, jadi dipakai an. Artikel (article) a dan an mengikuti bunyi, bukan ejaan.",
+    "whyWrong": {
+      "Karena uniform dipakai di kantor, sedangkan umbrella dipakai di luar": "Tempat memakai bendanya tidak memengaruhi a atau an. \"An office\" dan \"a street\" sama-sama nama tempat, tetapi artikel (article)nya berbeda.",
+      "Karena uniform jamak (plural), sedangkan umbrella tunggal (singular)": "\"uniform\" di sini berarti satu seragam, bentuk jamak (plural)nya \"uniforms\". Kedua kata itu sama-sama menyebut satu benda."
+    },
+    "context": "Di toko perlengkapan kerja: seorang pegawai menulis label barang."
+  },
+  {
+    "concept": "articles",
+    "format": "WHY",
+    "diff": 1000,
+    "prompt": "\"We hired an assistant. The assistant starts today.\" Kenapa kalimat kedua memakai \"The\", bukan \"An\"?",
+    "options": [
+      "Karena asisten itu sudah disebut di kalimat pertama, jadi pendengar tahu orangnya",
+      "Karena assistant berada di awal kalimat",
+      "Karena assistant dimulai dengan bunyi konsonan"
+    ],
+    "answer": "Karena asisten itu sudah disebut di kalimat pertama, jadi pendengar tahu orangnya",
+    "why": "Pada kalimat pertama asisten itu baru diperkenalkan, jadi dipakai an. Begitu masuk kalimat kedua, pendengar sudah tahu orang yang dimaksud, jadi artikel (article)nya berubah menjadi the. Polanya: sebut pertama a atau an, sebut lagi the.",
+    "whyWrong": {
+      "Karena assistant berada di awal kalimat": "Letak di awal kalimat tidak menentukan pilihan ini. \"An assistant called you\" juga benar.",
+      "Karena assistant dimulai dengan bunyi konsonan": "\"assistant\" dimulai dengan bunyi vokal, terbukti dari \"an assistant\" di kalimat pertama."
+    },
+    "context": "Di bagian personalia: seorang manajer mengumumkan karyawan baru."
+  },
+  {
+    "concept": "articles",
+    "format": "WHY",
+    "diff": 1040,
+    "prompt": "Kenapa \"a building\" berubah menjadi \"an old building\"?",
+    "options": [
+      "Karena kata tepat sesudah artikel (article) sekarang old, yang dimulai dengan bunyi vokal",
+      "Karena gedung tua dianggap sudah diketahui pendengar",
+      "Karena setiap kata sifat (adjective) didahului an"
+    ],
+    "answer": "Karena kata tepat sesudah artikel (article) sekarang old, yang dimulai dengan bunyi vokal",
+    "why": "Bendanya tetap satu gedung, tetapi kata yang diucapkan tepat sesudah artikel (article) berubah. Pada \"a building\" kata itu \"building\" (bunyi b). Pada \"an old building\" kata itu \"old\" (bunyi vokal). A dan an menyesuaikan diri dengan kata terdekat, walaupun kata itu kata sifat (adjective), bukan kata benda (noun).",
+    "whyWrong": {
+      "Karena gedung tua dianggap sudah diketahui pendengar": "Benda yang sudah diketahui ditandai the. \"An old building\" masih memperkenalkan satu gedung yang belum tertentu.",
+      "Karena setiap kata sifat (adjective) didahului an": "\"A new building\" dan \"a tall building\" juga memuat kata sifat (adjective), tetapi tidak memakai an."
+    },
+    "context": "Di kantor properti: seorang agen menulis iklan gedung."
+  },
+  {
+    "concept": "articles",
+    "format": "WHY",
+    "diff": 1080,
+    "prompt": "Seorang tamu masuk ke hotel dan bertanya, \"Where is the front desk?\" Kenapa ia memakai \"the\", padahal meja itu belum pernah ia sebut?",
+    "options": [
+      "Karena hotel biasanya punya satu front desk, jadi petugas tahu meja mana yang dimaksud",
+      "Karena kalimat tanya umumnya memakai the",
+      "Karena front desk tak terhitung (uncountable)"
+    ],
+    "answer": "Karena hotel biasanya punya satu front desk, jadi petugas tahu meja mana yang dimaksud",
+    "why": "Bandingkan \"I need a desk\" (meja mana pun) dan \"Where is the front desk?\" (meja penerima tamu di hotel ini). The tidak harus menunggu bendanya disebut dulu. Bila situasinya sudah membuat benda itu jelas bagi kedua pihak, the langsung dipakai.",
+    "whyWrong": {
+      "Karena kalimat tanya umumnya memakai the": "Bentuk tanya tidak menentukan artikel (article). \"Do you have a map?\" juga kalimat tanya, tetapi memakai a.",
+      "Karena front desk tak terhitung (uncountable)": "\"desk\" bisa dihitung: one desk, two desks. Jadi alasan itu tidak cocok dengan kata ini."
+    },
+    "context": "Di lobi hotel: seorang tamu baru datang dengan dua koper."
+  },
+  {
+    "concept": "articles",
+    "format": "WHY",
+    "diff": 1080,
+    "prompt": "Kenapa \"Managers need clear reports.\" ditulis tanpa artikel (article)?",
+    "options": [
+      "Karena kalimat itu membicarakan manajer dan laporan secara umum, dan keduanya jamak (plural)",
+      "Karena Managers berada di awal kalimat",
+      "Karena managers dan reports tak terhitung (uncountable)"
+    ],
+    "answer": "Karena kalimat itu membicarakan manajer dan laporan secara umum, dan keduanya jamak (plural)",
+    "why": "Bandingkan \"The managers need the reports\" (manajer dan laporan tertentu) dan \"Managers need clear reports\" (siapa pun yang menjadi manajer, laporan apa pun). Kalimat kedua bermakna umum. Kata benda (noun) jamak (plural) yang bermakna umum tidak memakai the, dan a tidak cocok karena a berarti satu.",
+    "whyWrong": {
+      "Karena Managers berada di awal kalimat": "Awal kalimat tidak melarang artikel (article). \"The manager is here\" dan \"A manager is here\" sama-sama benar.",
+      "Karena managers dan reports tak terhitung (uncountable)": "Keduanya bisa dihitung: two managers, three reports. Akhiran -s menunjukkan hal itu."
+    },
+    "context": "Di pelatihan kepemimpinan: seorang pelatih menulis catatan di papan."
+  },
+  {
+    "concept": "articles",
+    "format": "WHY",
+    "diff": 1000,
+    "prompt": "\"The report has a mistake.\" dan \"The report has mistakes.\" Kenapa \"a\" hilang di kalimat kedua?",
+    "options": [
+      "Karena mistakes berarti lebih dari satu, sedangkan a berarti satu",
+      "Karena mistakes sudah diketahui pendengar",
+      "Karena mistakes dimulai dengan bunyi vokal"
+    ],
+    "answer": "Karena mistakes berarti lebih dari satu, sedangkan a berarti satu",
+    "why": "Pada kalimat pertama ada satu kesalahan, jadi \"a mistake\". Pada kalimat kedua kesalahannya beberapa, terlihat dari akhiran -s. A membawa makna satu, jadi maknanya bertabrakan dengan kata benda (noun) jamak (plural).",
+    "whyWrong": {
+      "Karena mistakes sudah diketahui pendengar": "Benda yang sudah diketahui justru ditandai the, seperti \"the mistakes\". Kalimat ini baru memberi tahu bahwa kesalahannya ada.",
+      "Karena mistakes dimulai dengan bunyi vokal": "\"mistakes\" dimulai dengan bunyi m, yaitu bunyi konsonan. Bunyi awal pun mengatur pilihan a atau an, bukan hilangnya artikel (article)."
+    },
+    "context": "Di ruang kerja: seorang editor membaca laporan rekannya."
+  },
+  {
+    "concept": "articles",
+    "format": "WHY",
+    "diff": 1040,
+    "prompt": "Dalam bahasa Indonesia kita bilang \"Dia akuntan\". Kenapa bahasa Inggrisnya \"She is an accountant\", bukan \"She is accountant\"?",
+    "options": [
+      "Karena nama pekerjaan untuk satu orang adalah kata benda (noun) tunggal (singular) yang bisa dihitung, jadi perlu artikel (article)",
+      "Karena accountant adalah satu-satunya akuntan di perusahaan itu",
+      "Karena sesudah is umumnya harus ada artikel (article)"
+    ],
+    "answer": "Karena nama pekerjaan untuk satu orang adalah kata benda (noun) tunggal (singular) yang bisa dihitung, jadi perlu artikel (article)",
+    "why": "Bandingkan \"She is busy\" dan \"She is an accountant\". \"Busy\" adalah kata sifat (adjective), jadi tidak perlu artikel (article). \"Accountant\" adalah kata benda (noun): ia salah satu dari banyak akuntan. Kata benda tunggal (singular) yang bisa dihitung umumnya tidak berdiri sendiri, jadi dipakai an.",
+    "whyWrong": {
+      "Karena accountant adalah satu-satunya akuntan di perusahaan itu": "Orang yang satu-satunya ditandai the, bukan an. \"An accountant\" berarti salah satu dari orang dengan pekerjaan itu.",
+      "Karena sesudah is umumnya harus ada artikel (article)": "\"She is busy\" dan \"She is late\" benar tanpa artikel (article). Yang menentukan adalah jenis kata sesudah \"is\"."
+    },
+    "context": "Di acara jejaring bisnis: seorang peserta memperkenalkan temannya."
+  },
+  {
+    "concept": "articles",
+    "format": "WHY",
+    "diff": 1120,
+    "prompt": "Kenapa \"We went by taxi.\" tanpa artikel (article), tetapi \"We went in a taxi.\" memakai \"a\"?",
+    "options": [
+      "Karena by taxi menyebut cara bepergian, sedangkan in a taxi menyebut satu kendaraan",
+      "Karena by taxi berarti beberapa taksi, sedangkan in a taxi berarti satu taksi",
+      "Karena taxi di by taxi sudah diketahui pendengar"
+    ],
+    "answer": "Karena by taxi menyebut cara bepergian, sedangkan in a taxi menyebut satu kendaraan",
+    "why": "Tanyakan apa yang dijawab tiap frasa. \"By taxi\" menjawab \"dengan cara apa?\", jadi \"taxi\" di sini jenis transportasi, bukan satu mobil. \"In a taxi\" menjawab \"di dalam apa?\", jadi ada satu mobil nyata, dan satu benda yang belum tertentu memakai a.",
+    "whyWrong": {
+      "Karena by taxi berarti beberapa taksi, sedangkan in a taxi berarti satu taksi": "\"taxi\" di \"by taxi\" tidak berakhiran -s dan tidak menyebut jumlah kendaraan. Beberapa taksi ditulis \"taxis\".",
+      "Karena taxi di by taxi sudah diketahui pendengar": "Benda yang sudah diketahui ditandai the. \"By taxi\" tidak menunjuk taksi tertentu."
+    },
+    "context": "Di kantor: dua rekan menulis laporan perjalanan dinas."
+  },
+  {
+    "concept": "articles",
+    "format": "WHY",
+    "diff": 1080,
+    "prompt": "Kenapa kita bilang \"Ms. Lopez is the manager of this branch\", dengan \"the\"?",
+    "options": [
+      "Karena of this branch menunjuk satu manajer tertentu",
+      "Karena nama pekerjaan umumnya memakai the",
+      "Karena manager dimulai dengan bunyi konsonan"
+    ],
+    "answer": "Karena of this branch menunjuk satu manajer tertentu",
+    "why": "Bandingkan \"Ms. Lopez is a manager\" (salah satu manajer) dan \"Ms. Lopez is the manager of this branch\" (orang yang memimpin cabang ini). Keterangan \"of this branch\" mempersempit artinya sampai satu orang. Karena orangnya sudah jelas, dipakai the.",
+    "whyWrong": {
+      "Karena nama pekerjaan umumnya memakai the": "Nama pekerjaan sering memakai a atau an, seperti \"She is a manager\" dan \"He is an engineer\".",
+      "Karena manager dimulai dengan bunyi konsonan": "Bunyi awal membedakan a dan an. The bisa dipakai sebelum bunyi apa pun, seperti \"the manager\" dan \"the engineer\"."
+    },
+    "context": "Di kantor cabang: seorang staf menjawab pertanyaan pelanggan."
+  },
+  {
+    "concept": "articles",
+    "format": "WHY",
+    "diff": 1100,
+    "prompt": "Kata \"gloves\" jamak (plural). Kenapa \"a pair of gloves\" tetap memakai \"a\"?",
+    "options": [
+      "Karena a menempel pada pair, yaitu satu pasang",
+      "Karena gloves dianggap tak terhitung (uncountable)",
+      "Karena a boleh dipakai di depan kata benda (noun) jamak (plural) apa pun"
+    ],
+    "answer": "Karena a menempel pada pair, yaitu satu pasang",
+    "why": "Lihat kata tepat sesudah a: \"pair\" (pasang), bukan \"gloves\". Yang dihitung adalah pasangannya, dan jumlahnya satu. Isinya memang dua sarung tangan, jadi \"gloves\" tetap memakai -s. Bila pasangannya dua, tulisannya \"two pairs of gloves\".",
+    "whyWrong": {
+      "Karena gloves dianggap tak terhitung (uncountable)": "\"gloves\" bisa dihitung: one glove, two gloves. Akhiran -s juga menunjukkan jumlah lebih dari satu.",
+      "Karena a boleh dipakai di depan kata benda (noun) jamak (plural) apa pun": "\"A gloves\" salah karena a berarti satu, sedangkan \"gloves\" lebih dari satu."
+    },
+    "context": "Di pabrik: seorang penyelia membagikan perlengkapan keselamatan."
+  },
+  {
+    "concept": "articles",
+    "format": "WHY",
+    "diff": 1110,
+    "prompt": "Kenapa \"The furniture is new\" benar, tetapi \"A furniture is new\" salah?",
+    "options": [
+      "Karena furniture tak terhitung (uncountable), dan a menghitung satu buah sedangkan the tidak",
+      "Karena furniture jamak (plural), dan the dipakai untuk benda jamak",
+      "Karena furniture dimulai dengan bunyi vokal"
+    ],
+    "answer": "Karena furniture tak terhitung (uncountable), dan a menghitung satu buah sedangkan the tidak",
+    "why": "A sama artinya dengan \"satu\", jadi pasangannya benda yang bisa dihitung, seperti \"a chair\". \"Furniture\" (perabot) dianggap satu kumpulan: kita tidak bilang \"two furnitures\". The tidak menghitung, ia menunjuk benda yang sudah jelas, jadi the bisa dipakai dengan \"furniture\".",
+    "whyWrong": {
+      "Karena furniture jamak (plural), dan the dipakai untuk benda jamak": "\"furniture\" tidak berakhiran -s dan kata kerja (verb)nya \"is\", bukan \"are\". The juga tidak khusus untuk bentuk itu, contohnya \"the chair\".",
+      "Karena furniture dimulai dengan bunyi vokal": "\"furniture\" dimulai dengan bunyi f, yaitu bunyi konsonan. Menggantinya dengan \"an furniture\" pun tetap salah."
+    },
+    "context": "Di toko perabot: seorang pegawai menulis papan informasi."
+  },
+  {
+    "concept": "articles",
+    "format": "WHY",
+    "diff": 1120,
+    "prompt": "Kenapa \"a human resources report\" menjadi \"an HR report\" saat disingkat?",
+    "options": [
+      "Karena huruf H dieja \"eitch\", yang dimulai dengan bunyi vokal",
+      "Karena singkatan umumnya didahului an",
+      "Karena huruf H di HR tidak dibunyikan sama sekali"
+    ],
+    "answer": "Karena huruf H dieja \"eitch\", yang dimulai dengan bunyi vokal",
+    "why": "Baca keduanya keras-keras: \"human\" dimulai dengan bunyi h yang terdengar, jadi \"a human resources report\". Singkatan HR dibaca huruf demi huruf, \"eitch-ar\", jadi mulutmu mulai dari bunyi vokal, dan dipakai an. Singkatan mengikuti cara membacanya, bukan kepanjangannya.",
+    "whyWrong": {
+      "Karena singkatan umumnya didahului an": "\"A PC\" dan \"a TV\" juga singkatan, tetapi memakai a karena huruf pertamanya dibaca dengan bunyi konsonan.",
+      "Karena huruf H di HR tidak dibunyikan sama sekali": "Pada kata seperti \"hour\" huruf h memang tidak berbunyi, tetapi di singkatan HR nama hurufnya tetap diucapkan."
+    },
+    "context": "Di bagian personalia: seorang staf magang memberi judul berkas."
+  },
+  {
+    "concept": "articles",
+    "format": "REWRITE",
+    "diff": 1080,
+    "prompt": "Mana kalimat yang benar? Posisi: sebuah hotel membeli perabot baru untuk lobinya.",
+    "options": [
+      "The hotel bought new furniture for its lobby.",
+      "The hotel bought a new furniture for its lobby.",
+      "The hotel bought new furnitures for its lobby."
+    ],
+    "answer": "The hotel bought new furniture for its lobby.",
+    "why": "Bandingkan \"a new chair\" dan \"new furniture\". Kursi bisa dihitung satu per satu, jadi boleh memakai a dan bisa berakhiran -s. \"Furniture\" (perabot) dianggap satu kumpulan, yaitu kata benda (noun) tak terhitung (uncountable), jadi ditulis tanpa a dan tanpa -s.",
+    "whyWrong": {
+      "The hotel bought a new furniture for its lobby.": "\"a\" berarti satu buah, sedangkan \"furniture\" tak terhitung (uncountable). Kalimat ini menggoda karena \"new\" memang cocok dengan bunyi a.",
+      "The hotel bought new furnitures for its lobby.": "\"furnitures\" memakai akhiran jamak (plural), padahal \"furniture\" tak terhitung (uncountable) dan umumnya tidak diberi -s."
+    },
+    "context": "Di hotel: seorang manajer menulis kabar untuk para karyawan."
+  },
+  {
+    "concept": "articles",
+    "format": "REWRITE",
+    "diff": 1110,
+    "prompt": "Mana kalimat yang benar? Posisi: kantor pusat ada di Jerman, pabriknya di Belanda.",
+    "options": [
+      "The main office is in Germany, and the factory is in the Netherlands.",
+      "The main office is in the Germany, and the factory is in the Netherlands.",
+      "The main office is in Germany, and the factory is in Netherlands."
+    ],
+    "answer": "The main office is in Germany, and the factory is in the Netherlands.",
+    "why": "Bandingkan \"Germany\" dan \"the Netherlands\". Nama negara biasanya berdiri tanpa artikel (article): Germany, Japan, Indonesia. Nama yang bentuknya jamak (plural), seperti \"Netherlands\", atau memuat kata seperti \"States\" dan \"Kingdom\", umumnya memakai the.",
+    "whyWrong": {
+      "The main office is in the Germany, and the factory is in the Netherlands.": "\"Germany\" adalah nama negara biasa, dan nama seperti itu umumnya tidak didahului artikel (article).",
+      "The main office is in Germany, and the factory is in Netherlands.": "\"Netherlands\" berbentuk jamak (plural), dan nama negara seperti itu umumnya tidak berdiri sendiri tanpa artikel (article)."
+    },
+    "context": "Di situs perusahaan: seorang staf menulis bagian profil."
+  },
+  {
+    "concept": "articles",
+    "format": "REWRITE",
+    "diff": 1050,
+    "prompt": "Mana kalimat yang benar? Posisi: perusahaan membeli satu mobil van bekas.",
+    "options": [
+      "The company bought a used van.",
+      "The company bought an used van.",
+      "The company bought a used vans."
+    ],
+    "answer": "The company bought a used van.",
+    "why": "Bandingkan \"an unusual van\" dan \"a used van\". Keduanya diawali huruf u, tetapi \"used\" dibaca \"yuzd\", jadi dimulai dengan bunyi konsonan y dan didahului a. Bendanya satu, jadi \"van\" tanpa -s.",
+    "whyWrong": {
+      "The company bought an used van.": "Huruf u memang vokal, tetapi \"used\" dibaca \"yuzd\". Bunyi awalnya konsonan, jadi an tidak cocok.",
+      "The company bought a used vans.": "\"a\" berarti satu, sedangkan \"vans\" jamak (plural). Keduanya bertabrakan."
+    },
+    "context": "Di bagian logistik: seorang staf mencatat kendaraan perusahaan."
+  },
+  {
+    "concept": "articles",
+    "format": "REWRITE",
+    "diff": 1050,
+    "prompt": "Mana kalimat yang benar? Posisi: di tim ini tidak ada insinyur lain selain Mr. Lee.",
+    "options": [
+      "Mr. Lee is the only engineer on this team.",
+      "Mr. Lee is an only engineer on this team.",
+      "Mr. Lee is a only engineer on this team."
+    ],
+    "answer": "Mr. Lee is the only engineer on this team.",
+    "why": "Bandingkan \"Mr. Lee is an engineer\" (salah satu insinyur) dan \"Mr. Lee is the only engineer on this team\" (satu-satunya di tim). \"Only\" membuat orangnya tertentu, karena tidak ada calon lain di tim itu. Maka artikel (article) yang dipakai adalah the.",
+    "whyWrong": {
+      "Mr. Lee is an only engineer on this team.": "\"an\" berarti salah satu dari beberapa, padahal menurut posisinya tidak ada insinyur lain di tim itu.",
+      "Mr. Lee is a only engineer on this team.": "\"a\" tidak cocok dengan bunyi vokal di awal \"only\", dan maknanya juga \"salah satu\", padahal insinyurnya tinggal satu."
+    },
+    "context": "Di rapat proyek: seorang ketua tim memperkenalkan anggotanya."
+  },
+  {
+    "concept": "articles",
+    "format": "REWRITE",
+    "diff": 1085,
+    "prompt": "Mana kalimat yang benar? Posisi: kami makan siang pukul dua belas siang.",
+    "options": [
+      "We have lunch at noon.",
+      "We have lunch at the noon.",
+      "We have lunch at a noon."
+    ],
+    "answer": "We have lunch at noon.",
+    "why": "Bandingkan \"in the morning\" dan \"at noon\". Frasa bagian hari dengan \"in\" memakai the, tetapi \"noon\", \"night\", dan \"midnight\" sesudah \"at\" umumnya tanpa artikel (article), karena dianggap titik waktu, seperti jam: at noon, at twelve.",
+    "whyWrong": {
+      "We have lunch at the noon.": "Kalimat ini meniru pola \"in the morning\". Namun sesudah \"at\", \"noon\" diperlakukan seperti sebutan jam, dan jam tidak memakai the.",
+      "We have lunch at a noon.": "\"a\" berarti salah satu, padahal \"noon\" di sini menyebut titik waktu, sama seperti \"twelve\"."
+    },
+    "context": "Di kantor: seorang karyawan menjelaskan jadwal kepada rekan baru."
+  },
+  {
+    "concept": "articles",
+    "format": "REWRITE",
+    "diff": 1000,
+    "prompt": "Mana kalimat yang benar? Posisi: beberapa alat ini berguna untuk karyawan baru.",
+    "options": [
+      "These are useful tools for new employees.",
+      "These are a useful tools for new employees.",
+      "These are an useful tools for new employees."
+    ],
+    "answer": "These are useful tools for new employees.",
+    "why": "Bandingkan \"This is a useful tool\" dan \"These are useful tools\". Kalimat pertama membicarakan satu alat, jadi memakai a. Kalimat kedua memakai \"These\", \"are\", dan \"tools\", semuanya tanda jamak (plural). A berarti satu, jadi tidak dipakai di sana.",
+    "whyWrong": {
+      "These are a useful tools for new employees.": "\"a\" memang cocok dengan bunyi awal \"useful\", tetapi artinya satu, sedangkan \"tools\" jamak (plural).",
+      "These are an useful tools for new employees.": "\"an\" berarti satu, sedangkan \"tools\" jamak (plural). Selain itu, \"useful\" dibaca \"yusful\", jadi bunyi awalnya bukan vokal."
+    },
+    "context": "Di ruang pelatihan: seorang pelatih menunjukkan beberapa aplikasi."
+  },
+  {
+    "concept": "articles",
+    "format": "REWRITE",
+    "diff": 1110,
+    "prompt": "Mana kalimat yang benar? Posisi: satpam itu bekerja malam hari dan tidur pagi hari.",
+    "options": [
+      "The guard works at night and sleeps in the morning.",
+      "The guard works at the night and sleeps in the morning.",
+      "The guard works at night and sleeps in morning."
+    ],
+    "answer": "The guard works at night and sleeps in the morning.",
+    "why": "Bandingkan \"at night\" dan \"in the morning\". Keduanya bagian hari, tetapi polanya berbeda: \"night\" sesudah \"at\" umumnya tanpa artikel (article), sedangkan \"morning\", \"afternoon\", dan \"evening\" sesudah \"in\" memakai the.",
+    "whyWrong": {
+      "The guard works at the night and sleeps in the morning.": "Kalimat ini menyamakan \"night\" dengan \"morning\". Padahal sesudah \"at\", kebiasaan malam hari biasanya disebut tanpa artikel (article).",
+      "The guard works at night and sleeps in morning.": "\"morning\" sesudah \"in\" tidak berdiri sendiri untuk menyebut bagian hari. Pola tanpa artikel (article) berlaku pada \"at night\", bukan di sini."
+    },
+    "context": "Di gedung perkantoran: seorang penghuni bertanya tentang jadwal petugas."
+  },
+  {
+    "concept": "articles",
+    "format": "REWRITE",
+    "diff": 1050,
+    "prompt": "Mana kalimat yang benar? Posisi: bekerja dengan Anda adalah sebuah kehormatan.",
+    "options": [
+      "It is an honor to work with you.",
+      "It is a honor to work with you.",
+      "It is honor to work with you."
+    ],
+    "answer": "It is an honor to work with you.",
+    "why": "Bandingkan \"a hotel\" dan \"an honor\". Keduanya diawali huruf h, tetapi h pada \"honor\" tidak berbunyi, sehingga katanya dimulai dengan bunyi vokal, sama seperti \"hour\". Karena itu dipakai an.",
+    "whyWrong": {
+      "It is a honor to work with you.": "Pilihan ini mengikuti huruf h. Namun h pada \"honor\" tidak dibunyikan, jadi bunyi awal katanya vokal.",
+      "It is honor to work with you.": "Terjemahan \"adalah kehormatan\" memang tanpa artikel (article), tetapi \"honor\" di sini satu hal tunggal (singular), dan kata seperti itu umumnya perlu artikel di depannya."
+    },
+    "context": "Di acara perusahaan: seorang mitra bisnis memberi sambutan."
+  },
+  {
+    "concept": "articles",
+    "format": "ERROR",
+    "diff": 1040,
+    "prompt": "Mana bagian yang salah? \"Our branch has a ATM near the main entrance.\"",
+    "options": [
+      "Our branch",
+      "a",
+      "ATM",
+      "near the main entrance"
+    ],
+    "answer": "a",
+    "why": "Bandingkan \"a machine\" dan \"an ATM\". Singkatan ATM dibaca huruf demi huruf, \"ei-ti-em\", jadi dimulai dengan bunyi vokal. Karena itu artikel (article)nya an, bukan a.",
+    "whyWrong": {
+      "Our branch": "\"Our branch\" (cabang kami) benar sebagai pelaku, dan cocok dengan \"has\".",
+      "ATM": "\"ATM\" berbentuk tunggal (singular) dan cocok dengan makna satu mesin, jadi kata ini benar.",
+      "near the main entrance": "\"near the main entrance\" menunjukkan tempat, dan \"the\" cocok karena pintu masuk utama di gedung itu jelas."
+    },
+    "context": "Di bank: seorang petugas menulis petunjuk untuk nasabah."
+  },
+  {
+    "concept": "articles",
+    "format": "ERROR",
+    "diff": 1085,
+    "prompt": "Mana bagian yang salah? \"The next trade fair is in the Singapore.\"",
+    "options": [
+      "The next trade fair",
+      "is in",
+      "the",
+      "Singapore"
+    ],
+    "answer": "the",
+    "why": "Bandingkan \"in the city\" dan \"in Singapore\". \"City\" adalah kata benda (noun) biasa, jadi perlu artikel (article) untuk menunjukkan kota yang mana. \"Singapore\" adalah nama negara, dan namanya sendiri sudah menunjuk satu tempat. Nama negara seperti ini umumnya tanpa artikel, jadi the dihapus: \"in Singapore\".",
+    "whyWrong": {
+      "The next trade fair": "\"The next trade fair\" benar: \"next\" menunjuk satu pameran tertentu dalam urutan, jadi \"The\" di depannya cocok.",
+      "is in": "\"is in\" benar: \"is\" cocok dengan satu pameran, dan \"in\" dipakai untuk menyebut negara tempat acara.",
+      "Singapore": "\"Singapore\" benar sebagai nama tempat, dengan huruf besar di awal."
+    },
+    "context": "Di bagian pemasaran: seorang staf menulis pengumuman acara."
+  },
+  {
+    "concept": "articles",
+    "format": "ERROR",
+    "diff": 1050,
+    "prompt": "Mana bagian yang salah? \"Mr. Park is a oldest member of our sales team.\"",
+    "options": [
+      "Mr. Park is",
+      "a",
+      "member",
+      "of our sales team"
+    ],
+    "answer": "a",
+    "why": "Bandingkan \"an old member\" (salah satu anggota yang tua) dan \"the oldest member\" (anggota yang paling tua). \"Oldest\" berarti paling tua, jadi menunjuk satu orang tertentu di tim itu, dan artikel (article) yang dipakai adalah the.",
+    "whyWrong": {
+      "Mr. Park is": "\"Mr. Park is\" benar: satu orang dengan kata kerja (verb) \"is\".",
+      "member": "\"member\" benar berbentuk tunggal (singular) karena yang dibicarakan satu orang.",
+      "of our sales team": "\"of our sales team\" benar untuk menunjukkan kelompok tempat orang itu bekerja."
+    },
+    "context": "Di acara perpisahan: seorang rekan menulis pidato singkat."
+  },
+  {
+    "concept": "articles",
+    "format": "ERROR",
+    "diff": 1080,
+    "prompt": "Mana bagian yang salah? \"The elevator is on a left side of the lobby.\"",
+    "options": [
+      "The elevator",
+      "a",
+      "left side",
+      "of the lobby"
+    ],
+    "answer": "a",
+    "why": "Bandingkan \"a chair in the lobby\" (salah satu kursi) dan \"the left side of the lobby\" (sisi kiri lobi). Lobi punya satu sisi kiri, dan \"of the lobby\" memperjelasnya. Karena bagian itu sudah tertentu, dipakai the, bukan a.",
+    "whyWrong": {
+      "The elevator": "\"The elevator\" benar: pembicara menunjuk lift yang ada di gedung itu.",
+      "left side": "\"left side\" benar dan berbentuk tunggal (singular), karena yang dimaksud satu sisi.",
+      "of the lobby": "\"of the lobby\" benar untuk menjelaskan sisi dari ruangan mana."
+    },
+    "context": "Di gedung kantor: seorang resepsionis menulis petunjuk arah."
+  }
+]

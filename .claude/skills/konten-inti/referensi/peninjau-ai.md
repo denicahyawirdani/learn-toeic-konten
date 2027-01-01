@@ -98,3 +98,33 @@ Pensiun dan `credits` tidak butuh stempel. Semua hasil untuk `h` yang sama harus
 CI hanya menandai merah. Supaya konten tanpa bukti tidak bisa digabung, manusia harus mewajibkan pemeriksaan `validate` di branch protection `main` dan melarang push langsung ke `main` (push ke `main` dibandingkan dengan dirinya sendiri, jadi selalu lolos).
 
 Alat tidak bisa memastikan bahwa `hasil.json`, `alasan.json`, `hasil-tag.json`, atau `temuan.json` memang berasal dari peninjau atau bahwa tindakannya benar; itu tanggung jawab sesi yang menjalankannya. Stempel dan hasil bisa dipalsukan oleh yang berniat, tetapi tidak lagi tanpa jejak. Karena itu berkas-berkas itu ikut di-commit di `review/konten/<slug>/` supaya manusia bisa memeriksanya.
+
+## Menjalankan banyak tiket (sesi tingkat atas)
+
+Pelajaran dari 18 Konsep × beberapa tiket (≈ 3.000 Soal):
+- **Penulis berhenti di langkah 4.** Sesi atas menjalankan `siapkan` dan `siapkan-alasan` (satu skrip kecil per folder membantu), lalu memanggil peninjau. Satu peninjau boleh memeriksa beberapa berkas masuk (≈ 40 sampai 60 butir per agent), asal tiap hasil ditulis ke `hasil.json` atau `alasan.json` di folder berkas masuknya. Peninjau buta dan peninjau alasan tetap agent berbeda, dan keduanya berbeda dari penulis.
+- **Prompt peninjau selalu memuat**: "baca HANYA berkas ini", "jangan pakai skrip penanda massal (nilai tiap butir sendiri)", `h` disalin persis, dan jalur keluaran. Peninjau yang hasilnya dibuat skrip penanda massal ditolak (lihat "Tanda bahaya").
+- **Mencocokkan**: `tinjau.py bandingkan draf.json hasil.json` (semua putaran berurutan: `hasil.json`, `hasil-2.json`, ...) dan `tinjau.py alasan draf.json alasan.json` (semua putaran). Untuk folder dengan beberapa draf, nama hasil mengikuti draf (`hasil-p2.json`, `alasan-set-2.json`) dan `--bahan` hanya untuk draf yang merujuk bahan.
+- **Butir ditandai**: kirim ke penulisnya (SendMessage) dengan jalur `alasan.json` atau `hasil.json` dan butir yang gagal; penulis memperbaiki `draf.json` (bukan prompt, pilihan, atau kunci bila tidak perlu) dan menjalankan `tambah.py` lagi. Sesi atas lalu menjalankan `siapkan` atau `siapkan-alasan` lagi (`masuk-2.json`, `masuk-alasan-2.json`) dan memanggil peninjau **baru** hanya untuk butir yang berubah (hasil: `hasil-2.json`, `alasan-2.json`). Mengubah `why` atau `whyWrong` membatalkan stempel alasan; mengubah `prompt`, pilihan, `context`, atau bahan membatalkan stempel buta. Ulangi sampai putaran terakhir bersih untuk tiap `h`. Jangan menulis stempel atau hasil sendiri.
+- **Hasil yang tidak sah dibuang**: putaran yang formatnya ditolak (mis. Part 1 tanpa `LIHAT:`) tidak pernah sah; hapus berkasnya sebelum commit supaya `periksa_baru.py` tidak membaca dua hasil untuk `h` yang sama. Putaran sah yang hanya sudah usang (butir sudah diubah) tetap disimpan.
+- **Batas pengulangan**: butir yang tetap gagal sesudah dua perbaikan dibuang atau diganti formatnya, bukan dibela.
+
+## Aturan alasan yang ketat (hasil pemakaian nyata)
+
+Peninjau alasan menandai pola berikut; penulis menghindarinya sejak awal:
+1. **Istilah dua bahasa pada kemunculan pertama di teks yang dibaca Pelajar**: kata kerja (verb), kata benda (noun), kata sifat (adjective), jamak (plural), tunggal (singular), terhitung (countable), tak terhitung (uncountable), bentuk dasar (base form), klausa (clause), dst. Berlaku per butir (tiap butir dibaca sendiri) dan juga untuk teks pilihan jawaban bila memuat istilah.
+2. **`whyWrong` tidak boleh menyatakan atau memparafrasekan isi kunci.** Alasan penyingkir cukup menyebut hal yang membantah pilihan salah itu (kutipan transkrip yang relevan) atau "hal itu tidak disebut"; kalimat penutup seperti "yang benar adalah ..." atau "yang sakit adalah dokternya" membuka kunci ke butir lain dalam Set yang sama. Soal dengar Part 3/4 paling sering kena ini.
+3. **Terlalu mutlak**: "selalu", "tidak pernah", "hanya", "semua" (mis. "faktur tidak pernah memuat jangka waktu", "any memerlukan kata negatif"). Pakai "umumnya" atau "biasanya", atau sebut batasnya ("di sini").
+4. **Kalimat yang tidak berdiri sendiri**: `whyWrong` yang bergantung pada pilihan lain ("sama seperti pilihan pertama") atau `why` yang tanpa subjek.
+5. **Arti atau klaim yang keliru**: arti frasa yang sebenarnya inferensi konteks ("The other chairs berarti kursi yang masih kurang" → "di surel ini, ..."), atau penjelasan peran kata yang salah ("Any berarti apakah ada").
+6. **Kutipan yang tidak cocok dengan teks**: kutipan Inggris di alasan harus sama persis dengan transkrip, teks, atau `say` (cocokkan dengan skrip sebelum meninjau).
+7. **`prompt` atau `context` yang membocorkan kunci** (mis. `context` "memuji anggota timnya" menyisakan satu sifat positif; prompt "kenapa tamu tidak perlu membayar" menjelaskan arti kunci). Netralkan konteksnya.
+8. **Pernyataan Part 1 tentang gambar** harus cocok dengan PNG yang tampak (posisi, warna); peninjau alasan membuka PNG.
+
+## Peninjau Insight
+
+Insight tidak punya stempel hash; buktinya berkas `review/insight/tN/tinjau*.md` yang dikomit. Peninjau berperan sebagai Pelajar dari nol yang sekaligus penyunting, hanya membaca satu berkas `bab.json` fragmen, tidak mengedit, dan menulis temuan WAJIB atau SARAN per halaman dengan `VERDIK:` di akhir. Pemeriksaannya: istilah dipakai sebelum dijelaskan (termasuk label `marks`), kalimat Inggris salah, terjemahan meleset, klaim terlalu mutlak, `marks` (teks ada di `en`, peran benar menurut konvensi buku), deretan bentuk kata kerja, halaman lebih dari satu gagasan, 3 sampai 8 halaman, judul `Indonesia (English)`. Alur lengkap, termasuk putaran peninjauan dan konvensi buku: [konten-insight](../../konten-insight/SKILL.md).
+
+## Batas pemakaian (rate limit) dan agen terputus
+
+Agen (penulis atau peninjau) bisa terhenti di tengah dengan galat 429 ("5-hour limit" atau "weekly limit"). Hasil kerja yang sudah ditulis ke berkas tersimpan. Cara melanjutkan: tunggu tanggal pulih yang disebut galat, lalu `SendMessage` ke agen yang sama (jangan membuat duplikat) dengan perintah memeriksa dulu apa yang sudah ia kerjakan. Peninjau buta yang terputus tanpa menulis hasil lengkap diganti peninjau baru; hasil `hasil.json` yang formatnya tidak valid dihapus sebelum commit. Rancang pekerjaan paralel supaya tiap agen mandiri (berkas keluarannya sendiri) dan tidak berbagi folder scratchpad.
