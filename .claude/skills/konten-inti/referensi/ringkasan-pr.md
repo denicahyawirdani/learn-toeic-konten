@@ -28,7 +28,7 @@ Isi (isi semua bagian, tulis "tidak ada" bila kosong):
 - Peninjau AI penjelasan: <jumlah entri berstempel / jumlah entri>, <temuan berat dan ringan>, <temuan ringan yang dipertahankan dan alasannya>
 - Bukti: `review/konten/<slug>/` (`hasil.json`, `alasan.json`, `hasil-tag.json`, `temuan.json`, stempel)
 - Validator: <hasil content-tool validate>
-- Peringatan `lengkap.py`: <salin barisnya, mis. "Konsep past: 87 Soal (< 100)">
+- Peringatan `lengkap.py`: <salin barisnya, mis. "Konsep past: 87 Soal (< 150)">
 - Peringatan `tambah.py` dan `peta.py` (posisi, format): <salin dan jelaskan>
 - Audio: <audio-check, bila ada Set Dengar>
 - Katalog README: <ya, `katalog.py --tulis` dijalankan; sebut angka yang berubah, mis. "ERROR 378 → 418">

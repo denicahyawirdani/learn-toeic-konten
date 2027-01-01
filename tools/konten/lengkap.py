@@ -3,7 +3,7 @@
 - Bacaan Part 6: tiap kosong [n] punya tepat satu Soal; Bacaan Part 7: minimal 2 Soal.
 - Set Dengar Part 3 dan 4: minimal 2 Soal; Part 1: minimal 1 Soal.
 - Adegan dipakai oleh satu Set Dengar Part 1.
-- Konsep: jumlah Soal (bank + baris Templat) dilaporkan; peringatan bila < 100.
+- Konsep: jumlah Soal (bank + baris Templat) dilaporkan; peringatan bila < 150.
 Soal yang sudah pensiun tidak dihitung di mana pun.
 Keluar kode 1 bila ada MASALAH. Peringatan tidak menggagalkan.
 """
@@ -38,7 +38,7 @@ cnt = {}
 for q in bank: cnt[q["concept"]] = cnt.get(q["concept"], 0) + 1
 for t in d["templates"]: cnt[t["concept"]] = cnt.get(t["concept"], 0) + len(t.get("rows", []))
 for c in d["concepts"]:
-    if cnt.get(c["id"], 0) < 100: warn.append(f"Konsep {c['id']}: {cnt.get(c['id'], 0)} Soal (< 100)")
+    if cnt.get(c["id"], 0) < 150: warn.append(f"Konsep {c['id']}: {cnt.get(c['id'], 0)} Soal (< 150)")
 for e in errs: print("MASALAH", e)
 for w in warn: print("peringatan", w)
 print("kelengkapan:", "OK" if not errs else f"{len(errs)} masalah", f"({len(warn)} peringatan)")

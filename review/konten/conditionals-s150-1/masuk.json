@@ -1,0 +1,435 @@
+[
+  {
+    "n": 1,
+    "h": "272f1ae765a91a51",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"If the storeroom will be empty tomorrow, we will start the repairs.\"",
+    "context": "Di gudang: mandor membicarakan jadwal perbaikan lantai.",
+    "options": [
+      "will be",
+      "tomorrow",
+      "will start",
+      "the repairs"
+    ]
+  },
+  {
+    "n": 2,
+    "h": "51854a2af5db5582",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"If the meeting ends early, the secretary will sends the notes before five.\"",
+    "context": "Di ruang sekretariat: staf menjelaskan pembagian notula.",
+    "options": [
+      "will sends",
+      "ends",
+      "the notes",
+      "before five"
+    ]
+  },
+  {
+    "n": 3,
+    "h": "1161cc10c36a9cd9",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"If the hotel had a pool, more families would booking rooms there.\"",
+    "context": "Rapat pemasaran hotel: tim membayangkan fasilitas baru.",
+    "options": [
+      "would booking",
+      "had",
+      "more families",
+      "there"
+    ]
+  },
+  {
+    "n": 4,
+    "h": "d9f218697a724820",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"If the bakery raised its prices, customers would went elsewhere.\"",
+    "context": "Di toko roti: pemilik dan pegawainya membahas harga.",
+    "options": [
+      "would went",
+      "raised",
+      "its prices",
+      "elsewhere"
+    ]
+  },
+  {
+    "n": 5,
+    "h": "646c5f106e9e7e23",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"If the clerk had went to the counter earlier, he would have met the courier.\"",
+    "context": "Di kantor pos: dua petugas membahas kejadian kemarin sore.",
+    "options": [
+      "had went",
+      "the counter",
+      "earlier",
+      "would have met"
+    ]
+  },
+  {
+    "n": 6,
+    "h": "c56b886f5de69c4b",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"If Ms. Reed had paid in cash, she would has received a discount.\"",
+    "context": "Di toko perabot: kasir menceritakan pembelian minggu lalu.",
+    "options": [
+      "would has received",
+      "had paid",
+      "in cash",
+      "a discount"
+    ]
+  },
+  {
+    "n": 7,
+    "h": "7b4f74b89d7da6f6",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"Provided of the supplier agrees, we will move the delivery to Thursday.\"",
+    "context": "Di bagian pengadaan: staf menulis rencana pengiriman.",
+    "options": [
+      "Provided of",
+      "agrees",
+      "will move",
+      "to Thursday"
+    ]
+  },
+  {
+    "n": 8,
+    "h": "585c589ad51c2c12",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"Had the driver take the highway, he would have arrived before lunch.\"",
+    "context": "Di kantor ekspedisi: manajer meninjau perjalanan kemarin.",
+    "options": [
+      "take",
+      "Had",
+      "would have arrived",
+      "before lunch"
+    ]
+  },
+  {
+    "n": 9,
+    "h": "3532fb9038dbdd5d",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"If the shop had lowered its prices, sales would have rise.\"",
+    "context": "Rapat akhir tahun: tim toko pakaian menilai penjualan.",
+    "options": [
+      "would have rise",
+      "had lowered",
+      "its prices",
+      "sales"
+    ]
+  },
+  {
+    "n": 10,
+    "h": "864cbb010c8c05e1",
+    "format": "WHY",
+    "prompt": "Kenapa \"If the parking lot is full, visitors park on the street.\" memakai park, bukan would park?",
+    "context": "Di pos keamanan gedung: petugas menjelaskan keadaan parkir.",
+    "options": [
+      "Karena kalimat ini menggambarkan kebiasaan nyata, dan syarat serta akibatnya sama-sama memakai bentuk kini (simple present)",
+      "Karena \"visitors\" jamak (plural), dan would dipakai untuk subjek (subject) tunggal (singular)",
+      "Karena kejadian itu sudah selesai kemarin"
+    ]
+  },
+  {
+    "n": 11,
+    "h": "eb4d4f19ad189611",
+    "format": "WHY",
+    "prompt": "Maksud petugas: tanpa kartu, tamu akan dihentikan. Kenapa \"Unless you don't show your badge, the guard will stop you.\" tidak menyampaikan maksud itu?",
+    "context": "Di lobi kantor: petugas baru menyusun papan pengumuman.",
+    "options": [
+      "Karena unless dipakai untuk kejadian yang sudah lewat",
+      "Karena unless sudah berarti \"jika tidak\", sehingga tambahan don't membalik syaratnya",
+      "Karena will tidak boleh muncul di kalimat utama (main clause) yang berpasangan dengan unless"
+    ]
+  },
+  {
+    "n": 12,
+    "h": "7f64a71c633d70a8",
+    "format": "WHY",
+    "prompt": "Kenapa \"If Ms. Lee were here, she would sign the contract.\" memakai were, padahal Ms. Lee satu orang?",
+    "context": "Di kantor cabang: staf menunggu tanda tangan pimpinan.",
+    "options": [
+      "Karena Ms. Lee ada di sana kemarin",
+      "Karena gelar Ms. membuat nama orang dianggap jamak (plural)",
+      "Karena were di sini menandai keadaan yang dibayangkan, bukan jumlah orangnya"
+    ]
+  },
+  {
+    "n": 13,
+    "h": "5c72a0714981a8e6",
+    "format": "WHY",
+    "prompt": "Kenapa had di \"If the café had a terrace, we would eat outside.\" tidak berarti \"dulu kafe itu punya teras\"?",
+    "context": "Saat jam makan siang: dua rekan kerja duduk di dalam kafe.",
+    "options": [
+      "Karena bentuk lampau (simple past) sesudah if di sini menandai pengandaian yang berlawanan dengan keadaan sekarang",
+      "Karena had di kalimat ini adalah kata bantu (auxiliary verb) untuk eat",
+      "Karena kafe itu akan membangun teras tahun depan"
+    ]
+  },
+  {
+    "n": 14,
+    "h": "8f85675b393ceef1",
+    "format": "WHY",
+    "prompt": "Kenapa \"If she had read the memo, she would have brought her laptop yesterday.\" memakai would have brought, bukan would bring?",
+    "context": "Sesudah pelatihan: panitia membicarakan seorang peserta.",
+    "options": [
+      "Karena ia memang membawa laptopnya",
+      "Karena akibat yang dibayangkan itu berada di masa lalu, yaitu kemarin",
+      "Karena she adalah satu orang, sehingga perlu have"
+    ]
+  },
+  {
+    "n": 15,
+    "h": "a98d7901c5acc92b",
+    "format": "WHY",
+    "prompt": "Kenapa bagian akibat di \"If the elevator stops, press the red button.\" tidak punya subjek (subject)?",
+    "context": "Di dalam gedung: teknisi membaca petunjuk keselamatan.",
+    "options": [
+      "Karena subjeknya adalah \"the red button\"",
+      "Karena sesudah klausa if (if-clause) subjek tidak boleh ditulis lagi",
+      "Karena bagian akibatnya berupa kalimat perintah (imperative), yang langsung ditujukan kepada pembaca"
+    ]
+  },
+  {
+    "n": 16,
+    "h": "dc5732a4f0bc6009",
+    "format": "WHY",
+    "prompt": "Kenapa \"Were the rent lower, we would move to that building.\" tetap berarti kalimat bersyarat walau tanpa if?",
+    "context": "Di kantor konsultan: direktur menulis pendapat tentang lokasi baru.",
+    "options": [
+      "Karena were dipindahkan ke depan subjek (subject) untuk menggantikan if",
+      "Karena would sendirian sudah cukup untuk menggantikan if di kalimat apa pun",
+      "Karena kalimat ini sebenarnya pertanyaan yang jawabannya ya atau tidak"
+    ]
+  },
+  {
+    "n": 17,
+    "h": "995bf7a6b18a501b",
+    "format": "WHY",
+    "prompt": "Kenapa ada dua had di \"If the truck had had more space, we would have loaded every box.\"?",
+    "context": "Di dermaga bongkar muat: petugas menjelaskan muatan yang tertinggal.",
+    "options": [
+      "Karena pengulangan had membuat artinya lebih kuat, seperti \"sangat punya\"",
+      "Karena had pertama adalah kata bantu (auxiliary verb), dan had kedua berarti \"punya\" dalam bentuk ketiga (past participle)",
+      "Karena ada dua benda yang dimiliki truk itu"
+    ]
+  },
+  {
+    "n": 18,
+    "h": "7c28b09672344901",
+    "format": "WHY",
+    "prompt": "Kenapa \"The café will stay open late as long as enough customers come.\" memakai as long as, bukan unless?",
+    "context": "Di sebuah kafe: manajer memberi tahu pegawai tentang jam kerja.",
+    "options": [
+      "Karena kedatangan pelanggan adalah syarat supaya kafe tetap buka",
+      "Karena as long as di sini mengukur panjang antrean pelanggan",
+      "Karena unless tidak bisa ditaruh di tengah kalimat"
+    ]
+  },
+  {
+    "n": 19,
+    "h": "d7260eeaca1be10e",
+    "format": "WHY",
+    "prompt": "Kenapa resepsionis berkata \"If the courier comes before noon, give him this box.\" dan bukan \"When the courier comes ...\"?",
+    "context": "Di meja depan kantor: resepsionis menitipkan paket kepada rekannya.",
+    "options": [
+      "Karena kurir itu sudah datang tadi pagi",
+      "Karena ia belum yakin kurir itu akan datang sebelum siang",
+      "Karena when dipakai untuk pertanyaan saja"
+    ]
+  },
+  {
+    "n": 20,
+    "h": "420cbb32fd514004",
+    "format": "WHY",
+    "prompt": "Kenapa \"We will take a taxi if the bus is late.\" ditulis tanpa koma, sedangkan \"If the bus is late, we will take a taxi.\" memakai koma?",
+    "context": "Di kelas menulis surel bisnis: peserta membandingkan dua kalimat.",
+    "options": [
+      "Karena kedua kalimat itu berbeda artinya",
+      "Karena kalimat yang lebih panjang perlu koma",
+      "Karena koma umumnya dipakai saat klausa if (if-clause) berada di depan"
+    ]
+  },
+  {
+    "n": 21,
+    "h": "64db55e1ac47a7b1",
+    "format": "WHY",
+    "prompt": "Kenapa penulis memilih \"If the bank lent us the money, we would open a second shop.\" dan bukan \"If the bank lends us the money, we will open a second shop.\"?",
+    "context": "Di kantor pemilik toko: ia menulis surat kepada rekan usahanya.",
+    "options": [
+      "Karena bentuk lends tidak cocok untuk bank",
+      "Karena ia menganggap pinjaman itu kecil kemungkinannya",
+      "Karena bank sudah memberikan uangnya bulan lalu"
+    ]
+  },
+  {
+    "n": 22,
+    "h": "e67a8e8791ae661f",
+    "format": "WHY",
+    "prompt": "Kenapa drives salah di \"If she had a car, she would drives to work.\"?",
+    "context": "Di ruang istirahat: dua pegawai membahas perjalanan ke kantor.",
+    "options": [
+      "Karena sesudah would kata kerja memakai bentuk -ing",
+      "Karena she adalah subjek (subject) jamak (plural)",
+      "Karena sesudah would, kata kerja (verb) memakai bentuk dasar (base form)"
+    ]
+  },
+  {
+    "n": 23,
+    "h": "c2c710852bddf117",
+    "format": "WHY",
+    "prompt": "Kenapa arrive tidak memakai akhiran -s di \"Should the client arrive early, offer her some coffee.\"?",
+    "context": "Di ruang tamu kantor: asisten membaca pesan dari atasannya.",
+    "options": [
+      "Karena should adalah kata bantu (auxiliary verb), dan kata kerja (verb) sesudahnya memakai bentuk dasar (base form)",
+      "Karena \"the client\" jamak (plural)",
+      "Karena klien itu sudah tiba kemarin"
+    ]
+  },
+  {
+    "n": 24,
+    "h": "ed5d41253ed20cfc",
+    "format": "WHY",
+    "prompt": "Kenapa dari kalimat \"We would have finished on time if the printer had not stopped.\" kita tahu bahwa printernya berhenti?",
+    "context": "Di percetakan: tim menjelaskan keterlambatan brosur.",
+    "options": [
+      "Karena not di kalimat ini tidak punya arti dan boleh diabaikan",
+      "Karena klausa if (if-clause) di belakang kalimat melaporkan fakta",
+      "Karena pola ini membayangkan kebalikan dari kejadian yang sebenarnya"
+    ]
+  },
+  {
+    "n": 25,
+    "h": "71bdeed1bf4da034",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: pemandu memberi tahu rombongan apa yang terjadi bila tur hari ini selesai lebih awal.",
+    "context": "Di bus wisata: pemandu membuka pengumuman untuk peserta.",
+    "options": [
+      "If the tour ends early, the guide will takes you to the market.",
+      "If the tour will end early, the guide take you to the market.",
+      "If the tour ends early, the guide will take you to the market."
+    ]
+  },
+  {
+    "n": 26,
+    "h": "7315baae1cc799f1",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: pemilik kafe membayangkan sesuatu; kafenya sekarang tidak punya taman.",
+    "context": "Di sebuah kafe: pemiliknya mengobrol dengan pemasok kopi.",
+    "options": [
+      "If our café had a garden, we would serve breakfast outside.",
+      "If our café has a garden, we would served breakfast outside.",
+      "If our café would have a garden, we will serve breakfast outside."
+    ]
+  },
+  {
+    "n": 27,
+    "h": "d696b06985d9db34",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: kejadiannya kemarin; pilot tidak melihat badai dan tidak mengubah rute.",
+    "context": "Di kantor maskapai: petugas menulis laporan penerbangan.",
+    "options": [
+      "If the pilot had seen the storm, he would have change the route.",
+      "If the pilot had saw the storm, he would have changed the route.",
+      "If the pilot had seen the storm, he would have changed the route."
+    ]
+  },
+  {
+    "n": 28,
+    "h": "efa94196a46076d8",
+    "format": "REWRITE",
+    "prompt": "Pilih kalimat yang artinya sama dengan: \"The bakery will close early unless more customers come.\"",
+    "context": "Di toko roti: pegawai membaca pesan dari pemilik.",
+    "options": [
+      "If more customers come, the bakery will close early.",
+      "If more customers do not come, the bakery will not close early.",
+      "If more customers do not come, the bakery will close early."
+    ]
+  },
+  {
+    "n": 29,
+    "h": "216989a5d731c5da",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: laporan resmi; kemarin pemandu tidak bisa berbahasa Thailand, dan kalimatnya dibuka tanpa if.",
+    "context": "Di biro perjalanan: karyawan menulis penilaian tentang tur.",
+    "options": [
+      "Had the guide spoken Thai, we would have understood the tour.",
+      "Had spoken the guide Thai, we would have understood the tour.",
+      "Had the guide spoke Thai, we would have understood the tour."
+    ]
+  },
+  {
+    "n": 30,
+    "h": "372b5f3bf88bfe93",
+    "format": "REWRITE",
+    "prompt": "Pilih kalimat yang artinya sama dengan: \"If I had the key, I would open the storeroom.\"",
+    "context": "Di lorong gudang: seorang staf berbicara dengan rekannya.",
+    "options": [
+      "I do not have the key, so I cannot open the storeroom.",
+      "I have the key, so I will open the storeroom.",
+      "I had the key, so I opened the storeroom."
+    ]
+  },
+  {
+    "n": 31,
+    "h": "1dd75b4d67c439a9",
+    "format": "REWRITE",
+    "prompt": "Pilih kalimat yang artinya sama dengan: \"If the taxi had come on time, we would have caught the flight.\"",
+    "context": "Di bandara: seorang pegawai menelepon kantornya.",
+    "options": [
+      "The taxi is late, so we will miss the flight.",
+      "The taxi did not come on time, so we missed the flight.",
+      "The taxi came on time, so we caught the flight."
+    ]
+  },
+  {
+    "n": 32,
+    "h": "b7e32f82aff95922",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: buku petunjuk mesin; kalimat ini menjelaskan cara kerja mesin pada umumnya.",
+    "context": "Di pabrik: operator baru membuka buku petunjuk.",
+    "options": [
+      "If the machine will get too hot, it stops by itself.",
+      "If the machine gets too hot, it stopped by itself.",
+      "If the machine gets too hot, it stops by itself."
+    ]
+  },
+  {
+    "n": 33,
+    "h": "46278529c7ee1405",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: surat resmi; museum itu sekarang berbayar, dan kalimatnya dibuka tanpa if.",
+    "context": "Di balai kota: seorang pejabat menulis surat kepada pengelola museum.",
+    "options": [
+      "Were the museum free, more families would visit it.",
+      "Was the museum free, more families would visit it.",
+      "Were the museum free, more families will visit it."
+    ]
+  },
+  {
+    "n": 34,
+    "h": "c01646cda487974f",
+    "format": "TYPE",
+    "prompt": "Ketik bentuk kata kerja yang tepat: If the rain ____ before noon, the tour will start at one. (stop)",
+    "context": "Di hotel: petugas wisata berbicara dengan para tamu di lobi."
+  },
+  {
+    "n": 35,
+    "h": "ac3c1d2f089f8597",
+    "format": "TYPE",
+    "prompt": "Ketik bentuk kata kerja yang tepat: If the driver ____ the city better, he would arrive faster. (know)",
+    "context": "Di dalam mobil dinas: dua penumpang melihat peta."
+  },
+  {
+    "n": 36,
+    "h": "e4f79a6b9d3725e3",
+    "format": "TYPE",
+    "prompt": "Ketik bentuk kata kerja yang tepat: If the guests had ____ the early bus, they would have seen the sunrise. (take)",
+    "context": "Di meja informasi hotel: staf membicarakan tur pagi tadi."
+  },
+  {
+    "n": 37,
+    "h": "ebdb804e68855029",
+    "format": "TYPE",
+    "prompt": "Ketik bentuk kata kerja yang tepat: Had the chef ____ more rice, every guest would have eaten. (buy)",
+    "context": "Di dapur restoran: pengelola meninjau acara semalam."
+  }
+]

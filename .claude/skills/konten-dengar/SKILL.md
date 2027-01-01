@@ -5,7 +5,7 @@ description: Dipakai bersama konten-inti saat AI membuat Soal dengar baru dan au
 
 # Konten dengar
 
-Ikuti alur `konten-inti`. Satu tiket ≤ 25 Soal dengar. Kebutuhan per Konsep baru: sekitar 9 Soal LISTEN supaya ≥ 8% dari ≥ 100 Soal; profil `tanggapan` (`part2response`) butuh 40 sampai 70% LISTEN, jadi dua tiket Part 2 dengan fokus berbeda (Wh; lalu yes/no, tag, usul/tawaran, permintaan, pernyataan) dan tanpa pola yang sama. Alat: `tambah.py` (Part 2 dan Soal Part 3/4), `bahan.py` (Set Dengar Part 3/4), `audio.sh` (audio), `periksa.sh --audio`.
+Ikuti alur `konten-inti`. Satu tiket ≤ 25 Soal dengar. Kebutuhan per Konsep baru: sekitar 12 Soal LISTEN supaya ≥ 8% dari ≥ 150 Soal; profil `tanggapan` (`part2response`) butuh 40 sampai 70% LISTEN, jadi dua tiket Part 2 dengan fokus berbeda (Wh; lalu yes/no, tag, usul/tawaran, permintaan, pernyataan) dan tanpa pola yang sama. Alat: `tambah.py` (Part 2 dan Soal Part 3/4), `bahan.py` (Set Dengar Part 3/4), `audio.sh` (audio), `periksa.sh --audio`.
 
 ## Aturan teks yang dibacakan (TTS)
 Semua `say`, `lines[].text`, serta pilihan jawaban Part 1 dan Part 2 dibacakan mesin (pilihan Part 3 dan 4 hanya tampil sebagai teks, jadi boleh memakai angka). Karena itu: tulis angka, jam, dan uang dengan kata (`eleven forty-five`, `ten dollars`); tanpa simbol `$ % & / @ #` (alat menolaknya); kalimat pendek dan lisan; hindari singkatan yang ambigu dan nama yang sulit dilafalkan. Pakai `Man`/`Woman`/`Speaker`.

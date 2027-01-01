@@ -1,0 +1,625 @@
+[
+  {
+    "n": 1,
+    "h": "e2d98fe8b47bd7a4",
+    "concept": "passive",
+    "format": "WHY",
+    "prompt": "Kenapa memakai were, bukan was, dalam \"The samples were tested in the lab yesterday.\"?",
+    "options": [
+      "Karena subjeknya (subject) lebih dari satu benda",
+      "Karena kejadiannya berlangsung setiap hari",
+      "Karena were dipakai bila pelakunya tidak disebut"
+    ],
+    "answer": "Karena subjeknya (subject) lebih dari satu benda",
+    "why": "Bandingkan The sample was tested dan The samples were tested. Keduanya sudah lewat, tetapi yang kedua membicarakan beberapa sampel. Untuk subjek (subject) jamak (plural) di masa lampau (past), be berbentuk were. Sesudahnya tetap tested, bentuk ketiga (past participle).",
+    "whyWrong": {
+      "Karena kejadiannya berlangsung setiap hari": "Kata yesterday menunjuk satu waktu yang sudah lewat, bukan kebiasaan harian.",
+      "Karena were dipakai bila pelakunya tidak disebut": "Ada atau tidaknya pelaku tidak mengubah was menjadi were. Kalimat The sample was tested juga tidak menyebut pelaku."
+    },
+    "context": "Di laboratorium pabrik cat: seorang asisten membaca catatan kerja timnya."
+  },
+  {
+    "n": 2,
+    "h": "795e78697d520a63",
+    "concept": "passive",
+    "format": "WHY",
+    "prompt": "Kenapa memakai is, bukan was, dalam \"The trash is collected every Monday.\"?",
+    "options": [
+      "Karena kegiatannya rutin dan masih berlaku sampai sekarang",
+      "Karena trash adalah benda yang jumlahnya lebih dari satu",
+      "Karena petugas pengangkutnya tidak disebut"
+    ],
+    "answer": "Karena kegiatannya rutin dan masih berlaku sampai sekarang",
+    "why": "Bandingkan The trash was collected last Monday dan The trash is collected every Monday. Yang pertama satu kejadian yang sudah selesai; yang kedua jadwal yang berulang. Untuk kebiasaan, be memakai bentuk kini (present), yaitu is. Kata every Monday menjadi petunjuknya.",
+    "whyWrong": {
+      "Karena trash adalah benda yang jumlahnya lebih dari satu": "Jumlah benda tidak membedakan is dari was. Keduanya sama-sama dipakai dengan subjek (subject) tunggal (singular).",
+      "Karena petugas pengangkutnya tidak disebut": "Kalimat dengan was juga bisa tidak menyebut petugasnya, jadi hal itu tidak menentukan pilihan is."
+    },
+    "context": "Di gedung perkantoran: pengelola menjelaskan jadwal kebersihan kepada penyewa baru."
+  },
+  {
+    "n": 3,
+    "h": "8d16668ab8ce2045",
+    "concept": "passive",
+    "format": "WHY",
+    "prompt": "Kenapa memakai was, bukan is, dalam \"The lobby floor was replaced last month.\"?",
+    "options": [
+      "Karena kejadiannya sudah selesai pada waktu yang lewat",
+      "Karena lantai adalah benda mati, bukan orang",
+      "Karena kalimat pasif (passive) harus memakai was"
+    ],
+    "answer": "Karena kejadiannya sudah selesai pada waktu yang lewat",
+    "why": "Bandingkan The floor is cleaned every day dan The floor was replaced last month. Yang pertama rutinitas, yang kedua kejadian yang sudah lewat, terlihat dari last month. Waktu di kalimat pasif (passive) ditunjukkan oleh be, jadi dipakai bentuk lampau (past) was.",
+    "whyWrong": {
+      "Karena lantai adalah benda mati, bukan orang": "Benda mati juga bisa memakai is, misalnya The floor is cleaned every day.",
+      "Karena kalimat pasif (passive) harus memakai was": "Pasif (passive) juga bisa memakai is, are, atau were. Bentuk be mengikuti waktu dan subjek (subject)."
+    },
+    "context": "Di hotel: manajer gedung bercerita tentang renovasi kepada pemasok bahan bangunan."
+  },
+  {
+    "n": 4,
+    "h": "aaa5c7bcb5491deb",
+    "concept": "passive",
+    "format": "WHY",
+    "prompt": "Kenapa memakai broken, bukan broke, dalam \"The glass door was broken during the move.\"?",
+    "options": [
+      "Karena sesudah was di kalimat pasif (passive) dipakai bentuk ketiga (past participle)",
+      "Karena broke adalah bentuk dasar (base form), sedangkan kalimat ini lampau (past)",
+      "Karena broken adalah kata benda (noun) yang menjelaskan pintu"
+    ],
+    "answer": "Karena sesudah was di kalimat pasif (passive) dipakai bentuk ketiga (past participle)",
+    "why": "Bandingkan The workers broke the door dan The door was broken. Di kalimat pertama, para pekerja melakukan tindakan dan broke berdiri sendiri. Di kalimat kedua, pintunya menerima tindakan, jadi dipakai was + broken, yaitu be + bentuk ketiga (past participle).",
+    "whyWrong": {
+      "Karena broke adalah bentuk dasar (base form), sedangkan kalimat ini lampau (past)": "Broke bukan bentuk dasar. Bentuk dasarnya adalah break, dan broke dipakai di kalimat seperti He broke the glass.",
+      "Karena broken adalah kata benda (noun) yang menjelaskan pintu": "Broken bukan nama benda. Kata ini berasal dari kata kerja (verb) break."
+    },
+    "context": "Di kantor yang baru pindah: seorang staf menulis laporan kerusakan untuk perusahaan asuransi."
+  },
+  {
+    "n": 5,
+    "h": "36ef30962e42bd02",
+    "concept": "passive",
+    "format": "WHY",
+    "prompt": "Kenapa \"Two bicycles were stolen from the parking lot last night.\" tidak memakai by + pelaku?",
+    "options": [
+      "Karena pelakunya tidak diketahui dan yang penting adalah kejadiannya",
+      "Karena kalimat lampau (past) tidak boleh memuat by",
+      "Karena subjeknya (subject) jamak (plural), jadi by harus dihilangkan"
+    ],
+    "answer": "Karena pelakunya tidak diketahui dan yang penting adalah kejadiannya",
+    "why": "Bandingkan The windows were cleaned by Mr. Tan dan Two bicycles were stolen. Di kalimat pertama orangnya diketahui dan disebut. Di kalimat kedua subjeknya (subject) adalah sepeda yang dicuri, belum ada yang tahu siapa pencurinya, dan yang ingin disampaikan adalah sepedanya hilang. Dalam kalimat pasif (passive), by + pelaku boleh tidak ditulis.",
+    "whyWrong": {
+      "Karena kalimat lampau (past) tidak boleh memuat by": "Kalimat lampau (past) boleh memuat by, misalnya The room was cleaned by Mr. Tan.",
+      "Karena subjeknya (subject) jamak (plural), jadi by harus dihilangkan": "Jumlah subjek (subject) memengaruhi pilihan was atau were, bukan boleh tidaknya by."
+    },
+    "context": "Di pos keamanan: petugas menulis laporan untuk pengelola gedung."
+  },
+  {
+    "n": 6,
+    "h": "1ed5097cf4da61a8",
+    "concept": "passive",
+    "format": "WHY",
+    "prompt": "Kenapa memakai by, bukan from, dalam \"The cake was baked by our pastry chef.\"?",
+    "options": [
+      "Karena by memperkenalkan orang yang melakukan tindakan",
+      "Karena by menunjukkan tempat kue itu dibuat",
+      "Karena by menunjukkan bahan yang dipakai untuk kue itu"
+    ],
+    "answer": "Karena by memperkenalkan orang yang melakukan tindakan",
+    "why": "Bandingkan Our pastry chef baked the cake dan The cake was baked by our pastry chef. Kejadiannya sama, tetapi di kalimat kedua kuenya disebut dulu. Pembuatnya pindah ke belakang dan ditandai kata depan (preposition) by. From lebih cocok untuk asal, misalnya a cake from France.",
+    "whyWrong": {
+      "Karena by menunjukkan tempat kue itu dibuat": "Our pastry chef adalah orang, bukan tempat. Tempat biasanya ditulis dengan in atau at, misalnya in our kitchen.",
+      "Karena by menunjukkan bahan yang dipakai untuk kue itu": "Our pastry chef bukan bahan kue. Bahan biasanya ditulis dengan with atau from, misalnya with butter."
+    },
+    "context": "Di restoran hotel: pelayan menjawab pertanyaan tamu tentang hidangan penutup."
+  },
+  {
+    "n": 7,
+    "h": "0ac11d52bf078e77",
+    "concept": "passive",
+    "format": "WHY",
+    "prompt": "Kenapa memakai arrived, bukan was arrived, dalam \"The delivery truck arrived at noon.\"?",
+    "options": [
+      "Karena arrive tidak punya objek (object) yang bisa menerima tindakan",
+      "Karena truk adalah benda, dan benda tidak bisa memakai was",
+      "Karena at noon membuat kalimatnya menjadi kalimat kini (present)"
+    ],
+    "answer": "Karena arrive tidak punya objek (object) yang bisa menerima tindakan",
+    "why": "Bandingkan The driver parked the truck dan The truck arrived. Orang bisa park something, jadi ada The truck was parked. Tetapi orang tidak bisa arrive something: truknya datang sendiri. Kata kerja (verb) seperti ini disebut kata kerja intransitif (intransitive verb) dan umumnya tidak dibuat pasif (passive).",
+    "whyWrong": {
+      "Karena truk adalah benda, dan benda tidak bisa memakai was": "Benda bisa memakai was, misalnya The truck was repaired yesterday.",
+      "Karena at noon membuat kalimatnya menjadi kalimat kini (present)": "At noon hanya menyebut jam. Kata itu tidak mengubah waktu kalimat, dan arrived sendiri berbentuk lampau (past)."
+    },
+    "context": "Di gudang: kepala regu mencatat jam kedatangan kendaraan."
+  },
+  {
+    "n": 8,
+    "h": "473aeb6e48766ac0",
+    "concept": "passive",
+    "format": "WHY",
+    "prompt": "Kenapa memakai repaired, bukan was repaired, dalam \"The technician repaired the elevator this morning.\"?",
+    "options": [
+      "Karena subjeknya (subject) adalah orang yang melakukan tindakan",
+      "Karena this morning membuat was tidak boleh dipakai",
+      "Karena elevator adalah benda tunggal (singular)"
+    ],
+    "answer": "Karena subjeknya (subject) adalah orang yang melakukan tindakan",
+    "why": "Bandingkan The technician repaired the elevator dan The elevator was repaired. Di kalimat pertama yang disebut dulu adalah teknisi, dan dialah yang bekerja; ini kalimat aktif (active). Di kalimat kedua yang disebut dulu adalah lift yang menerima perbaikan, jadi butuh was + bentuk ketiga (past participle).",
+    "whyWrong": {
+      "Karena this morning membuat was tidak boleh dipakai": "Was bisa dipakai bersama this morning, misalnya The lobby was busy this morning.",
+      "Karena elevator adalah benda tunggal (singular)": "Benda tunggal (singular) justru cocok dengan was, jadi jumlah elevator tidak menjelaskan kenapa was tidak ada di sini."
+    },
+    "context": "Di apartemen: petugas lobi menjawab pertanyaan penghuni lewat pesan singkat."
+  },
+  {
+    "n": 9,
+    "h": "c411fab6bdac0ef3",
+    "concept": "passive",
+    "format": "WHY",
+    "prompt": "Kenapa pertanyaan \"Was the warehouse locked last night?\" memakai Was, bukan Did?",
+    "options": [
+      "Karena gudangnya menerima tindakan, jadi be dipindah ke depan untuk bertanya",
+      "Karena Did tidak bisa dipakai untuk kejadian tadi malam",
+      "Karena pertanyaan tentang tempat harus memakai Was"
+    ],
+    "answer": "Karena gudangnya menerima tindakan, jadi be dipindah ke depan untuk bertanya",
+    "why": "Bandingkan Did the guard lock the warehouse? dan Was the warehouse locked? Pertanyaan pertama aktif (active): penjaga mengunci, jadi dipakai Did + bentuk dasar (base form). Pertanyaan kedua pasif (passive), berasal dari The warehouse was locked. Untuk bertanya, was dipindah ke depan subjek (subject).",
+    "whyWrong": {
+      "Karena Did tidak bisa dipakai untuk kejadian tadi malam": "Did bisa dipakai untuk tadi malam, misalnya Did you lock the door last night?",
+      "Karena pertanyaan tentang tempat harus memakai Was": "Tempat juga bisa muncul di pertanyaan dengan Did, misalnya Did they paint the warehouse?"
+    },
+    "context": "Di perusahaan logistik: supervisor menelepon petugas jaga pada pagi hari."
+  },
+  {
+    "n": 10,
+    "h": "64f0c6b2a4203e9e",
+    "concept": "passive",
+    "format": "WHY",
+    "prompt": "Kenapa memakai was not, bukan did not, dalam \"The letter was not signed.\"?",
+    "options": [
+      "Karena kalimat pasif (passive) dibuat negatif (negative) dengan not sesudah be",
+      "Karena did not dipakai untuk kegiatan yang rutin",
+      "Karena surat adalah benda, dan did not dipakai untuk orang"
+    ],
+    "answer": "Karena kalimat pasif (passive) dibuat negatif (negative) dengan not sesudah be",
+    "why": "Bandingkan He did not sign the letter dan The letter was not signed. Di kalimat pertama orangnya melakukan tindakan, jadi negatifnya (negative) did not + bentuk dasar (base form). Di kalimat kedua suratnya menerima tindakan. Bentuk positifnya The letter was signed sudah punya be, jadi cukup ditambah not sesudah was.",
+    "whyWrong": {
+      "Karena did not dipakai untuk kegiatan yang rutin": "Rutin atau tidaknya kegiatan tidak menentukan pilihan ini. Did not juga dipakai untuk satu kejadian yang sudah lewat (past), misalnya She did not come yesterday.",
+      "Karena surat adalah benda, dan did not dipakai untuk orang": "Did not juga bisa dipakai untuk benda, misalnya The machine did not work."
+    },
+    "context": "Di bagian administrasi: seorang asisten memeriksa berkas sebelum dikirim."
+  },
+  {
+    "n": 11,
+    "h": "89c503b9fae74c27",
+    "concept": "passive",
+    "format": "WHY",
+    "prompt": "Kenapa memakai is washed, bukan is washing, dalam \"The company car is washed every Friday.\"?",
+    "options": [
+      "Karena mobilnya menerima tindakan, bukan melakukannya",
+      "Karena is washing dipakai untuk benda jamak (plural)",
+      "Karena is washed berarti kejadiannya sudah lewat"
+    ],
+    "answer": "Karena mobilnya menerima tindakan, bukan melakukannya",
+    "why": "Bandingkan The driver is washing the car dan The car is washed every Friday. Sopir bisa mencuci, tetapi mobil tidak mencuci apa pun; mobil dicuci. Karena itu dipakai kalimat pasif (passive), yaitu is + bentuk ketiga (past participle) washed. Bentuk -ing sesudah is dipakai bila subjek (subject) melakukan kegiatannya.",
+    "whyWrong": {
+      "Karena is washing dipakai untuk benda jamak (plural)": "Is dipakai dengan subjek (subject) tunggal (singular), jadi is washing tidak menandai benda jamak (plural).",
+      "Karena is washed berarti kejadiannya sudah lewat": "Is menandai waktu kini (present), dan every Friday menunjukkan kegiatan yang berulang, bukan kejadian yang lewat."
+    },
+    "context": "Di bagian umum: seorang sopir menjelaskan jadwal perawatan kendaraan."
+  },
+  {
+    "n": 12,
+    "h": "089c1f7a3cbe5399",
+    "concept": "passive",
+    "format": "WHY",
+    "prompt": "Kenapa memakai are, bukan is, dalam \"The bread and the cake are baked before sunrise.\"?",
+    "options": [
+      "Karena ada dua benda yang digabung dengan and",
+      "Karena baked adalah bentuk jamak (plural)",
+      "Karena before sunrise menunjukkan masa lampau (past)"
+    ],
+    "answer": "Karena ada dua benda yang digabung dengan and",
+    "why": "Bandingkan The cake is baked dan The bread and the cake are baked. Di kalimat kedua subjeknya (subject) dua: roti dan kue. Gabungan dengan and umumnya dihitung jamak (plural), jadi be berbentuk are. Jangan terkecoh oleh the cake yang letaknya paling dekat dengan be.",
+    "whyWrong": {
+      "Karena baked adalah bentuk jamak (plural)": "Baked adalah bentuk kata kerja (verb), dan bentuknya tetap sama untuk satu atau banyak benda.",
+      "Karena before sunrise menunjukkan masa lampau (past)": "Before sunrise hanya menyebut bagian hari. Lagi pula are dan is sama-sama bentuk kini (present)."
+    },
+    "context": "Di toko roti: pemilik menjelaskan jam kerja dapur kepada karyawan baru."
+  },
+  {
+    "n": 13,
+    "h": "e94d23b81ec9e0bc",
+    "concept": "passive",
+    "format": "WHY",
+    "prompt": "Kenapa tidak ada was lagi sebelum decorated dalam \"The meeting room was painted and decorated last week.\"?",
+    "options": [
+      "Karena satu was sudah berlaku untuk painted dan decorated",
+      "Karena decorated di sini adalah kata sifat (adjective) untuk last week",
+      "Karena ruangan itu sendiri yang melakukan dekorasi"
+    ],
+    "answer": "Karena satu was sudah berlaku untuk painted dan decorated",
+    "why": "Bandingkan The room was painted. The room was decorated. dengan The room was painted and decorated. Isinya sama, tetapi versi kedua lebih ringkas. Bila dua tindakan pasif (passive) punya subjek (subject) dan waktu yang sama, be cukup ditulis sekali, lalu kedua kata kerja (verb) tetap memakai bentuk ketiga (past participle).",
+    "whyWrong": {
+      "Karena decorated di sini adalah kata sifat (adjective) untuk last week": "Last week adalah keterangan waktu. Decorated tidak menjelaskan minggu, melainkan sesuatu yang terjadi pada ruangan.",
+      "Karena ruangan itu sendiri yang melakukan dekorasi": "Ruangan tidak bisa mendekorasi. Ada orang yang mengerjakannya, walaupun tidak disebut di kalimat ini."
+    },
+    "context": "Di kantor pusat: bagian umum melaporkan pekerjaan renovasi minggu lalu."
+  },
+  {
+    "n": 14,
+    "h": "f097c4cb473f07ae",
+    "concept": "passive",
+    "format": "WHY",
+    "prompt": "Kenapa memakai was given, bukan gave, dalam \"Rina was given a new laptop by her manager.\"?",
+    "options": [
+      "Karena Rina adalah penerima laptop, bukan pemberinya",
+      "Karena laptopnya baru, jadi harus memakai was",
+      "Karena gave dipakai untuk waktu kini (present)"
+    ],
+    "answer": "Karena Rina adalah penerima laptop, bukan pemberinya",
+    "why": "Bandingkan Rina gave a new laptop dan Rina was given a new laptop. Di kalimat pertama Rina memberi; di kalimat kedua Rina diberi. Kata by her manager menunjukkan siapa pemberinya. Give bisa punya dua objek (object), yaitu orang dan barang, dan orangnya boleh menjadi subjek (subject) kalimat pasif (passive).",
+    "whyWrong": {
+      "Karena laptopnya baru, jadi harus memakai was": "Baru atau lama tidak memengaruhi pilihan ini. New hanya menjelaskan laptopnya.",
+      "Karena gave dipakai untuk waktu kini (present)": "Gave adalah bentuk lampau (past) dari give, misalnya He gave me a pen yesterday."
+    },
+    "context": "Di ruang kerja tim desain: dua rekan membicarakan peralatan kantor."
+  },
+  {
+    "n": 15,
+    "h": "fc99479ccad9780e",
+    "concept": "passive",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"The keys were gave to the new tenant on Monday.\"",
+    "options": [
+      "gave",
+      "The keys",
+      "were",
+      "to the new tenant"
+    ],
+    "answer": "gave",
+    "why": "Bandingkan He gave the keys dan The keys were given. Gave dipakai bila subjek (subject) yang memberi. Di sini kuncinya yang diserahkan, dan sesudah were pada kalimat pasif (passive) dipakai bentuk ketiga (past participle): were given.",
+    "whyWrong": {
+      "The keys": "The keys sudah tepat sebagai subjek (subject) jamak (plural), yaitu benda yang diserahkan.",
+      "were": "Were cocok dengan subjek (subject) jamak (plural) dan kejadian yang sudah lewat.",
+      "to the new tenant": "To tepat untuk menunjukkan siapa yang menerima kunci."
+    },
+    "context": "Di kantor pengelola apartemen: seorang staf mencatat serah terima unit."
+  },
+  {
+    "n": 16,
+    "h": "118f349052bfa293",
+    "concept": "passive",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"The old files were threw away by mistake last week.\"",
+    "options": [
+      "threw",
+      "The old files",
+      "were",
+      "by mistake"
+    ],
+    "answer": "threw",
+    "why": "Bandingkan Someone threw away the files dan The files were thrown away. Threw berdiri sendiri bila subjeknya (subject) membuang. Di sini berkasnya yang dibuang, jadi sesudah were dipakai bentuk ketiga (past participle): were thrown away.",
+    "whyWrong": {
+      "The old files": "The old files sudah tepat: kata bendanya (noun) jamak (plural) dan old berada di depannya.",
+      "were": "Were cocok dengan files dan dengan last week.",
+      "by mistake": "By mistake adalah ungkapan yang benar dan berarti tidak sengaja; di sini by tidak menyebut pelaku."
+    },
+    "context": "Di ruang arsip: dua karyawan mencari dokumen tahun lalu."
+  },
+  {
+    "n": 17,
+    "h": "a46b24315e118f89",
+    "concept": "passive",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"A light green color was chose for the walls of the waiting room.\"",
+    "options": [
+      "chose",
+      "A light green color",
+      "was",
+      "for the walls"
+    ],
+    "answer": "chose",
+    "why": "Bandingkan The designer chose the color dan The color was chosen. Di kalimat pertama perancangnya memilih. Di kalimat pasif (passive), warnanya dipilih, jadi sesudah was dipakai bentuk ketiga (past participle): was chosen.",
+    "whyWrong": {
+      "A light green color": "Bagian ini tepat: satu warna, diawali a, dengan kata sifat (adjective) di depan color.",
+      "was": "Was cocok karena yang dibicarakan satu warna.",
+      "for the walls": "For tepat untuk menunjukkan warna itu dipakai untuk bagian apa."
+    },
+    "context": "Di klinik gigi: pemilik membahas hasil renovasi dengan kontraktor."
+  },
+  {
+    "n": 18,
+    "h": "ce4efcb58e568065",
+    "concept": "passive",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"The guests were drove to the airport by the hotel driver.\"",
+    "options": [
+      "drove",
+      "The guests",
+      "were",
+      "by the hotel driver"
+    ],
+    "answer": "drove",
+    "why": "Bandingkan The driver drove the guests dan The guests were driven. Sopir melakukan tindakan, jadi drove berdiri sendiri. Bila tamu yang diantar disebut dulu, kalimatnya pasif (passive) dan sesudah were dipakai bentuk ketiga (past participle): were driven.",
+    "whyWrong": {
+      "The guests": "The guests tepat sebagai orang yang diantar.",
+      "were": "Were cocok dengan guests yang berbentuk jamak (plural).",
+      "by the hotel driver": "By tepat di sini karena memperkenalkan orang yang mengantar."
+    },
+    "context": "Di meja layanan hotel: petugas menulis catatan akhir giliran kerja."
+  },
+  {
+    "n": 19,
+    "h": "82f00eb119d2c5d7",
+    "concept": "passive",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"The floors are wash every night by the cleaning team.\"",
+    "options": [
+      "wash",
+      "The floors",
+      "are",
+      "by the cleaning team"
+    ],
+    "answer": "wash",
+    "why": "Bandingkan They wash the floors dan The floors are washed. Bentuk dasar (base form) wash dipakai bila subjeknya (subject) mencuci. Di sini lantainya yang dicuci, jadi sesudah are dipakai bentuk ketiga (past participle): are washed.",
+    "whyWrong": {
+      "The floors": "The floors tepat sebagai benda jamak (plural) yang dibersihkan.",
+      "are": "Are cocok dengan floors dan dengan kegiatan yang berulang.",
+      "by the cleaning team": "By tepat karena memperkenalkan kelompok yang mengerjakannya."
+    },
+    "context": "Di pusat perbelanjaan: pengawas menjelaskan pembagian kerja malam."
+  },
+  {
+    "n": 20,
+    "h": "e7a77e5e9cdfbcc0",
+    "concept": "passive",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"The gifts were wrapping by two shop assistants before the event.\"",
+    "options": [
+      "wrapping",
+      "The gifts",
+      "were",
+      "by two shop assistants"
+    ],
+    "answer": "wrapping",
+    "why": "Bandingkan Two assistants were wrapping the gifts dan The gifts were wrapped by two assistants. Bentuk -ing cocok bila subjeknya (subject) sedang membungkus. Hadiah tidak membungkus apa pun; hadiah dibungkus. Jadi kalimat pasif (passive) ini butuh bentuk ketiga (past participle): were wrapped.",
+    "whyWrong": {
+      "The gifts": "The gifts tepat sebagai benda yang disiapkan untuk acara.",
+      "were": "Were cocok dengan gifts yang jamak (plural) dan acara yang sudah lewat.",
+      "by two shop assistants": "By tepat karena memperkenalkan dua orang yang mengerjakannya."
+    },
+    "context": "Di toko suvenir: manajer menceritakan persiapan acara perusahaan."
+  },
+  {
+    "n": 21,
+    "h": "217a6c0ad9af2c12",
+    "concept": "passive",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"The new uniforms were designed from a local artist last year.\"",
+    "options": [
+      "from",
+      "The new uniforms",
+      "were designed",
+      "last year"
+    ],
+    "answer": "from",
+    "why": "Bandingkan A local artist designed the uniforms dan The uniforms were designed by a local artist. Di kalimat pasif (passive), orang yang mengerjakan ditandai dengan by. From biasanya menunjukkan asal, misalnya a letter from an artist.",
+    "whyWrong": {
+      "The new uniforms": "Bagian ini tepat: kata sifat (adjective) new berada di depan kata benda (noun) uniforms.",
+      "were designed": "Were designed tepat: seragam dirancang, dan be cocok dengan subjek (subject) jamak (plural).",
+      "last year": "Last year tepat sebagai keterangan waktu lampau (past)."
+    },
+    "context": "Di maskapai penerbangan: bagian humas menulis artikel untuk majalah internal."
+  },
+  {
+    "n": 22,
+    "h": "95480a4ab2ad08c4",
+    "concept": "passive",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: kamu bertanya apakah faktur itu dibayar tepat waktu.",
+    "options": [
+      "Was the invoice paid on time?",
+      "Did the invoice paid on time?",
+      "Was paid the invoice on time?"
+    ],
+    "answer": "Was the invoice paid on time?",
+    "why": "Mulai dari The invoice was paid on time. Untuk bertanya, was dipindah ke depan the invoice, sedangkan paid tetap di tempatnya. Faktur menerima tindakan, jadi kalimatnya pasif (passive): be + bentuk ketiga (past participle).",
+    "whyWrong": {
+      "Did the invoice paid on time?": "Sesudah did umumnya dipakai bentuk dasar (base form), sedangkan paid bukan bentuk dasar. Lagi pula faktur tidak membayar.",
+      "Was paid the invoice on time?": "Urutannya keliru: paid muncul sebelum the invoice, sehingga kalimat terputus di tengah."
+    },
+    "context": "Di bagian keuangan: seorang staf menelepon rekannya di kantor cabang."
+  },
+  {
+    "n": 23,
+    "h": "003f3efa858682e8",
+    "concept": "passive",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: lampu-lampu itu tidak dimatikan tadi malam.",
+    "options": [
+      "The lights were not turned off last night.",
+      "The lights did not turned off last night.",
+      "The lights not were turned off last night."
+    ],
+    "answer": "The lights were not turned off last night.",
+    "why": "Bandingkan The guard did not turn off the lights dan The lights were not turned off. Yang pertama aktif (active), yang kedua pasif (passive) karena lampu menerima tindakan. Pada pasif, not diletakkan sesudah be, lalu diikuti bentuk ketiga (past participle) turned.",
+    "whyWrong": {
+      "The lights did not turned off last night.": "Sesudah did not umumnya dipakai bentuk dasar (base form), sedangkan turned berakhiran -ed.",
+      "The lights not were turned off last night.": "Letak not keliru: kata itu muncul sebelum were."
+    },
+    "context": "Di pabrik tekstil: petugas pagi menulis catatan untuk regu malam."
+  },
+  {
+    "n": 24,
+    "h": "eb7155ddb5df04eb",
+    "concept": "passive",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: lobi itu dibersihkan dua kali sehari.",
+    "options": [
+      "The lobby is cleaned twice a day.",
+      "The lobby is cleaning twice a day.",
+      "The lobby cleaned twice a day."
+    ],
+    "answer": "The lobby is cleaned twice a day.",
+    "why": "Bandingkan Mr. Adi cleans the lobby dan The lobby is cleaned. Pak Adi melakukan pekerjaannya, sedangkan lobi menerimanya. Karena yang disebut dulu adalah lobi, dipakai kalimat pasif (passive): is + bentuk ketiga (past participle) cleaned.",
+    "whyWrong": {
+      "The lobby is cleaning twice a day.": "Is cleaning berarti lobi itu sendiri yang membersihkan sesuatu, padahal lobi adalah tempat.",
+      "The lobby cleaned twice a day.": "Tanpa be, cleaned terbaca sebagai tindakan yang dilakukan oleh lobi."
+    },
+    "context": "Di gedung bank: pengelola menjawab pertanyaan pengunjung tentang kebersihan."
+  },
+  {
+    "n": 25,
+    "h": "c9eadb369c609ace",
+    "concept": "passive",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: Dina direkrut oleh perusahaan itu tahun lalu.",
+    "options": [
+      "Dina was hired by the company last year.",
+      "Dina hired by the company last year.",
+      "Dina was hired the company last year."
+    ],
+    "answer": "Dina was hired by the company last year.",
+    "why": "Bandingkan The company hired Dina dan Dina was hired by the company. Kejadiannya sama, tetapi kalimat kedua menyebut Dina dulu. Karena Dina menerima tindakan, dipakai was + bentuk ketiga (past participle) hired, dan pelakunya ditandai dengan by. Ini kalimat pasif (passive).",
+    "whyWrong": {
+      "Dina hired by the company last year.": "Tanpa be, hired terbaca sebagai tindakan Dina, lalu by the company menjadi tidak nyambung.",
+      "Dina was hired the company last year.": "The company langsung menempel pada hired tanpa kata depan (preposition), sehingga peran perusahaan itu tidak jelas."
+    },
+    "context": "Di bagian personalia: seorang staf memperkenalkan karyawan kepada direktur."
+  },
+  {
+    "n": 26,
+    "h": "77b93ebd00205030",
+    "concept": "passive",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: kecelakaan itu terjadi di dekat gudang kemarin.",
+    "options": [
+      "The accident happened near the warehouse yesterday.",
+      "The accident was happened near the warehouse yesterday.",
+      "The accident is happened near the warehouse yesterday."
+    ],
+    "answer": "The accident happened near the warehouse yesterday.",
+    "why": "Bandingkan The driver reported the accident dan The accident happened. Orang bisa melaporkan sesuatu, jadi ada The accident was reported. Tetapi orang tidak bisa happen something: kejadian itu terjadi begitu saja. Kata kerja intransitif (intransitive verb) seperti happen dipakai langsung tanpa be.",
+    "whyWrong": {
+      "The accident was happened near the warehouse yesterday.": "Was happened keliru karena happen tidak punya objek (object), sehingga tidak bisa dibuat pasif (passive).",
+      "The accident is happened near the warehouse yesterday.": "Is happened keliru karena happen umumnya tidak dibuat pasif (passive), dan is juga bertabrakan dengan yesterday."
+    },
+    "context": "Di perusahaan logistik: petugas keselamatan menyusun laporan untuk atasannya."
+  },
+  {
+    "n": 27,
+    "h": "7fdcdbcf48ff917d",
+    "concept": "passive",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: meja-meja itu dipindahkan ke lantai dua kemarin.",
+    "options": [
+      "The tables were moved to the second floor yesterday.",
+      "The tables was moved to the second floor yesterday.",
+      "The tables were move to the second floor yesterday."
+    ],
+    "answer": "The tables were moved to the second floor yesterday.",
+    "why": "Bandingkan The table was moved dan The tables were moved. Meja dipindahkan orang, jadi kalimatnya pasif (passive): be + bentuk ketiga (past participle) moved. Karena mejanya jamak (plural) dan kejadiannya kemarin, be berbentuk were.",
+    "whyWrong": {
+      "The tables was moved to the second floor yesterday.": "Was dipakai untuk satu benda, sedangkan tables berakhiran -s dan berarti lebih dari satu.",
+      "The tables were move to the second floor yesterday.": "Move masih bentuk dasar (base form), sehingga tidak cocok dipakai langsung sesudah were."
+    },
+    "context": "Di kantor konsultan: dua karyawan mencari perabot untuk acara siang."
+  },
+  {
+    "n": 28,
+    "h": "78762f383b516e90",
+    "concept": "passive",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: kamu bertanya apakah paket-paket itu biasanya ditimbang sebelum dikirim.",
+    "options": [
+      "Are the packages weighed before delivery?",
+      "Do the packages weighed before delivery?",
+      "Are the packages weigh before delivery?"
+    ],
+    "answer": "Are the packages weighed before delivery?",
+    "why": "Bandingkan Do you weigh the packages? dan Are the packages weighed? Yang pertama menanyakan kegiatan orang. Yang kedua menanyakan apa yang dilakukan pada paket, jadi kalimatnya pasif (passive): be + bentuk ketiga (past participle) weighed. Untuk bertanya, are diletakkan sebelum subjek (subject).",
+    "whyWrong": {
+      "Do the packages weighed before delivery?": "Sesudah do umumnya dipakai bentuk dasar (base form), sedangkan weighed berakhiran -ed.",
+      "Are the packages weigh before delivery?": "Weigh masih bentuk dasar (base form), sehingga tidak cocok dipasangkan dengan are."
+    },
+    "context": "Di loket jasa kirim: seorang pelanggan berbicara dengan petugas."
+  },
+  {
+    "n": 29,
+    "h": "981ad29a5dd1c148",
+    "concept": "passive",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: koki itu menyiapkan makanan setiap pagi.",
+    "options": [
+      "The chef prepares the meals every morning.",
+      "The chef is prepared the meals every morning.",
+      "The meals are prepared the chef every morning."
+    ],
+    "answer": "The chef prepares the meals every morning.",
+    "why": "Bandingkan The chef prepares the meals dan The meals are prepared by the chef. Bila koki disebut dulu, dialah yang bekerja, jadi dipakai kalimat aktif (active) tanpa be: prepares, bentuk -s untuk satu orang. Bila makanan yang disebut dulu, barulah dipakai kalimat pasif (passive) dengan be dan by.",
+    "whyWrong": {
+      "The chef is prepared the meals every morning.": "Is prepared membuat koki seolah menerima tindakan, padahal the meals sudah ditulis sebagai benda yang disiapkan.",
+      "The meals are prepared the chef every morning.": "The chef menempel langsung pada prepared tanpa kata depan (preposition), sehingga peran koki tidak jelas."
+    },
+    "context": "Di kantin perusahaan: pengelola menjelaskan kegiatan dapur kepada tamu."
+  },
+  {
+    "n": 30,
+    "h": "aa72ae0524d67d9e",
+    "concept": "passive",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: rak-rak itu dibersihkan dan dicat akhir pekan lalu.",
+    "options": [
+      "The shelves were cleaned and painted last weekend.",
+      "The shelves were cleaned and paint last weekend.",
+      "The shelves were clean and paint last weekend."
+    ],
+    "answer": "The shelves were cleaned and painted last weekend.",
+    "why": "Bandingkan The shelves were cleaned. The shelves were painted. dengan The shelves were cleaned and painted. Rak menerima dua tindakan. Were cukup ditulis sekali, tetapi kedua kata kerja (verb) sama-sama memakai bentuk ketiga (past participle). Pola be + bentuk ketiga ini disebut pasif (passive).",
+    "whyWrong": {
+      "The shelves were cleaned and paint last weekend.": "Paint masih bentuk dasar (base form), sehingga tidak sejajar dengan cleaned.",
+      "The shelves were clean and paint last weekend.": "Clean di sini menjadi kata sifat (adjective) yang menerangkan keadaan, dan paint masih bentuk dasar (base form)."
+    },
+    "context": "Di toko buku: pemilik mengirim kabar kepada karyawan yang baru kembali dari cuti."
+  },
+  {
+    "n": 31,
+    "h": "c7641d325d6edd10",
+    "concept": "passive",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: setiap pengunjung diberi peta di pintu masuk.",
+    "options": [
+      "Every visitor is given a map at the entrance.",
+      "Every visitor is giving a map at the entrance.",
+      "Every visitor is gave a map at the entrance."
+    ],
+    "answer": "Every visitor is given a map at the entrance.",
+    "why": "Bandingkan The guide gives a map dan Every visitor is given a map. Pemandu memberi, sedangkan pengunjung diberi. Karena yang disebut dulu adalah penerimanya, dipakai kalimat pasif (passive): is + bentuk ketiga (past participle) given.",
+    "whyWrong": {
+      "Every visitor is giving a map at the entrance.": "Is giving berarti pengunjunglah yang membagikan peta kepada orang lain, dan itu tidak cocok dengan posisi di soal.",
+      "Every visitor is gave a map at the entrance.": "Gave adalah bentuk lampau (past) yang dipakai sendiri, misalnya He gave me a map, jadi tidak cocok sesudah is."
+    },
+    "context": "Di museum: seorang petugas melatih rekan barunya sebelum jam buka."
+  },
+  {
+    "n": 32,
+    "h": "1a8a7d3dcfafcba8",
+    "concept": "passive",
+    "format": "TYPE",
+    "prompt": "Ketik satu kata, yaitu bentuk yang tepat dari take: \"The photos for the brochure were ____ by a professional photographer.\"",
+    "answer": "taken",
+    "why": "Bandingkan The photographer took the photos dan The photos were taken by the photographer. Di kalimat pertama fotografer melakukan tindakan. Di kalimat pasif (passive), fotonya yang diambil, jadi sesudah were dipakai bentuk ketiga (past participle) dari take, yaitu taken.",
+    "context": "Di agen perjalanan: staf pemasaran menjelaskan pembuatan brosur baru."
+  },
+  {
+    "n": 33,
+    "h": "cbd661387d89a7b5",
+    "concept": "passive",
+    "format": "TYPE",
+    "prompt": "Ketik satu kata, yaitu bentuk be yang tepat: \"The tickets for last night's concert ____ sold at the front desk.\"",
+    "answer": "were",
+    "why": "Bandingkan The ticket was sold dan The tickets were sold. Tiket dijual orang, jadi kalimatnya pasif (passive): be + bentuk ketiga (past participle) sold. Last night's menunjukkan konsernya sudah lewat, dan tickets berbentuk jamak (plural), jadi be menjadi were. Kata concert yang dekat dengan titik kosong bukan subjeknya (subject).",
+    "context": "Di hotel: manajer membahas acara musik bersama tim penjualan."
+  }
+]
