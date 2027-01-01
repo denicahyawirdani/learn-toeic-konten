@@ -34,3 +34,12 @@ Buang butir yang mengandung pola ini kecuali pilihan lainnya dibuat jelas salah.
 - ERROR: bagian palsu seperti "(tidak ada)" jangan dibuat; setiap bagian harus potongan kalimat nyata. Pastikan hanya satu bagian yang salah.
 - Dua pilihan yang sama maknanya setelah ditulis ulang (mis. `a lot of` / `lots of`).
 - Pilihan salah yang ternyata benar karena subjek atau waktu di kalimat berbeda dari yang kamu kira. Baca ulang tiap pilihan salah dengan kalimat penuh.
+
+## Temuan dari peninjauan kurikulum (2026-12)
+- `projects manager` dan `markets report` sah sebagai kata benda majemuk; jangan jadikan pengecoh bentuk jamak yang bisa diterima. Pakai bentuk yang jelas bertentangan dengan kata kerja atau subjek di kalimat (mis. `project managers` dengan `is`).
+- `The museum is open all day except Monday`: `all` dan `every` sama-sama wajar; ganti pengecoh dengan bentuk yang jelas salah (mis. `few` + `day` tunggal).
+- `However` dan `As a result` tanpa petunjuk logika yang tegas: pastikan kalimat sebelumnya memaksa hubungan sebab (mis. 'cannot hold more cars') sebelum memakai konjungsi pengecoh.
+- `replace` dan `repair` pada laptop rusak: keduanya masuk akal di meja layanan; pakai pengecoh yang jelas tidak relevan (mis. `recycle`).
+- Deskripsi foto yang menyebut 'pagar' dan kalimat dengan `gate` membuat pengecoh bisa dibela; samakan kosakata gambar dengan kalimat.
+- Pasangan 'pilih kalimat yang kamu dengar' hanya sah bila kedua pilihan benar secara tata bahasa dan kunci ditentukan oleh `say`; peninjau buta harus memilih lewat `say`.
+- Part 2: balasan yang diawali `Yes` bisa tetap tidak menjawab; pastikan pengecoh tidak terbaca sebagai jawaban tidak langsung yang sopan.

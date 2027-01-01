@@ -40,3 +40,9 @@ Alat: `python3 tools/konten/peta.py` (hanya membaca). Aturan di sini dipakai di 
 ## Setelah menambah
 
 Uji coba `--tulis` selalu di salinan repo (alat menulis ke `packs/core.json` di repo tempat alatnya berada). Jalankan `peta.py` lagi dan lampirkan di PR baris sebelum/sesudah untuk celah yang dikerjakan.
+
+## Profil Format dan Bab (kurikulum baru)
+
+- Profil di `taksonomi.json`: `grammar`, `kosakata`, `urutan` (Konsep urutan kata: REWRITE 20–40%), `tanggapan` (Part 2: LISTEN 40–70%). `peta.py --konsep ID` memberi PERINGATAN bila format di luar rentang; Konsep baru perlu entri di `profil_konsep` (dan subtopik di `subtopik`) sebelum ditulis Soalnya.
+- Kurikulum baru: 18 Konsep tambahan (urutan kata, jenis kata, kata tanya, terhitung, kosakata kantor/belanja/teknologi/restoran/pemasaran/kesehatan, Part 1, jenis pertanyaan, tanggapan Part 2, kata konteks, kuantor, kata benda majemuk, penghubung, lampau). Bab 'Strategi TOEIC (Part 1-7)' untuk yang berorientasi strategi Part.
+- Ukuran tiket menuju ≥ 100: 92 Soal teks (60 + 22 + 10 dst.) lalu ≈ 9 LISTEN; `peta.py` menandai target tiap subtopik di `subtopik`.

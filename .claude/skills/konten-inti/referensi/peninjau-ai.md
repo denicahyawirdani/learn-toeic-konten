@@ -1,6 +1,6 @@
 # Peninjau AI
 
-Tiga tinjauan, masing-masing sub-agent baru: **buta** (Soal tanpa kunci), **alasan** (Soal lengkap dengan kunci, sesudah buta selesai), dan **penjelasan** (Konsep dan Entri Kata). `ubah_soal` hanya butuh tinjauan alasan.
+Empat tinjauan, masing-masing sub-agent baru: **buta** (Soal tanpa kunci), **alasan** (Soal lengkap dengan kunci, sesudah buta selesai), **penjelasan** (Konsep dan Entri Kata), dan **tag** (Konsep sebuah Soal). `ubah_soal` hanya butuh tinjauan alasan; `ubah_tag` hanya butuh tinjauan tag.
 
 ## Peninjau buta
 
@@ -67,6 +67,20 @@ Prompt dasar di atas dipakai untuk Soal teks. Untuk jenis lain, tambahkan ini ke
 4. Temuan `berat`: teks entrinya harus diubah. Itu mengubah `h`, jadi entri itu ditinjau ulang dari nomor 1 dengan peninjau baru; tambahkan hasilnya ke `temuan.json` yang sama. Alat mengingat `h` yang pernah mendapat temuan `berat`, jadi teks yang sama tidak bisa lolos walaupun temuannya dihapus. Temuan `ringan` boleh dipertahankan dengan alasan; bila teksnya kamu ubah, entri itu juga ditinjau ulang. Temuan akurasi yang tidak bisa dipastikan dikeluarkan dari teks dan dilaporkan di PR.
 5. `python3 tools/konten/tinjau.py penjelasan bahan.json temuan.json`. Hanya entri yang `h`-nya cocok dengan tinjauan dan bebas temuan `berat` yang distempel di `bahan.json.tinjau.json`. Entri yang tidak berubah memakai stempel lama. `[]` tidak diterima untuk entri yang belum pernah ditinjau.
 
+## Peninjau tag (`ubah_tag`)
+
+Peninjau memilih Konsep sendiri dari daftar, tanpa tahu Konsep asal, Konsep tujuan, kunci, atau penjelasannya. Jangan memberi tahu bahwa Soal itu akan dipindah, dan jangan menyebut ID-nya (ID memuat nama Konsep asal).
+
+1. `python3 tools/konten/tinjau.py siapkan-tag bahan.json masuk-tag.json`. Isinya `konsep` (id, nama, bab, inti semua Konsep) dan `butir` (soal tanpa kunci, dengan `bacaan` atau `transkrip` bila ada). `h` mencakup ID, Konsep tujuan, dan isi butir.
+2. Kirim sub-agent baru (bukan penulis) dengan prompt ini dan isi `masuk-tag.json`:
+
+   > Kamu ahli kurikulum tata bahasa dan kosakata TOEIC untuk Pelajar Indonesia. `konsep` adalah daftar Konsep yang tersedia; `butir` adalah Soal tanpa kunci. Untuk tiap butir: (a) jawab dulu soalnya untuk dirimu sendiri; (b) tentukan pengetahuan apa yang membedakan jawaban benar dari pilihan lain, bukan kata atau topik yang kebetulan muncul di kalimat; (c) pilih SATU Konsep dari daftar yang paling tepat mengajarkan pengetahuan itu. Bila dua Konsep mungkin, pilih yang lebih khusus. Isi `yakin` true bila Konsep itu jelas paling tepat, false bila Konsep lain sama kuatnya; sebut Konsep lain itu di `alasan`. Nilai tiap butir sendiri-sendiri; jangan memakai skrip yang mengisi semua butir sama. Salin `h` persis apa adanya dan tulis `konsep` persis seperti `id` di daftar. Keluarkan JSON saja: `[{"n":1,"h":"<salin dari butir>","konsep":"<id Konsep>","yakin":true,"alasan":"<pengetahuan yang diuji, satu kalimat>"}]`.
+
+3. Simpan keluarannya ke `hasil-tag.json` apa adanya, lalu `python3 tools/konten/tinjau.py tag bahan.json hasil-tag.json`. Butir distempel di `bahan.json.tag.json` hanya bila Konsep pilihan peninjau sama dengan Konsep tujuan dan `yakin` true. `yakin` yang bukan true/false, `alasan` kosong, atau id Konsep yang tidak dikenal berarti belum ditinjau, bukan ditolak.
+4. Butir yang ditolak diingat di stempel: pasangan Soal dan Konsep tujuan yang sama tidak lolos lagi lewat peninjau lain. Bila pilihan peninjau masuk akal, ganti Konsep tujuannya (`h` berubah) dan tinjau ulang dengan peninjau baru; jangan memberi tahu pilihan peninjau sebelumnya. Selain itu hapus entrinya dan laporkan di PR. Putaran berikutnya disimpan sebagai `hasil-tag-2.json` dan cukup berisi butir yang berubah.
+
+Kalibrasi: prompt ini BELUM dikalibrasi. Sebelum pemakaian pertama, uji dengan `ubah_tag` buatan di salinan repo: campur Soal yang jelas salah Konsep dan Soal yang tag-nya sudah benar tetapi diberi tujuan yang salah. Peninjau yang layak menyetujui kelompok pertama dan menolak semua kelompok kedua. Catat jumlah dan hasilnya di sini. Pasangan yang paling mudah tertukar perlu ikut diuji: `tobe` dan `agreement`, `simplepresent` dan `agreement`.
+
 ## Bukti yang diperiksa CI
 
 `periksa_baru.py` (lewat `periksa.sh` dan CI) membandingkan paket dengan branch tujuan. Tiap Konten baru atau berubah harus punya jejak berpasangan di satu folder `review/konten/<slug>/`:
@@ -75,6 +89,7 @@ Prompt dasar di atas dipakai untuk Soal teks. Untuk jenis lain, tambahkan ini ke
 |---|---|---|
 | Soal baru | `*.tinjau.json` dan `*.alasan.json` | `hasil*.json` (jawaban sama dengan kunci, tanpa jawaban lain) dan `alasan*.json` (`akurat` true) |
 | `ubah_soal` | `bahan.json.alasan.json` | `alasan*.json` |
+| `ubah_tag` | `bahan.json.tag.json` | `hasil-tag*.json` (`konsep` sama dengan Konsep Soal sekarang, `yakin` true) |
 | Konsep, Entri Kata | `bahan.json.tinjau.json` (Konsep juga butuh `bahan.json`-nya) | `temuan.json` (bersih atau ditangani, tanpa temuan berat) |
 | Bacaan, Set Dengar, Adegan | `bahan.json.tinjau.json` | `hasil*.json` Soal yang merujuknya |
 
@@ -82,4 +97,26 @@ Pensiun dan `credits` tidak butuh stempel. Semua hasil untuk `h` yang sama harus
 
 CI hanya menandai merah. Supaya konten tanpa bukti tidak bisa digabung, manusia harus mewajibkan pemeriksaan `validate` di branch protection `main` dan melarang push langsung ke `main` (push ke `main` dibandingkan dengan dirinya sendiri, jadi selalu lolos).
 
-Alat tidak bisa memastikan bahwa `hasil.json`, `alasan.json`, atau `temuan.json` memang berasal dari peninjau atau bahwa tindakannya benar; itu tanggung jawab sesi yang menjalankannya. Stempel dan hasil bisa dipalsukan oleh yang berniat, tetapi tidak lagi tanpa jejak. Karena itu berkas-berkas itu ikut di-commit di `review/konten/<slug>/` supaya manusia bisa memeriksanya.
+Alat tidak bisa memastikan bahwa `hasil.json`, `alasan.json`, `hasil-tag.json`, atau `temuan.json` memang berasal dari peninjau atau bahwa tindakannya benar; itu tanggung jawab sesi yang menjalankannya. Stempel dan hasil bisa dipalsukan oleh yang berniat, tetapi tidak lagi tanpa jejak. Karena itu berkas-berkas itu ikut di-commit di `review/konten/<slug>/` supaya manusia bisa memeriksanya.
+
+## Menjalankan banyak tiket (sesi tingkat atas)
+
+Pelajaran dari 18 Konsep × beberapa tiket (≈ 3.000 Soal):
+- **Penulis berhenti di langkah 4.** Sesi atas menjalankan `siapkan` dan `siapkan-alasan` (satu skrip kecil per folder membantu), lalu memanggil peninjau. Satu peninjau boleh memeriksa beberapa berkas masuk (≈ 40 sampai 60 butir per agent), asal tiap hasil ditulis ke `hasil.json` atau `alasan.json` di folder berkas masuknya. Peninjau buta dan peninjau alasan tetap agent berbeda, dan keduanya berbeda dari penulis.
+- **Prompt peninjau selalu memuat**: "baca HANYA berkas ini", "jangan pakai skrip penanda massal (nilai tiap butir sendiri)", `h` disalin persis, dan jalur keluaran. Peninjau yang hasilnya dibuat skrip penanda massal ditolak (lihat "Tanda bahaya").
+- **Mencocokkan**: `tinjau.py bandingkan draf.json hasil.json` (semua putaran berurutan: `hasil.json`, `hasil-2.json`, ...) dan `tinjau.py alasan draf.json alasan.json` (semua putaran). Untuk folder dengan beberapa draf, nama hasil mengikuti draf (`hasil-p2.json`, `alasan-set-2.json`) dan `--bahan` hanya untuk draf yang merujuk bahan.
+- **Butir ditandai**: kirim ke penulisnya (SendMessage) dengan jalur `alasan.json` atau `hasil.json` dan butir yang gagal; penulis memperbaiki `draf.json` (bukan prompt, pilihan, atau kunci bila tidak perlu) dan menjalankan `tambah.py` lagi. Sesi atas lalu menjalankan `siapkan` atau `siapkan-alasan` lagi (`masuk-2.json`, `masuk-alasan-2.json`) dan memanggil peninjau **baru** hanya untuk butir yang berubah (hasil: `hasil-2.json`, `alasan-2.json`). Mengubah `why` atau `whyWrong` membatalkan stempel alasan; mengubah `prompt`, pilihan, `context`, atau bahan membatalkan stempel buta. Ulangi sampai putaran terakhir bersih untuk tiap `h`. Jangan menulis stempel atau hasil sendiri.
+- **Hasil yang tidak sah dibuang**: putaran yang formatnya ditolak (mis. Part 1 tanpa `LIHAT:`) tidak pernah sah; hapus berkasnya sebelum commit supaya `periksa_baru.py` tidak membaca dua hasil untuk `h` yang sama. Putaran sah yang hanya sudah usang (butir sudah diubah) tetap disimpan.
+- **Batas pengulangan**: butir yang tetap gagal sesudah dua perbaikan dibuang atau diganti formatnya, bukan dibela.
+
+## Aturan alasan yang ketat (hasil pemakaian nyata)
+
+Peninjau alasan menandai pola berikut; penulis menghindarinya sejak awal:
+1. **Istilah dua bahasa pada kemunculan pertama di teks yang dibaca Pelajar**: kata kerja (verb), kata benda (noun), kata sifat (adjective), jamak (plural), tunggal (singular), terhitung (countable), tak terhitung (uncountable), bentuk dasar (base form), klausa (clause), dst. Berlaku per butir (tiap butir dibaca sendiri) dan juga untuk teks pilihan jawaban bila memuat istilah.
+2. **`whyWrong` tidak boleh menyatakan atau memparafrasekan isi kunci.** Alasan penyingkir cukup menyebut hal yang membantah pilihan salah itu (kutipan transkrip yang relevan) atau "hal itu tidak disebut"; kalimat penutup seperti "yang benar adalah ..." atau "yang sakit adalah dokternya" membuka kunci ke butir lain dalam Set yang sama. Soal dengar Part 3/4 paling sering kena ini.
+3. **Terlalu mutlak**: "selalu", "tidak pernah", "hanya", "semua" (mis. "faktur tidak pernah memuat jangka waktu", "any memerlukan kata negatif"). Pakai "umumnya" atau "biasanya", atau sebut batasnya ("di sini").
+4. **Kalimat yang tidak berdiri sendiri**: `whyWrong` yang bergantung pada pilihan lain ("sama seperti pilihan pertama") atau `why` yang tanpa subjek.
+5. **Arti atau klaim yang keliru**: arti frasa yang sebenarnya inferensi konteks ("The other chairs berarti kursi yang masih kurang" → "di surel ini, ..."), atau penjelasan peran kata yang salah ("Any berarti apakah ada").
+6. **Kutipan yang tidak cocok dengan teks**: kutipan Inggris di alasan harus sama persis dengan transkrip, teks, atau `say` (cocokkan dengan skrip sebelum meninjau).
+7. **`prompt` atau `context` yang membocorkan kunci** (mis. `context` "memuji anggota timnya" menyisakan satu sifat positif; prompt "kenapa tamu tidak perlu membayar" menjelaskan arti kunci). Netralkan konteksnya.
+8. **Pernyataan Part 1 tentang gambar** harus cocok dengan PNG yang tampak (posisi, warna); peninjau alasan membuka PNG.

@@ -54,6 +54,12 @@ def pita(depth):
     lo = 850 + 25 * depth
     return lo, min(lo + 300, 1550)
 
+def pesan_posisi(konsep, diff, dp):
+    """Pesan bila diff jauh di luar pita Konsep, atau None; dp dari kedalaman()."""
+    if konsep not in dp: return None
+    lo, hi = pita(dp[konsep])
+    if diff < lo - 100 or diff > hi + 250: return f"{konsep} diff {diff} jauh di luar pita Konsep {lo}-{hi} (kedalaman {dp[konsep]})"
+
 def tier(diff, lo, hi):
     t = (hi - lo) / 3
     return "mudah" if diff < lo + t else ("sedang" if diff < lo + 2 * t else "sulit")
