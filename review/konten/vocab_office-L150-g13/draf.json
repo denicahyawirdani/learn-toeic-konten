@@ -1,0 +1,60 @@
+[
+  {
+    "concept": "vocab_office",
+    "format": "LISTEN",
+    "diff": 1010,
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "options": [
+      "Yes, it is the second file.",
+      "No, the reporter is late.",
+      "I write emails in the morning."
+    ],
+    "answer": "Yes, it is the second file.",
+    "why": "Attached berarti dilampirkan, yaitu berkasnya ikut dikirim bersama surel. Yes menjawab bahwa laporannya ada, dan the second file (berkas kedua) memberi tahu lampiran yang mana.",
+    "whyWrong": {
+      "No, the reporter is late.": "Reporter berarti wartawan. Bunyinya mirip report (laporan), dan ada kata No, tetapi kalimat ini membahas orang yang terlambat, bukan lampiran surel.",
+      "I write emails in the morning.": "Kata email terulang, tetapi kalimat ini menyebut kebiasaan menulis surel di pagi hari. Ada atau tidaknya laporan di surel itu belum dijawab."
+    },
+    "say": "Is the report attached to your email?",
+    "part": 2,
+    "context": "Di telepon: seorang manajer berbicara dengan rekannya sambil membuka kotak masuk."
+  },
+  {
+    "concept": "vocab_office",
+    "format": "LISTEN",
+    "diff": 1090,
+    "prompt": "Dengarkan, lalu pilih kalimat yang kamu dengar.",
+    "options": [
+      "The sender's name is on the envelope.",
+      "The center's name is on the envelope."
+    ],
+    "answer": "The sender's name is on the envelope.",
+    "why": "Kata kedua yang terdengar adalah sender's, dengan bunyi d di tengah. Sender berarti pengirim, jadi yang tertulis di amplop (envelope) adalah nama orang atau pihak yang mengirim surat.",
+    "whyWrong": {
+      "The center's name is on the envelope.": "Center berarti pusat, misalnya pusat pelatihan, dan bunyi tengahnya t. Kalimat ini benar dan mungkin diucapkan di kantor, tetapi yang disebut adalah nama sebuah tempat, dan bunyi t itu tidak ada di ucapan tersebut."
+    },
+    "say": "The sender's name is on the envelope.",
+    "part": 2,
+    "context": "Di ruang surat kantor pusat pelatihan: seorang pegawai memegang sebuah surat."
+  },
+  {
+    "concept": "vocab_office",
+    "format": "LISTEN",
+    "diff": 1140,
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "options": [
+      "Ms. Ito. She answers the letters.",
+      "The company has two offices.",
+      "By airmail every Monday."
+    ],
+    "answer": "Ms. Ito. She answers the letters.",
+    "why": "Correspondence berarti surat-menyurat, dan handles berarti menangani. Who menanyakan orangnya. Tanggapan ini menyebut Ms. Ito, lalu menjelaskan pekerjaannya: membalas surat-surat (letters).",
+    "whyWrong": {
+      "The company has two offices.": "Company terulang, tetapi kalimat ini menyebut jumlah kantor. Who meminta nama atau jabatan seseorang, dan tidak ada orang yang disebut di sini.",
+      "By airmail every Monday.": "Airmail berarti pos udara. Topiknya dekat dengan surat, tetapi tanggapan ini menyebut cara dan waktu mengirim, bukan orang yang menangani surat-menyurat."
+    },
+    "say": "Who handles the company's correspondence?",
+    "part": 2,
+    "context": "Di kantor: seorang pegawai baru bertanya kepada rekannya pada hari pertama."
+  }
+]

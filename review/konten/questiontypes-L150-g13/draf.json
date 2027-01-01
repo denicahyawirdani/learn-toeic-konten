@@ -1,0 +1,58 @@
+[
+  {
+    "concept": "questiontypes",
+    "format": "LISTEN",
+    "diff": 1040,
+    "prompt": "Dengarkan, lalu pilih kalimat yang kamu dengar.",
+    "options": [
+      "Which item is not mentioned in the message?",
+      "Which item is mentioned in the message?"
+    ],
+    "answer": "Which item is not mentioned in the message?",
+    "why": "Kata not terdengar sesudah is. Pertanyaan dengan not meminta hal yang tidak disebut. Cara menjawabnya: cocokkan tiap pilihan dengan pesan, lalu cari satu yang tidak ada di sana.",
+    "whyWrong": {
+      "Which item is mentioned in the message?": "Tanpa not, pertanyaan ini meminta rincian (detail) yang ada di pesan. Kalimatnya benar dan bentuknya umum di tes, tetapi ada satu kata pendek di ucapan itu yang tidak muncul di sini."
+    },
+    "say": "Which item is not mentioned in the message?",
+    "part": 2,
+    "context": "Di kelas latihan TOEIC: seorang guru membacakan sebuah pertanyaan."
+  },
+  {
+    "concept": "questiontypes",
+    "format": "LISTEN",
+    "diff": 1080,
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "options": [
+      "The plan for a new branch office.",
+      "About fifteen people.",
+      "In room four at ten."
+    ],
+    "answer": "The plan for a new branch office.",
+    "why": "Mainly about menanyakan gagasan utama (main idea), yaitu topik yang paling banyak dibahas. Rencana untuk kantor cabang baru adalah sebuah topik rapat, jadi tanggapan ini menjawab.",
+    "whyWrong": {
+      "About fifteen people.": "Kata about terulang, tetapi di sini artinya kira-kira. Tanggapan ini menyebut jumlah orang, yaitu sebuah rincian (detail), bukan topik rapat.",
+      "In room four at ten.": "Tanggapan ini menyebut tempat dan jam. Keduanya adalah rincian (detail) yang cocok untuk pertanyaan where dan when, bukan untuk topik rapat."
+    },
+    "say": "What was the morning meeting mainly about?",
+    "part": 2,
+    "context": "Di kantor: seorang pegawai yang tidak ikut rapat berbicara dengan rekannya."
+  },
+  {
+    "concept": "questiontypes",
+    "format": "LISTEN",
+    "diff": 1160,
+    "prompt": "Dengarkan, lalu pilih kalimat yang kamu dengar.",
+    "options": [
+      "What does the woman imply about the hotel?",
+      "What does the woman say about the hotel?"
+    ],
+    "answer": "What does the woman imply about the hotel?",
+    "why": "Kata kerja (verb) yang terdengar adalah imply (menyiratkan). Artinya, jawabannya umumnya tidak diucapkan langsung. Pendengar menarik simpulan (inference) dari petunjuk dalam ucapan wanita itu.",
+    "whyWrong": {
+      "What does the woman say about the hotel?": "Say berarti mengatakan, jadi pertanyaan ini biasanya meminta rincian (detail) yang diucapkan langsung. Kalimatnya benar dan umum di tes, tetapi kata say tidak terdengar di ucapan itu."
+    },
+    "say": "What does the woman imply about the hotel?",
+    "part": 2,
+    "context": "Di kelas latihan TOEIC: seorang guru membacakan pertanyaan tentang sebuah percakapan."
+  }
+]

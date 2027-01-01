@@ -1,0 +1,63 @@
+[
+  {
+    "n": 1,
+    "h": "3e5b616f60b7dfcb",
+    "concept": "contextwords",
+    "format": "LISTEN",
+    "prompt": "Dengarkan, lalu pilih kalimat yang kamu dengar.",
+    "say": "The hotel is near the airport; however, the rooms are cheap.",
+    "part": 2,
+    "options": [
+      "The hotel is near the airport; however, the rooms are cheap.",
+      "The hotel is near the airport; therefore, the rooms are cheap."
+    ],
+    "answer": "The hotel is near the airport; however, the rooms are cheap.",
+    "context": "Dua rekan kerja membicarakan sebuah hotel untuk perjalanan dinas.",
+    "why": "Penghubung yang terdengar adalah however (namun). However mempertentangkan dua hal: hotelnya dekat bandara, dan pembicara menganggap harga murahnya di luar dugaan.",
+    "whyWrong": {
+      "The hotel is near the airport; therefore, the rooms are cheap.": "Therefore (oleh karena itu) menjadikan letak dekat bandara sebab harganya murah. Hubungan itu mungkin saja, tetapi bunyi therefore tidak ada di rekaman."
+    }
+  },
+  {
+    "n": 2,
+    "h": "120571e8230d855a",
+    "concept": "contextwords",
+    "format": "LISTEN",
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "say": "Is there an issue with the new menu?",
+    "part": 2,
+    "options": [
+      "It comes out every month.",
+      "Yes, two prices are wrong.",
+      "The tissues are on the table."
+    ],
+    "answer": "Yes, two prices are wrong.",
+    "context": "Di restoran, seorang manajer berbicara kepada pegawainya.",
+    "why": "Issue punya beberapa arti, dan konteksnya yang menentukan. An issue with the new menu berarti masalah pada menu baru. Yes membenarkan, lalu dua harga yang salah menjelaskan apa masalahnya.",
+    "whyWrong": {
+      "It comes out every month.": "Issue juga bisa berarti edisi majalah, dan edisi memang terbit setiap bulan. Tetapi frasa with the new menu menunjukkan arti lain: pembicara menanyakan masalah pada menu.",
+      "The tissues are on the table.": "Tissues (tisu) terdengar mirip dengan issue, tetapi artinya berbeda. Letak tisu tidak menjawab pertanyaan tentang menu."
+    }
+  },
+  {
+    "n": 3,
+    "h": "d26bf8edd10c8deb",
+    "concept": "contextwords",
+    "format": "LISTEN",
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "say": "Who addresses the visitors at the welcome dinner?",
+    "part": 2,
+    "options": [
+      "The address is on the envelope.",
+      "Fifteen Park Street.",
+      "The director, right after the soup."
+    ],
+    "answer": "The director, right after the soup.",
+    "context": "Di kantor, dua pegawai membicarakan acara untuk tamu.",
+    "why": "Address bisa berarti alamat, tetapi di sini ia kata kerja (verb) dengan objek the visitors, jadi artinya berpidato kepada para tamu. Who menanyakan orangnya. Tanggapan ini menyebut direktur dan waktunya, yaitu sesudah sup dihidangkan.",
+    "whyWrong": {
+      "The address is on the envelope.": "Address di sini adalah kata benda (noun) yang berarti alamat. Dalam pertanyaannya, addresses adalah kata kerja (verb) dengan objek the visitors, jadi artinya bukan alamat.",
+      "Fifteen Park Street.": "Ini sebuah alamat, jadi cocok bila yang ditanyakan adalah tempat. Pertanyaannya memakai who (siapa), dan addresses di sana adalah kata kerja (verb), bukan alamat."
+    }
+  }
+]

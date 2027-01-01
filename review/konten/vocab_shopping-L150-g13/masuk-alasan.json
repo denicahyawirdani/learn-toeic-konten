@@ -1,0 +1,63 @@
+[
+  {
+    "n": 1,
+    "h": "af9fbd0b08f2b91d",
+    "concept": "vocab_shopping",
+    "format": "LISTEN",
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "options": [
+      "Number seven, next to the pasta.",
+      "The island is very beautiful.",
+      "It is three dollars a bag."
+    ],
+    "answer": "Number seven, next to the pasta.",
+    "why": "Aisle berarti lorong di antara rak toko, dan biasanya diberi nomor. Number seven menyebut nomor lorongnya, lalu next to the pasta (di sebelah pasta) memberi tahu letak berasnya.",
+    "whyWrong": {
+      "The island is very beautiful.": "Island berarti pulau. Awal bunyinya sama dengan aisle, tetapi kalimat ini memuji sebuah pulau dan tidak membahas letak barang di toko.",
+      "It is three dollars a bag.": "Tanggapan ini menyebut harga satu kantong. Itu cocok untuk pertanyaan how much, sedangkan penanya mencari letak berasnya."
+    },
+    "say": "Which aisle has the rice?",
+    "part": 2,
+    "context": "Di pasar swalayan: seorang pembeli bertanya kepada pegawai toko."
+  },
+  {
+    "n": 2,
+    "h": "fe4cc04e5cdea2ae",
+    "concept": "vocab_shopping",
+    "format": "LISTEN",
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "options": [
+      "I am sorry. Do you want a replacement?",
+      "Thank you. It is our best blender.",
+      "Yes, the kitchen is very clean."
+    ],
+    "answer": "I am sorry. Do you want a replacement?",
+    "why": "Defective berarti cacat atau tidak bekerja dengan baik. Pembeli menyampaikan masalah, jadi petugas meminta maaf lalu menawarkan replacement, yaitu barang pengganti.",
+    "whyWrong": {
+      "Thank you. It is our best blender.": "Thank you cocok untuk menanggapi pujian. Pembeli memakai kata defective (cacat), jadi ia sedang menyampaikan masalah, bukan memuji blendernya.",
+      "Yes, the kitchen is very clean.": "Kitchen (dapur) dekat dengan topik blender, tetapi kalimat ini membahas kebersihan dapur. Masalah pada barang yang dibawa pembeli tidak ditanggapi."
+    },
+    "say": "Excuse me, this blender is defective.",
+    "part": 2,
+    "context": "Di meja layanan toko: seorang pembeli meletakkan sebuah kotak di depan petugas."
+  },
+  {
+    "n": 3,
+    "h": "523adfeec8944f43",
+    "concept": "vocab_shopping",
+    "format": "LISTEN",
+    "prompt": "Dengarkan, lalu pilih kalimat yang kamu dengar.",
+    "options": [
+      "These wooden chairs are on sale.",
+      "These wooden chairs are for sale."
+    ],
+    "answer": "These wooden chairs are on sale.",
+    "why": "Kata kecil sebelum sale terdengar on. Di toko, on sale umumnya berarti dijual dengan harga yang sedang diturunkan, jadi pembeli bisa mendapat harga lebih murah.",
+    "whyWrong": {
+      "These wooden chairs are for sale.": "For sale berarti dijual, yaitu barangnya bisa dibeli, tanpa menyebut potongan harga. Kalimatnya benar, tetapi bunyi for tidak ada di ucapan itu."
+    },
+    "say": "These wooden chairs are on sale.",
+    "part": 2,
+    "context": "Di sebuah toko mebel: seorang petugas berbicara kepada pembeli."
+  }
+]

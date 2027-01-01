@@ -1,0 +1,96 @@
+[
+ {
+  "concept": "linkingwords",
+  "format": "LISTEN",
+  "diff": 980,
+  "prompt": "Dengarkan, lalu pilih kalimat yang kamu dengar.",
+  "say": "Although it is Sunday, the shop is open.",
+  "part": 2,
+  "options": [
+   "Although it is Sunday, the shop is open.",
+   "Because it is Sunday, the shop is open."
+  ],
+  "answer": "Although it is Sunday, the shop is open.",
+  "context": "Di pusat kota, dua teman berbicara tentang sebuah toko.",
+  "why": "Kata pertama yang terdengar adalah although (walaupun). Although adalah kata sambung (conjunction) yang mempertentangkan dua hal: hari ini Minggu, tetapi tokonya tetap buka.",
+  "whyWrong": {
+   "Because it is Sunday, the shop is open.": "Because (karena) menjadikan hari Minggu alasan toko itu buka. Kalimat ini benar secara tata bahasa, tetapi bunyi because tidak ada di awal rekaman."
+  }
+ },
+ {
+  "concept": "linkingwords",
+  "format": "LISTEN",
+  "diff": 1050,
+  "prompt": "Dengarkan, lalu pilih kalimat yang kamu dengar.",
+  "say": "I listen to music while I work.",
+  "part": 2,
+  "options": [
+   "I listen to music during my work.",
+   "I listen to music while I work."
+  ],
+  "answer": "I listen to music while I work.",
+  "context": "Di kantor, dua rekan membicarakan kebiasaan mereka.",
+  "why": "Sesudah music terdengar while I work. While (selama, sementara) adalah kata sambung (conjunction), jadi umumnya diikuti klausa (clause), yaitu bagian yang punya subjek dan kata kerja (verb): I work.",
+  "whyWrong": {
+   "I listen to music during my work.": "Pilihan ini memakai during (selama), kata depan (preposition) yang diikuti kata benda (noun). Di rekaman, sesudah music terdengar kata berbunyi w-, bukan d-, jadi pilihan ini tidak cocok."
+  }
+ },
+ {
+  "concept": "linkingwords",
+  "format": "LISTEN",
+  "diff": 1130,
+  "prompt": "Dengarkan, lalu pilih kalimat yang kamu dengar.",
+  "say": "The kitchen is open until nine.",
+  "part": 2,
+  "options": [
+   "The kitchen is open by nine.",
+   "The kitchen is open until nine."
+  ],
+  "answer": "The kitchen is open until nine.",
+  "context": "Di hotel, seorang petugas memberi informasi kepada tamu.",
+  "why": "Kata sebelum nine adalah until (sampai). Until menandai akhir dari keadaan yang berlangsung: dapurnya terus buka, lalu tutup pukul sembilan.",
+  "whyWrong": {
+   "The kitchen is open by nine.": "By nine berarti paling lambat pukul sembilan dapurnya sudah buka, jadi yang dibicarakan adalah batas waktu mulai buka. By adalah satu suku kata pendek, sedangkan kata di posisi itu di rekaman punya dua suku kata."
+  }
+ },
+ {
+  "concept": "linkingwords",
+  "format": "LISTEN",
+  "diff": 1080,
+  "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+  "say": "Is the garden tour still on today?",
+  "part": 2,
+  "options": [
+   "Yes, in spite of the rain.",
+   "During the tour.",
+   "The garden has many flowers."
+  ],
+  "answer": "Yes, in spite of the rain.",
+  "context": "Di hotel, seorang tamu berbicara kepada petugas.",
+  "why": "Still on berarti tetap berlangsung. Yes menjawab pertanyaan itu, dan in spite of (meskipun ada) menambahkan bahwa hujan tidak membatalkan turnya. In spite of adalah kata depan (preposition), jadi diikuti kata benda (noun) the rain.",
+  "whyWrong": {
+   "During the tour.": "During (selama) diikuti kata benda (noun) dan menjawab pertanyaan kapan. Penanya ingin tahu apakah turnya tetap berlangsung, dan \"selama tur\" tidak menjawab itu.",
+   "The garden has many flowers.": "Kata garden terdengar lagi, tetapi kalimat ini menggambarkan isi taman. Apakah turnya berlangsung hari ini tidak disebut."
+  }
+ },
+ {
+  "concept": "linkingwords",
+  "format": "LISTEN",
+  "diff": 1160,
+  "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+  "say": "Can I use my phone during the show?",
+  "part": 2,
+  "options": [
+   "For about two hours.",
+   "The show is about a family.",
+   "Only before it starts."
+  ],
+  "answer": "Only before it starts.",
+  "context": "Di gedung teater, seorang pengunjung berbicara kepada petugas.",
+  "why": "During the show berarti selama pertunjukan. Petugas menjawab tidak langsung: telepon boleh dipakai hanya sebelum pertunjukan mulai, jadi selama pertunjukan tidak boleh. Before di sini adalah kata sambung (conjunction) karena diikuti klausa (clause), yaitu bagian yang punya subjek dan kata kerja (verb): it starts.",
+  "whyWrong": {
+   "For about two hours.": "For ditambah lama waktu menjawab pertanyaan berapa lama, misalnya lama pertunjukannya. Penanya memakai can I untuk menanyakan izin memakai telepon.",
+   "The show is about a family.": "Kata show terdengar lagi, tetapi kalimat ini menceritakan isi pertunjukan. Izin memakai telepon tidak disebut."
+  }
+ }
+]

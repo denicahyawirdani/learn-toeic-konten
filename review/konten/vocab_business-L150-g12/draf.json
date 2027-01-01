@@ -1,0 +1,232 @@
+[
+ {
+  "concept": "vocab_business",
+  "format": "LISTEN",
+  "diff": 1050,
+  "prompt": "Dengarkan, lalu pilih kalimat yang kamu dengar.",
+  "options": [
+   "The bucket is too small for this job.",
+   "The budget is too small for this job."
+  ],
+  "answer": "The budget is too small for this job.",
+  "why": "Yang terdengar adalah budget, dengan bunyi j di tengah katanya. Budget (anggaran) adalah kata benda (noun) untuk jumlah uang yang direncanakan, jadi kalimat ini berarti uang yang disediakan terlalu sedikit untuk pekerjaan itu.",
+  "whyWrong": {
+   "The bucket is too small for this job.": "Bucket (ember) punya bunyi k di tengah katanya, dan bunyi itu tidak terdengar di sini. Kalimat ini membicarakan wadah air yang terlalu kecil."
+  },
+  "context": "Dua pekerja membicarakan pekerjaan mengecat dinding kantor.",
+  "say": "The budget is too small for this job.",
+  "part": 2
+ },
+ {
+  "concept": "vocab_business",
+  "format": "LISTEN",
+  "diff": 1075,
+  "prompt": "Dengarkan, lalu pilih kalimat yang kamu dengar.",
+  "options": [
+   "The prize is fifty dollars.",
+   "The price is fifty dollars."
+  ],
+  "answer": "The price is fifty dollars.",
+  "why": "Kata kedua yang terdengar berakhir dengan bunyi s yang tajam, yaitu price (harga). Price adalah jumlah uang yang dibayar pembeli untuk sebuah barang, jadi pembeli membayar lima puluh dolar.",
+  "whyWrong": {
+   "The prize is fifty dollars.": "Prize (hadiah) berakhir dengan bunyi z yang bergetar, dan bunyi itu tidak terdengar di sini. Prize adalah sesuatu yang diterima pemenang."
+  },
+  "context": "Seorang panitia berbicara di acara kantor.",
+  "say": "The price is fifty dollars.",
+  "part": 2
+ },
+ {
+  "concept": "vocab_business",
+  "format": "LISTEN",
+  "diff": 1070,
+  "prompt": "Dengarkan, lalu pilih kalimat yang kamu dengar.",
+  "options": [
+   "Do you have the recipe for this cake?",
+   "Do you have the receipt for this cake?"
+  ],
+  "answer": "Do you have the receipt for this cake?",
+  "why": "Kata yang terdengar adalah receipt. Kata ini punya dua suku kata, tekanannya di bagian akhir, dan huruf p tidak dibunyikan. Receipt adalah bukti bahwa uang sudah dibayar, jadi pembicara menanyakan bukti pembelian kue itu.",
+  "whyWrong": {
+   "Do you have the recipe for this cake?": "Recipe (resep) punya tiga suku kata dan tekanannya di awal, dan huruf p-nya dibunyikan. Pola bunyi itu tidak terdengar di sini. Recipe berisi bahan dan cara membuat makanan."
+  },
+  "context": "Seorang karyawan berbicara tentang kue untuk acara kantor.",
+  "say": "Do you have the receipt for this cake?",
+  "part": 2
+ },
+ {
+  "concept": "vocab_business",
+  "format": "LISTEN",
+  "diff": 1100,
+  "prompt": "Dengarkan, lalu pilih kalimat yang kamu dengar.",
+  "options": [
+   "Please read the quality report before lunch.",
+   "Please read the quarterly report before lunch."
+  ],
+  "answer": "Please read the quarterly report before lunch.",
+  "why": "Yang terdengar adalah quarterly, dengan bunyi ter di tengah kata dan -ly di bagian akhirnya. Quarterly (tiga bulanan) adalah kata sifat (adjective) dari quarter (seperempat tahun), jadi laporan itu terbit setiap tiga bulan.",
+  "whyWrong": {
+   "Please read the quality report before lunch.": "Quality (mutu) berakhir dengan bunyi li-ti, dan urutan bunyi itu tidak terdengar di sini. Quality report adalah laporan tentang baik atau buruknya mutu barang atau layanan."
+  },
+  "context": "Seorang manajer berbicara kepada stafnya pada pagi hari.",
+  "say": "Please read the quarterly report before lunch.",
+  "part": 2
+ },
+ {
+  "concept": "vocab_business",
+  "format": "LISTEN",
+  "diff": 1145,
+  "prompt": "Dengarkan, lalu pilih kalimat yang kamu dengar.",
+  "options": [
+   "The mayor has an economical plan for the city.",
+   "The mayor has an economic plan for the city."
+  ],
+  "answer": "The mayor has an economic plan for the city.",
+  "why": "Yang terdengar adalah economic, yang berakhir dengan bunyi k lalu langsung disambung plan. Economic adalah kata sifat (adjective) yang berarti berkaitan dengan ekonomi, jadi rencana itu membahas ekonomi kota.",
+  "whyWrong": {
+   "The mayor has an economical plan for the city.": "Economical punya satu suku kata tambahan, -al, sebelum plan, dan bunyi itu tidak terdengar di sini. Economical berarti hemat, jadi kalimat ini menyebut rencana yang tidak menghabiskan banyak uang."
+  },
+  "context": "Seorang pembaca berita berbicara tentang wali kota.",
+  "say": "The mayor has an economic plan for the city.",
+  "part": 2
+ },
+ {
+  "concept": "vocab_business",
+  "format": "LISTEN",
+  "diff": 1055,
+  "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+  "options": [
+   "The music is very beautiful.",
+   "Yes, he works at a radio station.",
+   "Of course. Do you have the receipt?"
+  ],
+  "answer": "Of course. Do you have the receipt?",
+  "why": "Refund adalah uang yang dikembalikan kepada pembeli. Of course. Do you have the receipt? (Tentu. Apakah Anda punya struknya?) menyetujui permintaan itu, lalu meminta receipt (bukti pembayaran) yang biasanya diperiksa toko sebelum mengembalikan uang.",
+  "whyWrong": {
+   "The music is very beautiful.": "Artinya \"Musiknya sangat indah.\" Musik memang dekat dengan radio, tetapi kalimat ini tidak menanggapi permintaan refund (pengembalian uang).",
+   "Yes, he works at a radio station.": "Artinya \"Ya, dia bekerja di stasiun radio.\" Kata radio terdengar lagi, tetapi tidak ada orang yang ditunjuk oleh he, dan permintaan refund (pengembalian uang) tidak ditanggapi."
+  },
+  "context": "Di toko: seorang pelanggan berbicara kepada pegawai.",
+  "say": "I want a refund for this radio, please.",
+  "part": 2
+ },
+ {
+  "concept": "vocab_business",
+  "format": "LISTEN",
+  "diff": 990,
+  "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+  "options": [
+   "It takes about forty minutes.",
+   "The airport is very large.",
+   "Twelve dollars for adults."
+  ],
+  "answer": "Twelve dollars for adults.",
+  "why": "How much menanyakan jumlah uang, dan fare adalah ongkos untuk naik kendaraan umum. Twelve dollars for adults (Dua belas dolar untuk orang dewasa) menyebutkan jumlah uang itu.",
+  "whyWrong": {
+   "It takes about forty minutes.": "Artinya \"Kira-kira butuh empat puluh menit.\" Ini menyebutkan lama perjalanan, jadi cocok untuk pertanyaan How long (berapa lama). Yang ditanyakan adalah fare (ongkos).",
+   "The airport is very large.": "Artinya \"Bandaranya sangat besar.\" Kata airport terdengar lagi, tetapi ukuran bandara tidak menjawab pertanyaan tentang fare (ongkos)."
+  },
+  "context": "Di stasiun: seorang turis bertanya kepada petugas.",
+  "say": "How much is the train fare to the airport?",
+  "part": 2
+ },
+ {
+  "concept": "vocab_business",
+  "format": "LISTEN",
+  "diff": 1060,
+  "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+  "options": [
+   "Nine hundred dollars.",
+   "From the printing company.",
+   "On the last day of the month."
+  ],
+  "answer": "On the last day of the month.",
+  "why": "Invoice adalah tagihan, dan due berarti jatuh tempo, yaitu batas waktu pembayarannya. When menanyakan waktu, dan On the last day of the month (Pada hari terakhir bulan ini) menyebutkan waktu itu.",
+  "whyWrong": {
+   "Nine hundred dollars.": "Artinya \"Sembilan ratus dolar.\" Ini menyebutkan jumlah uang, jadi cocok untuk pertanyaan How much (berapa harganya). Yang ditanyakan adalah When (kapan).",
+   "From the printing company.": "Artinya \"Dari perusahaan percetakan.\" Ini menyebutkan pengirim invoice (tagihan), jadi cocok untuk pertanyaan Who is it from (dari siapa). Yang ditanyakan adalah When (kapan)."
+  },
+  "context": "Di kantor: dua karyawan melihat sebuah dokumen dari pemasok.",
+  "say": "When is this invoice due?",
+  "part": 2
+ },
+ {
+  "concept": "vocab_business",
+  "format": "LISTEN",
+  "diff": 1080,
+  "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+  "options": [
+   "Two thousand dollars a month.",
+   "To Tokyo and Seoul.",
+   "The finance director does."
+  ],
+  "answer": "The finance director does.",
+  "why": "Who menanyakan orang, approve berarti menyetujui, dan budget adalah anggaran, yaitu uang yang direncanakan. The finance director does (Direktur keuangan yang melakukannya) menyebutkan orang yang menyetujui anggaran itu.",
+  "whyWrong": {
+   "Two thousand dollars a month.": "Artinya \"Dua ribu dolar sebulan.\" Ini menyebutkan besarnya budget (anggaran), jadi cocok untuk pertanyaan How much (berapa). Yang ditanyakan adalah Who (siapa).",
+   "To Tokyo and Seoul.": "Artinya \"Ke Tokyo dan Seoul.\" Ini cocok dengan kata travel (perjalanan), tetapi yang disebut adalah kota tujuan. Yang ditanyakan adalah Who (siapa)."
+  },
+  "context": "Di kantor: seorang pegawai baru bertanya kepada rekannya.",
+  "say": "Who approves the travel budget?",
+  "part": 2
+ },
+ {
+  "concept": "vocab_business",
+  "format": "LISTEN",
+  "diff": 1130,
+  "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+  "options": [
+   "We make wooden chairs.",
+   "The shelf is too high for me.",
+   "Not this year. Our expenses are too high."
+  ],
+  "answer": "Not this year. Our expenses are too high.",
+  "why": "Profit (laba) adalah uang yang tersisa setelah semua biaya dibayar. Not this year. Our expenses are too high. (Tahun ini tidak. Pengeluaran kami terlalu besar.) menjawab tidak, lalu memberi alasannya: expenses (pengeluaran) yang besar menghabiskan pemasukan.",
+  "whyWrong": {
+   "We make wooden chairs.": "Artinya \"Kami membuat kursi kayu.\" Kata make terdengar lagi, tetapi di sini artinya membuat barang. Pada make a profit, make berarti memperoleh, dan yang ditanyakan adalah laba.",
+   "The shelf is too high for me.": "Artinya \"Raknya terlalu tinggi untuk saya.\" Kalimat ini membicarakan tinggi sebuah rak, jadi pertanyaan tentang profit (laba) tidak terjawab."
+  },
+  "context": "Di sebuah acara bisnis: dua pengusaha mengobrol.",
+  "say": "Does your company make a profit?",
+  "part": 2
+ },
+ {
+  "concept": "vocab_business",
+  "format": "LISTEN",
+  "diff": 1120,
+  "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+  "options": [
+   "The taxi is at the main entrance.",
+   "Yes, he drives a taxi.",
+   "Yes, but please keep your receipts."
+  ],
+  "answer": "Yes, but please keep your receipts.",
+  "why": "Reimburse berarti mengganti uang yang sudah dikeluarkan karyawan untuk pekerjaan. Yes, but please keep your receipts (Ya, tetapi tolong simpan struk Anda) menjawab ya dan menyebut syaratnya: receipts (bukti pembayaran) menunjukkan berapa yang sudah dibayar.",
+  "whyWrong": {
+   "The taxi is at the main entrance.": "Artinya \"Taksinya ada di pintu masuk utama.\" Ini menyebutkan letak taksi, jadi cocok untuk pertanyaan Where (di mana). Pertanyaannya tentang reimburse (mengganti uang).",
+   "Yes, he drives a taxi.": "Artinya \"Ya, dia mengemudikan taksi.\" Awalan Yes menggoda, tetapi he menunjuk seorang laki-laki, sedangkan yang ditanyakan adalah tindakan perusahaan."
+  },
+  "context": "Di kantor: seorang karyawan bertanya sebelum perjalanan dinas.",
+  "say": "Does the company reimburse us for taxi rides?",
+  "part": 2
+ },
+ {
+  "concept": "vocab_business",
+  "format": "LISTEN",
+  "diff": 1210,
+  "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+  "options": [
+   "They are excellent workers.",
+   "Please stand near the door.",
+   "Just two, and both are a week late."
+  ],
+  "answer": "Just two, and both are a week late.",
+  "why": "Untuk invoice (tagihan), outstanding berarti belum dibayar. How many menanyakan jumlah, dan Just two, and both are a week late (Dua saja, dan keduanya terlambat seminggu) menyebutkan jumlah tagihan yang belum lunas itu.",
+  "whyWrong": {
+   "They are excellent workers.": "Artinya \"Mereka pekerja yang sangat baik.\" Outstanding memang bisa berarti luar biasa bagus bila menggambarkan orang, tetapi di sini kata itu menggambarkan invoice (tagihan). Jumlahnya juga tidak disebut.",
+   "Please stand near the door.": "Artinya \"Tolong berdiri di dekat pintu.\" Stand terdengar mirip dengan bagian tengah outstanding, tetapi artinya berdiri. Kalimat ini tidak menyebutkan jumlah."
+  },
+  "context": "Di bagian keuangan: seorang manajer berbicara kepada stafnya.",
+  "say": "How many invoices are still outstanding?",
+  "part": 2
+ }
+]

@@ -1,0 +1,244 @@
+[
+  {
+    "n": 1,
+    "h": "a2083b110fe90dff",
+    "concept": "passive",
+    "format": "LISTEN",
+    "prompt": "Dengarkan, lalu pilih kalimat yang kamu dengar.",
+    "say": "The director was invited by the designer.",
+    "part": 2,
+    "options": [
+      "The director was invited by the designer.",
+      "The director invited the designer."
+    ],
+    "answer": "The director was invited by the designer.",
+    "context": "Di kantor, dua staf membicarakan sebuah acara.",
+    "why": "Yang terdengar was invited by. Was + invited adalah be + kata kerja (verb) bentuk ketiga (past participle), yaitu kalimat pasif (passive voice). Jadi direktur menerima undangan, dan by memperkenalkan pelakunya, yaitu desainer.",
+    "whyWrong": {
+      "The director invited the designer.": "Ini kalimat aktif (active voice): direktur yang mengundang desainer. Urutan itu tidak sesuai dengan rekaman, yang terdengar lebih panjang karena ada dua kata tambahan di tengah."
+    }
+  },
+  {
+    "n": 2,
+    "h": "09e2352027df8f67",
+    "concept": "passive",
+    "format": "LISTEN",
+    "prompt": "Dengarkan, lalu pilih kalimat yang kamu dengar.",
+    "say": "The windows are cleaned at night.",
+    "part": 2,
+    "options": [
+      "The windows were cleaned at night.",
+      "The windows are cleaned at night."
+    ],
+    "answer": "The windows are cleaned at night.",
+    "context": "Di sebuah toko, dua pegawai sedang berbicara.",
+    "why": "Yang terdengar are, bukan were. Dalam kalimat pasif (passive voice), waktu kejadian terlihat dari be: are cleaned berarti jendelanya biasa dibersihkan pada malam hari. Bentuk cleaned tetap sama di kedua kalimat.",
+    "whyWrong": {
+      "The windows were cleaned at night.": "Kalimat ini benar, tetapi memakai were, bentuk lampau (simple past) dari be, sehingga artinya kejadian yang sudah lewat. Bunyi were tidak ada di kalimat yang diucapkan."
+    }
+  },
+  {
+    "n": 3,
+    "h": "8a81c62ffae0e80d",
+    "concept": "passive",
+    "format": "LISTEN",
+    "prompt": "Dengarkan, lalu pilih kalimat yang kamu dengar.",
+    "say": "The cake was made for Ms. Reed.",
+    "part": 2,
+    "options": [
+      "The cake was made for Ms. Reed.",
+      "The cake was made by Ms. Reed."
+    ],
+    "answer": "The cake was made for Ms. Reed.",
+    "context": "Di ruang istirahat kantor, dua rekan kerja melihat sebuah kue.",
+    "why": "Kata kecil sesudah made adalah for (untuk). Jadi kue itu dibuat untuk Ms. Reed. Siapa yang membuatnya tidak disebut, dan itu wajar dalam kalimat pasif (passive voice).",
+    "whyWrong": {
+      "The cake was made by Ms. Reed.": "By sesudah was made memperkenalkan pelaku, jadi di sini Ms. Reed yang membuat kuenya. Kata by tidak terdengar di kalimat yang diucapkan."
+    }
+  },
+  {
+    "n": 4,
+    "h": "f54aa6ac51af471a",
+    "concept": "passive",
+    "format": "LISTEN",
+    "prompt": "Dengarkan, lalu pilih kalimat yang kamu dengar.",
+    "say": "The tickets were found in the car.",
+    "part": 2,
+    "options": [
+      "The ticket was found in the car.",
+      "The tickets were found in the car."
+    ],
+    "answer": "The tickets were found in the car.",
+    "context": "Di kantor perjalanan, seorang staf memberi kabar kepada rekannya.",
+    "why": "Ada dua petunjuk bunyi: akhiran -s pada tickets dan kata were. Dalam kalimat pasif (passive voice), be mengikuti bendanya: tickets berbentuk jamak (plural), jadi dipakai were found.",
+    "whyWrong": {
+      "The ticket was found in the car.": "Ticket tanpa -s adalah bentuk tunggal (singular) dan berpasangan dengan was. Kalimatnya benar, tetapi bunyi was tidak ada di kalimat yang diucapkan."
+    }
+  },
+  {
+    "n": 5,
+    "h": "d230e0a446fb0364",
+    "concept": "passive",
+    "format": "LISTEN",
+    "prompt": "Dengarkan, lalu pilih kalimat yang kamu dengar.",
+    "say": "The cook paid on Friday.",
+    "part": 2,
+    "options": [
+      "The cook was paid on Friday.",
+      "The cook paid on Friday."
+    ],
+    "answer": "The cook paid on Friday.",
+    "context": "Di restoran, dua pegawai membicarakan kejadian minggu lalu.",
+    "why": "Sesudah cook langsung terdengar paid, tanpa was. Ini kalimat aktif (active voice): juru masak itu yang membayar. Tanpa be di depan paid, kalimatnya bukan kalimat pasif (passive voice).",
+    "whyWrong": {
+      "The cook was paid on Friday.": "Was paid adalah bentuk pasif (passive voice), artinya juru masak menerima bayaran. Kata was tidak terdengar sebelum paid."
+    }
+  },
+  {
+    "n": 6,
+    "h": "73e69e3905aa0d3b",
+    "concept": "passive",
+    "format": "LISTEN",
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "say": "Who was hired for the front desk?",
+    "part": 2,
+    "options": [
+      "By the hotel manager.",
+      "Yes, the desk is new.",
+      "A young woman from Milan."
+    ],
+    "answer": "A young woman from Milan.",
+    "context": "Di hotel, dua pegawai membicarakan staf baru.",
+    "why": "Was hired adalah bentuk pasif (passive voice), artinya diterima bekerja. Jadi who menanyakan orang yang diterima, bukan orang yang merekrut. A young woman from Milan (seorang perempuan muda dari Milan) menyebut orang itu.",
+    "whyWrong": {
+      "By the hotel manager.": "By memperkenalkan pelaku, jadi tanggapan ini menyebut pihak yang merekrut. Pertanyaannya memakai was hired, yang menanyakan pihak yang direkrut.",
+      "Yes, the desk is new.": "Pertanyaan who menanyakan orang, jadi tidak dijawab dengan yes. Kata desk memang terdengar lagi, tetapi di sini yang dibahas adalah mejanya."
+    }
+  },
+  {
+    "n": 7,
+    "h": "65825e9a4aa27268",
+    "concept": "passive",
+    "format": "LISTEN",
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "say": "Who were these photos taken by?",
+    "part": 2,
+    "options": [
+      "A student from the art school.",
+      "In the garden behind the museum.",
+      "Yes, they took the bus."
+    ],
+    "answer": "A student from the art school.",
+    "context": "Di sebuah pameran, seorang pengunjung bertanya kepada petugas.",
+    "why": "Were taken adalah bentuk pasif (passive voice), dan by di akhir pertanyaan menunjuk pelakunya. Jadi yang ditanyakan adalah orang yang memotret. Tanggapan ini menyebut orangnya: seorang murid sekolah seni.",
+    "whyWrong": {
+      "In the garden behind the museum.": "Tanggapan ini menyebut tempat, cocok untuk pertanyaan where. Who ... by menanyakan pelaku, bukan lokasi pemotretan.",
+      "Yes, they took the bus.": "Took dan taken berasal dari kata kerja (verb) yang sama, tetapi took the bus berarti naik bus. Selain itu, pertanyaan who tidak dijawab dengan yes."
+    }
+  },
+  {
+    "n": 8,
+    "h": "cb879e45383df761",
+    "concept": "passive",
+    "format": "LISTEN",
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "say": "Where was the old sofa moved?",
+    "part": 2,
+    "options": [
+      "It is made of leather.",
+      "To the break room upstairs.",
+      "By two strong men."
+    ],
+    "answer": "To the break room upstairs.",
+    "context": "Di kantor, seorang karyawan melihat lobi yang baru ditata.",
+    "why": "Where menanyakan tempat. Was moved adalah bentuk pasif (passive voice), artinya dipindahkan, jadi jawabannya tujuan sofa itu: ruang istirahat di lantai atas.",
+    "whyWrong": {
+      "By two strong men.": "By di sini memperkenalkan pelaku, yaitu dua pria yang memindahkan sofa. Pertanyaannya memakai where, jadi bukan pelaku yang dicari.",
+      "It is made of leather.": "Tanggapan ini menyebut bahan sofa, yaitu kulit. Is made memang juga bentuk pasif (passive voice), tetapi bahan tidak menjawab where."
+    }
+  },
+  {
+    "n": 9,
+    "h": "6eda8915d6231ab0",
+    "concept": "passive",
+    "format": "LISTEN",
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "say": "Was the lobby painted last week?",
+    "part": 2,
+    "options": [
+      "Yes, she paints every weekend.",
+      "It's a picture of a lake.",
+      "No, the painters were sick."
+    ],
+    "answer": "No, the painters were sick.",
+    "context": "Di sebuah gedung, manajer bertanya kepada petugas perawatan.",
+    "why": "Was the lobby painted adalah pertanyaan dalam bentuk pasif (passive voice): apakah lobi sudah dicat minggu lalu? Dijawab no, lalu diberi alasan: tukang catnya sakit.",
+    "whyWrong": {
+      "Yes, she paints every weekend.": "Yes terdengar cocok, tetapi lanjutannya tentang seorang perempuan (she) yang biasa mengecat atau melukis tiap akhir pekan. Pertanyaannya tentang lobi pada minggu lalu.",
+      "It's a picture of a lake.": "Kata picture (gambar) mudah dihubungkan dengan painted, yang juga bisa berarti dilukis. Namun, isi sebuah gambar tidak menjawab apakah lobinya dicat."
+    }
+  },
+  {
+    "n": 10,
+    "h": "82e3c21fa4460be5",
+    "concept": "passive",
+    "format": "LISTEN",
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "say": "How often is the garden watered?",
+    "part": 2,
+    "options": [
+      "Twice a week in summer.",
+      "By the hotel gardener.",
+      "The water is very cold."
+    ],
+    "answer": "Twice a week in summer.",
+    "context": "Di hotel, seorang tamu berbicara dengan pegawai.",
+    "why": "How often menanyakan seberapa sering. Is watered adalah bentuk pasif (passive voice), artinya disirami. Twice a week in summer (dua kali seminggu pada musim panas) menyebut seberapa seringnya.",
+    "whyWrong": {
+      "By the hotel gardener.": "By memperkenalkan pelaku, yaitu tukang kebun hotel. Pertanyaannya memakai how often, bukan who.",
+      "The water is very cold.": "Di sini water adalah kata benda (noun) yang berarti air, dan yang dibahas suhunya. Di pertanyaan, watered berarti disirami."
+    }
+  },
+  {
+    "n": 11,
+    "h": "fd944c2b81d9ba13",
+    "concept": "passive",
+    "format": "LISTEN",
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "say": "The kitchen sink was fixed this morning.",
+    "part": 2,
+    "options": [
+      "No, I cook dinner at home.",
+      "Good, I have a lot of cups to wash.",
+      "Six of them, I think."
+    ],
+    "answer": "Good, I have a lot of cups to wash.",
+    "context": "Di dapur kantor, dua rekan kerja sedang berbicara.",
+    "why": "Ini pernyataan, bukan pertanyaan. Was fixed adalah bentuk pasif (passive voice): bak cucinya sudah diperbaiki, tanpa menyebut siapa pelakunya. Tanggapan yang menyambung menunjukkan akibatnya: sekarang cangkir-cangkir bisa dicuci.",
+    "whyWrong": {
+      "Six of them, I think.": "Bunyi six mirip dengan sink dan fixed. Namun, tanggapan ini menyebut jumlah, padahal kabar tentang bak cuci tidak menanyakan jumlah.",
+      "No, I cook dinner at home.": "Kata cook berhubungan dengan kitchen (dapur), tetapi isinya tentang tempat memasak makan malam. Kabar perbaikan bak cuci tidak ditanggapi."
+    }
+  },
+  {
+    "n": 12,
+    "h": "ec63565a093c3fb4",
+    "concept": "passive",
+    "format": "LISTEN",
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "say": "What was the guest given at the front desk?",
+    "part": 2,
+    "options": [
+      "By the night clerk.",
+      "At about nine o'clock.",
+      "A city map and two keys."
+    ],
+    "answer": "A city map and two keys.",
+    "context": "Di hotel, dua pegawai membicarakan seorang tamu yang baru datang.",
+    "why": "Was given adalah bentuk pasif (passive voice), artinya diberi. Tamu itu penerimanya, bukan pemberi, dan what menanyakan benda yang ia terima. Jawabannya peta kota dan dua kunci.",
+    "whyWrong": {
+      "By the night clerk.": "By memperkenalkan pelaku, yaitu petugas malam yang memberi sesuatu. Yang ditanyakan dengan what adalah benda, bukan pemberinya.",
+      "At about nine o'clock.": "Tanggapan ini menyebut jam, cocok untuk pertanyaan when. Pertanyaannya memakai what."
+    }
+  }
+]

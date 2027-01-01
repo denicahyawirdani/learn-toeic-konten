@@ -1,0 +1,58 @@
+[
+  {
+    "concept": "quantifiers",
+    "format": "LISTEN",
+    "diff": 980,
+    "prompt": "Dengarkan, lalu pilih kalimat yang kamu dengar.",
+    "say": "There is some milk in the fridge.",
+    "part": 2,
+    "options": [
+      "There is some milk in the fridge.",
+      "There is no milk in the fridge."
+    ],
+    "answer": "There is some milk in the fridge.",
+    "context": "Di dapur kantor, dua rekan sedang berbicara.",
+    "why": "Kata sebelum milk adalah some (sejumlah). Some menyatakan bahwa susunya ada, walau banyaknya tidak disebut. Milk adalah kata benda (noun) tak terhitung (uncountable), jadi kata kerjanya is.",
+    "whyWrong": {
+      "There is no milk in the fridge.": "No di depan milk berarti susunya tidak ada. Kalimat ini benar secara tata bahasa, tetapi kata no tidak terdengar di antara is dan milk."
+    }
+  },
+  {
+    "concept": "quantifiers",
+    "format": "LISTEN",
+    "diff": 1130,
+    "prompt": "Dengarkan, lalu pilih kalimat yang kamu dengar.",
+    "say": "A few guests are waiting in the lobby.",
+    "part": 2,
+    "options": [
+      "Few guests are waiting in the lobby.",
+      "A few guests are waiting in the lobby."
+    ],
+    "answer": "A few guests are waiting in the lobby.",
+    "context": "Di hotel, seorang petugas berbicara kepada manajernya.",
+    "why": "Kalimatnya dibuka dengan a few, dan bunyi a terdengar singkat sebelum few. A few berarti beberapa: ada sejumlah tamu yang menunggu. Guests adalah kata benda (noun) jamak (plural), jadi cocok dengan a few.",
+    "whyWrong": {
+      "Few guests are waiting in the lobby.": "Few tanpa a menekankan bahwa tamunya sedikit sekali, hampir tidak ada. Kalimat ini langsung dimulai dengan few, padahal ada satu bunyi pendek sebelum kata itu di rekaman."
+    }
+  },
+  {
+    "concept": "quantifiers",
+    "format": "LISTEN",
+    "diff": 1100,
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "say": "Are all of the tables ready?",
+    "part": 2,
+    "options": [
+      "The table is very heavy.",
+      "Every morning at eight.",
+      "No, two of them have no chairs."
+    ],
+    "answer": "No, two of them have no chairs.",
+    "context": "Di sebuah aula, dua pegawai menyiapkan acara.",
+    "why": "All of the tables berarti semua meja itu. No menyatakan belum semuanya siap, dan two of them (dua di antaranya) menyebut meja mana yang bermasalah: dua meja belum punya kursi. Them menunjuk ke the tables.",
+    "whyWrong": {
+      "The table is very heavy.": "Kata table terdengar lagi, tetapi kalimat ini membicarakan berat satu meja. Yang ditanyakan adalah apakah all of the tables (semua meja itu) sudah siap.",
+      "Every morning at eight.": "Every berarti setiap dan terasa dekat dengan all (semua). Tetapi \"setiap pagi pukul delapan\" menjawab pertanyaan kapan atau seberapa sering, bukan apakah mejanya siap."
+    }
+  }
+]

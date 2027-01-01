@@ -1,0 +1,380 @@
+[
+  {
+    "n": 1,
+    "h": "b6ce6b478242a643",
+    "concept": "part2response",
+    "format": "LISTEN",
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "options": [
+      "Ms. Novak did.",
+      "On Wednesday.",
+      "The train was full."
+    ],
+    "answer": "Ms. Novak did.",
+    "why": "Who (siapa) adalah kata tanya (question word) yang meminta orang. \"Ms. Novak did.\" menyebut orang itu. Did di sini menggantikan trained the new receptionist (melatih resepsionis baru), jadi kalimatnya tidak perlu diulang.",
+    "whyWrong": {
+      "On Wednesday.": "On Wednesday (pada hari Rabu) menyebut hari. Itu cocok untuk pertanyaan dengan when, sedangkan who meminta orang.",
+      "The train was full.": "Di sini train berarti kereta: \"keretanya penuh\". Bunyinya mirip trained (melatih), tetapi balasan ini tidak menyebut orang yang memberi pelatihan."
+    },
+    "say": "Who trained the new receptionist?",
+    "part": 2,
+    "context": "Di kantor pusat: dua pegawai berbicara tentang rekan baru mereka."
+  },
+  {
+    "n": 2,
+    "h": "17adfd1f606d523d",
+    "concept": "part2response",
+    "format": "LISTEN",
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "options": [
+      "Before lunch.",
+      "They're made of metal.",
+      "In the top drawer."
+    ],
+    "answer": "In the top drawer.",
+    "why": "Where (di mana) adalah kata tanya (question word) yang meminta tempat. \"In the top drawer.\" (di laci paling atas) menyebut tempat kunci cadangan itu disimpan.",
+    "whyWrong": {
+      "Before lunch.": "Before lunch (sebelum makan siang) menyebut waktu. Itu cocok untuk pertanyaan dengan when, sedangkan penanya sedang mencari letak kuncinya.",
+      "They're made of metal.": "Balasan ini berarti \"kuncinya terbuat dari logam\". They memang bisa merujuk pada the spare keys, tetapi bahannya tidak memberi tahu letaknya."
+    },
+    "say": "Where did you put the spare keys?",
+    "part": 2,
+    "context": "Di sebuah toko: seorang pegawai berbicara dengan rekannya."
+  },
+  {
+    "n": 3,
+    "h": "89c23c20f200a503",
+    "concept": "part2response",
+    "format": "LISTEN",
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "options": [
+      "Next to the lobby.",
+      "Not until eleven.",
+      "A box of chocolates."
+    ],
+    "answer": "Not until eleven.",
+    "why": "When (kapan) adalah kata tanya (question word) yang meminta waktu. \"Not until eleven.\" berarti toko itu baru buka pukul sebelas. Not di sini tidak berarti tokonya tutup seharian, karena until eleven menyebut jam mulainya.",
+    "whyWrong": {
+      "Next to the lobby.": "Next to the lobby (di sebelah lobi) menyebut tempat. Itu cocok untuk pertanyaan dengan where, sedangkan when meminta waktu.",
+      "A box of chocolates.": "Sekotak cokelat adalah barang yang bisa dijadikan hadiah, jadi terdengar berhubungan dengan gift. Namun, waktu buka tokonya tidak disebut."
+    },
+    "say": "When does the gift shop open on Sundays?",
+    "part": 2,
+    "context": "Di sebuah museum: seorang pengunjung berbicara dengan petugas."
+  },
+  {
+    "n": 4,
+    "h": "2b9260c41cc0af4a",
+    "concept": "part2response",
+    "format": "LISTEN",
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "options": [
+      "Size medium.",
+      "For the kitchen staff.",
+      "Dark green."
+    ],
+    "answer": "Dark green.",
+    "why": "What color (warna apa) meminta warna. \"Dark green.\" (hijau tua) menyebut warna seragam baru itu. Dalam percakapan, jawaban dua kata seperti ini wajar.",
+    "whyWrong": {
+      "Size medium.": "Size medium (ukuran sedang) menyebut ukuran. Itu cocok untuk pertanyaan \"What size are they?\", sedangkan yang ditanyakan adalah warnanya.",
+      "For the kitchen staff.": "Balasan ini berarti \"untuk staf dapur\", yaitu siapa yang memakai seragamnya. Warnanya tetap tidak diketahui."
+    },
+    "say": "What color are the new uniforms?",
+    "part": 2,
+    "context": "Di sebuah hotel: dua pegawai membicarakan pakaian kerja."
+  },
+  {
+    "n": 5,
+    "h": "f3295b443f494c0d",
+    "concept": "part2response",
+    "format": "LISTEN",
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "options": [
+      "About two kilometers.",
+      "At a quarter past nine.",
+      "It's full of furniture."
+    ],
+    "answer": "About two kilometers.",
+    "why": "How far (seberapa jauh) meminta jarak. \"About two kilometers.\" (sekitar dua kilometer) menyebut jarak dari stasiun ke gudang (warehouse).",
+    "whyWrong": {
+      "At a quarter past nine.": "Balasan ini berarti \"pukul sembilan lewat seperempat\". Itu cocok untuk pertanyaan dengan what time, sedangkan how far meminta jarak.",
+      "It's full of furniture.": "Balasan ini menerangkan isi gudangnya, yaitu penuh perabot. It memang bisa merujuk pada the warehouse, tetapi jaraknya tidak disebut."
+    },
+    "say": "How far is the warehouse from the station?",
+    "part": 2,
+    "context": "Di stasiun kereta: seorang sopir baru menelepon rekannya."
+  },
+  {
+    "n": 6,
+    "h": "1aca9be1d881007f",
+    "concept": "part2response",
+    "format": "LISTEN",
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "options": [
+      "The waiter was very friendly.",
+      "Mostly seafood.",
+      "Around seven thirty."
+    ],
+    "answer": "Mostly seafood.",
+    "why": "What kind of food (makanan jenis apa) meminta jenis makanan, dan serve berarti menyajikan. \"Mostly seafood.\" berarti sebagian besar hidangannya adalah makanan laut, jadi jenis makanannya terjawab.",
+    "whyWrong": {
+      "The waiter was very friendly.": "Balasan ini memuji pelayannya yang ramah. Waiter memang berhubungan dengan restoran, tetapi jenis makanannya tidak disebut.",
+      "Around seven thirty.": "Around seven thirty (sekitar pukul setengah delapan) menyebut waktu. Itu cocok untuk pertanyaan dengan what time, sedangkan what kind of food meminta jenis makanan."
+    },
+    "say": "What kind of food does that restaurant serve?",
+    "part": 2,
+    "context": "Di depan kantor: dua rekan kerja memilih tempat makan malam."
+  },
+  {
+    "n": 7,
+    "h": "82cc117c37d75b7a",
+    "concept": "part2response",
+    "format": "LISTEN",
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "options": [
+      "I start on Monday.",
+      "I hear music upstairs.",
+      "A friend told me about it."
+    ],
+    "answer": "A friend told me about it.",
+    "why": "How did you hear about ...? menanyakan dari mana seseorang mendapat informasi. \"A friend told me about it.\" (seorang teman memberi tahu saya) menyebut sumber informasinya, dan it merujuk pada this job.",
+    "whyWrong": {
+      "I start on Monday.": "Balasan ini menyebut hari mulai bekerja, yaitu Senin. Itu cocok untuk pertanyaan \"When do you start?\", sedangkan penanya ingin tahu asal informasinya.",
+      "I hear music upstairs.": "Balasan ini berarti \"saya mendengar musik di lantai atas\". Kata hear diulang, tetapi hear about berarti mendapat kabar tentang sesuatu, dan pekerjaan itu tidak dibahas."
+    },
+    "say": "How did you hear about this job?",
+    "part": 2,
+    "context": "Di ruang wawancara: seorang manajer berbicara dengan pelamar."
+  },
+  {
+    "n": 8,
+    "h": "280a1531a53d200b",
+    "concept": "part2response",
+    "format": "LISTEN",
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "options": [
+      "They sold out yesterday.",
+      "It starts at eight.",
+      "Yes, I enjoyed the concert."
+    ],
+    "answer": "They sold out yesterday.",
+    "why": "Where (di mana) meminta tempat membeli tiket, tetapi balasan ini tidak langsung (indirect response). Sold out berarti habis terjual. Karena tiketnya sudah habis kemarin, tersirat bahwa penanya tidak bisa membelinya lagi.",
+    "whyWrong": {
+      "It starts at eight.": "Balasan ini menyebut jam mulai konsernya, yaitu pukul delapan. Penanya ingin membeli tiket, dan soal tiket tidak ditanggapi.",
+      "Yes, I enjoyed the concert.": "Balasan ini berarti \"ya, saya menikmati konsernya\". Kata concert diulang, tetapi pertanyaan dengan where tidak dijawab dengan yes, dan cara mendapat tiket tidak disinggung."
+    },
+    "say": "Where can I buy a ticket for the concert?",
+    "part": 2,
+    "context": "Di pusat informasi kota: seorang turis berbicara dengan petugas."
+  },
+  {
+    "n": 9,
+    "h": "e69759d19dbc8b51",
+    "concept": "part2response",
+    "format": "LISTEN",
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "options": [
+      "Two hours, with a short break.",
+      "The schedule is on the notice board.",
+      "Through the old town."
+    ],
+    "answer": "The schedule is on the notice board.",
+    "why": "Who (siapa) meminta nama orang. Penjawab tidak menyebut nama, tetapi menunjukkan tempat informasinya: jadwalnya ada di papan pengumuman. Ini tanggapan tidak langsung (indirect response) yang berarti penanya bisa melihat namanya di sana.",
+    "whyWrong": {
+      "Two hours, with a short break.": "Balasan ini menyebut lama turnya, yaitu dua jam dengan istirahat singkat. Itu cocok untuk pertanyaan dengan how long, sedangkan who meminta orang.",
+      "Through the old town.": "Through the old town (melewati kota tua) menyebut rute turnya. Orang yang memimpin tur tetap tidak diketahui."
+    },
+    "say": "Who is going to lead the tour tomorrow?",
+    "part": 2,
+    "context": "Di kantor perjalanan: dua pegawai menyiapkan kegiatan besok."
+  },
+  {
+    "n": 10,
+    "h": "09b22377fa8db8ae",
+    "concept": "part2response",
+    "format": "LISTEN",
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "options": [
+      "It's a new pair of shoes.",
+      "Up to the fifth floor.",
+      "It's already working again."
+    ],
+    "answer": "It's already working again.",
+    "why": "When (kapan) meminta waktu perbaikan lift. \"It's already working again.\" berarti liftnya sudah berfungsi lagi. Ini tanggapan tidak langsung (indirect response): tersirat bahwa perbaikannya sudah selesai, jadi tidak ada jadwal yang perlu ditunggu.",
+    "whyWrong": {
+      "It's a new pair of shoes.": "Balasan ini berarti \"itu sepasang sepatu baru\". Bunyi pair (sepasang) terdengar di dalam repair (memperbaiki), tetapi liftnya tidak dibahas.",
+      "Up to the fifth floor.": "Up to the fifth floor (sampai lantai lima) menyebut lantai. Itu berhubungan dengan lift, tetapi waktu perbaikan yang ditanyakan tidak ditanggapi."
+    },
+    "say": "When are they going to repair the elevator?",
+    "part": 2,
+    "context": "Di lobi sebuah gedung: seorang penyewa berbicara dengan petugas."
+  },
+  {
+    "n": 11,
+    "h": "e9e0a03c28e86a35",
+    "concept": "part2response",
+    "format": "LISTEN",
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "options": [
+      "I like to look outside.",
+      "Yes, I would.",
+      "The flight takes three hours."
+    ],
+    "answer": "I like to look outside.",
+    "why": "Ini pertanyaan pilihan (alternative question): kursi dekat jendela (window) atau dekat lorong (aisle). \"I like to look outside.\" (saya suka melihat ke luar) tidak menyebut kursinya, tetapi tersirat bahwa penjawab memilih kursi dekat jendela.",
+    "whyWrong": {
+      "Yes, I would.": "Would memang terdengar di pertanyaannya, sehingga balasan ini menggoda. Namun, yes tidak menunjukkan kursi mana yang diinginkan di antara dua pilihan itu.",
+      "The flight takes three hours.": "Balasan ini menyebut lama penerbangannya, yaitu tiga jam. Topiknya sama, yaitu perjalanan udara, tetapi pilihan kursinya tidak ditanggapi."
+    },
+    "say": "Which seat would you prefer, the window or the aisle?",
+    "part": 2,
+    "context": "Di bandara: seorang petugas maskapai melayani penumpang."
+  },
+  {
+    "n": 12,
+    "h": "58dd647603a407fb",
+    "concept": "part2response",
+    "format": "LISTEN",
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "options": [
+      "The last bus leaves at ten.",
+      "The sign says until June.",
+      "About four kilometers."
+    ],
+    "answer": "The sign says until June.",
+    "why": "How long (berapa lama) meminta lamanya, dan last di sini adalah kata kerja (verb) yang berarti berlangsung. \"The sign says until June.\" berarti papan itu menulis \"sampai Juni\". Penjawab memberi batas akhirnya, sehingga penanya bisa memperkirakan lamanya.",
+    "whyWrong": {
+      "The last bus leaves at ten.": "Di sini last berarti terakhir: \"bus terakhir berangkat pukul sepuluh\". Bunyinya sama dengan last (berlangsung), tetapi pekerjaan jalannya tidak dibahas.",
+      "About four kilometers.": "About four kilometers (sekitar empat kilometer) menyebut panjang atau jarak. Di pertanyaan ini, how long bersama last meminta waktu, bukan ukuran jalan."
+    },
+    "say": "How long will the road construction last?",
+    "part": 2,
+    "context": "Di dalam mobil: dua rekan kerja melewati jalan yang sedang diperbaiki."
+  },
+  {
+    "n": 13,
+    "h": "d62aacf22fef4c91",
+    "concept": "part2response",
+    "format": "LISTEN",
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "options": [
+      "A new speaker for my phone.",
+      "About a hundred guests.",
+      "I had to leave before the talk."
+    ],
+    "answer": "I had to leave before the talk.",
+    "why": "What did you think of ...? meminta pendapat. Penjawab berkata bahwa ia harus pergi sebelum ceramahnya. Ini tanggapan tidak langsung (indirect response): tersirat bahwa ia tidak mendengar pembicara tamu itu, jadi ia tidak bisa memberi pendapat.",
+    "whyWrong": {
+      "A new speaker for my phone.": "Di sini speaker berarti pengeras suara: \"pengeras suara baru untuk telepon saya\". Bunyinya sama dengan speaker (pembicara), tetapi pendapat tentang orang itu tidak ditanggapi.",
+      "About a hundred guests.": "Balasan ini menyebut jumlah tamu, yaitu sekitar seratus. Itu cocok untuk pertanyaan dengan how many, sedangkan penanya meminta pendapat."
+    },
+    "say": "What did you think of the guest speaker?",
+    "part": 2,
+    "context": "Di kantor, sehari sesudah sebuah konferensi: dua rekan kerja mengobrol."
+  },
+  {
+    "n": 14,
+    "h": "954340e870f8c457",
+    "concept": "part2response",
+    "format": "LISTEN",
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "options": [
+      "The project ends in May.",
+      "The sales team is giving a presentation.",
+      "Usually twice a month."
+    ],
+    "answer": "The sales team is giving a presentation.",
+    "why": "Where (di mana) meminta tempat proyektor. Penjawab berkata bahwa tim penjualan sedang melakukan presentasi. Ini tanggapan tidak langsung (indirect response): presentasi biasanya memakai proyektor, jadi tersirat bahwa alat itu sedang dipakai tim tersebut.",
+    "whyWrong": {
+      "The project ends in May.": "Balasan ini berarti \"proyeknya berakhir pada bulan Mei\". Bunyi project mirip projector (proyektor), tetapi letak alat itu tidak ditanggapi.",
+      "Usually twice a month.": "Kata usually diulang, tetapi twice a month (dua kali sebulan) menyebut seberapa sering. Itu cocok untuk pertanyaan dengan how often, sedangkan where meminta tempat."
+    },
+    "say": "Where's the projector we usually use?",
+    "part": 2,
+    "context": "Di ruang rapat: seorang pegawai menyiapkan ruangan bersama rekannya."
+  },
+  {
+    "n": 15,
+    "h": "70efc737a76a849e",
+    "concept": "part2response",
+    "format": "LISTEN",
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "options": [
+      "We'll have to find a bigger room.",
+      "The shop sells work clothes.",
+      "I saw the sign by the exit."
+    ],
+    "answer": "We'll have to find a bigger room.",
+    "why": "How many (berapa banyak) meminta jumlah, dan signed up berarti mendaftar. Penjawab berkata bahwa mereka harus mencari ruangan yang lebih besar. Ini tanggapan tidak langsung (indirect response): tersirat bahwa pendaftarnya terlalu banyak untuk ruangan yang sekarang.",
+    "whyWrong": {
+      "The shop sells work clothes.": "Balasan ini berarti \"toko itu menjual pakaian kerja\". Bunyi shop dan work terdengar di dalam workshop (lokakarya), tetapi pendaftarnya tidak dibahas.",
+      "I saw the sign by the exit.": "Di sini sign berarti papan tanda: \"saya melihat tanda di dekat pintu keluar\". Bunyinya mirip signed up (mendaftar), tetapi banyaknya peserta tidak ditanggapi."
+    },
+    "say": "How many people signed up for the workshop?",
+    "part": 2,
+    "context": "Di bagian pelatihan: dua pegawai menyiapkan sebuah acara."
+  },
+  {
+    "n": 16,
+    "h": "9e9c82d08e027f01",
+    "concept": "part2response",
+    "format": "LISTEN",
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "options": [
+      "I left it on the table.",
+      "Let's look at the traffic report first.",
+      "At the international terminal."
+    ],
+    "answer": "Let's look at the traffic report first.",
+    "why": "What time (pukul berapa) meminta jam berangkat. Penjawab belum menyebut jam, tetapi mengajak melihat laporan lalu lintas dulu. Ini tanggapan tidak langsung (indirect response): tersirat bahwa jam berangkatnya akan ditentukan sesudah mereka tahu keadaan jalan.",
+    "whyWrong": {
+      "I left it on the table.": "Di sini left berarti meninggalkan barang: \"saya meninggalkannya di atas meja\". Kata itu satu keluarga dengan leave (berangkat) di pertanyaannya, tetapi jam berangkat tidak ditanggapi.",
+      "At the international terminal.": "Balasan ini berarti \"di terminal internasional\". Terminal memang berhubungan dengan bandara, tetapi yang disebut adalah tempat, sedangkan what time meminta jam."
+    },
+    "say": "What time should we leave for the airport?",
+    "part": 2,
+    "context": "Di lobi hotel: dua rekan kerja membicarakan perjalanan pulang."
+  },
+  {
+    "n": 17,
+    "h": "5a80e0a4ec0c900e",
+    "concept": "part2response",
+    "format": "LISTEN",
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "options": [
+      "Yes, it improved a lot.",
+      "It's cheaper by bus.",
+      "He asked for two more changes."
+    ],
+    "answer": "He asked for two more changes.",
+    "why": "When (kapan) meminta waktu, dan approve berarti menyetujui. Penjawab berkata bahwa Mr. Tanaka meminta dua perubahan lagi. Ini tanggapan tidak langsung (indirect response): tersirat bahwa anggarannya belum bisa disetujui sebelum perubahan itu dibuat.",
+    "whyWrong": {
+      "Yes, it improved a lot.": "Balasan ini berarti \"ya, itu jauh membaik\". Bunyi improved mirip approve (menyetujui), tetapi pertanyaan dengan when tidak dijawab dengan yes, dan persetujuannya tidak dibahas.",
+      "It's cheaper by bus.": "Balasan ini berarti \"lebih murah naik bus\". Murah memang berhubungan dengan uang, dan bunyi bus mirip awal kata budget (anggaran), tetapi yang dibahas adalah ongkos perjalanan."
+    },
+    "say": "When is Mr. Tanaka going to approve the budget?",
+    "part": 2,
+    "context": "Di bagian keuangan: dua pegawai membicarakan rencana tahun depan."
+  },
+  {
+    "n": 18,
+    "h": "e7f1aebd5f614560",
+    "concept": "part2response",
+    "format": "LISTEN",
+    "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+    "options": [
+      "I'll move them right away.",
+      "Turn right at the end of the hall.",
+      "There are six in each box."
+    ],
+    "answer": "I'll move them right away.",
+    "why": "Who (siapa) meminta orang yang meninggalkan kotak-kotak itu di lorong. \"I'll move them right away.\" berarti penjawab akan segera memindahkannya. Ini tanggapan tidak langsung (indirect response): penjawab menangkap bahwa kotaknya mengganggu, lalu menawarkan penyelesaian.",
+    "whyWrong": {
+      "Turn right at the end of the hall.": "Balasan ini memberi petunjuk arah: \"belok kanan di ujung lorong\". Bunyi hall terdengar di dalam hallway (lorong), tetapi soal kotak-kotak itu tidak ditanggapi.",
+      "There are six in each box.": "Balasan ini berarti \"ada enam di tiap kotak\", jadi yang disebut adalah jumlah isinya. Kata box terdengar lagi, tetapi itu cocok untuk pertanyaan dengan how many."
+    },
+    "say": "Who left these boxes in the hallway?",
+    "part": 2,
+    "context": "Di sebuah kantor: seorang manajer berbicara dengan stafnya."
+  }
+]
