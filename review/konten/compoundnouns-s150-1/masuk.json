@@ -1,0 +1,562 @@
+[
+  {
+    "n": 1,
+    "h": "fd3c260d29e1ef1d",
+    "format": "MCQ",
+    "prompt": "The ____ is friendly, and she has twelve students.",
+    "context": "Di pusat kursus: seorang petugas menjawab pertanyaan calon peserta.",
+    "options": [
+      "computer teacher",
+      "teacher computer",
+      "computer teachers"
+    ]
+  },
+  {
+    "n": 2,
+    "h": "9a7f3642d62f884f",
+    "format": "MCQ",
+    "prompt": "Di kalimat \"The water bottle is empty.\", benda apa yang dibicarakan?",
+    "context": "Di ruang istirahat kantor: seorang pegawai menulis pesan untuk rekannya.",
+    "options": [
+      "Air minum",
+      "Air dan botol, dua benda terpisah",
+      "Sebuah botol"
+    ]
+  },
+  {
+    "n": 3,
+    "h": "32dbda58ffaf39e5",
+    "format": "MCQ",
+    "prompt": "The ____ has chairs for twenty people.",
+    "context": "Di kantor pusat: seorang asisten menjelaskan isi lantai tiga kepada tamu.",
+    "options": [
+      "meeting rooms",
+      "meeting room",
+      "room meeting"
+    ]
+  },
+  {
+    "n": 4,
+    "h": "fb911389d0f32689",
+    "format": "MCQ",
+    "prompt": "Kalimat mana yang membicarakan seseorang?",
+    "context": "Di ruang pelatihan: seorang pegawai baru mencocokkan foto dengan keterangannya.",
+    "options": [
+      "This is a bank clerk.",
+      "This is a bank building.",
+      "This is a bank card."
+    ]
+  },
+  {
+    "n": 5,
+    "h": "848d363bd3885ed4",
+    "format": "MCQ",
+    "prompt": "There are five ____ behind the warehouse.",
+    "context": "Di gudang: seorang penjaga menghitung kendaraan pada pagi hari.",
+    "options": [
+      "delivery trucks",
+      "delivery truck",
+      "deliveries truck"
+    ]
+  },
+  {
+    "n": 6,
+    "h": "3234dc7e4a4a82c4",
+    "format": "MCQ",
+    "prompt": "The ____ is on your ticket: it is KA 204.",
+    "context": "Di bandara: seorang petugas membantu penumpang membaca tiketnya.",
+    "options": [
+      "number flight",
+      "flight numbers",
+      "flight number"
+    ]
+  },
+  {
+    "n": 7,
+    "h": "174384ef2be9d4eb",
+    "format": "MCQ",
+    "prompt": "Each guest has a ____ on his or her jacket.",
+    "context": "Di konferensi: panitia menerangkan perlengkapan peserta.",
+    "options": [
+      "name badges",
+      "badge name",
+      "name badge"
+    ]
+  },
+  {
+    "n": 8,
+    "h": "2ce2e10e3523267a",
+    "format": "WHY",
+    "prompt": "Kenapa \"The flower shop is open.\" memakai is, padahal di toko itu ada banyak bunga?",
+    "context": "Di jalan pertokoan: dua turis membaca papan di depan sebuah toko.",
+    "options": [
+      "Karena yang buka adalah tokonya, dan tokonya satu",
+      "Karena flower termasuk kata benda tak terhitung (uncountable noun)",
+      "Karena open adalah kata sifat, dan kata sifat (adjective) memerlukan is"
+    ]
+  },
+  {
+    "n": 9,
+    "h": "2a7262575fcb6031",
+    "format": "WHY",
+    "prompt": "Kata mana yang menjawab pertanyaan \"jenis apa?\" di \"a hotel bill\", dan kenapa?",
+    "context": "Di bagian keuangan: seorang pegawai baru belajar membaca nama dokumen.",
+    "options": [
+      "Hotel, karena letaknya di depan dan memberi tahu tagihan apa itu",
+      "A, karena letaknya di paling depan",
+      "Bill, karena letaknya di paling kanan"
+    ]
+  },
+  {
+    "n": 10,
+    "h": "63206032be9128ec",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"The museum has a room storage on the first floor.\"",
+    "context": "Di museum: seorang pemandu menulis keterangan untuk denah gedung.",
+    "options": [
+      "a room storage",
+      "The museum",
+      "has",
+      "on the first floor"
+    ]
+  },
+  {
+    "n": 11,
+    "h": "ac6ec39146c6d68f",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"The station has a machine ticket near the main door.\"",
+    "context": "Di stasiun: seorang petugas menyiapkan petunjuk untuk penumpang.",
+    "options": [
+      "a machine ticket",
+      "The station",
+      "has",
+      "near the main door"
+    ]
+  },
+  {
+    "n": 12,
+    "h": "ebaf05a8b8f04e4d",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: kartu nama itu ada di meja.",
+    "context": "Di meja resepsionis: seorang asisten menelepon atasannya.",
+    "options": [
+      "The business cards is on the desk.",
+      "The card business is on the desk.",
+      "The business card is on the desk."
+    ]
+  },
+  {
+    "n": 13,
+    "h": "42c1c403fb02a0a7",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: nomor telepon itu ada di papan.",
+    "context": "Di kantor cabang: seorang teknisi mencari kontak pemilik gedung.",
+    "options": [
+      "The phone number is on the board.",
+      "The number phone is on the board.",
+      "The phones number is on the board."
+    ]
+  },
+  {
+    "n": 14,
+    "h": "50ecfa4885b04fff",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: toko mebel itu besar.",
+    "context": "Di kota baru: seorang pegawai menceritakan tempat belanja kepada rekannya.",
+    "options": [
+      "The furnitures store is big.",
+      "The furniture store is big.",
+      "The store furniture is big."
+    ]
+  },
+  {
+    "n": 15,
+    "h": "c617ff07251a42d3",
+    "format": "MCQ",
+    "prompt": "The company has two ____ in this city.",
+    "context": "Di ruang rapat: seorang manajer memperkenalkan perusahaannya kepada tamu.",
+    "options": [
+      "cars factory",
+      "car factory",
+      "car factories"
+    ]
+  },
+  {
+    "n": 16,
+    "h": "be1f73c86873708c",
+    "format": "MCQ",
+    "prompt": "These ____ are free, so please take one.",
+    "context": "Di pameran dagang: seorang penjaga stan menyapa pengunjung.",
+    "options": [
+      "product samples",
+      "products sample",
+      "product sample"
+    ]
+  },
+  {
+    "n": 17,
+    "h": "71c2e5f45f7e78bb",
+    "format": "MCQ",
+    "prompt": "There is ____ next to the main door.",
+    "context": "Di pusat konferensi: seorang petugas memberi arah kepada peserta.",
+    "options": [
+      "a information desk",
+      "an information desk",
+      "an informations desk"
+    ]
+  },
+  {
+    "n": 18,
+    "h": "21cf54808af7aa8f",
+    "format": "MCQ",
+    "prompt": "The ____ behind the bank are for customers.",
+    "context": "Di depan bank: seorang penjaga memberi tahu sopir yang baru datang.",
+    "options": [
+      "parking spaces",
+      "parking space",
+      "spaces parking"
+    ]
+  },
+  {
+    "n": 19,
+    "h": "22eb918996095c8f",
+    "format": "MCQ",
+    "prompt": "My ticket is for a ____, so I can see the city from the plane.",
+    "context": "Di bandara: seorang pegawai menelepon rekannya sebelum berangkat.",
+    "options": [
+      "window seats",
+      "window seat",
+      "seat window"
+    ]
+  },
+  {
+    "n": 20,
+    "h": "8a39228c1b72386d",
+    "format": "MCQ",
+    "prompt": "Di sebuah pintu tertulis \"Staff Training Office\". Apa arti tulisan itu?",
+    "context": "Di gedung perusahaan: seorang tamu berhenti di depan sebuah pintu.",
+    "options": [
+      "Staf yang bekerja di tempat pelatihan",
+      "Pelatihan untuk staf kantor",
+      "Kantor yang mengurus pelatihan staf"
+    ]
+  },
+  {
+    "n": 21,
+    "h": "86a7b2e8fd15858e",
+    "format": "MCQ",
+    "prompt": "Each ____ has a desk and a small sofa.",
+    "context": "Di meja depan: seorang petugas menjelaskan fasilitas kepada tamu.",
+    "options": [
+      "hotels room",
+      "hotel room",
+      "hotel rooms"
+    ]
+  },
+  {
+    "n": 22,
+    "h": "1cf2123114a32323",
+    "format": "MCQ",
+    "prompt": "The company has a ____ near the station.",
+    "context": "Di dalam taksi: seorang pegawai menerangkan tujuan kepada sopir.",
+    "options": [
+      "large office sales",
+      "sales large office",
+      "large sales office"
+    ]
+  },
+  {
+    "n": 23,
+    "h": "966330517558ed3f",
+    "format": "WHY",
+    "prompt": "Di \"The guest rooms are large. They are on the second floor.\", kenapa they menunjuk kamarnya, bukan tamunya?",
+    "context": "Di hotel: seorang pegawai baru membaca brosur tempat kerjanya.",
+    "options": [
+      "Karena rooms menamai bendanya, sedangkan guest menyebut jenis kamarnya",
+      "Karena they dipakai untuk benda, bukan untuk orang",
+      "Karena guest termasuk kata benda tak terhitung (uncountable noun)"
+    ]
+  },
+  {
+    "n": 24,
+    "h": "53773518953a5d93",
+    "format": "WHY",
+    "prompt": "Kenapa \"a university building\" memakai a, padahal university diawali huruf u?",
+    "context": "Di kantor arsitek: seorang asisten memeriksa judul gambar.",
+    "options": [
+      "Karena building diawali huruf b",
+      "Karena university menamai tempat, dan nama tempat umumnya memakai a",
+      "Karena university diawali bunyi y seperti di kata yes, bukan bunyi vokal"
+    ]
+  },
+  {
+    "n": 25,
+    "h": "891d2aba15a10b7a",
+    "format": "WHY",
+    "prompt": "Kenapa \"a job application\" dan \"a job applicant\" menyebut dua hal yang berbeda?",
+    "context": "Di bagian personalia: dua pegawai menyusun map untuk minggu ini.",
+    "options": [
+      "Karena application berbentuk jamak (plural), sedangkan applicant tunggal (singular)",
+      "Karena job berarti pekerjaan di gabungan pertama, tetapi berarti pekerja di gabungan kedua",
+      "Karena application berarti lamaran, sedangkan applicant berarti orang yang melamar"
+    ]
+  },
+  {
+    "n": 26,
+    "h": "a1a348f66bfd71c5",
+    "format": "WHY",
+    "prompt": "Kenapa ditulis \"factory workers\", bukan \"factories workers\", walau para pekerja itu dari lima pabrik?",
+    "context": "Di kantor serikat pekerja: seorang staf menulis undangan.",
+    "options": [
+      "Karena factory menyebut jenis pekerjanya, bukan menghitung pabriknya",
+      "Karena factory termasuk kata benda tak terhitung (uncountable noun)",
+      "Karena satu kalimat cukup memuat satu kata dengan akhiran -s"
+    ]
+  },
+  {
+    "n": 27,
+    "h": "55ee785066d6c6dd",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"The city has three bus station near the river.\"",
+    "context": "Di kantor pariwisata: seorang pegawai menyunting halaman panduan.",
+    "options": [
+      "three bus station",
+      "The city",
+      "has",
+      "near the river"
+    ]
+  },
+  {
+    "n": 28,
+    "h": "3c6f4ff430314d33",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"The visitor has a card credit in his wallet.\"",
+    "context": "Di pintu masuk pameran: seorang petugas mencatat barang temuan.",
+    "options": [
+      "a card credit",
+      "The visitor",
+      "has",
+      "in his wallet"
+    ]
+  },
+  {
+    "n": 29,
+    "h": "5135f7ead3f5fca2",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"The store has four televisions screens on the wall.\"",
+    "context": "Di toko elektronik: seorang asisten menulis daftar peralatan.",
+    "options": [
+      "four televisions screens",
+      "The store",
+      "has",
+      "on the wall"
+    ]
+  },
+  {
+    "n": 30,
+    "h": "a7403474486740c7",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"The hotel has a swimming new pool behind the garden.\"",
+    "context": "Di kantor pemasaran: seorang penulis menyiapkan teks untuk brosur.",
+    "options": [
+      "a swimming new pool",
+      "The hotel",
+      "has",
+      "behind the garden"
+    ]
+  },
+  {
+    "n": 31,
+    "h": "bf206703f85e99d1",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: lift-lift hotel itu lambat.",
+    "context": "Di lobi: seorang tamu berbicara dengan petugas.",
+    "options": [
+      "The hotels elevator are slow.",
+      "The hotel elevators are slow.",
+      "The elevators hotel are slow."
+    ]
+  },
+  {
+    "n": 32,
+    "h": "6fb8c832cda568dc",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: pabrik itu punya dua pintu darurat.",
+    "context": "Di pabrik: seorang petugas menyambut tim pemeriksa.",
+    "options": [
+      "The factory has two emergencies exit.",
+      "The factory has two exits emergency.",
+      "The factory has two emergency exits."
+    ]
+  },
+  {
+    "n": 33,
+    "h": "b3b747153cba909a",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: tim pemasaran itu ada di lantai dua.",
+    "context": "Di dekat lift: seorang penjaga menjawab pertanyaan kurir.",
+    "options": [
+      "The marketing team is on the second floor.",
+      "The marketing teams is on the second floor.",
+      "The team marketing is on the second floor."
+    ]
+  },
+  {
+    "n": 34,
+    "h": "da6105c8064cb74c",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: daftar harga yang baru itu jelas.",
+    "context": "Di bagian penjualan: seorang staf mengomentari dokumen dari rekannya.",
+    "options": [
+      "The new price list is clear.",
+      "The price new list is clear.",
+      "The new price lists is clear."
+    ]
+  },
+  {
+    "n": 35,
+    "h": "693df89f285df29a",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: kedua petugas layanan pelanggan itu ramah.",
+    "context": "Di toko elektronik: seorang pembeli menulis ulasan.",
+    "options": [
+      "The two customer service clerks are friendly.",
+      "The two clerks customer service are friendly.",
+      "The two customer services clerk are friendly."
+    ]
+  },
+  {
+    "n": 36,
+    "h": "0cfa144cfd4d7449",
+    "format": "MCQ",
+    "prompt": "Ms. Cole is an ____ manager, and her team makes ads for shoes.",
+    "context": "Di acara perusahaan: pembawa acara memperkenalkan tamu.",
+    "options": [
+      "advertises",
+      "advertise",
+      "advertising"
+    ]
+  },
+  {
+    "n": 37,
+    "h": "a6845577663c648d",
+    "format": "MCQ",
+    "prompt": "The company has a ____ insurance plan, so the workers' hospital bills are low.",
+    "context": "Di wawancara kerja: seorang manajer menjelaskan tunjangan.",
+    "options": [
+      "healthy",
+      "healthily",
+      "health"
+    ]
+  },
+  {
+    "n": 38,
+    "h": "81a720cf09f4b394",
+    "format": "MCQ",
+    "prompt": "There is a red ____ sign on the machine: it says \"Do not touch.\"",
+    "context": "Di pabrik: seorang mandor mengajak pekerja baru berkeliling.",
+    "options": [
+      "danger",
+      "dangerously",
+      "endangers"
+    ]
+  },
+  {
+    "n": 39,
+    "h": "a5dce21cbd6fb33d",
+    "format": "MCQ",
+    "prompt": "The company has three ____ in this building.",
+    "context": "Di lobi kantor: seorang pemandu memberi keterangan kepada rombongan.",
+    "options": [
+      "product design teams",
+      "product designs team",
+      "product teams design"
+    ]
+  },
+  {
+    "n": 40,
+    "h": "92239d8e34e219b2",
+    "format": "WHY",
+    "prompt": "Apa beda \"a beauty shop\" dan \"a beautiful shop\", dan kenapa?",
+    "context": "Di biro iklan: dua penulis memilih kata untuk papan nama.",
+    "options": [
+      "Artinya sama, karena beauty dan beautiful berasal dari kata yang sama",
+      "Yang pertama salah, karena di depan kata benda (noun) umumnya harus ada kata sifat (adjective)",
+      "Yang pertama toko di bidang kecantikan karena beauty menyebut jenis; yang kedua toko yang indah karena beautiful menggambarkan toko"
+    ]
+  },
+  {
+    "n": 41,
+    "h": "c95163e210dc713e",
+    "format": "WHY",
+    "prompt": "Kenapa \"a staff training manual\" menamai satu buku panduan, padahal di dalamnya ada tiga kata benda (noun)?",
+    "context": "Di perpustakaan kantor: seorang pegawai memberi label pada rak.",
+    "options": [
+      "Karena manual di paling kanan menamai bendanya, sedangkan staff dan training menjelaskan jenisnya",
+      "Karena staff ada di paling depan, dan kata pertama menamai bendanya",
+      "Karena training dan manual adalah kata kerja (verb), jadi benda yang disebut tinggal satu"
+    ]
+  },
+  {
+    "n": 42,
+    "h": "e6bcaa95ee39f2ae",
+    "format": "WHY",
+    "prompt": "Kenapa \"The customs office is open.\" memakai is, padahal customs berakhiran -s?",
+    "context": "Di pelabuhan: seorang sopir membaca pesan dari kantornya.",
+    "options": [
+      "Karena kata kerjanya (verb) mengikuti office, dan kantornya satu",
+      "Karena kata kerja (verb) mengikuti kata benda (noun) yang disebut pertama",
+      "Karena customs berarti satu orang pelanggan"
+    ]
+  },
+  {
+    "n": 43,
+    "h": "0d5d93e7ebab9771",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"The clerk has two conferences room keys for the guests.\"",
+    "context": "Di meja depan hotel: seorang pegawai menulis catatan serah terima.",
+    "options": [
+      "two conferences room keys",
+      "The clerk",
+      "has",
+      "for the guests"
+    ]
+  },
+  {
+    "n": 44,
+    "h": "165bc01263607f02",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"The airport has a car cheap rental office near the main door.\"",
+    "context": "Di biro perjalanan: seorang staf menulis tips untuk pelancong.",
+    "options": [
+      "a car cheap rental office",
+      "The airport",
+      "has",
+      "near the main door"
+    ]
+  },
+  {
+    "n": 45,
+    "h": "c9963f9fda05a041",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: kedua toko olahraga itu tutup.",
+    "context": "Di pusat perbelanjaan: seorang penjaga menjawab pertanyaan pengunjung.",
+    "options": [
+      "The two stores sports are closed.",
+      "The two sports stores are closed.",
+      "The two sports store are closed."
+    ]
+  },
+  {
+    "n": 46,
+    "h": "031a3409086f349a",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: jadwal pelatihan keselamatan yang baru itu jelas.",
+    "context": "Di pabrik: seorang pekerja berbicara dengan mandornya.",
+    "options": [
+      "The new safe training schedule is clear.",
+      "The new safety training schedule is clear.",
+      "The safety new training schedule is clear."
+    ]
+  }
+]

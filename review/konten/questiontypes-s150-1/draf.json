@@ -1,0 +1,894 @@
+[
+  {
+    "concept": "questiontypes",
+    "format": "MCQ",
+    "diff": 985,
+    "prompt": "Pengumuman: \"Our cafeteria has a new menu this week. The cooks now make three vegetable dishes every day, and the fruit salad comes with yogurt. Lunch still starts at noon.\" What is the notice mainly about?",
+    "options": [
+      "New food in the cafeteria",
+      "The start time of lunch",
+      "A job for a cook",
+      "A fruit market in the city"
+    ],
+    "answer": "New food in the cafeteria",
+    "why": "Mainly berarti terutama, jadi yang dicari gagasan utama (main idea). Kalimat pertama menyebut \"a new menu\", lalu hidangan sayur dan salad buah menjadi contohnya. Seluruhnya berkisar pada makanan baru di kafetaria.",
+    "whyWrong": {
+      "The start time of lunch": "Jam makan siang disebut di kalimat terakhir, tetapi kata still (masih) menunjukkan bahwa jamnya tetap. Itu satu keterangan kecil, bukan pokok pengumumannya.",
+      "A job for a cook": "Cooks (juru masak) memang disebut, tetapi mereka sudah bekerja di sana. Pengumuman ini tidak mencari pekerja baru.",
+      "A fruit market in the city": "Kata fruit muncul di fruit salad (salad buah), yaitu satu hidangan. Pasar buah tidak disebut."
+    },
+    "context": "Di sebuah pabrik: beberapa pegawai membaca kertas di dinding."
+  },
+  {
+    "concept": "questiontypes",
+    "format": "MCQ",
+    "diff": 1085,
+    "prompt": "Memo: \"Some visitors walk into our factory without a safety hat. The machines are big, and this is dangerous. The hats are on the shelf next to the main door. Please give one to every visitor.\" What is the main purpose of the memo?",
+    "options": [
+      "To remind staff about visitor safety",
+      "To sell hats to visitors",
+      "To invite visitors to the factory",
+      "To describe a new machine"
+    ],
+    "answer": "To remind staff about visitor safety",
+    "why": "Main purpose berarti tujuan utama. Tanyakan: penulis ingin pembaca melakukan apa? Ia meminta staf memberi topi pengaman kepada tiap tamu karena mesinnya berbahaya. Jadi tujuannya mengingatkan staf (remind staff) tentang keselamatan tamu.",
+    "whyWrong": {
+      "To sell hats to visitors": "Topi memang disebut, tetapi tidak ada harga atau penjualan. Memo itu berkata give one, yang berarti memberikan satu.",
+      "To invite visitors to the factory": "Memo ini ditujukan kepada orang yang bekerja di sana, bukan kepada tamu. Tidak ada undangan di dalamnya.",
+      "To describe a new machine": "Machines (mesin) disebut untuk menjelaskan bahayanya. Tidak ada mesin baru yang diterangkan."
+    },
+    "context": "Di kantor pabrik: seorang pegawai membaca memo dari manajernya."
+  },
+  {
+    "concept": "questiontypes",
+    "format": "MCQ",
+    "diff": 1125,
+    "prompt": "Pesan telepon: \"Hello, Mr. Lund. This is Dora from Bell Travel. Your train to Vienna leaves at 8:00, but the hotel breakfast starts at 8:30. There is another train at 10:15, and the ticket costs the same. Which train do you prefer?\" What is the main purpose of the message?",
+    "options": [
+      "To offer a choice of trains",
+      "To describe a hotel breakfast",
+      "To ask for a payment",
+      "To cancel a trip to Vienna"
+    ],
+    "answer": "To offer a choice of trains",
+    "why": "Pertanyaan Dora di akhir menunjukkan maksudnya: \"Which train do you prefer?\" (kereta mana yang Anda pilih?). Jam sarapan dan harga tiket membantu Mr. Lund memilih. Jadi tujuan (purpose) pesannya menawarkan pilihan kereta.",
+    "whyWrong": {
+      "To describe a hotel breakfast": "Sarapan disebut karena jamnya bertabrakan dengan jam berangkat. Menu atau mutunya tidak diterangkan, jadi ini keterangan pendukung.",
+      "To ask for a payment": "Dora memang menyinggung harga tiket, tetapi ia berkata harganya sama (costs the same). Ia tidak menagih uang.",
+      "To cancel a trip to Vienna": "Cancel berarti membatalkan. Dora masih membahas jam berangkat dan tiket, jadi perjalanannya tetap ada."
+    },
+    "context": "Di kamar hotel: seorang tamu mendengarkan pesan suara."
+  },
+  {
+    "concept": "questiontypes",
+    "format": "MCQ",
+    "diff": 1205,
+    "prompt": "Artikel: \"The town of Elm had no train station until 2012. Its shops were quiet, and many young people moved to the city. Now trains stop there every hour. Visitors come on weekends, and three new hotels opened last year.\" What is the article mainly about?",
+    "options": [
+      "The effect of a train station on a town",
+      "The train timetable in Elm",
+      "The best hotels in Elm",
+      "Young people and their city jobs"
+    ],
+    "answer": "The effect of a train station on a town",
+    "why": "Bandingkan dua bagiannya. Dulu tidak ada stasiun: toko sepi dan orang pindah. Sekarang kereta berhenti di sana: tamu datang dan hotel dibuka. Gagasan utama (main idea) yang mencakup keduanya adalah pengaruh (effect) stasiun itu pada kota Elm.",
+    "whyWrong": {
+      "The train timetable in Elm": "Artikel itu menyebut every hour (tiap jam), tetapi tidak memuat daftar jam. Itu satu keterangan di antara beberapa keterangan lain.",
+      "The best hotels in Elm": "Tiga hotel baru memang disebut di akhir, tetapi tidak ada yang dinilai atau dibandingkan.",
+      "Young people and their city jobs": "Anak muda disebut dalam satu bagian kalimat tentang keadaan dulu. Pekerjaan mereka di kota tidak dibahas."
+    },
+    "context": "Di ruang tunggu: seorang penumpang membaca koran daerah."
+  },
+  {
+    "concept": "questiontypes",
+    "format": "MCQ",
+    "diff": 1215,
+    "prompt": "Surel: \"Dear Ms. Ortega, The photos of your restaurant look wonderful, and our readers love stories about family businesses. The story is two pages long, and it goes to the printer on Thursday. One line is still empty. In what year did your father open the restaurant? Ivo Brandt, City Magazine\" What is the main purpose of the email?",
+    "options": [
+      "To ask for a missing fact",
+      "To praise some photos",
+      "To sell a magazine",
+      "To invite readers to a restaurant"
+    ],
+    "answer": "To ask for a missing fact",
+    "why": "Pujian dan panjang cerita adalah latar. Yang Ivo inginkan ada di bagian akhir: satu baris masih kosong, lalu ia menanyakan tahun restoran itu dibuka. Jadi tujuan (purpose) surel itu meminta keterangan yang belum ada (a missing fact).",
+    "whyWrong": {
+      "To praise some photos": "Praise berarti memuji. Fotonya memang dipuji di awal, tetapi itu pembuka yang sopan. Sesudahnya Ivo masih menunggu sesuatu dari Ms. Ortega.",
+      "To sell a magazine": "Ivo bekerja di majalah, tetapi ia tidak menyebut harga atau menawarkan langganan kepada Ms. Ortega.",
+      "To invite readers to a restaurant": "Readers (pembaca) disebut sebagai orang yang menyukai cerita usaha keluarga. Surel ini ditulis untuk Ms. Ortega, bukan untuk mereka."
+    },
+    "context": "Di sebuah restoran: pemiliknya membuka surel dari kantor majalah."
+  },
+  {
+    "concept": "questiontypes",
+    "format": "WHY",
+    "diff": 1015,
+    "prompt": "Dua pertanyaan tentang memo yang sama: (1) \"What is the memo mainly about?\" (2) \"What time does the meeting start?\" Kenapa cara mencari jawabannya berbeda?",
+    "options": [
+      "Karena yang pertama menanyakan pokok seluruh memo, sedangkan yang kedua satu keterangan",
+      "Karena yang pertama menanyakan penulis memo, sedangkan yang kedua pembacanya",
+      "Karena yang pertama menanyakan kalimat terakhir, sedangkan yang kedua kalimat pertama"
+    ],
+    "answer": "Karena yang pertama menanyakan pokok seluruh memo, sedangkan yang kedua satu keterangan",
+    "why": "Mainly berarti terutama, jadi pertanyaan pertama menanyakan gagasan utama (main idea) dan kamu melihat isi memo secara keseluruhan. What time berarti jam berapa, jadi pertanyaan kedua menanyakan rincian (detail) dan kamu cukup mencari baris yang memuat jam rapatnya.",
+    "whyWrong": {
+      "Karena yang pertama menanyakan penulis memo, sedangkan yang kedua pembacanya": "Penulis dan pembaca biasanya ditanyakan dengan who (siapa). Kata mainly dan what time tidak menanyakan orang.",
+      "Karena yang pertama menanyakan kalimat terakhir, sedangkan yang kedua kalimat pertama": "Letak kalimat tidak ditentukan oleh kedua pertanyaan itu. Jam rapat, misalnya, bisa tertulis di awal, tengah, atau akhir memo."
+    },
+    "context": "Di kelas persiapan TOEIC: dua peserta membandingkan lembar soal."
+  },
+  {
+    "concept": "questiontypes",
+    "format": "WHY",
+    "diff": 1180,
+    "prompt": "Artikel: \"The Marina Hotel keeps bees on its roof. The bees make 50 kilos of honey a year. The hotel kitchen uses the honey at breakfast, and guests can buy a small jar at the front desk.\" Pertanyaannya: \"What is the article mainly about?\" Kenapa \"A hotel's honey project\" tepat, sedangkan \"The hotel business\" tidak?",
+    "options": [
+      "Karena artikel itu membahas satu kegiatan di satu hotel, bukan usaha hotel pada umumnya",
+      "Karena kata hotel tidak muncul di dalam artikel itu",
+      "Karena artikel itu mengajak pembaca membuka hotel baru"
+    ],
+    "answer": "Karena artikel itu membahas satu kegiatan di satu hotel, bukan usaha hotel pada umumnya",
+    "why": "Pilihan gagasan utama (main idea) bisa salah karena terlalu sempit, tetapi juga bisa salah karena terlalu luas. Lebah, jumlah madu, sarapan, dan penjualan botol kecil berkisar pada kegiatan madu di Marina Hotel. Judul \"The hotel business\" mencakup banyak hal yang tidak dibahas, misalnya harga kamar dan pegawai.",
+    "whyWrong": {
+      "Karena kata hotel tidak muncul di dalam artikel itu": "Kata hotel muncul di kalimat pertama, \"The Marina Hotel keeps bees on its roof\", dan muncul lagi sesudahnya. Jadi alasan ini bertentangan dengan teksnya.",
+      "Karena artikel itu mengajak pembaca membuka hotel baru": "Tidak ada ajakan membuka usaha di artikel itu. Yang ditawarkan kepada tamu adalah botol kecil madu di meja depan."
+    },
+    "context": "Di sebuah kafe: dua teman kerja membahas artikel majalah."
+  },
+  {
+    "concept": "questiontypes",
+    "format": "MCQ",
+    "diff": 980,
+    "prompt": "Pesan: \"Hi team, Ms. Vance has the tickets for the show. Mr. Obi has the map, and Mr. Lutz has the keys to the van. See you at seven!\" Who has the tickets?",
+    "options": [
+      "Ms. Vance",
+      "Mr. Obi",
+      "Mr. Lutz"
+    ],
+    "answer": "Ms. Vance",
+    "why": "Who berarti siapa, dan yang dicari orang yang memegang tiket. Ini pertanyaan rincian (detail), jadi cari baris yang memuat tickets: \"Ms. Vance has the tickets for the show.\"",
+    "whyWrong": {
+      "Mr. Obi": "Di pesan itu Mr. Obi membawa peta: \"Mr. Obi has the map\". Yang ditanyakan tiket.",
+      "Mr. Lutz": "Mr. Lutz memegang kunci mobil van (the keys to the van), bukan tiket."
+    },
+    "context": "Di depan kantor: sebuah tim bersiap berangkat bersama."
+  },
+  {
+    "concept": "questiontypes",
+    "format": "MCQ",
+    "diff": 1005,
+    "prompt": "Jadwal: \"The factory tour starts at 10:00. The walk through the factory takes 30 minutes. Next, visitors watch a film. The film is 15 minutes long. Lunch is at 11:00.\" How long is the film?",
+    "options": [
+      "15 minutes",
+      "30 minutes",
+      "10 minutes",
+      "11 minutes"
+    ],
+    "answer": "15 minutes",
+    "why": "How long di sini berarti berapa lama. Cari baris yang membahas filmnya: \"The film is 15 minutes long.\" Angka lain di jadwal menerangkan hal lain, jadi cocokkan dulu angkanya dengan hal yang ditanyakan.",
+    "whyWrong": {
+      "30 minutes": "Angka 30 menerangkan lamanya berjalan keliling pabrik (the walk through the factory), bukan filmnya.",
+      "10 minutes": "Angka 10 ada pada 10:00, yaitu jam mulai tur. Itu bukan lamanya sebuah kegiatan.",
+      "11 minutes": "Angka 11 ada pada 11:00, yaitu jam makan siang, bukan lamanya film."
+    },
+    "context": "Di pintu masuk pabrik: seorang tamu melihat jadwal kunjungan."
+  },
+  {
+    "concept": "questiontypes",
+    "format": "MCQ",
+    "diff": 1100,
+    "prompt": "Percakapan: Man: \"The walk to the client's office takes forty minutes, and the rain is heavy.\" Woman: \"Let's take the subway. The station is behind this building.\" Man: \"Good idea. I have two tickets.\" What does the woman suggest?",
+    "options": [
+      "A trip by subway",
+      "A walk in the rain",
+      "A later meeting",
+      "A visit to a different client"
+    ],
+    "answer": "A trip by subway",
+    "why": "What does the woman suggest? berarti apa yang diusulkan si perempuan. Usulnya diucapkan langsung dengan Let's (ayo): \"Let's take the subway.\" Subway adalah kereta bawah tanah. Di sini suggest berarti mengusulkan, bukan mengisyaratkan.",
+    "whyWrong": {
+      "A walk in the rain": "Berjalan kaki disebut oleh si laki-laki sebagai masalah: waktunya empat puluh menit dan hujannya lebat. Si perempuan tidak mengusulkannya.",
+      "A later meeting": "Later berarti lebih lambat atau nanti. Mereka membahas cara pergi ke kantor klien, dan jam rapatnya tidak disinggung.",
+      "A visit to a different client": "Kliennya disebut sekali, yaitu tujuan mereka sekarang. Tidak ada klien lain di percakapan itu."
+    },
+    "context": "Di lobi kantor: dua pegawai bersiap menemui klien."
+  },
+  {
+    "concept": "questiontypes",
+    "format": "MCQ",
+    "diff": 1030,
+    "prompt": "Percakapan: Woman: \"These boxes are heavy, and my truck is on the next street.\" Man: \"I have a cart in my shop. You can use it.\" Woman: \"Thank you! I can bring it back in ten minutes.\" What does the man offer the woman?",
+    "options": [
+      "A cart",
+      "A truck",
+      "Some boxes",
+      "A job in his shop"
+    ],
+    "answer": "A cart",
+    "why": "Offer berarti menawarkan. Cari ucapan si laki-laki: \"I have a cart in my shop. You can use it.\" Kata it (itu) menggantikan cart, yaitu gerobak dorong. Jadi gerobak itulah yang ia tawarkan.",
+    "whyWrong": {
+      "A truck": "Truk itu milik si perempuan sendiri: \"my truck is on the next street\". Si laki-laki tidak menawarkannya.",
+      "Some boxes": "Kotak-kotak itu sudah ada pada si perempuan, dan justru beratnya yang menjadi masalah.",
+      "A job in his shop": "Shop (toko) disebut sebagai tempat ia menyimpan barangnya. Ia tidak menawarkan pekerjaan."
+    },
+    "context": "Di pinggir jalan: dua orang berbicara di depan sebuah toko."
+  },
+  {
+    "concept": "questiontypes",
+    "format": "MCQ",
+    "diff": 1080,
+    "prompt": "Pesan telepon: \"Hello, this is Mr. Baros from the third floor. The cleaning team came last night, and the floors look great. But my office door was open this morning, and my computer is in there. Please lock the door after your work.\" What does Mr. Baros ask the cleaning team to do?",
+    "options": [
+      "Lock his office",
+      "Clean the floors again",
+      "Move his computer",
+      "Come in the morning"
+    ],
+    "answer": "Lock his office",
+    "why": "Ask ... to do berarti meminta seseorang melakukan sesuatu. Permintaan sering diawali please, dan di pesan ini bunyinya \"Please lock the door after your work.\" Pintu itu pintu ruang kerjanya, jadi yang ia minta adalah mengunci ruangannya.",
+    "whyWrong": {
+      "Clean the floors again": "Ia justru memuji lantainya: \"the floors look great\". Tidak ada permintaan untuk mengulang pekerjaan itu.",
+      "Move his computer": "Komputer disebut sebagai alasan ia khawatir, karena barang itu ada di dalam ruangannya. Ia tidak meminta barang itu dipindahkan.",
+      "Come in the morning": "Morning (pagi) adalah waktu ia menemukan pintunya terbuka. Jam kerja tim itu tidak ia minta untuk diubah."
+    },
+    "context": "Di ruang petugas kebersihan: seorang pegawai memutar pesan suara."
+  },
+  {
+    "concept": "questiontypes",
+    "format": "MCQ",
+    "diff": 1250,
+    "prompt": "Papan harga: \"Station Parking. The first two hours: $3 for each hour. After that: $1 for each hour. Full day (over ten hours): $12.\" Catatan: \"Mr. Weiss parked here from 9 A.M. to 2 P.M.\" How much did Mr. Weiss pay?",
+    "options": [
+      "$9",
+      "$15",
+      "$5",
+      "$12"
+    ],
+    "answer": "$9",
+    "why": "Pertanyaan rincian (detail) ini perlu dua teks. Dari pukul 9 sampai pukul 2 ada lima jam. Dua jam pertama: 2 x $3 = $6. Tiga jam berikutnya: 3 x $1 = $3. Jumlahnya $9, walaupun angka itu tidak tertulis di papan.",
+    "whyWrong": {
+      "$15": "Angka ini muncul bila kelima jamnya dihitung $3. Padahal papan itu memberi harga lain setelah dua jam pertama.",
+      "$5": "Angka ini muncul bila kelima jamnya dihitung $1. Padahal dua jam pertama harganya lebih tinggi.",
+      "$12": "Harga ini untuk parkir seharian, yaitu lebih dari sepuluh jam (over ten hours). Mr. Weiss parkir dari pukul 9 pagi sampai pukul 2 siang."
+    },
+    "context": "Di dekat stasiun: seorang petugas mencocokkan catatan parkir."
+  },
+  {
+    "concept": "questiontypes",
+    "format": "WHY",
+    "diff": 1150,
+    "prompt": "Dua pertanyaan: (1) \"What is suggested about the hotel?\" (2) \"What does the man suggest?\" Keduanya memakai kata dari suggest. Kenapa cara menjawabnya berbeda?",
+    "options": [
+      "Karena yang pertama meminta simpulan dari petunjuk, sedangkan yang kedua menanyakan usul seseorang",
+      "Karena yang pertama menanyakan harga hotel, sedangkan yang kedua menanyakan nama tamunya",
+      "Karena yang pertama tentang masa depan, sedangkan yang kedua tentang masa lalu"
+    ],
+    "answer": "Karena yang pertama meminta simpulan dari petunjuk, sedangkan yang kedua menanyakan usul seseorang",
+    "why": "What is suggested about ...? berarti apa yang diisyaratkan tentang sesuatu, jadi kamu mencari petunjuk lalu menyimpulkan (inference). What does the man suggest? biasanya berarti apa yang diusulkan si laki-laki, jadi kamu mencari ucapannya, misalnya \"Let's stay near the station.\"",
+    "whyWrong": {
+      "Karena yang pertama menanyakan harga hotel, sedangkan yang kedua menanyakan nama tamunya": "Harga biasanya ditanyakan dengan how much, dan nama dengan who atau what name. Kata suggest tidak bermakna harga atau nama.",
+      "Karena yang pertama tentang masa depan, sedangkan yang kedua tentang masa lalu": "Is suggested dan does ... suggest sama-sama berbentuk kini (present). Jadi waktu kejadian bukan pembeda kedua pertanyaan ini."
+    },
+    "context": "Di ruang belajar kantor: dua pegawai berlatih soal bersama."
+  },
+  {
+    "concept": "questiontypes",
+    "format": "WHY",
+    "diff": 1095,
+    "prompt": "Papan informasi: \"The bus to the port leaves at 3:15 every day. Today it is thirty minutes late. The ship leaves the port at 5:00.\" Pertanyaannya: \"What time does the bus leave today?\" Kenapa jawabannya 3:45, bukan 3:15?",
+    "options": [
+      "Karena 3:15 jam yang biasa, dan hari ini ada keterlambatan tiga puluh menit",
+      "Karena 3:15 jam kapal berangkat, bukan jam bus",
+      "Karena perjalanan bus ke pelabuhan memakan waktu tiga puluh menit"
+    ],
+    "answer": "Karena 3:15 jam yang biasa, dan hari ini ada keterlambatan tiga puluh menit",
+    "why": "Kata kuncinya today (hari ini). Jadwal hariannya 3:15, tetapi \"Today it is thirty minutes late\", jadi 3:15 ditambah tiga puluh menit menjadi 3:45. Untuk rincian (detail) seperti ini, periksa apakah ada baris lain yang mengubah angkanya.",
+    "whyWrong": {
+      "Karena 3:15 jam kapal berangkat, bukan jam bus": "Jam kapal di papan itu 5:00: \"The ship leaves the port at 5:00.\" Jadi 3:15 memang jam untuk bus.",
+      "Karena perjalanan bus ke pelabuhan memakan waktu tiga puluh menit": "Lama perjalanannya tidak disebut. Di papan itu thirty minutes diikuti kata late, yang berarti terlambat."
+    },
+    "context": "Di terminal: dua penumpang melihat papan di dekat loket."
+  },
+  {
+    "concept": "questiontypes",
+    "format": "MCQ",
+    "diff": 1190,
+    "prompt": "Daftar ruang: \"Room A: 20 seats, no screen. Room B: 35 seats, one screen. Room C: 60 seats, one screen, closed on Tuesdays. Room D: 15 seats, two screens.\" Pesan: \"My class is on Tuesday. I have 30 students, and we watch a film together. Ms. Adler\" Where can Ms. Adler teach her class?",
+    "options": [
+      "In Room B",
+      "In Room A",
+      "In Room C",
+      "In Room D"
+    ],
+    "answer": "In Room B",
+    "why": "Cocokkan tiga syarat di pesan dengan daftar: hari Selasa, 30 murid, dan film. Room B punya 35 kursi, satu layar (screen), dan tidak ada catatan tutup. Pertanyaan rincian (detail) kadang perlu gabungan dua teks seperti ini.",
+    "whyWrong": {
+      "In Room A": "Room A punya 20 kursi, sedangkan muridnya 30. Ruang itu juga tidak punya layar (no screen) untuk film.",
+      "In Room C": "Kursi dan layarnya cukup, tetapi ruang ini tutup tiap Selasa (closed on Tuesdays), yaitu hari kelasnya.",
+      "In Room D": "Layarnya memang dua, tetapi kursinya 15, sedangkan muridnya 30."
+    },
+    "context": "Di pusat pelatihan: seorang petugas mengatur pemakaian ruang."
+  },
+  {
+    "concept": "questiontypes",
+    "format": "MCQ",
+    "diff": 990,
+    "prompt": "Percakapan: Man: \"The tomatoes are $2 a kilo today.\" Woman: \"Great. I want one kilo of tomatoes and a bag of potatoes, please.\" Where most likely are the speakers?",
+    "options": [
+      "At a market",
+      "At a bank",
+      "At a library",
+      "At a bus station"
+    ],
+    "answer": "At a market",
+    "why": "Most likely berarti kemungkinan besar, jadi tempatnya perlu disimpulkan (inference). Petunjuknya: si laki-laki menyebut harga tomat per kilo, dan si perempuan meminta satu kilo tomat dan sekantong kentang. Itu cocok dengan pasar (market).",
+    "whyWrong": {
+      "At a bank": "Harga dalam dolar memang disebut, tetapi yang dibicarakan sayuran, bukan simpanan atau pinjaman uang.",
+      "At a library": "Library berarti perpustakaan. Buku atau peminjaman tidak disebut dalam percakapan itu.",
+      "At a bus station": "Tidak ada tiket, jadwal, atau perjalanan dalam percakapan itu, jadi terminal bus tidak didukung petunjuk."
+    },
+    "context": "Suatu pagi: dua orang berbicara sebentar."
+  },
+  {
+    "concept": "questiontypes",
+    "format": "MCQ",
+    "diff": 1040,
+    "prompt": "Pengumuman lisan: \"Good morning, everyone, and welcome. Please put on your seat belts. Today we fly over the mountains, and we land in Geneva at 10:20.\" Who most likely is the speaker?",
+    "options": [
+      "A pilot",
+      "A bus driver",
+      "A mountain guide",
+      "A weather reporter"
+    ],
+    "answer": "A pilot",
+    "why": "Pembicara tidak menyebut pekerjaannya, jadi simpulkan (inference) dari petunjuk. Ia berkata \"we fly over the mountains\" dan \"we land in Geneva at 10:20\". Orang yang menyapa penumpang dan menyebut jam mendarat seperti itu kemungkinan besar pilot.",
+    "whyWrong": {
+      "A bus driver": "Sabuk pengaman memang ada di bus juga, tetapi kata fly (terbang) dan land (mendarat) tidak cocok untuk bus.",
+      "A mountain guide": "Mountains (pegunungan) disebut sebagai pemandangan yang dilewati. Pembicara tidak mengajak orang mendaki.",
+      "A weather reporter": "Tidak ada hujan, suhu, atau angin di pengumuman itu, jadi laporan cuaca tidak didukung petunjuk."
+    },
+    "context": "Pada awal sebuah perjalanan: para penumpang mendengarkan pengeras suara."
+  },
+  {
+    "concept": "questiontypes",
+    "format": "MCQ",
+    "diff": 1105,
+    "prompt": "Obrolan: Greg (7:02): \"You are at your desk very early again, Mona. You were still here at nine last night too.\" Mona (7:03): \"I know. This report is very long.\" Greg (7:04): \"Please go home at five today!\" What is implied about Mona?",
+    "options": [
+      "She works long hours.",
+      "She lives near the office.",
+      "She started her job this week.",
+      "She was late this morning."
+    ],
+    "answer": "She works long hours.",
+    "why": "Implied berarti tersirat. Mona sudah di mejanya sekitar pukul tujuh pagi, dan malam sebelumnya masih di kantor pukul sembilan. Dari dua petunjuk itu masuk akal menyimpulkan (inference) bahwa jam kerjanya panjang (long hours).",
+    "whyWrong": {
+      "She lives near the office.": "Datang pagi tidak membuktikan rumahnya dekat. Tempat tinggal Mona tidak disinggung dalam obrolan itu.",
+      "She started her job this week.": "Kata again (lagi) menunjukkan bahwa hal ini sudah terjadi sebelumnya. Kapan ia mulai bekerja tidak disebut.",
+      "She was late this morning.": "Obrolan itu dimulai pukul 7:02, dan Greg berkata very early (sangat pagi), yang berlawanan dengan terlambat."
+    },
+    "context": "Di kantor konsultan: dua rekan bertukar pesan singkat."
+  },
+  {
+    "concept": "questiontypes",
+    "format": "MCQ",
+    "diff": 1230,
+    "prompt": "Papan di gedung konser: \"Rows A to F are for members. Rows G to P are for other guests. The doors open at 6:30 for members and at 7:00 for other guests.\" Tiket: \"Mr. Soto. Row C, Seat 8.\" What is suggested about Mr. Soto?",
+    "options": [
+      "He can go in at 6:30.",
+      "He bought eight tickets.",
+      "He has a seat in the back rows.",
+      "He plays music at the concert."
+    ],
+    "answer": "He can go in at 6:30.",
+    "why": "Gabungkan dua teks. Tiketnya Row C, dan baris A sampai F untuk anggota (members). Pintu untuk anggota dibuka pukul 6:30. Papan itu tidak menyebut namanya, tetapi kedua petunjuk ini mendukung simpulan (inference) bahwa ia bisa masuk pada jam itu.",
+    "whyWrong": {
+      "He bought eight tickets.": "Angka 8 di tiket itu nomor kursi (Seat 8), bukan jumlah tiket.",
+      "He has a seat in the back rows.": "Tiketnya Row C, dan huruf C termasuk urutan awal, yaitu A to F.",
+      "He plays music at the concert.": "Mr. Soto punya tiket dan nomor kursi seperti penonton. Tidak ada petunjuk bahwa ia pemain musik."
+    },
+    "context": "Di gedung konser: seorang petugas pintu memeriksa tiket."
+  },
+  {
+    "concept": "questiontypes",
+    "format": "MCQ",
+    "diff": 1240,
+    "prompt": "Surel: \"Dear Mr. Haas, Your two boxes arrived together on Monday. In the first box, there was thick soft cloth around every glass, and the glasses were perfect. In the second box, there was no cloth, and ten glasses were in pieces. Our cafe opens on Saturday. Lena Roth\" What is implied about the second box?",
+    "options": [
+      "Its packing was not good.",
+      "It arrived after the first box.",
+      "It had the wrong kind of glasses.",
+      "It was for a different cafe."
+    ],
+    "answer": "Its packing was not good.",
+    "why": "Bandingkan dua kotak itu. Kotak dengan kain tebal di sekeliling gelas berisi gelas yang utuh, sedangkan kotak tanpa kain berisi gelas pecah. Lena tidak menulis penyebabnya langsung, tetapi petunjuk itu mendukung simpulan (inference) bahwa pengemasannya (packing) kurang baik.",
+    "whyWrong": {
+      "It arrived after the first box.": "Kata second (kedua) di sini membedakan kotaknya, bukan waktunya. Surel itu berkata keduanya tiba bersama: \"arrived together on Monday\".",
+      "It had the wrong kind of glasses.": "Yang dikeluhkan gelas yang pecah (in pieces). Lena tidak berkata bahwa jenis gelasnya keliru.",
+      "It was for a different cafe.": "Lena menulis tentang kafenya sendiri (our cafe), dan ia tidak menyebut alamat atau pembeli lain."
+    },
+    "context": "Di gudang toko gelas: seorang pegawai membaca surel dari pelanggan."
+  },
+  {
+    "concept": "questiontypes",
+    "format": "WHY",
+    "diff": 1155,
+    "prompt": "Surel: \"Hi Tara, I am in Milan this week for the furniture show. My hotel room is small but clean. I leave the hotel at 8:50, and I walk to the show before it opens at nine. Ms. Dahl\" Pertanyaannya: \"What is suggested about Ms. Dahl?\" Kenapa \"Her hotel is near the show\" tepat, tetapi \"She speaks Italian\" tidak?",
+    "options": [
+      "Karena jam dan cara perginya disebut, sedangkan kemampuan bahasanya tidak disinggung",
+      "Karena Milan bukan kota di Italia",
+      "Karena surel itu menyebut alamat hotel dan alamat pamerannya"
+    ],
+    "answer": "Karena jam dan cara perginya disebut, sedangkan kemampuan bahasanya tidak disinggung",
+    "why": "Simpulan (inference) perlu petunjuk di teks. Ms. Dahl keluar pukul 8:50 dan berjalan kaki, lalu sampai sebelum pukul sembilan, jadi jaraknya dekat. Untuk bahasa Italia tidak ada satu petunjuk pun. Itu tebakan dari nama kotanya.",
+    "whyWrong": {
+      "Karena Milan bukan kota di Italia": "Milan memang kota di Italia. Tetapi berada di sebuah kota belum membuktikan bahwa seseorang bisa berbahasa setempat.",
+      "Karena surel itu menyebut alamat hotel dan alamat pamerannya": "Tidak ada alamat di surel itu. Tentang hotelnya, Ms. Dahl menyebut keadaan kamarnya dan jam ia keluar."
+    },
+    "context": "Di kantor mebel: seorang staf menerima surel dari rekannya."
+  },
+  {
+    "concept": "questiontypes",
+    "format": "WHY",
+    "diff": 1120,
+    "prompt": "Pertanyaan: \"Where does the woman most likely work?\" Kata where biasanya menanyakan rincian (detail). Kenapa pertanyaan ini tetap perlu disimpulkan?",
+    "options": [
+      "Karena most likely memberi tanda bahwa tempatnya dicari dari petunjuk",
+      "Karena where di sini menanyakan alasan, bukan tempat",
+      "Karena work di sini berarti berfungsi, bukan bekerja"
+    ],
+    "answer": "Karena most likely memberi tanda bahwa tempatnya dicari dari petunjuk",
+    "why": "Most likely berarti kemungkinan besar. Kata itu menandai simpulan (inference): tempat kerjanya biasanya tidak disebut langsung, jadi kamu mengumpulkan petunjuk. Misalnya ucapan \"Your room is on the fifth floor. Here is your key.\" mengarah ke hotel.",
+    "whyWrong": {
+      "Karena where di sini menanyakan alasan, bukan tempat": "Where berarti di mana, jadi yang ditanyakan tetap tempat. Alasan biasanya ditanyakan dengan why (kenapa).",
+      "Karena work di sini berarti berfungsi, bukan bekerja": "Work memang bisa berarti berfungsi, misalnya untuk mesin. Di pertanyaan ini pelakunya the woman (si perempuan), jadi artinya bekerja."
+    },
+    "context": "Di kelas bahasa Inggris: seorang peserta menandai kata penting di soal."
+  },
+  {
+    "concept": "questiontypes",
+    "format": "WHY",
+    "diff": 1080,
+    "prompt": "Percakapan: Man: \"Table six wants the fish, but we have no more fish today.\" Woman: \"Tell them about the chicken. The cook has it ready now.\" Pertanyaannya: \"Where do the speakers most likely work?\" Kenapa \"In a restaurant\" tepat, sedangkan \"In a fish shop\" tidak?",
+    "options": [
+      "Karena mereka melayani sebuah meja dan menyebut makanan yang sudah dimasak",
+      "Karena fish di percakapan itu berarti nama seorang tamu",
+      "Karena mereka membahas harga ayam dan ikan per kilo"
+    ],
+    "answer": "Karena mereka melayani sebuah meja dan menyebut makanan yang sudah dimasak",
+    "why": "Satu kata seperti fish belum cukup untuk menyimpulkan (inference). Lihat petunjuk lainnya: table six (meja enam), the cook (juru masak), dan ayam yang sudah siap. Toko ikan umumnya tidak punya meja tamu dan juru masak, sedangkan restoran punya.",
+    "whyWrong": {
+      "Karena fish di percakapan itu berarti nama seorang tamu": "Fish di sini berarti ikan, yaitu makanan yang diinginkan tamu dan sudah habis. Itu bukan nama orang.",
+      "Karena mereka membahas harga ayam dan ikan per kilo": "Harga dan berat tidak disebut dalam percakapan itu. Yang dibahas adalah apa yang bisa ditawarkan kepada tamu."
+    },
+    "context": "Suatu malam yang ramai: dua rekan kerja berbicara cepat."
+  },
+  {
+    "concept": "questiontypes",
+    "format": "MCQ",
+    "diff": 980,
+    "prompt": "Informasi kamar: \"In your room, you have two towels, a hair dryer, a small fridge, and a coffee machine.\" What is NOT mentioned?",
+    "options": [
+      "A television",
+      "A fridge",
+      "Towels",
+      "A coffee machine"
+    ],
+    "answer": "A television",
+    "why": "What is NOT mentioned? berarti apa yang tidak disebut. Cocokkan pilihan satu per satu dengan teks. Handuk, kulkas, dan mesin kopi ada di daftar, sedangkan televisi tidak ditemukan.",
+    "whyWrong": {
+      "A fridge": "Fridge (kulkas) disebut di informasi itu: \"a small fridge\". Untuk pertanyaan NOT, hal yang disebut justru bukan jawabannya.",
+      "Towels": "Towels (handuk) disebut di awal daftar: \"two towels\".",
+      "A coffee machine": "Mesin kopi disebut di akhir daftar: \"a coffee machine\"."
+    },
+    "context": "Di sebuah hotel: seorang tamu membaca kartu di atas meja."
+  },
+  {
+    "concept": "questiontypes",
+    "format": "MCQ",
+    "diff": 1080,
+    "prompt": "Iklan: \"Quick Clean washes office windows. We work at night and on weekends. Our price is $50 for each floor, and we bring our own water.\" What is NOT mentioned about Quick Clean?",
+    "options": [
+      "The number of its workers",
+      "The cost of its service",
+      "The time of its work",
+      "The kind of work it does"
+    ],
+    "answer": "The number of its workers",
+    "why": "Pilihan di soal NOT sering memakai kata yang berbeda dari teksnya. Jadi cocokkan artinya, bukan katanya. Harga, waktu, dan jenis pekerjaan ditemukan di iklan. Jumlah pekerjanya (the number of its workers) tidak ditemukan.",
+    "whyWrong": {
+      "The cost of its service": "Biayanya disebut dengan kata lain: \"Our price is $50 for each floor\". Price dan cost sama-sama menyangkut harga.",
+      "The time of its work": "Waktu kerjanya disebut: \"We work at night and on weekends\" (malam hari dan akhir pekan).",
+      "The kind of work it does": "Jenis pekerjaannya disebut di kalimat pertama, yaitu mencuci jendela kantor (washes office windows)."
+    },
+    "context": "Di kantor pengelola gedung: seorang pegawai membandingkan beberapa iklan."
+  },
+  {
+    "concept": "questiontypes",
+    "format": "MCQ",
+    "diff": 1110,
+    "prompt": "Profil pembicara: \"Elif Kaya teaches history at a college in Ankara. She wrote four books about old bridges. Last year, she made a short film about ships. She lives with her husband and two sons.\" What is NOT mentioned about Ms. Kaya?",
+    "options": [
+      "Her age",
+      "Her family",
+      "Her job",
+      "Her work as a writer"
+    ],
+    "answer": "Her age",
+    "why": "Cocokkan arti tiap pilihan dengan profilnya. Keluarga, pekerjaan, dan buku-bukunya ada. Angka di profil itu menghitung buku dan anak, bukan tahun usianya. Jadi umur (age) Ms. Kaya yang tidak disebut.",
+    "whyWrong": {
+      "Her family": "Keluarganya disebut di kalimat terakhir: \"her husband and two sons\" (suami dan dua anak laki-lakinya).",
+      "Her job": "Pekerjaannya disebut di kalimat pertama: ia mengajar sejarah (teaches history) di sebuah perguruan tinggi.",
+      "Her work as a writer": "Ini disebut lewat \"She wrote four books about old bridges.\" Orang yang menulis buku adalah penulis (writer)."
+    },
+    "context": "Di sebuah konferensi: seorang peserta membaca buku acara."
+  },
+  {
+    "concept": "questiontypes",
+    "format": "MCQ",
+    "diff": 1165,
+    "prompt": "Ulasan: \"The Pine Inn is quiet, and the view of the lake is beautiful. But our room was very small. The road to the inn has no lights, and it is only two meters wide, so please drive slowly.\" What is NOT mentioned as a problem?",
+    "options": [
+      "Noise at the inn",
+      "The size of the room",
+      "A dark road",
+      "A narrow road"
+    ],
+    "answer": "Noise at the inn",
+    "why": "Pertanyaannya bukan sekadar apa yang tidak disebut, tetapi apa yang tidak disebut sebagai masalah (as a problem). Penulis berkata penginapannya quiet (tenang), dan itu pujian. Jadi suara bising (noise) bukan masalah di ulasan ini.",
+    "whyWrong": {
+      "The size of the room": "Ukuran kamar dikeluhkan sesudah kata but (tetapi): \"our room was very small\".",
+      "A dark road": "Jalan yang gelap disebut dengan kata lain: \"The road to the inn has no lights\" (tidak punya lampu).",
+      "A narrow road": "Narrow berarti sempit. Ini disebut lewat ukurannya, \"only two meters wide\" (lebarnya dua meter saja)."
+    },
+    "context": "Di situs perjalanan: seorang calon tamu membaca pendapat orang lain."
+  },
+  {
+    "concept": "questiontypes",
+    "format": "MCQ",
+    "diff": 1180,
+    "prompt": "Jadwal pelatihan: \"Day 1: Learn our computer system and meet your manager. Day 2: See the warehouse in the morning and answer customer emails in the afternoon. Day 3: Give a short talk about your first two days.\" What is NOT included in the training?",
+    "options": [
+      "A written test",
+      "A presentation",
+      "A visit to the warehouse",
+      "Practice with customer messages"
+    ],
+    "answer": "A written test",
+    "why": "Not included berarti tidak termasuk. Tiga kegiatan muncul dengan kata yang sedikit berbeda: talk untuk presentasi, see untuk kunjungan, dan emails untuk pesan. Ujian tertulis (a written test) tidak ditemukan di ketiga hari itu.",
+    "whyWrong": {
+      "A presentation": "Presentasi ada di hari ketiga dengan kata lain: \"Give a short talk\" (memberi ceramah singkat).",
+      "A visit to the warehouse": "Kunjungan ke gudang ada di pagi hari kedua: \"See the warehouse in the morning\".",
+      "Practice with customer messages": "Ini ada di sore hari kedua: \"answer customer emails in the afternoon\". Surel pelanggan termasuk pesan."
+    },
+    "context": "Pada minggu pertama bekerja: seorang pegawai baru melihat jadwalnya."
+  },
+  {
+    "concept": "questiontypes",
+    "format": "MCQ",
+    "diff": 1210,
+    "prompt": "Daftar layanan: \"Gold ticket: two bags, a hot meal, and a seat near the front. Silver ticket: one bag, a cold meal, and a seat near the back.\" Surel: \"Dear Mr. Pohl, Thank you! You bought one Silver ticket to Oslo.\" What is NOT included in Mr. Pohl's ticket?",
+    "options": [
+      "A hot meal",
+      "A cold meal",
+      "A place for one bag",
+      "A seat near the back"
+    ],
+    "answer": "A hot meal",
+    "why": "Surel itu memberi tahu jenis tiketnya: Silver. Baru sesudah itu cocokkan pilihan dengan baris Silver. Makanan panas (a hot meal) memang ada di daftar, tetapi di baris Gold, jadi tidak termasuk dalam tiket Mr. Pohl.",
+    "whyWrong": {
+      "A cold meal": "Makanan dingin tertulis di baris tiket Silver, yaitu tiket yang dibeli Mr. Pohl.",
+      "A place for one bag": "Baris tiket Silver memuat \"one bag\", jadi satu tas termasuk.",
+      "A seat near the back": "Kursi di dekat bagian belakang tertulis di baris tiket Silver."
+    },
+    "context": "Di kantor maskapai: seorang petugas menjawab pertanyaan penumpang."
+  },
+  {
+    "concept": "questiontypes",
+    "format": "WHY",
+    "diff": 1000,
+    "prompt": "Pertanyaan: \"What is NOT mentioned in the letter?\" Kenapa pilihan yang isinya ada di surat itu justru salah?",
+    "options": [
+      "Karena NOT meminta hal yang tidak ditemukan di surat itu",
+      "Karena NOT meminta hal yang paling penting di surat itu",
+      "Karena NOT meminta hal yang ditulis dua kali di surat itu"
+    ],
+    "answer": "Karena NOT meminta hal yang tidak ditemukan di surat itu",
+    "why": "Bandingkan \"What is mentioned?\" (apa yang disebut?) dan \"What is NOT mentioned?\" (apa yang tidak disebut?). Satu kata itu membalik jawabannya. Jadi coret pilihan yang kamu temukan di surat, lalu pilih yang tersisa.",
+    "whyWrong": {
+      "Karena NOT meminta hal yang paling penting di surat itu": "Hal yang paling penting biasanya ditanyakan dengan main atau mainly. Kata NOT tidak menanyakan tingkat kepentingan.",
+      "Karena NOT meminta hal yang ditulis dua kali di surat itu": "Berapa kali sesuatu ditulis tidak ditanyakan. Mentioned berarti disebut, tanpa menghitung jumlahnya."
+    },
+    "context": "Di perpustakaan: seorang peserta ujian mengulang latihan membacanya."
+  },
+  {
+    "concept": "questiontypes",
+    "format": "WHY",
+    "diff": 1235,
+    "prompt": "Lowongan: \"We want a driver for our morning route. You start at 5 A.M. and finish at 11 A.M. The truck is new, and we pay for your work clothes. Write to Mr. Falk.\" Pertanyaannya: \"What is NOT mentioned about the job?\" Kenapa \"The driver's pay\" tepat, walaupun kata pay ada di lowongan itu?",
+    "options": [
+      "Karena pay di sana tentang biaya pakaian kerja, bukan upah sopirnya",
+      "Karena pay di sana tentang harga truk yang baru",
+      "Karena jam kerjanya juga tidak disebut di lowongan itu"
+    ],
+    "answer": "Karena pay di sana tentang biaya pakaian kerja, bukan upah sopirnya",
+    "why": "Kata yang sama belum tentu membahas hal yang sama. Di lowongan itu bunyinya \"we pay for your work clothes\": perusahaan membayar pakaian kerja. Pay sebagai kata benda (noun) di pilihan berarti upah, dan jumlah upah sopirnya tidak ditemukan di teks.",
+    "whyWrong": {
+      "Karena pay di sana tentang harga truk yang baru": "Truk itu diterangkan dengan \"The truck is new\", tanpa harga. Kata pay muncul sesudahnya, bersama benda yang lain.",
+      "Karena jam kerjanya juga tidak disebut di lowongan itu": "Jam kerjanya disebut: \"You start at 5 A.M. and finish at 11 A.M.\" Jadi alasan ini tidak cocok dengan teksnya."
+    },
+    "context": "Di rumah: seorang pencari kerja membaca lowongan bersama temannya."
+  },
+  {
+    "concept": "questiontypes",
+    "format": "MCQ",
+    "diff": 995,
+    "prompt": "Percakapan: Woman: \"The plants in the lobby are very dry.\" Man: \"Oh no, I forgot them yesterday. I can water them right now.\" What will the man probably do next?",
+    "options": [
+      "Give water to some plants",
+      "Clean the lobby",
+      "Buy new plants",
+      "Drink a glass of water"
+    ],
+    "answer": "Give water to some plants",
+    "why": "Do next berarti dilakukan sesudah ini. Petunjuknya di akhir: \"I can water them right now.\" Them (mereka) menggantikan tanaman di lobi, dan right now berarti sekarang juga. Jadi ia kemungkinan besar menyiram tanaman itu.",
+    "whyWrong": {
+      "Clean the lobby": "Lobby disebut sebagai tempat tanamannya. Kebersihan ruangan itu tidak dibicarakan.",
+      "Buy new plants": "Tanamannya kering, tetapi si laki-laki tidak berkata akan menggantinya atau pergi ke toko.",
+      "Drink a glass of water": "Di ucapan \"water them\", kata water adalah kata kerja (verb) yang berarti menyiram, bukan minuman untuknya."
+    },
+    "context": "Di gedung kantor: dua pegawai bertemu di dekat pintu masuk."
+  },
+  {
+    "concept": "questiontypes",
+    "format": "MCQ",
+    "diff": 1055,
+    "prompt": "Percakapan: Man: \"Is this the room for the sales meeting?\" Woman: \"No, the meeting is in Room 30 now. It is upstairs, next to the kitchen.\" Man: \"Oh, thank you. It starts in two minutes!\" What will the man most likely do next?",
+    "options": [
+      "Go upstairs",
+      "Sit down in this room",
+      "Make lunch in the kitchen",
+      "Wait for thirty minutes"
+    ],
+    "answer": "Go upstairs",
+    "why": "Si laki-laki mencari ruang rapat, dan rapatnya sekarang di Room 30, yang letaknya upstairs (di lantai atas). Waktunya tinggal dua menit. Dari petunjuk itu, langkah berikutnya kemungkinan besar naik ke lantai atas.",
+    "whyWrong": {
+      "Sit down in this room": "Si perempuan menjawab No saat ia menanyakan ruangan ini, jadi ia tidak punya alasan untuk duduk di sini.",
+      "Make lunch in the kitchen": "Kitchen (dapur) disebut untuk menunjukkan letak Room 30. Tidak ada yang membahas makanan.",
+      "Wait for thirty minutes": "Angka 30 adalah nomor ruangan. Rapatnya mulai dua menit lagi (in two minutes)."
+    },
+    "context": "Di lorong kantor: dua orang berbicara di depan sebuah pintu."
+  },
+  {
+    "concept": "questiontypes",
+    "format": "MCQ",
+    "diff": 1085,
+    "prompt": "Pengumuman lisan: \"Good evening, shoppers. Our store closes in fifteen minutes. Please bring your items to the front desk now, and have your cards or cash ready. Thank you, and see you tomorrow!\" What will the shoppers most likely do next?",
+    "options": [
+      "Pay for their items",
+      "Return their items",
+      "Wait outside the store",
+      "Work at the front desk"
+    ],
+    "answer": "Pay for their items",
+    "why": "Pembeli diminta membawa barang ke meja depan sekarang dan menyiapkan kartu atau uang tunai. Dua petunjuk itu mengarah ke satu langkah berikutnya: membayar barangnya.",
+    "whyWrong": {
+      "Return their items": "Return berarti mengembalikan. Kata cards or cash (kartu atau uang tunai) tidak cocok dengan mengembalikan barang ke raknya.",
+      "Wait outside the store": "Fifteen minutes adalah sisa waktu sebelum toko tutup. Pembeli tidak diminta menunggu di luar.",
+      "Work at the front desk": "Front desk disebut sebagai tempat pembeli membawa barang. Pembeli bukan pegawai di meja itu."
+    },
+    "context": "Di sebuah toko: suara petugas terdengar dari pengeras suara."
+  },
+  {
+    "concept": "questiontypes",
+    "format": "MCQ",
+    "diff": 1115,
+    "prompt": "Obrolan: Zoe (4:05): \"The client did not like the red logo.\" Finn (4:06): \"I also made a blue one and a green one last week.\" Zoe (4:07): \"She loves green! Can you send it to me?\" Finn (4:08): \"Sure. One moment.\" What will Finn most likely do next?",
+    "options": [
+      "Send a logo to Zoe",
+      "Draw a new logo",
+      "Meet the client",
+      "Change the red logo"
+    ],
+    "answer": "Send a logo to Zoe",
+    "why": "Lihat bagian akhirnya. Zoe bertanya \"Can you send it to me?\", dan it menggantikan logo hijau. Finn menjawab \"Sure. One moment.\" (Tentu, sebentar). Jadi yang kemungkinan besar ia lakukan adalah mengirim logo itu.",
+    "whyWrong": {
+      "Draw a new logo": "Finn sudah membuat beberapa pilihan minggu lalu (last week), jadi ia tidak perlu menggambar lagi.",
+      "Meet the client": "Klien disebut karena pendapatnya tentang warna. Tidak ada rencana bertemu dengannya di obrolan itu.",
+      "Change the red logo": "Logo merah ditolak klien, dan Zoe tidak meminta Finn memperbaikinya. Pembicaraan beralih ke warna lain."
+    },
+    "context": "Di perusahaan desain: dua rekan bertukar pesan."
+  },
+  {
+    "concept": "questiontypes",
+    "format": "MCQ",
+    "diff": 1170,
+    "prompt": "Percakapan: Woman: \"The museum tickets are $15 at the door.\" Man: \"They are only $10 on the website, but my phone is dead.\" Woman: \"I have my laptop in my bag. Give me a minute.\" What will the woman most likely do next?",
+    "options": [
+      "Buy tickets online",
+      "Pay at the museum door",
+      "Repair the man's phone",
+      "Look for a different museum"
+    ],
+    "answer": "Buy tickets online",
+    "why": "Gabungkan petunjuknya: tiket di situs web lebih murah, ponsel si laki-laki mati, dan si perempuan punya laptop lalu berkata \"Give me a minute\" (beri saya satu menit). Jadi ia kemungkinan besar memakai laptopnya untuk membeli tiket lewat internet (online).",
+    "whyWrong": {
+      "Pay at the museum door": "Harga di pintu $15, lebih tinggi daripada harga yang disebut si laki-laki. Sesudah mendengarnya, ia tidak berjalan ke pintu.",
+      "Repair the man's phone": "My phone is dead di sini berarti baterai ponselnya habis atau ponselnya mati. Si perempuan tidak menawarkan memperbaikinya.",
+      "Look for a different museum": "Yang mereka bahas harga dan cara membeli tiket. Museum lain tidak disebut."
+    },
+    "context": "Di depan sebuah museum: dua rekan kerja sedang berlibur."
+  },
+  {
+    "concept": "questiontypes",
+    "format": "MCQ",
+    "diff": 1255,
+    "prompt": "Ucapan pemandu: \"This afternoon, we visit the hotel kitchen. Before that, I want to show you the dining room. But the lunch guests are still in there, so let's look at the new guest rooms first. Please follow me to the elevator.\" What will the group most likely do next?",
+    "options": [
+      "See some guest rooms",
+      "Visit the kitchen",
+      "Look at the dining room",
+      "Have lunch with the guests"
+    ],
+    "answer": "See some guest rooms",
+    "why": "Tiga tempat disebut, tetapi urutan menyebutnya bukan urutan kegiatannya. Kata first (lebih dulu) menandai yang pertama: \"let's look at the new guest rooms first\". Ajakan \"Please follow me to the elevator\" menunjukkan bahwa mereka berangkat ke sana sekarang.",
+    "whyWrong": {
+      "Visit the kitchen": "Dapur memang disebut paling awal, tetapi waktunya this afternoon (sore atau siang nanti), dan sesudahnya ada before that (sebelum itu).",
+      "Look at the dining room": "Pemandu ingin menunjukkannya, tetapi kata but memperkenalkan halangan: tamu makan siang masih di dalam.",
+      "Have lunch with the guests": "Lunch guests adalah tamu yang sedang makan. Kelompok ini tidak diajak makan bersama mereka."
+    },
+    "context": "Pada hari pertama pelatihan: beberapa pegawai baru berkeliling hotel."
+  },
+  {
+    "concept": "questiontypes",
+    "format": "WHY",
+    "diff": 1090,
+    "prompt": "Percakapan: Man: \"I sent the price list to Ms. Lim on Monday. Now she wants the photos too.\" Woman: \"They are on my computer. I can send them to her now.\" Pertanyaannya: \"What will the woman probably do next?\" Kenapa jawabannya \"Send some photos\", bukan \"Send a price list\"?",
+    "options": [
+      "Karena daftar harganya sudah dikirim, dan them menggantikan foto-foto itu",
+      "Karena daftar harganya ada di komputer si perempuan",
+      "Karena Ms. Lim tidak suka harga di daftar itu"
+    ],
+    "answer": "Karena daftar harganya sudah dikirim, dan them menggantikan foto-foto itu",
+    "why": "Kata sent menunjukkan pengiriman yang sudah terjadi, yaitu hari Senin. Untuk langkah berikutnya, lihat ucapan terakhir: \"I can send them to her now.\" Kata ganti (pronoun) them menunjuk ke photos yang baru disebut si laki-laki.",
+    "whyWrong": {
+      "Karena daftar harganya ada di komputer si perempuan": "Yang ada di komputernya adalah they, yaitu benda yang baru diminta Ms. Lim. Daftar harganya disebut dalam ucapan si laki-laki tentang hari Senin.",
+      "Karena Ms. Lim tidak suka harga di daftar itu": "Pendapat Ms. Lim tentang harga tidak disebut. Kata too (juga) menunjukkan bahwa ia meminta tambahan."
+    },
+    "context": "Di kantor penjualan: dua rekan membahas permintaan pembeli."
+  },
+  {
+    "concept": "questiontypes",
+    "format": "WHY",
+    "diff": 1165,
+    "prompt": "Percakapan: Woman: \"I can carry these chairs to the hall.\" Man: \"Thanks, but the floor in the hall is still wet. Please wait until ten.\" Woman: \"OK. It is only nine now, so I can write the name cards.\" Pertanyaannya: \"What will the woman probably do next?\" Kenapa \"Write name cards\" tepat, bukan \"Carry chairs\"?",
+    "options": [
+      "Karena aulanya belum bisa dipakai, jadi ia mengisi waktu dengan pekerjaan lain",
+      "Karena si laki-laki sudah membawa kursinya ke aula",
+      "Karena kartu nama itu diperlukan sebelum pukul sembilan"
+    ],
+    "answer": "Karena aulanya belum bisa dipakai, jadi ia mengisi waktu dengan pekerjaan lain",
+    "why": "Rencana pertama bisa berubah di tengah percakapan. Si perempuan menawarkan membawa kursi, tetapi lantai aula basah sampai pukul sepuluh. Karena masih pukul sembilan, ia menyebut pekerjaan yang bisa dilakukan sekarang, yaitu menulis kartu nama.",
+    "whyWrong": {
+      "Karena si laki-laki sudah membawa kursinya ke aula": "Kursi itu masih bersama si perempuan: \"these chairs\". Si laki-laki memintanya menunggu, dan tidak berkata sudah membawanya.",
+      "Karena kartu nama itu diperlukan sebelum pukul sembilan": "Pukul sembilan adalah jam saat mereka berbicara (\"It is only nine now\"). Batas waktu untuk kartu nama tidak disebut."
+    },
+    "context": "Pagi hari sebelum sebuah acara: dua panitia menyiapkan tempat."
+  },
+  {
+    "concept": "questiontypes",
+    "format": "MCQ",
+    "diff": 1045,
+    "prompt": "Percakapan: Woman: \"Do you want to eat lunch outside?\" Man: \"The wind is very strong today.\" What does the man mean when he says, \"The wind is very strong today\"?",
+    "options": [
+      "He wants to eat inside.",
+      "He likes windy days.",
+      "He already had lunch.",
+      "He wants a strong drink."
+    ],
+    "answer": "He wants to eat inside.",
+    "why": "Kalimatnya tentang angin, tetapi ia sedang menjawab ajakan makan di luar. Angin kencang membuat makan di luar tidak nyaman, jadi maksudnya ia lebih suka makan di dalam (inside).",
+    "whyWrong": {
+      "He likes windy days.": "Ia tidak berkata bahwa ia menyukai cuaca itu. Angin kencang disebut sebagai tanggapan atas ajakan makan di luar.",
+      "He already had lunch.": "Ucapannya tentang cuaca hari ini. Apakah ia sudah makan tidak disinggung.",
+      "He wants a strong drink.": "Strong di sini menerangkan wind (angin), jadi artinya kencang. Minuman tidak dibicarakan."
+    },
+    "context": "Di kantor: dua rekan berbicara menjelang siang."
+  },
+  {
+    "concept": "questiontypes",
+    "format": "MCQ",
+    "diff": 1130,
+    "prompt": "Obrolan: Rita (11:20): \"How is the new worker on your team?\" Sam (11:21): \"She finished a week of work in two days.\" What does Sam mean when he writes, \"She finished a week of work in two days\"?",
+    "options": [
+      "The new worker is fast.",
+      "The new worker comes twice a week.",
+      "The new worker left the team.",
+      "The new worker started last week."
+    ],
+    "answer": "The new worker is fast.",
+    "why": "Rita bertanya bagaimana pegawai baru itu. Sam menjawab dengan bukti: pekerjaan untuk seminggu selesai dalam dua hari. Artinya ia bekerja dengan cepat (fast), jadi jawaban Sam adalah pujian.",
+    "whyWrong": {
+      "The new worker comes twice a week.": "Two days di sini lamanya ia menyelesaikan pekerjaan, bukan jumlah hari kerjanya dalam seminggu.",
+      "The new worker left the team.": "Finished diikuti a week of work, jadi yang selesai adalah tugasnya. Sam tidak berkata bahwa ia berhenti.",
+      "The new worker started last week.": "A week of work berarti pekerjaan untuk seminggu. Kapan ia mulai bekerja tidak disebut."
+    },
+    "context": "Di perusahaan asuransi: dua kepala tim bertukar pesan."
+  },
+  {
+    "concept": "questiontypes",
+    "format": "MCQ",
+    "diff": 1145,
+    "prompt": "Percakapan: Man: \"I am sorry, I have a lot of questions about this contract. Are you busy?\" Woman: \"My next meeting is tomorrow.\" What does the woman mean when she says, \"My next meeting is tomorrow\"?",
+    "options": [
+      "She has time to talk now.",
+      "She wants to talk tomorrow.",
+      "She forgot about a meeting.",
+      "She did not read the contract."
+    ],
+    "answer": "She has time to talk now.",
+    "why": "Si laki-laki bertanya \"Are you busy?\" (apakah Anda sibuk?). Jawabannya tidak memakai yes atau no, tetapi rapat berikutnya baru besok. Ucapan itu memberi isyarat bahwa tidak ada rapat lain yang menunggunya hari ini. Sebagai jawaban atas pertanyaan tadi, maksudnya kemungkinan besar ia punya waktu untuk berbicara sekarang.",
+    "whyWrong": {
+      "She wants to talk tomorrow.": "Tomorrow (besok) menerangkan rapatnya yang lain. Ia tidak meminta si laki-laki kembali besok.",
+      "She forgot about a meeting.": "Ia menyebut waktu rapatnya dengan jelas, jadi tidak ada petunjuk bahwa ia lupa.",
+      "She did not read the contract.": "Si laki-laki bertanya apakah ia sibuk. Apakah ia sudah membaca kontraknya tidak dibahas."
+    },
+    "context": "Di ruang kerja: seorang pegawai mengetuk pintu rekannya."
+  },
+  {
+    "concept": "questiontypes",
+    "format": "MCQ",
+    "diff": 1260,
+    "prompt": "Percakapan: Woman: \"Carl says our table at the book fair is easy work for one person.\" Man: \"Carl was not there last year. We had a long line all day.\" What does the man mean when he says, \"Carl was not there last year\"?",
+    "options": [
+      "Carl does not know how busy the table was.",
+      "Carl was on a trip last year.",
+      "Carl wants to go to the fair this year.",
+      "The book fair is new this year."
+    ],
+    "answer": "Carl does not know how busy the table was.",
+    "why": "Ucapan itu menanggapi pendapat Carl bahwa satu orang cukup. Lalu si laki-laki menambahkan bahwa tahun lalu antreannya panjang sepanjang hari. Jadi maksudnya Carl tidak melihat ramainya meja itu, sehingga pendapatnya kurang tepat.",
+    "whyWrong": {
+      "Carl was on a trip last year.": "Si laki-laki tidak menyebut di mana Carl berada waktu itu. Ketidakhadirannya disebut karena alasan lain, yang terlihat dari kalimat berikutnya.",
+      "Carl wants to go to the fair this year.": "Keinginan Carl tidak disinggung. Yang dibahas pendapatnya tentang jumlah orang di meja itu.",
+      "The book fair is new this year.": "Kata last year (tahun lalu) dan \"We had a long line all day\" menunjukkan bahwa pameran itu sudah ada sebelumnya."
+    },
+    "context": "Di kantor penerbit: dua pegawai membagi tugas."
+  },
+  {
+    "concept": "questiontypes",
+    "format": "WHY",
+    "diff": 1160,
+    "prompt": "Percakapan: Man: \"Do you have this lamp in white?\" Woman: \"Our truck comes tomorrow morning.\" Pertanyaannya: \"What does the woman mean when she says, 'Our truck comes tomorrow morning'?\" Kenapa \"The white lamp is not in the store now\" tepat?",
+    "options": [
+      "Karena ia menjawab pertanyaan tentang persediaan dengan waktu kedatangan barang",
+      "Karena ia menjelaskan bahwa truknya berwarna putih",
+      "Karena ia meminta si laki-laki mengantar lampu itu besok"
+    ],
+    "answer": "Karena ia menjawab pertanyaan tentang persediaan dengan waktu kedatangan barang",
+    "why": "Kalimatnya tentang truk, tetapi pertanyaannya tentang lampu putih. Bila lampunya sudah ada, ia bisa langsung menunjukkannya. Dengan menyebut truk yang datang besok pagi, ia memberi isyarat bahwa barangnya masih ditunggu.",
+    "whyWrong": {
+      "Karena ia menjelaskan bahwa truknya berwarna putih": "White (putih) adalah warna lampu yang ditanyakan si laki-laki. Warna truk tidak disebut.",
+      "Karena ia meminta si laki-laki mengantar lampu itu besok": "Truk itu milik toko (our truck), dan si laki-laki adalah pembeli. Tidak ada permintaan kepadanya untuk mengantar barang."
+    },
+    "context": "Di toko perlengkapan rumah: seorang pembeli bertanya kepada penjaga toko."
+  },
+  {
+    "concept": "questiontypes",
+    "format": "WHY",
+    "diff": 1265,
+    "prompt": "Percakapan 1: Man: \"The tour ends at four. Can we see one more room?\" Woman: \"It is four o'clock.\" Percakapan 2: Man: \"The coffee break is at four. Can we stop now?\" Woman: \"It is four o'clock.\" Kenapa maksud \"It is four o'clock\" berbeda di kedua percakapan itu?",
+    "options": [
+      "Karena kalimat itu menanggapi permintaan dan jadwal yang berbeda",
+      "Karena jam yang disebut si perempuan berbeda",
+      "Karena it berarti tur di percakapan pertama dan kopi di percakapan kedua"
+    ],
+    "answer": "Karena kalimat itu menanggapi permintaan dan jadwal yang berbeda",
+    "why": "Di percakapan pertama turnya selesai pukul empat dan laki-laki itu ingin melihat satu ruangan lagi, jadi ucapan itu berarti waktunya sudah habis. Di percakapan kedua istirahatnya memang pukul empat, jadi ucapan yang sama berarti ya, sekarang boleh berhenti. Maksud ucapan dilihat dari kalimat di sekitarnya.",
+    "whyWrong": {
+      "Karena jam yang disebut si perempuan berbeda": "Kata-katanya sama persis di kedua percakapan, yaitu four o'clock. Jadi jamnya tidak membedakan maksudnya.",
+      "Karena it berarti tur di percakapan pertama dan kopi di percakapan kedua": "It pada kalimat tentang jam biasanya tidak menggantikan benda tertentu. Di kedua percakapan itu it dipakai untuk menyebut waktu."
+    },
+    "context": "Di kelas persiapan ujian: seorang pengajar menulis dua contoh di papan."
+  }
+]
