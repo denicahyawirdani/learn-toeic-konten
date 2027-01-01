@@ -31,6 +31,7 @@ Isi (isi semua bagian, tulis "tidak ada" bila kosong):
 - Peringatan `lengkap.py`: <salin barisnya, mis. "Konsep past: 87 Soal (< 100)">
 - Peringatan `tambah.py` dan `peta.py` (posisi, format): <salin dan jelaskan>
 - Audio: <audio-check, bila ada Set Dengar>
+- Katalog README: <ya, `katalog.py --tulis` dijalankan; sebut angka yang berubah, mis. "ERROR 378 → 418">
 
 ## Stempel tinjauan
 CI menjalankan `periksa.sh --audio` dan menolak Konten tanpa stempel dan hasil peninjau di `review/konten/**`. CI tidak bisa menilai apakah hasil itu benar dari peninjau, jadi baca contohnya sebelum menyetujui. Merge hanya terhalang bila CI diwajibkan di branch protection (diatur manusia).

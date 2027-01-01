@@ -67,3 +67,7 @@ Alat tidak bisa memeriksa kebenaran bahasanya; itu tugas langkah 5 di `konten-in
 - **REWRITE dan MCQ pengecoh yang juga sah** (mis. 'projects manager', 'markets report', 'all day' lawan 'every day', 'However' lawan 'As a result' tanpa petunjuk logika): ganti pengecoh dengan bentuk yang jelas salah (mis. bentuk jamak yang bertentangan dengan `is`) atau tambahkan petunjuk di kalimat.
 - **Kata Kamus bermasalah**: bila entri Kamus hanya memuat arti lain (mis. `order`, `why`, `never`, `help`, `need`, `check`, `call`, `form`, `subject`, `patient`, `appointment`, `doctor`, `dose`, `account`), jangan menjadikannya kunci; laporkan entri itu di PR untuk manusia (AI tidak boleh mengubah `kamus.json`).
 - **Sebaran satu Konsep besar**: bagi 60 Soal per berkas (tiket `-1`, `-2`, ...) dengan sebaran format profil Konsep (`peta.py --konsep ID`); sisa menuju ≥ 100 diisi LISTEN (`konten-dengar`).
+
+## Katalog README
+
+Sesudah menulis ke paket, jalankan `python3 tools/konten/katalog.py --tulis` dan ikutkan `README.md` di commit: README memuat jumlah Soal per Format Tugas dan per Konsep, jadi pemilik repo bisa melihat bentuk soal apa yang masih sedikit. Lihat bagian "Katalog README" di `konten-inti`.

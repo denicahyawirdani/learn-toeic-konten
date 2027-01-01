@@ -5,7 +5,7 @@ Lisensi konten: **CC BY-SA 4.0** (lihat `LICENSE`). Sumber data pihak ketiga dan
 
 ## Struktur
 
-- `packs/` paket JSON: `core.json` (Konsep, Soal, Bacaan, set dengar) dan `kamus.json` (1211 entri Kamus dari sumber terbuka, lihat `sources/README.md`).
+- `packs/` paket JSON: `core.json` (Konsep, Soal, Bacaan, set dengar), `insight.json` (buku Insight baca-saja: Bab, Bahasan, halaman), dan `kamus.json` (1211 entri Kamus dari sumber terbuka, lihat `sources/README.md`).
 - `sources/` berkas sumber besar yang diunduh sendiri (tidak di-commit).
 - `review/` kandidat entri Kamus (`kandidat.json`) dan keputusan tinjauan (`keputusan.json`), boleh ditinjau lewat pull request.
 - `tools/content-tool/` validator dan pembangun paket, dibangun dari modul engine repo app (lihat `ASAL.txt`), jadi sama persis dengan di aplikasi. `tools/build-content-tool.sh` memperbaruinya.
@@ -32,3 +32,140 @@ Beri tag `vN` (mis. `v1`): workflow `rilis` memvalidasi, membangun `core-N.json`
 lalu menerbitkannya di GitHub Releases. Alamat manifest rilis terbaru yang dimasukkan ke Pengaturan aplikasi:
 `https://github.com/denicahyawirdani/learn-toeic-konten/releases/latest/download/manifest.json`
 (isi `url` di manifest sudah menunjuk ke berkas pada rilis yang sama).
+
+## Katalog Konten
+
+<!-- katalog:mulai -->
+_Dibuat otomatis oleh `python3 tools/konten/katalog.py --tulis`; jangan diedit tangan._
+
+### Jenis soal menurut Part TOEIC
+
+| Jenis | Soal | Sumber |
+|---|---|---|
+| Soal teks mandiri (latihan Konsep: grammar, kosakata, kenapa, cari kesalahan, susun, ketik) | 4509 | tanpa sumber, tiap Soal berdiri sendiri |
+| Soal gambar (Part 1) | 24 | 18 Adegan (gambar kisi warna), 18 Set Dengar |
+| Soal dengar tanya-jawab (Part 2) | 228 | audio per Soal (TTS) |
+| Soal dengar percakapan (Part 3) | 129 | 43 Set Dengar |
+| Soal dengar monolog (Part 4) | 87 | 29 Set Dengar |
+| Soal bacaan isian teks rumpang (Part 6) | 48 | 12 Bacaan |
+| Soal bacaan (Part 7) | 162 | 54 Bacaan |
+
+Jenis Bacaan: email 12, announcement 6, memo 5, notice 5, letter 5, review 3, schedule 3, invoice 2, brochure 2, chat 2, policy 2, advertisement 2, news 2, ad 2, job 2, form 2, job ad 1, article 1, invitation 1, report 1, press 1, event 1, timetable 1, faq 1, bill 1.
+
+### Bentuk soal (Format Tugas) yang sudah ada
+
+| Format | Bentuk | Soal |
+|---|---|---|
+| `MCQ` | pilihan ganda (Clue→Function→Reason) | 3271 |
+| `WHY` | "kenapa?" (pilih alasan) | 478 |
+| `ERROR` | cari kesalahan | 378 |
+| `TYPE` | ketik jawaban | 250 |
+| `REWRITE` | susun atau parafrase kalimat | 342 |
+| `LISTEN` | dengar (pembeda atau dikte) | 468 |
+| | **Total** | **5187** |
+
+Selain Soal: 66 Bacaan, 90 Set Dengar, 18 Adegan, 46 Konsep.
+
+### Soal per Konsep
+
+| Bab | Konsep (`id`) | Soal | MCQ | WHY | ERROR | TYPE | REWRITE | LISTEN |
+|---|---|---|---|---|---|---|---|---|
+| Dasar kata benda | Bentuk jamak (plural) (`plural`) | 93 | 28 | 1 | 13 | 29 | 1 | 21 |
+| Dasar kata benda | Artikel (article): a / an / the (`articles`) | 100 | 71 | 3 | 24 | 0 | 2 | 0 |
+| Dasar kalimat | Kata kerja to be (am / is / are) (`tobe`) | 102 | 77 | 4 | 9 | 0 | 2 | 10 |
+| Dasar kalimat | Waktu sekarang (simple present) (`simplepresent`) | 103 | 89 | 5 | 7 | 0 | 2 | 0 |
+| Waktu kejadian | Waktu lampau (simple past) (`past`) | 87 | 27 | 0 | 1 | 28 | 0 | 31 |
+| Waktu kejadian | Masa depan (future) dengan will (`future`) | 104 | 79 | 3 | 8 | 0 | 2 | 12 |
+| Grammar TOEIC (Part 5) | Jenis kata (parts of speech) (`wordforms`) | 105 | 94 | 3 | 6 | 0 | 2 | 0 |
+| Grammar TOEIC (Part 5) | Kata depan (preposition): under, below, beneath (`prepositions`) | 105 | 92 | 4 | 7 | 0 | 2 | 0 |
+| Grammar TOEIC (Part 5) | Kalimat pasif (passive voice) (`passive`) | 105 | 91 | 4 | 7 | 1 | 2 | 0 |
+| Grammar TOEIC (Part 5) | Perbandingan dan kata keterangan (comparison and adverbs) (`comparison`) | 96 | 52 | 7 | 12 | 16 | 9 | 0 |
+| Grammar TOEIC (Part 5) | Kata sambung (conjunction) (`conjunctions`) | 108 | 72 | 8 | 11 | 9 | 8 | 0 |
+| Dasar kalimat | Kata ganti (pronoun) (`pronouns`) | 102 | 74 | 7 | 8 | 6 | 7 | 0 |
+| Grammar TOEIC (Part 5) | Kata kerja bantu modal (modal verb) (`modals`) | 102 | 66 | 9 | 10 | 8 | 9 | 0 |
+| Grammar TOEIC (Part 5) | Gerund dan infinitive (kata kerja -ing dan to + kata kerja) (`gerundinf`) | 67 | 40 | 8 | 7 | 6 | 6 | 0 |
+| Grammar TOEIC (Part 5) | Pola kata kerja (verb pattern) (`verbpatterns`) | 89 | 61 | 8 | 8 | 6 | 6 | 0 |
+| Grammar TOEIC (Part 5) | Kalimat bersyarat (conditional sentence) (`conditionals`) | 101 | 68 | 5 | 10 | 9 | 9 | 0 |
+| Grammar TOEIC (Part 5) | Klausa relatif (relative clause) (`relclauses`) | 88 | 57 | 6 | 8 | 8 | 9 | 0 |
+| Dasar kalimat | Kesesuaian subjek-kata kerja (subject-verb agreement) (`agreement`) | 100 | 67 | 10 | 12 | 5 | 6 | 0 |
+| Kosakata TOEIC | Kosakata dan parafrase (vocabulary and paraphrase) (`paraphrase`) | 425 | 205 | 7 | 0 | 6 | 9 | 198 |
+| Tense | Present perfect dan present continuous (present perfect and present continuous) (`perfecttense`) | 103 | 58 | 12 | 14 | 11 | 8 | 0 |
+| Kata kerja | Kata kerja frasa (phrasal verb) (`phrasalverbs`) | 100 | 57 | 7 | 14 | 10 | 12 | 0 |
+| Kosakata | Kolokasi (collocation) (`collocations`) | 100 | 69 | 6 | 12 | 4 | 9 | 0 |
+| Kosakata | Kosakata perjalanan dan hotel (travel and hotel vocabulary) (`vocab_travel`) | 57 | 34 | 7 | 5 | 5 | 6 | 0 |
+| Kata kerja | Partisipel (participle) (`participles`) | 59 | 33 | 7 | 7 | 5 | 7 | 0 |
+| Kalimat | Kalimat tidak langsung (reported speech) (`reported`) | 74 | 42 | 8 | 8 | 8 | 8 | 0 |
+| Kosakata | Kosakata tempat kerja (workplace vocabulary) (`vocab_workplace`) | 73 | 52 | 6 | 6 | 4 | 5 | 0 |
+| Kosakata | Kosakata bisnis dan keuangan (business and finance vocabulary) (`vocab_business`) | 104 | 74 | 8 | 7 | 9 | 6 | 0 |
+| Kosakata TOEIC (Part 5) | Keluarga kata (word families) (`wordfamily`) | 515 | 515 | 0 | 0 | 0 | 0 | 0 |
+| Dasar kalimat | Mengenal kelas kata: kata benda, kerja, sifat, keterangan (noun, verb, adjective, adverb) (`wordclass`) | 101 | 45 | 20 | 11 | 4 | 12 | 9 |
+| Dasar kalimat | Urutan kata dalam kalimat (word order) (`wordorder`) | 101 | 38 | 14 | 11 | 0 | 29 | 9 |
+| Dasar kalimat | Pertanyaan dengan kata tanya (wh- questions) (`whquestions`) | 101 | 46 | 17 | 12 | 6 | 11 | 9 |
+| Dasar kata benda | Kata benda terhitung dan tak terhitung (countable and uncountable nouns) (`countability`) | 101 | 48 | 16 | 14 | 3 | 11 | 9 |
+| Kosakata | Kosakata surat-menyurat dan perlengkapan kantor (office and correspondence vocabulary) (`vocab_office`) | 101 | 52 | 16 | 8 | 6 | 10 | 9 |
+| Kosakata | Kosakata belanja dan layanan pelanggan (shopping and customer service vocabulary) (`vocab_shopping`) | 101 | 53 | 14 | 9 | 5 | 11 | 9 |
+| Strategi TOEIC (Part 1-7) | Memilih tanggapan yang tepat (question and response, Part 2) (`part2response`) | 100 | 40 | 20 | 0 | 0 | 0 | 40 |
+| Strategi TOEIC (Part 1-7) | Jenis pertanyaan TOEIC: gagasan utama, rincian, simpulan (main idea, detail, inference) (`questiontypes`) | 101 | 64 | 28 | 0 | 0 | 0 | 9 |
+| Strategi TOEIC (Part 1-7) | Kosakata foto dan posisi benda (photograph vocabulary) (`part1photo`) | 104 | 56 | 16 | 7 | 1 | 12 | 12 |
+| Dasar kata benda | Kata jumlah (quantifiers): much, many, few, little (`quantifiers`) | 101 | 52 | 17 | 10 | 3 | 10 | 9 |
+| Grammar TOEIC (Part 5) | Kata sambung atau kata depan (conjunction or preposition): although/despite, because/because of, while/during (`linkingwords`) | 101 | 52 | 16 | 11 | 0 | 13 | 9 |
+| Dasar kata benda | Kata benda majemuk (compound nouns) (`compoundnouns`) | 101 | 46 | 17 | 14 | 0 | 15 | 9 |
+| Strategi TOEIC (Part 1-7) | Kosakata dalam konteks (vocabulary in context, Part 6 and 7) (`contextwords`) | 101 | 64 | 28 | 0 | 0 | 0 | 9 |
+| Waktu kejadian | Dua kejadian di masa lalu (past continuous and past perfect) (`pasttenses`) | 101 | 49 | 16 | 12 | 2 | 13 | 9 |
+| Kosakata | Kosakata teknologi dan gangguan alat (technology and troubleshooting vocabulary) (`vocab_technology`) | 101 | 57 | 15 | 5 | 6 | 9 | 9 |
+| Kosakata | Kosakata restoran dan makan (dining and restaurant vocabulary) (`vocab_dining`) | 101 | 54 | 18 | 4 | 6 | 10 | 9 |
+| Kosakata | Kosakata pemasaran dan promosi (marketing vocabulary) (`vocab_marketing`) | 101 | 55 | 15 | 4 | 7 | 11 | 9 |
+| Kosakata | Kosakata kesehatan dan janji temu (health and appointment vocabulary) (`vocab_health`) | 101 | 56 | 12 | 5 | 8 | 11 | 9 |
+
+### Insight (buku bacaan, tanpa soal)
+
+| Bab | Bahasan (`id`) | Halaman | Latihan (`practice`) |
+|---|---|---|---|
+| Kelas kata (parts of speech) | Kata benda (noun) (`noun`) | 7 | - |
+| Kelas kata (parts of speech) | Kata kerja (verb) (`verb`) | 7 | - |
+| Kelas kata (parts of speech) | Kata sifat (adjective) (`adjective`) | 8 | - |
+| Kelas kata (parts of speech) | Kata keterangan (adverb) (`adverb`) | 8 | - |
+| Kelas kata (parts of speech) | Kata ganti (pronoun) (`pronoun`) | 8 | - |
+| Kelas kata (parts of speech) | Kata depan (preposition) (`preposition`) | 8 | - |
+| Kelas kata (parts of speech) | Kata hubung (conjunction) (`conjunction`) | 8 | - |
+| Kelas kata (parts of speech) | Kata sandang (article) (`article`) | 7 | - |
+| Frasa dan klausa (phrases and clauses) | Frasa dan klausa (phrases and clauses) (`phrase-vs-clause`) | 8 | - |
+| Frasa dan klausa (phrases and clauses) | Jenis frasa (types of phrases) (`phrase-types`) | 8 | - |
+| Frasa dan klausa (phrases and clauses) | Klausa induk dan klausa anak (independent and dependent clauses) (`clause-types`) | 8 | - |
+| Frasa dan klausa (phrases and clauses) | Klausa relatif (relative clauses) (`relative-clauses`) | 8 | - |
+| Struktur kalimat (sentence structure) | Kalimat dan bagian-bagiannya (the sentence and its parts) (`sentence-basics`) | 8 | - |
+| Struktur kalimat (sentence structure) | Subjek (subject) (`subject`) | 8 | - |
+| Struktur kalimat (sentence structure) | Predikat (verb) (`predicate`) | 8 | - |
+| Struktur kalimat (sentence structure) | Objek (object) (`object`) | 7 | - |
+| Struktur kalimat (sentence structure) | Pelengkap (complement) (`complement`) | 7 | - |
+| Struktur kalimat (sentence structure) | Keterangan (adverbial) (`adverbial`) | 8 | - |
+| Struktur kalimat (sentence structure) | Pewatas (modifier) (`modifier`) | 8 | - |
+| Struktur kalimat (sentence structure) | Pola kalimat dasar (basic sentence patterns) (`sentence-patterns`) | 8 | - |
+| Struktur kalimat (sentence structure) | Kalimat tanya dan kalimat negatif (questions and negatives) (`questions-and-negatives`) | 8 | - |
+| Kala kata kerja (tense) | Apa itu tense (what is a tense) (`tense-overview`) | 8 | - |
+| Kala kata kerja (tense) | Kini sederhana (present simple) (`present-simple`) | 8 | - |
+| Kala kata kerja (tense) | Kini sedang berlangsung (present continuous) (`present-continuous`) | 8 | - |
+| Kala kata kerja (tense) | Kini sudah selesai/berdampak (present perfect) (`present-perfect`) | 8 | - |
+| Kala kata kerja (tense) | Berlangsung sejak dulu sampai kini (present perfect continuous) (`present-perfect-continuous`) | 8 | - |
+| Kala kata kerja (tense) | Lampau sederhana (past simple) (`past-simple`) | 8 | - |
+| Kala kata kerja (tense) | Lampau sedang berlangsung (past continuous) (`past-continuous`) | 8 | - |
+| Kala kata kerja (tense) | Lampau sebelum lampau (past perfect) (`past-perfect`) | 8 | - |
+| Kala kata kerja (tense) | Akan (future with will) (`future-simple`) | 8 | - |
+| Kala kata kerja (tense) | Rencana dan jadwal (be going to and present for the future) (`future-plans`) | 8 | - |
+| Kala kata kerja (tense) | Akan sedang berlangsung (future continuous) (`future-continuous`) | 8 | - |
+| Kala kata kerja (tense) | Akan sudah selesai (future perfect) (`future-perfect`) | 7 | - |
+| Kala kata kerja (tense) | Memilih tense yang tepat (choosing the right tense) (`choosing-tense`) | 8 | - |
+| Membaca kalimat panjang (reading long sentences) | Cari predikat dulu (find the verb first) (`find-the-predicate`) | 8 | - |
+| Membaca kalimat panjang (reading long sentences) | Lepas keterangan dan pewatas (peel off adverbials and modifiers) (`peel-off-modifiers`) | 7 | - |
+| Membaca kalimat panjang (reading long sentences) | Pecah klausa (split into clauses) (`split-clauses`) | 8 | - |
+| Membaca kalimat panjang (reading long sentences) | Membedah kalimat TOEIC yang panjang (breaking down long TOEIC sentences) (`long-sentences-toeic`) | 8 | - |
+| Membaca kalimat panjang (reading long sentences) | Membaca untuk makna (reading for meaning) (`reading-for-meaning`) | 8 | - |
+| | **Total: 5 Bab, 39 Bahasan** | **305** | |
+
+### Cara menambah
+
+- Lihat total kapan saja: perintah `/total-konten` (skill `total-konten`) atau `python3 tools/konten/katalog.py --ringkas`.
+- Soal: `python3 tools/konten/peta.py` menunjukkan celah (Konsep <100 Soal, Format yang kurang). Format dan kolom di atas yang bernilai kecil paling butuh tambahan.
+- Insight: tambah Bahasan baru ke Bab yang ada (id Bab/Bahasan yang sudah dirilis tidak boleh berubah) lewat skill `konten-insight`.
+- Semua penambahan Konten oleh AI lewat skill di `.claude/skills/` (mulai `konten-inti`); setelah itu jalankan `katalog.py --tulis` dan ikutkan `README.md` di commit.
+<!-- katalog:selesai -->
