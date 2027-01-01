@@ -42,9 +42,9 @@ _Dibuat otomatis oleh `python3 tools/konten/katalog.py --tulis`; jangan diedit t
 
 | Jenis | Soal | Sumber |
 |---|---|---|
-| Soal teks mandiri (latihan Konsep: grammar, kosakata, kenapa, cari kesalahan, susun, ketik) | 6670 | tanpa sumber, tiap Soal berdiri sendiri |
+| Soal teks mandiri (latihan Konsep: grammar, kosakata, kenapa, cari kesalahan, susun, ketik) | 6683 | tanpa sumber, tiap Soal berdiri sendiri |
 | Soal gambar (Part 1) | 24 | 18 Adegan (gambar kisi warna), 18 Set Dengar |
-| Soal dengar tanya-jawab (Part 2) | 694 | audio per Soal (TTS) |
+| Soal dengar tanya-jawab (Part 2) | 696 | audio per Soal (TTS) |
 | Soal dengar percakapan (Part 3) | 129 | 43 Set Dengar |
 | Soal dengar monolog (Part 4) | 87 | 29 Set Dengar |
 | Soal bacaan isian teks rumpang (Part 6) | 48 | 12 Bacaan |
@@ -56,13 +56,13 @@ Jenis Bacaan: email 12, announcement 6, memo 5, notice 5, letter 5, review 3, sc
 
 | Format | Bentuk | Soal |
 |---|---|---|
-| `MCQ` | pilihan ganda (Clue→Function→Reason) | 4124 |
-| `WHY` | "kenapa?" (pilih alasan) | 987 |
-| `ERROR` | cari kesalahan | 693 |
-| `TYPE` | ketik jawaban | 346 |
-| `REWRITE` | susun atau parafrase kalimat | 730 |
-| `LISTEN` | dengar (pembeda atau dikte) | 934 |
-| | **Total** | **7814** |
+| `MCQ` | pilihan ganda (Clue→Function→Reason) | 4127 |
+| `WHY` | "kenapa?" (pilih alasan) | 990 |
+| `ERROR` | cari kesalahan | 695 |
+| `TYPE` | ketik jawaban | 348 |
+| `REWRITE` | susun atau parafrase kalimat | 733 |
+| `LISTEN` | dengar (pembeda atau dikte) | 936 |
+| | **Total** | **7829** |
 
 Selain Soal: 66 Bacaan, 90 Set Dengar, 18 Adegan, 46 Konsep.
 
@@ -81,7 +81,7 @@ Selain Soal: 66 Bacaan, 90 Set Dengar, 18 Adegan, 46 Konsep.
 | Grammar TOEIC (Part 5) | Kalimat pasif (passive voice) (`passive`) | 150 | 91 | 18 | 14 | 3 | 12 | 12 |
 | Grammar TOEIC (Part 5) | Perbandingan dan kata keterangan (comparison and adverbs) (`comparison`) | 150 | 66 | 19 | 19 | 16 | 18 | 12 |
 | Grammar TOEIC (Part 5) | Kata sambung (conjunction) (`conjunctions`) | 150 | 76 | 18 | 18 | 11 | 15 | 12 |
-| Dasar kalimat | Kata ganti (pronoun) (`pronouns`) | 148 | 78 | 19 | 16 | 8 | 15 | 12 |
+| Dasar kalimat | Kata ganti (pronoun) (`pronouns`) | 154 | 78 | 20 | 17 | 9 | 16 | 14 |
 | Grammar TOEIC (Part 5) | Kata kerja bantu modal (modal verb) (`modals`) | 198 | 89 | 24 | 19 | 12 | 24 | 30 |
 | Grammar TOEIC (Part 5) | Gerund dan infinitive (kata kerja -ing dan to + kata kerja) (`gerundinf`) | 150 | 69 | 24 | 18 | 10 | 17 | 12 |
 | Grammar TOEIC (Part 5) | Pola kata kerja (verb pattern) (`verbpatterns`) | 150 | 79 | 17 | 16 | 10 | 16 | 12 |
@@ -92,7 +92,7 @@ Selain Soal: 66 Bacaan, 90 Set Dengar, 18 Adegan, 46 Konsep.
 | Tense | Present perfect dan present continuous (present perfect and present continuous) (`perfecttense`) | 150 | 75 | 20 | 18 | 11 | 14 | 12 |
 | Kata kerja | Kata kerja frasa (phrasal verb) (`phrasalverbs`) | 150 | 73 | 17 | 17 | 12 | 19 | 12 |
 | Kosakata | Kolokasi (collocation) (`collocations`) | 150 | 81 | 16 | 19 | 7 | 15 | 12 |
-| Kosakata | Kosakata perjalanan dan hotel (travel and hotel vocabulary) (`vocab_travel`) | 144 | 68 | 17 | 11 | 10 | 12 | 26 |
+| Kosakata | Kosakata perjalanan dan hotel (travel and hotel vocabulary) (`vocab_travel`) | 153 | 71 | 19 | 12 | 11 | 14 | 26 |
 | Kata kerja | Partisipel (participle) (`participles`) | 154 | 69 | 22 | 20 | 11 | 18 | 14 |
 | Kalimat | Kalimat tidak langsung (reported speech) (`reported`) | 154 | 73 | 22 | 19 | 8 | 18 | 14 |
 | Kosakata | Kosakata tempat kerja (workplace vocabulary) (`vocab_workplace`) | 150 | 81 | 18 | 14 | 11 | 14 | 12 |

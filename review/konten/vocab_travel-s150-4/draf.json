@@ -1,0 +1,163 @@
+[
+ {
+  "concept": "vocab_travel",
+  "format": "MCQ",
+  "diff": 1175,
+  "prompt": "Our plane is now at an ____ of 10,000 meters, high above the clouds.",
+  "options": [
+   "altitude",
+   "attitude",
+   "aptitude",
+   "airfare"
+  ],
+  "answer": "altitude",
+  "why": "Angka 10,000 meters dan high above the clouds membicarakan seberapa tinggi posisi pesawat. Ketinggian di atas permukaan laut disebut altitude, sebuah kata benda (noun).",
+  "whyWrong": {
+   "attitude": "Attitude berarti sikap seseorang. Ejaannya mirip, tetapi sikap tidak diukur dengan meter.",
+   "aptitude": "Aptitude berarti bakat. Kata ini cocok untuk kemampuan orang, bukan untuk posisi pesawat di udara.",
+   "airfare": "Airfare berarti harga tiket pesawat. Harga dinyatakan dengan uang, sedangkan angka di kalimat ini memakai meter."
+  },
+  "context": "Di dalam pesawat: pilot berbicara kepada penumpang lewat pengeras suara."
+ },
+ {
+  "concept": "vocab_travel",
+  "format": "MCQ",
+  "diff": 1155,
+  "prompt": "Please put your small suitcase in the overhead ____, not in the aisle.",
+  "options": [
+   "compartment",
+   "department",
+   "apartment",
+   "cockpit"
+  ],
+  "answer": "compartment",
+  "why": "Overhead berarti di atas kepala, dan koper kecil perlu tempat penyimpanan di sana. Ruang tertutup yang menjadi bagian dari ruang lebih besar disebut compartment, jadi overhead compartment adalah tempat bagasi di atas kursi.",
+  "whyWrong": {
+   "department": "Department berarti departemen atau bagian dalam perusahaan. Bunyi akhirnya mirip, tetapi departemen bukan tempat menaruh koper di atas kursi.",
+   "apartment": "Apartment berarti apartemen, yaitu tempat tinggal. Tempat tinggal tidak berada di atas kursi penumpang.",
+   "cockpit": "Cockpit adalah ruang kerja pilot di bagian depan pesawat. Penumpang tidak menaruh koper di sana, dan letaknya bukan di atas kepala penumpang."
+  },
+  "context": "Di dalam pesawat: seorang awak kabin berbicara kepada penumpang yang baru masuk."
+ },
+ {
+  "concept": "vocab_travel",
+  "format": "MCQ",
+  "diff": 1210,
+  "prompt": "____ at our hotel is high in August because tourists fill almost every room.",
+  "options": [
+   "Occupancy",
+   "Occupy",
+   "Occupied",
+   "Occupants"
+  ],
+  "answer": "Occupancy",
+  "why": "Titik kosong berada di depan is, jadi kalimat butuh kata benda (noun) sebagai subjek (subject). Occupancy adalah kata benda yang berarti tingkat hunian, dan high cocok untuk menerangkan tingkat itu.",
+  "whyWrong": {
+   "Occupy": "Occupy adalah kata kerja (verb) yang berarti menempati. Posisi subjek di depan is high tidak bisa diisi kata kerja bentuk dasar (base form) ini.",
+   "Occupied": "Occupied berarti terisi dan di sini berperan sebagai kata sifat (adjective). Kata sifat ini tidak bisa berdiri sendiri sebagai subjek dari is high.",
+   "Occupants": "Occupants adalah orang-orang yang menempati ruangan. Bentuknya jamak (plural), jadi tidak cocok dengan is."
+  },
+  "context": "Di kantor hotel: seorang manajer menjelaskan laporan bulanan kepada timnya."
+ },
+ {
+  "concept": "vocab_travel",
+  "format": "WHY",
+  "diff": 1170,
+  "prompt": "Situs sebuah hotel menulis, \"Our hotel is adjacent to the train station.\" Kenapa tamu dengan dua koper berat tertarik pada hotel itu?",
+  "options": [
+   "Karena adjacent berarti hotel itu bersebelahan dengan stasiun",
+   "Karena adjacent berarti hotel itu mengirim mobil ke stasiun",
+   "Karena adjacent berarti hotel itu lebih murah daripada hotel di stasiun"
+  ],
+  "answer": "Karena adjacent berarti hotel itu bersebelahan dengan stasiun",
+  "why": "Adjacent to dipakai untuk dua tempat yang letaknya berdampingan. Bila hotel berdampingan dengan stasiun, tamu tidak perlu membawa koper berat jauh-jauh. Adjacent adalah kata sifat (adjective) yang menerangkan letak hotel.",
+  "whyWrong": {
+   "Karena adjacent berarti hotel itu mengirim mobil ke stasiun": "Layanan mobil memang membantu tamu yang membawa koper, tetapi artinya bukan adjacent. Layanan antar-jemput biasanya disebut shuttle service.",
+   "Karena adjacent berarti hotel itu lebih murah daripada hotel di stasiun": "Adjacent tidak membicarakan harga. Untuk harga yang murah, kata yang biasa dipakai adalah cheap atau affordable."
+  },
+  "context": "Di depan komputer kantor: seorang asisten membandingkan beberapa hotel untuk atasannya."
+ },
+ {
+  "concept": "vocab_travel",
+  "format": "WHY",
+  "diff": 1140,
+  "prompt": "Di ujung sebuah jalan ada tanda \"Pedestrians only\". Kenapa sopir taksi tidak masuk ke jalan itu?",
+  "options": [
+   "Karena pedestrians berarti pejalan kaki",
+   "Karena pedestrians berarti penumpang bus",
+   "Karena pedestrians berarti warga setempat"
+  ],
+  "answer": "Karena pedestrians berarti pejalan kaki",
+  "why": "Only membatasi siapa yang boleh memakai jalan itu, dan pedestrians adalah orang yang berjalan kaki. Sopir taksi membawa mobil, jadi ia mencari jalan lain.",
+  "whyWrong": {
+   "Karena pedestrians berarti penumpang bus": "Penumpang kendaraan disebut passengers. Awal kata keduanya sama-sama p, tetapi pedestrians tidak menunjuk orang di dalam bus.",
+   "Karena pedestrians berarti warga setempat": "Warga setempat biasanya disebut residents atau locals. Tanda ini tidak membicarakan tempat tinggal seseorang."
+  },
+  "context": "Di pusat kota tua: seorang turis bertanya tentang sebuah tanda jalan."
+ },
+ {
+  "concept": "vocab_travel",
+  "format": "REWRITE",
+  "diff": 1160,
+  "prompt": "Mana kalimat yang benar? Posisi: suite di lantai atas itu luas.",
+  "options": [
+   "The suite on the top floor is spacious.",
+   "The suite on the top floor is space.",
+   "The suite on the top floor is spaciously."
+  ],
+  "answer": "The suite on the top floor is spacious.",
+  "why": "Sesudah is, kalimat ini butuh kata yang menerangkan keadaan suite. Spacious adalah kata sifat (adjective) yang berarti luas atau lapang, jadi cocok di posisi itu.",
+  "whyWrong": {
+   "The suite on the top floor is space.": "Space adalah kata benda (noun) yang berarti ruang. Kalimat ini menyamakan suite dengan ruang, bukan menerangkan keadaannya.",
+   "The suite on the top floor is spaciously.": "Spaciously adalah kata keterangan (adverb) yang menerangkan cara atau kata kerja. Sesudah is, yang dibutuhkan adalah kata sifat (adjective) untuk menerangkan keadaan kata benda (noun) suite, jadi bentuk ini tidak cocok."
+  },
+  "context": "Di meja depan hotel: seorang resepsionis menulis jawaban untuk calon tamu."
+ },
+ {
+  "concept": "vocab_travel",
+  "format": "REWRITE",
+  "diff": 1200,
+  "prompt": "Mana kalimat yang benar? Posisi: perusahaan itu memiliki armada yang terdiri dari dua puluh bus wisata.",
+  "options": [
+   "The company has a fleet of twenty tour buses.",
+   "The company has a flight of twenty tour buses.",
+   "The company has a fleet of twenty tour bus."
+  ],
+  "answer": "The company has a fleet of twenty tour buses.",
+  "why": "Sekelompok kendaraan milik satu perusahaan disebut fleet (armada). Jumlahnya twenty, jadi bus memakai bentuk jamak (plural): buses.",
+  "whyWrong": {
+   "The company has a flight of twenty tour buses.": "Flight berarti penerbangan, yaitu perjalanan dengan pesawat. Kalimat ini membicarakan bus wisata yang dimiliki perusahaan, jadi artinya tidak cocok.",
+   "The company has a fleet of twenty tour bus.": "Twenty menunjukkan lebih dari satu kendaraan, sedangkan bus di sini masih berbentuk tunggal (singular)."
+  },
+  "context": "Di kantor biro wisata: seorang pegawai menulis profil perusahaan rekanan."
+ },
+ {
+  "concept": "vocab_travel",
+  "format": "ERROR",
+  "diff": 1195,
+  "prompt": "Mana bagian yang salah? \"The navigate system in this rental car shows every hotel near the highway.\"",
+  "options": [
+   "navigate",
+   "rental",
+   "shows",
+   "hotel"
+  ],
+  "answer": "navigate",
+  "why": "Di antara the dan system dibutuhkan kata yang menyebut jenis sistemnya. Navigate adalah kata kerja (verb) yang berarti menentukan arah, sedangkan nama sistemnya memakai kata benda (noun) navigation: \"The navigation system in this rental car shows every hotel near the highway.\"",
+  "whyWrong": {
+   "rental": "Rental di depan car menerangkan bahwa mobil itu mobil sewaan. Bentuk rental car sudah benar.",
+   "shows": "Subjek (subject) kalimat ini adalah system, yang berbentuk tunggal (singular), jadi shows dengan -s sudah benar.",
+   "hotel": "Sesudah every dipakai kata benda (noun) tunggal (singular), jadi hotel tanpa -s sudah benar."
+  },
+  "context": "Di tempat parkir bandara: seorang petugas penyewaan menjelaskan isi mobil."
+ },
+ {
+  "concept": "vocab_travel",
+  "format": "TYPE",
+  "diff": 1120,
+  "prompt": "Ketik satu kata benda (noun) Inggris yang berarti \"air terjun\" (huruf pertama w, sembilan huruf): The river drops sixty meters at this famous ____.",
+  "answer": "waterfall",
+  "why": "The river drops sixty meters berarti air sungai itu jatuh dari tempat setinggi enam puluh meter. Tempat seperti itu disebut waterfall, gabungan water (air) dan fall (jatuh).",
+  "context": "Di kantor pariwisata: seorang pemandu menunjukkan foto kepada pengunjung."
+ }
+]

@@ -1,0 +1,40 @@
+[
+ {
+  "concept": "pronouns",
+  "format": "LISTEN",
+  "diff": 1030,
+  "prompt": "Dengarkan, lalu pilih kalimat yang kamu dengar.",
+  "options": [
+   "The seats near the stage are yours.",
+   "The seats near the stage are ours."
+  ],
+  "answer": "The seats near the stage are ours.",
+  "why": "Kata terakhir yang terdengar adalah ours (milik kami). Ours adalah kata ganti kepemilikan (possessive pronoun): ia berdiri sendiri tanpa kata benda (noun) di belakangnya. Jadi kursi dekat panggung itu untuk pihak pembicara.",
+  "whyWrong": {
+   "The seats near the stage are yours.": "Yours berarti milikmu atau milik kalian, jadi kursinya untuk lawan bicara. Pilihan ini diawali bunyi y-, sedangkan kata yang terdengar di rekaman diawali bunyi vokal."
+  },
+  "say": "The seats near the stage are ours.",
+  "part": 2,
+  "context": "Di gedung konser: seorang tamu berbicara dengan tamu lain."
+ },
+ {
+  "concept": "pronouns",
+  "format": "LISTEN",
+  "diff": 1080,
+  "prompt": "Listen and choose the best response. (Dengarkan lalu pilih tanggapan yang paling tepat.)",
+  "options": [
+   "Yes, the system is new.",
+   "No, he's on vacation.",
+   "No, these bags are hers."
+  ],
+  "answer": "No, he's on vacation.",
+  "why": "Yang ditanyakan adalah apakah asisten Ms. Lee sedang bersamanya. He adalah kata ganti subjek (subject pronoun) yang di sini menggantikan assistant. \"No, he's on vacation.\" berarti \"Tidak, dia sedang berlibur\", jadi asisten itu tidak ikut hari ini.",
+  "whyWrong": {
+   "Yes, the system is new.": "Balasan ini berarti \"ya, sistemnya baru\". Bunyi system mirip bagian tengah assistant, tetapi yang dibahas adalah sebuah sistem, bukan orang yang ditanyakan.",
+   "No, these bags are hers.": "Balasan ini berarti \"tidak, tas-tas ini miliknya\". Hers mirip her di pertanyaan, tetapi hers adalah kata ganti kepemilikan (possessive pronoun). Pemilik tas tidak ditanyakan."
+  },
+  "say": "Is Ms. Lee's assistant with her today?",
+  "part": 2,
+  "context": "Di lobi kantor: dua pegawai menyambut seorang tamu."
+ }
+]

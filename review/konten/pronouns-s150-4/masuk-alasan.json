@@ -1,0 +1,71 @@
+[
+  {
+    "n": 1,
+    "h": "efbecd8563d12940",
+    "concept": "pronouns",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"The courier left a large package for my at the front desk.\"",
+    "options": [
+      "The courier",
+      "a large package",
+      "my",
+      "at the front desk"
+    ],
+    "answer": "my",
+    "why": "Bandingkan \"a package for my team\" dan \"a package for me\". \"My\" adalah kata sifat kepemilikan (possessive adjective) yang butuh kata benda (noun) sesudahnya, misalnya \"team\". Di kalimat ini sesudahnya langsung \"at the front desk\", jadi setelah kata depan (preposition) \"for\" dibutuhkan kata ganti objek (object pronoun) \"me\".",
+    "whyWrong": {
+      "The courier": "\"The courier\" benar: frasa ini menyebut orang yang meninggalkan paket dan letaknya tepat sebelum kata kerja (verb) \"left\".",
+      "a large package": "\"a large package\" benar: \"a\" cocok dengan satu paket, dan \"large\" menerangkan ukuran paket itu.",
+      "at the front desk": "\"at the front desk\" benar: frasa ini menunjukkan tempat paket ditinggalkan, dan \"at\" lazim dipakai untuk meja depan."
+    },
+    "context": "Di kantor: seorang karyawan bercerita kepada rekannya tentang kiriman pagi ini."
+  },
+  {
+    "n": 2,
+    "h": "0f7aba40be19aee2",
+    "concept": "pronouns",
+    "format": "TYPE",
+    "prompt": "Ketik kata ganti objek (object pronoun) untuk \"he\": Mr. Weber is in the lobby. Please show ____ the meeting room.",
+    "answer": "him",
+    "why": "Bandingkan \"He is in the lobby\" dan \"Please show him the room\". Di kalimat pertama Mr. Weber adalah subjek (subject) sebelum \"is\". Di kalimat kedua ia menerima tindakan dan letaknya sesudah kata kerja (verb) \"show\", jadi bentuknya menjadi kata ganti objek (object pronoun) \"him\".",
+    "context": "Di resepsionis: seorang manajer menitipkan tamunya kepada asisten."
+  },
+  {
+    "n": 3,
+    "h": "298bc114275e7c2d",
+    "concept": "pronouns",
+    "format": "WHY",
+    "prompt": "Kenapa \"Mr. Costa is our guest, so the receptionist booked him a taxi\" memakai him, bukan himself?",
+    "options": [
+      "Karena yang memesan dan yang dipesankan adalah dua orang berbeda",
+      "Karena Mr. Costa seorang laki-laki",
+      "Karena taksi adalah benda, bukan orang"
+    ],
+    "answer": "Karena yang memesan dan yang dipesankan adalah dua orang berbeda",
+    "why": "Bandingkan \"Mr. Costa booked himself a taxi\" dan \"The receptionist booked him a taxi\". Di kalimat pertama Mr. Costa memesan untuk dirinya sendiri, jadi dipakai kata ganti refleksif (reflexive pronoun) \"himself\". Di kalimat kedua pelakunya resepsionis, sedangkan penerimanya Mr. Costa, jadi dipakai kata ganti objek (object pronoun) \"him\".",
+    "whyWrong": {
+      "Karena Mr. Costa seorang laki-laki": "\"himself\" juga dipakai untuk laki-laki, jadi jenis kelamin tidak membedakan \"him\" dari \"himself\".",
+      "Karena taksi adalah benda, bukan orang": "\"a taxi\" adalah hal yang dipesan dan tidak digantikan oleh \"him\", jadi jenis benda itu tidak memengaruhi bentuk kata gantinya."
+    },
+    "context": "Di hotel: seorang staf menjelaskan layanan untuk tamu perusahaan."
+  },
+  {
+    "n": 4,
+    "h": "d3c536e8e9ae8e71",
+    "concept": "pronouns",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: para peserta magang mencetak kartu identitas milik mereka tanpa bantuan orang lain.",
+    "options": [
+      "The interns printed their badges by themselves.",
+      "The interns printed theirs badges by themselves.",
+      "The interns printed their badges by theirselves."
+    ],
+    "answer": "The interns printed their badges by themselves.",
+    "why": "Ada dua tempat yang dicek. Sebelum kata benda (noun) \"badges\", pemiliknya ditunjukkan dengan kata sifat kepemilikan (possessive adjective) \"their\". Sesudah \"by\", arti \"tanpa bantuan orang lain\" dinyatakan dengan kata ganti refleksif (reflexive pronoun) \"themselves\", karena pelakunya \"the interns\" yang jamak (plural).",
+    "whyWrong": {
+      "The interns printed theirs badges by themselves.": "\"theirs\" adalah kata ganti kepemilikan (possessive pronoun) yang berdiri sendiri, padahal di sini masih ada kata benda (noun) \"badges\" tepat sesudahnya.",
+      "The interns printed their badges by theirselves.": "\"theirselves\" tampak masuk akal karena mirip \"ourselves\" yang dibentuk dari \"our\", tetapi bentuk ini tidak diterima dalam bahasa Inggris baku (standard English)."
+    },
+    "context": "Di ruang pelatihan: seorang pembimbing melaporkan kegiatan hari pertama."
+  }
+]

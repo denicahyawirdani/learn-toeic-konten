@@ -1,0 +1,46 @@
+[
+  {
+    "n": 1,
+    "h": "9428a839013894d8",
+    "format": "ERROR",
+    "prompt": "Mana bagian yang salah? \"The courier left a large package for my at the front desk.\"",
+    "context": "Di kantor: seorang karyawan bercerita kepada rekannya tentang kiriman pagi ini.",
+    "options": [
+      "The courier",
+      "a large package",
+      "my",
+      "at the front desk"
+    ]
+  },
+  {
+    "n": 2,
+    "h": "357b9f43ef14e790",
+    "format": "TYPE",
+    "prompt": "Ketik kata ganti objek (object pronoun) untuk \"he\": Mr. Weber is in the lobby. Please show ____ the meeting room.",
+    "context": "Di resepsionis: seorang manajer menitipkan tamunya kepada asisten."
+  },
+  {
+    "n": 3,
+    "h": "f82865d424198c8c",
+    "format": "WHY",
+    "prompt": "Kenapa \"Mr. Costa is our guest, so the receptionist booked him a taxi\" memakai him, bukan himself?",
+    "context": "Di hotel: seorang staf menjelaskan layanan untuk tamu perusahaan.",
+    "options": [
+      "Karena taksi adalah benda, bukan orang",
+      "Karena yang memesan dan yang dipesankan adalah dua orang berbeda",
+      "Karena Mr. Costa seorang laki-laki"
+    ]
+  },
+  {
+    "n": 4,
+    "h": "1a2ae8639d2afa27",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: para peserta magang mencetak kartu identitas milik mereka tanpa bantuan orang lain.",
+    "context": "Di ruang pelatihan: seorang pembimbing melaporkan kegiatan hari pertama.",
+    "options": [
+      "The interns printed their badges by themselves.",
+      "The interns printed their badges by theirselves.",
+      "The interns printed theirs badges by themselves."
+    ]
+  }
+]
