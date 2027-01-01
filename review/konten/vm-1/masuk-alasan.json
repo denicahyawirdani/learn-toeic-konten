@@ -1,0 +1,193 @@
+[
+  {
+    "n": 1,
+    "h": "9d89d0a3bde38b67",
+    "concept": "vocab_marketing",
+    "format": "MCQ",
+    "prompt": "The advertisements for our new phone are already on television, but the phone is not in stores yet. We finally ____ it on Monday.",
+    "options": [
+      "launch",
+      "advertise",
+      "repair",
+      "attract"
+    ],
+    "answer": "launch",
+    "why": "Iklannya sudah tayang, tetapi ponsel barunya belum ada di toko. Yang masih harus terjadi pada hari Senin adalah ponsel itu mulai ditawarkan kepada pembeli. Mulai menawarkan produk baru disebut launch (meluncurkan).",
+    "whyWrong": {
+      "advertise": "Advertise berarti mengiklankan. Kata ini memang cocok dengan produk baru, tetapi iklannya sudah ada di televisi, jadi bukan itu yang baru terjadi pada hari Senin.",
+      "repair": "Repair berarti memperbaiki. Kalimat ini tidak menyebut kerusakan; ponselnya baru dan hanya belum ada di toko.",
+      "attract": "Attract berarti menarik minat, misalnya attract customers (menarik pelanggan). Yang ditarik adalah orang, sedangkan it di sini adalah ponselnya."
+    },
+    "context": "Di kantor perusahaan elektronik: seorang manajer berbicara kepada timnya."
+  },
+  {
+    "n": 2,
+    "h": "4f67b046ded5440b",
+    "concept": "vocab_marketing",
+    "format": "WHY",
+    "prompt": "Kenapa \"The managers promote their old restaurant every summer.\" wajar, tetapi \"The managers launch their old restaurant every summer.\" janggal?",
+    "options": [
+      "Karena launch dipakai untuk memulai sesuatu yang baru, sedangkan promote bisa untuk yang sudah lama ada",
+      "Karena launch dipakai untuk menutup sebuah usaha, sedangkan promote untuk membukanya lagi",
+      "Karena promote hanya dipakai untuk restoran, sedangkan launch hanya dipakai untuk mesin"
+    ],
+    "answer": "Karena launch dipakai untuk memulai sesuatu yang baru, sedangkan promote bisa untuk yang sudah lama ada",
+    "why": "Petunjuknya ada pada old dan every summer: restorannya sudah lama buka. Promote berarti mempromosikan, yaitu berusaha supaya sesuatu dikenal atau laku, dan itu bisa diulang setiap musim panas. Launch berarti meluncurkan sesuatu yang baru, jadi janggal untuk restoran lama yang sama setiap tahun.",
+    "whyWrong": {
+      "Karena launch dipakai untuk menutup sebuah usaha, sedangkan promote untuk membukanya lagi": "Launch justru berarti memulai atau meluncurkan, bukan menutup. Promote juga tidak berarti membuka lagi, melainkan membuat orang mengenal dan tertarik.",
+      "Karena promote hanya dipakai untuk restoran, sedangkan launch hanya dipakai untuk mesin": "Kedua kata ini tidak terbatas pada satu jenis benda. Produk, layanan, dan acara bisa dipromosikan, dan ketiganya juga bisa diluncurkan saat masih baru."
+    },
+    "context": "Di kantor jaringan hotel: dua pegawai memeriksa kalimat untuk laporan tahunan."
+  },
+  {
+    "n": 3,
+    "h": "aa96ce01ba077ee0",
+    "concept": "vocab_marketing",
+    "format": "MCQ",
+    "prompt": "Our summer ____ is three months long. It has radio advertisements, posters, and two special events.",
+    "options": [
+      "campaign",
+      "flyer",
+      "slogan",
+      "competitor"
+    ],
+    "answer": "campaign",
+    "why": "Yang diceritakan berlangsung tiga bulan dan terdiri dari banyak kegiatan: iklan radio, poster, dan acara. Rangkaian kegiatan yang direncanakan untuk satu tujuan disebut campaign (kampanye).",
+    "whyWrong": {
+      "flyer": "Flyer adalah selebaran, yaitu lembaran yang dibagikan. Selebaran bisa menjadi bagian dari promosi, tetapi tidak bisa berisi acara dan iklan radio.",
+      "slogan": "Slogan adalah ungkapan pendek untuk mengiklankan sesuatu. Slogan bisa dipakai selama tiga bulan, tetapi ia hanya kata-kata, bukan kumpulan iklan dan acara.",
+      "competitor": "Competitor adalah pesaing, yaitu orang atau perusahaan. Pesaing juga bisa punya iklan, tetapi three months long menjelaskan lamanya kegiatan, bukan perusahaan."
+    },
+    "context": "Di ruang rapat: seorang pegawai menjelaskan sebuah rencana kepada direktur."
+  },
+  {
+    "n": 4,
+    "h": "b8e0f8235c5db409",
+    "concept": "vocab_marketing",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: kami mengiklankan hotel kami di majalah perjalanan.",
+    "options": [
+      "We advertise our hotel in travel magazines.",
+      "We advertisement our hotel in travel magazines.",
+      "We attract our hotel in travel magazines."
+    ],
+    "answer": "We advertise our hotel in travel magazines.",
+    "why": "Sesudah we dibutuhkan kata yang menyatakan tindakan, yaitu kata kerja (verb). Mengiklankan adalah advertise. Yang diiklankan, our hotel, ditulis langsung sesudahnya.",
+    "whyWrong": {
+      "We advertisement our hotel in travel magazines.": "Advertisement berarti iklan. Artinya masih dekat, tetapi ia kata benda (noun) yang menamai iklannya, jadi tidak bisa menyatakan tindakan sesudah we.",
+      "We attract our hotel in travel magazines.": "Attract berarti menarik minat. Iklan memang bisa menarik tamu, tetapi kalimat ini mengatakan bahwa kami menarik hotelnya, bukan mengiklankannya."
+    },
+    "context": "Di kantor hotel: seorang pegawai menulis laporan singkat untuk pemilik."
+  },
+  {
+    "n": 5,
+    "h": "9767e654925d163c",
+    "concept": "vocab_marketing",
+    "format": "MCQ",
+    "prompt": "Two other companies sell similar shoes to the same customers. They are our main ____.",
+    "options": [
+      "competitors",
+      "suppliers",
+      "sponsors",
+      "customers"
+    ],
+    "answer": "competitors",
+    "why": "Dua perusahaan itu menjual sepatu yang mirip kepada pembeli yang sama, jadi mereka dan kita berebut pembeli. Perusahaan seperti ini disebut competitors (pesaing).",
+    "whyWrong": {
+      "suppliers": "Suppliers adalah pemasok, yaitu pihak yang menyediakan barang untuk kita. Dua perusahaan ini menjual sepatunya kepada pembeli, bukan kepada kita.",
+      "sponsors": "Sponsors adalah pihak yang membayar sebuah acara atau program, sering kali untuk promosi. Kalimat ini tidak menyebut acara atau pemberian dana.",
+      "customers": "Customers adalah pembeli. Kata itu sudah dipakai untuk orang yang membeli sepatu, sedangkan dua perusahaan ini penjualnya."
+    },
+    "context": "Di perusahaan sepatu: seorang manajer menunjukkan sebuah tabel kepada pegawai baru."
+  },
+  {
+    "n": 6,
+    "h": "419cecda0b3735cf",
+    "concept": "vocab_marketing",
+    "format": "WHY",
+    "prompt": "Kenapa \"Our sales target is 800 lamps, but our sales are only 500 lamps.\" memakai target, bukan trend?",
+    "options": [
+      "Karena 800 lampu adalah jumlah yang ingin dicapai, bukan arah perubahan penjualan",
+      "Karena 800 lampu adalah jumlah yang sudah terjual, bukan jumlah yang masih ada",
+      "Karena trend hanya dipakai untuk pakaian, sedangkan target dipakai untuk lampu"
+    ],
+    "answer": "Karena 800 lampu adalah jumlah yang ingin dicapai, bukan arah perubahan penjualan",
+    "why": "Penjualannya baru 500 lampu, jadi 800 adalah angka yang diinginkan perusahaan. Hasil yang ingin dicapai disebut target (sasaran). Trend berarti kecenderungan, misalnya penjualan yang terus naik dari bulan ke bulan, dan arah seperti itu tidak disebut di kalimat ini.",
+    "whyWrong": {
+      "Karena 800 lampu adalah jumlah yang sudah terjual, bukan jumlah yang masih ada": "Jumlah yang terjual disebut di bagian kedua kalimat, yaitu 500 lampu. Angka 800 belum tercapai, dan kata only (hanya) menunjukkan bahwa hasilnya masih kurang.",
+      "Karena trend hanya dipakai untuk pakaian, sedangkan target dipakai untuk lampu": "Trend memang sering terdengar saat orang membahas pakaian, tetapi kata ini juga dipakai untuk penjualan, teknologi, atau cara bekerja. Target pun tidak terbatas pada lampu."
+    },
+    "context": "Di pabrik lampu: seorang penyelia membaca laporan bulanan bersama timnya."
+  },
+  {
+    "n": 7,
+    "h": "8bb22aab7d475ada",
+    "concept": "vocab_marketing",
+    "format": "MCQ",
+    "prompt": "Our guests enjoy the rooms, but they say the breakfast is cold. This ____ is useful for our kitchen team.",
+    "options": [
+      "feedback",
+      "questionnaire",
+      "slogan",
+      "advertisement"
+    ],
+    "answer": "feedback",
+    "why": "Para tamu memberi komentar tentang apa yang baik (kamarnya) dan apa yang kurang (sarapannya dingin). Komentar tentang seberapa baik sesuatu disebut feedback (umpan balik). Kata this merujuk pada isi komentar itu.",
+    "whyWrong": {
+      "questionnaire": "Questionnaire adalah daftar pertanyaan. Komentar tamu bisa didapat lewat kuesioner, tetapi yang disebut di kalimat pertama adalah pendapat mereka, bukan pertanyaannya.",
+      "slogan": "Slogan adalah ungkapan pendek yang dibuat untuk mengiklankan sesuatu. Komentar bahwa sarapannya dingin datang dari tamu dan tidak mengiklankan hotel.",
+      "advertisement": "Advertisement adalah iklan. Iklan dibuat untuk menarik pembeli, sedangkan kalimat ini berisi pendapat tamu, termasuk hal yang kurang baik."
+    },
+    "context": "Di hotel: seorang manajer mengirim pesan kepada kepala dapur."
+  },
+  {
+    "n": 8,
+    "h": "46c04439f686a47e",
+    "concept": "vocab_marketing",
+    "format": "REWRITE",
+    "prompt": "Mana kalimat yang benar? Posisi: para tamu menjawab daftar pertanyaan, lalu kami membaca komentar mereka.",
+    "options": [
+      "The guests answer the questionnaire, and we read their feedback.",
+      "The guests answer the feedback, and we read their questionnaire.",
+      "The guests answer the questionnaire, and we read their reputation."
+    ],
+    "answer": "The guests answer the questionnaire, and we read their feedback.",
+    "why": "Ada dua hal yang harus cocok. Daftar pertanyaan disebut questionnaire (kuesioner), dan itulah yang dijawab tamu. Komentar mereka disebut feedback (umpan balik), dan itulah yang kami baca.",
+    "whyWrong": {
+      "The guests answer the feedback, and we read their questionnaire.": "Kedua katanya benar tetapi tempatnya tertukar. Kalimat ini berarti tamu menjawab komentar, lalu kami membaca daftar pertanyaan mereka.",
+      "The guests answer the questionnaire, and we read their reputation.": "Bagian pertamanya sudah cocok, tetapi reputation berarti reputasi, yaitu penilaian orang terhadap seseorang atau perusahaan. Kalimat ini jadi membahas reputasi para tamu, bukan komentar mereka."
+    },
+    "context": "Di kantor hotel: seorang pegawai menjelaskan cara kerja timnya lewat surel."
+  },
+  {
+    "n": 9,
+    "h": "d3e884196282e1fe",
+    "concept": "vocab_marketing",
+    "format": "MCQ",
+    "prompt": "The company ____ on this box is too small. The picture of the blue bird is hard to see.",
+    "options": [
+      "logo",
+      "slogan",
+      "reputation",
+      "competitor"
+    ],
+    "answer": "logo",
+    "why": "Yang terlalu kecil di kotak itu adalah gambar burung biru milik perusahaan. Gambar atau lambang yang mewakili perusahaan disebut logo.",
+    "whyWrong": {
+      "slogan": "Slogan juga sering dicetak di kotak, tetapi slogan berupa kata-kata, misalnya ungkapan pendek untuk iklan. Yang sulit dilihat di sini adalah gambar.",
+      "reputation": "Reputation berarti reputasi, yaitu penilaian orang terhadap perusahaan. Reputasi tidak bisa dicetak di kotak atau berbentuk burung.",
+      "competitor": "Competitor adalah pesaing. Perusahaan lain bukan gambar yang dicetak di kotak kita."
+    },
+    "context": "Di percetakan: seorang pelanggan memeriksa contoh kemasan bersama petugas."
+  },
+  {
+    "n": 10,
+    "h": "12da5a4e43eb159a",
+    "concept": "vocab_marketing",
+    "format": "TYPE",
+    "prompt": "Ketik satu kata benda (noun) Inggris yang berarti \"reputasi\": The hotels are clean, and the workers are friendly. The hotels have a good ____ among travelers.",
+    "answer": "reputation",
+    "why": "Hotelnya bersih dan petugasnya ramah, jadi para pelancong menilai hotel itu baik. Penilaian orang terhadap sesuatu disebut reputation (reputasi). Perhatikan akhirannya: bahasa Indonesia memakai -si, sedangkan bahasa Inggris memakai -tion.",
+    "context": "Di kantor agen perjalanan: seorang pegawai menulis pesan untuk pelanggan."
+  }
+]

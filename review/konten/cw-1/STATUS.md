@@ -1,0 +1,5 @@
+# cw-1: 10 Soal teks awal untuk Konsep `contextwords`
+
+menunggu tinjauan AI buta (langkah 5) dan tinjauan alasan (langkah 5b). Belum ditulis ke `packs/`.
+
+Konsepnya ada di `../cw-pj/bahan.json`; periksa dengan `tambah.py review/konten/cw-1/draf.json --bahan review/konten/cw-pj/bahan.json`.
